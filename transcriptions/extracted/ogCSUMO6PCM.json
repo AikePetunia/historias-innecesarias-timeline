@@ -1,0 +1,218 @@
+{
+ "meta": {
+  "video_id": "ogCSUMO6PCM",
+  "video_title": "Historias Innecesarias: Caso Paulette Gebara Farah",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "54f9df8454c01ba4",
+  "transcript_words": 4466,
+  "seconds": 34.7,
+  "cost_usd_list": 0.2052964,
+  "input_tokens": 63319,
+  "output_tokens": 4064,
+  "extracted_at": "2026-11-26T19:23:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Paulette Gebara Farah",
+  "category": "crimen",
+  "summary": "Paulette, una nena de 4 años con discapacidad motriz, desapareció de su departamento en un complejo de lujo de Interlomas, en el Estado de México. Nueve días después encontraron su cuerpo en su propia cama, que ya habían revisado perros, policías y peritos. La Procuraduría mexiquense cerró el caso como accidente entre fuertes sospechas de encubrimiento y de presiones políticas del entorno del gobernador Enrique Peña Nieto.",
+  "start": {
+   "value": "2010-03-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:03",
+    "quote": "A la mañana siguiente, el lunes 22 de marzo, entre las 8:00 y las 8:30, la niñera Erika fue a la habitación de Paulette"
+   }
+  },
+  "end": {
+   "value": "2010-05-04",
+   "precision": "dia",
+   "evidence": {
+    "t": "15:46",
+    "quote": "El 4 de mayo de 2010, la Procuraduría General de Justicia del Estado de México cerró el caso. La conclusión oficial, muerte accidental."
+   }
+  },
+  "end_label": "cierre del caso como muerte accidental",
+  "places": [
+   {
+    "name": "Complejo Porto Vita 2, Interlomas",
+    "region": "Estado de México",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Valle de Bravo",
+    "region": "Estado de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Toluca (hotel de lujo donde se cumplió el arraigo)",
+    "region": "Estado de México",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Paulette Gebara Farah",
+    "role": "víctima, niña de 4 años con discapacidad",
+    "evidence": {
+     "t": "00:00",
+     "quote": "aparece el cuerpo de Paulette Gebara Farah"
+    }
+   },
+   {
+    "name": "Lizette Farah",
+    "role": "madre de Paulette, arraigada y señalada por la opinión pública",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Su madre era Lizette Farah y su padre Mauricio Gebara."
+    }
+   },
+   {
+    "name": "Mauricio Gebara",
+    "role": "padre de Paulette, arraigado",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Su madre era Lizette Farah y su padre Mauricio Gebara."
+    }
+   },
+   {
+    "name": "Lizette Gebara Farah",
+    "role": "hermana mayor de Paulette",
+    "evidence": {
+     "t": "01:32",
+     "quote": "tenía una hermana mayor, Lizette, apodada Chess, que en ese momento tenía 7 años"
+    }
+   },
+   {
+    "name": "Erika Casimiro",
+    "role": "niñera que descubrió la cama vacía, arraigada y liberada sin cargos",
+    "evidence": {
+     "t": "01:32",
+     "quote": "las hermanas Erika y Marta Casimiro, las encargadas principales del cuidado de Paulette"
+    }
+   },
+   {
+    "name": "Marta Casimiro",
+    "role": "niñera, arraigada y liberada sin cargos",
+    "evidence": {
+     "t": "01:32",
+     "quote": "las hermanas Erika y Marta Casimiro"
+    }
+   },
+   {
+    "name": "Arlette Farah",
+    "role": "tía de Paulette que viralizó la búsqueda",
+    "evidence": {
+     "t": "03:03",
+     "quote": "La tía de la niña, Arlette Farah, envió correos electrónicos, subió la imagen a redes sociales"
+    }
+   },
+   {
+    "name": "Lilly Téllez",
+    "role": "periodista de TV Azteca que entrevistó a la madre sentada en la cama; sostiene que el cuerpo fue plantado",
+    "evidence": {
+     "t": "04:05",
+     "quote": "La periodista Lili Tellez de TV Azteca fue una de las primeras en entrevistarla."
+    }
+   },
+   {
+    "name": "Amanda de la Rosa",
+    "role": "actriz y amiga de la madre que durmió en la cama de Paulette y luego escribió un libro sobre el caso",
+    "evidence": {
+     "t": "10:43",
+     "quote": "Amanda de la Rosa, una actriz y amiga cercana de Lisette, se instaló en el lugar"
+    }
+   },
+   {
+    "name": "Jorge Rojas González",
+    "role": "investigador que percibió el olor y llevó al hallazgo del cuerpo",
+    "evidence": {
+     "t": "11:43",
+     "quote": "el investigador Jorge Rojas González percibió un olor nauseabundo proveniente de la habitación de Paulette"
+    }
+   },
+   {
+    "name": "Alberto Bazbaz",
+    "role": "procurador general de justicia del Estado de México que cerró el caso como accidente y luego renunció",
+    "evidence": {
+     "t": "16:47",
+     "quote": "el procurador Alberto Bazbaz cambió su versión tres veces a lo largo de la investigación"
+    }
+   },
+   {
+    "name": "Luis Enrique Miranda Nava",
+    "role": "secretario general de gobierno del Estado de México, acusado de presionar para cambiar el rumbo de la investigación",
+    "evidence": {
+     "t": "17:17",
+     "quote": "Luis Enrique Miranda Nava, quien era secretario general del gobierno de Estado de México"
+    }
+   },
+   {
+    "name": "Alfredo Castillo",
+    "role": "procurador del Estado de México que reemplazó a Bazbaz y no reabrió el caso",
+    "evidence": {
+     "t": "18:19",
+     "quote": "Fue reemplazado por Alfredo Castillo, quien fue el primer funcionario en reconocer públicamente que la investigación tenía inconsistencias"
+    }
+   },
+   {
+    "name": "Enrique Peña Nieto",
+    "role": "gobernador del Estado de México durante el caso, que defendió la investigación",
+    "evidence": {
+     "t": "17:17",
+     "quote": "Enrique Peña Nieto, el gobernador de la entidad en ese momento"
+    }
+   },
+   {
+    "name": "Aldo Farah Navarro",
+    "role": "primo de Paulette que denunció encubrimiento y pidió reabrir el caso",
+    "evidence": {
+     "t": "19:51",
+     "quote": "su primo Aldo Farrá Navarro rompió el silencio"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Historia de un crimen: La búsqueda (Netflix, 2020)",
+    "evidence": {
+     "t": "22:54",
+     "quote": "En 2020, 10 años después de los hechos, Netflix estrenó Historia de un crimen, La búsqueda, una serie basada en el caso."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "¿Dónde está Paulette?, de Amanda de la Rosa (2010)",
+    "evidence": {
+     "t": "22:23",
+     "quote": "publicó un libro titulado ¿Dónde está Paulette? en julio de 2010"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Debate presidencial de México (2012)",
+    "relation": "La candidata Josefina Vázquez Mota usó el caso Paulette para atacar a Peña Nieto en el debate.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:49",
+     "quote": "en el debate presidencial, una candidata presionó a Peña Nieto para hablar respecto al caso"
+    }
+   }
+  ],
+  "doubts": "El subtitulado alterna entre \"Gebara\" y \"Guevara\" y escribe \"Farrá\" por Farah; se usó Gebara Farah. \"Lili Tellez\" se corrigió a Lilly Téllez. En el debate solo se oye el nombre \"Josefina\"; que sea Josefina Vázquez Mota (debate de 2012) sale de conocimiento propio. La niña desapareció la noche del 21 de marzo, pero notaron su ausencia la mañana del 22; un noticiero dice \"desaparecida desde el día 21\". El dato de que nació a las 22 semanas de gestación parece poco verosímil y podría ser un error del video o del subtitulado. Que Interlomas está en el municipio de Huixquilucan no lo dice el video.",
+  "status": "sin_resolver",
+  "status_note": "El caso se cerró oficialmente como muerte accidental y nunca se reabrió. No hubo condenados, pero persisten fuertes sospechas de encubrimiento.",
+  "mentioned_people": [
+   {
+    "name": "Josefina Vázquez Mota",
+    "context": "candidata presidencial que sacó el caso en el debate con Peña Nieto"
+   }
+  ]
+ }
+}

@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "video_id": "jMCWYz5Hnd8",
+  "video_title": "Francisco Laureana - El ASESINO SERIAL más peligroso del país",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c8ea0d532054835a",
+  "transcript_words": 1126,
+  "seconds": 22.9,
+  "cost_usd_list": null,
+  "input_tokens": 4204,
+  "output_tokens": 2853,
+  "extracted_at": "2026-11-26T20:48:18"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Francisco Laureana: el sátiro de San Isidro",
+  "category": "crimen",
+  "summary": "A principios de 1975, una ola de violaciones y asesinatos de mujeres y niñas conmocionó a los barrios acomodados de la zona norte del Gran Buenos Aires. El autor, un artesano que atacaba días fijos junto a piletas, fue localizado tras ser reconocido en la calle y murió acribillado al resistirse al arresto.",
+  "start": {
+   "value": "1975",
+   "precision": "año",
+   "evidence": {
+    "t": "00:30",
+    "quote": "Año 1975, en la zona norte de Buenos Aires... un nuevo asesino apareció en las calles."
+   }
+  },
+  "end": {
+   "value": "1975-02-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:02",
+    "quote": "Y así, el 27 de febrero de 1975 una mujer llamó a la policía porque vio a un hombre que estaba con una actitud bastante sospechosa."
+   }
+  },
+  "end_label": "abatido por la policía",
+  "places": [
+   {
+    "name": "San Isidro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Corrientes",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Francisco Laureana",
+    "role": "asesino en serie conocido como el sátiro de San Isidro",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Este asesino hasta ese momento completamente desconocido era Francisco Laureana."
+    }
+   },
+   {
+    "name": "Osvaldo Raffo",
+    "role": "médico forense que analizó la conducta criminal del asesino",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Osvaldo Raffo, uno de los peritos forenses más importantes de nuestro país, dijo en su momento que este asesino, como todo asesino serial, tiene una etapa de enfriamiento."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Las cintas de Ted Bundy (2019)",
+    "evidence": {
+     "t": "05:05",
+     "quote": "Una frase que Ted Bundy dijo en sus confesiones, que las pueden ver en Las cintas de Ted Bundy de Netflix."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Carlos Eduardo Robledo Puch",
+    "relation": "Compara la conmoción provocada en la misma zona pocos años después del caso de Robledo Puch.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "La zona norte de Buenos Aires recién se estaba recuperando de la conmoción que había causado hace muy poquitos años atrás todo el caso Robledo Puch."
+    }
+   },
+   {
+    "subject": "Cayetano Santos Godino (El Petiso Orejudo)",
+    "relation": "Contrasta la cantidad de homicidios atribuidos a Laureana con la figura más famosa del crimen serial argentino.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Un hombre que mató a más gente que Robledo Puch, que mató a más gente que el Petiso Orejudo."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe erróneamente 'el betis orejudo' por 'el Petiso Orejudo' y 'tetuán' por 'Ted Bundy'.",
+  "status": "resuelto",
+  "status_note": "El autor fue localizado y abatido por la policía el 27 de febrero de 1975, tras lo cual sobrevivientes confirmaron su identidad.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Eduardo Robledo Puch",
+    "context": "asesino serial argentino mencionado como punto de comparación por cantidad de víctimas y época"
+   },
+   {
+    "name": "Cayetano Santos Godino",
+    "context": "asesino serial argentino histórico mencionado como comparación de notoriedad"
+   },
+   {
+    "name": "Ted Bundy",
+    "context": "asesino serial estadounidense del cual se cita un audio documental como cierre"
+   }
+  ]
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "meta": {
+  "video_id": "JkxCuBbtaSY",
+  "video_title": "Historias Innecesarias: Masacre de Wilde - 30 años",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "46aea3df3f820cea",
+  "transcript_words": 1386,
+  "seconds": 22.9,
+  "cost_usd_list": null,
+  "input_tokens": 4686,
+  "output_tokens": 3437,
+  "extracted_at": "2026-11-26T20:27:13"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Masacre de Wilde",
+  "category": "crimen",
+  "summary": "Efectivos de la Policía Bonaerense vestidos de civil persiguieron y acribillaron a balazos a los ocupantes de dos vehículos civiles tras confundirlos con delincuentes armados. Cuatro personas murieron y una sobrevivió en uno de los episodios de gatillo fácil y encubrimiento institucional más emblemáticos del país.",
+  "start": {
+   "value": "1994-01-10",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "10 de enero de 1994 un grupo de 15 policías de la brigada de la nus salen cinco autos sin identificación alguna"
+   }
+  },
+  "end": {
+   "value": "2022-12-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "08:12",
+    "quote": "finalmente el 20 de diciembre de ese mismo año los condenaron a 25 años de prisión"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Wilde",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Lanús",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Falda",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Norberto Corvo",
+    "role": "víctima, conductor del remís acribillado",
+    "evidence": {
+     "t": "01:00",
+     "quote": "El primero en ser encontrado fue el peuyot era un Remis conducido por Norberto corvo quien estaba trasladando a los pasajeros Claudio Mendoza y Enrique bielsa."
+    }
+   },
+   {
+    "name": "Claudio Mendoza",
+    "role": "víctima, pasajero del remís",
+    "evidence": {
+     "t": "01:00",
+     "quote": "quien estaba trasladando a los pasajeros Claudio Mendoza y Enrique bielsa los policías comenzaron a perseguirlo y sin darle ningún momento la voz de alto abrieron fuego"
+    }
+   },
+   {
+    "name": "Enrique Bielsa",
+    "role": "víctima, pasajero del remís e informante policial",
+    "evidence": {
+     "t": "01:30",
+     "quote": "algunas Fuentes indican que bielsa uno de los pasajeros del remí era informante de la policía y que él era uno de los objetivos"
+    }
+   },
+   {
+    "name": "Edgardo José Cicuttin",
+    "role": "víctima, vendedor de libros",
+    "evidence": {
+     "t": "01:30",
+     "quote": "Claudio Díaz y Edgardo José Si cuttin dos vendedores de libros iban a bordo de un Dodge 1500 color amarillo"
+    }
+   },
+   {
+    "name": "Claudio Díaz",
+    "role": "sobreviviente del ataque",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Díaz bajó con los brazos en alto y siguiendo las órdenes de la policía Se tiró al piso"
+    }
+   },
+   {
+    "name": "Silvia Susana González",
+    "role": "primera jueza de la causa",
+    "evidence": {
+     "t": "03:34",
+     "quote": "La primera en actuar fue la jueza Silvia Susana González quien procesó a 13 de los policías"
+    }
+   },
+   {
+    "name": "Marcos Ariel Rodríguez",
+    "role": "cabo policial prófugo durante 20 años y luego condenado",
+    "evidence": {
+     "t": "03:34",
+     "quote": "salvo uno El cabo Marcos Ariel Rodríguez Quien salió Caminando por la puerta de la comisaría"
+    }
+   },
+   {
+    "name": "Alberto Piotti",
+    "role": "secretario de Seguridad bonaerense",
+    "evidence": {
+     "t": "04:06",
+     "quote": "asumió un nuevo secretario de seguridad bonaerense Alberto piotti quien tenía una buena relación con clot siik y quien visitaba frecuentemente a la jueza"
+    }
+   },
+   {
+    "name": "Emilio Villamayor",
+    "role": "juez que sobreseyó provisionalmente a los policías",
+    "evidence": {
+     "t": "04:38",
+     "quote": "En su lugar asumió un juez mucho más amigable con los policías Emilio villamayor"
+    }
+   },
+   {
+    "name": "Raquel Gazzaneo",
+    "role": "viuda de Edgardo Cicuttin e impulsora de la causa",
+    "evidence": {
+     "t": "05:39",
+     "quote": "es importante destacar la insistencia de Raquel gazano La viuda de cicuttin"
+    }
+   },
+   {
+    "name": "Patricia Corvo",
+    "role": "viuda de Norberto Corvo e impulsora de la causa",
+    "evidence": {
+     "t": "05:39",
+     "quote": "de Patricia corvo viuda del remisero y de Claudio Díaz El Único sobreviviente"
+    }
+   },
+   {
+    "name": "Ciro Annicchiarico",
+    "role": "abogado de las familias de las víctimas",
+    "evidence": {
+     "t": "05:39",
+     "quote": "junto a los abogados Ciro anichi arico y Gustavo rumano dufo lucharon incansablemente para obtener justicia"
+    }
+   },
+   {
+    "name": "Gustavo Romano Duffau",
+    "role": "abogado de las familias de las víctimas",
+    "evidence": {
+     "t": "05:39",
+     "quote": "junto a los abogados Ciro anichi arico y Gustavo rumano dufo lucharon incansablemente para obtener justicia"
+    }
+   },
+   {
+    "name": "Roberto Mantel",
+    "role": "policía condenado en el juicio oral",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Los ocho restantes Rodríguez Roberto mantel Osvaldo lorenzón Eduardo Gómez Pablo dudek Marcelo valenga y Julio gato fueron a juicio"
+    }
+   },
+   {
+    "name": "Osvaldo Lorenzon",
+    "role": "policía condenado en el juicio oral",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Los ocho restantes Rodríguez Roberto mantel Osvaldo lorenzón Eduardo Gómez Pablo dudek Marcelo valenga y Julio gato fueron a juicio"
+    }
+   },
+   {
+    "name": "Eduardo Gómez",
+    "role": "policía condenado en el juicio oral",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Los ocho restantes Rodríguez Roberto mantel Osvaldo lorenzón Eduardo Gómez Pablo dudek Marcelo valenga y Julio gato fueron a juicio"
+    }
+   },
+   {
+    "name": "Pablo Dudek",
+    "role": "policía condenado en el juicio oral",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Los ocho restantes Rodríguez Roberto mantel Osvaldo lorenzón Eduardo Gómez Pablo dudek Marcelo valenga y Julio gato fueron a juicio"
+    }
+   },
+   {
+    "name": "Marcelo Valenga",
+    "role": "policía condenado en el juicio oral",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Los ocho restantes Rodríguez Roberto mantel Osvaldo lorenzón Eduardo Gómez Pablo dudek Marcelo valenga y Julio gato fueron a juicio"
+    }
+   },
+   {
+    "name": "Julio Gatto",
+    "role": "policía condenado en el juicio oral",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Los ocho restantes Rodríguez Roberto mantel Osvaldo lorenzón Eduardo Gómez Pablo dudek Marcelo valenga y Julio gato fueron a juicio"
+    }
+   },
+   {
+    "name": "Marciano González",
+    "role": "ex subteniente policial imputado, desafectado del juicio por ACV",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Marciano González sufrió una cb en 2021 y quedó fuera del proceso judicial por incapacidad mental"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Gestión policial de Pedro Klodczyk en la Policía Bonaerense",
+    "relation": "Conducción institucional y contexto de corrupción y gatillo fácil bajo el cual operaban los oficiales que cometieron la masacre.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "en este canal ya hemos hablado en varias ocasiones de hechos vinculados a la policía oficiales de la policía bonaerense que bajo el comando de Pedro klotz"
+    }
+   }
+  ],
+  "doubts": "Nombres fonéticamente transcriptos y corregidos según registros históricos: 'Pedro klotz' / 'clot siik' es Pedro Klodczyk; 'Raquel gazano' es Raquel Gazzaneo; 'Ciro anichi arico' es Ciro Annicchiarico; 'Gustavo rumano dufo' es Gustavo Romano Duffau; 'Carlos Aladino' corresponde a Carlos Saladino.",
+  "status": "resuelto",
+  "status_note": "Ocho ex policías fueron condenados a 25 años de prisión en diciembre de 2022, aunque al publicarse el video permanecían en libertad mientras las defensas apelaban el fallo.",
+  "mentioned_people": [
+   {
+    "name": "Pedro Klodczyk",
+    "context": "jefe de la Policía Bonaerense durante los hechos"
+   },
+   {
+    "name": "Hugo Reyes",
+    "context": "policía implicado que falleció antes del juicio"
+   },
+   {
+    "name": "César Córdoba",
+    "context": "policía implicado que falleció antes del juicio"
+   },
+   {
+    "name": "Carlos Saladino",
+    "context": "policía implicado que falleció antes del juicio"
+   }
+  ]
+ }
+}

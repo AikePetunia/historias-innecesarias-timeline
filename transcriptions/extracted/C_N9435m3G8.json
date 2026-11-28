@@ -1,0 +1,301 @@
+{
+ "meta": {
+  "video_id": "C_N9435m3G8",
+  "video_title": "Historias Innecesarias: Una ciudad ENTERA estafada",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "51e340382eacc9e5",
+  "transcript_words": 4301,
+  "seconds": 46.4,
+  "cost_usd_list": 0.2305004,
+  "input_tokens": 62827,
+  "output_tokens": 5521,
+  "extracted_at": "2026-11-26T19:23:36"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Rainbow X: el esquema Ponzi que estafó a San Pedro",
+  "category": "crimen",
+  "summary": "Entre 2023 y 2024, miles de vecinos de San Pedro operaron todas las noches en Rainbow X, una falsa app de trading cripto armada por redes del sudeste asiático. La difundió localmente un ex empleado de Papel Prensa. Seguían las señales de Telegram de una supuesta inversora asiática, «la China», hasta que un programador expuso la simulación y la plataforma congeló los retiros. La causa judicial sigue abierta y tiene imputados locales y prófugos malayos.",
+  "start": {
+   "value": "2023-09",
+   "precision": "mes",
+   "evidence": {
+    "t": "04:43",
+    "quote": "así nos ubicamos en septiembre de 2023, un año y medio después de la caída de Generación Zoe"
+   }
+  },
+  "end": {
+   "value": "2024-10-07",
+   "precision": "dia",
+   "evidence": {
+    "t": "17:57",
+    "quote": "El 7 de octubre de 2024 [...] llegó el mensaje de Telegram que nadie quería recibir. Rainbow Ex había congelado los retiros."
+   }
+  },
+  "end_label": "congelamiento de retiros y colapso de la plataforma",
+  "places": [
+   {
+    "name": "San Pedro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Río Tala",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Planta de Papel Prensa, San Pedro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hotel Emperador",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Bahía Blanca",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Vertical Corporate Towers, Kuala Lumpur",
+    "region": "",
+    "country": "Malasia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Luis Pardo",
+    "role": "ex empleado de Papel Prensa que llevó Rainbow X a San Pedro y fue su referente local; abrió la financiera Overcash; detenido con prisión preventiva",
+    "evidence": {
+     "t": "05:13",
+     "quote": "Ese hombre se llama Luis Pardo. Él era un trabajador más de la fábrica"
+    }
+   },
+   {
+    "name": "Maximiliano Braga",
+    "role": "ex trabajador rural de Río Tala que manejaba la cuenta de Telegram de «la China»; detenido con prisión preventiva",
+    "evidence": {
+     "t": "10:23",
+     "quote": "Maximiliano Braga, un extrabajador rural de Río Tala, una localidad del partido de San Pedro, que utilizaba un número falso"
+    }
+   },
+   {
+    "name": "Martín Liberati",
+    "role": "vinculado a la financiera Overcash; imputado y detenido por intermediación financiera no autorizada",
+    "evidence": {
+     "t": "21:32",
+     "quote": "se imputó a Luis Pardo y a Martín Liberati, vinculado a la financiera Overcash"
+    }
+   },
+   {
+    "name": "Alexis Pan",
+    "role": "imputado detenido con prisión preventiva",
+    "evidence": {
+     "t": "22:32",
+     "quote": "Luis Pardo, Maximiliano Braga y Alexis Pan continúan detenidos con prisión preventiva"
+    }
+   },
+   {
+    "name": "Delian Chong",
+    "role": "ciudadano malayo, organizador del evento en el Hotel Emperador y señalado como cerebro de la estafa; prófugo con alerta roja de Interpol",
+    "evidence": {
+     "t": "14:53",
+     "quote": "dos ciudadanos malayos llamados Delian Chong de 30 años y Pan Siu Lee, se tomaron un avión a Turquía"
+    }
+   },
+   {
+    "name": "Pan Siu Lee",
+    "role": "ciudadano malayo, organizador del evento y señalado como cerebro de la estafa; prófugo con alerta roja de Interpol",
+    "evidence": {
+     "t": "22:02",
+     "quote": "pidieron alertas rojas de Interpol para Delian Chong y Pan Siu Li"
+    }
+   },
+   {
+    "name": "Lili Berardi",
+    "role": "periodista local que denunció la estafa antes que nadie; recibió amenazas de muerte y pidió protección policial",
+    "evidence": {
+     "t": "17:27",
+     "quote": "Lili Berardi, la periodista local que venía publicando informes sobre el caso en sus medios"
+    }
+   },
+   {
+    "name": "Maximiliano Firtman",
+    "role": "programador argentino que desmontó la estafa en un hilo de Twitter, acuñó el término «Ponsidemia» y habló con los actores polacos",
+    "evidence": {
+     "t": "15:23",
+     "quote": "el programador argentino Maximiliano Firtman, a quien mencioné hace instantes, publicó un hilo en el que desmontaba la operación"
+    }
+   },
+   {
+    "name": "Cecilio Salazar",
+    "role": "intendente de San Pedro, ex pareja de la madre de Luis Pardo",
+    "evidence": {
+     "t": "18:57",
+     "quote": "Hasta el intendente de San Pedro, Cecilio Salazar, habló al respecto"
+    }
+   },
+   {
+    "name": "María del Valle Viviani",
+    "role": "fiscal de la causa",
+    "evidence": {
+     "t": "22:02",
+     "quote": "las fiscales María del Valle Viviani y Verónica Marcantonio pidieron alertas rojas de Interpol"
+    }
+   },
+   {
+    "name": "Verónica Marcantonio",
+    "role": "fiscal de la causa",
+    "evidence": {
+     "t": "22:02",
+     "quote": "las fiscales María del Valle Viviani y Verónica Marcantonio pidieron alertas rojas de Interpol"
+    }
+   },
+   {
+    "name": "Mauricy Lisko",
+    "role": "actor polaco contratado para hacerse pasar por «Timothy Murphy», líder de Knight Consortium, en el evento del Hotel Emperador",
+    "evidence": {
+     "t": "13:50",
+     "quote": "Pero Timothy y Jeremy eran en realidad Mauricy Lisko y"
+    }
+   },
+   {
+    "name": "Philip Walsers",
+    "role": "actor polaco contratado para hacerse pasar por «Jeremy Jones», líder de Knight Consortium, en el evento del Hotel Emperador",
+    "evidence": {
+     "t": "14:22",
+     "quote": "Philip Walsers, dos actores polacos que habían volado de Varsovia a Buenos Aires cinco días antes del evento"
+    }
+   },
+   {
+    "name": "Kristin Natalis",
+    "role": "actriz y modelo indonesia cuya foto se usó, sin que ella lo supiera, como avatar de «la China»",
+    "evidence": {
+     "t": "09:52",
+     "quote": "La foto del avatar pertenecía a una actriz y modelo Indonesia llamada Kristin Natalis"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Cumbia dedicada a «la China» compuesta por vecinos (que además atacaba a Lili Berardi)",
+    "evidence": {
+     "t": "11:18",
+     "quote": "La devoción llegó tan lejos que alguien hasta le compuso una cumbia a la china."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Investigación del New York Times sobre el caso",
+    "evidence": {
+     "t": "16:57",
+     "quote": "hasta el New York Times publicaría una investigación sobre el caso"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "En agosto de 2025 se congelaron 3,5 millones de dólares en criptoactivos, la primera vez que un tribunal argentino trabó activos cripto de esa magnitud",
+    "evidence": {
+     "t": "22:02",
+     "quote": "Fue la primera vez que un tribunal argentino trababa activos cripto de esa magnitud."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Por Rainbow X se movieron 49 millones de dólares y se registraron 62.000 usuarios; la organización se quedó con más de 11,5 millones",
+    "evidence": {
+     "t": "20:29",
+     "quote": "Desde julio de 2023 hasta octubre de 2024 por Rainbow Wex se movieron 49 millones de"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Generación Zoe y Leonardo Cositorto (2022)",
+    "relation": "Esquema piramidal anterior y muy difundido que no bastó para alertar a los sampedrinos; algunos vecinos lo usaban como advertencia",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:42",
+     "quote": "ya en 2022, todo el país había visto en vivo y en directo cómo explotaba o se derrumbaba Generación Zoe"
+    }
+   },
+   {
+    "subject": "Fábricas de estafas en Myanmar, Camboya y Laos",
+    "relation": "Rainbow X fue una de las plataformas descartables fabricadas en serie por redes criminales chinas del sudeste asiático",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:08",
+     "quote": "organizaciones criminales chinas operan lo que se conoce como fábricas de estafas"
+    }
+   },
+   {
+    "subject": "Estafa de Pic Capital en Esquel y Casilda (2024)",
+    "relation": "Estafas piramidales masivas que estallaron el mismo mes, parte de la misma «Ponsidemia»",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:54",
+     "quote": "en Esquel, Chubut y en Casilda, Santa Fe, otras estafas piramidales masivas estaban explotando a través de una plataforma llamada Pic Capital"
+    }
+   },
+   {
+    "subject": "CoinX, plataforma promocionada por Javier Milei",
+    "relation": "Otra plataforma de rendimientos imposibles en dólares, promocionada por el presidente; se usa como ejemplo de cómo la recomendación de alguien conocido hace crecer estas estafas",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:03",
+     "quote": "hasta el presidente de la nación, ya siendo presidente, promocionaba en su perfil de Instagram a la plataforma Coinex"
+    }
+   },
+   {
+    "subject": "Caso $LIBRA (2025)",
+    "relation": "Estafa cripto de otro tipo que el autor considera emparentada con esta",
+    "self_reference": true,
+    "evidence": {
+     "t": "23:34",
+     "quote": "Y ni siquiera estamos hablando de Libra, que es otro tipo de estafa, pero que tiene mucho en común con estas."
+    }
+   },
+   {
+    "subject": "Charles Ponzi en Boston (1920)",
+    "relation": "Origen del esquema que da nombre a la estafa de Rainbow X",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:34",
+     "quote": "desde Charles Ponzi en Boston en 1920 hasta Rainbow Six en San Pedro en 2024"
+    }
+   }
+  ],
+  "doubts": "El subtitulado nombra la plataforma de varias formas (Rainbow X, Rainbow Ex, Rainbow Wex, Rainbow Six); se unificó como Rainbow X. «Friedman» y «Firman» se corrigieron a Maximiliano Firtman. «Coinex» se corrigió a CoinX. El video no nombra al presidente: Javier Milei se identifica por conocimiento propio. Hay nombres que no se pudieron verificar y cuya ortografía es dudosa: los actores polacos «Mauricy Lisko» y «Philip Walsers», los malayos «Delian Chong» y «Pan Siu Lee/Li», la modelo «Kristin Natalis» y la empresa pantalla «Alpha Bash». También hay fechas que no cierran: el dominio rainbowx.live se registró en julio de 2024, pero hay tutoriales desde mediados de 2023 y el dinero se mueve desde julio de 2023. El rendimiento prometido aparece como 4,5% mensual y también como «2 o 4%». No se nombra al funcionario del Gobierno nacional que habló del tema.",
+  "status": "en_curso",
+  "status_note": "La causa tiene 18 imputados y tres detenidos con prisión preventiva. Los cerebros malayos siguen prófugos y el juicio oral podría empezar en 2026.",
+  "mentioned_people": [
+   {
+    "name": "Leonardo Cositorto",
+    "context": "creador de Generación Zoe, ejemplo de estafa piramidal anterior"
+   },
+   {
+    "name": "Javier Milei",
+    "context": "presidente que promocionó CoinX en Instagram"
+   },
+   {
+    "name": "Charles Ponzi",
+    "context": "creador del esquema que lleva su nombre"
+   },
+   {
+    "name": "Jorge Martínez",
+    "context": "autor de un tutorial en YouTube sobre cómo registrarse en Rainbow X"
+   }
+  ]
+ }
+}

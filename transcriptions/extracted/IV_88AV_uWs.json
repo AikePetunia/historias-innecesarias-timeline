@@ -1,0 +1,219 @@
+{
+ "meta": {
+  "video_id": "IV_88AV_uWs",
+  "video_title": "Historias Innecesarias: 492 días en un HUECO",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "638d2b50dc31df57",
+  "transcript_words": 4780,
+  "seconds": 38.5,
+  "cost_usd_list": 0.1965844,
+  "input_tokens": 19829,
+  "output_tokens": 4231,
+  "extracted_at": "2026-11-26T11:43:32"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro de la farmacéutica de Olot",
+  "category": "crimen",
+  "summary": "En noviembre de 1992 secuestraron a María Àngels Feliu, farmacéutica de Olot e hija de un empresario rico. La tuvieron encerrada en un hueco minúsculo y oscuro durante 492 días. La investigación se trabó por la pelea entre la policía local y la Guardia Civil, por peritajes equivocados y por un delator que hizo detener a dos inocentes. Años después, unas notas olvidadas en un cajón llevaron la sospecha hacia los mismos agentes del pueblo.",
+  "start": {
+   "value": "1992-11-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "La noche del 20 de noviembre de 1992, María Angels Feliu cerró su farmacia en el centro de Ulot"
+   }
+  },
+  "end": {
+   "value": "2002-11-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "19:25",
+    "quote": "Las audiencias comenzaron el 27 de noviembre de 2002, casi una década después del secuestro."
+   }
+  },
+  "end_label": "juicio en la Audiencia de Girona y condena de los secuestradores",
+  "places": [
+   {
+    "name": "Olot",
+    "region": "Girona, Cataluña",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "Gasolinera cerca de Manresa",
+    "region": "Barcelona, Cataluña",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Casa de Ramón Ullastre (lugar del cautiverio, a 30 minutos de Olot)",
+    "region": "Cataluña",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Audiencia de Girona",
+    "region": "Girona, Cataluña",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "María Àngels Feliu",
+    "role": "víctima, farmacéutica de Olot secuestrada durante 492 días",
+    "evidence": {
+     "t": "00:00",
+     "quote": "María Angels Feliu cerró su farmacia, subió a su coche para volver a casa y nunca llegó"
+    }
+   },
+   {
+    "name": "Tomás Feliu de Sendra",
+    "role": "padre de la víctima, empresario rico; su fortuna fue el motivo del secuestro",
+    "evidence": {
+     "t": "02:02",
+     "quote": "María Angels era hija de Tomás Feliu de Sendra, un empresario acaudalado que presidía varias empresas."
+    }
+   },
+   {
+    "name": "Antonio Guirado",
+    "role": "policía local de Olot, ideó el secuestro; confesó en 1999 y lo condenaron a 22 años",
+    "evidence": {
+     "t": "24:33",
+     "quote": "Antonio Guirado y Ramón Ullastre fueron condenados a 22 años por idear y consumar el secuestro."
+    }
+   },
+   {
+    "name": "Ramón Ullastre",
+    "role": "vigilante municipal y guardia forestal, en cuya casa tuvieron cautiva a la víctima; condenado a 22 años",
+    "evidence": {
+     "t": "16:53",
+     "quote": "a un vigilante municipal, Ramón Ullastre. En la casa de este último había estado cautiva María"
+    }
+   },
+   {
+    "name": "Montserrat Sidó",
+    "role": "esposa de Ramón Ullastre, condenada a 18 años por consentir el secuestro",
+    "evidence": {
+     "t": "24:33",
+     "quote": "Monsete Xidó, esposa de Ramón, a 18 años por consentir el delito."
+    }
+   },
+   {
+    "name": "Sebastián Comas",
+    "role": "camarero, el carcelero 'Iñaki' que le llevaba la comida y la liberó; condenado a 17 años",
+    "evidence": {
+     "t": "17:24",
+     "quote": "Guirado también delata a Iñaki, el cuidador de María, resultó ser un camarero llamado Sebastián Comas."
+    }
+   },
+   {
+    "name": "José Luis Pérez García",
+    "role": "dueño de un bar y cómplice, condenado a 14 años por querer sacar provecho económico",
+    "evidence": {
+     "t": "25:05",
+     "quote": "José Luis Paz García a 14 por intentar beneficiarse económicamente"
+    }
+   },
+   {
+    "name": "Juan Manuel Pérez Funes",
+    "role": "entrenador de fútbol acusado de construir el hueco; absuelto",
+    "evidence": {
+     "t": "17:24",
+     "quote": "un entrenador de fútbol, Juan Manuel Pérez Funes."
+    }
+   },
+   {
+    "name": "Zambrano",
+    "role": "policía local y cómplice delatado por Guirado; había muerto de una sobredosis antes de la detención",
+    "evidence": {
+     "t": "16:53",
+     "quote": "Otro oficial de policía, Zambrano, quien había muerto por sobredosis dos años atrás"
+    }
+   },
+   {
+    "name": "Francisco Evangelista",
+    "role": "auxiliar de detective y falso delator que acusó a dos ex socios; después se fugó",
+    "evidence": {
+     "t": "08:11",
+     "quote": "Francisco Evangelista, quien se presentó como un auxiliar de detective"
+    }
+   },
+   {
+    "name": "Joan Casals",
+    "role": "detenido por error por secuestro y asesinato a raíz de la denuncia de Evangelista; absuelto, murió en 2016",
+    "evidence": {
+     "t": "26:38",
+     "quote": "Joan Casals, quien estuvo preso pese a ser inocente, murió en 2016 luego de un infarto."
+    }
+   },
+   {
+    "name": "Xavier Bassa",
+    "role": "detenido por error, acusado de escribir el sobre de la cinta; absuelto",
+    "evidence": {
+     "t": "09:11",
+     "quote": "la justicia acusó a Javier Basa de haber escrito los datos del sobre en el que se envió la cinta"
+    }
+   },
+   {
+    "name": "Carles Porta",
+    "role": "periodista, autor del libro «La farmacéutica» (2021) sobre el caso",
+    "evidence": {
+     "t": "26:08",
+     "quote": "El libro La farmacéutica, publicado por Carles Portá en 2021 reabrió el caso"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "La farmacèutica, de Carles Porta (2021)",
+    "evidence": {
+     "t": "26:08",
+     "quote": "El libro La farmacéutica, publicado por Carles Portá en 2021"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Primer juicio transmitido por televisión en España",
+    "evidence": {
+     "t": "19:25",
+     "quote": "fue el primer juicio que se transmitió por televisión en España"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Uno de los secuestros más largos de la historia de España: 492 días",
+    "evidence": {
+     "t": "01:01",
+     "quote": "uno de los secuestros más largos en la historia de España acababa de comenzar"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La víctima le ganó una demanda a Antena 3, que había dicho que fingió el secuestro, y donó el dinero a un geriátrico de Olot",
+    "evidence": {
+     "t": "27:38",
+     "quote": "le ganó una demanda por una suma considerable a Antena 3 por decir que había fingido su secuestro"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Clan Puccio (secuestros en la casa de San Isidro, 1982-1985)",
+    "relation": "Como en el caso Puccio, una familiar dijo no saber que había una persona secuestrada en su propia casa, y la justicia le acusó de complicidad.",
+    "self_reference": true,
+    "evidence": {
+     "t": "17:24",
+     "quote": "algo similar a lo que vimos en el caso de los Puchis"
+    }
+   }
+  ],
+  "doubts": "El nombre de la esposa de Ullastre aparece deformado (\"Monsido\", \"Monsete Xidó\"); lo escribí como Montserrat Sidó pero no es seguro. El cómplice figura como José Luis Pérez García o Paz García, y el mismo video admite las dos versiones. \"Ulot\"/\"Orot\" se corrigió a Olot, y \"Basa\"/\"Basals\" a Xavier Bassa. El video da la fecha de inicio del juicio (27/11/2002) pero no la de la sentencia, por eso el cierre usa la fecha del juicio. Hay contradicciones internas: dice que las notas estuvieron \"3 años\" en un cajón entre 1994 y 1999, y también que Guirado confesó el 10 de marzo de 1999, el mismo año en que se encontraron las notas. No se nombra el pueblo donde estuvo cautiva (solo \"a 30 minutos de Olot\").",
+  "status": "resuelto",
+  "status_note": "La Audiencia de Girona condenó a Guirado y a Ullastre a 22 años, a la esposa de Ullastre a 18, a Comas a 17 y a Pérez/Paz García a 14. Pérez Funes, Casals y Bassa fueron absueltos.",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "video_id": "fDmnIgfRJ9c",
+  "video_title": "Historias Innecesarias: El niño que nunca dejó de crecer",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1c753b29074a4197",
+  "transcript_words": 934,
+  "seconds": 23.6,
+  "cost_usd_list": null,
+  "input_tokens": 4014,
+  "output_tokens": 2817,
+  "extracted_at": "2026-11-26T20:21:58"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El niño que nunca dejó de crecer: la historia de Robert Wadlow",
+  "category": "curiosidad",
+  "summary": "Nacido en Illinois en 1918, Robert Wadlow sufría de gigantismo debido a una hiperactividad en su glándula pituitaria, lo que provocó que no parara de crecer durante toda su vida. Pese a las complicaciones médicas, el asedio del público y el rechazo a ser exhibido como una rareza, intentó llevar una vida cotidiana hasta su prematura muerte a los 22 años.",
+  "start": {
+   "value": "1918-02-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Robert pershing watlow nació el 22 de febrero de 1918 en Alton Illinois una tranquila y agradable ciudad"
+   }
+  },
+  "end": {
+   "value": "1940-07-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:54",
+    "quote": "finalmente Robert watlow murió el 15 de julio de 1940 con tan solo 23 años"
+   }
+  },
+  "end_label": "muerte de Robert Wadlow",
+  "places": [
+   {
+    "name": "Alton",
+    "region": "Illinois",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Robert Pershing Wadlow",
+    "role": "hombre más alto de la historia médica registrada debido a un cuadro de gigantismo",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Robert pershing watlow nació el 22 de febrero de 1918 en Alton Illinois"
+    }
+   },
+   {
+    "name": "Harold Wadlow",
+    "role": "padre de Robert Wadlow, quien lo acompañaba y daba charlas en sus giras públicas",
+    "evidence": {
+     "t": "03:08",
+     "quote": "comenzó a hacer pequeña gira junto a su padre quien se tomaba unos minutos para hablar sobre la condición de su hijo"
+    }
+   },
+   {
+    "name": "Addie Wadlow",
+    "role": "madre de Robert Wadlow",
+    "evidence": {
+     "t": "00:00",
+     "quote": "sus padres Harold y adie watlow notaron que su primer y único hijo hasta ese momento empezó a crecer demasiado rápido"
+    }
+   },
+   {
+    "name": "Primo Carnera",
+    "role": "boxeador profesional apodado 'El Gigante' que posó con Robert en una campaña publicitaria",
+    "evidence": {
+     "t": "01:34",
+     "quote": "tuvo que posar con primo carnera un boxeador que era conocido como El gigante ya que medía 2 m 6 cm"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtítulo transcribe 'watlow' en vez de Wadlow y 'adie' en vez de Addie. El video menciona que murió a los 23 años, pero por las fechas de nacimiento (22 de febrero de 1918) y muerte (15 de julio de 1940) tenía 22 años.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "P. T. Barnum",
+    "context": "mencionado como cofundador histórico del circo Barnum & Bailey"
+   },
+   {
+    "name": "Shaquille O'Neal",
+    "context": "exjugador de básquetbol mencionado como parámetro de comparación de altura frente a las esculturas de Wadlow"
+   }
+  ]
+ }
+}

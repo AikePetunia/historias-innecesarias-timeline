@@ -1,0 +1,9 @@
+{
+ "jack-thompson": {"motivo": "otra persona: actor australiano; la del canal es un abogado de Florida", "todo": true},
+ "enrique-marquez": {"motivo": "otra persona: político venezolano", "todo": true},
+ "fernando-araujo": {"motivo": "otra persona: político colombiano", "todo": true},
+ "lorena-bobbitt": {"motivo": "el artículo es sobre el matrimonio y la foto es de John Bobbitt", "todo": true},
+ "rodrigo-bueno": {"motivo": "la imagen es una firma", "todo": false},
+ "sergio-schoklender": {"motivo": "la imagen es una firma", "todo": false},
+ "susana-trimarco": {"motivo": "foto grupal, no identifica a la persona", "todo": false}
+}

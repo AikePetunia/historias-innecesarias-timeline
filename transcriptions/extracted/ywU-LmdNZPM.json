@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "video_id": "ywU-LmdNZPM",
+  "video_title": "Historias Innecesarias: El parricidio de Pilar - Yamil Acosta y Karen Klein",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4685230267b6da80",
+  "transcript_words": 2740,
+  "seconds": 17.6,
+  "cost_usd_list": null,
+  "input_tokens": 6352,
+  "output_tokens": 2392,
+  "extracted_at": "2026-11-26T20:29:55"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El parricidio de Pilar",
+  "category": "crimen",
+  "summary": "En septiembre de 2015, los hermanastros y pareja Leandro Acosta y Karen Klein asesinaron a sus respectivos padres en su vivienda familiar de Pilar. Tras cometer los crímenes, descuartizaron e incineraron los cuerpos intentando ocultar los rastros, hasta que la denuncia de un pariente destapó el macabro hecho.",
+  "start": {
+   "value": "2015-09-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:49",
+    "quote": "En ese juicio la fiscal aseguró que ambos habían planificado y cometido el doble parricidio el 2 de septiembre de 2015."
+   }
+  },
+  "end": {
+   "value": "2021-03",
+   "precision": "mes",
+   "evidence": {
+    "t": "14:21",
+    "quote": "En marzo de 2021, el Tribunal de Casación Penal bonaerense confirmó la condena a prisión perpetua de Acosta, pero redujo la pena para Karen."
+   }
+  },
+  "end_label": "fallo de casación",
+  "places": [
+   {
+    "name": "Pilar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Isidro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Leandro Yamil Acosta",
+    "role": "autor del doble parricidio",
+    "evidence": {
+     "t": "10:45",
+     "quote": "Leandro Yamil Acosta fue acusado de los homicidios de su padrastro, Ricardo Ignacio Klein de 54 años, y de su madre, Miriam Esther Kowalczuk."
+    }
+   },
+   {
+    "name": "Karen Klein",
+    "role": "partícipe del doble parricidio, hermanastra y pareja de Leandro Acosta",
+    "evidence": {
+     "t": "14:21",
+     "quote": "El Tribunal de Casación Penal bonaerense confirmó la condena a prisión perpetua de Acosta, pero redujo la pena para Karen al considerarla partícipe secundaria."
+    }
+   },
+   {
+    "name": "Ricardo Ignacio Klein",
+    "role": "víctima del parricidio, padre de Karen y padrastro de Leandro",
+    "evidence": {
+     "t": "10:45",
+     "quote": "Leandro Yamil Acosta fue acusado de los homicidios de su padrastro Ricardo Ignacio Klein de 54 años."
+    }
+   },
+   {
+    "name": "Miriam Esther Kowalczuk",
+    "role": "víctima del parricidio, madre de Leandro y madrastra de Karen",
+    "evidence": {
+     "t": "10:45",
+     "quote": "y de su madre Miriam Esther Kowalczuk de 52 ante los jueces del Tribunal Oral en lo Criminal 7 de San Isidro."
+    }
+   },
+   {
+    "name": "Raúl Klein",
+    "role": "tío de los acusados y hermano de Ricardo Klein que denunció la desaparición de las víctimas",
+    "evidence": {
+     "t": "03:08",
+     "quote": "Raúl Klein, hermano de Ricardo, acudió a una comisaría de Pilar para denunciar la desaparición de Ricardo y su esposa Miriam."
+    }
+   },
+   {
+    "name": "Marcelo Eduardo Vaiani",
+    "role": "fiscal de Pilar a cargo de los primeros allanamientos e instrucción",
+    "evidence": {
+     "t": "03:38",
+     "quote": "un escuadrón de policía supervisados por el fiscal Marcelo Eduardo Vaiani allanó la casa de Sarratea 2726."
+    }
+   },
+   {
+    "name": "Nicolás Ceballos",
+    "role": "juez de garantías de Pilar que inicialmente dictó la falta de mérito de Karen Klein",
+    "evidence": {
+     "t": "07:41",
+     "quote": "La mujer fue liberada con falta de mérito, qué quiere decir esto, que no hay pruebas suficientes para incriminarla según el juez de garantías de Pilar, Nicolás Ceballos."
+    }
+   },
+   {
+    "name": "Mónica Chirivin",
+    "role": "abogada defensora de Leandro Acosta",
+    "evidence": {
+     "t": "08:11",
+     "quote": "Mónica Chirivin, su abogada, pidió que fuera analizada por grafólogos la carta del acusado del parricidio de Pilar."
+    }
+   },
+   {
+    "name": "Laura Zyseskind",
+    "role": "fiscal del juicio oral",
+    "evidence": {
+     "t": "12:19",
+     "quote": "Tras la declaración, la fiscal del juicio, Laura Zyseskind, pidió la detención de Klein."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Yo te defiendo, de Mónica Chirivin",
+    "evidence": {
+     "t": "09:12",
+     "quote": "La abogada habló con Acosta en la comisaría de Villa Rosa y su diálogo salió a la luz gracias a su libro 'Yo te defiendo'."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "Nombres fonéticamente deformados en los subtítulos que fueron normalizados según los nombres reales del caso judicial: 'bayani' / 'bayagni' por Vaiani; 'kowalshock' / 'covalchuk' por Kowalczuk; 'chirivía' / 'chiribina' por Chirivin; 'cisa skin' por Zyseskind.",
+  "status": "resuelto",
+  "status_note": "Ambos imputados fueron condenados por la justicia; Leandro Acosta a prisión perpetua y Karen Klein con pena reducida en Casación en 2021.",
+  "mentioned_people": []
+ }
+}

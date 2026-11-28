@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "video_id": "30_CzjCCYTs",
+  "video_title": "Historias Innecesarias: Brenda Barattini - Lorena B0bbitt argentina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "cc2f013f5da75111",
+  "transcript_words": 1240,
+  "seconds": 15.5,
+  "cost_usd_list": null,
+  "input_tokens": 4537,
+  "output_tokens": 1856,
+  "extracted_at": "2026-11-26T20:24:31"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Brenda Barattini",
+  "category": "crimen",
+  "summary": "En Córdoba, una joven atacó a su amante con una tijera de podar en su departamento, provocándole graves heridas en los genitales tras planificar la agresión. El caso conmocionó al país y derivó en un juicio por jurados con repercusión mediática.",
+  "start": {
+   "value": "2017-11-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:02",
+    "quote": "pero el más significativo fue lo ocurrido el 25 de noviembre de 2017 en Córdoba. En esa fecha, Brenda Baratini vendó los ojos de su amante"
+   }
+  },
+  "end": {
+   "value": "2019-09-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:34",
+    "quote": "Finalmente, el 25 de septiembre de 2019 se dictó la condena."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Brenda Barattini",
+    "role": "condenada por tentativa de homicidio",
+    "evidence": {
+     "t": "02:32",
+     "quote": "Brenda Baratini vendó los ojos de su amante y lo hirió con una tijera de podar intentando cortarle los genitales."
+    }
+   },
+   {
+    "name": "Laura Battistelli",
+    "role": "fiscal de la causa",
+    "evidence": {
+     "t": "04:33",
+     "quote": "La fiscal Batistini, por su parte, decía que era Brenda quien proponía ese juego sexual."
+    }
+   },
+   {
+    "name": "Andrea Amigo",
+    "role": "abogada defensora de Brenda Barattini",
+    "evidence": {
+     "t": "06:04",
+     "quote": "Luego de la condena se contrató una nueva defensora, Andrea Amigo, quien comenzó una batalla legal para disminuir el tiempo de prisión."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Lorena Bobbitt (1993)",
+    "relation": "Caso internacional emblemático de mutilación genital que sirve de paralelismo y comparación mediática.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Hace un tiempo hablamos en este canal sobre el caso de Lorena Bobit, quien le cortó el pene a su marido en 1993"
+    }
+   }
+  ],
+  "doubts": "La transcripción menciona a la fiscal como «Batistini», cuando el apellido judicializado es Laura Battistelli. También deforma el apellido de la protagonista como «Baratini».",
+  "status": "resuelto",
+  "status_note": "Brenda Barattini fue condenada por un jurado popular a 13 años de prisión por tentativa de homicidio calificado.",
+  "mentioned_people": []
+ }
+}

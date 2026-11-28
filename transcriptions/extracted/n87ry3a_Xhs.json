@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "video_id": "n87ry3a_Xhs",
+  "video_title": "Historias Innecesarias: Tragedias aereas argentinas",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f6db7989c9d204c9",
+  "transcript_words": 1724,
+  "seconds": 25.1,
+  "cost_usd_list": null,
+  "input_tokens": 4698,
+  "output_tokens": 1267,
+  "extracted_at": "2026-11-26T21:53:02"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Tragedias aéreas argentinas",
+  "category": "catastrofe",
+  "summary": "El video reúne tres accidentes de la aviación comercial argentina: el vuelo 2306 de Inter Austral, el 2553 de Austral y el 3142 de LAPA. Repasa fallas técnicas y operativas, problemas de mantenimiento y las consecuencias judiciales de los casos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "9 de agosto de 1995, el vuelo 2306 de Inter Austral"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "11:33",
+    "quote": "Espero que haya gustado esta edición de historias innecesarias"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Sierras Grandes",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Zona rural del lugar del impacto",
+    "region": "",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Lilian Almada",
+    "role": "pasajera fallecida al caer del vuelo 2306 de Inter Austral",
+    "evidence": {
+     "t": "00:31",
+     "quote": "lanzó al vacío a la azafata Lilian Almada de 28 años"
+    }
+   },
+   {
+    "name": "Enrique Piñeyro",
+    "role": "ex piloto de LAPA que denunció fallas de seguridad y realizó películas sobre el caso",
+    "evidence": {
+     "t": "08:58",
+     "quote": "el ex piloto de LAPA Enrique Piñeyro envió una carta al presidente de la aerolínea"
+    }
+   },
+   {
+    "name": "Gustavo Deutsch",
+    "role": "dueño de LAPA al momento del accidente del vuelo 3142",
+    "evidence": {
+     "t": "06:47",
+     "quote": "sobreseyeron a todos los directivos de la empresa incluido al dueño de LAPA Gustavo Deutsch"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Whisky Romeo Zulu",
+    "evidence": {
+     "t": "09:59",
+     "quote": "la película Whisky Romeo Zulu de Enrique Piñeyro"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Fuerza aérea sociedad anónima",
+    "evidence": {
+     "t": "09:59",
+     "quote": "así como también Fuerza Aérea Sociedad Anónima del mismo director"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Accidente aéreo de 1974 relacionado con el hielo en los tubos Pitot",
+    "relation": "Ese accidente llevó a exigir una alarma de hielo en los tubos Pitot, que no estaba instalada en el vuelo 2553 de Austral.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:04",
+     "quote": "esto ya había generado un accidente en el 74 y desde ese entonces es obligatorio instalar una alarma"
+    }
+   }
+  ],
+  "doubts": "El subtitulado de la fecha del juicio del vuelo 2306 contiene errores; el video parece indicar abril de 2001. No se especifica el sitio exacto del impacto del vuelo 2553 en Uruguay.",
+  "status": "impune",
+  "status_note": "El video describe resultados distintos: en el caso Inter Austral hubo condenas menores, el juicio del vuelo 2553 recién comenzaba y la causa LAPA se cerró en 2014 sin condena para los principales responsables.",
+  "mentioned_people": []
+ }
+}

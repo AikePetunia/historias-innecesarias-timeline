@@ -1,0 +1,383 @@
+{
+ "meta": {
+  "video_id": "MC2OD3rUF3g",
+  "video_title": "Historias Innecesarias: Brad Pitt en Argentina",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e8f662958e9064ae",
+  "transcript_words": 4073,
+  "seconds": 53.2,
+  "cost_usd_list": 0.621896,
+  "input_tokens": 62663,
+  "output_tokens": 6030,
+  "extracted_at": "2026-11-26T11:42:59"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El rodaje de «Siete años en el Tíbet» con Brad Pitt en Mendoza y La Plata",
+  "category": "cultura",
+  "summary": "Entre 1996 y 1997 la película de Jean-Jacques Annaud sobre Heinrich Harrer se filmó en Argentina, con Uspallata como sustituto del Tíbet, porque la presión de China la había sacado de la India. El video sigue al doble de cuerpo mendocino de Brad Pitt, el revuelo de fans en Mendoza y en La Plata, y la revelación del pasado nazi de Harrer, que obligó a cambiar la película en posproducción. También cuenta el veto chino que vino después y qué pasó con el set y con los yaks traídos para el rodaje.",
+  "start": {
+   "value": "1996-09-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:22",
+    "quote": "El 18 de septiembre de 1996 aterrizó en Ezeiza y siguió en un vuelo privado a Mendoza."
+   }
+  },
+  "end": {
+   "value": "1997-09",
+   "precision": "mes",
+   "evidence": {
+    "t": "18:04",
+    "quote": "Siete años en el Tíbet se estrenó en septiembre de 1997 en el Festival de Toronto y en octubre en Estados Unidos."
+   }
+  },
+  "end_label": "estreno de la película",
+  "places": [
+   {
+    "name": "Uspallata",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cerro Tunduqueral (set de Lhasa)",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Galpón de ajo en San Martín (réplica del Potala)",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "El Cortijo, Chacras de Coria",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Guaymallén",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Río Horcones, camino a Confluencia",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto de Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Estación de trenes de La Plata (1 y 44)",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Colegio San Vicente de Paul, Diagonal 80 y 115, La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Zoológico de La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Zoológico de Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Mundo Marino, San Clemente del Tuyú",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Facultad de Agronomía de la UBA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Santuario en Entre Ríos",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Trevelin",
+    "region": "Chubut",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ladakh",
+    "region": "Ladakh",
+    "country": "India",
+    "main": false
+   },
+   {
+    "name": "Lhasa",
+    "region": "Tíbet",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Málaga",
+    "region": "Andalucía",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Fernando Martín",
+    "role": "doble de cuerpo de Brad Pitt en el rodaje, estudiante mendocino de 19 años",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Durante meses Fernando iba a ser su espalda, sus manos y sus piernas"
+    }
+   },
+   {
+    "name": "Brad Pitt",
+    "role": "protagonista de Siete años en el Tíbet, filmó en Mendoza y La Plata",
+    "evidence": {
+     "t": "03:20",
+     "quote": "Esa otra estrella era Brad Pitt."
+    }
+   },
+   {
+    "name": "Heinrich Harrer",
+    "role": "alpinista austríaco autor del libro y personaje de la película; se reveló su pasado en las SS",
+    "evidence": {
+     "t": "16:32",
+     "quote": "Harrer se había afiliado a las tropas de asalto nazis en octubre de 1933"
+    }
+   },
+   {
+    "name": "Jean-Jacques Annaud",
+    "role": "director de la película, vetado por China",
+    "evidence": {
+     "t": "01:48",
+     "quote": "el director francés Jean-Jacques Annaud, el de La guerra del fuego y El nombre de la rosa, decidió llevarlo al cine"
+    }
+   },
+   {
+    "name": "Richard Goodwin",
+    "role": "productor que propuso filmar en Argentina",
+    "evidence": {
+     "t": "02:19",
+     "quote": "el productor Richard Goodwin se acordó de una montaña en particular"
+    }
+   },
+   {
+    "name": "Ana Eisenberg",
+    "role": "productora argentina convocada para el rodaje",
+    "evidence": {
+     "t": "02:50",
+     "quote": "llamó a la productora argentina Anna Eisenberg"
+    }
+   },
+   {
+    "name": "Gwyneth Paltrow",
+    "role": "novia de Pitt, lo acompañó durante el rodaje y se comprometieron en diciembre de 1996",
+    "evidence": {
+     "t": "08:25",
+     "quote": "En diciembre, Pitt y Paltrow anunciaron su compromiso"
+    }
+   },
+   {
+    "name": "Manuel Medina",
+    "role": "vecino de Uspallata que alquilaba caballos a la producción",
+    "evidence": {
+     "t": "05:23",
+     "quote": "Manuel Medina alquilaba caballos a 100 pesos cada uno"
+    }
+   },
+   {
+    "name": "Rosana González",
+    "role": "encargada del catering y dueña del bar El Tíbet en Uspallata",
+    "evidence": {
+     "t": "06:24",
+     "quote": "Rosana González, que manejaba el catering, llegó a servir 1,000 comidas por día"
+    }
+   },
+   {
+    "name": "Jetsun Pema",
+    "role": "hermana menor del Dalai Lama, interpretó a su propia madre",
+    "evidence": {
+     "t": "05:53",
+     "quote": "Jetsun Pema, la hermana menor del Dalai Lama, que hacía de su propia madre"
+    }
+   },
+   {
+    "name": "María Teresa Barbera",
+    "role": "cocinera de los almuerzos del equipo de filmación",
+    "evidence": {
+     "t": "08:25",
+     "quote": "María Teresa Barbera era quien cocinaba los almuerzos del equipo"
+    }
+   },
+   {
+    "name": "Raquel Guiñazú",
+    "role": "responsable de la casona El Cortijo alquilada a Pitt",
+    "evidence": {
+     "t": "20:35",
+     "quote": "apareció Raquel Guiñazú, la responsable del cortijo"
+    }
+   },
+   {
+    "name": "David Thewlis",
+    "role": "actor de la película vetado por China",
+    "evidence": {
+     "t": "18:04",
+     "quote": "Annot, Pitt y David Thewlis quedaron vetados para entrar al país"
+    }
+   },
+   {
+    "name": "Daniel Salamone",
+    "role": "investigador del CONICET que intentó clonar al yak Brad Pitt",
+    "evidence": {
+     "t": "22:04",
+     "quote": "el equipo de Daniel Salamone, investigador del CONICET, intentó clonarlo"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Siete años en el Tíbet (1997)",
+    "evidence": {
+     "t": "18:04",
+     "quote": "Siete años en el Tíbet se estrenó en septiembre de 1997 en el Festival de Toronto"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Siete años en el Tíbet, de Heinrich Harrer (1952)",
+    "evidence": {
+     "t": "01:18",
+     "quote": "En 1952, un alpinista austriaco llamado Heinrich Harrer publicó un libro"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La película recaudó 131 millones de dólares en todo el mundo",
+    "evidence": {
+     "t": "18:34",
+     "quote": "La película recaudó 131 millones de dólares en todo el mundo."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El rodaje dejó unos 20 millones de dólares en la zona de Uspallata",
+    "evidence": {
+     "t": "05:23",
+     "quote": "Se calcula que el rodaje dejó en la zona unos 20 millones de dólares."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Tótem de lobo (2015), de Jean-Jacques Annaud",
+    "evidence": {
+     "t": "19:05",
+     "quote": "Tótem de Lobos se estrenó en 2015"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Filmación de Evita con Madonna en Argentina (1996)",
+    "relation": "Fue el rodaje de Hollywood del mismo año que mostró que la Argentina de Menem y el uno a uno podía recibir grandes producciones, ocho meses antes de Pitt",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:50",
+     "quote": "en enero de ese mismo año Madonna había aterrizado en Buenos Aires para filmar Evita"
+    }
+   },
+   {
+    "subject": "Fotos de Brad Pitt y Gwyneth Paltrow desnudos (1995)",
+    "relation": "Por esas fotos de paparazzis Pitt huía de los fotógrafos, lo que explica las fugas y el uso del doble en Mendoza",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:22",
+     "quote": "Desde entonces Pitt le escapaba a los fotógrafos."
+    }
+   },
+   {
+    "subject": "Nazis refugiados en Argentina: Adolf Eichmann, Josef Mengele y Erich Priebke",
+    "relation": "El video señala la contradicción de filmar la historia de un ex suboficial de las SS en el país que dio refugio a esos criminales nazis",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:04",
+     "quote": "filmada en el país que después de la guerra había recibido a Eichmann, a Mengele y a Priebke"
+    }
+   },
+   {
+    "subject": "Kundun (1997) de Martin Scorsese y Red Corner (1997) con Richard Gere",
+    "relation": "China castigó a sus estudios, Disney y MGM, junto con Sony en el mismo memo que vetó Siete años en el Tíbet",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:34",
+     "quote": "con Disney, que estrenaba Kundun de Martin Scorsese sobre la vida del Dalai Lama, y con MGM, que tenía Red Corner"
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe al director como \"Annot\" y \"Ano\"; es Jean-Jacques Annaud. La productora argentina aparece como \"Anna Eisenberg\"; puede ser Ana Eisenberg o tener otra grafía. Hay nombres dudosos: \"gimnasio Bullido\" en Guaymallén, el lugar donde cocinaba María Teresa Barbera (\"Nuca Pasata\") y el \"quincho de la Marchigiana\". \"soplatense\" se interpretó como zoológico platense. El video no da el año del primer día de rodaje (30 de septiembre); por contexto es 1996. La fecha de inicio es la llegada de Pitt (18/09/1996), aunque el video también habla del rodaje en general en septiembre de 1996. Las escenas de La Plata se filmaron del 20 al 23 de enero de 1997, pero el casting se hizo en diciembre (de 1996).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "presidente de Argentina durante el rodaje"
+   },
+   {
+    "name": "Madonna",
+    "context": "filmó Evita en Buenos Aires en 1996"
+   },
+   {
+    "name": "Tenzin Gyatso (XIV Dalai Lama)",
+    "context": "amigo y alumno de Harrer en Lhasa"
+   },
+   {
+    "name": "Adolf Hitler",
+    "context": "Harrer se fotografió con él tras escalar el Eiger"
+   },
+   {
+    "name": "Adolf Eichmann",
+    "context": "nazi refugiado en Argentina"
+   },
+   {
+    "name": "Josef Mengele",
+    "context": "nazi refugiado en Argentina"
+   },
+   {
+    "name": "Erich Priebke",
+    "context": "nazi refugiado en Argentina"
+   },
+   {
+    "name": "Martin Scorsese",
+    "context": "director de Kundun, sobre el Dalai Lama"
+   },
+   {
+    "name": "Richard Gere",
+    "context": "protagonista de Red Corner, otra película castigada por China"
+   }
+  ]
+ }
+}

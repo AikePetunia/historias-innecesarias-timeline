@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "video_id": "mBOzk68NAXM",
+  "video_title": "Un TIBURON BLANCO en MIRAMAR",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8d0198f1d647f2e0",
+  "transcript_words": 843,
+  "seconds": 21.2,
+  "cost_usd_list": null,
+  "input_tokens": 3891,
+  "output_tokens": 2422,
+  "extracted_at": "2026-11-26T20:52:22"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Ataque de un tiburón blanco en Miramar",
+  "category": "historia",
+  "summary": "En el verano de 1954, un joven de 18 años fue atacado por un tiburón blanco mientras nadaba a poca distancia de la costa en Miramar. A pesar de sufrir gravísimas heridas en sus extremidades, logró salvar su vida gracias al rescate de un guardavidas.",
+  "start": {
+   "value": "1954-01-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:01",
+    "quote": "para esta historia nos ubicamos en miramar en la costa argentina más precisamente en el 1954 un 22 de enero"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:34",
+    "quote": "alfredo se terminó recuperando después de un montón de operaciones... donde terminó muriendo"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Miramar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Alfredo Aubone",
+    "role": "víctima del ataque de tiburón",
+    "evidence": {
+     "t": "00:01",
+     "quote": "alfredo av con un pibe de 18 años que nadaba bastante bien"
+    }
+   },
+   {
+    "name": "Ángel Fulco",
+    "role": "bañero que rescató a la víctima",
+    "evidence": {
+     "t": "00:31",
+     "quote": "pasó por al lado del bañero ángel fulco y le dijo que se iba a ir a meter al mar un rato"
+    }
+   },
+   {
+    "name": "Guillermo",
+    "role": "amigo que acompañaba a la víctima y presenció el ataque",
+    "evidence": {
+     "t": "00:31",
+     "quote": "no se metió solo se metió con sus dos amigos guillermo y josemaría"
+    }
+   },
+   {
+    "name": "José María",
+    "role": "amigo de la víctima que salió del agua antes del ataque",
+    "evidence": {
+     "t": "00:31",
+     "quote": "hasta que josemaría se cansa y decide volver a la orilla y queda guillermo nadando"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Único ataque de tiburón registrado en Argentina",
+    "evidence": {
+     "t": "04:05",
+     "quote": "y esa es la historia del único ataque de tiburones registrado en nuestro país"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtitulado automático transcribe el apellido de la víctima como 'av con', tratándose en realidad de Alfredo Aubone.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "video_id": "xUdddgzjNZE",
+  "video_title": "Historias Innecesarias: Apagón de Nueva York 1977",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7e31c90bc521f24b",
+  "transcript_words": 1871,
+  "seconds": 26.8,
+  "cost_usd_list": 0.1383644,
+  "input_tokens": 57335,
+  "output_tokens": 3111,
+  "extracted_at": "2026-11-26T19:34:33"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Apagón de Nueva York de 1977",
+  "category": "catastrofe",
+  "summary": "En julio de 1977 una tormenta eléctrica sobre el valle del Hudson sacó de servicio varias líneas de transmisión. Sumada a errores humanos y a fallas técnicas, provocó un colapso en cadena que dejó a oscuras los cinco distritos de Nueva York. La ciudad venía golpeada por la crisis fiscal, el desempleo, el calor y el miedo al Hijo de Sam, y en los barrios periféricos hubo saqueos e incendios masivos, con miles de detenidos. El video lo compara con el apagón pacífico de 1965 y repasa las secuelas duraderas en barrios como Bushwick.",
+  "start": {
+   "value": "1977-07-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En ese contexto, el 13 de julio, una tormenta eléctrica provocó una falla en cadena en el sistema eléctrico."
+   }
+  },
+  "end": {
+   "value": "1977-07-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "08:10",
+    "quote": "El restablecimiento de la energía comenzó en la madrugada del 14 de julio."
+   }
+  },
+  "end_label": "restablecimiento del servicio eléctrico",
+  "places": [
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Sur del Bronx",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Bushwick, Brooklyn",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Harlem, Manhattan",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Valle del río Hudson",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Central eléctrica Ravenswood, Queens",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Central de Indian Point",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Hotel Grand Hyatt, junto a la estación Grand Central",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Abraham Beame",
+    "role": "alcalde de Nueva York; pidió ayuda federal en una conferencia de prensa tras el apagón",
+    "evidence": {
+     "t": "09:10",
+     "quote": "el alcalde Abraham Beam dio una conferencia de prensa pidiendo ayuda federal"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Más de 1.600 negocios saqueados, más de 1.000 incendios y casi 4.000 arrestos en menos de 24 horas",
+    "evidence": {
+     "t": "07:08",
+     "quote": "En total se reportaron más de 1,600 negocios saqueados, más de 1,000 incendios y hubo casi 4,000 arrestos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El 40% de los negocios afectados nunca volvió a abrir",
+    "evidence": {
+     "t": "07:39",
+     "quote": "el 40% de los negocios afectados nunca volvió a abrir"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Asesinatos del Hijo de Sam (David Berkowitz, 1976-1977)",
+    "relation": "El asesino serial que seguía libre durante el apagón alimentaba la paranoia y la tensión que vivía la ciudad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:04",
+     "quote": "Un asesino serial, apodado el hijo de Sam, atacaba a mujeres en la calle y dejaba cartas burlonas"
+    }
+   },
+   {
+    "subject": "Apagón del noreste de Estados Unidos (9 de noviembre de 1965)",
+    "relation": "Un apagón anterior que también dejó a oscuras a Nueva York, pero sin saqueos ni disturbios; el video lo usa como contraste.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:35",
+     "quote": "El 9 de noviembre de ese año, a las 5:16 de la tarde, una sobrecarga en una estación de Ontario, Canadá"
+    }
+   },
+   {
+    "subject": "Crisis fiscal de Nueva York (1975)",
+    "relation": "La casi bancarrota y los recortes posteriores en servicios, policía y bomberos dejaron a la ciudad sin capacidad de respuesta durante el apagón.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:02",
+     "quote": "en 1975, cuando la ciudad estuvo a punto de declararse en bancarrota y el gobierno federal se negó a ayudarla"
+    }
+   },
+   {
+    "subject": "Remodelación del Hotel Commodore en el Grand Hyatt por Donald Trump (1978)",
+    "relation": "Acuerdo con exención impositiva que se presentó como señal de la recuperación de la ciudad después del apagón.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:21",
+     "quote": "un joven empresario de 31 años llamado Donald Trump firmó un acuerdo con la ciudad para remodelar un hotel abandonado"
+    }
+   }
+  ],
+  "doubts": "Los horarios no cierran: el video dice que el apagón duró 25 horas, pero también que el servicio completo volvió cerca de las 10:30 de la mañana del 14 de julio, unas 13 horas después del corte (históricamente se restableció cerca de las 22:30 del 14). Da dos horas para el corte total: 21:35 (8 minutos después de las 21:27) y 21:36. El subtitulado escribe \"Abraham Beam\", que es Abraham Beame, y \"Grand Hayat\", que es Grand Hyatt. El video no dice el nombre del hotel original (Commodore) ni del Hijo de Sam (David Berkowitz); esos datos son conocimiento propio. Con Edison aparece en el fragmento en inglés como \"Coned\".",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Donald Trump",
+    "context": "empresario que en 1978 firmó con la ciudad la remodelación del hotel que pasó a ser el Grand Hyatt"
+   },
+   {
+    "name": "David Berkowitz",
+    "context": "el Hijo de Sam, asesino serial activo en Nueva York en ese momento (el video no lo nombra)"
+   }
+  ]
+ }
+}

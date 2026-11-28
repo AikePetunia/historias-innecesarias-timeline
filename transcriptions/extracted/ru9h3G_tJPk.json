@@ -1,0 +1,211 @@
+{
+ "meta": {
+  "video_id": "ru9h3G_tJPk",
+  "video_title": "Historias Innecesarias: Pablo Goncalvez - Primer asesino serial uruguayo",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0286d7d3b1369469",
+  "transcript_words": 3442,
+  "seconds": 34.2,
+  "cost_usd_list": 0.1687804,
+  "input_tokens": 16686,
+  "output_tokens": 4098,
+  "extracted_at": "2026-11-26T19:29:35"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Pablo Goncalvez, el primer asesino serial de Uruguay",
+  "category": "crimen",
+  "summary": "Entre 1992 y 1993 mataron a tres mujeres jóvenes en la zona de Carrasco y en balnearios de la costa uruguaya, y sus cuerpos aparecieron en playas. Al principio la investigación apuntó al novio de la primera víctima, mientras el hijo de un diplomático declaraba como un testigo más. Su detención en el Chuy, la confesión que después desmintió alegando torturas, la condena y su liberación anticipada mantuvieron el caso en los medios durante décadas.",
+  "start": {
+   "value": "1992-01-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:00",
+    "quote": "en plena festividad de Año Nuevo en la madrugada del primero de enero de 1993"
+   }
+  },
+  "end": {
+   "value": "2016-06-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "16:25",
+    "quote": "El jueves 23 de junio de 2016, con su condena reducida por haber estudiado y trabajado, salió en libertad."
+   }
+  },
+  "end_label": "liberación anticipada tras cumplir condena reducida",
+  "places": [
+   {
+    "name": "Carrasco, Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Balneario Shangrilá, Ciudad de la Costa",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Discoteca England",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Playa Mansa, Punta del Este",
+    "region": "Maldonado",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Chuy",
+    "region": "Rocha",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Porto Alegre",
+    "region": "Rio Grande do Sul",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Cárcel Central de Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Cárcel de Campanero",
+    "region": "Lavalleja",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Cárcel regional de Coronel Oviedo",
+    "region": "Caaguazú",
+    "country": "Paraguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Pablo Goncalvez",
+    "role": "asesino serial de tres mujeres, condenado a 30 años",
+    "evidence": {
+     "t": "07:39",
+     "quote": "Ese Pablo resultó ser Pablo Goncalvez."
+    }
+   },
+   {
+    "name": "Ana Luisa Miller Sichero",
+    "role": "primera víctima, licenciada en historia de 26 años asesinada en Año Nuevo",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Ana Luisa Miller Cichero, una licenciada en historia de 26 años"
+    }
+   },
+   {
+    "name": "Hugo Zapelli",
+    "role": "novio de Ana Luisa Miller, principal sospechoso inicial, sometido a polígrafo del FBI e hipnosis",
+    "evidence": {
+     "t": "02:32",
+     "quote": "años después se supo que se llamaba Hugo Zapeli"
+    }
+   },
+   {
+    "name": "Andrea Gabriela Castro Pena",
+    "role": "segunda víctima, adolescente de 15 años desaparecida al salir de la discoteca England",
+    "evidence": {
+     "t": "06:06",
+     "quote": "El asesinato de Andrea Gabriela Castro Pena combinó la sorpresa ante un segundo crimen"
+    }
+   },
+   {
+    "name": "María Victoria Williams Sanz",
+    "role": "tercera víctima, recepcionista de 22 años y vecina del asesino",
+    "evidence": {
+     "t": "08:42",
+     "quote": "el de María Victoria Williams Sans. María Victoria tenía 22 años"
+    }
+   },
+   {
+    "name": "José Felisberto Lemos Pintos",
+    "role": "comisario que interrogó a Goncalvez, condenado antes por abusos contra detenidos durante la dictadura",
+    "evidence": {
+     "t": "14:21",
+     "quote": "José Felisberto Lemos Pintos, uno de los comisarios que lo interrogó"
+    }
+   },
+   {
+    "name": "Gabriel Oañán",
+    "role": "juez penal que lo entrevistó para el informe sobre su pedido de libertad anticipada",
+    "evidence": {
+     "t": "15:54",
+     "quote": "El juez penal Gabriel Oañán pidió una audiencia con el múltiple asesino Pablo Goncalvez"
+    }
+   },
+   {
+    "name": "Alejandra",
+    "role": "mujer con la que Goncalvez se casó en prisión en 2005",
+    "evidence": {
+     "t": "15:23",
+     "quote": "En 2005 se casó en prisión con una mujer llamada Alejandra"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Podcast «Frente al asesino», fuente principal del guion",
+    "evidence": {
+     "t": "02:01",
+     "quote": "El podcast frente al asesino, producción muy utilizada para escribir el guion de este video"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Considerado el primer asesino serial de Uruguay",
+    "evidence": {
+     "t": "00:30",
+     "quote": "primer asesino serial de Uruguay"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Dictadura cívico-militar uruguaya (1973-1985)",
+    "relation": "El comisario Lemos Pintos había sido condenado por abusos contra detenidos entre 1974 y 1983, y eso dio peso a la denuncia de torturas de Goncalvez.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:21",
+     "quote": "había sido condenado por abusos contra detenidos entre los años 1974 y 1983 en plena dictadura uruguaya"
+    }
+   },
+   {
+    "subject": "Ataque sexual a una enfermera en Carrasco (1 de mayo de 1991)",
+    "relation": "Fue el primer delito de Goncalvez, que se hizo llamar Pablo Martínez; esa denuncia previa permitió identificarlo como sospechoso en 1993.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:45",
+     "quote": "el primero de mayo de 1991. Ese día Pablo Goncalvez había dado el primer paso en su carrera criminal"
+    }
+   },
+   {
+    "subject": "Detención de Pablo Goncalvez en Paraguay con armas y cocaína (2017)",
+    "relation": "Después de salir en libertad en Uruguay volvió a caer preso en Paraguay y lo liberaron en 2019.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:56",
+     "quote": "En 2017 fue detenido en Paraguay con armas y cocaína"
+    }
+   }
+  ],
+  "doubts": "El video sitúa el crimen de Ana Luisa Miller el 1 de enero de 1993, pero eso choca con su propia cronología: Andrea Castro muere el 20 de septiembre de 1992, \"8 meses\" después del primer crimen; los tres crímenes ocurren \"en un solo año\" y en febrero de 1993 \"ya había pasado un año\". Por eso usé 1992-01-01 como fecha de inicio, que además coincide con lo que se conoce del caso. En el video, la fecha de la condena a 30 años no aparece. El nombre del juez \"Gabriel Oañán\" puede estar deformado por el subtitulado. Los apellidos \"Cichero\", \"Zapeli\" y \"Sans\" los corregí a Sichero, Zapelli y Sanz, pero sin certeza total. La \"Convención Latinoamericana de Derechos Humanos\" que según el video descartó las torturas probablemente sea la Comisión Interamericana de Derechos Humanos. Los lugares de Shangrilá (\"Sangrilá\"), Chuy (\"Chui\") y Campanero en Lavalleja (\"la Valleja\") los corregí del subtitulado.",
+  "status": "resuelto",
+  "status_note": "Goncalvez fue condenado a 30 años por los crímenes, salió en libertad anticipada en 2016 y ya cumplió su condena.",
+  "mentioned_people": []
+ }
+}

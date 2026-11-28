@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "video_id": "3H_faOsjbCY",
+  "video_title": "Historias Innecesarias: Charles Manson - La Familia",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d9b877c5fb03a236",
+  "transcript_words": 2951,
+  "seconds": 26.2,
+  "cost_usd_list": null,
+  "input_tokens": 6416,
+  "output_tokens": 1333,
+  "extracted_at": "2026-11-26T21:53:28"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Charles Manson y La Familia",
+  "category": "crimen",
+  "summary": "Charles Manson reunió en California a un grupo de seguidores conocido como La Familia y los condujo hacia una espiral de violencia. En agosto de 1969, integrantes del grupo asesinaron a siete personas en dos domicilios de Los Ángeles; Manson y varios seguidores fueron condenados.",
+  "start": {
+   "value": "1969-08",
+   "precision": "mes",
+   "evidence": {
+    "t": "08:08",
+    "quote": "el 8 de agosto del 69 envió a miembros de su secta a una mansión"
+   }
+  },
+  "end": {
+   "value": "1972",
+   "precision": "año",
+   "evidence": {
+    "t": "14:18",
+    "quote": "en el 72 se abolió la pena de muerte en california"
+   }
+  },
+  "end_label": "Conmutación de las condenas",
+  "places": [
+   {
+    "name": "Los Ángeles",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Beverly Hills",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Charles Manson",
+    "role": "líder de La Familia y condenado por los asesinatos",
+    "evidence": {
+     "t": "08:08",
+     "quote": "envió a miembros de su secta a una mansión"
+    }
+   },
+   {
+    "name": "Sharon Tate",
+    "role": "víctima del asesinato en la casa de Beverly Hills",
+    "evidence": {
+     "t": "08:38",
+     "quote": "su mujer la reconocida actriz sharon tate que estaba embarazada de ocho meses"
+    }
+   },
+   {
+    "name": "Jay Sebring",
+    "role": "víctima del asesinato en la casa de Beverly Hills",
+    "evidence": {
+     "t": "09:09",
+     "quote": "había tres invitados jay sebring"
+    }
+   },
+   {
+    "name": "Wojciech Frykowski",
+    "role": "víctima del asesinato en la casa de Beverly Hills",
+    "evidence": {
+     "t": "09:09",
+     "quote": "y hallaron tape"
+    }
+   },
+   {
+    "name": "Abigail Folger",
+    "role": "víctima del asesinato en la casa de Beverly Hills",
+    "evidence": {
+     "t": "09:09",
+     "quote": "y abigail folger"
+    }
+   },
+   {
+    "name": "Leno LaBianca",
+    "role": "víctima del asesinato en su casa de Los Ángeles",
+    "evidence": {
+     "t": "10:11",
+     "quote": "donde vivía una exitosa pareja leño y rosemary labianca"
+    }
+   },
+   {
+    "name": "Rosemary LaBianca",
+    "role": "víctima del asesinato en su casa de Los Ángeles",
+    "evidence": {
+     "t": "10:11",
+     "quote": "donde vivía una exitosa pareja leño y rosemary labianca"
+    }
+   },
+   {
+    "name": "Tex Watson",
+    "role": "integrante de La Familia y autor material de varios asesinatos",
+    "evidence": {
+     "t": "09:09",
+     "quote": "tex watson dijo que él era el [ __ ]"
+    }
+   },
+   {
+    "name": "Susan Atkins",
+    "role": "integrante de La Familia y testigo cuyas declaraciones ayudaron a esclarecer los asesinatos",
+    "evidence": {
+     "t": "11:45",
+     "quote": "relacionaron a susan atkins con el asesinato"
+    }
+   },
+   {
+    "name": "Linda Kasabian",
+    "role": "exintegrante de La Familia y testigo con inmunidad",
+    "evidence": {
+     "t": "12:47",
+     "quote": "el principal testigo del juicio era linda kasabian"
+    }
+   },
+   {
+    "name": "Vincent Bugliosi",
+    "role": "fiscal que anunció la resolución de los crímenes",
+    "evidence": {
+     "t": "12:16",
+     "quote": "vincent bugliosi de una rueda de prensa"
+    }
+   },
+   {
+    "name": "Bobby Beausoleil",
+    "role": "integrante de La Familia condenado por el asesinato de Gary Hinman",
+    "evidence": {
+     "t": "07:38",
+     "quote": "bobby bau soleil el otro miembro de la secta golpeó al profesor y lo apuñaló"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado deforma varios nombres: se interpretan como Wojciech Frykowski, Gary Hinman y Bobby Beausoleil por el contexto. El video habla de la condena de cinco acusados y de la conmutación de la pena de muerte en 1972; no precisa la fecha de esa decisión más allá del año.",
+  "status": "resuelto",
+  "status_note": "Manson y varios integrantes fueron condenados; sus penas de muerte se conmutaron por cadena perpetua tras abolirse la pena capital en California en 1972.",
+  "mentioned_people": [
+   {
+    "name": "Roman Polanski",
+    "context": "Director y esposo de Sharon Tate; estaba en Europa cuando ocurrieron los asesinatos."
+   },
+   {
+    "name": "The Beatles",
+    "context": "Manson interpretó el Álbum Blanco como un mensaje que anunciaba una guerra racial."
+   }
+  ]
+ }
+}

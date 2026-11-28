@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "video_id": "6d29U4Ekrog",
+  "video_title": "La HISTORIA detrás de la TOMA DE REHENES viral (El Sucio Guardo)",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d9248da26d8d1b1e",
+  "transcript_words": 965,
+  "seconds": 30.0,
+  "cost_usd_list": 0.10337639999999998,
+  "input_tokens": 10793,
+  "output_tokens": 3185,
+  "extracted_at": "2026-11-26T11:44:44"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Toma de rehenes de Diego «el Sucio» Guardo en una estación de servicio",
+  "category": "crimen",
+  "summary": "En junio de 2000, tres delincuentes asaltaron una metalúrgica y escaparon con la policía detrás. Terminaron atrincherados en una estación de servicio, donde tomaron rehenes durante unas tres horas, con transmisión en vivo de Crónica TV y el Grupo Halcón en el lugar. El video también cuenta qué hizo después el líder de la banda, Diego «el Sucio» Guardo: su paso por la cárcel, los delitos que cometió al salir y cómo terminó.",
+  "start": {
+   "value": "2000-06-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "una toma de rehenes que paralizó al país durante varias horas el 14 de junio del año 2000"
+   }
+  },
+  "end": {
+   "value": "2011-02",
+   "precision": "mes",
+   "evidence": {
+    "t": "04:39",
+    "quote": "en febrero de 2011 se robó una camioneta y la policía lo vio circulando"
+   }
+  },
+  "end_label": "muerte de Guardo en un tiroteo con la policía",
+  "places": [
+   {
+    "name": "Estación de servicio (lugar de la toma de rehenes)",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Penal de Melchor Romero",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Diego Guardo",
+    "role": "alias «el Sucio»; líder de los asaltantes y captor de rehenes, condenado a 13 años; murió en un tiroteo con la policía en 2011",
+    "evidence": {
+     "t": "00:31",
+     "quote": "ese día diego el sucio guardó monte josé palacios y jorge martínez entraron a robar a una metalúrgica"
+    }
+   },
+   {
+    "name": "José Palacios",
+    "role": "asaltante y captor de rehenes, cómplice de Guardo",
+    "evidence": {
+     "t": "00:31",
+     "quote": "monte josé palacios y jorge martínez entraron a robar"
+    }
+   },
+   {
+    "name": "Jorge Martínez",
+    "role": "asaltante y captor de rehenes, cómplice de Guardo",
+    "evidence": {
+     "t": "00:31",
+     "quote": "jorge martínez entraron a robar a una metalúrgica"
+    }
+   },
+   {
+    "name": "Martín Philippo",
+    "role": "periodista que se ofreció a ser canjeado por un rehén que se había descompensado",
+    "evidence": {
+     "t": "01:34",
+     "quote": "martín phillip o un periodista que estaba cubriendo"
+    }
+   },
+   {
+    "name": "Carlos Ruckauf",
+    "role": "gobernador de Buenos Aires, ordenó que todos salieran con vida de la toma",
+    "evidence": {
+     "t": "02:05",
+     "quote": "la orden de carlos rückauf quien era el gobernador de buenos aires en ese entonces era que todos salgan con"
+    }
+   },
+   {
+    "name": "Mario «la Garza» Sosa",
+    "role": "integrante de la Superbanda; Guardo lo conoció en el penal de Melchor Romero",
+    "evidence": {
+     "t": "04:08",
+     "quote": "cuando estuvo en el penal de melchor romero se cruzó con la garza sosa"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Video viral de YouTube «Toma de rehenes... el GEOF pone orden!» con la transmisión de Crónica TV",
+    "evidence": {
+     "t": "00:00",
+     "quote": "uno que se llama toma de rehenes muchos puntos suspensivos el geof pone orden"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Crónica TV transmitió la toma de rehenes en vivo durante tres horas",
+    "evidence": {
+     "t": "01:02",
+     "quote": "las cámaras de crónica televisión que"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Masacre de Ramallo (1999)",
+    "relation": "Ocurrió meses antes, y según el video probablemente cambió la forma de manejar las tomas de rehenes, lo que explicaría la orden de Ruckauf de que todos salieran con vida.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:35",
+     "quote": "meses antes de este hecho había ocurrido la masacre de ramallo y es muy probable que a raíz de eso hayan cambiado la manera"
+    }
+   },
+   {
+    "subject": "Frase de Carlos Ruckauf «hay que meter bala a los delincuentes»",
+    "relation": "El video la contrasta con la orden de no matar a nadie que dio Ruckauf como gobernador durante esta toma.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:35",
+     "quote": "por decir la frase hay que meter bala a los delincuentes"
+    }
+   },
+   {
+    "subject": "Superbanda de Luis «el Gordo» Valor y la Garza Sosa",
+    "relation": "Guardo conoció en la cárcel a la Garza Sosa, de la Superbanda, y al salir intentó robar un camión blindado, la especialidad de esa banda.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:08",
+     "quote": "el famoso compañero del gordo valor miembros de la super banda que asaltaba bancos y camiones blindados"
+    }
+   },
+   {
+    "subject": "Intento de robo a un camión blindado con dos policías muertos (julio de 2010)",
+    "relation": "Delito posterior de Guardo, ya libre: mató a dos policías y quedó prófugo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:08",
+     "quote": "en julio del 2010 intentó robar un camión blindado pero salió mal y mató a dos policías"
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice «monte josé palacios»: «monte» puede ser un apellido u otro cómplice deformado (¿Montes?), así que no queda claro si los asaltantes eran tres o cuatro. Al periodista lo nombra como «martín phillip o»; puse «Martín Philippo», pero la ortografía no está confirmada. El video habla del GEOF en el título del clip viral y del «grupo alcohol»/Grupo Halcón en el relato. No dice en qué localidad estaba la estación de servicio; la ubico en la provincia de Buenos Aires porque se menciona al gobernador Ruckauf. La frase «salió en libertad y cuatro años en julio del 2010» está confusa y no deja claro cuándo salió. Completé el nombre de la Garza Sosa (Mario) y del Gordo Valor (Luis) con conocimiento propio.",
+  "status": "resuelto",
+  "status_note": "Guardo fue condenado a 13 años por la toma de rehenes; ya libre, volvió a delinquir y murió en un tiroteo con la policía en febrero de 2011.",
+  "mentioned_people": [
+   {
+    "name": "Luis «el Gordo» Valor",
+    "context": "líder de la Superbanda, compañero de la Garza Sosa"
+   }
+  ]
+ }
+}

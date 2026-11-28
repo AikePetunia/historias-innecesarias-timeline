@@ -1,0 +1,108 @@
+{
+ "meta": {
+  "video_id": "jNr3HoonKaY",
+  "video_title": "Historias Innecesarias: McDonald's y Pumper Nic",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5228a184d7172a4e",
+  "transcript_words": 1663,
+  "seconds": 22.3,
+  "cost_usd_list": null,
+  "input_tokens": 4665,
+  "output_tokens": 1172,
+  "extracted_at": "2026-11-26T21:53:22"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "McDonald's y Pumper Nic",
+  "category": "historia",
+  "summary": "La historia contrapone el crecimiento de McDonald's, impulsado por Ray Kroc tras conocer el sistema de los hermanos McDonald, con el de la cadena argentina Pumper Nic. Esta última se expandió rápidamente, perdió control sobre sus franquicias y terminó cerrando tras declararse en bancarrota.",
+  "start": {
+   "value": "1954",
+   "precision": "año",
+   "evidence": {
+    "t": "00:30",
+    "quote": "en el 1954 rey visitó un restaurante en san bernardino"
+   }
+  },
+  "end": {
+   "value": "1999",
+   "precision": "año",
+   "evidence": {
+    "t": "09:15",
+    "quote": "en ese mismo año pampers se declaró en bancarrota y cerró definitivamente sus puertas"
+   }
+  },
+  "end_label": "cierre definitivo de Pumper Nic",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Bernardino",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ray Kroc",
+    "role": "vendedor de licuadoras que se asoció con los hermanos McDonald y expandió la cadena",
+    "evidence": {
+     "t": "03:02",
+     "quote": "quedó sorprendido por esta nueva metodología de trabajo y le pidió a los hermanos ser parte del negocio"
+    }
+   },
+   {
+    "name": "Richard McDonald",
+    "role": "cofundador de la hamburguesería que desarrolló el sistema de servicio rápido",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Richard y Maurice McDonald pusieron un puesto de hamburguesas muy exitoso"
+    }
+   },
+   {
+    "name": "Maurice McDonald",
+    "role": "cofundador de la hamburguesería que desarrolló el sistema de servicio rápido",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Richard y Maurice McDonald pusieron un puesto de hamburguesas muy exitoso"
+    }
+   },
+   {
+    "name": "Alfredo Lowenstein",
+    "role": "dueño de Pumper Nic que respondió a las acusaciones de plagio de Burger King",
+    "evidence": {
+     "t": "07:42",
+     "quote": "el dueño de la cadena nacional decía que él jamás supo de la existencia de burger king"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Disputa entre Burger King y Pumper Nic por el nombre y el logo",
+    "relation": "Burger King demandó a Pumper Nic por las similitudes y, tras desembarcar en Argentina, logró que cambiara el logo y acortara su nombre.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:12",
+     "quote": "demandó a pan pernik y lo obligó a cambiar su logo y acortar su nombre"
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma repetidamente el nombre de Pumper Nic y el de su dueño; se interpretó «Alfredo lower time» como Alfredo Lowenstein. La transcripción da cifras de compra en euros, aunque no queda claro que esa moneda sea correcta.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Walt Disney",
+    "context": "Kroc lo conoció mientras ambos eran jóvenes."
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+/* Barra de vistas y armazón común de las vistas alternativas. */
+.viewnav { display: flex; gap: 2px; align-items: center; overflow-x: auto; scrollbar-width: none; }
+.viewnav a {
+  font: 700 13px/1 var(--f-body); color: var(--muted); text-decoration: none; padding: 8px 10px; border-radius: 8px; white-space: nowrap;
+}
+.viewnav a:not([aria-current]):hover { color: var(--ink); background: var(--grid); }
+.viewnav a[aria-current="page"] { color: var(--on-accent); background: var(--accent); }
+/* La pastilla azul ya viene puesta en el HTML; al llegar de otra vista, ViewNav.astro la desliza.
+   La pastilla va debajo de todos los textos del menú, también mientras pasa por encima de otros links. */
+.viewnav:not(.island) { isolation: isolate; }
+.viewnav a { position: relative; }
+.viewnav a[aria-current="page"] { background: transparent; }
+.viewnav a > span { position: relative; z-index: 1; display: block; }
+.navpill { position: absolute; inset: 0; z-index: 0; border-radius: 8px; background: var(--accent); }
+.viewnav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.viewnav.island { position: fixed; top: calc(12px + env(safe-area-inset-top, 0px)); left: max(12px, env(safe-area-inset-left, 0px)); max-width: calc(50vw - 300px); }
+@media (max-width: 1500px) { .viewnav.island { top: calc(66px + env(safe-area-inset-top, 0px)); left: 50%; transform: translateX(-50%); max-width: min(560px, calc(100vw - 24px)); } }
+@media (max-width: 640px) { .viewnav.island { left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); transform: none; max-width: none; } }
+
+.vshell { min-height: 100vh; display: grid; grid-template-rows: auto 1fr; grid-template-columns: minmax(0, 1fr); }
+.vbar {
+  position: sticky; top: 0; z-index: 20; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px;
+  padding: 10px max(14px, env(safe-area-inset-left, 0px)); background: var(--bg);
+  border-bottom: 1px solid var(--island-line);
+}
+.vbar .home { display: inline-flex; align-items: center; gap: 8px; font: 800 16px/1 var(--f-display); color: var(--link); text-decoration: none; }
+.vbar .viewnav { flex: 1; min-width: 0; }
+.vbar .home { flex: none; }
+/* En celular: logo y botón de tema arriba; las vistas, en su propia fila. */
+@media (max-width: 640px) {
+  .vbar .viewnav { order: 3; flex-basis: 100%; }
+  .vbar .theme-toggle { margin-left: auto; }
+}
+.vmain { min-width: 0; padding: 18px max(14px, env(safe-area-inset-left, 0px)) 88px; }
+.vhead { max-width: 1200px; margin: 0 auto 16px; }
+.vhead h1 { font: 800 clamp(1.6rem, 4vw, 2.4rem)/1.05 var(--f-display); margin: 0 0 6px; letter-spacing: -0.01em; }
+.vhead p { margin: 0; color: var(--muted); max-width: 70ch; }
+.vhead .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: 13px; color: var(--muted); }
+.vhead .legend span { display: inline-flex; gap: 6px; align-items: center; }
+.vhead .legend i { width: 18px; height: 4px; border-radius: 2px; display: inline-block; }
+
+/* lienzo SVG desplazable con zoom: si el dibujo es más chico que el recuadro, queda centrado */
+.vscroll { display: flex; overflow: auto; height: calc(100vh - 210px); min-height: 420px; border: 1px solid var(--island-line); border-radius: 12px; background: var(--bg); touch-action: pan-x pan-y; position: relative; cursor: grab; user-select: none; }
+.vscroll.dragging { cursor: grabbing; }
+.vscroll svg { display: block; flex: none; margin: auto; }
+.vzoom { position: fixed; right: max(14px, env(safe-area-inset-right, 0px)); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 6; display: flex; flex-direction: column; gap: 2px; padding: 4px; background: var(--island); border: 1px solid var(--island-line); border-radius: 10px; }
+.vzoom button { all: unset; cursor: pointer; width: 34px; height: 34px; display: grid; place-items: center; font: 700 18px/1 var(--f-body); color: var(--ink); border-radius: 7px; }
+.vzoom button:hover { background: var(--grid); }
+.vzoom button:focus-visible { outline: 2px solid var(--accent); }
+[data-sid] { cursor: pointer; }
+svg text { font-family: var(--f-body); fill: var(--ink); }
+svg .hand { font-family: var(--f-hand); }
+svg .muted { fill: var(--muted); }
+svg [data-sid]:hover circle, svg [data-sid]:focus circle { stroke-width: 3.5; }
+svg [data-sid]:focus { outline: none; }
+svg [data-sid]:focus-visible circle { stroke: var(--accent); stroke-width: 4; }
+
+/* tarjeta flotante (grafo, subte y mapa): todas miden lo mismo */
+.vcard {
+  position: fixed; z-index: 30; width: min(320px, calc(100vw - 24px)); height: 332px; background: var(--island); border: 1px solid var(--island-line);
+  border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,.25); padding: 12px; display: flex; flex-direction: column; gap: 6px;
+}
+.vcard .thumb { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; display: block; flex: none; }
+.vcard .veil { display: grid; place-items: center; font-weight: 800; font-size: 13px; background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--muted) 30%, transparent) 0 6px, transparent 6px 13px); border: 1px solid var(--island-line); }
+.vcard b { font: 800 16px/1.2 var(--f-display); flex: none; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+.vcard .meta { font-size: 13px; line-height: 1.35; color: var(--muted); flex: none; }
+.vcard .place, .vcard .why { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 1; line-clamp: 1; overflow: hidden; }
+.vcard .why { -webkit-line-clamp: 2; line-clamp: 2; }
+.vcard .row { display: flex; gap: 12px; flex-wrap: wrap; margin-top: auto; }
+.vcard a { color: var(--link); font-weight: 700; font-size: 14px; }
+.vcard .x { all: unset; position: absolute; top: 18px; right: 18px; width: 26px; height: 26px; display: grid; place-items: center; border-radius: 50%; cursor: pointer; font-size: 13px; color: var(--ink); background: var(--island); }
+.vcard .x:focus-visible { outline: 2px solid var(--accent); }
+.vcard .age-btn { all: unset; cursor: pointer; margin-top: auto; font-weight: 700; color: var(--on-accent); background: var(--accent); padding: 8px 10px; border-radius: 8px; text-align: center; }
+.vcard .link-btn { all: unset; cursor: pointer; color: var(--link); font-weight: 600; font-size: 13px; text-align: center; }
+
+/* listas de tarjetas (hoy, personas, mapa) */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; max-width: 1200px; margin: 0 auto; padding: 0; list-style: none; grid-auto-rows: 1fr; }
+.cards li { display: grid; position: relative; min-width: 0; }
+.cards a.face, .cards li > a { align-content: start; grid-template-rows: auto auto auto 1fr; display: grid; gap: 6px; text-decoration: none; color: var(--ink); border: 1.5px solid var(--island-line); border-radius: 12px; padding: 10px; background: var(--island); }
+.cards li > a:hover { border-color: var(--accent); }
+.cards .face b, .cards .face small { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+/* acciones dentro de la tarjeta: la cubren entera, sin cambiar su tamaño */
+.sheet { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 8px; padding: 36px 14px 14px; overflow: auto; text-align: center; border-radius: 12px; border: 1.5px solid var(--accent); background: var(--island); }
+.sheet b { font: 800 16px/1.25 var(--f-display); }
+.sheet span { font-size: 13px; color: var(--muted); }
+.sheet .y { font: 700 13px/1 var(--f-hand); color: var(--catc); }
+.cards .sheet a, .sheet-main, .sheet-alt { box-sizing: border-box; width: min(210px, 100%); padding: 8px 12px; border-radius: 8px; font: 700 13px/1.2 var(--f-body); text-decoration: none; cursor: pointer; }
+.sheet .sheet-main { background: var(--accent); color: var(--on-accent); border: 1.5px solid var(--accent); }
+.sheet .sheet-alt { color: var(--ink); border: 1.5px solid var(--island-line); }
+.sheet-x { position: absolute; top: 6px; right: 6px; width: 28px; height: 28px; border: 0; border-radius: 7px; background: transparent; color: var(--muted); cursor: pointer; font-size: 15px; }
+.sheet-x:hover { background: var(--grid); color: var(--ink); }
+@keyframes hi-fade-out { to { opacity: 0; } }
+@media (prefers-reduced-motion: no-preference) {
+  .sheet { animation: hi-fade .18s ease-out; }
+  .sheet.closing { animation: hi-fade-out .18s ease-in forwards; }
+}
+.cards img, .cards .ph { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 8px; display: block; }
+.cards .ph { background: repeating-linear-gradient(45deg, color-mix(in srgb, var(--muted) 30%, transparent) 0 6px, transparent 6px 13px); display: grid; place-items: center; font-weight: 700; font-size: 13px; color: var(--ink); }
+.cards b { font: 800 15px/1.25 var(--f-display); }
+.cards small { color: var(--muted); }
+.cards .y { font: 700 13px/1 var(--f-hand); color: var(--catc, var(--accent)); }
+.seg { display: inline-flex; border: 1.5px solid var(--island-line); border-radius: 999px; padding: 2px; gap: 2px; }
+.seg button { all: unset; cursor: pointer; font: 700 13px/1 var(--f-body); color: var(--muted); padding: 7px 12px; border-radius: 999px; }
+.seg button[aria-checked="true"] { background: var(--accent); color: var(--on-accent); }
+.seg button:focus-visible { outline: 2px solid var(--accent); }
+.bio-tag { display: inline-block; margin-left: 6px; padding: 0 7px; border: 1.5px solid currentColor; border-radius: 99px; font-size: .72rem; font-weight: 700; vertical-align: middle; }
+
+/* búsqueda en subte y grafo */
+.vmain > .dimsearch { position: relative; z-index: 4; max-width: 1200px; margin: 0 auto 12px; }
+.dimsearch #search-status { margin: 6px 2px 0; font-size: 13px; color: var(--muted); }
+svg.searching [data-sid] { opacity: .14; }
+svg.searching [data-sid].hit { opacity: 1; }
+svg.searching [data-sid].hit circle:last-of-type { stroke: var(--ink); stroke-width: 4; }
+svg.searching .vlinks path:not(.hit) { stroke-opacity: .08; }
+.vcard.m-list { height: auto; }

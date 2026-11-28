@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "video_id": "0G4TQsPciyk",
+  "video_title": "La IMPORTANCIA de la CUARENTENA y la GRIPE \"española\"",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "85f70741901d93ad",
+  "transcript_words": 1354,
+  "seconds": 18.7,
+  "cost_usd_list": null,
+  "input_tokens": 4430,
+  "output_tokens": 2094,
+  "extracted_at": "2026-11-26T20:51:34"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La gripe de 1918: Filadelfia y San Luis",
+  "category": "historia",
+  "summary": "Durante la segunda ola de la pandemia de gripe de 1918, Filadelfia desestimó las alertas sanitarias y llevó a cabo un desfile multitudinario que provocó el colapso hospitalario y miles de muertes. En contraste, la ciudad de San Luis impuso una cuarentena temprana y estricta que logró aplanar la curva de contagios y reducir drásticamente la mortalidad.",
+  "start": {
+   "value": "1918-09-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:33",
+    "quote": "el 28 de septiembre se iba a hacer una especie de desfile multitudinario para financiar la primera guerra mundial"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Filadelfia",
+    "region": "Pensilvania",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "San Luis",
+    "region": "Misuri",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Wilmer Krusen",
+    "role": "director de Salud Pública de Filadelfia",
+    "evidence": {
+     "t": "02:03",
+     "quote": "el director de salud pública del lugar wilmer crusen le decía a la gente que lo que tenían los soldados era una gripe más"
+    }
+   },
+   {
+    "name": "Max Starkloff",
+    "role": "comisionado de salud de San Luis",
+    "evidence": {
+     "t": "03:35",
+     "quote": "todo gracias a este hombre que están viendo en pantalla llamado max starcraft max había publicado un artículo en un diario donde hablaba sobre la importancia de evitar multitudes"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado automático transcribe erróneamente los nombres históricos de los funcionarios de salud: escribe 'wilmer crusen' por Wilmer Krusen y 'max starcraft' por Max Starkloff.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Donald Trump",
+    "context": "presidente de Estados Unidos al momento de la grabación, mencionado por su forma de referirse al coronavirus"
+   }
+  ]
+ }
+}

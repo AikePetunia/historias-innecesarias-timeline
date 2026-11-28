@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "video_id": "8_asa_9gXEg",
+  "video_title": "PATTY HEARST y el SINDROME de ESTOCOLMO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "49a3d7d9d6e161ba",
+  "transcript_words": 1427,
+  "seconds": 23.2,
+  "cost_usd_list": null,
+  "input_tokens": 4632,
+  "output_tokens": 2901,
+  "extracted_at": "2026-11-26T20:46:55"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro y conversión de Patty Hearst",
+  "category": "crimen",
+  "summary": "En 1974, la heredera del magnate William Randolph Hearst fue secuestrada de su departamento por un grupo guerrillero. Meses después, la joven reapareció convertida en combatiente de la misma organización y participó activamente en asaltos bancarios. Su posterior captura abrió un debate público y judicial sobre el recién descubierto síndrome de Estocolmo.",
+  "start": {
+   "value": "1974-02-04",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "El 4 de febrero de 1974, mientras Patricia estaba justamente en el departamento de su novio, ingresaron violentamente al lugar dos hombres y una mujer [...] y a ella la secuestraron."
+   }
+  },
+  "end": {
+   "value": "1991",
+   "precision": "año",
+   "evidence": {
+    "t": "06:33",
+    "quote": "Por lo tanto Patty pasó 22 meses presa. Recién en 1991 el presidente Bill Clinton la indultó."
+   }
+  },
+  "end_label": "indulto presidencial",
+  "places": [
+   {
+    "name": "California",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Patty Hearst",
+    "role": "víctima de secuestro convertida en miembro de la organización guerrillera",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Año 1974, Patricia Hearst era nieta de William Randolph Hearst, un multimillonario mega magnate y miembro de una de las familias más importantes de Estados Unidos."
+    }
+   },
+   {
+    "name": "William Randolph Hearst",
+    "role": "abuelo magnate de Patty Hearst",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Patricia Hearst era nieta de William Randolph Hearst, un multimillonario mega magnate y miembro de una de las familias más importantes de Estados Unidos."
+    }
+   },
+   {
+    "name": "Randolph Apperson Hearst",
+    "role": "padre de Patty Hearst que pagó parte de las exigencias del rescate",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Por otro lado le pedían al padre de Patricia que done 70 dólares por cada indigente [...] El papá de Patty aceptó pero solamente donó 2 millones de dólares."
+    }
+   },
+   {
+    "name": "Nils Bejerot",
+    "role": "psiquiatra que definió el síndrome de Estocolmo",
+    "evidence": {
+     "t": "06:03",
+     "quote": "Tiempo después el psiquiatra Nils Bejerot o algo así lo definió como el síndrome de Estocolmo y en el 75 todavía no era tan conocido."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Robo de Norrmalmstorg (1973)",
+    "relation": "Asalto bancario con rehenes en Suecia que dio origen a la teoría del síndrome de Estocolmo, utilizada luego para intentar explicar la conducta de Patty Hearst.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:31",
+     "quote": "Lo descubrieron más o menos en el 73 cuando justamente en Estocolmo un pibe entró a robar un banco y mantuvo secuestradas a cuatro personas."
+    }
+   },
+   {
+    "subject": "Tamara Bunke",
+    "relation": "Guerrillera argentina que combatió con el Che Guevara en Bolivia, en cuyo honor Patty Hearst adoptó el seudónimo Tania.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:00",
+     "quote": "Ahora se llamaba Tania en honor a Tamara, una argentina guerrillera que luchó con el Che Guevara."
+    }
+   }
+  ],
+  "doubts": "El video menciona que Bill Clinton la indultó en 1991, pero Clinton asumió en 1993 y la indultó en 2001 (en 1979 Jimmy Carter le había conmutado la pena). El subtitulado deforma 'Ejército Simbiótico de Liberación' como 'ejército sin bienes de liberación' y el apellido del psiquiatra Nils Bejerot como 've roto'. También se refiere a California como una 'ciudad'.",
+  "status": "resuelto",
+  "status_note": "Patty Hearst fue arrestada en 1975, condenada penalmente a prisión y años más tarde indultada por la presidencia de Estados Unidos.",
+  "mentioned_people": [
+   {
+    "name": "Bill Clinton",
+    "context": "presidente estadounidense mencionado por concederle el indulto"
+   },
+   {
+    "name": "Ernesto «Che» Guevara",
+    "context": "líder revolucionario con quien combatió Tamara Bunke"
+   }
+  ]
+ }
+}

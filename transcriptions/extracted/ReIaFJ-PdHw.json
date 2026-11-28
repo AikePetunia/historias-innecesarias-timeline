@@ -1,0 +1,226 @@
+{
+ "meta": {
+  "video_id": "ReIaFJ-PdHw",
+  "video_title": "Historias Innecesarias: Trapecistas sobre el OBELISCO",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7cf7fd19461a9dad",
+  "transcript_words": 1709,
+  "seconds": 32.1,
+  "cost_usd_list": 0.1464364,
+  "input_tokens": 57009,
+  "output_tokens": 3645,
+  "extracted_at": "2026-11-26T19:28:02"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Equilibristas alemanes sobre el Obelisco y las Cataratas del Iguazú",
+  "category": "historia",
+  "summary": "En 1952, durante los actos por la asunción del segundo mandato de Perón, un trío de acróbatas alemanes caminó y anduvo en moto por un cable de acero tendido desde la punta del Obelisco hasta un edificio cercano. Otra formación del mismo grupo hizo después una gira por el interior que terminó con una exhibición sobre el cable encima del salto Bossetti, en las Cataratas del Iguazú. El video sigue luego el rastro del grupo hasta que fue desapareciendo de los registros.",
+  "start": {
+   "value": "1952-06-04",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:01",
+    "quote": "El 4 de junio de ese año estaba prevista la asunción"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Obelisco de Buenos Aires, avenida 9 de Julio",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Edificio en Carlos Pellegrini y Lavalle",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Parque Nacional Iguazú, salto Bossetti",
+    "region": "Misiones",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Posadas, catedral y Sociedad Italiana frente a la plaza 9 de Julio",
+    "region": "Misiones",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Eldorado",
+    "region": "Misiones",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Tandil",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Miguel de Tucumán",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Río Cuarto",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hamburgo",
+    "region": "",
+    "country": "Alemania",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Bach",
+    "role": "equilibrista alemán, el primero en cruzar el cable del Obelisco",
+    "evidence": {
+     "t": "03:04",
+     "quote": "El trapecista Bach fue el primero en subir al cable."
+    }
+   },
+   {
+    "name": "Bohem",
+    "role": "equilibrista alemán que cruzó el cable del Obelisco, también con los ojos vendados",
+    "evidence": {
+     "t": "03:04",
+     "quote": "Detrás de él, Bohem realizó la misma secuencia, incluyendo un cruce con los ojos vendados."
+    }
+   },
+   {
+    "name": "Kraus",
+    "role": "acróbata alemán que cerró el número del Obelisco en motocicleta sobre el cable",
+    "evidence": {
+     "t": "03:37",
+     "quote": "El número final quedó a cargo de Kraus, que avanzó con una motocicleta ligera"
+    }
+   },
+   {
+    "name": "Hilda",
+    "role": "acróbata que cruzó en moto el cable sobre las Cataratas del Iguazú",
+    "evidence": {
+     "t": "06:52",
+     "quote": "Hilda fue la primera en subir al cable. Avanzó con la motocicleta ligera"
+    }
+   },
+   {
+    "name": "Hoop",
+    "role": "acróbata que armó el trapecio bajo la moto en el número de Iguazú",
+    "evidence": {
+     "t": "07:57",
+     "quote": "Debajo de ella comenzaron a trabajar Hoop y Roland."
+    }
+   },
+   {
+    "name": "Roland",
+    "role": "acróbata que armó el trapecio bajo la moto en el número de Iguazú",
+    "evidence": {
+     "t": "07:57",
+     "quote": "Debajo de ella comenzaron a trabajar Hoop y Roland."
+    }
+   },
+   {
+    "name": "Rambler",
+    "role": "acróbata que sostuvo el equilibrio de la barra en Iguazú",
+    "evidence": {
+     "t": "07:57",
+     "quote": "Rambler quedó sosteniendo el equilibrio desde un extremo"
+    }
+   },
+   {
+    "name": "Klein",
+    "role": "acróbata que hizo las figuras en el trapecio sobre las Cataratas del Iguazú",
+    "evidence": {
+     "t": "07:57",
+     "quote": "Klein, ubicado en la punta opuesta, ejecutó una serie de acrobacias"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Primera vez en el país que se tendió un cable desde la cúspide del Obelisco para caminar sobre él (1952)",
+    "evidence": {
+     "t": "01:32",
+     "quote": "de más está decir no tenía precedentes en el país"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Noticiero de la época con auspicio de la Subsecretaría de Informaciones que registró las exhibiciones del Obelisco e Iguazú",
+    "evidence": {
+     "t": "06:21",
+     "quote": "con el auspicio de la subsecretaría de informaciones en el obelisco de Buenos Aires"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Asunción del segundo mandato de Juan Domingo Perón (4 de junio de 1952)",
+    "relation": "El gobierno contrató a los acróbatas para que actuaran en el Obelisco como espectáculo de los actos de asunción.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:32",
+     "quote": "para ese acto el gobierno buscaba números que pudieran impactar a una multitud"
+    }
+   },
+   {
+    "subject": "Muerte de Eva Perón (1952)",
+    "relation": "Según versiones no confirmadas, la exhibición del Obelisco habría sido el último acto público que vio Eva Perón antes de quedar en cama hasta su muerte.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:19",
+     "quote": "dicen que fue el último acto público que vio y que desde ahí quedó en cama"
+    }
+   },
+   {
+    "subject": "Muerte de un acróbata en Hamburgo (1949)",
+    "relation": "Un integrante de otra formación del mismo grupo de acróbatas murió al caerse durante una exhibición, antes de que llegaran a la Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "en Hamburgo en 1949, un integrante de una de las formaciones se cayó y murió"
+    }
+   }
+  ],
+  "doubts": "El video no nombra claramente al grupo: el subtitulado dice \"grupo Oriente\", que puede ser una deformación del nombre artístico real. Los apellidos Bach, Bohem (¿Böhm?) y Kraus, y los nombres Hoop, Roland, Rambler, Klein y \"Lic\", pueden estar deformados. \"Lic\", que completa el cruce en moto en Iguazú, probablemente sea Hilda. Hay una inconsistencia: el video habla de un trío en Iguazú, pero nombra a cinco personas. \"Un trigo\" debe ser \"un trío\", \"El Dorado\" es Eldorado (Misiones) y \"Cargo\" puede ser el nombre deformado de la empresa organizadora de Río Cuarto. La presencia de Eva Perón no está documentada, según el propio video. La exhibición en Iguazú es de mediados de noviembre de 1952, sin día exacto. En 1957 la municipalidad de Río Cuarto revocó el permiso y el grupo tuvo que irse de la ciudad.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Juan Domingo Perón",
+    "context": "presidente que asumía su segundo mandato el día de la exhibición; los acróbatas le dedicaron el número de Iguazú"
+   },
+   {
+    "name": "Eva Perón",
+    "context": "habría asistido brevemente a la exhibición del Obelisco, según versiones no confirmadas"
+   }
+  ]
+ }
+}

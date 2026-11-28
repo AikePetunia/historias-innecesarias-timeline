@@ -1,0 +1,234 @@
+{
+ "meta": {
+  "video_id": "1MB_GwRX8w4",
+  "video_title": "Historias Innecesarias: El fondo marino",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "68bf40624563451c",
+  "transcript_words": 8070,
+  "seconds": 42.1,
+  "cost_usd_list": 0.2915044,
+  "input_tokens": 71980,
+  "output_tokens": 4910,
+  "extracted_at": "2026-11-26T19:33:43"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El fondo marino: de la superficie a la fosa más profunda",
+  "category": "ciencia",
+  "summary": "El video arranca con la expedición del CONICET y el Schmidt Ocean Institute al cañón submarino de Mar del Plata, que se transmitió en vivo y se volvió viral a mediados de 2025. A partir de ahí recorre el océano zona por zona, desde la superficie hasta las fosas hadales, y se detiene en especies raras, en los récords humanos de buceo y en naufragios como el Titanic y el USS Johnston. Cierra defendiendo la ciencia argentina frente a los recortes de presupuesto.",
+  "start": {
+   "value": "2025-07",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Durante julio y agosto de 2025, miles de personas en Argentina y Latinoamérica nos quedamos mirando con detenimiento a una estrella de mar"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Cañón submarino de Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Challenger Deep, Fosa de las Marianas",
+    "region": "Océano Pacífico",
+    "country": "",
+    "main": false
+   },
+   {
+    "name": "Fosa de Filipinas",
+    "region": "Océano Pacífico",
+    "country": "Filipinas",
+    "main": false
+   },
+   {
+    "name": "Fosa de Java",
+    "region": "Océano Índico",
+    "country": "Indonesia",
+    "main": false
+   },
+   {
+    "name": "Restos del Titanic, Atlántico Norte",
+    "region": "Océano Atlántico",
+    "country": "",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Arnaud Jerald",
+    "role": "apneísta francés, récord mundial de apnea con bialetas (122 m, 2023)",
+    "evidence": {
+     "t": "02:03",
+     "quote": "en 2023, cuando el francés Arnaud Gerald rompió el récord mundial de apnea con B aletas, bajó unos 122 m"
+    }
+   },
+   {
+    "name": "Herbert Nitsch",
+    "role": "apneísta, récord absoluto de profundidad sin respiración artificial (253 m, 2012), terminó con una lesión cerebral",
+    "evidence": {
+     "t": "05:37",
+     "quote": "El récord absoluto lo tiene Herbert Nietzs que en 2012 descendió 253 m usando un trineo pesado"
+    }
+   },
+   {
+    "name": "Ahmed Gabr",
+    "role": "buzo, récord de buceo con equipo autónomo (332 m, 2014)",
+    "evidence": {
+     "t": "06:07",
+     "quote": "el buceo más profundo con tanque de oxígeno lo hizo Ahmed Gab en 2014. Descendió hasta 332 m"
+    }
+   },
+   {
+    "name": "Jacques Piccard",
+    "role": "tripulante del batiscafo Trieste, que bajó al Challenger Deep en 1960",
+    "evidence": {
+     "t": "43:12",
+     "quote": "En 1960, la nave triste con Jack Spicard y Don Wals a bordo descendió hasta el Challenger Deep"
+    }
+   },
+   {
+    "name": "Don Walsh",
+    "role": "tripulante del batiscafo Trieste, que bajó al Challenger Deep en 1960",
+    "evidence": {
+     "t": "43:12",
+     "quote": "la nave triste con Jack Spicard y Don Wals a bordo descendió hasta el Challenger Deep"
+    }
+   },
+   {
+    "name": "James Cameron",
+    "role": "director de cine que bajó al Challenger Deep en 2012",
+    "evidence": {
+     "t": "43:44",
+     "quote": "entre ellas la del director James Cameron en 2012, donde encontraron hasta una botella de cerveza"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Récord mundial de apnea con bialetas: Arnaud Jerald, 122 m (2023)",
+    "evidence": {
+     "t": "02:03",
+     "quote": "bajó unos 122 m con una sola bocanada de aire y volvió a subir sin asistencia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Récord absoluto de apnea: Herbert Nitsch, 253 m (2012)",
+    "evidence": {
+     "t": "05:37",
+     "quote": "en 2012 descendió 253 m usando un trineo pesado y un globo para ascender"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Récord de buceo con equipo autónomo: Ahmed Gabr, 332 m (2014)",
+    "evidence": {
+     "t": "06:07",
+     "quote": "Descendió hasta 332 m con equipo de Escuba"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Récord de buceo animal: zifio de Cuvier, 2.992 m y más de 3 h 40 min sumergido (2014)",
+    "evidence": {
+     "t": "27:41",
+     "quote": "la picuda de cubier la que tiene el récord absoluto de buceo en profundidad. En 2014"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Descenso del batiscafo Trieste al Challenger Deep: 10.924 m (1960)",
+    "evidence": {
+     "t": "43:12",
+     "quote": "En la fosa de las Marianas bajaron 10,924 m"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "USS Johnston, el naufragio más profundo localizado (más de 6.200 m)",
+    "evidence": {
+     "t": "39:04",
+     "quote": "yace el US Johnston, el naufragio más profundo jamás localizado"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Transmisiones en vivo de la expedición al cañón de Mar del Plata con audiencia récord (2025)",
+    "evidence": {
+     "t": "47:49",
+     "quote": "esas transmisiones en vivo hayan logrado cifras récords de audiencia"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Hundimiento y naufragio del Titanic",
+    "relation": "Los restos del Titanic, a unos 3.800 m de profundidad, aparecen como hito del recorrido hacia el fondo; el autor remite a su video sobre la historia y la desintegración del naufragio.",
+    "self_reference": true,
+    "evidence": {
+     "t": "31:16",
+     "quote": "nos encontramos con nada más y nada menos que los restos del Titanic. Respecto a toda su historia"
+    }
+   },
+   {
+    "subject": "La muerte de las ballenas y la caída de ballenas al fondo marino",
+    "relation": "Los gusanos zombi y otros que se alimentan de restos de ballena se explican mejor con ese tema, que el canal ya trató en otro video.",
+    "self_reference": true,
+    "evidence": {
+     "t": "11:18",
+     "quote": "Algo ya hablado en profundidad, valga la redundancia, en un video de este canal."
+    }
+   },
+   {
+    "subject": "Batalla del Golfo de Leyte (1944)",
+    "relation": "En esa batalla se hundió el destructor USS Johnston, hoy el naufragio más profundo encontrado, localizado en 2019 y filmado en 2021.",
+    "self_reference": false,
+    "evidence": {
+     "t": "39:35",
+     "quote": "fue hundido durante la batalla del Golfo de Leite en 1944"
+    }
+   },
+   {
+    "subject": "Terremoto y tsunami de Japón (2011)",
+    "relation": "Según la leyenda japonesa, antes del tsunami aparecieron en las costas varios peces remo, a los que se considera presagio de tragedias.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:17",
+     "quote": "En teoría, aparecieron varios en las costas antes del tsunami del 2011."
+    }
+   },
+   {
+    "subject": "Recortes presupuestarios en ciencia y en el CONICET (2024-2025)",
+    "relation": "El autor presenta la expedición como prueba del valor de la ciencia argentina en plena época de recortes, becas congeladas y salarios devaluados.",
+    "self_reference": false,
+    "evidence": {
+     "t": "45:15",
+     "quote": "Más aún en tiempos de groseros recortes presupuestarios"
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma varios nombres; los corregí así: «Smith Ocean Institute» es el Schmidt Ocean Institute, «CONISET/Coniset» es el CONICET, «Arnaud Gerald» es Arnaud Jerald, «Herbert Nietzs» es Herbert Nitsch, «Ahmed Gab» es Ahmed Gabr, «nave triste» es el batiscafo Trieste, «Jack Spicard» es Jacques Piccard, «Don Wals» es Don Walsh, «B aletas» es bialetas y «ventodites violeta» es Benthodytes. Los nombres de algunas especies también parecen deformados («gusanos Victor Niela», «alfesa», «Magna Pinidae» por Magnapinnidae, «tiburonia» por Tiburonia granrojo, «Offidai» por Ophidiidae). En los intercambios del streaming aparece un «Mariano» y al final se agradece a un «Emiliano» por abrir el canal desde el barco; no los pude identificar por apellido. Algunas cifras parecen errores de transcripción: «a unos 100 m» para los gusanos tubulares y la araña de mar, y «pasando los 6 m» donde seguramente quiso decir 6.000 m. El video solo dice julio y agosto de 2025; no da el día exacto en que empezó la expedición.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Galileo Galilei",
+    "context": "referencia temporal: vivía cuando nació el tiburón de Groenlandia más viejo analizado (c. 1620)"
+   }
+  ]
+ }
+}

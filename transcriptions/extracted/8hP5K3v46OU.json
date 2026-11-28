@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "video_id": "8hP5K3v46OU",
+  "video_title": "Historias Innecesarias: Las ¿PELIGROSISIMAS? avispas ASESINAS",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5d603c43acaf273a",
+  "transcript_words": 1074,
+  "seconds": 12.1,
+  "cost_usd_list": null,
+  "input_tokens": 4181,
+  "output_tokens": 1282,
+  "extracted_at": "2026-11-26T20:40:19"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La alarma por los avispones gigantes asiáticos en Norteamérica",
+  "category": "curiosidad",
+  "summary": "A comienzos de 2020, la aparición del avispón gigante asiático en Estados Unidos y Canadá generó alarma social y mediática por su impacto sobre las abejas y su supuesta peligrosidad. Científicos y autoridades implementaron un rastreo con radiotransmisores para localizar y destruir el primer nido detectado en el estado de Washington.",
+  "start": {
+   "value": "2020-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Aproximadamente en abril de este espectacular y maravilloso año 2020 salió noticia que alarmó por completo a quienes vivían en Norteamérica."
+   }
+  },
+  "end": {
+   "value": "2020",
+   "precision": "año",
+   "evidence": {
+    "t": "03:05",
+    "quote": "Finalmente y después de varios intentos fallidos... lograron encontrar el nido. Estaba en la grieta de un árbol muerto en Blaine, en Washington."
+   }
+  },
+  "end_label": "erradicación del nido",
+  "places": [
+   {
+    "name": "Blaine",
+    "region": "Washington",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Canadá",
+    "region": "",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Japón",
+    "region": "",
+    "country": "Japón",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción transcribe 'blake en washington' en lugar de la ciudad de Blaine, Washington, donde se halló el nido de avispones.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

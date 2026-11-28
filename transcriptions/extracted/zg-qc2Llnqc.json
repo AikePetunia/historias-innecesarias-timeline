@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "video_id": "zg-qc2Llnqc",
+  "video_title": "Historias Innecesarias: Como robar un banco...frente a las cámaras.",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0725746048530d28",
+  "transcript_words": 1868,
+  "seconds": 17.2,
+  "cost_usd_list": null,
+  "input_tokens": 5430,
+  "output_tokens": 2073,
+  "extracted_at": "2026-11-26T20:34:52"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Robo al Banco Galicia del microcentro porteño",
+  "category": "crimen",
+  "summary": "Una banda delictiva perpetró un asalto milimétricamente planeado en una sucursal bancaria a metros del Obelisco porteño. Para lograrlo provocaron incendios, falsas alarmas y simularon un corte de tránsito, distrayendo a las fuerzas policiales mientras saqueaban la recaudación.",
+  "start": {
+   "value": "2011-01-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:02",
+    "quote": "tan solo un par de días después, el 18 de enero de 2011, se llevaría a cabo otro que parece salido de una película"
+   }
+  },
+  "end": {
+   "value": "2011-08-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:20",
+    "quote": "El 11 de agosto de 2011, los seis detenidos acusados de participar en el millonario robo fueron procesados con prisión preventiva."
+   }
+  },
+  "end_label": "procesamiento y prisión preventiva",
+  "places": [
+   {
+    "name": "Banco Galicia (Avenida Roque Sáenz Peña 865)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Unidad Penitenciaria 39",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Facundo Cubas",
+    "role": "juez a cargo del Juzgado Nacional en lo Criminal de Instrucción N° 49",
+    "evidence": {
+     "t": "10:50",
+     "quote": "El Juzgado Nacional Lo Criminal de Instrucción 49 a cargo de Facundo Cubas procesó y le dictó prisión preventiva a las seis personas"
+    }
+   },
+   {
+    "name": "Héctor Ferreri",
+    "role": "asaltante, ex cabo de la Policía Federal Argentina",
+    "evidence": {
+     "t": "10:50",
+     "quote": "Dentro de la banda había dos excavos de la Policía Federal Argentina, Héctor Ferreri y Adrián Federico Romero."
+    }
+   },
+   {
+    "name": "Adrián Federico Romero",
+    "role": "asaltante, ex cabo de la Policía Federal Argentina",
+    "evidence": {
+     "t": "10:50",
+     "quote": "Dentro de la banda había dos excavos de la Policía Federal Argentina, Héctor Ferreri y Adrián Federico Romero."
+    }
+   },
+   {
+    "name": "Nadia Luján Rey",
+    "role": "integrante de la banda encargada de la vigilancia exterior y compras",
+    "evidence": {
+     "t": "10:50",
+     "quote": "Otros detenidos, Nadia Lujan Rey, Marcelo Fabián Tejera y Gustavo Arce tenían antecedentes penales."
+    }
+   },
+   {
+    "name": "Marcelo Fabián Tejera",
+    "role": "asaltante procesado por el robo",
+    "evidence": {
+     "t": "10:50",
+     "quote": "Otros detenidos, Nadia Lujan Rey, Marcelo Fabián Tejera y Gustavo Arce tenían antecedentes penales."
+    }
+   },
+   {
+    "name": "Gustavo Arce",
+    "role": "asaltante procesado por el robo",
+    "evidence": {
+     "t": "10:50",
+     "quote": "Otros detenidos, Nadia Lujan Rey, Marcelo Fabián Tejera y Gustavo Arce tenían antecedentes penales."
+    }
+   },
+   {
+    "name": "Carlos Taboada",
+    "role": "recluso planificador de la logística del asalto desde prisión",
+    "evidence": {
+     "t": "11:20",
+     "quote": "De la banda también formaron parte Carlos Tabuada y Máximo Lemos Ibarra, que se encontraban presos en el penal de Marcos Paz"
+    }
+   },
+   {
+    "name": "Máximo Lemos Ibarra",
+    "role": "recluso planificador de la logística del asalto desde prisión",
+    "evidence": {
+     "t": "11:20",
+     "quote": "De la banda también formaron parte Carlos Tabuada y Máximo Lemos Ibarra, que se encontraban presos en el penal de Marcos Paz"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Robo al Banco Provincia de Belgrano (2011)",
+    "relation": "Ocurrió apenas 17 días antes y la policía sospechó inicialmente que se trataba de la misma organización, aunque tenían modalidades opuestas.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Recientemente en este canal hablamos del robo al Banco Provincia de Buenos Aires en 2011. Ese está considerado como el último robo boquetero significativo"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'Carlos Tabuada', cuyo apellido suele escribirse 'Taboada'. También refiere a la 'Unidad Penitenciaria 39' y luego menciona el 'penal de Marcos Paz'.",
+  "status": "resuelto",
+  "status_note": "La banda fue identificada y desarticulada en julio de 2011, y sus miembros fueron procesados con prisión preventiva en agosto de ese año.",
+  "mentioned_people": []
+ }
+}

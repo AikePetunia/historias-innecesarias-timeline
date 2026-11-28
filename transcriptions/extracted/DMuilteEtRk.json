@@ -1,0 +1,64 @@
+{
+ "meta": {
+  "video_id": "DMuilteEtRk",
+  "video_title": "Historias Innecesarias: TARANTULAS",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "74dc5226ec34486a",
+  "transcript_words": 2967,
+  "seconds": 8.7,
+  "cost_usd_list": null,
+  "input_tokens": 6754,
+  "output_tokens": 791,
+  "extracted_at": "2026-11-26T20:25:40"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Tarántulas",
+  "category": "ciencia",
+  "summary": "Una explicación detallada sobre la biología, evolución y comportamiento de las tarántulas frente a otras arañas. Aborda sus métodos de defensa, reproducción, proceso de muda y desmitifica los temores infundados acerca de su peligrosidad para los humanos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy tendremos clase de biología si las arañas te dan miedo Es realmente valiente de tu parte que hayas entrado a este video."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy tendremos clase de biología si las arañas te dan miedo Es realmente valiente de tu parte que hayas entrado a este video."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Universidad Nacional del Nordeste",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Hongo Cordyceps",
+    "relation": "Parásito fúngico capaz de infectar artrópodos, entre ellos tarántulas, tratado previamente en el canal.",
+    "self_reference": true,
+    "evidence": {
+     "t": "08:43",
+     "quote": "y hasta el hongo cordyceps puede llegar a infectar algunos ejemplares pero eso ya lo mencionamos en otro video."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

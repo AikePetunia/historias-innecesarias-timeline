@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "video_id": "R02iTnGhQlY",
+  "video_title": "Historias Innecesarias: Cuando las ballenas EXPLOTAN",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c2337d2746c8e8f0",
+  "transcript_words": 1571,
+  "seconds": 16.8,
+  "cost_usd_list": null,
+  "input_tokens": 4877,
+  "output_tokens": 2153,
+  "extracted_at": "2026-11-26T20:26:42"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Cuando las ballenas explotan",
+  "category": "ciencia",
+  "summary": "Explicación del proceso biológico de descomposición de las ballenas en el fondo marino y las distintas etapas del ecosistema que generan. En contraste, se detallan los riesgos cuando los cuerpos encallan en la costa y los gases acumulados provocan explosiones espontáneas o desastres provocados por intervención humana.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:06",
+    "quote": "Antes de ver órganos dispersos por todos lados tenemos que entender cómo funciona en un ámbito normal la descomposición de un animal tan grande."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "10:09",
+    "quote": "Al final la cura fue peor que la enfermedad y las autoridades pasaron días enteros limpiando el desastre y enterrando los restos de la ballena."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Oregon",
+    "region": "Oregon",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Terranova",
+    "region": "Terranova y Labrador",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Taiwán",
+    "region": "",
+    "country": "Taiwán",
+    "main": false
+   },
+   {
+    "name": "Dinamarca",
+    "region": "",
+    "country": "Dinamarca",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Invasión global de la hormiga argentina",
+    "relation": "Video recomendado por el autor al cierre sobre la propagación mundial de la hormiga argentina.",
+    "self_reference": true,
+    "evidence": {
+     "t": "10:40",
+     "quote": "Te recomiendo hormigas de Argentina al mundo donde te explico cómo la hormiga argentina está dominando esta tierra."
+    }
+   },
+   {
+    "subject": "El reino fungi",
+    "relation": "Video recomendado por el autor al cierre sobre el funcionamiento y biodiversidad de los hongos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "10:40",
+     "quote": "Y hongos creadores de vida donde nos sumergimos en el maravilloso mundo fungi."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

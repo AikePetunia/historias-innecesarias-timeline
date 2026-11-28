@@ -1,0 +1,264 @@
+{
+ "meta": {
+  "video_id": "4_B98auIULs",
+  "video_title": "Historias Innecesarias: Nazis en Argentina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8530b302f4e8d363",
+  "transcript_words": 3118,
+  "seconds": 34.8,
+  "cost_usd_list": null,
+  "input_tokens": 6928,
+  "output_tokens": 4040,
+  "extracted_at": "2026-11-26T20:23:12"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Nazis en Argentina",
+  "category": "historia",
+  "summary": "Tras la Segunda Guerra Mundial, numerosos jerarcas y criminales del régimen nazi huyeron hacia Argentina utilizando la denominada ruta de las ratas y documentación falsa. El video repasa los casos más emblemáticos de los prófugos radicados en el país, sus actividades cotidianas y los operativos de inteligencia o investigaciones periodísticas que derivaron en sus capturas o extradiciones.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy vamos a conocer a los nazis que eligieron a nuestro país para refugiarse luego del fin de la Segunda Guerra Mundial."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "20:06",
+    "quote": "muchos de estos criminales lograron vivir tranquilamente durante años mientras que otros finalmente enfrentaron a la justicia."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Carlos de Bariloche",
+    "region": "Río Negro",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Santa Teresita",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Fernando",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Adolf Eichmann",
+    "role": "Teniente coronel de las SS refugiado en Argentina con la identidad de Ricardo Klement",
+    "evidence": {
+     "t": "03:02",
+     "quote": "Uno de los más conocidos en realizar ese recorrido fue Adolf Eichmann, el teniente coronel de la SS."
+    }
+   },
+   {
+    "name": "Josef Mengele",
+    "role": "Médico criminal de las SS en Auschwitz refugiado temporalmente en Argentina",
+    "evidence": {
+     "t": "05:45",
+     "quote": "Otro fue Josef Mengele, también conocido como El ángel de la muerte, era doctor en medicina y antropología y capitán de la SS."
+    }
+   },
+   {
+    "name": "Eduard Roschmann",
+    "role": "Oficial nazi conocido como el Carnicero de Riga refugiado en Argentina",
+    "evidence": {
+     "t": "07:49",
+     "quote": "Otro fue Edward Roschmann, conocido como El carnicero de Riga, estaba acusado de asesinar a más de 4000 personas."
+    }
+   },
+   {
+    "name": "Erich Priebke",
+    "role": "Oficial de las SS radicado en Bariloche, extraditado y condenado en Italia",
+    "evidence": {
+     "t": "08:20",
+     "quote": "Un caso particular es el de Erich Priebke, oficial de la SS y de la Gestapo, había sido acusado de participar en la masacre de las Fosas Ardeatinas."
+    }
+   },
+   {
+    "name": "Reinhard Kopps",
+    "role": "Oficial de inteligencia alemán radicado en Bariloche que delató a Erich Priebke",
+    "evidence": {
+     "t": "08:51",
+     "quote": "Tenemos que conocer a Reinhard Kopps, un oficial de inteligencia del ejército alemán."
+    }
+   },
+   {
+    "name": "Josef Schwammberger",
+    "role": "Comandante de campos de trabajo refugiado en Argentina y extraditado a Alemania",
+    "evidence": {
+     "t": "12:54",
+     "quote": "Josef Schwammberger, quien había sido asignado como comandante de campos de trabajo, huyó a Argentina también en 1948."
+    }
+   },
+   {
+    "name": "Walter Kutschmann",
+    "role": "Criminal de guerra nazi radicado en Argentina bajo la falsa identidad de Pedro Ricardo Olmo",
+    "evidence": {
+     "t": "13:24",
+     "quote": "Otra captura fallida fue la de Walter Kutschmann, quien se había unido al movimiento de Hitler mucho antes de que este llegase al poder."
+    }
+   },
+   {
+    "name": "Dinko Šakić",
+    "role": "Comandante del campo de concentración de Jasenovac radicado en Santa Teresita",
+    "evidence": {
+     "t": "14:57",
+     "quote": "La historia de Dinko Šakić al igual que la de Priebke también incluye a la televisión; vivió con una identidad falsa junto a su esposa e hijos durante varios años en Santa Teresita."
+    }
+   },
+   {
+    "name": "Lothar Hermann",
+    "role": "Sobreviviente del Holocausto que identificó a Adolf Eichmann en Buenos Aires",
+    "evidence": {
+     "t": "04:06",
+     "quote": "Lothar Hermann, un alemán que se había instalado en Olivos, Buenos Aires, después de haber sido prisionero de guerra en distintos campos de concentración."
+    }
+   },
+   {
+    "name": "Sam Donaldson",
+    "role": "Periodista de ABC News que descubrió a Reinhard Kopps y Erich Priebke en Bariloche",
+    "evidence": {
+     "t": "09:21",
+     "quote": "En mayo de 1994, el periodista Sam Donaldson del medio ABC News viajó hasta Bariloche para localizar a Kopps."
+    }
+   },
+   {
+    "name": "Simon Wiesenthal",
+    "role": "Cazador de nazis y fundador del Centro Simon Wiesenthal",
+    "evidence": {
+     "t": "14:25",
+     "quote": "El trabajo de Simon Wiesenthal, sobreviviente de nueve campos de exterminio y creador de la ONG Centro Wiesenthal dedicada a cazar nazis, fue clave."
+    }
+   },
+   {
+    "name": "Alois Hudal",
+    "role": "Obispo católico austríaco que facilitó la fuga de criminales nazis",
+    "evidence": {
+     "t": "07:49",
+     "quote": "Logró escapar ayudado por el obispo austríaco Alois Karl Hudal, quien colaboró en el escape de varios jerarcas nazis más."
+    }
+   },
+   {
+    "name": "Rodolfo Freude",
+    "role": "Secretario personal de Juan Domingo Perón y director de la División de Informaciones",
+    "evidence": {
+     "t": "01:30",
+     "quote": "Había una organización de la que formaban parte el alemán Rudy Freude, secretario personal de Perón y director de la División de Informaciones de su gobierno."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Wakolda (2013)",
+    "evidence": {
+     "t": "07:18",
+     "quote": "Diversos investigadores sostienen que tuvo un paso por algunas ciudades del norte [...] y también por la Patagonia, y justamente de eso habla la película Wakolda."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "El credo (2019)",
+    "evidence": {
+     "t": "19:36",
+     "quote": "Hechos que llevaron en 2018 a un histórico juicio contra varios de sus integrantes. Esa historia está explicada perfectamente en un documental llamado El credo."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Juicios de Núremberg",
+    "relation": "Procesos judiciales internacionales contra jerarcas nazis cuya fuga previa motivó la ruta de escape hacia Sudamérica.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "Los oficiales nazis que no se llegaron a suicidar fueron juzgados en los históricos juicios de Núremberg."
+    }
+   },
+   {
+    "subject": "Masacre de las Fosas Ardeatinas (1944)",
+    "relation": "Crimen de guerra por el que Erich Priebke fue localizado en Argentina y extraditado a Italia.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:51",
+     "quote": "Había sido acusado de participar en la masacre de las Fosas Ardeatinas en Italia, cuando se ejecutó con disparos en la nuca a 335 civiles italianos."
+    }
+   },
+   {
+    "subject": "Ataques de bandas neonazis en Mar del Plata (2013-2015)",
+    "relation": "Episodios recientes de violencia de ultraderecha en el país citados como derivación del nazismo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:36",
+     "quote": "Basta mencionar los violentos ataques de agrupaciones nazis ocurridos en Mar del Plata entre 2013 y 2015."
+    }
+   },
+   {
+    "subject": "Fuga de represores de la última dictadura militar argentina",
+    "relation": "Casos de militares argentinos prófugos de la justicia comparados con los métodos de escape de los criminales nazis.",
+    "self_reference": true,
+    "evidence": {
+     "t": "20:41",
+     "quote": "Te invito a ver La fuga de los represores, donde vemos cómo los militares que formaron parte de la dictadura militar argentina buscaron, al igual que los nazis, sus propias vías de escape."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Juan Domingo Perón",
+    "context": "Presidente argentino durante la llegada de varios de los jerarcas y técnicos alemanes."
+   },
+   {
+    "name": "Adolf Hitler",
+    "context": "Líder de la Alemania nazi sobre quien se desmiente el mito de haber vivido o muerto en la Patagonia."
+   },
+   {
+    "name": "Fritz Bauer",
+    "context": "Fiscal general alemán que canalizó la denuncia sobre Adolf Eichmann hacia el Mossad."
+   },
+   {
+    "name": "Rudolf Höss",
+    "context": "Comandante de Auschwitz mencionado durante el proceso a Eichmann."
+   },
+   {
+    "name": "Raanan Rein",
+    "context": "Historiador citado sobre la campaña internacional respecto a Argentina y el nazismo."
+   },
+   {
+    "name": "Alberto Rocamora",
+    "context": "Ministro del Interior argentino en 1975 que recibió la advertencia sobre la presencia de Walter Kutschmann."
+   },
+   {
+    "name": "Hermann Göring",
+    "context": "Jerarca nazi cuyas pertenencias subastadas fueron adquiridas por un coleccionista argentino."
+   },
+   {
+    "name": "Nada Luburić",
+    "context": "Esposa de Dinko Šakić requerida en extradición por crímenes en campos de concentración."
+   }
+  ]
+ }
+}

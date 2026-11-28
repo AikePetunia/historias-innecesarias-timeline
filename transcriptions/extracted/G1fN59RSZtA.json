@@ -1,0 +1,290 @@
+{
+ "meta": {
+  "video_id": "G1fN59RSZtA",
+  "video_title": "Historias Innecesarias: VIH y sida",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "885214e1829fe68c",
+  "transcript_words": 5043,
+  "seconds": 39.9,
+  "cost_usd_list": 0.2322204,
+  "input_tokens": 64412,
+  "output_tokens": 4973,
+  "extracted_at": "2026-11-26T19:27:51"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Historia del VIH y el sida",
+  "category": "ciencia",
+  "summary": "Repaso de unos cuarenta años de la epidemia de VIH/sida: el salto del virus desde los simios en África, el primer informe oficial en Estados Unidos en 1981, el estigma contra la comunidad gay y los avances científicos, desde el AZT hasta la idea de indetectable igual a intransmisible. También cuenta cómo se vivió en Argentina, con el Hospital Fernández, la Fundación Huésped, Roberto Jáuregui y las muertes de Federico Moura y Miguel Abuelo. Termina advirtiendo que hoy se usa menos el preservativo y que casi no hay campañas públicas.",
+  "start": {
+   "value": "1981-06-05",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:04",
+    "quote": "El punto bisagra se dio el 5 de junio de 1981 cuando los Centros para el Control y Prevención de Enfermedades de Estados Unidos publicaron"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Los Ángeles",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "San Francisco",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Atlanta",
+    "region": "Georgia",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Hospital Fernández",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Teatro Fénix, Flores",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Obelisco",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Camerún",
+    "region": "",
+    "country": "Camerún",
+    "main": false
+   },
+   {
+    "name": "República Democrática del Congo (ex Congo belga)",
+    "region": "",
+    "country": "República Democrática del Congo",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Pedro Cahn",
+    "role": "infectólogo, fundador de la Fundación Huésped",
+    "evidence": {
+     "t": "09:50",
+     "quote": "impulsó al infectólogo Pedro Kh a crear la Fundación Hésped"
+    }
+   },
+   {
+    "name": "Roberto Jáuregui",
+    "role": "periodista que vivía con VIH y lo hizo público; activista de campañas de concientización con Fundación Huésped",
+    "evidence": {
+     "t": "10:52",
+     "quote": "la participación del periodista Roberto Jaegy, quien rápidamente se sumó a las campañas de difusión y concientización"
+    }
+   },
+   {
+    "name": "Rock Hudson",
+    "role": "actor de Hollywood muerto de sida en 1985 tras hacer público su diagnóstico",
+    "evidence": {
+     "t": "09:12",
+     "quote": "El actor Rock Hudson, uno de los iconos de la edad de oro de Hollywood, había muerto después de haber contado públicamente que tenía sida"
+    }
+   },
+   {
+    "name": "Diana de Gales",
+    "role": "princesa que dio la mano sin guantes a un paciente con VIH y apoyó la causa",
+    "evidence": {
+     "t": "15:56",
+     "quote": "el día en que Lady D le dio la mano a un paciente con B y H sin utilizar guantes"
+    }
+   },
+   {
+    "name": "Federico Moura",
+    "role": "cantante de Virus; supo que tenía VIH en 1987 y murió en diciembre de 1988",
+    "evidence": {
+     "t": "16:27",
+     "quote": "Federico Moura, vocalista de virus"
+    }
+   },
+   {
+    "name": "Miguel Abuelo",
+    "role": "líder de Los Abuelos de la Nada (Miguel Peralta); murió en 1988 de una septicemia y vivía con VIH",
+    "evidence": {
+     "t": "17:28",
+     "quote": "Miguel Abuelo había fallecido el 26 de marzo de ese año, a 5 días de haber cumplido 42 años"
+    }
+   },
+   {
+    "name": "Ryan White",
+    "role": "adolescente hemofílico con VIH discriminado en la escuela; la ley Ryan White CARE Act lleva su nombre",
+    "evidence": {
+     "t": "19:28",
+     "quote": "fue clave el caso de Ryan White. Él era hemofílico"
+    }
+   },
+   {
+    "name": "Magic Johnson",
+    "role": "basquetbolista de los Lakers que hizo público su diagnóstico de VIH en 1991",
+    "evidence": {
+     "t": "20:59",
+     "quote": "el icónico basquetbolista Magic Johnson que dio a conocer su diagnóstico en el 91"
+    }
+   },
+   {
+    "name": "Freddie Mercury",
+    "role": "cantante de Queen, muerto en 1991 por una bronconeumonía asociada al sida",
+    "evidence": {
+     "t": "21:29",
+     "quote": "Mercury falleció por una bronconeumonía, una de las tantas enfermedades oportunistas"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Ley Nacional de Sida 23.798 (Argentina)",
+    "evidence": {
+     "t": "18:28",
+     "quote": "la sanción de la Ley Nacional de SIDA 23,798, que hasta el día de hoy garantiza la atención integral"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Ryan White CARE Act (Estados Unidos, 1990)",
+    "evidence": {
+     "t": "20:29",
+     "quote": "el Congreso de los Estados Unidos aprobó la Ryan Whitecare Act"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Ley 9.313 de 1996 (Brasil), distribución gratuita del tratamiento",
+    "evidence": {
+     "t": "18:58",
+     "quote": "En Brasil se impulsó la ley 9,313 de 1996 para garantizar la distribución gratuita del tratamiento"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Decreto 1543 de 1997 (Colombia), confidencialidad del diagnóstico",
+    "evidence": {
+     "t": "18:58",
+     "quote": "en Colombia, el decreto 1543 de 1997"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Aprobación del AZT (zidovudina), primer antirretroviral (1987)",
+    "evidence": {
+     "t": "13:53",
+     "quote": "en 1987 cuando se aprobó el AT, la primera droga antiretroviral para tratar el VIH"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Primera Conferencia Internacional sobre Sida, Atlanta (1985)",
+    "evidence": {
+     "t": "12:53",
+     "quote": "En 1985, en la ciudad norteamericana de Atlanta, se realizó la"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El Obelisco de Buenos Aires cubierto con un preservativo gigante (2005)",
+    "evidence": {
+     "t": "23:43",
+     "quote": "en 2005, cuando el obelisco en Buenos Aires fue cubierto"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Tratamiento con dos drogas propuesto por Fundación Huésped e incluido en las guías de la OMS",
+    "evidence": {
+     "t": "28:19",
+     "quote": "La Fundación Hésped fue quien postuló que era posible tratar al VIH con dos drogas en lugar de tres"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Pandemia de COVID-19 (2020)",
+    "relation": "Se la usa como ejemplo cercano de otra enfermedad que pasó de los animales a los humanos, como el VIH.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "tras la experiencia cercana de la pandemia de COVID-19, el origen de estas enfermedades muchas veces se encuentra en la naturaleza"
+    }
+   },
+   {
+    "subject": "Muerte de Federico Moura (1988)",
+    "relation": "Su muerte por sida fue un punto de quiebre en cómo los medios argentinos hablaban del VIH.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:27",
+     "quote": "El líder de virus supo que tenía VIH en 1987 en un momento de enorme popularidad"
+    }
+   },
+   {
+    "subject": "Muerte de Miguel Abuelo (1988)",
+    "relation": "Murió de una septicemia mientras vivía con VIH, y sus médicos salieron a negar públicamente que la causa fuera el sida.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:58",
+     "quote": "queremos aclarar que el paciente Miguel Peralta no falleció del síndrome de inmunodeficiencia adquirida"
+    }
+   },
+   {
+    "subject": "Muerte de Freddie Mercury (1991)",
+    "relation": "Murió por una enfermedad oportunista del sida un día después de hacer público su diagnóstico.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:29",
+     "quote": "apenas 24 horas después de que contara públicamente el diagnóstico que le habían dado"
+    }
+   },
+   {
+    "subject": "Muerte de Diana de Gales (1997)",
+    "relation": "Apoyó en público a las personas con VIH hasta poco antes de morir.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:56",
+     "quote": "Diana mantendría su apoyo público a la causa hasta poco antes de su muerte"
+    }
+   }
+  ],
+  "doubts": "Los subtítulos deforman varios nombres; los corregí así: «Wésped/Hésped» es Fundación Huésped, «Pedro Kh» es Pedro Cahn, «Roberto Jaegy» es Roberto Jáuregui, «Instituto Pasteor» es Instituto Pasteur, «Western Blood» es Western Blot, «ácidobudina/AT/ZT» es zidovudina (AZT), «Caposi» es Kaposi, «Anucida» es ONUSIDA y «National Gate Task Force» es National Gay Task Force (el video no nombra a su exdirector). El video no da el año de la Ley 23.798 (es de 1990) ni el del gesto de Lady Di. La muerte de Miguel Abuelo se ubica en 1988 solo por el contexto («ese año»). La cifra «40,000ones» de 2023 seguramente es 40 millones. Los 422 casos y 159 muertes atribuidos a 1981 pueden corresponder a un período más largo. Tampoco se nombra al presidente argentino que participó en una campaña.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Ronald Reagan",
+    "context": "presidente de Estados Unidos; mencionó el sida por primera vez en 1987"
+   }
+  ]
+ }
+}

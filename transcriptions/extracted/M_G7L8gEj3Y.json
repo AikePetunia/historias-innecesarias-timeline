@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "video_id": "M_G7L8gEj3Y",
+  "video_title": "EL LOCO DEL MARTILLO - Anibal Gonzalez Higonet",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1bb0f172e87440be",
+  "transcript_words": 1383,
+  "seconds": 15.4,
+  "cost_usd_list": null,
+  "input_tokens": 4565,
+  "output_tokens": 1902,
+  "extracted_at": "2026-11-26T20:48:34"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Aníbal González Higonet, «el loco del martillo»",
+  "category": "crimen",
+  "summary": "A comienzos de 1963, una serie de violentos ataques nocturnos a martillazos contra mujeres solas sembró el pánico en Lomas del Mirador. El autor de los robos y homicidios fue capturado poco después y recibió una condena a prisión perpetua que lo mantuvo más de cuatro décadas en la cárcel.",
+  "start": {
+   "value": "1963-01",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:31",
+    "quote": "Durante enero de 1963 muchas mujeres comenzaron a denunciar que mientras éstas dormían un hombre ingresaba a sus casas y las atacaba con un martillo."
+   }
+  },
+  "end": {
+   "value": "1967-04-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:01",
+    "quote": "El 12 de abril de 1967 Higonet es condenado a prisión perpetua."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Lomas del Mirador",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Puerto Madero",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Aníbal González Higonet",
+    "role": "asesino en serie condenado por los ataques y homicidios",
+    "evidence": {
+     "t": "02:01",
+     "quote": "El lunes 26 de marzo de 1963 dos policías detienen a Aníbal Higonet que seguía robando era carterista y se dan cuenta de que cumplía los mismos rasgos que el identikit."
+    }
+   },
+   {
+    "name": "Emilia Ortiz",
+    "role": "primera víctima sobreviviente en denunciar el ataque",
+    "evidence": {
+     "t": "00:31",
+     "quote": "La primera en denunciarlo fue Emilia Ortiz que se desmayó a raíz de estos golpes y cuando se despertó se dio cuenta de que le faltaba bastante dinero."
+    }
+   },
+   {
+    "name": "Rosa de Grosso",
+    "role": "primera víctima mortal de la seguidilla de ataques",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Más específicamente el 8 de marzo de 1963 un hombre mató a golpes a Rosa de Grosso."
+    }
+   },
+   {
+    "name": "Nelly Fernández",
+    "role": "víctima asesinada a golpes de martillo",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Tan solo un día después a Nelly Fernández los tres crímenes tenían algo en común y se unían a los otros nueve crímenes todas eran mujeres."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Carlos Eduardo Robledo Puch",
+    "relation": "Se lo compara por el tiempo excepcional cumplido bajo régimen de prisión perpetua en Argentina y la cobertura mediática de la revista Así.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:31",
+     "quote": "Había revistas que le dedicaban ediciones enteras como la revista Así, que muchos años después iba a dedicarle varias ediciones a Robledo Puch como esta que compré para hacer el video especial de él."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribió 'rosa negros o' en lugar de Rosa de Grosso, y omite el nombre de pila de la víctima de apellido González del 22 de marzo.",
+  "status": "resuelto",
+  "status_note": "Higonet confesó los ataques, fue condenado a prisión perpetua en 1967 y cumplió 43 años de reclusión antes de ser liberado en 2006.",
+  "mentioned_people": [
+   {
+    "name": "Cayetano Santos Godino",
+    "context": "Mencionado al inicio como ejemplo de asesino serial célebre en la historia criminal argentina («el Petiso Orejudo»)."
+   },
+   {
+    "name": "Arquímedes Puccio",
+    "context": "Mencionado al inicio como referencia de criminales argentinos ampliamente recordados."
+   }
+  ]
+ }
+}

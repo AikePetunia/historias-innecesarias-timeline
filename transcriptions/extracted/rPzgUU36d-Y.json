@@ -1,0 +1,568 @@
+{
+ "meta": {
+  "video_id": "rPzgUU36d-Y",
+  "video_title": "Historias Innecesarias: Exorcismos",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3c8f5bc3b3535f2a",
+  "transcript_words": 6894,
+  "seconds": 64.1,
+  "cost_usd_list": 0.3331004,
+  "input_tokens": 69047,
+  "output_tokens": 8163,
+  "extracted_at": "2026-11-26T19:29:36"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Exorcismos: historia del rito y sus casos",
+  "category": "historia",
+  "summary": "Recorrido por la creencia en la posesión en distintas culturas y por cómo la Iglesia Católica convirtió el exorcismo en un rito oficial, del Rituale Romanum de 1614 a la revisión de 1999. Repasa casos famosos y muertes en exorcismos, el efecto de la novela y la película El exorcista, y lo que hoy dicen la psiquiatría y la antropología sobre la posesión.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "08:26",
+    "quote": "en 1614 se publicó por primera vez un ritual oficial de exorcismo"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Vaticano",
+    "region": "Roma",
+    "country": "Ciudad del Vaticano",
+    "main": true
+   },
+   {
+    "name": "Loudun",
+    "region": "Nueva Aquitania",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Umzinto",
+    "region": "KwaZulu-Natal",
+    "country": "Sudáfrica",
+    "main": false
+   },
+   {
+    "name": "Earling",
+    "region": "Iowa",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Manila",
+    "region": "Metro Manila",
+    "country": "Filipinas",
+    "main": false
+   },
+   {
+    "name": "Diócesis de Würzburg",
+    "region": "Baviera",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Villaguay",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Convento de Tanacu",
+    "region": "Vaslui",
+    "country": "Rumania",
+    "main": false
+   },
+   {
+    "name": "Nueva Zelanda",
+    "region": "",
+    "country": "Nueva Zelanda",
+    "main": false
+   },
+   {
+    "name": "Nicaragua",
+    "region": "",
+    "country": "Nicaragua",
+    "main": false
+   },
+   {
+    "name": "Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Urbain Grandier",
+    "role": "sacerdote acusado por las monjas de Loudun, quemado vivo por brujería en 1634",
+    "evidence": {
+     "t": "10:28",
+     "quote": "en 1634, Grandier fue condenado por brujería y quemado vivo"
+    }
+   },
+   {
+    "name": "Jeanne des Anges",
+    "role": "madre superiora ursulina de Loudun que acusó a Grandier",
+    "evidence": {
+     "t": "09:57",
+     "quote": "la madre superiora Jean de Sans, dijo ver en sus visiones al sacerdote local"
+    }
+   },
+   {
+    "name": "Clara Germana Cele",
+    "role": "joven de 16 años exorcizada en 1906 en Sudáfrica",
+    "evidence": {
+     "t": "12:33",
+     "quote": "se realizó el exorcismo de Clara Germana Cele, una joven de 16 años"
+    }
+   },
+   {
+    "name": "Emma Schmidt (Anna Ecklund)",
+    "role": "mujer exorcizada en un convento en 1928",
+    "evidence": {
+     "t": "13:36",
+     "quote": "el caso de Emma Schmidh, conocida como Ana Eklund"
+    }
+   },
+   {
+    "name": "Ronald Edwin Hunkeler (Roland Doe)",
+    "role": "adolescente exorcizado en 1949, caso que inspiró El exorcista",
+    "evidence": {
+     "t": "14:08",
+     "quote": "en 1949, se llevó a cabo el exorcismo de Ronald Edwin Hank"
+    }
+   },
+   {
+    "name": "Edward Hughes",
+    "role": "sacerdote del primer intento de exorcismo de Roland Doe",
+    "evidence": {
+     "t": "14:39",
+     "quote": "El primer intento de exorcismo estuvo a cargo del sacerdote Edward Huges"
+    }
+   },
+   {
+    "name": "Luther Schulze",
+    "role": "pastor luterano que escribió a la Universidad de Duke por el caso Roland Doe",
+    "evidence": {
+     "t": "14:39",
+     "quote": "el pastor luterano Luther Schulz escribió el laboratorio de parapsicología de la Universidad de Duke"
+    }
+   },
+   {
+    "name": "William Peter Blatty",
+    "role": "autor de la novela El exorcista, basada en el caso de 1949",
+    "evidence": {
+     "t": "16:42",
+     "quote": "conoció al escritor William Peter Bloody"
+    }
+   },
+   {
+    "name": "William Friedkin",
+    "role": "director de la película El exorcista y del documental sobre Amorth",
+    "evidence": {
+     "t": "18:18",
+     "quote": "la adaptación a película del exorcista dirigida por William Fredkin"
+    }
+   },
+   {
+    "name": "Clarita Villanueva",
+    "role": "detenida de 17 años que dijo ser atacada por demonios en Manila en 1953",
+    "evidence": {
+     "t": "15:40",
+     "quote": "Clarita Villanueva, una joven de 17 años que vivía en condiciones de pobreza"
+    }
+   },
+   {
+    "name": "Arsenio Lacson",
+    "role": "alcalde de Manila, testigo del caso Clarita Villanueva",
+    "evidence": {
+     "t": "16:10",
+     "quote": "El alcalde del lugar, Arsenio Laxon, observó cómo aparecían mordeduras"
+    }
+   },
+   {
+    "name": "Lester Sumrall",
+    "role": "evangelista estadounidense que oró por Clarita Villanueva",
+    "evidence": {
+     "t": "16:10",
+     "quote": "el evangelista estadounidense Lester Samrell oró por ella durante 3 días"
+    }
+   },
+   {
+    "name": "Michael Taylor",
+    "role": "carnicero exorcizado en 1974 que luego mató a su esposa",
+    "evidence": {
+     "t": "22:01",
+     "quote": "el carnicero Michael Taylor, miembro de una comunidad cristiana, fue sometido a un exorcismo"
+    }
+   },
+   {
+    "name": "Peter Vincent",
+    "role": "sacerdote anglicano que exorcizó a Michael Taylor",
+    "evidence": {
+     "t": "22:01",
+     "quote": "el sacerdote anglicano Peter Vincent"
+    }
+   },
+   {
+    "name": "Raymond Smith",
+    "role": "pastor metodista que exorcizó a Michael Taylor",
+    "evidence": {
+     "t": "22:01",
+     "quote": "el pastor metodista Raymond Smith"
+    }
+   },
+   {
+    "name": "Anneliese Michel",
+    "role": "joven alemana muerta en 1976 tras unos 67 exorcismos",
+    "evidence": {
+     "t": "22:32",
+     "quote": "la familia de Anelis Michelle, de 23 años, estaba convencida de que la joven estaba poseída"
+    }
+   },
+   {
+    "name": "Ernst Alt",
+    "role": "sacerdote exorcista de Anneliese Michel, condenado por homicidio negligente",
+    "evidence": {
+     "t": "23:03",
+     "quote": "Los sacerdotes Ernst Alt y Arnold Ren grabaron la mayor parte de las sesiones"
+    }
+   },
+   {
+    "name": "Arnold Renz",
+    "role": "sacerdote exorcista de Anneliese Michel, condenado por homicidio negligente",
+    "evidence": {
+     "t": "23:03",
+     "quote": "Los sacerdotes Ernst Alt y Arnold Ren grabaron la mayor parte de las sesiones"
+    }
+   },
+   {
+    "name": "Ed Warren",
+    "role": "demonólogo, participó en los casos David Glatzel y Maurice Theriault",
+    "evidence": {
+     "t": "24:08",
+     "quote": "los conocidos demonólogos Ed y Lorin Warren, los de las películas del conjuro"
+    }
+   },
+   {
+    "name": "Lorraine Warren",
+    "role": "demonóloga, participó en los casos David Glatzel y Maurice Theriault",
+    "evidence": {
+     "t": "24:08",
+     "quote": "los conocidos demonólogos Ed y Lorin Warren"
+    }
+   },
+   {
+    "name": "David Glatzel",
+    "role": "niño de 11 años sometido a un ritual de liberación en 1980",
+    "evidence": {
+     "t": "24:08",
+     "quote": "realizaron un ritual de liberación sobre David Glatzel, de 11 años"
+    }
+   },
+   {
+    "name": "Maurice Theriault",
+    "role": "agricultor exorcizado en 1985 ante los Warren",
+    "evidence": {
+     "t": "24:39",
+     "quote": "el agricultor Mauriz Theriult fue sometido a un exorcismo"
+    }
+   },
+   {
+    "name": "Joan Vollmer",
+    "role": "australiana con esquizofrenia muerta en una liberación pentecostal en 1993",
+    "evidence": {
+     "t": "26:14",
+     "quote": "la australiana John Bolmer, quien sufría de esquizofrenia, abandonó la medicación"
+    }
+   },
+   {
+    "name": "Teresa de Calcuta",
+    "role": "exorcizada en 1996 durante una internación",
+    "evidence": {
+     "t": "27:16",
+     "quote": "fue la propia madre Teresa de Calcuta quien fue exorcizada"
+    }
+   },
+   {
+    "name": "Henry D'Souza",
+    "role": "arzobispo que ordenó el exorcismo de la Madre Teresa",
+    "evidence": {
+     "t": "27:46",
+     "quote": "el arzobispo Henry de Souza pidió a un sacerdote que rezara una oración de exorcismo"
+    }
+   },
+   {
+    "name": "Juan Pablo II",
+    "role": "papa que ordenó revisar el ritual de exorcismo en 1998",
+    "evidence": {
+     "t": "28:16",
+     "quote": "en 1998 cuando Juan Pablo II ordenó revisar y actualizar el ritual de exorcismo"
+    }
+   },
+   {
+    "name": "Kum Ok Lee (Joanna Lee)",
+    "role": "integrante de la secta Lord of All muerta en un exorcismo en 2000",
+    "evidence": {
+     "t": "28:46",
+     "quote": "Johanna Lee, también llamada Kum O. Lee, integrante de la secta Lord of All"
+    }
+   },
+   {
+    "name": "Luke Lee",
+    "role": "pastor condenado por homicidio por la muerte de Kum Ok Lee",
+    "evidence": {
+     "t": "29:17",
+     "quote": "Luke Lee fue condenado por homicidio y deportado a Corea del Sur"
+    }
+   },
+   {
+    "name": "Daniel Corogeanu",
+    "role": "sacerdote ortodoxo del exorcismo mortal de Tanacu en 2005",
+    "evidence": {
+     "t": "29:47",
+     "quote": "el sacerdote Daniel Corogenau y cuatro monjas ataron a Maricina Irina Cornicia"
+    }
+   },
+   {
+    "name": "Maricica Irina Cornici",
+    "role": "monja muerta en el exorcismo de Tanacu",
+    "evidence": {
+     "t": "29:47",
+     "quote": "ataron a Maricina Irina Cornicia. una cruz"
+    }
+   },
+   {
+    "name": "Janet Moses",
+    "role": "joven neozelandesa ahogada en un ritual maorí en 2007",
+    "evidence": {
+     "t": "30:18",
+     "quote": "la joven Janet Moses en Nueva Zelanda murió ahogada"
+    }
+   },
+   {
+    "name": "Francisco",
+    "role": "papa al que se le atribuyó falsamente un exorcismo en 2013",
+    "evidence": {
+     "t": "30:48",
+     "quote": "el Papa Francisco rezó sobre un joven en silla de ruedas"
+    }
+   },
+   {
+    "name": "Gabriele Amorth",
+    "role": "exorcista de Roma, fundador de la Asociación Internacional de Exorcistas",
+    "evidence": {
+     "t": "31:19",
+     "quote": "la Asociación Internacional de Exorcistas, fundada por el padre Gabriel Amort"
+    }
+   },
+   {
+    "name": "Vilma Trujillo",
+    "role": "joven quemada en una hoguera durante un exorcismo en Nicaragua en 2017",
+    "evidence": {
+     "t": "32:54",
+     "quote": "la joven Vilma Trujillo fue acusada de posesión por miembros de una iglesia pentecostal"
+    }
+   },
+   {
+    "name": "Juan Gregorio Rocha Romero",
+    "role": "pastor de la iglesia Visión Celestial condenado por la muerte de Vilma Trujillo",
+    "evidence": {
+     "t": "33:25",
+     "quote": "Juan Gregorio Rocha, el pastor de la iglesia Visión Celestial"
+    }
+   },
+   {
+    "name": "José Alfredo Silva",
+    "role": "juez quinto penal de audiencias en el caso Vilma Trujillo",
+    "evidence": {
+     "t": "33:58",
+     "quote": "El juez quinto penal de audiencias, José Alfredo Silva, mantuvo la medida cautelar"
+    }
+   },
+   {
+    "name": "León XIV",
+    "role": "papa que envió un mensaje a exorcistas reunidos en Roma en 2025",
+    "evidence": {
+     "t": "34:29",
+     "quote": "el Papa León XIV envió un mensaje oficial a unos 300 exorcistas reunidos en Roma"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "El exorcista, novela de William Peter Blatty (1971)",
+    "evidence": {
+     "t": "17:13",
+     "quote": "Así nació el exorcista, publicada en 1971"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "El exorcista (1973), de William Friedkin, nominada a 10 premios Óscar",
+    "evidence": {
+     "t": "20:23",
+     "quote": "liderando las recaudaciones de ese año y siendo nominada a 10 premios Óscar"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "El exorcista del Papa, basada en Gabriele Amorth",
+    "evidence": {
+     "t": "31:50",
+     "quote": "en él está basada la película El exorcista del Papa"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental de William Friedkin sobre un exorcismo de Amorth (2017)",
+    "evidence": {
+     "t": "31:50",
+     "quote": "En 2017 se estrenó un documental dirigido por William Friedkin"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Saga El conjuro, basada en Ed y Lorraine Warren",
+    "evidence": {
+     "t": "24:08",
+     "quote": "Ed y Lorin Warren, los de las películas del conjuro"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Las tardes del sol, las noches del agua, de Fito Páez",
+    "evidence": {
+     "t": "26:45",
+     "quote": "Fito Páez, al escuchar la historia compuso las tardes del sol, las noches del agua"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Libro de Lester Sumrall sobre el caso Clarita Villanueva",
+    "evidence": {
+     "t": "16:42",
+     "quote": "Tiempo después, Lester escribió un libro al respecto"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Rituale Romanum (1614), primer ritual oficial de exorcismo",
+    "evidence": {
+     "t": "08:26",
+     "quote": "Formaba parte del ritual romanum"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Exorcismo de Gina televisado por ABC (1991), visto por unos 29 millones",
+    "evidence": {
+     "t": "25:42",
+     "quote": "unas 29 millones de personas vieron ese programa"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Posesiones de Loudun y ejecución de Urbain Grandier (1632-1634)",
+    "relation": "Primer gran caso en que se usó el Rituale Romanum, convertido en espectáculo público y proceso político",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:27",
+     "quote": "en 1632, el ritual se volvió protagonista de uno de los casos más famosos de la época"
+    }
+   },
+   {
+    "subject": "Exorcismo de Roland Doe (1949)",
+    "relation": "Caso real que inspiró la novela y la película El exorcista, que dispararon los pedidos de exorcismo",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:39",
+     "quote": "Este caso inspiraría un libro que a su vez inspiraría una película"
+    }
+   },
+   {
+    "subject": "Caso Anneliese Michel (1975-1978)",
+    "relation": "Muerte tras exorcismos autorizados por un obispo; los sacerdotes fueron condenados por homicidio negligente",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:08",
+     "quote": "los acusados fueron declarados culpables de homicidio negligente"
+    }
+   },
+   {
+    "subject": "Lobotomías",
+    "relation": "Uno de los tratamientos médicos con que se pasaron a tratar casos antes atribuidos a posesión",
+    "self_reference": true,
+    "evidence": {
+     "t": "12:01",
+     "quote": "incluso lobotomías, tópico ya hablado en este canal"
+    }
+   },
+   {
+    "subject": "Exorcismo de Tanacu (2005)",
+    "relation": "Muerte de una monja ortodoxa atada a una cruz durante un exorcismo",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:47",
+     "quote": "el convento ortodoxo de Tenaku, Rumania"
+    }
+   },
+   {
+    "subject": "Asesinato de Vilma Trujillo (2017)",
+    "relation": "Joven quemada en un exorcismo pentecostal en Nicaragua, con condena para el pastor",
+    "self_reference": false,
+    "evidence": {
+     "t": "32:54",
+     "quote": "fue atada y quemada en una hoguera durante un exorcismo causándole la muerte"
+    }
+   },
+   {
+    "subject": "Caso de posesión en Villaguay, Entre Ríos (1993)",
+    "relation": "Caso argentino de supuesta posesión que habría inspirado una canción de Fito Páez",
+    "self_reference": false,
+    "evidence": {
+     "t": "26:14",
+     "quote": "se dio un caso de posesión demoníaca en Villaguayi Entre Ríos"
+    }
+   }
+  ],
+  "doubts": "Varios nombres vienen deformados por el subtitulado y los corregí: \"Jean de Sans\" es Jeanne des Anges; \"Lun\" es Loudun; \"Richelu\" es Richelieu; \"Jeraza\" es Gerasa; \"Uncinto\" es Umzinto; \"Trena\" sería Earling (Iowa); \"Hank Heller\" es Hunkeler; \"Bloody\" es Blatty; \"Samrell\" es Sumrall; \"Laxon\" es Lacson; \"Vanila\" es Manila; \"Bursburgo\" es Würzburg; \"Ren\" es Renz; \"Flesman\" sería Fleischmann; \"Lorin\" es Lorraine; \"Mauriz Theriult\" es Maurice Theriault; \"John/Johan Bolmer\" sería Joan Vollmer; \"Henry de Souza\" es Henry D'Souza; \"Tenaku\" es Tanacu; \"Corogenau\" es Corogeanu; \"Maricina Irina Cornicia\" es Maricica Irina Cornici. El video comete errores de fecha: dice \"siglo I\" para los exorcistas como orden menor (probablemente siglo III), ubica la Reforma protestante en el siglo XV (fue en el XVI) y la Ilustración en el siglo XVII (probablemente XVIII). El supuesto trabajo de Hunkeler en la NASA para las misiones Apolo es dudoso. No se dice en qué fecha ni con qué penas terminó el caso de Vilma Trujillo; solo que la lectura de sentencia era un jueves 9 de mayo, sin año. La identidad de \"María\" de Villaguay y el vínculo con Fito Páez se presentan como \"supuestos\".",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Cardenal Richelieu",
+    "context": "enemigo político de Urbain Grandier"
+   },
+   {
+    "name": "Martín Lutero",
+    "context": "reformador que denunció los exorcismos"
+   },
+   {
+    "name": "Santo Tomás de Aquino",
+    "context": "teólogo que dio base doctrinal a la posesión"
+   },
+   {
+    "name": "Fito Páez",
+    "context": "habría compuesto una canción inspirada en el caso de Villaguay"
+   },
+   {
+    "name": "Adolf Hitler",
+    "context": "uno de los demonios que se atribuían a Anneliese Michel"
+   }
+  ]
+ }
+}

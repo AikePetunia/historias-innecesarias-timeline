@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "video_id": "7X68BZaoR2Q",
+  "video_title": "El ABOGADO más PELIGROSO - Gabriel Novaro",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b0c4879dbd0e7e05",
+  "transcript_words": 1686,
+  "seconds": 16.9,
+  "cost_usd_list": null,
+  "input_tokens": 4933,
+  "output_tokens": 1897,
+  "extracted_at": "2026-11-26T20:47:53"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso de Gabriel Novaro y el tiroteo en Barrio Parque",
+  "category": "crimen",
+  "summary": "Un abogado y financista con un estilo de vida extravagante y conflictivo acumuló denuncias de sus vecinos en Barrio Parque. Cuando las fuerzas de seguridad intentaron desarmarlo, se atrincheró fuertemente armado en su mansión y protagonizó un violento tiroteo.",
+  "start": {
+   "value": "2007-05",
+   "precision": "mes",
+   "evidence": {
+    "t": "02:32",
+    "quote": "dispararle a las cámaras de seguridad de este vecino y por ese hecho fue procesado en mayo de 2007"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "07:09",
+    "quote": "las denuncias que tenía en su contra jamás prosperaron justamente por eso de que fue declarado inimputable"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Barrio Parque",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Puerto Madero",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Gabriel Novaro",
+    "role": "abogado que se atrincheró y se enfrentó a tiros con el GEOF",
+    "evidence": {
+     "t": "00:00",
+     "quote": "un abogado llamado gabriel novaro tenía muchísima plata y le gustaba ostentar de esos lujos"
+    }
+   },
+   {
+    "name": "Virginia Kelm",
+    "role": "pareja de Novaro presente durante el allanamiento y enfrentamiento",
+    "evidence": {
+     "t": "07:09",
+     "quote": "quien era su novia virginia kelm que era una modelo bastante conocida de la agencia de pancho dotto"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtítulo transcribe erróneamente 'alrededor' en 03:04 en referencia al RENAR (Registro Nacional de Armas).",
+  "status": "resuelto",
+  "status_note": "Novaro fue declarado inimputable y por eso las denuncias en su contra no prosperaron.",
+  "mentioned_people": [
+   {
+    "name": "Diego Maradona",
+    "context": "exfutbolista al que Novaro afirmaba haberle comprado una Ferrari"
+   },
+   {
+    "name": "Lenny Kravitz",
+    "context": "músico al que Novaro aseguraba haberle vendido un auto de lujo"
+   },
+   {
+    "name": "Pancho Dotto",
+    "context": "representante de modelos de cuya agencia formaba parte la pareja de Novaro"
+   }
+  ]
+ }
+}

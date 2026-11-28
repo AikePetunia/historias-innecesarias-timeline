@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "video_id": "lGAYMzWyIMo",
+  "video_title": "Historias Innecesarias: Los Mosquitos",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "edcd7fe360de49c8",
+  "transcript_words": 3566,
+  "seconds": 18.0,
+  "cost_usd_list": null,
+  "input_tokens": 7537,
+  "output_tokens": 1788,
+  "extracted_at": "2026-11-26T20:19:11"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Los mosquitos",
+  "category": "ciencia",
+  "summary": "Un repaso exhaustivo sobre la biología y evolución de los mosquitos, considerados los animales más letales del planeta por su rol como vectores de virus y parásitos. Explora su expansión global, su llegada a América y los brotes históricos de dengue hasta la crisis sanitaria contemporánea, detallando métodos de prevención y desmintiendo mitos populares.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Argentina y varios países más no solo de América Latina sino también de Asia Europa y África están atravesando una de las peores crisis de dengue."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "21:31",
+    "quote": "Son muy importantes las medidas que llevamos a cabo cada uno de nosotros eliminar criaderos en casa usar repelente y consultar rápidamente al médico."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Juan Finlay",
+    "role": "médico y epidemiólogo cubano que identificó al mosquito Aedes aegypti como transmisor de enfermedades",
+    "evidence": {
+     "t": "12:49",
+     "quote": "El Médico cubano Carlos Juan finl fue el primero en identificar al mosquito aedes aipt como transmisor de enfermedades."
+    }
+   },
+   {
+    "name": "Ren Kimura",
+    "role": "microbiólogo japonés que aisló el virus del dengue por primera vez en 1943",
+    "evidence": {
+     "t": "12:49",
+     "quote": "y en 1943 los científicos renk mura y susumu J lograron aislar el virus del dengue por primera vez durante una epidemia en nagasaki."
+    }
+   },
+   {
+    "name": "Susumu Hotta",
+    "role": "virólogo japonés que aisló el virus del dengue junto a Ren Kimura",
+    "evidence": {
+     "t": "12:49",
+     "quote": "y en 1943 los científicos renk mura y susumu J lograron aislar el virus del dengue por primera vez durante una epidemia en nagasaki."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Plaga de langostas",
+    "relation": "Se compara la influencia del cambio climático y las alteraciones en temperatura y precipitaciones entre las plagas de langostas y la proliferación de mosquitos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "21:00",
+     "quote": "Al igual que como vimos con las langostas los cambios significativ activos en las temperaturas la sequía y los patrones de precipitaciones favorecen al mosquito transmisor."
+    }
+   }
+  ],
+  "doubts": "En [12:49], los nombres de los científicos japoneses aparecen transcriptos erróneamente como 'renk mura y susumu J'; corresponden históricamente a Ren Kimura y Susumu Hotta. En [05:36] se reproduce un audio en inglés atribuible al Dalai Lama comentando una anécdota sobre dejarse picar por un mosquito, pero su identidad no es explicitada en la locución.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Bill Gates",
+    "context": "Mencionado para desmentir teorías conspirativas sobre su relación con la invasión de mosquitos a través del financiamiento de proyectos biotecnológicos."
+   }
+  ]
+ }
+}

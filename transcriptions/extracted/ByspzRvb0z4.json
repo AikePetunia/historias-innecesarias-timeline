@@ -1,0 +1,355 @@
+{
+ "meta": {
+  "video_id": "ByspzRvb0z4",
+  "video_title": "Historias Innecesarias: Safaris Humanos en Sarajevo",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "903aa890a053201d",
+  "transcript_words": 4905,
+  "seconds": 63.3,
+  "cost_usd_list": 0.25060439999999995,
+  "input_tokens": 20134,
+  "output_tokens": 6810,
+  "extracted_at": "2026-11-26T11:54:46"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los «safaris humanos» en el sitio de Sarajevo",
+  "category": "crimen",
+  "summary": "Durante el sitio de Sarajevo (1992-1996), francotiradores serbobosnios atacaron a civiles desde las colinas y los edificios que rodeaban la ciudad. Treinta años después, una denuncia presentada en Milán sostuvo que entre los tiradores también había extranjeros ricos, sobre todo italianos, que pagaban por ir a dispararle a la gente. El video repasa la guerra, las condenas a los generales y la investigación italiana, con sus sospechosos, sus testimonios contradictorios y las críticas que pusieron en duda el relato.",
+  "start": {
+   "value": "1992-04-05",
+   "precision": "dia",
+   "evidence": {
+    "t": "08:06",
+    "quote": "El sitio de Sarajevo duró 1425 días, del 5 de abril de 1992 al 29 de febrero de 1996."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "28:25",
+    "quote": "En Milán sigue habiendo cinco investigados y ningún acusado"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Sarajevo",
+    "region": "",
+    "country": "Bosnia y Herzegovina",
+    "main": true
+   },
+   {
+    "name": "Sniper Alley (avenida de los francotiradores), Sarajevo",
+    "region": "",
+    "country": "Bosnia y Herzegovina",
+    "main": false
+   },
+   {
+    "name": "Hotel Holiday Inn, Sarajevo",
+    "region": "",
+    "country": "Bosnia y Herzegovina",
+    "main": false
+   },
+   {
+    "name": "Cementerio judío de Sarajevo",
+    "region": "",
+    "country": "Bosnia y Herzegovina",
+    "main": false
+   },
+   {
+    "name": "Mercado de Markale, Sarajevo",
+    "region": "",
+    "country": "Bosnia y Herzegovina",
+    "main": false
+   },
+   {
+    "name": "Pale",
+    "region": "República Srpska",
+    "country": "Bosnia y Herzegovina",
+    "main": false
+   },
+   {
+    "name": "Belgrado",
+    "region": "",
+    "country": "Serbia",
+    "main": false
+   },
+   {
+    "name": "Milán",
+    "region": "Lombardía",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Trento",
+    "region": "Trentino-Alto Adigio",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Trieste",
+    "region": "Friuli-Venecia Julia",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Génova",
+    "region": "Liguria",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "La Haya",
+    "region": "Holanda Meridional",
+    "country": "Países Bajos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Dženana Sokolović",
+    "role": "madre herida por el mismo disparo que mató a su hijo en Sniper Alley",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Djenana Sokolovic camina con sus dos hijos, Enida de 8 años y Nermin de 7"
+    }
+   },
+   {
+    "name": "Nermin Divović",
+    "role": "víctima, niño de 7 años muerto por un francotirador el 18 de noviembre de 1994",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Nermin murió camino al hospital."
+    }
+   },
+   {
+    "name": "Radovan Karadžić",
+    "role": "líder de los serbios de Bosnia; condenado a prisión perpetua, entre otras cosas por el terror contra Sarajevo",
+    "evidence": {
+     "t": "17:48",
+     "quote": "detuvieron en Belgrado a Radovan, que llevaba años prófugo viviendo con otro nombre"
+    }
+   },
+   {
+    "name": "Ratko Mladić",
+    "role": "general del ejército serbobosnio que dirigió el cerco; condenado a perpetua y muerto preso en La Haya en 2026",
+    "evidence": {
+     "t": "27:23",
+     "quote": "murió internado en la Haya y todavía preso de la ONU el general Ratko Mladic"
+    }
+   },
+   {
+    "name": "Stanislav Galić",
+    "role": "general al mando del cerco desde 1992; condenado por el TPIY por aterrorizar a la población civil",
+    "evidence": {
+     "t": "15:46",
+     "quote": "Al general Galic lo detuvieron soldados de la OTAN en 1999"
+    }
+   },
+   {
+    "name": "Dragomir Milošević",
+    "role": "general que reemplazó a Galić al frente del cerco; condenado a 29 años",
+    "evidence": {
+     "t": "16:46",
+     "quote": "El general que había reemplazado a Galic al frente del cerco se entregó en 2004."
+    }
+   },
+   {
+    "name": "John Jordan",
+    "role": "estadounidense a cargo de una ONG de bomberos voluntarios; declaró ante el TPIY haber visto «tiradores turistas»",
+    "evidence": {
+     "t": "16:46",
+     "quote": "un estadounidense llamado John Jordan. Él dirigía una ONG de bomberos voluntarios"
+    }
+   },
+   {
+    "name": "Eduard Limónov",
+    "role": "escritor ruso filmado por la BBC disparando una ametralladora hacia Sarajevo",
+    "evidence": {
+     "t": "10:08",
+     "quote": "Ellos filmaron un escritor ruso, Eduard Limonov"
+    }
+   },
+   {
+    "name": "Edin Subašić",
+    "role": "ex analista de la inteligencia militar bosnia; testigo clave del relato del prisionero serbio y los italianos",
+    "evidence": {
+     "t": "11:09",
+     "quote": "Edin Subasic, un ex analista de la inteligencia militar bosnia"
+    }
+   },
+   {
+    "name": "Miran Zupanič",
+    "role": "director esloveno del documental Sarajevo Safari",
+    "evidence": {
+     "t": "18:21",
+     "quote": "director esloveno Miran Zupančič, que ya había hecho documentales sobre Bosnia"
+    }
+   },
+   {
+    "name": "Ezio Gavazzeni",
+    "role": "escritor milanés que presentó la denuncia en la fiscalía de Milán y escribió un libro sobre el tema",
+    "evidence": {
+     "t": "19:53",
+     "quote": "un escritor de Milán llamado Ezio Gabaseni"
+    }
+   },
+   {
+    "name": "Suada Dilberović",
+    "role": "estudiante de medicina muerta en la manifestación por la paz del 5 de abril de 1992",
+    "evidence": {
+     "t": "04:12",
+     "quote": "Suada, una estudiante de medicina de 23 años, murió en el lugar"
+    }
+   },
+   {
+    "name": "Olga Sučić",
+    "role": "madre de dos chicos, muerta en la manifestación por la paz del 5 de abril de 1992",
+    "evidence": {
+     "t": "04:12",
+     "quote": "Olga, de 33, madre de dos chicos, murió camino al hospital"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Sarajevo Safari (2022), de Miran Zupanič",
+    "evidence": {
+     "t": "18:21",
+     "quote": "estrenó un documental llamado Sarajevo Safari en un festival en la propia Sarajevo"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Los francotiradores del fin de semana (2026), de Ezio Gavazzeni",
+    "evidence": {
+     "t": "23:51",
+     "quote": "El 17 de marzo de 2026 Gabaseni publicó el libro Los francotiradores del fin de semana"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental de la BBC sobre los serbios de Bosnia en el que aparece Eduard Limónov disparando",
+    "evidence": {
+     "t": "10:08",
+     "quote": "un equipo de la BBC que filmaba un documental sobre los serbios de Bosnia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Condena a Galić (2003): primera vez que el TPIY castigó el crimen de aterrorizar a una población civil",
+    "evidence": {
+     "t": "16:16",
+     "quote": "Fue la primera vez que ese tribunal castigaba a alguien por el crimen de aterrorizar a una población civil."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Sarajevo, la capital sitiada durante más tiempo en la historia moderna (1425 días)",
+    "evidence": {
+     "t": "02:40",
+     "quote": "la capital sitiada durante más tiempo en la historia moderna"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Monumento a los niños asesinados durante el sitio, hecho con más de 9 toneladas de casquillos",
+    "evidence": {
+     "t": "27:54",
+     "quote": "Es un anillo de bronce fundido con más de 9 toneladas de casquillos"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Juegos Olímpicos de Invierno de Sarajevo (1984)",
+    "relation": "Muestra la ciudad que el mundo miraba ocho años antes de quedar sitiada; para esos juegos se construyó el Holiday Inn, desde donde después dispararon contra los manifestantes.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:39",
+     "quote": "Durante 12 días fue sede de los Juegos Olímpicos de invierno"
+    }
+   },
+   {
+    "subject": "Masacre de la fila del pan en Sarajevo (27 de mayo de 1992)",
+    "relation": "Uno de los ataques con mortero del comienzo del sitio contra civiles en el centro.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:27",
+     "quote": "tres granadas de mortero cayeron sobre una cola de gente que esperaba para comprar pan"
+    }
+   },
+   {
+    "subject": "Incendio de la Biblioteca Nacional de Sarajevo (25 de agosto de 1992)",
+    "relation": "Ataque de la artillería del cerco contra un símbolo cultural de la ciudad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:27",
+     "quote": "El 25 de agosto, la artillería apuntó a la Biblioteca Nacional."
+    }
+   },
+   {
+    "subject": "Masacre del mercado de Markale (5 de febrero de 1994)",
+    "relation": "Provocó el alto el fuego y la zona de exclusión de armas pesadas, que no frenó a los francotiradores.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:09",
+     "quote": "un proyectil de mortero de 120 mm cayó en medio del mercado de Markale"
+    }
+   },
+   {
+    "subject": "Segunda masacre de Markale y bombardeos de la OTAN (agosto de 1995)",
+    "relation": "El ataque llevó a la OTAN a bombardear posiciones serbobosnias y precipitó el fin de la guerra.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:15",
+     "quote": "El 28 de agosto de 1995 cinco proyectiles de mortero cayeron otra vez sobre la zona del mercado de Markale"
+    }
+   },
+   {
+    "subject": "Acuerdos de Dayton (noviembre de 1995)",
+    "relation": "La paz firmada en Ohio que llevó al fin oficial del sitio en 1996.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:46",
+     "quote": "En noviembre se acordó la paz en Ohio"
+    }
+   },
+   {
+    "subject": "Tribunal Permanente de los Pueblos en Trento (marzo de 1995)",
+    "relation": "Ahí se mencionó por primera vez en público el rumor de extranjeros que iban a disparar, y la prensa italiana lo publicó.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:13",
+     "quote": "en la ciudad italiana de Trento sesionó el tribunal permanente de los pueblos"
+    }
+   },
+   {
+    "subject": "Manifestación por la paz y tiroteo en el puente de Vrbanja (5 y 6 de abril de 1992)",
+    "relation": "Los primeros muertos del sitio y los disparos desde el Holiday Inn, sin nadie juzgado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:42",
+     "quote": "miles de personas salieron a las calles en Sarajevo a pedir que no guerra"
+    }
+   }
+  ],
+  "doubts": "El video llama al niño solo «Nermin»; en el caso Galić del TPIY figura como Nermin Divović, hijo de Dženana Sokolović. «Paso de Sevar» parece un error del subtitulado; no identifiqué el nombre real del cruce. Los apellidos Dilberović y Sučić, el nombre del puente (Vrbanja) y el del general que reemplazó a Galić (Dragomir Milošević) los agregué yo: el video no los dice. «Irina Chichich» (bebé muerta el 12/10/1993) podría estar mal transcripto. «Gabaseni» es Ezio Gavazzeni y «Zupančič» es Miran Zupanič. El video no nombra a la alcaldesa nacida en 1991 (sería Benjamina Karić), al violonchelista (sería Vedran Smailović) ni a los sospechosos italianos. El año de estreno de Sarajevo Safari (2022) sale de la denuncia presentada en 2022. La fecha de inicio es el comienzo del sitio, que es cuando habrían ocurrido los supuestos safaris; también podría usarse la denuncia de Milán (28/01/2025) o la muerte de Nermin (18/11/1994).",
+  "status": "en_curso",
+  "status_note": "Los generales del cerco fueron condenados, pero ningún tirador fue juzgado nunca. La causa de Milán sigue abierta con cinco investigados y ningún acusado, y también investigan Austria y Bélgica.",
+  "mentioned_people": [
+   {
+    "name": "Josip Broz Tito",
+    "context": "mariscal que mantuvo unida a Yugoslavia hasta su muerte en 1980"
+   },
+   {
+    "name": "Slobodan Milošević",
+    "context": "presidente de Serbia en ese momento, quería a todos los serbios en un mismo país"
+   }
+  ]
+ }
+}

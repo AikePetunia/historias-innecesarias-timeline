@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "video_id": "y_CHOFb0IRg",
+  "video_title": "Historias Innecesarias: Compilado 1",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7e1fc14207aed170",
+  "transcript_words": 1260,
+  "seconds": 8.9,
+  "cost_usd_list": null,
+  "input_tokens": 4124,
+  "output_tokens": 380,
+  "extracted_at": "2026-11-26T21:55:15"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Compilado 1",
+  "category": "otro",
+  "summary": "Compilado de cuatro historias breves: la perra Laika, David Vetter, John Harvey Kellogg y los hermanos Collyer. No desarrolla un único hecho central, sino que presenta episodios independientes.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy les traigo un pequeño compilado 4 historias interesantes"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy les traigo un pequeño compilado 4 historias interesantes"
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción contiene errores en nombres propios, pero no se consignan personas porque el video reúne cuatro historias sin un hecho central único.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

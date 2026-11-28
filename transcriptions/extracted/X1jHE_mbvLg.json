@@ -1,0 +1,193 @@
+{
+ "meta": {
+  "video_id": "X1jHE_mbvLg",
+  "video_title": "Historias Innecesarias: El Asesino del Ferrocarril",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "bf3eb8bd35fe586c",
+  "transcript_words": 1493,
+  "seconds": 22.5,
+  "cost_usd_list": null,
+  "input_tokens": 4776,
+  "output_tokens": 3028,
+  "extracted_at": "2026-11-26T20:16:49"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El Asesino del Ferrocarril",
+  "category": "crimen",
+  "summary": "Ángel Maturino Reséndiz cometió múltiples homicidios en distintos estados de EE. UU. movilizándose de manera clandestina a bordo de trenes de carga. Tras una intensa búsqueda del FBI y la difusión de su caso en televisión, se entregó a las autoridades y fue condenado a la pena capital.",
+  "start": {
+   "value": "1986",
+   "precision": "año",
+   "evidence": {
+    "t": "01:32",
+    "quote": "en realidad había sido en 1986 cuando mató de cuatro disparos a una indigente y dejó su cadáver en una granja abandonada"
+   }
+  },
+  "end": {
+   "value": "2006-06-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "08:11",
+    "quote": "finalmente el 27 de junio de 2006 Ángel resendis fue ejecutado mediante la inyección letal en la prisión de hansville en Texas"
+   }
+  },
+  "end_label": "ejecución",
+  "places": [
+   {
+    "name": "Texas",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Huntsville",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "El Paso",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Izúcar de Matamoros",
+    "region": "Puebla",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Gorham",
+    "region": "Illinois",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ángel Maturino Reséndiz",
+    "role": "asesino en serie",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Ángel maturino resendis conocido como El asesino del ferrocarril no solo aterrorizó a comunidades enteras en los Estados Unidos sino que también se convirtió en un Enigma"
+    }
+   },
+   {
+    "name": "Michael White",
+    "role": "víctima de homicidio en Kentucky",
+    "evidence": {
+     "t": "01:32",
+     "quote": "se encontró en el patio delantero de una casa abandonada en Kentucky frente a las vías del tren El cadáver de Michael White de 33 años"
+    }
+   },
+   {
+    "name": "Leafie Mason",
+    "role": "víctima de homicidio en Texas",
+    "evidence": {
+     "t": "02:03",
+     "quote": "en 1998 en Texas y a 50 m de las vías del tren irrumpió en la casa de leffy Mason una anciana de 81 años y asesinó con una plancha de hierro"
+    }
+   },
+   {
+    "name": "Claudia Benton",
+    "role": "neuróloga pediátrica, víctima de abuso sexual y homicidio",
+    "evidence": {
+     "t": "02:33",
+     "quote": "meses después abusó sexualmente y golpeó y apuñaló a la neuróloga pediátrica de 39 años Claudia Benton"
+    }
+   },
+   {
+    "name": "Christopher Maier",
+    "role": "estudiante universitario, víctima de homicidio",
+    "evidence": {
+     "t": "02:33",
+     "quote": "después de matar al estudiante Christopher Mayer asesinó a martillazos al predicador Norman skip sirnik"
+    }
+   },
+   {
+    "name": "Norman Sirnic",
+    "role": "predicador, víctima de homicidio",
+    "evidence": {
+     "t": "02:33",
+     "quote": "asesinó a martillazos al predicador Norman skip sirnik de 46 años y a su esposa Karen de 47"
+    }
+   },
+   {
+    "name": "Karen Sirnic",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "02:33",
+     "quote": "asesinó a martillazos al predicador Norman skip sirnik de 46 años y a su esposa Karen de 47"
+    }
+   },
+   {
+    "name": "Josephine Konvicka",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "02:33",
+     "quote": "la siguiente víctima fue Josephine conica una mujer de 73 años que también vivía cerca de las vías del ferrocarril"
+    }
+   },
+   {
+    "name": "George Morber",
+    "role": "víctima de homicidio en Illinois",
+    "evidence": {
+     "t": "03:03",
+     "quote": "le disparó a un hombre de 80 años George morber y golpeó hasta matar a su hija de 52 carolyn Frederick en gorham Illinois"
+    }
+   },
+   {
+    "name": "Carolyn Frederick",
+    "role": "víctima de homicidio en Illinois",
+    "evidence": {
+     "t": "03:03",
+     "quote": "golpeó hasta matar a su hija de 52 carolyn Frederick en gorham Illinois"
+    }
+   },
+   {
+    "name": "Julieta Domínguez Reyes",
+    "role": "esposa de Ángel Maturino Reséndiz",
+    "evidence": {
+     "t": "05:05",
+     "quote": "La policía fue hasta la casa de su esposa Julieta Domínguez Reyes y ella juraba no saber que su marido era un asesino"
+    }
+   },
+   {
+    "name": "Manuela Kahaney",
+    "role": "hermana del asesino que colaboró en su entrega",
+    "evidence": {
+     "t": "05:05",
+     "quote": "la policía de Texas encontró a la hermana de Ángel Manuela quien negoció que si lograba convencer a su hermano para que se entregara no lo condenarían a muerte"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "America's Most Wanted",
+    "evidence": {
+     "t": "04:35",
+     "quote": "el caso resendis llegó a las pantallas de televisión a través del programa los más buscados de América donde se pidió la colaboración de la audiencia"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "La transcripción deforma nombres propios: la prisión de 'hansville' corresponde a Huntsville; 'leffy Mason' es Leafie Mason; 'Christopher Mayer' es Christopher Maier; 'skip sirnik' es Norman 'Skip' Sirnic; y 'Josephine conica' es Josephine Konvicka.",
+  "status": "resuelto",
+  "status_note": "Reséndiz fue declarado culpable de asesinato en el año 2000, condenado a pena de muerte y ejecutado por inyección letal en 2006.",
+  "mentioned_people": [
+   {
+    "name": "Virginia de Maturino",
+    "context": "madre de Ángel Maturino Reséndiz"
+   },
+   {
+    "name": "Rafael Maturino",
+    "context": "tío a cuyo cargo quedó Ángel durante su infancia"
+   }
+  ]
+ }
+}

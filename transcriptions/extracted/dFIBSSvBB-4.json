@@ -1,0 +1,499 @@
+{
+ "meta": {
+  "video_id": "dFIBSSvBB-4",
+  "video_title": "Historias Innecesarias: La Noche de los Lapices",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "741c469ebd4ebf62",
+  "transcript_words": 3231,
+  "seconds": 62.8,
+  "cost_usd_list": 0.25202840000000004,
+  "input_tokens": 16562,
+  "output_tokens": 8310,
+  "extracted_at": "2026-11-26T19:32:01"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La Noche de los Lápices",
+  "category": "crimen",
+  "summary": "En septiembre de 1976, durante la última dictadura, un grupo de tareas de militares y policías bonaerenses secuestró en La Plata a varios estudiantes secundarios que militaban en la UES. Los llevaron a centros clandestinos del Circuito Camps, como Arana y el Pozo de Banfield. Pablo Díaz fue el único sobreviviente del grupo y su testimonio en el Juicio a las Juntas permitió reconstruir lo que pasó. El video repasa el contexto político, el debate sobre el boleto estudiantil, la película de 1986 y las condenas que llegaron décadas después.",
+  "start": {
+   "value": "1976-09-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 16 de septiembre de 1976 por la noche algo cambió para siempre en la ciudad de la Plata"
+   }
+  },
+  "end": {
+   "value": "2024-03-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "16:24",
+    "quote": "El 27 de marzo de 2024, 11 genocidas recibieron prisión perpetua en un juicio que duró 4 años"
+   }
+  },
+  "end_label": "sentencia del juicio con condenas a prisión perpetua",
+  "places": [
+   {
+    "name": "La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Centro clandestino de detención de Arana (Delegación Cuatrerismo, calle 137 y 640)",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Pozo de Banfield, Villa Centenario, Lomas de Zamora",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Colegio Normal N.º 3 de La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Comisaría de Valentín Alsina",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Unidad Penal 9 de La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Pablo Díaz",
+    "role": "estudiante secuestrado el 21 de septiembre de 1976, único sobreviviente y testigo en el Juicio a las Juntas",
+    "evidence": {
+     "t": "03:38",
+     "quote": "Pablo Díaz, quien sería el único sobreviviente de la noche de los lápices"
+    }
+   },
+   {
+    "name": "Claudio de Acha",
+    "role": "estudiante secuestrado y desaparecido",
+    "evidence": {
+     "t": "08:15",
+     "quote": "Claudio de Hacha, María Clara Choquini, María Claudia Falcone"
+    }
+   },
+   {
+    "name": "María Clara Ciocchini",
+    "role": "estudiante secuestrada y desaparecida; habló con Pablo Díaz a través de la pared en el Pozo de Banfield",
+    "evidence": {
+     "t": "10:47",
+     "quote": "coincidió con María Clara Choquini, con quien logró hablar a través de la pared"
+    }
+   },
+   {
+    "name": "María Claudia Falcone",
+    "role": "estudiante y dirigente de la UES secuestrada y desaparecida",
+    "evidence": {
+     "t": "00:00",
+     "quote": "le avisaba a la tía de María Claudia Falcone"
+    }
+   },
+   {
+    "name": "Francisco López Muntaner",
+    "role": "estudiante secuestrado y desaparecido",
+    "evidence": {
+     "t": "08:15",
+     "quote": "Francisco López Montaner, Daniel Racero y Horacio Húngaro"
+    }
+   },
+   {
+    "name": "Daniel Racero",
+    "role": "estudiante secuestrado y desaparecido",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Daniel Racero y Horacio húngaro estaban en un departamento cuando el ejército tocó el timbre"
+    }
+   },
+   {
+    "name": "Horacio Ungaro",
+    "role": "estudiante secuestrado y desaparecido",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Daniel Racero y Horacio húngaro estaban en un departamento"
+    }
+   },
+   {
+    "name": "Gustavo Calotti",
+    "role": "estudiante de la UNLP secuestrado el 8 de septiembre de 1976",
+    "evidence": {
+     "t": "08:45",
+     "quote": "Ya el 8 de septiembre había sido secuestrado Gustavo Calotti"
+    }
+   },
+   {
+    "name": "Víctor Triviño",
+    "role": "estudiante de la Escuela Media N.º 2 secuestrado el 10 de septiembre de 1976",
+    "evidence": {
+     "t": "08:45",
+     "quote": "el 10, se llevaron a Víctor Triviño de la Escuela Media número dos"
+    }
+   },
+   {
+    "name": "Emilce Moler",
+    "role": "estudiante de Bellas Artes secuestrada, sobreviviente y testigo",
+    "evidence": {
+     "t": "08:45",
+     "quote": "Emil y Patricia Miranda de Bellas Artes también fueron secuestradas"
+    }
+   },
+   {
+    "name": "Patricia Miranda",
+    "role": "estudiante de Bellas Artes secuestrada",
+    "evidence": {
+     "t": "08:45",
+     "quote": "Emil y Patricia Miranda de Bellas Artes también fueron secuestradas"
+    }
+   },
+   {
+    "name": "Ramón Camps",
+    "role": "general a cargo de la Policía bonaerense, responsable del operativo y del Circuito Camps",
+    "evidence": {
+     "t": "09:45",
+     "quote": "los responsables del operativo fueron el general Ramón Camps y Miguel Osvaldo Checolá"
+    }
+   },
+   {
+    "name": "Miguel Osvaldo Etchecolatz",
+    "role": "director de Investigaciones de la Policía bonaerense, responsable del operativo",
+    "evidence": {
+     "t": "09:45",
+     "quote": "Miguel Osvaldo Checolá, director de operaciones de la policía bonarense"
+    }
+   },
+   {
+    "name": "Alfredo Fernández",
+    "role": "comisario general que firmó el documento y las órdenes del operativo",
+    "evidence": {
+     "t": "07:44",
+     "quote": "bajo la firma del comisario general Alfredo Fernández"
+    }
+   },
+   {
+    "name": "Ricardo Eugenio Campoamor",
+    "role": "coronel, jefe del Destacamento de Inteligencia 101, firmante de las órdenes",
+    "evidence": {
+     "t": "09:45",
+     "quote": "coronel Ricardo Eugenio Campoamor, jefe del destacamento de inteligencia 101"
+    }
+   },
+   {
+    "name": "Héctor Olivera",
+    "role": "director de la película La noche de los lápices",
+    "evidence": {
+     "t": "14:22",
+     "quote": "la película de la noche de los lápices dirigida por Héctor Olivera"
+    }
+   },
+   {
+    "name": "Jorge Falcone",
+    "role": "hermano de María Claudia Falcone, crítico de la película",
+    "evidence": {
+     "t": "15:23",
+     "quote": "Jorge Falcone, el hermano de María Claudia, también cuestionó la forma en que la película retrató el caso"
+    }
+   },
+   {
+    "name": "Sandra Raggio",
+    "role": "historiadora de la UNLP que analizó la película",
+    "evidence": {
+     "t": "14:53",
+     "quote": "para Sandra Ragio, historiadora y magister en Ciencias Sociales"
+    }
+   },
+   {
+    "name": "Estela de Carlotto",
+    "role": "presidenta de Abuelas de Plaza de Mayo; opinó sobre cómo la película mostró a Claudia Falcone",
+    "evidence": {
+     "t": "15:23",
+     "quote": "Estela de Carloto también coincidió"
+    }
+   },
+   {
+    "name": "Federico Antonio Minicucci",
+    "role": "jefe del Regimiento de Infantería Mecanizada 3 de La Tablada, condenado a perpetua en 2024",
+    "evidence": {
+     "t": "16:55",
+     "quote": "Federico Antonio Minicuchci, jefe del regimiento de infantería mecanizada 3 de la Tablada"
+    }
+   },
+   {
+    "name": "Guillermo Domínguez Matheu",
+    "role": "jefe de Actividades Psicológicas del Destacamento de Inteligencia 101, condenado a perpetua en 2024",
+    "evidence": {
+     "t": "16:55",
+     "quote": "Guillermo Domínguez Matthw, jefe de actividades psicológicas del destacamento de inteligencia 101"
+    }
+   },
+   {
+    "name": "Jorge Héctor Di Pasquale",
+    "role": "jefe de Operaciones Especiales del Destacamento 101, condenado a perpetua en 2024",
+    "evidence": {
+     "t": "16:55",
+     "quote": "Jorge Héctor Di Pascuales, jefe de operaciones especiales del mismo Destacamento"
+    }
+   },
+   {
+    "name": "Carlos María Romero Pavón",
+    "role": "jefe de Reunión Interior del Destacamento 101, condenado a perpetua en 2024",
+    "evidence": {
+     "t": "16:55",
+     "quote": "Carlos María Romero Pavón, jefe de reunión interior del destacamento 101"
+    }
+   },
+   {
+    "name": "Roberto Balmaceda",
+    "role": "jefe de Contrainteligencia, condenado a perpetua en 2024",
+    "evidence": {
+     "t": "16:55",
+     "quote": "Roberto Bmaceda, jefe de contrainteligencia del cuerpo de actividades especiales"
+    }
+   },
+   {
+    "name": "Juan Miguel Wolk",
+    "role": "jefe de División Delitos y director de Investigaciones de zona metropolitana, condenado a perpetua en 2024",
+    "evidence": {
+     "t": "16:55",
+     "quote": "Juan Miguel Walk, jefe de divisiones de delitos"
+    }
+   },
+   {
+    "name": "Horacio Luis Castillo",
+    "role": "comisario condenado a perpetua en 2024",
+    "evidence": {
+     "t": "17:26",
+     "quote": "Horacio Luis Castillo, comisario"
+    }
+   },
+   {
+    "name": "Carlos Gustavo Fontana",
+    "role": "enlace entre el Destacamento 101 y el Batallón 601, condenado en 2024",
+    "evidence": {
+     "t": "17:26",
+     "quote": "Carlos Gustavo Fontana, que era el enlace entre el destacamento 101 y el batallón de inteligencia 601"
+    }
+   },
+   {
+    "name": "Jorge Antonio Bergés",
+    "role": "médico policial vinculado a las torturas, condenado en 2024",
+    "evidence": {
+     "t": "17:26",
+     "quote": "Jorge Antonio Vergués, médico policial vinculado a las torturas"
+    }
+   },
+   {
+    "name": "Jaime Lamont Smart",
+    "role": "exministro de Gobierno bonaerense, condenado en 2024",
+    "evidence": {
+     "t": "17:26",
+     "quote": "Jaime Lamontmart, exministro de gobierno de la provincia de Buenos Aires"
+    }
+   },
+   {
+    "name": "Alberto Julio Candioti",
+    "role": "integrante del Destacamento 101, extraditado desde Uruguay, condenado a 25 años",
+    "evidence": {
+     "t": "17:26",
+     "quote": "Alberto Julio Candioti, también del destacamento 101 y extraditado desde Uruguay"
+    }
+   },
+   {
+    "name": "Ricardo Rave",
+    "role": "dirigente de la UES platense asesinado a fines de 1975, antecedente con sello de la Triple A",
+    "evidence": {
+     "t": "06:11",
+     "quote": "Ricardo Pato Rabé Rivas, conocido dirigente de la West Platense, fue encontrado colgado"
+    }
+   },
+   {
+    "name": "Rodolfo Achem",
+    "role": "militante del gremio no docente de la UNLP asesinado el 8 de octubre de 1975",
+    "evidence": {
+     "t": "06:11",
+     "quote": "Rodolfo Hchem y Carlos Miguel, que militaban en el gremio de trabajadores de la Universidad de La Plata"
+    }
+   },
+   {
+    "name": "Carlos Miguel",
+    "role": "militante del gremio no docente de la UNLP asesinado el 8 de octubre de 1975",
+    "evidence": {
+     "t": "06:11",
+     "quote": "Rodolfo Hchem y Carlos Miguel"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "La noche de los lápices (1986), dirigida por Héctor Olivera",
+    "evidence": {
+     "t": "14:22",
+     "quote": "Al año siguiente se estrenó la película de la noche de los lápices dirigida por Héctor Olivera"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "La noche de los lápices (libro basado en el testimonio de Pablo Díaz, reeditado 10 veces)",
+    "evidence": {
+     "t": "14:53",
+     "quote": "el libro escrito a partir del testimonio de Pablo Díaz fue reeditado en 10 oportunidades"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Informe de Telenoche con Pablo Díaz en el Pozo de Banfield, a 30 años de los hechos (2006)",
+    "evidence": {
+     "t": "15:53",
+     "quote": "Pablo Díaz visitó el pozo de Banfield en el marco de un informe para Telenoche"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Unos 340 estudiantes secundarios secuestrados en todo el país en esas fechas",
+    "evidence": {
+     "t": "09:15",
+     "quote": "se constató el secuestro de unos 340 estudiantes secundarios"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Desaparición de Jorge Julio López (2006)",
+    "relation": "Etchecolatz, uno de los responsables del operativo, es el represor cuyo juicio de 2006 tuvo a López como testigo antes de su desaparición",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:45",
+     "quote": "ya ampliamente mencionado en el video sobre la desaparición de Julio López"
+    }
+   },
+   {
+    "subject": "Juicio a las Juntas (1985)",
+    "relation": "Pablo Díaz declaró en ese juicio el 9 de mayo de 1985 y su testimonio sacó el caso a la luz",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:22",
+     "quote": "El 9 de mayo de 1985, Pablo se sentó ante la Cámara Federal que juzgaba a los excomandantes"
+    }
+   },
+   {
+    "subject": "Indultos de Carlos Menem (1990)",
+    "relation": "Ramón Camps, condenado en 1986, fue indultado en 1990 y quedó libre",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:57",
+     "quote": "en 1990 fue indultado por el presidente Carlos Menem y salió en libertad"
+    }
+   },
+   {
+    "subject": "Boleto estudiantil secundario en La Plata (1975)",
+    "relation": "El reclamo de la UES por el boleto estudiantil se señala como posible motivo para identificar a los estudiantes secuestrados",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:13",
+     "quote": "Uno de los hechos que más se menciona al intentar comprender lo que pasó en la noche de los lápices es la lucha por el boleto estudiantil"
+    }
+   },
+   {
+    "subject": "Triple A (Alianza Anticomunista Argentina)",
+    "relation": "Antes del golpe, la Triple A ya perseguía a militantes estudiantiles en La Plata, como en el asesinato de Ricardo Rave",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:41",
+     "quote": "su crimen tenía el sello de la Triple A"
+    }
+   },
+   {
+    "subject": "Golpe de Estado del 24 de marzo de 1976",
+    "relation": "La dictadura que surgió del golpe llevó adelante los secuestros y suspendió el boleto estudiantil",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:13",
+     "quote": "Sin embargo, tras el golpe, el beneficio"
+    }
+   },
+   {
+    "subject": "La historia oficial (1985)",
+    "relation": "Se la compara con la película La noche de los lápices como forma de mostrar los horrores de la dictadura a través de la ficción",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:53",
+     "quote": "al igual que la historia oficial, era un modo de mostrar al mundo en clave de ficción los horrores"
+    }
+   },
+   {
+    "subject": "Secuestro y asesinato de Pedro Eugenio Aramburu (1970)",
+    "relation": "Se menciona como parte del clima de violencia política anterior y del surgimiento de Montoneros",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:09",
+     "quote": "Montoneros ya había llevado a cabo el secuestro y asesinato del exdictador Pedro Eugenio Aramburu"
+    }
+   }
+  ],
+  "doubts": "Corregí nombres que el subtitulado deformó: 'Choquini/Choini/Chiokini' → Ciocchini; 'húngaro' → Ungaro; 'de Hacha/Decha' → de Acha; 'López Montaner' → López Muntaner; 'Checolá/Checolás' → Etchecolatz; 'Cams' → Camps; 'WZ/West' → UES; 'Emil/Mils Moler' → Emilce Moler; 'Ragio' → Raggio; 'Carloto' → Carlotto; 'Lance/NUCE' → Lanusse; 'Ivanisvich' → Ivanissevich; 'Matthw' → Matheu; 'Di Pascuales' → Di Pasquale; 'Bmaceda' → Balmaceda; 'Walk' → Wolk; 'Vergués' → Bergés; 'Lamontmart' → Lamont Smart; 'Rodolfo Hchem' → Achem; 'Ricardo Pato Rabé Rivas' → Ricardo Rave (el apodo no queda claro); 'Valentina Elcina' → Valentín Alsina; 'Tratelol con' → Tlatelolco. La frase 'colgado de un puente embizo' no se entiende bien (podría ser el nombre de una localidad). El video dice que los seis eran del Colegio Normal 3, aunque no todos lo eran según otras fuentes. Sobre la sentencia de 2024 dice que 11 recibieron perpetua, pero en la lista aparece Candioti con 25 años y Etchecolatz, que había muerto en 2022, así que la lista no cuadra. No nombra el juicio de 2024. Dice que Pablo Díaz estuvo tres meses en el Pozo de Banfield ('tr meses' en la transcripción). Pone el informe de Telenoche a 30 años de los hechos; 2006 sale de esa cuenta. El video no nombra a los autores del libro.",
+  "status": "resuelto",
+  "status_note": "Muchos responsables fueron condenados, la última vez en el juicio con sentencia del 27 de marzo de 2024, pero los cuerpos de los seis estudiantes nunca aparecieron.",
+  "mentioned_people": [
+   {
+    "name": "Alejandro Agustín Lanusse",
+    "context": "dictador de la Revolución Argentina hasta 1973"
+   },
+   {
+    "name": "Héctor José Cámpora",
+    "context": "presidente en 1973, antesala del regreso de Perón"
+   },
+   {
+    "name": "Juan Domingo Perón",
+    "context": "presidente; su muerte en 1974 marca el giro represivo"
+   },
+   {
+    "name": "Isabel Martínez de Perón",
+    "context": "presidenta tras la muerte de Perón, derrocada en 1976"
+   },
+   {
+    "name": "José López Rega",
+    "context": "ministro, jefe de la Triple A"
+   },
+   {
+    "name": "Jorge Rafael Videla",
+    "context": "jefe del Ejército que planificó el golpe de 1976"
+   },
+   {
+    "name": "Emilio Eduardo Massera",
+    "context": "comandante de la Armada, coautor del golpe"
+   },
+   {
+    "name": "Pedro Eugenio Aramburu",
+    "context": "exdictador secuestrado y asesinado por Montoneros"
+   },
+   {
+    "name": "Oscar Ivanissevich",
+    "context": "ministro de Cultura y Educación que intervino las universidades en 1975"
+   },
+   {
+    "name": "Armando Méndez San Martín",
+    "context": "ministro de Educación que creó la UES en 1953"
+   },
+   {
+    "name": "Carlos Menem",
+    "context": "presidente que indultó a Camps en 1990"
+   }
+  ]
+ }
+}

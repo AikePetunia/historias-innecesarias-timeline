@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "video_id": "nmsNdmhZsuM",
+  "video_title": "Historias Innecesarias: Explosión del Mercado de Tultepec",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7a7c4713e2819858",
+  "transcript_words": 2464,
+  "seconds": 25.0,
+  "cost_usd_list": 0.1434524,
+  "input_tokens": 58666,
+  "output_tokens": 2833,
+  "extracted_at": "2026-11-26T19:27:30"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Explosión del mercado de pirotecnia de San Pablito en Tultepec",
+  "category": "catastrofe",
+  "summary": "Tultepec, a unos 20 km de la Ciudad de México, vive de la pirotecnia desde hace más de dos siglos. Su mercado de San Pablito se presentaba como el más seguro del país, pero los puestos guardaban más material del permitido y los controles se cumplían a medias. Pocos días antes de la Navidad de 2016, una detonación provocó una cadena de explosiones que destruyó el mercado entero, con decenas de muertos. El video sigue con la investigación, el golpe económico al municipio, la reconstrucción y las tragedias que ocurrieron después.",
+  "start": {
+   "value": "2016-12-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:08",
+    "quote": "El 20 de diciembre de 2016, el mercado de San Pablito operaba en su temporada más intensa."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Mercado de San Pablito, Tultepec",
+    "region": "Estado de México",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "La Saucera, Tultepec",
+    "region": "Estado de México",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Armando Portuguez Fuentes",
+    "role": "alcalde de Tultepec que estimó las pérdidas materiales",
+    "evidence": {
+     "t": "11:11",
+     "quote": "El alcalde de Tultepec, Armando Portugués, estimó que las pérdidas materiales superarán los 35 millones de pesos"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "42 personas muertas según el conteo oficial",
+    "evidence": {
+     "t": "07:38",
+     "quote": "El conteo oficial terminó registrando 42 personas fallecidas"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Se destruyeron más de 300 locales y las pérdidas materiales se estimaron en más de 35 millones de pesos",
+    "evidence": {
+     "t": "11:11",
+     "quote": "las pérdidas materiales superarán los 35 millones de pesos por la destrucción de los 300 locales"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Según distintos cálculos, unas 30.000 personas perdieron su fuente de trabajo",
+    "evidence": {
+     "t": "11:11",
+     "quote": "30,000 personas que perdieron su fuente de empleo según diferentes cálculos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El mercado reconstruido abrió oficialmente en 2017",
+    "evidence": {
+     "t": "13:11",
+     "quote": "El nuevo mercado abrió oficialmente en 2017."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Incendio de Mesa Redonda, Lima, Perú (2001)",
+    "relation": "El video lo pone como antecedente con la misma combinación: pirotecnia acumulada y riesgos que nadie corregía, con un final trágico",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:08",
+     "quote": "como ya vimos en el video sobre lo ocurrido en Mesa Redonda Perú en 2001, tiene resultados trágicos"
+    }
+   },
+   {
+    "subject": "Explosión en el mercado de San Pablito (2005)",
+    "relation": "Fue la primera señal de alerta en el mismo mercado: después repararon los puestos y la venta siguió como antes",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:07",
+     "quote": "La primera clara señal de que algo no andaba bien apareció en 2005, cuando una explosión dentro del mercado provocó daños importantes"
+    }
+   },
+   {
+    "subject": "Explosiones en el mercado de San Pablito (septiembre de 2006)",
+    "relation": "Después de este incidente se rediseñó la seguridad del mercado, pero con los años los puestos volvieron a agrandarse sin control",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:37",
+     "quote": "en septiembre de 2006 ocurrió un incidente algo mayor. Una serie de explosiones destruyó gran parte del lugar"
+    }
+   },
+   {
+    "subject": "Explosiones en La Saucera, Tultepec (julio de 2018)",
+    "relation": "Fue la tragedia siguiente en Tultepec, con 19 muertos, y el video la explica por las mismas causas: talleres pegados entre sí y demasiado material",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:41",
+     "quote": "en julio de 2018, una serie de explosiones en La Saucera, una zona de talleres y bodegas pirotécnicas de Tultepec dejó 19 personas muertas"
+    }
+   },
+   {
+    "subject": "Explosión de pirotecnia en Tultepec (junio de 2025)",
+    "relation": "Otro accidente posterior en el municipio, que muestra que el riesgo sigue",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:12",
+     "quote": "Años después, en junio de 2025, otra explosión dejó un muerto y unos nueve heridos."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe el apellido del alcalde como «Portugués». Lo corregí a «Armando Portuguez Fuentes» por conocimiento propio, no porque lo diga el video. El video menciona al presidente de México pero no dice su nombre; en diciembre de 2016 era Enrique Peña Nieto, dato que también sale de conocimiento propio. Algunos pasajes llegan deformados («Tultepecarlos», «Atultep»). El video no explica qué significa «hace 29 años» en el fragmento sobre la fiesta pirotécnica de marzo.",
+  "status": "sin_resolver",
+  "status_note": "Los peritajes no pudieron establecer la causa exacta de la explosión, y el informe final no señaló responsables directos.",
+  "mentioned_people": [
+   {
+    "name": "Enrique Peña Nieto",
+    "context": "presidente de México en ese momento; dio el pésame a las familias (el video no lo nombra)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "video_id": "h4fMPB80yOw",
+  "video_title": "Historias Innecesarias: Yuyo Barragán - PRIMER HACKER argentino",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b062b42fcf65ccc8",
+  "transcript_words": 2585,
+  "seconds": 30.5,
+  "cost_usd_list": null,
+  "input_tokens": 6298,
+  "output_tokens": 3532,
+  "extracted_at": "2026-11-26T20:50:02"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Yuyo Barragán, el primer hacker argentino",
+  "category": "crimen",
+  "summary": "Raúl Horacio «Yuyo» Barragán aprovechó fallas y claves del sistema de comunicaciones Telex de las aerolíneas para emitir pasajes gratuitos y viajar por el mundo. Tras ser despedido, continuó explotando el mecanismo para revender boletos, hasta que sucesivas detenciones y un escándalo con la banda Los Pericos frenaron sus maniobras.",
+  "start": {
+   "value": "1978",
+   "precision": "año",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En 1978, a los 21 años, laboraba como gerente en una sucursal de aerolíneas argentinas ubicada en Concordia."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Concordia",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Raúl Horacio Barragán",
+    "role": "empleado de Aerolíneas Argentinas y autor de las maniobras de emisión fraudulenta de pasajes vía Telex",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Hoy vamos a conocer la historia de Yuyo Barragán, quien es considerado el primer hacker nacional. Raúl Horacio, alias Yuyo, Barragán, nació en Concepción del Uruguay."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Los llaneros solitarios (Fernando Bonsembiante)",
+    "evidence": {
+     "t": "08:09",
+     "quote": "Toda esa gira mediática fue después de que haya salido el libro Los llaneros solitarios de Fernando Bonsembiante, donde se hablaba de distintos hackers argentinos."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Guerra de Malvinas (1982)",
+    "relation": "Se afirma que Barragán interfirió emitiendo pasajes falsos en aerolíneas británicas durante el conflicto bélico.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:08",
+     "quote": "Se dice incluso que ayudó en la guerra de Malvinas llenando aviones británicos con pasajes falsos que no servían para nada, simplemente para molestar."
+    }
+   }
+  ],
+  "doubts": "El video detalla que en 1994 Barragán fue alojado bajo prisión preventiva en la cárcel de Caseros por la estafa a Los Pericos, pero no especifica si recibió una condena formal ni la fecha de finalización de ese proceso judicial.",
+  "status": "resuelto",
+  "status_note": "Barragán confesó su operatoria ante la Policía Federal en 1983 y en 1994 fue identificado y recluido con prisión preventiva en la cárcel de Caseros.",
+  "mentioned_people": [
+   {
+    "name": "Susana Giménez",
+    "context": "conductora de televisión a cuyo programa asistió Yuyo Barragán encapuchado"
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "conductora de televisión a cuyo programa casi asiste Yuyo Barragán"
+   },
+   {
+    "name": "Fernando Bonsembiante",
+    "context": "autor del libro sobre hackers argentinos «Los llaneros solitarios»"
+   },
+   {
+    "name": "Juanchi Baleirón",
+    "context": "cantante de Los Pericos, banda afectada por la compra de pasajes a Barragán"
+   },
+   {
+    "name": "Alberto Cortez",
+    "context": "cantautor cuya música utilizó Barragán en sus videos de YouTube"
+   },
+   {
+    "name": "Daniel Sentinelli",
+    "context": "hacker pionero argentino consultado como fuente para el video"
+   },
+   {
+    "name": "Pablo Untro",
+    "context": "allegado a la historia consultado como fuente para el video"
+   }
+  ]
+ }
+}

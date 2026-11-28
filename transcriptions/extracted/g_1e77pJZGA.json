@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "video_id": "g_1e77pJZGA",
+  "video_title": "Historias Innecesarias: Muertos que no estan muertos",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "61f8d4561b17e0c9",
+  "transcript_words": 1098,
+  "seconds": 28.9,
+  "cost_usd_list": null,
+  "input_tokens": 3886,
+  "output_tokens": 1358,
+  "extracted_at": "2026-11-26T21:56:18"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Alfredo Yabrán y la teoría de que fingió su muerte",
+  "category": "crimen",
+  "summary": "El video repasa las sospechas de que Alfredo Yabrán no se suicidó, después de que se lo vinculara con el asesinato del fotógrafo José Luis Cabezas. También cuenta cómo las dudas sobre la identificación de su cadáver alimentaron la leyenda de que seguía vivo.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:33",
+    "quote": "Cuando se ordenó arrestarlo, Yabrán pasó a la clandestinidad."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "04:03",
+    "quote": "Esto dio pie a una leyenda urbana de que no se suicidó."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Pinamar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Alfredo Yabrán",
+    "role": "Empresario señalado como quien ordenó el asesinato de José Luis Cabezas; se habría suicidado al intentar detenerlo",
+    "evidence": {
+     "t": "03:33",
+     "quote": "Se descubrió que él mismo fue el que mandó a matar a Cabezas."
+    }
+   },
+   {
+    "name": "José Luis Cabezas",
+    "role": "Fotógrafo que obtuvo una imagen de Yabrán y fue asesinado",
+    "evidence": {
+     "t": "03:01",
+     "quote": "El fotógrafo José Luis Cabezas fue el primero en conseguirlo y lo fotografió."
+    }
+   },
+   {
+    "name": "Domingo Felipe Cavallo",
+    "role": "Ministro de Economía que denunció públicamente a Yabrán",
+    "evidence": {
+     "t": "02:31",
+     "quote": "El ministro de Economía Cavallo lo denunció diciendo que era un líder mafioso."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "«La argentinidad al palo», de Bersuit Vergarabat",
+    "evidence": {
+     "t": "04:34",
+     "quote": "En la canción La argentinidad al palo de Bersuit Vergarabat se puede escuchar."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Vidas robadas",
+    "evidence": {
+     "t": "04:34",
+     "quote": "En el año 2008 fue furor la novela Vidas robadas."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtitulado dice que Cabezas fotografió a Yabrán en una «plaza de Tinámar»; se interpreta que se refiere a Pinamar. No se menciona la fecha de la muerte de Yabrán ni un desenlace judicial del caso.",
+  "status": "impune",
+  "status_note": "El video afirma que Yabrán ordenó el asesinato de Cabezas, pero cuenta que murió antes de ser arrestado y no menciona una condena contra él.",
+  "mentioned_people": [
+   {
+    "name": "Jim Morrison",
+    "context": "Uno de los músicos cuya muerte se presenta como objeto de teorías de que seguía vivo."
+   },
+   {
+    "name": "Tupac Shakur",
+    "context": "Músico cuya muerte se presenta como objeto de teorías de que seguía vivo."
+   },
+   {
+    "name": "Elvis Presley",
+    "context": "Músico cuya muerte se presenta como objeto de teorías de que seguía vivo."
+   },
+   {
+    "name": "Adolf Hitler",
+    "context": "Figura histórica cuya muerte se presenta como objeto de teorías de que escapó a Sudamérica."
+   },
+   {
+    "name": "Michael Jackson",
+    "context": "Músico cuya muerte se presenta como objeto de teorías de que fue fingida."
+   },
+   {
+    "name": "Néstor Kirchner",
+    "context": "Expresidente argentino cuya muerte se presenta como objeto de teorías de que fue fingida."
+   },
+   {
+    "name": "Carlos Menem",
+    "context": "Presidente con cuyo gobierno el video vincula a Yabrán."
+   }
+  ]
+ }
+}

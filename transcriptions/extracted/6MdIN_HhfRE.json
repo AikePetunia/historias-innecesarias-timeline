@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "video_id": "6MdIN_HhfRE",
+  "video_title": "El pequeño Albert - Experimento con humanos",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e37303db43a8de44",
+  "transcript_words": 278,
+  "seconds": 10.9,
+  "cost_usd_list": null,
+  "input_tokens": 3134,
+  "output_tokens": 1251,
+  "extracted_at": "2026-11-26T20:54:44"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El experimento del pequeño Albert",
+  "category": "ciencia",
+  "summary": "En 1920, dos investigadores sometieron a un bebé de once meses a un polémico ensayo para inducirle y transferirle fobias mediante ruidos intensos y diversos animales u objetos. El experimento concluyó de forma abrupta sin revertir las respuestas de miedo condicionadas en el niño.",
+  "start": {
+   "value": "1920",
+   "precision": "año",
+   "evidence": {
+    "t": "00:04",
+    "quote": "en 1920 dos científicos querían descubrir tres cosas"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:04",
+    "quote": "el experimento quedó inconcluso"
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "Albert",
+    "role": "bebé sujeto del experimento de condicionamiento",
+    "evidence": {
+     "t": "00:34",
+     "quote": "con tan solo mostrarle la rata albert ya se asustaba sin ningún ruido atrás de él"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción no menciona los nombres de los científicos a cargo (John B. Watson y Rosalie Rayner) ni el lugar del estudio (Universidad Johns Hopkins, Estados Unidos).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

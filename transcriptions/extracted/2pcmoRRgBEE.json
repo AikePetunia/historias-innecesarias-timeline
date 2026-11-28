@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "video_id": "2pcmoRRgBEE",
+  "video_title": "Historias Innecesarias: El Lineamiento Universal Superior (LUS)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "bdd1deb681cd5bb4",
+  "transcript_words": 3756,
+  "seconds": 28.4,
+  "cost_usd_list": null,
+  "input_tokens": 7668,
+  "output_tokens": 3588,
+  "extracted_at": "2026-11-26T20:45:06"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El Lineamiento Universal Superior (LUS)",
+  "category": "crimen",
+  "summary": "En la década de 1980 se fundó en La Plata el Lineamiento Universal Superior, un grupo coercitivo liderado por la brasileña Valentina de Andrade que combinaba creencias ufológicas con un marcado rechazo hacia los niños. A comienzos de los noventa, la organización quedó en la mira de la justicia brasileña tras ser vinculada a atroces crímenes rituales de menores en el estado de Paraná.",
+  "start": {
+   "value": "1981",
+   "precision": "año",
+   "evidence": {
+    "t": "04:08",
+    "quote": "para 1981 se comenzó a formar su organización coercitiva en la plata argentina el lineamiento universal superior"
+   }
+  },
+  "end": {
+   "value": "2003",
+   "precision": "año",
+   "evidence": {
+    "t": "22:16",
+    "quote": "Las últimas noticias que aparecen en la web datan del 2003 cuando se iba a realizar un juicio contra Valentina de Andrade en Brasil."
+   }
+  },
+  "end_label": "juicio y absolución",
+  "places": [
+   {
+    "name": "La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Guaratuba",
+    "region": "Paraná",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Curitiba",
+    "region": "Paraná",
+    "country": "Brasil",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Valentina de Andrade",
+    "role": "Líder y fundadora del grupo coercitivo Lineamiento Universal Superior (LUS)",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Ella es Valentina de Andrade, nació en Río Grande do Sul en Brasil en 1932."
+    }
+   },
+   {
+    "name": "Roberto Olivera",
+    "role": "Esposo de Valentina de Andrade y cofundador de LUS",
+    "evidence": {
+     "t": "02:03",
+     "quote": "Para 1973 conoce a Roberto Olivera y, tras un consejo de ese mismo médium, separarse de su marido y casarse con Roberto."
+    }
+   },
+   {
+    "name": "José Alfredo Teruggi",
+    "role": "Pareja de Valentina de Andrade y médium de la organización",
+    "evidence": {
+     "t": "09:18",
+     "quote": "Valentina se había separado de Roberto y se había puesto en pareja con José Alfredo Teruggi, un sodero que había ingresado a LUS en 1984."
+    }
+   },
+   {
+    "name": "Evandro Ramos Caetano",
+    "role": "Víctima de asesinato en un ritual en Guaratuba",
+    "evidence": {
+     "t": "09:48",
+     "quote": "Evandro Ramos Caetano, un niño de siete años que vivía en Guaratuba, Brasil, fue asesinado después de un extraño ritual de magia negra."
+    }
+   },
+   {
+    "name": "Leandro Bossi",
+    "role": "Niño de seis años desaparecido en Guaratuba",
+    "evidence": {
+     "t": "10:20",
+     "quote": "Además se descubrió que este crimen posiblemente estaba vinculado a la desaparición de Leandro Bossi de seis años."
+    }
+   },
+   {
+    "name": "Osvaldo Marcineiro",
+    "role": "Pai de santo que confesó haber participado en el crimen de Evandro",
+    "evidence": {
+     "t": "10:20",
+     "quote": "Rápidamente las investigaciones apuntaron a Osvaldo Marcineiro, un pai a quien llamaban el brujo."
+    }
+   },
+   {
+    "name": "Celina Cordeiro Abagge",
+    "role": "Esposa del intendente de Guaratuba, acusada de encargar el crimen ritual",
+    "evidence": {
+     "t": "10:20",
+     "quote": "Y a Celina Cordeiro Abagge y a Beatriz Abagge, esposa e hija de nada más y nada menos que el intendente de Guaratuba."
+    }
+   },
+   {
+    "name": "Beatriz Abagge",
+    "role": "Hija del intendente de Guaratuba, acusada de participar en el crimen",
+    "evidence": {
+     "t": "10:20",
+     "quote": "Y a Celina Cordeiro Abagge y a Beatriz Abagge, esposa e hija de nada más y nada menos que el intendente de Guaratuba."
+    }
+   },
+   {
+    "name": "Miguel del Castillo",
+    "role": "Juez de La Plata que intervino por el abandono de un menor de una adepta a LUS",
+    "evidence": {
+     "t": "08:47",
+     "quote": "Incluso en 1991 el juez Miguel del Castillo intervino en el caso de una mujer que había abandonado a su hijo tras unirse a LUS."
+    }
+   },
+   {
+    "name": "Anésia Kowalski",
+    "role": "Jueza brasileña a cargo de la causa en Guaratuba",
+    "evidence": {
+     "t": "19:11",
+     "quote": "La jueza Anésia Kowalski, quien estaba a cargo del caso, declaró a la prensa que ni Valentina ni Teruggi tenían que ver con el asesinato."
+    }
+   },
+   {
+    "name": "Claudio Matos Rodríguez",
+    "role": "Exadepto de LUS que denunció presiones para entregar a su hija",
+    "evidence": {
+     "t": "18:41",
+     "quote": "Claudio Matos Rodríguez, un exadepto a LUS, confesó que a fines de 1984 Valentina y quien en ese momento era su esposo Roberto lo presionaron a él y a su esposa para entregar a su hija."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Dios, la gran farsa",
+    "evidence": {
+     "t": "05:42",
+     "quote": "Hicieron un programa de radio y editaron un libro llamado Dios, la gran farsa, libro que también se editó en nuestro país pero con otro título."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Ramoncito (2006)",
+    "relation": "Crimen ritual de un menor con elementos esotéricos comparado con el caso de Evandro Ramos Caetano",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:00",
+     "quote": "Seguramente todo esto te está sonando un poco parecido a lo que pasó en Corrientes con el caso Ramoncito."
+    }
+   }
+  ],
+  "doubts": "El subtítulo deforma el nombre de la jueza Anésia Kowalski como 'danés jacob oresky'. En el minuto 19:11 se nombra al exesposo de Valentina como 'Roberto Calvo', mientras que al inicio fue presentado como 'Roberto Olivera'.",
+  "status": "impune",
+  "status_note": "Valentina de Andrade fue absuelta en el juicio de 2003 y nunca se comprobó judicialmente la conexión formal entre LUS y los homicidios y desapariciones de menores.",
+  "mentioned_people": [
+   {
+    "name": "Fabio Zerpa",
+    "context": "ufólogo que les realizó entrevistas televisivas facilitando la captación de adeptos"
+   },
+   {
+    "name": "Susana Giménez",
+    "context": "conductora de televisión a cuyo programa acudieron los líderes de LUS antes de abandonar el piso"
+   },
+   {
+    "name": "Alfredo Silletta",
+    "context": "titular de la Fundación Argentina para el Estudio de Sectas"
+   }
+  ]
+ }
+}

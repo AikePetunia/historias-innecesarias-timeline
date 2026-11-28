@@ -1,0 +1,263 @@
+{
+ "meta": {
+  "video_id": "hdDE6qYj2TU",
+  "video_title": "Historias Innecesarias: El \"Banana\" / Matapolicias",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "aca0fbce770bc28d",
+  "transcript_words": 3019,
+  "seconds": 43.3,
+  "cost_usd_list": 0.2027564,
+  "input_tokens": 59979,
+  "output_tokens": 5273,
+  "extracted_at": "2026-11-26T19:32:22"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El \"Banana\" Espiasse, el matapolicías",
+  "category": "crimen",
+  "summary": "La carrera criminal de Martín Espiasse, alias el Banana, un delincuente de Trelew que en 2007 encabezó un asalto a un camión de caudales en Rawson en el que murieron dos policías. Detenido en Mendoza con otra identidad, nadie supo quién era hasta que lo reconocieron. Después de la condena a perpetua se escapó por un túnel del penal de Ezeiza en 2013 y pasó años como el prófugo más buscado del país, hasta que lo capturaron en Rodeo del Medio. El video sigue sus juicios y traslados hasta que la condena quedó firme.",
+  "start": {
+   "value": "2007-06-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:34",
+    "quote": "El 15 de junio de 2007, a plena luz del día y como parte de la rutina diaria, un camión de"
+   }
+  },
+  "end": {
+   "value": "2024-12",
+   "precision": "mes",
+   "evidence": {
+    "t": "15:34",
+    "quote": "en diciembre de 2024 la Corte Suprema de Justicia rechazó su última apelación y dejó firmes todas las condenas"
+   }
+  },
+  "end_label": "fallo de la Corte Suprema que deja firmes las condenas",
+  "places": [
+   {
+    "name": "Ministerio de Economía de Chubut, Rawson",
+    "region": "Chubut",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Trelew",
+    "region": "Chubut",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Instituto de Menores Suyai, Neuquén",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Fábrica de camperas, Godoy Cruz",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cárcel de Almafuerte",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hospital Central y canal Cacique Guaymallén, Mendoza",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Complejo Penitenciario Federal de Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Rodeo del Medio, Maipú",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cárcel de Villa Floresta, Bahía Blanca",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cárcel federal de Resistencia",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Complejo Penitenciario Federal de Marcos Paz",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Base aérea El Palomar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Martín Alejandro Espiasse Puig",
+    "role": "protagonista, alias el Banana; asaltante condenado a perpetua por el doble crimen de policías en Rawson, prófugo de Ezeiza",
+    "evidence": {
+     "t": "00:33",
+     "quote": "Ese hombre era Martín Alejandro Espiaceepur, apodado por la policía como el banana."
+    }
+   },
+   {
+    "name": "Óscar Cruzado",
+    "role": "suboficial de la policía de Chubut muerto en el asalto de Rawson",
+    "evidence": {
+     "t": "02:04",
+     "quote": "el suboficial Óscar Cruzado y el sargento primero Pablo Andrés Rearte, custodiaba el traslado"
+    }
+   },
+   {
+    "name": "Pablo Andrés Rearte",
+    "role": "sargento primero de la policía de Chubut muerto en el asalto de Rawson",
+    "evidence": {
+     "t": "02:36",
+     "quote": "Rearte cayó herido, pero Espeiace se acercó, le quitó el arma y lo remató a quemarropa"
+    }
+   },
+   {
+    "name": "Miguel Salinas",
+    "role": "subcomisario de la policía de Mendoza que lo capturó en 2017",
+    "evidence": {
+     "t": "11:24",
+     "quote": "el subcomisario Miguel Salinas se le acercó pistola en mano y le dio la voz de alto"
+    }
+   },
+   {
+    "name": "Carlos Ferreiro Pella",
+    "role": "juez federal que investigó la fuga del penal de Ezeiza",
+    "evidence": {
+     "t": "07:48",
+     "quote": "El juez federal Carlos Ferreiro Pella está investigando una fuga de presos del módulo uno del penal de Seisa."
+    }
+   },
+   {
+    "name": "Víctor Hortel",
+    "role": "director del Servicio Penitenciario Federal que despidió a 19 guardias y renunció tras la fuga de Ezeiza",
+    "evidence": {
+     "t": "07:48",
+     "quote": "el director del Servicio Penitenciario Federal, Ortel, despidiera a 19 penitenciarios"
+    }
+   },
+   {
+    "name": "Renato Dutra Pereira",
+    "role": "preso brasileño señalado como uno de los cabecillas de la fuga de Ezeiza",
+    "evidence": {
+     "t": "07:48",
+     "quote": "dos criminales brasileños, Reinato Dutra Pereira y Tiago Jiménez."
+    }
+   },
+   {
+    "name": "Tiago Jiménez",
+    "role": "preso brasileño, alias Matrix, señalado como uno de los cabecillas de la fuga de Ezeiza",
+    "evidence": {
+     "t": "07:48",
+     "quote": "Tiago Jiménez. alias Matrix, quienes ya habían intentado volar un penal en Chaco"
+    }
+   },
+   {
+    "name": "Federico Fahsbender",
+    "role": "autor del libro biográfico El trueno en la sangre, fuente del video",
+    "evidence": {
+     "t": "15:03",
+     "quote": "salió un libro espectacular llamado El trueno en la sangre de Federico Fasvender"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "El trueno en la sangre, de Federico Fahsbender",
+    "evidence": {
+     "t": "15:03",
+     "quote": "salió un libro espectacular llamado El trueno en la sangre de Federico Fasvender"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El Ministerio de Justicia ofreció una recompensa de medio millón de pesos por su captura; según los registros oficiales, nunca se pagó",
+    "evidence": {
+     "t": "09:21",
+     "quote": "El Ministerio de Justicia ofreció una recompensa de medio millón de pesos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "En 2019 el Tribunal Oral Federal N.º 1 de Mendoza le sumó 13 años de condena por el arsenal y los explosivos",
+    "evidence": {
+     "t": "13:27",
+     "quote": "En 2019, el Tribunal Oral Federal número 1 de Mendoza lo condenó a 13 años adicionales"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Fuga del penal de Ezeiza (2013)",
+    "relation": "Espiasse fue uno de los 13 presos que escaparon por el túnel y el único que no recapturaron, lo que lo convirtió en el prófugo más buscado",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:18",
+     "quote": "La madrugada del 7 de agosto de 2013, en plena lluvia, 13 internos se arrastraron uno por uno"
+    }
+   },
+   {
+    "subject": "Asalto al Instituto de Menores Suyai, Neuquén (1998)",
+    "relation": "Con 19 años, Espiasse encabezó el asalto para liberar a su hermano preso, el primer golpe que lo hizo conocido en el ambiente criminal",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:34",
+     "quote": "lideró un asalto comando al Instituto de Menores Suyai en Neuken"
+    }
+   },
+   {
+    "subject": "Robo de 11 millones de dólares en el aeropuerto de Santiago de Chile",
+    "relation": "Se especuló con que Espiasse participó mientras estaba prófugo, pero nunca se probó",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:21",
+     "quote": "el robo de 11 millones de dólares a un camión de caudales en el aeropuerto de Santiago de Chile"
+    }
+   },
+   {
+    "subject": "Intento de volar un penal en Chaco",
+    "relation": "Antecedente de los dos presos brasileños que después habrían liderado la fuga de Ezeiza",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:48",
+     "quote": "quienes ya habían intentado volar un penal en Chaco años atrás"
+    }
+   },
+   {
+    "subject": "Revuelta en la cárcel federal de Resistencia (2021)",
+    "relation": "Espiasse la encabezó armado con una faca para impedir un recuento, y por eso lo trasladaron a Rawson",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:03",
+     "quote": "Ahí lideró una revuelta en 2021. Armado con una faca"
+    }
+   }
+  ],
+  "doubts": "El apellido aparece deformado de muchas maneras en el subtitulado (\"Espiaceepur\", \"Espiacepug\", \"Espiace Pug\"). Usé \"Espiasse Puig\", pero también podría escribirse \"Espiasse Pug\". El autor del libro aparece como \"Fasvender\"; supuse que es el periodista Federico Fahsbender. \"Ortel\" se interpretó como Víctor Hortel. Los nombres de los presos brasileños (\"Reinato Dutra Pereira\", \"Tiago Jiménez\") podrían estar mal transcriptos. Elegí como fecha de inicio el asalto de Rawson (15/06/2007), aunque el video abre con la captura del 22/12/2017. El video dice que fue \"rematado\" Rearte, pero después aclara que el tribunal lo condenó como coautor y no como autor material de los disparos.",
+  "status": "resuelto",
+  "status_note": "En diciembre de 2024 la Corte Suprema rechazó su última apelación y quedaron firmes la perpetua por el doble homicidio de Rawson y los 13 años por el arsenal de Mendoza.",
+  "mentioned_people": []
+ }
+}

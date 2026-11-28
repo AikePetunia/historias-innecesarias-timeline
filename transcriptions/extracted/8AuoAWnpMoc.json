@@ -1,0 +1,304 @@
+{
+ "meta": {
+  "video_id": "8AuoAWnpMoc",
+  "video_title": "Historias Innecesarias: Lourdes Di Natale",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fe561b541618adc2",
+  "transcript_words": 3956,
+  "seconds": 44.1,
+  "cost_usd_list": 0.2243404,
+  "input_tokens": 62107,
+  "output_tokens": 5501,
+  "extracted_at": "2026-11-26T19:35:17"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La muerte de Lourdes Di Natale",
+  "category": "crimen",
+  "summary": "Lourdes Di Natale fue secretaria de Emir Yoma, cuñado de Carlos Menem, y se convirtió en testigo clave de la causa por la venta ilegal de armas a Ecuador y Croacia. Debía declarar también por la explosión de Río Tercero, pero en 2003 apareció muerta en el patio interno del edificio donde vivía, en la calle Mansilla. La versión oficial habló de un accidente; varias inconsistencias de la investigación alimentaron durante años la sospecha de que la habían matado para silenciarla.",
+  "start": {
+   "value": "2003-03-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "El sábado primero de marzo de 2003, a las 8:20 de la noche, un sereno notó que desplomado en un patio interno estaba el cuerpo de una mujer"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Edificio de calle Mansilla 2429",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Oficinas de calle Florida 981",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Embajada de Israel",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Fábrica Militar de Río Tercero",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Villa Carlos Paz",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Santa María de Punilla",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Mendoza",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Lourdes Di Natale",
+    "role": "víctima; exsecretaria de Emir Yoma y testigo clave en la causa por contrabando de armas a Ecuador y Croacia",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Lourdes Dinatale, testigo clave en la trama de corrupción durante la década menemista, estaba muerta"
+    }
+   },
+   {
+    "name": "Emir Yoma",
+    "role": "jefe de Lourdes, cuñado de Menem, acusado por ella en la causa del contrabando de armas",
+    "evidence": {
+     "t": "17:53",
+     "quote": "Emir Yoma, el antiguo jefe de Lourdes, había sido a quien ella había acusado más abiertamente en la causa del contrabando de armas"
+    }
+   },
+   {
+    "name": "Mariano Cúneo Libarona",
+    "role": "abogado, expareja de Lourdes y padre de su hija; la desacreditó públicamente; ministro de Justicia en 2025",
+    "evidence": {
+     "t": "20:27",
+     "quote": "durante la breve convivencia que compartieron Lourdes y Cuniol y Varona, ella lo denunció 11 veces, pero ninguna prosperó"
+    }
+   },
+   {
+    "name": "Agustina Cúneo Libarona",
+    "role": "hija de Lourdes; declaró en 2017 que creía que a su madre la mataron",
+    "evidence": {
+     "t": "19:56",
+     "quote": "Con esa frase, Agustina Solcuno Varona reactivó, mediáticamente hablando, el interés público por la muerte de Lourdes"
+    }
+   },
+   {
+    "name": "Néstor Expósito",
+    "role": "periodista autor del libro de investigación sobre el caso, fuente del video",
+    "evidence": {
+     "t": "01:00",
+     "quote": "En el libro Parecía un accidente, el periodista Néstor Expósito recupera una carta que la propia Dinatal escribió"
+    }
+   },
+   {
+    "name": "Mariano Grondona",
+    "role": "periodista que le hizo una extensa entrevista televisiva en 1998",
+    "evidence": {
+     "t": "05:08",
+     "quote": "es exactamente en este año cuando Lourdes da una extensa entrevista a Mariano Grondona"
+    }
+   },
+   {
+    "name": "Luis Sarlenga",
+    "role": "interventor de Fabricaciones Militares vinculado a Yoma a partir de las agendas de Lourdes",
+    "evidence": {
+     "t": "05:08",
+     "quote": "se estableció el vínculo entre Yoma y Luis Arlenga, interventor de fabricaciones militares"
+    }
+   },
+   {
+    "name": "Edberto González de la Vega",
+    "role": "coronel, exdirector de coordinación empresaria de Fabricaciones Militares, implicado en el contrabando",
+    "evidence": {
+     "t": "05:08",
+     "quote": "el coronel Edberto González de la Vega"
+    }
+   },
+   {
+    "name": "Juan Manuel Retamero",
+    "role": "hijo de Juan Antonio Retamero; destruyó documentación sobre armamento junto a Lourdes por pedido de Yoma",
+    "evidence": {
+     "t": "06:40",
+     "quote": "Estuvimos aproximadamente con Juan Manuel Retamero hasta las 4 de la mañana"
+    }
+   },
+   {
+    "name": "Monzer al Kassar",
+    "role": "traficante de armas nombrado por Lourdes como vinculado a Yoma",
+    "evidence": {
+     "t": "06:09",
+     "quote": "tenían una chapita con dedicatoria eh a Emir Fuoma, Moncer al Casar"
+    }
+   },
+   {
+    "name": "Alfredo Yabrán",
+    "role": "empresario al que Lourdes vinculaba con Yoma y la SIDE",
+    "evidence": {
+     "t": "17:53",
+     "quote": "lo vinculaba directamente a agentes de la SIDE y al oscuro empresario Alfredo Yabrá"
+    }
+   },
+   {
+    "name": "Fabiana Palmaghini",
+    "role": "jueza a cargo cuando la Cámara reabrió la causa en 2008",
+    "evidence": {
+     "t": "18:54",
+     "quote": "la Cámara de Apelaciones reabrió el caso y se designó a Fabiana Palmaguini como jueza a cargo"
+    }
+   },
+   {
+    "name": "Ricardo Farías",
+    "role": "juez de instrucción ante quien declaró la hija de Lourdes en 2017",
+    "evidence": {
+     "t": "19:56",
+     "quote": "la joven afirmó ante el juez de instrucción, Ricardo Farías"
+    }
+   },
+   {
+    "name": "Carlos Menem",
+    "role": "presidente; condenado por el contrabando de armas que Lourdes denunció",
+    "evidence": {
+     "t": "09:44",
+     "quote": "A Menen, por el contrabando de armas, le dictaron prisión domiciliaria en 2001"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Parecía un accidente, de Néstor Expósito (inédito, solo en versión digital)",
+    "evidence": {
+     "t": "21:27",
+     "quote": "El libro que investiga fondo su caso y que fue fuente de consulta en este video nunca se publicó y solo se consigue de forma digital"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Entrevista de Mariano Grondona a Lourdes Di Natale (1998), unos 30 minutos",
+    "evidence": {
+     "t": "05:39",
+     "quote": "La entrevista completa de unos 30 minutos de duración se puede ver en el canal de ORC Archivos"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Contrabando de armas a Ecuador y Croacia (década de 1990)",
+    "relation": "Causa en la que Lourdes fue testigo clave contra Emir Yoma; su testimonio y sus agendas la convirtieron en blanco",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:35",
+     "quote": "para vender 6 toneladas de armamento a Ecuador y Croacia"
+    }
+   },
+   {
+    "subject": "Explosión de la Fábrica Militar de Río Tercero (1995)",
+    "relation": "Voladura presuntamente hecha para ocultar pruebas del contrabando; Lourdes planeaba declarar en esa causa y murió antes de hacerlo",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:38",
+     "quote": "El atentado se llevó siete vidas y dejó 300 heridos. De todo esto ya tenemos un video publicado en el canal"
+    }
+   },
+   {
+    "subject": "Atentado a la Embajada de Israel en Buenos Aires (1992)",
+    "relation": "Según el libro, un funcionario le anticipó a Lourdes la explosión segundos antes desde las oficinas de Florida 981",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:03",
+     "quote": "Era el 17 de marzo de 1992 y 29 personas acababan de morir en la explosión de la embajada de Israel"
+    }
+   },
+   {
+    "subject": "Asesinato de José Luis Cabezas (1997)",
+    "relation": "Yabrán, a quien Lourdes vinculaba con Yoma, fue acusado de ordenarlo; Lourdes había dado una entrevista a la revista Noticias, donde trabajaba Cabezas",
+    "self_reference": true,
+    "evidence": {
+     "t": "17:53",
+     "quote": "acusado en 1997 de ordenar el asesinato de José Luis Cabezas, tema que también ya se habló en el canal"
+    }
+   },
+   {
+    "subject": "Muerte del fiscal Alberto Nisman (2015)",
+    "relation": "La misma jueza, Fabiana Palmaghini, que tuvo la causa Di Natale reabierta en 2008 investigó luego la muerte de Nisman",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:54",
+     "quote": "en 2015 la misma magistrada se ocupó de otro misterioso caso que guarda algunos puntos de contacto con este, la muerte del fiscal Alberto Nisman"
+    }
+   },
+   {
+    "subject": "Masacre de Avellaneda / Puente Pueyrredón (2002)",
+    "relation": "Contexto político de la muerte: el gobierno de Duhalde seguía golpeado por la masacre cuando murió Lourdes",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:50",
+     "quote": "un gobierno de Dualde aún noqueado por la masacre del puente Porerredón"
+    }
+   },
+   {
+    "subject": "Atentado a la AMIA (1994)",
+    "relation": "Figuraba en el fax que una amiga le mostró a Lourdes junto a los nombres de Menem, Yoma, Yabrán y Al Kassar",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:41",
+     "quote": "El encabezamiento era atentado a la embajada de Israel, atentado a la amia"
+    }
+   }
+  ],
+  "doubts": "Corregí nombres deformados por el subtitulado: «Mancilla» como Mansilla; «Cunio Livarón/Cuño Olivarona» como Mariano Cúneo Libarona; «Agustina Solcuno Varona» como Agustina Cúneo Libarona; «Luis Arlenga» como Luis Sarlenga; «Moncer al Casar» como Monzer al Kassar; «Palmaguini» como Palmaghini. No se entiende bien «Valcarse 24» (¿Balcarce?), ni «la cuenta de Aforel, la que está en Pedro Estier», ni quién es «Aurelia». El video pone la frase «está loca» de Cúneo Libarona en 1991, durante el Yomagate, y eso cuesta encajarlo en la cronología de la pareja. La edad se da como 45 años. No hay un cierre judicial: hubo una reapertura en 2008, un impulso de la Corte en 2015 y la declaración de la hija en 2017, y después nada.",
+  "status": "sin_resolver",
+  "status_note": "Durante años la causa figuró como presunto suicidio o accidente. Se reabrió en 2008 y tuvo otro impulso en 2015 y 2017, pero nunca se aclaró si fue un accidente o un homicidio.",
+  "mentioned_people": [
+   {
+    "name": "Eduardo Duhalde",
+    "context": "presidente en el momento de la muerte"
+   },
+   {
+    "name": "Alberto Nisman",
+    "context": "fiscal cuya muerte investigó la misma jueza"
+   },
+   {
+    "name": "José Luis Cabezas",
+    "context": "reportero gráfico de Noticias asesinado en 1997"
+   },
+   {
+    "name": "Juan Antonio Retamero",
+    "context": "padre de Juan Manuel Retamero"
+   },
+   {
+    "name": "Omar Yoma",
+    "context": "dueño de la oficina donde se destruyeron documentos"
+   }
+  ]
+ }
+}

@@ -1,0 +1,263 @@
+{
+ "meta": {
+  "video_id": "l1JZ9a_obUs",
+  "video_title": "Historias Innecesarias: Ricardo BARREDA - La historia COMPLETA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2144c780d5bccfec",
+  "transcript_words": 5498,
+  "seconds": 33.6,
+  "cost_usd_list": null,
+  "input_tokens": 9993,
+  "output_tokens": 4449,
+  "extracted_at": "2026-11-26T20:29:45"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El cuádruple femicidio de Ricardo Barreda",
+  "category": "crimen",
+  "summary": "En 1992, el odontólogo Ricardo Barreda asesinó a escopetazos a su esposa, su suegra y sus dos hijas en su casa de La Plata. Tras intentar fingir un asalto, terminó confesando el crimen y justificándolo por supuestos maltratos familiares, generando un controversial fenómeno mediático y social en Argentina.",
+  "start": {
+   "value": "1992-11-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "15 de noviembre de 1992 el odontólogo Ricardo barreda llega a su casa ubicada en la calle 48 entre 11 y 12 en el centro de la plata"
+   }
+  },
+  "end": {
+   "value": "1995",
+   "precision": "año",
+   "evidence": {
+    "t": "22:16",
+    "quote": "Eduardo ortel María Rosa en Tokio y Luis Soria fueron los encargados de dictaminar si Barrera era un alienado no finalmente lo condenaron a cadena perpetua."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Punta Lara",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Belgrano",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "José C. Paz",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ricardo Barreda",
+    "role": "odontólogo autor del cuádruple homicidio",
+    "evidence": {
+     "t": "03:34",
+     "quote": "El odontólogo Ricardo Alberto Barrera de 57 años confesó esta mañana ser el autor del asesinato de su suegra Elena arreche de McDonald's de 86 años su esposa Elena McDonald's"
+    }
+   },
+   {
+    "name": "Gladys Margarita McDonald",
+    "role": "esposa de Barreda, víctima del crimen",
+    "evidence": {
+     "t": "06:09",
+     "quote": "fue hasta la cocina donde se encontraba su esposa Gladys Margarita McDonald's de 57 años y su hija Adriana de 24 primero le disparó a Gladys"
+    }
+   },
+   {
+    "name": "Elena Arreche",
+    "role": "suegra de Barreda, víctima del crimen",
+    "evidence": {
+     "t": "06:09",
+     "quote": "bajo de su habitación su suegra Elena arreche de 86 años a quien le disparó al instante"
+    }
+   },
+   {
+    "name": "Adriana Barreda",
+    "role": "hija de Barreda, víctima del crimen",
+    "evidence": {
+     "t": "06:09",
+     "quote": "su esposa Gladys Margarita McDonald's de 57 años y su hija Adriana de 24 primero le disparó a Gladys luego Adriana"
+    }
+   },
+   {
+    "name": "Cecilia Barreda",
+    "role": "hija menor de Barreda, víctima del crimen",
+    "evidence": {
+     "t": "06:09",
+     "quote": "La última en entrar en escena fue su hija Cecilia de 26 años a quien le disparó A tres metros de distancia"
+    }
+   },
+   {
+    "name": "Ángel Petti",
+    "role": "subcomisario de la policía bonaerense a cargo del operativo",
+    "evidence": {
+     "t": "01:00",
+     "quote": "En cuestión de minutos la policía llegó al lugar junto al subcomisario ángel petti a quien les llamó poderosamente la atención la actitud de Barrera"
+    }
+   },
+   {
+    "name": "María de las Mercedes Guastavino",
+    "role": "vidente conocida como 'Bruja Pirucha' consultada por Barreda",
+    "evidence": {
+     "t": "12:28",
+     "quote": "apareció un personaje que llamó poderosamente la atención la bruja pirucha María de las Mercedes huastavino autoproclamada Vidente"
+    }
+   },
+   {
+    "name": "Arturo Ocampo",
+    "role": "abogado defensor de Barreda en el juicio",
+    "evidence": {
+     "t": "18:10",
+     "quote": "para su abogado Arturo Ocampo barreda estaba loco y era alguien que mira y no ve porque está fuera de la realidad"
+    }
+   },
+   {
+    "name": "Héctor Bogliolo",
+    "role": "fiscal de la causa durante el juicio",
+    "evidence": {
+     "t": "18:10",
+     "quote": "por el contrario para el fiscal Héctor bogliolo Barrera era un simulador Don juanesco y perverso"
+    }
+   },
+   {
+    "name": "Miguel Maldonado",
+    "role": "perito psiquiátrico de la causa",
+    "evidence": {
+     "t": "18:41",
+     "quote": "quien conoció bien a Ricardo fue el perito Miguel Maldonado quien conocía al odontólogo desde antes de la masacre"
+    }
+   },
+   {
+    "name": "Eduardo Hortel",
+    "role": "juez de la Cámara Penal de La Plata",
+    "evidence": {
+     "t": "22:16",
+     "quote": "los jueces de la sala uno de la cámara en lo criminal y Correccional de la plata Eduardo ortel María Rosa en Tokio y Luis Soria"
+    }
+   },
+   {
+    "name": "Luis Soria",
+    "role": "juez de la Cámara Penal de La Plata",
+    "evidence": {
+     "t": "22:16",
+     "quote": "los jueces de la sala uno de la cámara en lo criminal y Correccional de la plata Eduardo ortel María Rosa en Tokio y Luis Soria"
+    }
+   },
+   {
+    "name": "Berta André",
+    "role": "pareja de Barreda tras su salida de prisión",
+    "evidence": {
+     "t": "24:20",
+     "quote": "Se fue a vivir a la casa de su novia Berta André quien lo visitó en la cárcel en marzo de 1993 y se enamoró"
+    }
+   },
+   {
+    "name": "Raúl Dalto",
+    "role": "juez de ejecución penal que revocó la libertad condicional de Barreda",
+    "evidence": {
+     "t": "28:25",
+     "quote": "una convivencia que para el magistrado el juez Raúl dalto no podía continuar más"
+    }
+   },
+   {
+    "name": "Eduardo Gutiérrez",
+    "role": "abogado defensor de Barreda al tramitar su libertad definitiva",
+    "evidence": {
+     "t": "28:55",
+     "quote": "El magistrado recibió el pedido del abogado de Barrera Eduardo Gutiérrez Aunque antes de dictar la resolución consultó a la fiscalía"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Sin condena (1994)",
+    "evidence": {
+     "t": "16:04",
+     "quote": "en 1994 se estrenó un episodio de sin condena que recreaba los asesinatos"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Barreda Way - Attaque 77",
+    "evidence": {
+     "t": "15:32",
+     "quote": "hasta que 77 le dedicó la canción Barrera way"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Milonga para Barreda - Horacio Fontova",
+    "evidence": {
+     "t": "15:32",
+     "quote": "Horacio fontova compuso un tema que se llamó milonga para barrera"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Nair Mostafá (1989)",
+    "relation": "El perito psiquiátrico de la causa Barreda, Miguel Maldonado, intervino con el mismo rol en el caso del crimen de Nair Mostafá.",
+    "self_reference": true,
+    "evidence": {
+     "t": "18:41",
+     "quote": "dato de color Maldonado también había sido peritos psiquiátrico en el caso de nahir mustafá ya narrado en este canal"
+    }
+   },
+   {
+    "subject": "Motín de Sierra Chica (1996)",
+    "relation": "Jorge Alberto Pedraza, uno de los cabecillas de 'Los 12 Apóstoles', protegió a Barreda durante su permanencia en prisión.",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:48",
+     "quote": "uno de sus grandes protectores en la cárcel fue Jorge Alberto Pedraza uno de los 12 apóstoles"
+    }
+   },
+   {
+    "subject": "Asesinato de José Luis Cabezas (1997)",
+    "relation": "Gustavo Prellezo, expolicía condenado por el asesinato del fotógrafo Cabezas, entabló amistad con Barreda en el penal.",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:48",
+     "quote": "otro que tuvo buena relación con él fue el ex policía Gustavo preciso condenado a perpetua por ser uno de los asesinos de cabezas"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'María Rosa en Tokio' refiriéndose a la jueza de cámara María Rosa D'Entremont. También deforma el apellido del expolicía Gustavo Prellezo como 'Gustavo preciso', y 'Robledo Puch' como 'roble'.",
+  "status": "resuelto",
+  "status_note": "Barreda fue condenado en 1995 a reclusión perpetua por los homicidios de sus familiares.",
+  "mentioned_people": [
+   {
+    "name": "Manuel Fernández",
+    "context": "Presidente de la asociación vecinal República de San Telmo que nombró a Barreda visitante ilustre."
+   },
+   {
+    "name": "Charles Manson",
+    "context": "Asesino estadounidense citado como ejemplo del fenómeno de atracción romántica por criminales."
+   },
+   {
+    "name": "Jeffrey Dahmer",
+    "context": "Asesino serial estadounidense citado como ejemplo del fenómeno de atracción romántica por criminales."
+   },
+   {
+    "name": "Carlos Robledo Puch",
+    "context": "Asesino múltiple argentino citado al hablar de cartas y fanatismo de mujeres hacia homicidas."
+   }
+  ]
+ }
+}

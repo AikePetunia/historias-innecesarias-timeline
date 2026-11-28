@@ -1,0 +1,181 @@
+{
+ "meta": {
+  "video_id": "Vmv5n_lcBCA",
+  "video_title": "Historias Innecesarias: Los hermanos Schoklender",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fc502286763703b5",
+  "transcript_words": 2533,
+  "seconds": 33.2,
+  "cost_usd_list": null,
+  "input_tokens": 6065,
+  "output_tokens": 4518,
+  "extracted_at": "2026-11-26T20:48:00"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El parricidio de los hermanos Schoklender",
+  "category": "crimen",
+  "summary": "En mayo de 1981, los hermanos Sergio y Pablo Schoklender asesinaron a golpes y asfixiaron a sus padres en su departamento del barrio porteño de Belgrano, escondiendo los cuerpos en el baúl del auto familiar. Tras una insólita huida hacia la costa atlántica y el interior del país, ambos fueron capturados y finalmente condenados a prisión perpetua.",
+  "start": {
+   "value": "1981-05-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:04",
+    "quote": "después de la cena que incluso mucho alcohol de por medio la familia volvió a la casa christina se acostaron a dormir pero aproximadamente a las tres de la mañana christina se despertó"
+   }
+  },
+  "end": {
+   "value": "1986",
+   "precision": "año",
+   "evidence": {
+    "t": "11:56",
+    "quote": "pero en 1986 la cámara del crimen también le dictó a prisión perpetua pero era muy tarde él ya había huido a bolivia con una identidad falsa"
+   }
+  },
+  "end_label": "condena a prisión perpetua de Pablo Schoklender por la Cámara del Crimen",
+  "places": [
+   {
+    "name": "Belgrano, CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cobo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Miguel de Tucumán",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Bolivia",
+    "region": "Bolivia",
+    "country": "Bolivia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sergio Schoklender",
+    "role": "coautor del parricidio de sus padres",
+    "evidence": {
+     "t": "03:35",
+     "quote": "sergio con otro fierro la golpeó en la cabeza dos veces más pero como christina continuaba con vida sergio buscó una camisa sucia en el lavadero y la asfixió"
+    }
+   },
+   {
+    "name": "Pablo Schoklender",
+    "role": "coautor del parricidio de sus padres",
+    "evidence": {
+     "t": "03:04",
+     "quote": "pablo apareció por atrás de ella y le dio un golpe seco en el cráneo con un hierro"
+    }
+   },
+   {
+    "name": "Mauricio Schoklender",
+    "role": "víctima y padre de los atacantes",
+    "evidence": {
+     "t": "03:35",
+     "quote": "subieron a la habitación donde mauricio dormía y sergio le pegó con el fierro en la cabeza luego con ese mismo fierro y una cuerda que había llevado hizo un torniquete"
+    }
+   },
+   {
+    "name": "Cristina Silva",
+    "role": "víctima y madre de los atacantes",
+    "evidence": {
+     "t": "03:04",
+     "quote": "aproximadamente a las tres de la mañana christina se despertó fue al living y se encontró a sergio ahí sentado hablaron unos instantes hasta que pablo apareció por atrás"
+    }
+   },
+   {
+    "name": "Ana Valeria Schoklender",
+    "role": "hermana menor de los acusados",
+    "evidence": {
+     "t": "04:06",
+     "quote": "paréntesis sobre ana valeria a la hermana menor de los tres la historia es un tanto confusa una versión indica que había salido con un novio"
+    }
+   },
+   {
+    "name": "Alejandro Puccio",
+    "role": "compañero de celda de Sergio Schoklender con quien fundó el Centro Universitario de Devoto",
+    "evidence": {
+     "t": "12:26",
+     "quote": "mientras tanto sergio fundó el centro universitario de devoto junto a alejandro puig quien formó parte de una familia bastante turbia"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso de los hermanos Menéndez",
+    "relation": "Caso internacional similar de parricidio cometido por dos hermanos dentro de una familia de clase acomodada.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "y si ya viste los otros vídeos del canal es muy complicado no compararlo con el caso de los hermanos menéndez"
+    }
+   },
+   {
+    "subject": "Carlos Eduardo Robledo Puch",
+    "relation": "Dejó una prenda con su identidad en la escena del crimen facilitando la labor policial, error idéntico al de los Schoklender al dejar un saco con el nombre de su padre.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:39",
+     "quote": "encontraron un saco saco que tenía grabado el nombre mauricio schoklender un error muy similar al que llevó a la cárcel a robledo puch"
+    }
+   },
+   {
+    "subject": "Clan Puccio",
+    "relation": "Alejandro Puccio compartió presidio y proyectos con Sergio Schoklender, mientras su padre Arquímedes lo consideraba un traidor.",
+    "self_reference": true,
+    "evidence": {
+     "t": "12:26",
+     "quote": "alejandro puig quien formó parte de una familia bastante turbia que años atrás se había dedicado a secuestrar ya torturar gente pero ese es tema para otro vídeo"
+    }
+   },
+   {
+    "subject": "Causa Sueños Compartidos",
+    "relation": "Investigación judicial posterior por desvío de fondos públicos que involucró a los hermanos Schoklender tras salir de prisión junto a Madres de Plaza de Mayo.",
+    "self_reference": true,
+    "evidence": {
+     "t": "12:58",
+     "quote": "fueron denunciados en una causa por desvío de fondos ese tema es mucho más complejo y requiere así que otro vídeo aparte y hay mucha política de por medio"
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe erróneamente 'alejandro puig' en lugar de Alejandro Puccio, y 'fragatas melis ticas' en lugar de misilísticas.",
+  "status": "resuelto",
+  "status_note": "Sergio Schoklender fue condenado a prisión perpetua en 1985 y Pablo Schoklender recibió la misma condena en 1986 por la Cámara del Crimen tras haber sido inicialmente absuelto.",
+  "mentioned_people": [
+   {
+    "name": "Augusto Pinochet",
+    "context": "Mencionado en la teoría sobre la intermediación en la venta ilegal de armamento por parte de Mauricio Schoklender."
+   },
+   {
+    "name": "Emilio Eduardo Massera",
+    "context": "Miembro de la junta militar mencionado dentro de una hipótesis sobre compras de fragatas y desacuerdos comerciales con Mauricio Schoklender."
+   },
+   {
+    "name": "Arquímedes Puccio",
+    "context": "Líder del clan Puccio que en prisión calificó a Sergio Schoklender de traidor."
+   },
+   {
+    "name": "Hebe de Bonafini",
+    "context": "Titular de Madres de Plaza de Mayo con quien Sergio Schoklender colaboró laboralmente tras quedar libre."
+   }
+  ]
+ }
+}

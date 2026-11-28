@@ -1,0 +1,546 @@
+{
+ "meta": {
+  "video_id": "RSvZXltcUfc",
+  "video_title": "Historias Innecesarias: Crisis 2001",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "803de9043f651ca3",
+  "transcript_words": 15154,
+  "seconds": 74.8,
+  "cost_usd_list": 0.5253564,
+  "input_tokens": 89689,
+  "output_tokens": 9519,
+  "extracted_at": "2026-11-26T19:27:40"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Crisis de 2001: estallido del 19 y 20 de diciembre y caída de De la Rúa",
+  "category": "politica",
+  "summary": "El video repasa cómo el modelo económico que empezó con la dictadura, siguió con la hiperinflación de Alfonsín y terminó en la convertibilidad de Menem y Cavallo desembocó en la recesión, el endeudamiento y el corralito durante el gobierno de la Alianza. Cuenta hora por hora los saqueos, los cacerolazos que siguieron al estado de sitio y la represión en Plaza de Mayo, que terminaron con la renuncia de Cavallo y de De la Rúa. Después sigue con la sucesión de presidentes, la devaluación de Duhalde y el juicio a los responsables de la represión.",
+  "start": {
+   "value": "2001-12-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Un 19 de diciembre de 2001 por la noche en Argentina, una protesta masiva y espontánea estalló apenas el presidente decretó el estado de S."
+   }
+  },
+  "end": {
+   "value": "2016",
+   "precision": "año",
+   "evidence": {
+    "t": "1:42:55",
+    "quote": "El juicio oral por los hechos de represión en Plaza de Mayo se inició en 2014 y llegó a veredicto en 2016."
+   }
+  },
+  "end_label": "veredicto del juicio por la represión en Plaza de Mayo",
+  "places": [
+   {
+    "name": "Plaza de Mayo",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Casa Rosada",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Congreso de la Nación",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Avenida de Mayo y Chacabuco",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Obelisco",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Olivos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Chapadmalal",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Santiago del Estero",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "General Mosconi",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Tartagal",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Fernando de la Rúa",
+    "role": "presidente que decretó el estado de sitio y renunció el 20 de diciembre de 2001",
+    "evidence": {
+     "t": "1:31:40",
+     "quote": "Fernando de la Rúa, ha renunciado a la presidencia de la nación."
+    }
+   },
+   {
+    "name": "Domingo Cavallo",
+    "role": "ministro de Economía de Menem (convertibilidad) y de De la Rúa (corralito); renunció la madrugada del 20 de diciembre",
+    "evidence": {
+     "t": "58:55",
+     "quote": "renunció Domingo Cabalo."
+    }
+   },
+   {
+    "name": "Carlos «Chacho» Álvarez",
+    "role": "vicepresidente de De la Rúa que renunció por el escándalo de las coimas en el Senado",
+    "evidence": {
+     "t": "18:56",
+     "quote": "el 6 de octubre del 2000, Álvarez renunció al cargo de vicepresidente de la nación."
+    }
+   },
+   {
+    "name": "Alberto Flamarique",
+    "role": "ministro de Trabajo acusado por las coimas en el Senado para aprobar la reforma laboral",
+    "evidence": {
+     "t": "17:23",
+     "quote": "el ministro de trabajo, Alberto Flamarique, decir, \"Para los senadores tengo la Vanelco.\""
+    }
+   },
+   {
+    "name": "Hugo Moyano",
+    "role": "líder camionero que denunció la frase de Flamarique sobre las coimas",
+    "evidence": {
+     "t": "17:23",
+     "quote": "Hugo Mollano, líder camionero y gran crítico del proyecto, denunció"
+    }
+   },
+   {
+    "name": "José Luis Machinea",
+    "role": "ministro de Economía de De la Rúa que negoció el acuerdo con el FMI y el blindaje",
+    "evidence": {
+     "t": "16:53",
+     "quote": "El ministro de Economía, José Luis Machinea, acordó un programa que exigía reducir el déficit"
+    }
+   },
+   {
+    "name": "Ricardo López Murphy",
+    "role": "ministro de Economía durante 15 días en marzo de 2001; propuso un ajuste profundo",
+    "evidence": {
+     "t": "24:03",
+     "quote": "El nuevo ministro de economía fue Ricardo López Murphy, quien propuso un ajuste profundo"
+    }
+   },
+   {
+    "name": "Ramón Mestre",
+    "role": "ministro del Interior de De la Rúa que restó importancia a los saqueos",
+    "evidence": {
+     "t": "43:20",
+     "quote": "Ramón Mestre, ministro del Interior, también estaba en esa reunión y al salir minimizó o ignoró los saqueos."
+    }
+   },
+   {
+    "name": "Carlos Menem",
+    "role": "expresidente; artífice de la convertibilidad y las privatizaciones; visitó a De la Rúa y a Rodríguez Saá en diciembre de 2001",
+    "evidence": {
+     "t": "35:57",
+     "quote": "recibió a Carlos Menem, quien venía de estar preso por la causa de contrabando de armas a Croacia y Ecuador."
+    }
+   },
+   {
+    "name": "María Romilda Servini de Cubría",
+    "role": "jueza federal que fue a Plaza de Mayo y ordenó frenar la represión",
+    "evidence": {
+     "t": "1:15:05",
+     "quote": "la jueza María Romilda Servini de Cubría se acercó a la plaza y ante las cámaras de televisión ordenó que se detenga la represión."
+    }
+   },
+   {
+    "name": "Ramón Puerta",
+    "role": "presidente provisional del Senado; recibió la renuncia de De la Rúa y asumió interinamente la presidencia",
+    "evidence": {
+     "t": "1:36:13",
+     "quote": "asumió como presidente provisional Ramón Puerta, ya que estaba primero en la línea de sucesión."
+    }
+   },
+   {
+    "name": "Eduardo Camaño",
+    "role": "presidente de la Cámara de Diputados; presidente interino durante unas horas",
+    "evidence": {
+     "t": "1:39:21",
+     "quote": "se lo entregó el 31 de diciembre a Eduardo Camaño, quien presidía la Cámara de Diputados."
+    }
+   },
+   {
+    "name": "Adolfo Rodríguez Saá",
+    "role": "presidente elegido por la Asamblea Legislativa; declaró el default y renunció el 30 de diciembre",
+    "evidence": {
+     "t": "1:36:43",
+     "quote": "Finalmente se votó a Adolfo Rodríguez SA como nuevo presidente."
+    }
+   },
+   {
+    "name": "Eduardo Duhalde",
+    "role": "presidente elegido el 1 de enero de 2002; puso fin a la convertibilidad y aplicó la pesificación",
+    "evidence": {
+     "t": "1:39:21",
+     "quote": "el primero de enero de 2002, la Asamblea votó a Eduardo Dualde como nuevo presidente de la nación."
+    }
+   },
+   {
+    "name": "Nicolás Gallo",
+    "role": "secretario general de la Presidencia que anunció la renuncia de De la Rúa",
+    "evidence": {
+     "t": "1:32:10",
+     "quote": "Lo dijo el hasta hoy secretario general de la presidencia, Nicolás Gallo"
+    }
+   },
+   {
+    "name": "Víctor Bugge",
+    "role": "fotógrafo presidencial que registró la salida de De la Rúa",
+    "evidence": {
+     "t": "1:34:21",
+     "quote": "Víctor Buge, el fotógrafo presidencial, fue el encargado de registrar los últimos momentos de De la Rúa"
+    }
+   },
+   {
+    "name": "Jorge Demetrio Cárdenas",
+    "role": "víctima herida de bala en las escalinatas del Congreso; murió en agosto de 2002",
+    "evidence": {
+     "t": "1:01:33",
+     "quote": "Dos de esos disparos dieron en Jorge Demetrio Cárdenas, un hombre que estaba intentando mediar"
+    }
+   },
+   {
+    "name": "Gastón Riva",
+    "role": "víctima fatal de la represión, cadete de moto",
+    "evidence": {
+     "t": "1:24:51",
+     "quote": "Gastón Riva, de 30 años, cadete de moto y delivery."
+    }
+   },
+   {
+    "name": "Diego Lamagna",
+    "role": "víctima fatal de la represión, deportista de BMX",
+    "evidence": {
+     "t": "1:24:51",
+     "quote": "Diego Lamaña, de 27, deportista profesional de BMX"
+    }
+   },
+   {
+    "name": "Carlos Almirón",
+    "role": "víctima fatal de la represión",
+    "evidence": {
+     "t": "1:24:51",
+     "quote": "Carlos Almirón, de 23, quien ponía membranas con su padre y hacía changas"
+    }
+   },
+   {
+    "name": "Gustavo Benedetto",
+    "role": "víctima fatal, baleado por policías que dispararon desde adentro de un banco",
+    "evidence": {
+     "t": "1:26:26",
+     "quote": "una de esas balas impactó en la cabeza de Gustavo Benedeto. Tenía 23 años"
+    }
+   },
+   {
+    "name": "Alberto Márquez",
+    "role": "última víctima fatal del 20 de diciembre, baleado por policías de civil",
+    "evidence": {
+     "t": "1:33:10",
+     "quote": "Alberto Márquez, de 57 años, estaba simplemente parado con su esposa Marta."
+    }
+   },
+   {
+    "name": "Martín Galli",
+    "role": "manifestante herido de bala en la cabeza que sobrevivió",
+    "evidence": {
+     "t": "1:34:21",
+     "quote": "Martin Gali, quien estaba cerca, recibió un impacto en la cabeza, pero logró sobrevivir."
+    }
+   },
+   {
+    "name": "Enrique Mathov",
+    "role": "condenado en el juicio por la represión de Plaza de Mayo",
+    "evidence": {
+     "t": "1:42:55",
+     "quote": "fueron condenados Enrique Matov, Rubén Santos, Raúl Andriosi"
+    }
+   },
+   {
+    "name": "Rubén Santos",
+    "role": "condenado en el juicio por la represión de Plaza de Mayo",
+    "evidence": {
+     "t": "1:42:55",
+     "quote": "fueron condenados Enrique Matov, Rubén Santos, Raúl Andriosi"
+    }
+   },
+   {
+    "name": "Raúl Andreozzi",
+    "role": "condenado en el juicio por la represión de Plaza de Mayo",
+    "evidence": {
+     "t": "1:42:55",
+     "quote": "fueron condenados Enrique Matov, Rubén Santos, Raúl Andriosi"
+    }
+   },
+   {
+    "name": "Norberto Gaudiero",
+    "role": "condenado en el juicio por la represión de Plaza de Mayo",
+    "evidence": {
+     "t": "1:42:55",
+     "quote": "Norberto Gaudiero, Víctor Belloni, Omar Bellante"
+    }
+   },
+   {
+    "name": "Víctor Belloni",
+    "role": "condenado en el juicio por la represión de Plaza de Mayo",
+    "evidence": {
+     "t": "1:42:55",
+     "quote": "Norberto Gaudiero, Víctor Belloni, Omar Bellante"
+    }
+   },
+   {
+    "name": "Omar Bellante",
+    "role": "condenado en el juicio por la represión de Plaza de Mayo",
+    "evidence": {
+     "t": "1:42:55",
+     "quote": "Víctor Belloni, Omar Bellante, Carlos López"
+    }
+   },
+   {
+    "name": "Carlos López",
+    "role": "condenado en el juicio por la represión de Plaza de Mayo",
+    "evidence": {
+     "t": "1:42:55",
+     "quote": "Carlos López, Roberto Juárez y Ariel Firpo Castro."
+    }
+   },
+   {
+    "name": "Roberto Juárez",
+    "role": "condenado en el juicio por la represión de Plaza de Mayo",
+    "evidence": {
+     "t": "1:42:55",
+     "quote": "Carlos López, Roberto Juárez y Ariel Firpo Castro."
+    }
+   },
+   {
+    "name": "Ariel Firpo Castro",
+    "role": "condenado en el juicio por la represión de Plaza de Mayo",
+    "evidence": {
+     "t": "1:42:55",
+     "quote": "Carlos López, Roberto Juárez y Ariel Firpo Castro."
+    }
+   },
+   {
+    "name": "Rodolfo Pregliasco",
+    "role": "físico perito que reconstruyó hora y lugar de las muertes para el juicio",
+    "evidence": {
+     "t": "1:44:27",
+     "quote": "el impresionante trabajo de Rodolfo Pregliasco, el físico encargado de dictaminar el horario y lugar de las muertes"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Milstrom 2001 (título según los subtítulos)",
+    "evidence": {
+     "t": "1:44:27",
+     "quote": "se detalla la perfección en el documental Milstrom 2001."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "¿Cómo salir de la crisis?, de Domingo Cavallo",
+    "evidence": {
+     "t": "27:39",
+     "quote": "publicaba un libro llamado ¿Cómo salir de la crisis"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Decreto de necesidad y urgencia 1570 (corralito), 1 de diciembre de 2001",
+    "evidence": {
+     "t": "31:42",
+     "quote": "Por un decreto de necesidad de urgencia el 1570 se estableció lo que pasaría la historia como el corralito"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Riesgo país superó por primera vez los 2000 puntos (29 de octubre de 2001)",
+    "evidence": {
+     "t": "30:10",
+     "quote": "El 29 de octubre del 2001, el riesgo país llegó a 2000."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "39 personas asesinadas en todo el país por la represión estatal",
+    "evidence": {
+     "t": "1:35:38",
+     "quote": "39 personas habían sido asesinadas en todo el país por la represión estatal."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Santiagueñazo (1994)",
+    "relation": "Estallido provincial de los 90 que el video presenta como anticipo de la crisis nacional de 2001.",
+    "self_reference": true,
+    "evidence": {
+     "t": "12:46",
+     "quote": "el llamado Santiagueñazo. Hecho que ya tiene un video en este canal."
+    }
+   },
+   {
+    "subject": "Escándalo de las coimas en el Senado por la reforma laboral (2000)",
+    "relation": "Provocó la renuncia del vicepresidente Chacho Álvarez y dejó debilitada a la Alianza.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:25",
+     "quote": "una denuncia anónima que decía que 11 senadores eran los que habían cobrado dinero para aprobar la ley"
+    }
+   },
+   {
+    "subject": "Puebladas patagónicas y muerte de Teresa Rodríguez (1996-1997)",
+    "relation": "Protestas por desocupación que dieron origen al movimiento piquetero, antecedente social del estallido.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:46",
+     "quote": "la muerte de Teresa Rodríguez durante una represión policial."
+    }
+   },
+   {
+    "subject": "Ataque al cuartel de La Tablada (1989)",
+    "relation": "Un joven increpó a De la Rúa en Videomatch por los presos de La Tablada que estaban en huelga de hambre.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:01",
+     "quote": "lo increpó por los presos condenados por el ataque de 1989 al cuartel de la Tablada"
+    }
+   },
+   {
+    "subject": "Saqueos e hiperinflación de 1989",
+    "relation": "Antecedente: saqueos y estado de sitio que llevaron a Alfonsín a entregar el poder antes de tiempo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:06",
+     "quote": "se produjeron saqueos a supermercados y comercios, primero en Rosario y después en otras ciudades"
+    }
+   },
+   {
+    "subject": "Causa por contrabando de armas a Croacia y Ecuador",
+    "relation": "Menem venía de estar preso por esa causa cuando De la Rúa lo recibió en diciembre de 2001.",
+    "self_reference": false,
+    "evidence": {
+     "t": "35:57",
+     "quote": "quien venía de estar preso por la causa de contrabando de armas a Croacia y Ecuador."
+    }
+   },
+   {
+    "subject": "Atentados del 11 de septiembre de 2001",
+    "relation": "Desviaron las prioridades de Estados Unidos y encarecieron el financiamiento externo de Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "27:39",
+     "quote": "Los atentados a las Torres Gemelas cambiaron por completo las prioridades de Bush"
+    }
+   },
+   {
+    "subject": "Masacre de Floresta (2001)",
+    "relation": "Hecho ocurrido en el contexto de crisis social que siguió al estallido.",
+    "self_reference": true,
+    "evidence": {
+     "t": "1:41:55",
+     "quote": "otros hechos ya tratados en este canal, como la masacre de Floresta o la de Puente Poerredón."
+    }
+   },
+   {
+    "subject": "Masacre de Puente Pueyrredón (2002)",
+    "relation": "Su impacto político llevó a Duhalde a anunciar que no sería candidato en 2003.",
+    "self_reference": true,
+    "evidence": {
+     "t": "1:41:55",
+     "quote": "El impacto político de este último hecho es inmediato y pocas semanas después Dualde anuncia que no será candidato"
+    }
+   }
+  ],
+  "doubts": "Nombres corregidos desde los subtítulos: \"Matov\" = Enrique Mathov, \"Andriosi\" = Raúl Andreozzi, \"Lamaña\" = Diego Lamagna, \"Benedeto\" = Gustavo Benedetto, \"Martin Gali\" = Martín Galli, \"Víctor Buge\" = Víctor Bugge, \"Mollano\" = Hugo Moyano, \"Greenspund\" = Bernardo Grinspun. Los nombres de los otros condenados (Gaudiero, Belloni, Bellante, López, Juárez, Firpo Castro) se dejaron como aparecen. No es seguro el título del documental: \"Milstrom 2001\" podría ser \"Maelström 2001\" o una deformación de otro nombre. El video dice que Flamarique fue ascendido \"un día después\" de la renuncia de Álvarez, pero también que los dos renunciaron el mismo día (6 de octubre de 2000), así que el orden no está claro. Cárdenas murió en 2002 y no queda claro si entra en las 39 víctimas que cuenta el video.",
+  "status": "resuelto",
+  "status_note": "El juicio oral por la represión en Plaza de Mayo empezó en 2014 y terminó en 2016 con nueve condenados, entre ellos Enrique Mathov.",
+  "mentioned_people": [
+   {
+    "name": "José Alfredo Martínez de Hoz",
+    "context": "ministro de Economía de la dictadura que inició el giro económico"
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "context": "presidente de 1983 a 1989, planes Austral y Primavera"
+   },
+   {
+    "name": "Bernardo Grinspun",
+    "context": "primer ministro de Economía de Alfonsín"
+   },
+   {
+    "name": "Néstor Kirchner",
+    "context": "presidente desde el 25 de mayo de 2003"
+   },
+   {
+    "name": "Jorge Bergoglio",
+    "context": "cardenal que advirtió en 2001 sobre el riesgo de anarquía social"
+   },
+   {
+    "name": "George W. Bush",
+    "context": "presidente de Estados Unidos durante el 11-S"
+   },
+   {
+    "name": "Marcelo Tinelli",
+    "context": "conductor de Videomatch, donde De la Rúa dio su mensaje navideño"
+   },
+   {
+    "name": "Sonia Cavallo",
+    "context": "hija de Domingo Cavallo, escrachada en su casamiento"
+   },
+   {
+    "name": "Jorge Rafael Videla",
+    "context": "lo nombran manifestantes que comparan la represión con la dictadura"
+   },
+   {
+    "name": "Osama bin Laden",
+    "context": "nombre usado en boletas del voto bronca de 2001"
+   },
+   {
+    "name": "Caloi",
+    "context": "creador de Clemente, personaje muy votado en el voto bronca"
+   }
+  ]
+ }
+}

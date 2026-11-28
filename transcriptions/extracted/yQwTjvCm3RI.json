@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "video_id": "yQwTjvCm3RI",
+  "video_title": "Historias Innecesarias: Fernando Carrera (Masacre de Pompeya)",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8ab083f7e2dd010b",
+  "transcript_words": 1284,
+  "seconds": 19.9,
+  "cost_usd_list": null,
+  "input_tokens": 4159,
+  "output_tokens": 1007,
+  "extracted_at": "2026-11-26T21:55:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Fernando Carrera y la Masacre de Pompeya",
+  "category": "crimen",
+  "summary": "Fernando Carrera fue baleado por policías que, según el relato, lo confundieron con sospechosos de un robo; su auto atropelló a tres personas y él terminó condenado por el hecho. Tras pasar once años preso, fue absuelto en 2016, mientras el video denuncia irregularidades policiales y judiciales en la investigación.",
+  "start": {
+   "value": "2005-01-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "25 de enero de 2005 un hombre roba, se sube a su auto, huye de la policía y choca"
+   }
+  },
+  "end": {
+   "value": "2016-10-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:34",
+    "quote": "el 25 de octubre de 2016 Carrera es absuelto y queda en libertad"
+   }
+  },
+  "end_label": "absolución",
+  "places": [
+   {
+    "name": "Nueva Pompeya",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Comisaría 34",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Fernando Carrera",
+    "role": "conductor baleado por la policía, condenado y posteriormente absuelto",
+    "evidence": {
+     "t": "01:01",
+     "quote": "comenzaron a perseguir al Peugeot que conducía Fernando Carrera"
+    }
+   },
+   {
+    "name": "Fermín Iturbide",
+    "role": "abogado defensor de Fernando Carrera",
+    "evidence": {
+     "t": "05:02",
+     "quote": "A Fernando Carrera le otorgaron un abogado defensor, Fermín Iturbide"
+    }
+   },
+   {
+    "name": "Ezequiel Demonty",
+    "role": "víctima de policías de la Comisaría 34, mencionada como antecedente de abusos de esa dependencia",
+    "evidence": {
+     "t": "04:32",
+     "quote": "Ezequiel no sabía nadar y murió ahogado"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Asesinato de Ezequiel Demonty (2002)",
+    "relation": "El video presenta el caso como antecedente de abusos de policías de la Comisaría 34, la misma dependencia implicada en la detención de Carrera.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:32",
+     "quote": "policías de esa comisaría habían obligado a tirarse al riachuelo a Ezequiel Demonty y a dos amigos"
+    }
+   }
+  ],
+  "doubts": "El subtitulado menciona a un testigo como «Maurer», pero no permite identificar con seguridad su nombre completo. El relato afirma que Carrera fue condenado a 30 años y luego absuelto, pero no precisa el tribunal ni los nombres de los jueces.",
+  "status": "impune",
+  "status_note": "Carrera fue absuelto en 2016; el video denuncia manipulación de pruebas y testimonios por policías y jueces, pero no informa condenas contra ellos.",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,201 @@
+{
+ "meta": {
+  "video_id": "vdZ4x-aaAFo",
+  "video_title": "Historias Innecesarias: Rodrigo \"La Hiena\" Barrios",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b20d8438de9904fe",
+  "transcript_words": 3324,
+  "seconds": 47.9,
+  "cost_usd_list": null,
+  "input_tokens": 7052,
+  "output_tokens": 6165,
+  "extracted_at": "2026-11-26T20:30:33"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Rodrigo «La Hiena» Barrios",
+  "category": "crimen",
+  "summary": "El boxeador y excampeón mundial Rodrigo «La Hiena» Barrios protagonizó en enero de 2010 un choque en cadena en Mar del Plata que le causó la muerte a una joven embarazada y del cual se dio a la fuga. Tras ser condenado a prisión por homicidio culposo y recuperar la libertad anticipada, volvió a protagonizar múltiples episodios violentos que derivaron en una nueva detención.",
+  "start": {
+   "value": "2010-01-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "07:48",
+    "quote": "La tarde del 24 de enero de ese año Rodrigo la hiena barrios conducía su camioneta BMW X5 viniendo desde la avenida Peralta Ramos que bordea el mar hacia el centro de Mar del Plata."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "18:33",
+    "quote": "La hiena permaneció dos meses detenido en la comisaría primera de Tigre y luego fue trasladado a la cárcel de Campana donde actualmente cumple prisión preventiva."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Tigre",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Campana",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Capilla del Monte",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Rodrigo Barrios",
+    "role": "Boxeador profesional, excampeón mundial y responsable del choque fatal y posteriores agresiones",
+    "evidence": {
+     "t": "10:53",
+     "quote": "Rodrigo la hiena barrios fue condenado a cuatro años de prisión de cumplimiento efectivo por el choque donde murió la joven embarazada Yamila Vanessa González."
+    }
+   },
+   {
+    "name": "Yamila Vanessa González",
+    "role": "Víctima fatal del choque provocado por la camioneta de Barrios",
+    "evidence": {
+     "t": "07:48",
+     "quote": "Por otro lado estaba Yamila González quien disfrutaba de su embarazo paseando por La Feliz junto a su pareja Sebastián Ceballos y su madre."
+    }
+   },
+   {
+    "name": "Sebastián Ceballos",
+    "role": "Pareja de Yamila González, presente en el momento del choque",
+    "evidence": {
+     "t": "07:48",
+     "quote": "Yamila González quien disfrutaba de su embarazo paseando por La Feliz junto a su pareja Sebastián Ceballos y su madre."
+    }
+   },
+   {
+    "name": "Jorge Cali",
+    "role": "Luchador de kickboxing con quien Barrios se enfrentó mediáticamente y a quien le dañó el auto en 2009",
+    "evidence": {
+     "t": "04:43",
+     "quote": "Así fue como protagonizó una pelea con Jorge acero Cali. El problema se dio en el programa Animales sueltos de Alejandro Fantino cerca de las 12 de la noche."
+    }
+   },
+   {
+    "name": "Juan Manuel Sueiro",
+    "role": "Juez de la Cámara de Apelaciones de Mar del Plata que condenó a Barrios",
+    "evidence": {
+     "t": "10:23",
+     "quote": "Ahí los jueces Juan Manuel Sueiro, Oscar Alemano y Eduardo Angulo hablaron y dieron su condena."
+    }
+   },
+   {
+    "name": "Oscar Alemano",
+    "role": "Juez de la Cámara de Apelaciones de Mar del Plata que condenó a Barrios",
+    "evidence": {
+     "t": "10:23",
+     "quote": "Ahí los jueces Juan Manuel Sueiro, Oscar Alemano y Eduardo Angulo hablaron y dieron su condena."
+    }
+   },
+   {
+    "name": "Eduardo Angulo",
+    "role": "Juez de la Cámara de Apelaciones de Mar del Plata que condenó a Barrios",
+    "evidence": {
+     "t": "10:23",
+     "quote": "Ahí los jueces Juan Manuel Sueiro, Oscar Alemano y Eduardo Angulo hablaron y dieron su condena."
+    }
+   },
+   {
+    "name": "Alejandra Ponce",
+    "role": "Expareja de Barrios que lo denunció por golpear a su hijo en Navidad de 2010",
+    "evidence": {
+     "t": "13:25",
+     "quote": "Alejandra Ponce, la ex mujer del boxeador, lo denunció por haber golpeado al hijo de ambos, Mauro, durante la Nochebuena."
+    }
+   },
+   {
+    "name": "Mauro Barrios",
+    "role": "Hijo de Rodrigo Barrios, agredido físicamente por su padre",
+    "evidence": {
+     "t": "13:25",
+     "quote": "El hijo de la hiena barrios que tiene 17 años sufrió desfiguración en su rostro y de acuerdo con la ex mujer del boxeador [...] él es el responsable de este ataque."
+    }
+   },
+   {
+    "name": "Soledad",
+    "role": "Expareja de Barrios que lo denunció en 2022 por violencia de género y amenazas con arma",
+    "evidence": {
+     "t": "17:32",
+     "quote": "La hiena agredió a Soledad, su expareja, y tras protagonizar una fuerte discusión sus vecinos llamaron al 911."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Título mundial superpluma de la Organización Mundial de Boxeo (OMB) ante Mike Anchondo (2005)",
+    "evidence": {
+     "t": "02:37",
+     "quote": "Su segunda oportunidad por el título del mundo llegó en el año 2005 y por segunda vez Barrios se consagró campeón ante Mike Anchondo."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Femicidio de Claudia Schaefer a manos de Fernando Farré (2015)",
+    "relation": "Barrios compartió pabellón de detención con el femicida Fernando Farré en la cárcel de Campana.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "En el vídeo sobre el femicidio de Claudia Schaefer a manos de Fernando Farré, en ese mismo vídeo casi al final conté que Fernando Farré compartía la prisión con la hiena barrios."
+    }
+   }
+  ],
+  "doubts": "En [02:01] el narrador menciona 'para el año 2013 el récord de Barrios era...', refiriéndose en realidad al combate contra Acelino Freitas que ocurrió en 2003. En [01:30] 'Silvano sin' refiere al boxeador Silvano Usini y en [00:00] 'Claudia jeffer' alude a Claudia Schaefer.",
+  "status": "en_curso",
+  "status_note": "Cumplió la condena por homicidio culposo por la muerte de Yamila González, pero al momento del video permanecía bajo prisión preventiva acusado de violencia de género y amenazas agravadas.",
+  "mentioned_people": [
+   {
+    "name": "Fernando Farré",
+    "context": "Femicida con quien Barrios compartió pabellón en el penal de Campana."
+   },
+   {
+    "name": "Claudia Schaefer",
+    "context": "Víctima de femicidio mencionada al recordar el caso de Fernando Farré."
+   },
+   {
+    "name": "Julio César Grassi",
+    "context": "Sacerdote condenado por abuso alojado en el penal de Campana."
+   },
+   {
+    "name": "Alejandro Fantino",
+    "context": "Conductor de televisión durante el altercado entre Barrios y Acero Cali en su programa."
+   },
+   {
+    "name": "Marcelo Tinelli",
+    "context": "Conductor de Bailando por un sueño durante la participación de Barrios."
+   },
+   {
+    "name": "Ricardo Fort",
+    "context": "Figura mediática mencionada como tema en el programa de Animales sueltos."
+   },
+   {
+    "name": "Susana Giménez",
+    "context": "Conductora en cuyo living habían estado Barrios y su hijo en 2007."
+   }
+  ]
+ }
+}

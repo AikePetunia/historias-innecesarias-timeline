@@ -1,0 +1,235 @@
+{
+ "meta": {
+  "video_id": "rDz6H4DylaI",
+  "video_title": "Historias Innecesarias: De lobos a perros - ¿Cómo los domesticamos?",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fb0b6cad8d950f79",
+  "transcript_words": 3997,
+  "seconds": 35.6,
+  "cost_usd_list": 0.19960840000000002,
+  "input_tokens": 62158,
+  "output_tokens": 4244,
+  "extracted_at": "2026-11-26T19:34:06"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "De lobos a perros: la domesticación del perro",
+  "category": "ciencia",
+  "summary": "El video sigue por separado la evolución de los cánidos y la de los homínidos hasta que se cruzan en Eurasia. Ahí algunos lobos más mansos empiezan a acercarse a los campamentos humanos y terminan convertidos en perros. Después pasa por el perro como herramienta, como compañero honrado y como raza moldeada por la estética, y cierra con el consumo de carne de perro, el abandono y una historia personal del autor con su perra.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "05:37",
+    "quote": "No hay un momento exacto ni un lugar preciso, pero en algún punto, entre hace 40,000 y 20,000 años, algo cambió."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Eurasia",
+    "region": "",
+    "country": "",
+    "main": true
+   },
+   {
+    "name": "Península de Yucatán",
+    "region": "Yucatán",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Guiza",
+    "region": "",
+    "country": "Egipto",
+    "main": false
+   },
+   {
+    "name": "Bonn-Oberkassel",
+    "region": "Renania del Norte-Westfalia",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Permafrost de Siberia",
+    "region": "Yakutia",
+    "country": "Rusia",
+    "main": false
+   },
+   {
+    "name": "Ashkelon",
+    "region": "",
+    "country": "Israel",
+    "main": false
+   },
+   {
+    "name": "Valle de Hula",
+    "region": "",
+    "country": "Israel",
+    "main": false
+   },
+   {
+    "name": "Corea del Sur",
+    "region": "",
+    "country": "Corea del Sur",
+    "main": false
+   },
+   {
+    "name": "Taiwán",
+    "region": "",
+    "country": "Taiwán",
+    "main": false
+   },
+   {
+    "name": "India",
+    "region": "",
+    "country": "India",
+    "main": false
+   },
+   {
+    "name": "Países Bajos",
+    "region": "",
+    "country": "Países Bajos",
+    "main": false
+   },
+   {
+    "name": "Sur de Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Dmitri Beliáyev",
+    "role": "genetista soviético que en 1959 empezó el experimento de domesticación de zorros plateados",
+    "evidence": {
+     "t": "08:09",
+     "quote": "En 1959, el genetista soviético Dimitri Believ inició un experimento que cambiaría para siempre nuestra forma de entender la domesticación."
+    }
+   },
+   {
+    "name": "James Henry Breasted",
+    "role": "egiptólogo que en 1906 tradujo la inscripción funeraria del perro Abuwtiyuw",
+    "evidence": {
+     "t": "12:16",
+     "quote": "Este descubrimiento fue traducido por el egiptólogo James Henry Rested en 1906"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Experimento de domesticación de zorros plateados de Beliáyev (desde 1959): rasgos domésticos en menos de 10 generaciones",
+    "evidence": {
+     "t": "08:40",
+     "quote": "En menos de 10 generaciones, los zorros empezaron a mostrar rasgos típicos de animales domesticados."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Abuwtiyuw, perro guardián del faraón (VI dinastía), con honores funerarios registrados en una inscripción de Guiza",
+    "evidence": {
+     "t": "11:46",
+     "quote": "Abuu, un lebre egipcio que vivió durante la sexta dinastía hace unos 4000 años."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Perro de Bonn-Oberkassel (unos 14.000 años): la evidencia más antigua de cuidado humano hacia un perro",
+    "evidence": {
+     "t": "13:17",
+     "quote": "Esa es hasta ahora la evidencia más antigua de compasión humana hacia un perro."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Dogor, cánido de unos 18.000 años hallado en Siberia en 2018; en 2022 se determinó que era un lobo",
+    "evidence": {
+     "t": "13:47",
+     "quote": "En 2022, el análisis genético fue concluyente. No era un perro, pero sí un lobo de una población ancestral"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Fundación del Kennel Club en Inglaterra (1873)",
+    "evidence": {
+     "t": "15:20",
+     "quote": "En 1873 es cuando nacen los primeros clubes de creadores como el Kenel CL en Inglaterra."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Corea del Sur anuncia en 2024 la prohibición progresiva del consumo de carne de perro",
+    "evidence": {
+     "t": "19:57",
+     "quote": "Corea del Sur, por ejemplo, anunció en 2024 la prohibición progresiva del consumo de carne de perro por ley"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El consumo de carne de perro es ilegal en Taiwán desde 2017",
+    "evidence": {
+     "t": "19:57",
+     "quote": "En Taiwán ya es ilegal desde 2017."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Impacto del asteroide de Chicxulub y extinción de los dinosaurios (hace 66 millones de años)",
+    "relation": "Entre los mamíferos que sobrevivieron a la extinción surgió el linaje que después dio lugar a los cánidos",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Hace 66 millones de años, un asteroide"
+    }
+   },
+   {
+    "subject": "Perros callejeros del sur de Argentina",
+    "relation": "Ejemplo de perros abandonados que, adaptándose al entorno, empiezan a perder rasgos de la domesticación, el proceso que el video explica al revés",
+    "self_reference": true,
+    "evidence": {
+     "t": "22:00",
+     "quote": "callejeros que comenzaron a perder algunos rasgos típicos de la domesticación por pura adaptación al entorno. Todo eso ya fue hablado en otro video"
+    }
+   },
+   {
+    "subject": "Carreras de galgos",
+    "relation": "Otro uso de perros como espectáculo, en la línea de las peleas que impulsaron la cría selectiva de razas",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:26",
+     "quote": "también podría ir una mención a las carreras de Galgos, pero es un tema más extenso que amerita su propio video."
+    }
+   },
+   {
+    "subject": "Domesticación del gato y su culto en el antiguo Egipto",
+    "relation": "Se presenta como contraste: el gato se domesticó por conveniencia mutua y no por cooperación, y mucho después que el perro",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:39",
+     "quote": "en el antiguo Egipto, empezaron a ser considerados sagrados, con nombres propios y estatus casi divinos. Pero eso ya es parte de otro capítulo."
+    }
+   }
+  ],
+  "doubts": "Corregí varios términos que el subtitulado deformó: \"Miasis/miis\" = Miacis; \"leptos/leptosión\" = Leptocyon; \"eucionom daisi\" = Eucyon davisi; \"xenoion\" = Xenocyon; \"la Egiptopitecus\" = Aegyptopithecus; \"homo avábilis\" = Homo habilis; \"Abuu\" = Abuwtiyuw; \"James Henry Rested\" = James Henry Breasted; \"Dimitri Believ\" = Dmitri Beliáyev; \"V overcastle/Vonovercastle\" = Bonn-Oberkassel; \"gula\" = diosa Gula; \"valle de UA\" = probablemente el valle de Hula; \"Shangén\" = probablemente Shenzhen; \"Kenel CL\" = The Kennel Club. Donde dice \"siglo XVII y sobre todo en el X\" seguramente quiso decir el siglo XIX. Según el video, el cementerio de perros de Ashkelon tiene \"unos 500 años\", pero se le suele atribuir unos 2.500 (dato de conocimiento propio). El hecho central (los lobos que se acercan a los humanos) se ubica entre hace 40.000 y 20.000 años, una fecha que no entra en el formato del campo, así que la dejé sin precisión.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Diógenes de Sinope",
+    "context": "filósofo griego que se rodeaba de perros; sus seguidores se llamaron cínicos"
+   }
+  ]
+ }
+}

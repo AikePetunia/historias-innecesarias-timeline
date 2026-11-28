@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "video_id": "-YgKpSkQcn4",
+  "video_title": "Historias Innecesarias: Inteligencia Artificial - NADA es REAL...o sí",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a043236c8a2f014d",
+  "transcript_words": 4295,
+  "seconds": 31.6,
+  "cost_usd_list": null,
+  "input_tokens": 8063,
+  "output_tokens": 3865,
+  "extracted_at": "2026-11-26T20:31:24"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Inteligencia artificial",
+  "category": "ciencia",
+  "summary": "Un recorrido introductorio por el funcionamiento de la inteligencia artificial, el aprendizaje automático y las redes neuronales artificiales. A través de ejemplos con modelos como GPT-3, DALL-E 2 y Synthesia, se exploran las posibilidades de generar texto, imágenes y video sintético, así como los dilemas éticos y el impacto futuro de esta tecnología.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En la edición de hoy vamos a hablar sobre inteligencia artificial."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "27:10",
+    "quote": "Hasta luego, es muy cierto, el canal de Damián es increíble, todos tienen que suscribirse de manera urgente."
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "Alan Turing",
+    "role": "matemático e informático pionero creador del test de Turing",
+    "evidence": {
+     "t": "02:04",
+     "quote": "Sus inicios se remontan a unos años más atrás con Alan Turing y la creación del test Turing, un examen para testear si una máquina puede hacerse pasar por un humano."
+    }
+   },
+   {
+    "name": "Garry Kasparov",
+    "role": "campeón mundial de ajedrez derrotado por la supercomputadora Deep Blue",
+    "evidence": {
+     "t": "02:34",
+     "quote": "En 1997 la computadora Deep Blue desarrollada por IBM le ganó al por entonces campeón mundial de ajedrez Garry Kasparov."
+    }
+   },
+   {
+    "name": "Blake Lemoine",
+    "role": "ingeniero de Google despedido tras sostener públicamente que el modelo LaMDA tenía conciencia",
+    "evidence": {
+     "t": "24:08",
+     "quote": "Quien tuvo la conversación con la inteligencia artificial fue el ingeniero Blake Lemoine. Él afirmaba que el chatbot tenía sentimientos y que hasta le decía que quería que todos entiendan que era una persona."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Partida Deep Blue contra Garry Kasparov (1997)",
+    "relation": "Se menciona como hito histórico en el que una computadora superó a un campeón mundial en un juego de estrategia complejo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:34",
+     "quote": "En 1997 la computadora Deep Blue desarrollada por IBM le ganó al por entonces campeón mundial de ajedrez Garry Kasparov."
+    }
+   },
+   {
+    "subject": "Chatbot Tay de Microsoft (2016)",
+    "relation": "Se cita como antecedente de los sesgos y discursos de odio que puede asimilar una IA al entrenarse sin moderación con interacciones de usuarios.",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:37",
+     "quote": "Un gran ejemplo fue Tay, el chatbot de Twitter creado por Microsoft en 2016 que en menos de 24 horas se volvió completamente ofensivo, racista y hasta negacionista del Holocausto."
+    }
+   },
+   {
+    "subject": "Hormigas (Historias Innecesarias)",
+    "relation": "Damián Kuc cuenta que utilizó imágenes generadas con DALL-E 2 para ilustrar y realizar la portada de su video sobre hormigas.",
+    "self_reference": true,
+    "evidence": {
+     "t": "17:02",
+     "quote": "O hasta para rellenar espacio en un video de YouTube como hice yo en el video de hormigas donde varias imágenes que se ven fueron creadas por inteligencia artificial."
+    }
+   }
+  ],
+  "doubts": "En 02:34 la transcripción fonética 'en vacamonte luís ibiza' corresponde a la victoria informática del programa BKG 9.8 frente al campeón mundial de backgammon Luigi Villa en 1979.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Luis Alberto Spinetta",
+    "context": "Músico argentino cuya voz fue recreada sintéticamente mediante inteligencia artificial para una demostración en el video."
+   },
+   {
+    "name": "Charly García",
+    "context": "Músico argentino cuya voz también fue simulada en el video con herramientas de clonación vocal."
+   },
+   {
+    "name": "Lionel Messi",
+    "context": "Mencionado como ejemplo de restricciones en prompts de imágenes y por campañas publicitarias realizadas con la plataforma Synthesia."
+   },
+   {
+    "name": "David Beckham",
+    "context": "Futbolista británico cuya imagen y voz multilingüe fueron generadas con Synthesia para una campaña de concientización sobre la malaria."
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "Conductora de televisión argentina mencionada como ejemplo de persona pública restringida en generadores de imágenes por IA."
+   },
+   {
+    "name": "Frida Kahlo",
+    "context": "Pintora mexicana citada como ejemplo de estilos artísticos que los modelos de generación de imágenes pueden interpretar."
+   }
+  ]
+ }
+}

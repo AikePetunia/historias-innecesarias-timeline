@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "video_id": "HuIVOlgoeQ8",
+  "video_title": "Historias Innecesarias: Lucas Bolotti",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f0b4d727ae4bfca5",
+  "transcript_words": 933,
+  "seconds": 13.8,
+  "cost_usd_list": null,
+  "input_tokens": 3982,
+  "output_tokens": 1703,
+  "extracted_at": "2026-11-26T20:17:02"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición de Lucas Bolotti",
+  "category": "crimen",
+  "summary": "Un joven de 24 años con un severo retraso madurativo desapareció en julio de 2017 mientras jugaba frente a la casa que su familia construía en una localidad puntana. Pese a diversos rastrillajes, testimonios descartados y recompensas económicas, su destino continúa siendo una incógnita.",
+  "start": {
+   "value": "2017-07-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "el 19 de julio de 2017 Lucas bolotti de 24 años Fue visto por última vez en papagayos San Luis"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "desde esa fecha hasta el momento de la publicación de este video la incertidumbre de qué pasó con él continúa sin respuesta"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Papagayos",
+    "region": "San Luis",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "General Rodríguez",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Villa Mercedes",
+    "region": "San Luis",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Lucas Bolotti",
+    "role": "joven desaparecido",
+    "evidence": {
+     "t": "00:00",
+     "quote": "el 19 de julio de 2017 Lucas bolotti de 24 años Fue visto por última vez en papagayos San Luis"
+    }
+   },
+   {
+    "name": "Estela",
+    "role": "madre de Lucas Bolotti",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Lucas llegó a papagallos junto a su padrastro y su madre Estela desde general Rodríguez provincia de Buenos Aires"
+    }
+   },
+   {
+    "name": "Patricia Besso",
+    "role": "jueza de la causa",
+    "evidence": {
+     "t": "02:03",
+     "quote": "Patricia beso la jueza que llevó adelante la causa tomaba con cautela la hipótesis del secuestro"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtítulo transcribe el apellido de la jueza como 'beso', pero se trata de Patricia Besso. No se menciona el apellido de la madre de Lucas.",
+  "status": "sin_resolver",
+  "status_note": "A la fecha de publicación del video, no hay pistas firmes sobre el paradero ni sobre qué sucedió con Lucas Bolotti.",
+  "mentioned_people": []
+ }
+}

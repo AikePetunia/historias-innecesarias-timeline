@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "video_id": "MuSwHX9izHc",
+  "video_title": "Historias Innecesarias: Claudia Ferro",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "35b7dbad4a9e2fac",
+  "transcript_words": 4116,
+  "seconds": 33.0,
+  "cost_usd_list": 0.18373640000000002,
+  "input_tokens": 62624,
+  "output_tokens": 3264,
+  "extracted_at": "2026-11-26T11:43:26"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La desaparición de Claudia Ferro",
+  "category": "crimen",
+  "summary": "A fines de 2016, Claudia Ferro, artista callejera de 51 años de Villa Luro, dejó de ser vista. Su casa quedó ocupada por tres desconocidos que daban versiones contradictorias sobre su supuesto viaje como mochilera, y en su Facebook apareció un mensaje que nadie le creyó. La investigación judicial fue lenta, los allanamientos no hallaron rastros y los ocupantes terminaron desapareciendo antes de que se los pudiera indagar como imputados.",
+  "start": {
+   "value": "2016-12",
+   "precision": "mes",
+   "evidence": {
+    "t": "01:05",
+    "quote": "La última vez que alguien la vio fue en los últimos días de diciembre de 2016. Algunas versiones señalan el 26."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Villa Luro (calle Corvalán)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Lanús",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Claudia Ferro",
+    "role": "víctima, artista callejera desaparecida",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Claudia Ferro, una artista callejera de 51 años, llevaba varios días sin abrir las persianas de su casa"
+    }
+   },
+   {
+    "name": "Carlos \"Charlie\" Gutiérrez Manrique",
+    "role": "ocupante de la casa, decía ser amigo de la víctima; prófugo",
+    "evidence": {
+     "t": "02:05",
+     "quote": "Carlos Charlie Gutiérrez Manrique de nacionalidad peruana"
+    }
+   },
+   {
+    "name": "Claudia Lorenis Perdomo Montilla",
+    "role": "ocupante de la casa; tenía el celular de la víctima, detenida en Lanús con DNI falso",
+    "evidence": {
+     "t": "17:26",
+     "quote": "la policía arrestó también a Claudia Lorenis Perdomo Montilla cuando caminaba por la zona"
+    }
+   },
+   {
+    "name": "Ezequiel Tutolomondo",
+    "role": "ocupante de la casa que habló con la prensa con una máscara de Mickey; detenido por un robo en Lanús",
+    "evidence": {
+     "t": "02:35",
+     "quote": "un hombre llamado Ezequiel Tutolomondo, que varios meses después sería conocido por hablar con la prensa utilizando una máscara de Mickey"
+    }
+   },
+   {
+    "name": "Carlos Arturo Velarde",
+    "role": "fiscal a cargo de la Fiscalía Criminal y Correccional N.º 42",
+    "evidence": {
+     "t": "04:39",
+     "quote": "Fiscalía Criminal y Correccional número 42 a cargo de Carlos Arturo Belarde"
+    }
+   },
+   {
+    "name": "Alicia Iermini",
+    "role": "jueza del Juzgado Nacional en lo Criminal y Correccional N.º 21",
+    "evidence": {
+     "t": "04:39",
+     "quote": "juzgado nacional en lo criminal y correccional número 21 de la jueza Alicia y Hermil"
+    }
+   },
+   {
+    "name": "Claudio",
+    "role": "primo de la víctima, impulsor de la búsqueda",
+    "evidence": {
+     "t": "05:41",
+     "quote": "Los primos de Claudia, Claudio y Pablo, fueron los primeros en dar testimonio"
+    }
+   },
+   {
+    "name": "Pablo",
+    "role": "primo de la víctima, impulsor de la búsqueda",
+    "evidence": {
+     "t": "05:41",
+     "quote": "Los primos de Claudia, Claudio y Pablo, fueron los primeros en dar testimonio"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Inclusión en el programa de recompensas del Ministerio de Seguridad de la Nación (2022), con un millón de pesos ofrecido",
+    "evidence": {
+     "t": "20:33",
+     "quote": "en 2022, el Ministerio de Seguridad de la Nación incluyó a Claudia Ferro en su programa de recompensas"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Incorporación del caso al proyecto Nombrar (2023), que cruza desaparecidos con cuerpos NN, sin coincidencias",
+    "evidence": {
+     "t": "21:03",
+     "quote": "en 2023, la fiscalía incorporó al caso en el proyecto Nombrar"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Intento de usurpación y robo a un hombre mayor en Lanús (2017)",
+    "relation": "Por ese hecho detuvieron a Tutolomondo y a Perdomo Montilla, y así apareció el celular de Claudia en poder de Perdomo Montilla",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:56",
+     "quote": "Todo indicaba que ahí en la NS intentaron instalarse en la casa de un hombre mayor."
+    }
+   }
+  ],
+  "doubts": "La fecha exacta en que la vieron por última vez no es segura: el video dice \"algunas versiones señalan el 26\" de diciembre de 2016, pero también cuenta que el celular estaba en Lanús el 23 de diciembre, cuando los vecinos ya notaban su ausencia. Corregí nombres del subtitulado: \"Belarde\" pasó a Carlos Arturo Velarde, \"Alicia y Hermil\" a Alicia Iermini, \"la Nús\" a Lanús y \"Corbalán\" a Corvalán. Esas correcciones son probables, pero no están confirmadas. Al fiscal y a Gutiérrez Manrique el subtitulado también los nombra como \"Charry\" y \"Charlie\". El monto de la recompensa está cortado en la transcripción (\"illón de pesos\"); se interpretó como un millón. En una de las entrevistas uno de los ocupantes dice que Claudia tenía 57 años, mientras que el video dice 51.",
+  "status": "sin_resolver",
+  "status_note": "Al publicarse el video no se sabe qué le pasó a Claudia. Los tres ocupantes de su casa desaparecieron en 2019, horas antes de ser indagados como imputados, y la causa está prácticamente paralizada.",
+  "mentioned_people": []
+ }
+}

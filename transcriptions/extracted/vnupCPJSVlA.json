@@ -1,0 +1,155 @@
+{
+ "meta": {
+  "video_id": "vnupCPJSVlA",
+  "video_title": "Historias Innecesarias: La CAOTICA visita de los GUNS AND ROSES a ARGENTINA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a55c3292f46a7962",
+  "transcript_words": 2317,
+  "seconds": 21.9,
+  "cost_usd_list": null,
+  "input_tokens": 5714,
+  "output_tokens": 2544,
+  "extracted_at": "2026-11-26T20:52:13"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La caótica visita de Guns N' Roses a Argentina",
+  "category": "cultura",
+  "summary": "A finales de 1992, la llegada de Guns N' Roses a Buenos Aires desató un clima de histeria colectiva alimentado por noticias falsas en los medios tradicionales y declaraciones de figuras políticas y religiosas. A pesar de la enorme tensión y las amenazas de suspensión, los recitales en River se realizaron, aunque en paralelo ocurrió una dramática tragedia familiar vinculada a una joven fanática.",
+  "start": {
+   "value": "1992-12-05",
+   "precision": "dia",
+   "evidence": {
+    "t": "09:50",
+    "quote": "finalmente llegó la noche la noche del 5 de diciembre de 1992 antes de que Pappo suba al escenario."
+   }
+  },
+  "end": {
+   "value": "1992-12-06",
+   "precision": "dia",
+   "evidence": {
+    "t": "14:52",
+    "quote": "el domingo la banda dio el segundo show en River nuevamente sin mayores incidentes y se fueron rápidamente del país."
+   }
+  },
+  "end_label": "segundo recital y partida de la banda",
+  "places": [
+   {
+    "name": "Estadio River Plate",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Santiago de Chile",
+    "region": "Región Metropolitana",
+    "country": "Chile",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Axl Rose",
+    "role": "cantante y líder de Guns N' Roses",
+    "evidence": {
+     "t": "01:01",
+     "quote": "ya de por sí Axl Rose era bastante problemático y sus shows eran algo particulares."
+    }
+   },
+   {
+    "name": "Daniel Grinbank",
+    "role": "productor y empresario que organizó los shows de Guns N' Roses en Argentina",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Daniel Grinbank, un empresario productor de shows argentino, vio el panorama y decidió traer a los Guns N' Roses."
+    }
+   },
+   {
+    "name": "Cynthia Tallarico",
+    "role": "fanática de Guns N' Roses que se quitó la vida tras ser castigada sin ir al recital",
+    "evidence": {
+     "t": "06:16",
+     "quote": "Una de esas fanáticas era Cynthia Tallarico, esa mañana había faltado al colegio para estar en el hotel."
+    }
+   },
+   {
+    "name": "Norberto \"Pappo\" Napolitano",
+    "role": "músico de rock y telonero del recital",
+    "evidence": {
+     "t": "09:50",
+     "quote": "antes de que Pappo suba al escenario, que era el primer telonero de la noche."
+    }
+   },
+   {
+    "name": "Juan Sebastián \"Juanse\" Gutiérrez",
+    "role": "cantante de Ratones Paranoicos, banda telonera que sufrió una fractura en el escenario",
+    "evidence": {
+     "t": "10:20",
+     "quote": "Juanse, el cantante de la banda totalmente pasado de drogas, dio un salto y al caer sufrió una fractura expuesta de tibia y peroné."
+    }
+   },
+   {
+    "name": "José Barrita",
+    "role": "jefe de la barrabrava de Boca Juniors contactado para evitar disturbios",
+    "evidence": {
+     "t": "05:42",
+     "quote": "hasta se reunió con El Abuelo, el jefe de la barrabrava de Boca Juniors en ese entonces, para garantizar que al menos por parte de ellos no iba a haber problemas."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Recital de Guns N' Roses en Santiago de Chile (1992)",
+    "relation": "Fue la parada previa de la gira dos días antes de llegar a Argentina, donde hubo incidentes con la prensa y murió aplastada una adolescente.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:39",
+     "quote": "dos días antes de la llegada de la banda a Argentina hubo varios problemas en Chile [...] una chica llamada Miriam Henríquez Reyes de 15 años fue aplastada contra la valla de contención y murió."
+    }
+   },
+   {
+    "subject": "Incidente del Riverport Amphitheater en St. Louis (1991)",
+    "relation": "Antecedente violento en el que Axl Rose abandonó un recital tras saltar a golpear a un espectador, provocando disturbios generalizados.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "en medio de un show en 1991, Axl Rose vio que alguien estaba sacando fotos [...] él mismo se tiró desde el escenario para sacársela [...] dio por finalizado el show."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "presidente de la Nación que calificó a los integrantes de la banda como forajidos"
+   },
+   {
+    "name": "Mohamed Alí Seineldín",
+    "context": "líder carapintada que repudió la visita de la banda desde la cárcel"
+   },
+   {
+    "name": "Antonio Quarracino",
+    "context": "arzobispo de Buenos Aires que criticó públicamente a la banda"
+   },
+   {
+    "name": "Eduardo Bauzá",
+    "context": "secretario general de la Presidencia que advirtió sobre la posible suspensión del segundo recital"
+   },
+   {
+    "name": "Bobby Flores",
+    "context": "conductor radial y presentador que abrió la noche en el escenario de River Plate"
+   }
+  ]
+ }
+}

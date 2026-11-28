@@ -1,0 +1,225 @@
+{
+ "meta": {
+  "video_id": "_ywCGIH5Ak4",
+  "video_title": "Historias Innecesarias: El secuestro de Antonio Echarri",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a73def1171ca667e",
+  "transcript_words": 3280,
+  "seconds": 20.5,
+  "cost_usd_list": null,
+  "input_tokens": 6999,
+  "output_tokens": 2851,
+  "extracted_at": "2026-11-26T20:24:26"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro de Antonio Echarri",
+  "category": "crimen",
+  "summary": "En octubre de 2002, el padre del actor Pablo Echarri fue capturado en su puesto de diarios en Avellaneda. Mientras la familia enfrentaba pedidos extorsivos y un cobro paralelo por parte de oportunistas, el caso desató un asedio mediático sin precedentes hasta la liberación de la víctima una semana después.",
+  "start": {
+   "value": "2002-10-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:34",
+    "quote": "Antonio Echarri tenía un puesto de diarios y revistas en el barrio Crucecita en Avellaneda. El 24 de octubre de 2002 se levantó como cada mañana y fue a abrir el puesto."
+   }
+  },
+  "end": {
+   "value": "2004",
+   "precision": "año",
+   "evidence": {
+    "t": "17:13",
+    "quote": "El último detenido por el caso Echarri en 2004 fue el uruguayo Juan Esteban Torres Maciel [...] todas las condenas fueron de los 8 a los 18 años."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Crucecita, Avellaneda",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Burzaco",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Antonio Echarri",
+    "role": "víctima del secuestro extorsivo",
+    "evidence": {
+     "t": "01:34",
+     "quote": "Llegado octubre de 2002, los Echarri volverían a ser tapa de los diarios, pero esta vez no por una nueva actuación de Pablo, sino por el secuestro de su padre Antonio."
+    }
+   },
+   {
+    "name": "Pablo Echarri",
+    "role": "hijo de la víctima y negociador del rescate",
+    "evidence": {
+     "t": "02:06",
+     "quote": "Rápidamente Pablo fue a su casa a hablar con ella. No pasaron muchos minutos desde que llegó a lo de su madre que el teléfono sonó."
+    }
+   },
+   {
+    "name": "José Luis Di Cugno",
+    "role": "secuestrador, sargento retirado de la Policía Federal que alquiló la casa de cautiverio",
+    "evidence": {
+     "t": "14:42",
+     "quote": "El primero de noviembre fue detenido José Luis Di Cugno, un sargento retirado de la Policía Federal de 51 años. La casa en Burzaco donde estuvo cautivo Antonio estaba alquilada a su nombre."
+    }
+   },
+   {
+    "name": "Claudio Godoy",
+    "role": "entregador del número telefónico de Pablo Echarri a los captores",
+    "evidence": {
+     "t": "14:42",
+     "quote": "Una semana después fue detenido Claudio Godoy, un vendedor de celulares de 38 años. Se sospecha que fue quien les entregó el teléfono de Pablo a los captores."
+    }
+   },
+   {
+    "name": "Martín Murguía",
+    "role": "productor televisivo procesado por facilitar el teléfono de Pablo Echarri a los secuestradores",
+    "evidence": {
+     "t": "15:12",
+     "quote": "También fue procesado Martín Murguía, un productor televisivo del programa de Mauro Viale, también acusado de facilitar el número de teléfono del actor a los captores."
+    }
+   },
+   {
+    "name": "Leonardo Mética",
+    "role": "detenido por error por homonimia con uno de los sospechosos",
+    "evidence": {
+     "t": "15:42",
+     "quote": "Estuvo preso 10 días acusado de ser parte de la banda que secuestró a Antonio Echarri, pero Leonardo Mética es inocente, solo tiene en común el nombre del verdadero sospechoso."
+    }
+   },
+   {
+    "name": "Ezequiel Di Cugno",
+    "role": "hijo del secuestrador José Luis Di Cugno, asesinado tras el hecho",
+    "evidence": {
+     "t": "16:12",
+     "quote": "El 10 de noviembre apareció asesinado en un arroyo afluente al Riachuelo Ezequiel Di Cugno, hijo de 22 años de José Luis, el ex sargento y primer detenido."
+    }
+   },
+   {
+    "name": "Fabián Mónaco",
+    "role": "secuestrador acusado de participar en el secuestro y en el crimen de Ezequiel Di Cugno",
+    "evidence": {
+     "t": "16:12",
+     "quote": "En abril de 2003 detienen a Fabián Mónaco, un mecánico de 25 años acusado de participar en el secuestro pero también en el asesinato de Ezequiel."
+    }
+   },
+   {
+    "name": "Julio Mética",
+    "role": "secuestrador condenado a 8 años de prisión",
+    "evidence": {
+     "t": "16:12",
+     "quote": "En diciembre de 2003 lograron encontrar al Julio Mética correcto, alias Manchita. Fue condenado a 8 años de prisión."
+    }
+   },
+   {
+    "name": "Pablo Mética",
+    "role": "secuestrador prófugo hallado asesinado en 2009",
+    "evidence": {
+     "t": "16:43",
+     "quote": "Uno de sus hermanos, Pablo, también involucrado en el secuestro y quien tenía pedido de captura activo por eso, apareció asesinado con un disparo en la cabeza dentro del baúl de un automóvil."
+    }
+   },
+   {
+    "name": "Juan Esteban Torres Maciel",
+    "role": "último secuestrador detenido en 2004",
+    "evidence": {
+     "t": "17:13",
+     "quote": "El último detenido por el caso Echarri en 2004 fue el uruguayo Juan Esteban Torres Maciel, que estuvo 18 meses escondido en una vivienda en Avellaneda."
+    }
+   },
+   {
+    "name": "Mauro Viale",
+    "role": "periodista que entorpeció la cobertura y difundió noticias falsas durante el secuestro",
+    "evidence": {
+     "t": "05:49",
+     "quote": "Y justamente con Mauro Viale la situación fue extrema. Programa a programa decía cosas que según él venían de buena fuente."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Secuestro de Diego Peralta (2002)",
+    "relation": "Citado como uno de los secuestros extorsivos resonantes del período de crisis 2002-2004 en territorio bonaerense.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Muchos de esos secuestros ya tienen su respectivo video, como es el caso de Diego Peralta en 2002, Cristian Schaerer en 2003 o el de Axel Blumberg en 2004."
+    }
+   },
+   {
+    "subject": "Secuestro de Cristian Schaerer (2003)",
+    "relation": "Mencionado dentro de la ola de secuestros extorsivos que sacudió al país durante la crisis.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Muchos de esos secuestros ya tienen su respectivo video, como es el caso de Diego Peralta en 2002, Cristian Schaerer en 2003 o el de Axel Blumberg en 2004."
+    }
+   },
+   {
+    "subject": "Secuestro de Axel Blumberg (2004)",
+    "relation": "Ejemplo de la seguidilla de secuestros de alta repercusión pública en Buenos Aires.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Muchos de esos secuestros ya tienen su respectivo video, como es el caso de Diego Peralta en 2002, Cristian Schaerer en 2003 o el de Axel Blumberg en 2004."
+    }
+   },
+   {
+    "subject": "Secuestro de Cristian Riquelme (2002)",
+    "relation": "Secuestro extorsivo ocurrido meses antes en el mismo año que afectó a la familia de un futbolista famoso.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:03",
+     "quote": "El mes de abril de ese año comenzó no solo con el ex ministro de economía Domingo Cavallo en prisión, sino que también con el secuestro de Cristian, el hermano de Juan Román Riquelme."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "La víctima fue liberada viva y los miembros de la banda fueron detenidos y condenados a penas de entre 8 y 18 años de prisión.",
+  "mentioned_people": [
+   {
+    "name": "Natalia Oreiro",
+    "context": "Actriz, mencionada como expareja de Pablo Echarri"
+   },
+   {
+    "name": "Nancy Dupláa",
+    "context": "Actriz y pareja de Pablo Echarri al momento de los hechos"
+   },
+   {
+    "name": "Domingo Cavallo",
+    "context": "Exministro de Economía mencionado como contexto del año 2002"
+   },
+   {
+    "name": "Juan Román Riquelme",
+    "context": "Futbolista cuyo hermano fue secuestrado meses antes en 2002"
+   },
+   {
+    "name": "Adrián Suar",
+    "context": "Productor televisivo que ofreció apoyo económico a la familia"
+   },
+   {
+    "name": "Juan Castro",
+    "context": "Periodista conductor de 'Kaos en la Ciudad' que cubrió el accionar de los medios"
+   }
+  ]
+ }
+}

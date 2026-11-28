@@ -1,0 +1,445 @@
+{
+ "meta": {
+  "video_id": "cNhFze0h3WA",
+  "video_title": "Historias Innecesarias: Población de America",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "254befad8181b605",
+  "transcript_words": 6473,
+  "seconds": 53.5,
+  "cost_usd_list": 0.3071284,
+  "input_tokens": 69083,
+  "output_tokens": 6850,
+  "extracted_at": "2026-11-26T19:30:13"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Los pueblos originarios del actual territorio argentino",
+  "category": "historia",
+  "summary": "El video repasa el poblamiento del actual territorio argentino. Empieza con los primeros cazadores recolectores y los sitios arqueológicos, y sigue con los pueblos de cada región: noroeste, Chaco, pampa, Patagonia, Cuyo y Litoral. Después cuenta la conquista española, la resistencia indígena y las campañas militares del siglo XIX. Cierra con las masacres del siglo XX, el reconocimiento constitucional de 1994 y los conflictos que siguen abiertos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:33",
+    "quote": "Los primeros rastros de seres humanos en el actual territorio argentino se remontan a más de 10,000 años atrás."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cueva de las Manos",
+    "region": "Santa Cruz",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Los Toldos y Piedra Museo",
+    "region": "Santa Cruz",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Yacimiento Arroyo Seco",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Inca Cueva",
+    "region": "Jujuy",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Quebrada de Humahuaca",
+    "region": "Jujuy",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "El Impenetrable",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Fuerte Sancti Spiritu",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Boca (primera fundación de Buenos Aires)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Barco (valles Calchaquíes)",
+    "region": "",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Concepción del Bermejo",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Quilmes",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Isla Martín García",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Napalpí",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Rincón Bomba",
+    "region": "Formosa",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Exposición Universal de París",
+    "region": "",
+    "country": "Francia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Julio Argentino Roca",
+    "role": "presidente que lanzó la Campaña del Desierto en 1879",
+    "evidence": {
+     "t": "26:38",
+     "quote": "En 1879, bajo la presidencia de Julio Argentino Roca, el Estado argentino lanzó la llamada campaña del desierto"
+    }
+   },
+   {
+    "name": "Estanislao Zeballos",
+    "role": "asesor de Roca, impulsor del relato de los mapuches como invasores chilenos",
+    "evidence": {
+     "t": "12:16",
+     "quote": "figuras como Stanislao Ceballos, que era el asesor de roca"
+    }
+   },
+   {
+    "name": "Adolfo Alsina",
+    "role": "ministro que construyó la zanja de Alsina y la línea de fortines",
+    "evidence": {
+     "t": "26:38",
+     "quote": "el ministro Adolfo Alcina implementó una política de defensa activa con la zanja de Alcina"
+    }
+   },
+   {
+    "name": "Benjamín Victorica",
+    "role": "ministro que inició la conquista del desierto verde en el Chaco (1884)",
+    "evidence": {
+     "t": "28:40",
+     "quote": "En 1884, el ministro Benjamín Victorica inició la llamada conquista del desierto Verde"
+    }
+   },
+   {
+    "name": "Juan Manuel de Rosas",
+    "role": "jefe de la campaña al desierto de 1833",
+    "evidence": {
+     "t": "25:38",
+     "quote": "en 1833, Juan Manuel de Rosas llevó a cabo una campaña al desierto con la excusa de frenar a los Malones"
+    }
+   },
+   {
+    "name": "Héctor Benigno Varela",
+    "role": "teniente coronel a cargo de la represión de la Patagonia rebelde",
+    "evidence": {
+     "t": "31:41",
+     "quote": "bajo el mando del teniente coronel Héctor Benigno Varela fue brutal"
+    }
+   },
+   {
+    "name": "Cristóbal Colón",
+    "role": "navegante cuya llegada a América en 1492 inició la colonización europea",
+    "evidence": {
+     "t": "16:50",
+     "quote": "todo cambió a partir de 1492 con la llegada de Cristóbal Colón"
+    }
+   },
+   {
+    "name": "Juan Díaz de Solís",
+    "role": "primer europeo registrado en el Río de la Plata (1516), muerto por indígenas",
+    "evidence": {
+     "t": "17:50",
+     "quote": "Juan Díaz de Solís, que en febrero de 1516 exploró la región"
+    }
+   },
+   {
+    "name": "Fernando de Magallanes",
+    "role": "expedicionario que contactó indígenas en San Julián y los llamó patagones",
+    "evidence": {
+     "t": "17:50",
+     "quote": "la expedición de Fernando de Magallanes entró en contacto con los indígenas en la bahía de San Julián"
+    }
+   },
+   {
+    "name": "Sebastián Gaboto",
+    "role": "fundador del fuerte Sancti Spiritu (1527)",
+    "evidence": {
+     "t": "18:23",
+     "quote": "En 1527, Sebastián Caboto exploró el río Paraná y fundó el fuerte Siespíritu"
+    }
+   },
+   {
+    "name": "Pedro de Mendoza",
+    "role": "fundador de la primera Buenos Aires (1536)",
+    "evidence": {
+     "t": "18:23",
+     "quote": "En 1536, los españoles, liderados por Pedro de Mendoza, intentaron fundar la primera Buenos Aires"
+    }
+   },
+   {
+    "name": "Juan Núñez de Prado",
+    "role": "fundador de Barco (1550), la primera ciudad del noroeste",
+    "evidence": {
+     "t": "19:24",
+     "quote": "Recién en 1550, Juan Núñez de Prado, siguiendo la corriente conquistadora del norte"
+    }
+   },
+   {
+    "name": "Viltipoco",
+    "role": "cacique omaguaca que resistió la fundación de Jujuy, muerto en 1593",
+    "evidence": {
+     "t": "20:58",
+     "quote": "El cacique Viltipoco guió la lucha, pero en 1593 cayó en batalla"
+    }
+   },
+   {
+    "name": "Chelemín",
+    "role": "cacique del Gran Alzamiento Diaguita, apresado y descuartizado",
+    "evidence": {
+     "t": "22:33",
+     "quote": "El cacique chelem fue apresado y descuartizado"
+    }
+   },
+   {
+    "name": "Calfucurá",
+    "role": "cacique que controlaba la frontera sur",
+    "evidence": {
+     "t": "25:06",
+     "quote": "grandes cicazgos indígenas como los de Calfucurá, Namuncurá, Saiweque y Pinsén"
+    }
+   },
+   {
+    "name": "Manuel Namuncurá",
+    "role": "cacique que controlaba la frontera sur",
+    "evidence": {
+     "t": "25:06",
+     "quote": "grandes cicazgos indígenas como los de Calfucurá, Namuncurá, Saiweque y Pinsén"
+    }
+   },
+   {
+    "name": "Valentín Sayhueque",
+    "role": "cacique que encabezó la defensa regional durante la Campaña del Desierto",
+    "evidence": {
+     "t": "28:10",
+     "quote": "Otros caciques como Sweke, también lideraron defensas regionales"
+    }
+   },
+   {
+    "name": "Vicente Pincén",
+    "role": "cacique apresado en 1878, símbolo de la resistencia",
+    "evidence": {
+     "t": "27:39",
+     "quote": "Pinen, quien ya había sido apresado en 1878, representó una figura simbólica de esa resistencia"
+    }
+   },
+   {
+    "name": "Yanquetruz",
+    "role": "cacique golpeado pero no vencido por la campaña de Rosas",
+    "evidence": {
+     "t": "25:38",
+     "quote": "aunque esta campaña golpeó fuerte al cacique Janquetru, no logró derrotarlo"
+    }
+   },
+   {
+    "name": "Martin Gusinde",
+    "role": "misionero y antropólogo que documentó las ceremonias selk'nam",
+    "evidence": {
+     "t": "10:44",
+     "quote": "misioneros y antropólogos europeos como Martín Gusinde y Ann Chapman lograron documentar estas ceremonias"
+    }
+   },
+   {
+    "name": "Anne Chapman",
+    "role": "antropóloga que documentó las ceremonias selk'nam",
+    "evidence": {
+     "t": "10:44",
+     "quote": "Martín Gusinde y Ann Chapman lograron documentar estas ceremonias"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Cueva de las Manos declarada Patrimonio de la Humanidad por la UNESCO (1999)",
+    "evidence": {
+     "t": "01:35",
+     "quote": "En 1999 fue declarado patrimonio de la humanidad por la UNESCO"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Viaje de un naturalista alrededor del mundo, de Charles Darwin (menciona a los fueguinos secuestrados)",
+    "evidence": {
+     "t": "29:40",
+     "quote": "Charles Darwin, en su obra Viaje de un naturalista alrededor del globo, menciona los fueguinos"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Masacre de Napalpí (1924)",
+    "relation": "En 1924 el Estado asesinó a más de 300 qom y mocovíes que protestaban por la explotación en los algodonales. El video la presenta como una de las masacres estatales contra indígenas del siglo XX.",
+    "self_reference": true,
+    "evidence": {
+     "t": "32:12",
+     "quote": "Respecto a este hecho en particular, ya hay un video disponible en el canal."
+    }
+   },
+   {
+    "subject": "Campaña del Desierto (1879)",
+    "relation": "Fue la ofensiva militar de Roca para someter a los pueblos patagónicos y pampeanos. Para el video es el centro del exterminio indígena.",
+    "self_reference": false,
+    "evidence": {
+     "t": "26:38",
+     "quote": "el Estado argentino lanzó la llamada campaña del desierto con el propósito declarado de proteger las fronteras"
+    }
+   },
+   {
+    "subject": "Patagonia rebelde (1920-1921)",
+    "relation": "En la represión de las huelgas de peones en Santa Cruz hubo trabajadores tehuelches entre las víctimas. El video la cuenta como el primer gran episodio de violencia estatal contra indígenas del siglo XX.",
+    "self_reference": false,
+    "evidence": {
+     "t": "31:11",
+     "quote": "El primer gran episodio de violencia estatal en este siglo ocurrió durante la Patagonia rebelde entre 1920 y 1921."
+    }
+   },
+   {
+    "subject": "Malón de la Paz (1946)",
+    "relation": "En 1946, 174 collas de Salta y Jujuy marcharon a Buenos Aires para reclamar sus tierras ante el gobierno de Perón. El gobierno los obligó a volver sin atender el reclamo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "32:42",
+     "quote": "Esta marcha fue conocida como el malón de la paz"
+    }
+   },
+   {
+    "subject": "Masacre de Rincón Bomba (1947)",
+    "relation": "En 1947 las fuerzas estatales reprimieron a los pilagá que reclamaban alimentos en Formosa, y murieron cientos de personas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "33:12",
+     "quote": "Al año siguiente tuvo lugar la masacre de Rincón bomba en Formosa."
+    }
+   },
+   {
+    "subject": "Primera fundación de Buenos Aires (1536)",
+    "relation": "Los querandíes usaron boleadoras contra los españoles y el asentamiento terminó abandonado en 1541 por los ataques indígenas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:23",
+     "quote": "los españoles, liderados por Pedro de Mendoza, intentaron fundar la primera Buenos Aires"
+    }
+   },
+   {
+    "subject": "Gran Alzamiento Diaguita",
+    "relation": "Fue una rebelión de 13 años de los diaguitas contra los españoles. Terminó con la deportación de los quilmes a Buenos Aires.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:02",
+     "quote": "una nueva rebelión generalizada que duró 13 años y que hoy conocemos como el gran alzamiento de aguita"
+    }
+   },
+   {
+    "subject": "Reforma constitucional de 1994",
+    "relation": "La reforma reconoció la preexistencia de los pueblos indígenas a la nación.",
+    "self_reference": false,
+    "evidence": {
+     "t": "35:15",
+     "quote": "en 1994 la Constitución Nacional Argentina fue reformada reconociendo a los pueblos indígenas como preexistentes a la nación"
+    }
+   },
+   {
+    "subject": "Grupo mapuche calificado como organización terrorista (2025)",
+    "relation": "El gobierno nacional lo calificó como terrorista sin pruebas judiciales. El video lo usa como ejemplo de la estigmatización actual de las comunidades mapuches.",
+    "self_reference": false,
+    "evidence": {
+     "t": "37:21",
+     "quote": "en 2025, una decisión del gobierno nacional calificó un grupo mapuche como organización terrorista"
+    }
+   },
+   {
+    "subject": "Indígenas selk'nam exhibidos en la Exposición Universal de París (1889)",
+    "relation": "Nueve onas capturados en Tierra del Fuego fueron exhibidos en una jaula durante la ocupación violenta de la isla.",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:10",
+     "quote": "en la Exposición Universal de París fueron expuestos en una jaula nueve onas"
+    }
+   }
+  ],
+  "doubts": "Errores probables del subtitulado o del guion:\n- La exhibición de onas en la Exposición Universal de París se fecha en 1899, pero esa exposición fue en 1889.\n- En la Patagonia rebelde se dicen 'más de 15 personas' ejecutadas; seguramente son unas 1.500.\n- El traslado de los quilmes 'comenzó a principios de 166', posiblemente 1666.\n- Las aldeas diaguitas tendrían 'entre 15 y 3,000 habitantes', probablemente 1.500.\n- 'Carlos Io' es Carlos III.\n- 'Bgel' es el canal Beagle.\n- 'Chelem' es el cacique Chelemín.\n- 'Sweke/Saiweque' es Sayhueque.\n- 'Janquetru' es Yanquetruz.\n- 'Pinen/Pinsén' es Pincén.\n- 'Ous' son los haush (manek'enk).\n- 'Kahuéscar' son los kawésqar.\n\nOtras dudas:\n- No pude verificar los nombres de las momias de Inca Cueva (Chulina, Chulinita, Rosalía).\n- No identifiqué la canción que suena hacia el minuto 34:44 sobre los 500 años.\n- No es seguro que el Namuncurá nombrado sea Manuel Namuncurá.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Domingo Faustino Sarmiento",
+    "context": "popularizó la idea de civilización o barbarie"
+   },
+   {
+    "name": "Nicolás Avellaneda",
+    "context": "presidente durante la consolidación del modelo agroexportador"
+   },
+   {
+    "name": "Juan Domingo Perón",
+    "context": "presidente cuando ocurrió el Malón de la Paz"
+   },
+   {
+    "name": "Carlos III de España",
+    "context": "rey que expulsó a los jesuitas en 1767"
+   },
+   {
+    "name": "Charles Darwin",
+    "context": "mencionó en su libro a los fueguinos llevados a Inglaterra"
+   },
+   {
+    "name": "Reyes Católicos",
+    "context": "financiaron el primer viaje de Colón"
+   }
+  ]
+ }
+}

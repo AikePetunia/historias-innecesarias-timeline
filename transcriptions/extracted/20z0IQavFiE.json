@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "video_id": "20z0IQavFiE",
+  "video_title": "La CANCION de BANANITA DOLCA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6da8aceba141f631",
+  "transcript_words": 711,
+  "seconds": 21.9,
+  "cost_usd_list": null,
+  "input_tokens": 3672,
+  "output_tokens": 2543,
+  "extracted_at": "2026-11-26T20:51:51"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "La canción de Bananita Dolca",
+  "category": "curiosidad",
+  "summary": "Explora el contraste y la historia detrás del recordado jingle publicitario de la golosina argentina Bananita Dolca. La melodía proviene de un tradicional cántico de protesta entonado por estibadores jamaiquinos sometidos a duras condiciones laborales, inmortalizado por Harry Belafonte en los años cincuenta.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:45",
+    "quote": "el tema original se llama day we fue grabado por harry belafonte en 1956 pero la canción tiene raíces muchísimo más antiguas"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "04:18",
+    "quote": "espero que les haya gustado este didáctico vídeo con muchísima nostalgia"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Jamaica",
+    "region": "",
+    "country": "Jamaica",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Harry Belafonte",
+    "role": "músico que grabó y popularizó en 1956 la canción tradicional 'Day-O'",
+    "evidence": {
+     "t": "01:45",
+     "quote": "el tema original se llama day we fue grabado por harry belafonte en 1956 pero la canción tiene raíces muchísimo más antiguas"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Day-O (The Banana Boat Song) (1956)",
+    "evidence": {
+     "t": "01:45",
+     "quote": "el tema original se llama day we fue grabado por harry belafonte en 1956 pero la canción tiene raíces muchísimo más antiguas que eso"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "En el subtítulo automático 'day we' corresponde a la canción 'Day-O'. La película aludida en [02:47] es Beetlejuice (1988), aunque su título no es pronunciado explícitamente en el relato oral.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Daniel López Rosetti",
+    "context": "médico aludido en una broma al comienzo del video"
+   },
+   {
+    "name": "Paulina Cocina",
+    "context": "creadora de contenido mencionada por debatir las versiones de la canción de la golosina"
+   }
+  ]
+ }
+}

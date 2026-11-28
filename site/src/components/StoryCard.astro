@@ -1,0 +1,25 @@
+---
+// Tarjeta de historia para listados. Las de restricción de edad van tapadas hasta que la persona confirma.
+// Con `sheet`, al tocarla las acciones se abren dentro de la tarjeta (scripts/storycard.ts).
+import { storyUrl, placeText, type Story } from "../lib/data";
+interface Props { s: Story; extra?: string; sheet?: boolean }
+const { s, extra, sheet = false } = Astro.props;
+const data = sheet ? {
+  "data-card": s.id, "data-slug": s.slug, "data-title": s.title, "data-date": s.dateText, "data-place": placeText(s),
+  "data-r": s.ageRestricted ? "1" : "0", "data-ar": s.ageRestricted ? (s.ageReasons ?? ["temas sensibles"]).join(", ") : undefined,
+} : {};
+---
+<li class:list={{ scard: sheet }} style={`--catc: var(--c-${s.cat})`} {...data}>
+  <a class="face" href={storyUrl(s)} data-sid={sheet ? undefined : s.id}>
+    {s.ageRestricted ? (
+      <>
+        <img hidden data-age-src={`https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`} data-age-id={s.id} alt="" loading="lazy" />
+        <span class="ph">Restricción de edad</span>
+      </>
+    ) : <img src={`https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`} alt="" loading="lazy" />}
+    <span class="y">{s.dateText || "Sin fecha"}{s.bio && !s.ageRestricted && <span class="bio-tag">Biografía</span>}</span>
+    <b data-age-title={s.ageRestricted && !sheet ? s.title : undefined} data-age-id={s.id}>{s.ageRestricted ? "Video con restricción de edad" : s.title}</b>
+    <small>{s.ageRestricted ? "" : extra ?? [s.flag, s.place].filter(Boolean).join(" ")}</small>
+  </a>
+</li>
+{sheet && <script>import "../scripts/storycard.ts";</script>}

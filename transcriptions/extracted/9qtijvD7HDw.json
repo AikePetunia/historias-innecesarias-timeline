@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "video_id": "9qtijvD7HDw",
+  "video_title": "Historias Innecesarias: Túnel de 80 Metros - El Robo al Banco Central de Fortaleza",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f02c8eafb73b5965",
+  "transcript_words": 2621,
+  "seconds": 25.4,
+  "cost_usd_list": null,
+  "input_tokens": 6690,
+  "output_tokens": 3074,
+  "extracted_at": "2026-11-26T20:14:07"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Robo al Banco Central de Fortaleza",
+  "category": "crimen",
+  "summary": "Una banda organizada montó una fachada de jardinería en el centro de Fortaleza para cavar un túnel de 80 metros hasta la bóveda del Banco Central. Durante un fin de semana lograron sustraer más de 160 millones de reales sin disparar un tiro ni activar alarmas, desatando luego una sangrienta persecución policial y disputas internas entre los criminales.",
+  "start": {
+   "value": "2005-08-06",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:02",
+    "quote": "El fin de semana del 6 y 7 de agosto de 2005 fue el elegido, ya que el banco iba a permanecer cerrado desde el viernes por la tarde"
+   }
+  },
+  "end": {
+   "value": "2023-12",
+   "precision": "mes",
+   "evidence": {
+    "t": "15:50",
+    "quote": "protagonizó una fuga cinematográfica de la cárcel y estuvo prófugo más de una década. recién fue recapturado en diciembre de 2023 en Sao Paulo."
+   }
+  },
+  "end_label": "recaptura del prófugo",
+  "places": [
+   {
+    "name": "Fortaleza",
+    "region": "Ceará",
+    "country": "Brasil",
+    "main": true
+   },
+   {
+    "name": "São Paulo",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Brasilia",
+    "region": "Distrito Federal",
+    "country": "Brasil",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Antônio Jussivan Alves dos Santos",
+    "role": "Líder de la banda criminal",
+    "evidence": {
+     "t": "03:32",
+     "quote": "Al frente del plan estaba Antonio Yusciván Alvez Santos, alias Alemao junto a hombres clave como Luis Fernando Riiro"
+    }
+   },
+   {
+    "name": "Luís Fernando Ribeiro",
+    "role": "Cabecilla y financista del atraco",
+    "evidence": {
+     "t": "11:41",
+     "quote": "Uno de los casos más brutales fue el de Luis Fernando Ribeiro, alias Fernandinho uno de los cabecillas del plan."
+    }
+   },
+   {
+    "name": "Moisés Teixeira da Silva",
+    "role": "Excavador principal del túnel",
+    "evidence": {
+     "t": "15:50",
+     "quote": "El excavador principal Moisés Teicera da Silva, alias Tatusao, cayó en 2009. Fue uno de los primeros en colaborar parcialmente con la justicia"
+    }
+   },
+   {
+    "name": "Deusimar Neves Queiroz",
+    "role": "Exvigilante del Banco Central cómplice",
+    "evidence": {
+     "t": "12:11",
+     "quote": "Incluso el propio exguardia del Banco Central, que les había vendido los planos, de Uzimar Néves Queiróz, terminó muerto en circunstancias poco claras."
+    }
+   },
+   {
+    "name": "Antônio Argeu Nunes",
+    "role": "Financista de la excavación y exalcalde",
+    "evidence": {
+     "t": "04:32",
+     "quote": "Incluso un ex alcalde local, Antonio Argueu Nunes, financió parte del proyecto a cambio de una promesa de participación en el botín."
+    }
+   },
+   {
+    "name": "Marcos Rogério Machado de Morais",
+    "role": "Ingeniero diseñador del túnel",
+    "evidence": {
+     "t": "15:50",
+     "quote": "El ingeniero que diseñó el túnel de fortaleza Marcos Rogiro Machado, alias cabezudo, también fue arrestado"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Robo del siglo al Banco Río (2006)",
+    "relation": "Atraco bancario con túnel en Argentina ocurrido un año después del asalto de Fortaleza.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Un año antes de que el gran robo del siglo sorprendiera Argentina, un grupo de personas alquiló una casa en pleno centro de fortaleza"
+    }
+   }
+  ],
+  "doubts": "Varios nombres en portugués aparecen deformados en la transcripción automática: 'Antonio Yusciván Alvez Santos' (Antônio Jussivan Alves dos Santos), 'Moisés Teicera da Silva' (Moisés Teixeira da Silva), 'Uzimar Néves Queiróz' (Deusimar Neves Queiroz), 'Antonio Argueu Nunes' (Antônio Argeu Nunes) y 'Marcos Rogiro Machado' (Marcos Rogério Machado de Morais).",
+  "status": "resuelto",
+  "status_note": "La mayoría de los integrantes y líderes fueron identificados y condenados a prisión, aunque la mayor parte del botín nunca se recuperó.",
+  "mentioned_people": [
+   {
+    "name": "Luiz Inácio Lula da Silva",
+    "context": "Presidente de Brasil en el momento en que se cometió el asalto."
+   }
+  ]
+ }
+}

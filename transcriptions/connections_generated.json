@@ -1,0 +1,2108 @@
+[
+ {
+  "a": "Ya1WeNu5LZg",
+  "b": "nOg5Otwcbis",
+  "kind": "persona",
+  "title": "burlando en ambas causas",
+  "origin": "deducida",
+  "why": "Fernando Burlando actuó como abogado querellante en representación de familiares de las víctimas del cuádruple crimen y también fue abogado querellante inicial de la familia de Loan.",
+  "evidence": [
+   {
+    "in": "Ya1WeNu5LZg",
+    "quote": "el abogado Fernando Burlando, que representaba a los familiares de las víctimas, aparecían en los noticieros casi todos los días."
+   },
+   {
+    "in": "nOg5Otwcbis",
+    "quote": "Fernando burlando anunció que representaría a la familia de Loan, a lo que renunciaría tan solo dos meses después"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "Ya1WeNu5LZg",
+  "b": "maTuFiH54jo",
+  "kind": "persona",
+  "title": "fernando Burlando en ambas causas",
+  "origin": "deducida",
+  "why": "Fernando Burlando participó en las dos historias: fue abogado querellante de familiares de las víctimas del cuádruple crimen y defensor de Alfredo Pesquera en el juicio por la muerte de Rodrigo Bueno.",
+  "evidence": [
+   {
+    "in": "Ya1WeNu5LZg",
+    "quote": "el abogado Fernando Burlando, que representaba a los familiares de las víctimas, aparecían en los noticieros casi todos los días."
+   },
+   {
+    "in": "maTuFiH54jo",
+    "quote": "También fue un triunfo para el abogado del acusado, Fernando Burlando, que ya forjaba una carrera en casos de alto impacto mediático."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "Ya1WeNu5LZg",
+  "b": "iojI9ZbbIE8",
+  "kind": "persona",
+  "title": "burlando en ambas causas",
+  "origin": "deducida",
+  "why": "Fernando Burlando intervino en las dos historias: representó a familiares de las víctimas del cuádruple crimen y defendió a Adrián Conci en la causa Time Warp.",
+  "evidence": [
+   {
+    "in": "Ya1WeNu5LZg",
+    "quote": "el abogado Fernando Burlando, que representaba a los familiares de las víctimas, aparecían en los noticieros casi todos los días."
+   },
+   {
+    "in": "iojI9ZbbIE8",
+    "quote": "El primero en aparecer fue Fernando Burlando, quien era el abogado de Adrián Conci."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "maTuFiH54jo",
+  "b": "nOg5Otwcbis",
+  "kind": "persona",
+  "title": "fernando Burlando en ambos casos",
+  "origin": "deducida",
+  "why": "Fernando Burlando fue abogado defensor de Alfredo Pesquera en el caso de Rodrigo Bueno y abogado querellante inicial de la familia de Loan Peña.",
+  "evidence": [
+   {
+    "in": "maTuFiH54jo",
+    "quote": "También fue un triunfo para el abogado del acusado, Fernando Burlando, que ya forjaba una carrera en casos de alto impacto mediático."
+   },
+   {
+    "in": "nOg5Otwcbis",
+    "quote": "Fernando burlando anunció que representaría a la familia de Loan, a lo que renunciaría tan solo dos meses después"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "UdR6h4IBJwY",
+  "b": "iojI9ZbbIE8",
+  "kind": "persona",
+  "title": "fernando Burlando en ambas causas",
+  "origin": "deducida",
+  "why": "Fernando Burlando intervino en ambas historias: fue abogado defensor de Adrián Conci en la causa Time Warp y representó a la familia de Cecilia como abogado de la querella.",
+  "evidence": [
+   {
+    "in": "iojI9ZbbIE8",
+    "quote": "El primero en aparecer fue Fernando Burlando, quien era el abogado de Adrián Conci."
+   },
+   {
+    "in": "UdR6h4IBJwY",
+    "quote": "Dos figuras penales importantes se sumaron al equipo de abogados de la familia de Cecilia: Fernando Burlando y Miguel Ángel Pierri."
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "iojI9ZbbIE8",
+  "b": "nOg5Otwcbis",
+  "kind": "persona",
+  "title": "burlando en ambas causas",
+  "origin": "deducida",
+  "why": "Fernando Burlando aparece vinculado a las dos historias: representó a la familia de Loan y defendió a Adrián Conci, uno de los imputados por Time Warp.",
+  "evidence": [
+   {
+    "in": "nOg5Otwcbis",
+    "quote": "Fernando burlando anunció que representaría a la familia de Loan, a lo que renunciaría tan solo dos meses después"
+   },
+   {
+    "in": "iojI9ZbbIE8",
+    "quote": "El primero en aparecer fue Fernando Burlando, quien era el abogado de Adrián Conci."
+   }
+  ],
+  "confidence": 0.96
+ },
+ {
+  "a": "UdR6h4IBJwY",
+  "b": "maTuFiH54jo",
+  "kind": "persona",
+  "title": "fernando Burlando en ambos casos",
+  "origin": "deducida",
+  "why": "Fernando Burlando intervino en el caso de Cecilia como abogado de la querella en representación de su familia y defendió a Alfredo Pesquera en el juicio por la muerte de Rodrigo Bueno.",
+  "evidence": [
+   {
+    "in": "maTuFiH54jo",
+    "quote": "También fue un triunfo para el abogado del acusado, Fernando Burlando, que ya forjaba una carrera en casos de alto impacto mediático."
+   },
+   {
+    "in": "UdR6h4IBJwY",
+    "quote": "Dos figuras penales importantes se sumaron al equipo de abogados de la familia de Cecilia: Fernando Burlando y Miguel Ángel Pierri."
+   }
+  ],
+  "confidence": 0.86
+ },
+ {
+  "a": "1bGiIEoRjfo",
+  "b": "ywU-LmdNZPM",
+  "kind": "persona",
+  "title": "el juez compartido de Pilar",
+  "origin": "deducida",
+  "why": "Nicolás Ceballos intervino en ambas historias como juez de garantías de Pilar: sobreseyó a Jorge Neuss por su muerte y dictó inicialmente la falta de mérito de Karen Klein.",
+  "evidence": [
+   {
+    "in": "1bGiIEoRjfo",
+    "quote": "El juez de garantía 6 de la localidad bonaerense de Pilar Nicolás Ceballos determinó sobreseer a Neus por el hecho de encontrarse extinguida la acción penal a raíz de su muerte."
+   },
+   {
+    "in": "ywU-LmdNZPM",
+    "quote": "La mujer fue liberada con falta de mérito, qué quiere decir esto, que no hay pruebas suficientes para incriminarla según el juez de garantías de Pilar, Nicolás Ceballos."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "L-vPdPlLiPo",
+  "b": "qsP0nuPSYtc",
+  "kind": "persona",
+  "title": "carlos Spadone en ambas historias",
+  "origin": "dicha",
+  "why": "Carlos Spadone aparece como asesor presidencial y dueño de Summum en el escándalo de la leche, y como empresario teatral que intentó organizar la visita de Kiss a la Argentina.",
+  "evidence": [
+   {
+    "in": "qsP0nuPSYtc",
+    "quote": "es espectacular que un tipo que después vendió leche podrida antes haga estafado a un montón de gente"
+   }
+  ],
+  "confidence": 1.0
+ },
+ {
+  "a": "CBxrQc1zryo",
+  "b": "gWJe8N1Dgho",
+  "kind": "persona",
+  "title": "martha Pelloni en ambos casos",
+  "origin": "deducida",
+  "why": "Martha Pelloni organizó las marchas del silencio tras el crimen de María Soledad y, en el caso Ramoncito, cuidó a Ramonita y denunció presuntos pagos a miembros de la secta.",
+  "evidence": [
+   {
+    "in": "CBxrQc1zryo",
+    "quote": "Las compañeras de Soledad así como también la rectora de su colegio, la monja Martha Pelloni, se pusieron la lucha y el reclamo de justicia al hombro instaurando de esa manera un estilo de reclamo."
+   },
+   {
+    "in": "gWJe8N1Dgho",
+    "quote": "la monja martha pelloni fue la encargada de cuidar a ramonita"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "aNRjvBbQQZg",
+  "b": "maTuFiH54jo",
+  "kind": "persona",
+  "title": "rodrigo Bueno en ambas historias",
+  "origin": "dicha",
+  "why": "Rodrigo Bueno apadrinó artísticamente a Walter Olmos y es el protagonista de la historia sobre su muerte en el choque.",
+  "evidence": [
+   {
+    "in": "aNRjvBbQQZg",
+    "quote": "Pese a ese dolor y reemplazable fue un hecho que terminó impulsando la carrera de Walter presentándose casi directamente como su discípulo y heredero del Cuarteto."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "jMCWYz5Hnd8",
+  "b": "ks_rJF0MmOI",
+  "kind": "persona",
+  "title": "osvaldo Raffo en ambos casos",
+  "origin": "deducida",
+  "why": "Osvaldo Raffo intervino en la historia de Laureana como médico forense y también en la causa Dalmasso como perito contratado por la defensa de Macarrón. Su participación relevante conecta ambos casos.",
+  "evidence": [
+   {
+    "in": "ks_rJF0MmOI",
+    "quote": "macarrón por su parte desde un principio contrató al excelentísimo perito osvaldo raffo quien se va a decir que creía saber quién mató a nora"
+   },
+   {
+    "in": "jMCWYz5Hnd8",
+    "quote": "Osvaldo Raffo, uno de los peritos forenses más importantes de nuestro país, dijo en su momento que este asesino, como todo asesino serial, tiene una etapa de enfriamiento."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "RQdCSpFLV7A",
+  "b": "SagIuvaJKio",
+  "kind": "persona",
+  "title": "george W. Bush en ambas historias",
+  "origin": "deducida",
+  "why": "George W. Bush aparece vinculado a la historia de Selena por declarar el Día de Selena como gobernador de Texas, y a los atentados del 11-S como presidente de Estados Unidos.",
+  "evidence": [
+   {
+    "in": "RQdCSpFLV7A",
+    "quote": "el gobernador de Texas, un jovencísimo George Bush, declaraba el 16 de abril, cumpleaños de Selena, como"
+   },
+   {
+    "in": "SagIuvaJKio",
+    "quote": "un ayudante le susurra a Bush. Un segundo avión impactó la segunda torre."
+   }
+  ],
+  "confidence": 0.87
+ },
+ {
+  "a": "ks_rJF0MmOI",
+  "b": "n6Ap_sUKYYw",
+  "kind": "persona",
+  "title": "osvaldo Raffo en ambas causas",
+  "origin": "deducida",
+  "why": "El médico legista Osvaldo Raffo intervino como perito en la defensa de Macarrón en el caso Dalmasso y examinó a Robledo Puch.",
+  "evidence": [
+   {
+    "in": "ks_rJF0MmOI",
+    "quote": "macarrón por su parte desde un principio contrató al excelentísimo perito osvaldo raffo quien se va a decir que creía saber quién mató a nora"
+   },
+   {
+    "in": "n6Ap_sUKYYw",
+    "quote": "pero al mismo tiempo le dijo al perito Osvaldo Rafo, que examinó unas 25 veces a Robledo, que había matado a más de 20 personas."
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "jMCWYz5Hnd8",
+  "b": "n6Ap_sUKYYw",
+  "kind": "persona",
+  "title": "el mismo médico forense",
+  "origin": "dicha",
+  "why": "Osvaldo Raffo analizó la conducta criminal de Francisco Laureana y examinó a Robledo Puch como médico legista y perito psiquiatra.",
+  "evidence": [
+   {
+    "in": "jMCWYz5Hnd8",
+    "quote": "La zona norte de Buenos Aires recién se estaba recuperando de la conmoción que había causado hace muy poquitos años atrás todo el caso Robledo Puch."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "e21aLVxgIa4",
+  "b": "g_1e77pJZGA",
+  "kind": "persona",
+  "title": "cabezas y el caso Yabrán",
+  "origin": "deducida",
+  "why": "José Luis Cabezas es la víctima del asesinato en ambas historias, y su fotografía de Yabrán conecta los hechos con las sospechas sobre la muerte del empresario.",
+  "evidence": [
+   {
+    "in": "e21aLVxgIa4",
+    "quote": "Y acá es cuando entra en escena el otro protagonista de esta historia, José Luis Cabezas."
+   },
+   {
+    "in": "g_1e77pJZGA",
+    "quote": "El fotógrafo José Luis Cabezas fue el primero en conseguirlo y lo fotografió."
+   }
+  ],
+  "confidence": 1.0
+ },
+ {
+  "a": "RSvZXltcUfc",
+  "b": "e21aLVxgIa4",
+  "kind": "persona",
+  "title": "cavallo en ambas historias",
+  "origin": "deducida",
+  "why": "Domingo Cavallo fue ministro de Economía durante la crisis de 2001 y también denunció públicamente a Alfredo Yabrán, figura central del caso Cabezas.",
+  "evidence": [
+   {
+    "in": "e21aLVxgIa4",
+    "quote": "el entonces ministro de Economía de la Presidencia de Carlos Menem, Domingo Cavallo, realizó denuncias públicas sobre diferentes empresarios vinculados a como él las llamó mafias del poder."
+   },
+   {
+    "in": "RSvZXltcUfc",
+    "quote": "renunció Domingo Cabalo."
+   }
+  ],
+  "confidence": 0.86
+ },
+ {
+  "a": "RSvZXltcUfc",
+  "b": "SvoIFswooKA",
+  "kind": "persona",
+  "title": "cavallo en ambas historias",
+  "origin": "deducida",
+  "why": "Domingo Cavallo fue ministro de Economía durante los gobiernos de Menem y De la Rúa, y declaró sobre las hipótesis de la muerte de Menem Jr.",
+  "evidence": [
+   {
+    "in": "RSvZXltcUfc",
+    "quote": "renunció Domingo Cabalo."
+   },
+   {
+    "in": "SvoIFswooKA",
+    "quote": "La misma teoría maneja el exministro de Economía, Domingo Cavallo, que incluso también relaciona a Yabrán con todo esto."
+   }
+  ],
+  "confidence": 0.96
+ },
+ {
+  "a": "8AuoAWnpMoc",
+  "b": "e21aLVxgIa4",
+  "kind": "persona",
+  "title": "yabrán en ambas historias",
+  "origin": "dicha",
+  "why": "Lourdes vinculaba a Yabrán con Yoma en la causa de las armas, y en el caso Cabezas Yabrán fue señalado como autor intelectual del crimen.",
+  "evidence": [
+   {
+    "in": "8AuoAWnpMoc",
+    "quote": "acusado en 1997 de ordenar el asesinato de José Luis Cabezas, tema que también ya se habló en el canal"
+   }
+  ],
+  "confidence": 0.84
+ },
+ {
+  "a": "RSvZXltcUfc",
+  "b": "XG0FfCIsX9M",
+  "kind": "persona",
+  "title": "cavallo en dos crisis",
+  "origin": "deducida",
+  "why": "Domingo Cavallo fue ministro de Economía durante la convertibilidad y el corralito, y también presidió el Banco Central durante la dictadura, donde impulsó la estatización de la deuda privada.",
+  "evidence": [
+   {
+    "in": "RSvZXltcUfc",
+    "quote": "renunció Domingo Cabalo."
+   },
+   {
+    "in": "XG0FfCIsX9M",
+    "quote": "un joven Domingo Cavalo asumió como titular del Banco Central"
+   }
+  ],
+  "confidence": 0.97
+ },
+ {
+  "a": "SvoIFswooKA",
+  "b": "XG0FfCIsX9M",
+  "kind": "persona",
+  "title": "cavallo en ambas historias",
+  "origin": "deducida",
+  "why": "Domingo Cavallo aparece vinculado a las dos historias: declaró sobre la hipótesis de la venganza siria en la causa por la muerte de Menem Jr. y, durante la dictadura, presidió el Banco Central e impulsó la estatización de la deuda privada.",
+  "evidence": [
+   {
+    "in": "SvoIFswooKA",
+    "quote": "La misma teoría maneja el exministro de Economía, Domingo Cavallo, que incluso también relaciona a Yabrán con todo esto."
+   },
+   {
+    "in": "XG0FfCIsX9M",
+    "quote": "un joven Domingo Cavalo asumió como titular del Banco Central"
+   }
+  ],
+  "confidence": 0.91
+ },
+ {
+  "a": "nOg5Otwcbis",
+  "b": "nRlk07qeb20",
+  "kind": "persona",
+  "title": "pierri como abogado defensor",
+  "origin": "deducida",
+  "why": "Miguel Ángel Pierri defendió al comisario Walter Maciel en la historia de Loan Peña y a Julio César Grassi en la historia de Padre Grassi.",
+  "evidence": [
+   {
+    "in": "nOg5Otwcbis",
+    "quote": "mientras que Miguel Ángel Pierre asumió la defensa del comisario Walter Maciel."
+   },
+   {
+    "in": "nRlk07qeb20",
+    "quote": "El abogado defensor de Grassi, Miguel Ángel Pierri, se aprovechó de que Ezequiel no sabía leer y le hizo firmar un papel retractándose de su denuncia."
+   }
+  ],
+  "confidence": 0.94
+ },
+ {
+  "a": "UdR6h4IBJwY",
+  "b": "nRlk07qeb20",
+  "kind": "persona",
+  "title": "pierri en ambos casos",
+  "origin": "deducida",
+  "why": "Miguel Ángel Pierri intervino en las dos historias: fue abogado de la familia de Cecilia y defensor de Julio César Grassi.",
+  "evidence": [
+   {
+    "in": "nRlk07qeb20",
+    "quote": "El abogado defensor de Grassi, Miguel Ángel Pierri, se aprovechó de que Ezequiel no sabía leer y le hizo firmar un papel retractándose de su denuncia."
+   },
+   {
+    "in": "UdR6h4IBJwY",
+    "quote": "Dos figuras penales importantes se sumaron al equipo de abogados de la familia de Cecilia: Fernando Burlando y Miguel Ángel Pierri."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "bKm_tDgxwM4",
+  "b": "nRlk07qeb20",
+  "kind": "persona",
+  "title": "grassi, presente en ambas historias",
+  "origin": "deducida",
+  "why": "Julio César Grassi aparece en ambas historias como sacerdote vinculado a la Fundación Felices los Niños y condenado por abuso sexual de menores. La historia B desarrolla el caso judicial mencionado en la historia A.",
+  "evidence": [
+   {
+    "in": "bKm_tDgxwM4",
+    "quote": "gracia era un sacerdote católico fundador de la fundación felices los niños conocido por ser bastante mediático"
+   },
+   {
+    "in": "nRlk07qeb20",
+    "quote": "Julio César Grassi nació el 14 de agosto de 1956 en la provincia de Buenos Aires."
+   }
+  ],
+  "confidence": 1.0
+ },
+ {
+  "a": "OVHUngFBy0c",
+  "b": "zXkl5w53piQ",
+  "kind": "persona",
+  "title": "luis Valor en ambas historias",
+  "origin": "deducida",
+  "why": "Luis Valor aparece como jefe de la superbanda que intentó ejecutar a Ferreyra y como recluso alojado en la cárcel de Caseros.",
+  "evidence": [
+   {
+    "in": "OVHUngFBy0c",
+    "quote": "Esa venganza incluía nada más y nada menos que al gordo valor un famosísimo líder de una superbanda que en los 80 y en los 90 robaba bancos."
+   },
+   {
+    "in": "zXkl5w53piQ",
+    "quote": "otro preso que pasó por caseros fue el gordo valor."
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "leeoTb1hKxI",
+  "b": "nOg5Otwcbis",
+  "kind": "persona",
+  "title": "el comisario en ambos casos",
+  "origin": "dicha",
+  "why": "El caso Guadalupe menciona a un comisario que después quedó involucrado en el caso Loan. En la historia de Loan, Walter Maciel es el comisario detenido por encubrimiento.",
+  "evidence": [
+   {
+    "in": "leeoTb1hKxI",
+    "quote": "Maciel apareció en la primera línea de otro caso que conmocionó al país, la desaparición de Loan Peña"
+   }
+  ],
+  "confidence": 0.87
+ },
+ {
+  "a": "GZCtwtknb1E",
+  "b": "NwKWAH14V6M",
+  "kind": "persona",
+  "title": "el abogado de ambos casos",
+  "origin": "deducida",
+  "why": "Ernesto González aparece vinculado a las dos historias: fue abogado querellante de la familia Schaerer y defensor de Luis Menocchio.",
+  "evidence": [
+   {
+    "in": "NwKWAH14V6M",
+    "quote": "Ernesto González fue abogado defensor del gusano Menokio y en el 2015 fue asesinado por otro cliente al que defendía mientras desayunaba en una confitería."
+   },
+   {
+    "in": "GZCtwtknb1E",
+    "quote": "Tito González [...] Tito también era el abogado de la familia de Cristian Schaerer"
+   }
+  ],
+  "confidence": 0.91
+ },
+ {
+  "a": "rTW-IAQxu9U",
+  "b": "rlwQaZyVjl8",
+  "kind": "persona",
+  "title": "el juez en ambos casos",
+  "origin": "deducida",
+  "why": "Luis Cevasco aparece como juez en la causa por la muerte de Jimena Hernández y también en el caso de Horacio Santos. Es la misma persona con un papel judicial relevante en ambas historias.",
+  "evidence": [
+   {
+    "in": "rlwQaZyVjl8",
+    "quote": "El 21 de junio de ese mismo año, a cinco días del ataque, el juez de instrucción Luis Cevasco ordenó la detención de Santos."
+   },
+   {
+    "in": "rTW-IAQxu9U",
+    "quote": "el primero en pronunciarse respecto a esto después de una dudosa autopsia fue el juez louis se vasco que rápidamente dijo que jimena se había caído le da por accidente."
+   }
+  ],
+  "confidence": 0.88
+ },
+ {
+  "a": "2CBCqwn2w64",
+  "b": "Vmv5n_lcBCA",
+  "kind": "persona",
+  "title": "alejandro Puccio y Schoklender",
+  "origin": "dicha",
+  "why": "Alejandro Puccio integró el clan de su familia y compartió celda con Sergio Schoklender, con quien fundó el Centro Universitario de Devoto.",
+  "evidence": [
+   {
+    "in": "Vmv5n_lcBCA",
+    "quote": "alejandro puig quien formó parte de una familia bastante turbia que años atrás se había dedicado a secuestrar ya torturar gente pero ese es tema para otro vídeo"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "-_fGXlz2prs",
+  "b": "UVz2OT3yL8Q",
+  "kind": "persona",
+  "title": "joaquín Guzmán en ambas historias",
+  "origin": "deducida",
+  "why": "Joaquín Guzmán es el líder del Cártel de Sinaloa en ambas historias; en la crisis del fentanilo también aparece como traficante a gran escala de esa droga.",
+  "evidence": [
+   {
+    "in": "-_fGXlz2prs",
+    "quote": "Joaquín Archivaldo Guzmán Loera nació en 1957 en una pequeña y humilde población rural llamada La Tuna."
+   },
+   {
+    "in": "UVz2OT3yL8Q",
+    "quote": "Uno de los reyes del fentanilo fue el Chapo Guzmán, ya que el cartel de Sinaloa fue un gran traficante de esta sustancia."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "METFodqdgA0",
+  "b": "xRfbAYb-shI",
+  "kind": "persona",
+  "title": "menem en ambas historias",
+  "origin": "dicha",
+  "why": "Carlos Saúl Menem recibió y manejó la Ferrari en 1991; en la historia de la AMIA, fue presidente durante el atentado y posteriormente procesado y absuelto por encubrimiento.",
+  "evidence": [
+   {
+    "in": "METFodqdgA0",
+    "quote": "absuelto de forma polémica en el encubrimiento del atentado a la amia"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "SvoIFswooKA",
+  "b": "xRfbAYb-shI",
+  "kind": "persona",
+  "title": "menem en ambas historias",
+  "origin": "dicha",
+  "why": "Carlos Saúl Menem aparece en las dos historias: en una como padre de Carlos Menem Jr. y presidente, y en la otra como presidente durante el atentado a la AMIA y posteriormente procesado y absuelto por encubrimiento.",
+  "evidence": [
+   {
+    "in": "SvoIFswooKA",
+    "quote": "El caso AMIA es un tema que requiere un video completamente aparte, pero es importante para esta historia que sepas a qué me refiero cuando hablo de eso."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "_KUMgrOu08Q",
+  "b": "rCDdAI5NtC0",
+  "kind": "persona",
+  "title": "josé de Zer en ambas historias",
+  "origin": "deducida",
+  "why": "José de Zer aparece como periodista que cubrió la búsqueda de Cecilia Giubileo y como conductor y movilero durante la convocatoria por los ovnis en Chascomús.",
+  "evidence": [
+   {
+    "in": "rCDdAI5NtC0",
+    "quote": "José Deer años después sería el notero de excelencia en cualquier tema que involucrara duendes en anitos verdes ovnis y al cerro uritorco."
+   },
+   {
+    "in": "_KUMgrOu08Q",
+    "quote": "El periodista José de Ser, antes de embarcarse en sus aventuras en el cerro Uritorco, que ya mencionamos en otro video, cubrió ampliamente este caso."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "Ds_4285beVQ",
+  "b": "_KUMgrOu08Q",
+  "kind": "persona",
+  "title": "de Zer cubrió la desaparición",
+  "origin": "dicha",
+  "why": "José de Zer tuvo un papel relevante en ambas historias: fue cronista de Nuevediario y cubrió la investigación y búsqueda de Cecilia Giubileo, incluso bajo amenazas de muerte.",
+  "evidence": [
+   {
+    "in": "Ds_4285beVQ",
+    "quote": "Fue por ejemplo el movilero encargado de cubrir los primeros días del perturbador caso de la desaparición de la doctora Cecilia Giubileo, tema que ya tendrá su respectivo video en el canal."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "Ds_4285beVQ",
+  "b": "rCDdAI5NtC0",
+  "kind": "persona",
+  "title": "víctor Sueiro conecta ambas historias",
+  "origin": "deducida",
+  "why": "Víctor Sueiro aparece como amigo íntimo de José de Zer en su biografía y como conductor de Teleshow en la historia del anuncio de los ovnis en Chascomús.",
+  "evidence": [
+   {
+    "in": "rCDdAI5NtC0",
+    "quote": "Los conductores del programa Víctor sueiro y José Deer no sabían cómo reaccionar ni qué decir."
+   },
+   {
+    "in": "Ds_4285beVQ",
+    "quote": "Tejió una excelente relación con otra persona de esa época también ligada a los eventos paranormales, el periodista Víctor Sueiro."
+   }
+  ],
+  "confidence": 0.94
+ },
+ {
+  "a": "-UGoGwH8s4Q",
+  "b": "ojQFM2tP5j0",
+  "kind": "persona",
+  "title": "galtieri en ambas historias",
+  "origin": "dicha",
+  "why": "Leopoldo Fortunato Galtieri fue presidente de facto durante la guerra de Malvinas y firmó el decreto que creó el Fondo Patriótico ligado al teletón.",
+  "evidence": [
+   {
+    "in": "-UGoGwH8s4Q",
+    "quote": "El destino real de esas donaciones sigue siendo un tema oscuro de la historia argentina y un capítulo que será tratado en un próximo video."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "-OicE8ZNLME",
+  "b": "HDfHHIDMhgI",
+  "kind": "persona",
+  "title": "bolsonaro en ambas historias",
+  "origin": "deducida",
+  "why": "Jair Bolsonaro aparece en la historia sobre el poder político de la Iglesia Universal y en la de Carandiru, donde felicitó a Fleury y firmó el indulto que favoreció a policías condenados.",
+  "evidence": [
+   {
+    "in": "-OicE8ZNLME",
+    "quote": "Bolsonaro dijo y cito que el brasileño no se contagia de coronavirus porque bucea en alcantarillas y no le pasa nada."
+   },
+   {
+    "in": "HDfHHIDMhgI",
+    "quote": "Jair Bolsonaro firmó el decreto de indulto navideño"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "SvoIFswooKA",
+  "b": "nRJ4mmJKgC0",
+  "kind": "persona",
+  "title": "la muerte de Menem Jr.",
+  "origin": "deducida",
+  "why": "Carlos Menem Jr. es la víctima y piloto del helicóptero en ambas historias, que tratan su muerte en el mismo hecho.",
+  "evidence": [
+   {
+    "in": "nRJ4mmJKgC0",
+    "quote": "Carlitos menem Junior quien había empezado a trabajar en casa rosada se Estaba preparando para un Rally y decidió volar en helicóptero hasta Santa Fe"
+   },
+   {
+    "in": "SvoIFswooKA",
+    "quote": "Carlos Menem Jr., el hijo del presidente, estaba piloteando un helicóptero junto a otro famoso piloto argentino, Silvio Oltra, iban rumbo a Rosario."
+   }
+  ],
+  "confidence": 1.0
+ },
+ {
+  "a": "_KUMgrOu08Q",
+  "b": "dZCwrEMzJqk",
+  "kind": "persona",
+  "title": "marcelo Parrilli en ambos casos",
+  "origin": "deducida",
+  "why": "Marcelo Parrilli fue abogado de la familia Giubileo y también de la querella que representó a la familia Rosales en el caso Cabello.",
+  "evidence": [
+   {
+    "in": "_KUMgrOu08Q",
+    "quote": "De hecho, el abogado de la familia Jubileo, Marcelo Parrili, afirmó en su momento que no había fichas de ingreso ni legajos actualizados"
+   },
+   {
+    "in": "dZCwrEMzJqk",
+    "quote": "El abogado de la querella, Marcelo Parril, fue más allá. pidió 15 años de prisión y planteó que este caso podía sentar un precedente."
+   }
+  ],
+  "confidence": 0.95
+ },
+ {
+  "a": "XG0FfCIsX9M",
+  "b": "ojQFM2tP5j0",
+  "kind": "contexto",
+  "title": "la guerra de Malvinas",
+  "origin": "deducida",
+  "why": "La historia A recorre Malvinas durante la dictadura, y la historia B cuenta un teletón organizado durante la Guerra de Malvinas.",
+  "evidence": [
+   {
+    "in": "ojQFM2tP5j0",
+    "quote": "El decreto que dio origen al fondo patriótico llevaba la firma de Leopoldo Galtieri y de su ministro de Economía, Roberto Aleman."
+   },
+   {
+    "in": "XG0FfCIsX9M",
+    "quote": "en su lugar quedó Leopoldo Fortunato Galtieri."
+   }
+  ],
+  "confidence": 0.87
+ },
+ {
+  "a": "iyiz5uATsNA",
+  "b": "nRJ4mmJKgC0",
+  "kind": "persona",
+  "title": "menem en ambas historias",
+  "origin": "deducida",
+  "why": "Carlos Menem tiene un papel relevante en las dos historias: es el padre de Carlos Menem Jr. y presidente durante la investigación de su muerte, y se reunió con Madonna para autorizar el rodaje en la Casa Rosada.",
+  "evidence": [
+   {
+    "in": "nRJ4mmJKgC0",
+    "quote": "Carlos saul menem asumió como presidente de la nación Argentina el 8 de julio de 1989"
+   },
+   {
+    "in": "iyiz5uATsNA",
+    "quote": "le preguntó a Menem si tenía el balcón o no y que él dijo que sí"
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "0JYZapM0c4c",
+  "b": "nRJ4mmJKgC0",
+  "kind": "persona",
+  "title": "carlos Menem en ambas historias",
+  "origin": "dicha",
+  "why": "Carlos Menem aparece en ambas historias: en la primera, por firmar los decretos de venta de armas; en la segunda, como presidente y padre de la víctima. No se establece un vínculo causal entre los dos hechos.",
+  "evidence": [
+   {
+    "in": "0JYZapM0c4c",
+    "quote": "el 15 de marzo murió en extrañas circunstancias carlitos menem junior el hijo del presidente pero de ese tema se hizo un vídeo"
+   }
+  ],
+  "confidence": 0.97
+ },
+ {
+  "a": "-UGoGwH8s4Q",
+  "b": "XG0FfCIsX9M",
+  "kind": "contexto",
+  "title": "malvinas dentro de la dictadura",
+  "origin": "dicha",
+  "why": "La historia A se centra en la guerra de Malvinas impulsada por la dictadura, y la historia B también incluye Malvinas en su recorrido por ese régimen. Ambas abordan el mismo episodio desde perspectivas distintas.",
+  "evidence": [
+   {
+    "in": "XG0FfCIsX9M",
+    "quote": "La guerra de Malvinas. Si quieren venir, que vengan. Les presentaremos batalla. Sobre esto ya hay un video en el canal"
+   }
+  ],
+  "confidence": 0.87
+ },
+ {
+  "a": "RSvZXltcUfc",
+  "b": "nRJ4mmJKgC0",
+  "kind": "persona",
+  "title": "carlos Menem en ambas historias",
+  "origin": "deducida",
+  "why": "Carlos Menem aparece en la historia de la crisis como impulsor de la convertibilidad y en la del accidente como padre de Carlos Menem Jr. y presidente de la Nación.",
+  "evidence": [
+   {
+    "in": "nRJ4mmJKgC0",
+    "quote": "Carlos saul menem asumió como presidente de la nación Argentina el 8 de julio de 1989"
+   },
+   {
+    "in": "RSvZXltcUfc",
+    "quote": "recibió a Carlos Menem, quien venía de estar preso por la causa de contrabando de armas a Croacia y Ecuador."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "8AuoAWnpMoc",
+  "b": "iyiz5uATsNA",
+  "kind": "persona",
+  "title": "menem en ambas historias",
+  "origin": "deducida",
+  "why": "Carlos Menem aparece vinculado a la causa por el contrabando de armas denunciado por Lourdes Di Natale y, en la historia de Madonna, autorizó filmar en la Casa Rosada.",
+  "evidence": [
+   {
+    "in": "8AuoAWnpMoc",
+    "quote": "A Menen, por el contrabando de armas, le dictaron prisión domiciliaria en 2001"
+   },
+   {
+    "in": "iyiz5uATsNA",
+    "quote": "le preguntó a Menem si tenía el balcón o no y que él dijo que sí"
+   }
+  ],
+  "confidence": 0.91
+ },
+ {
+  "a": "0JYZapM0c4c",
+  "b": "8AuoAWnpMoc",
+  "kind": "persona",
+  "title": "emir Yoma en ambas historias",
+  "origin": "deducida",
+  "why": "Emir Yoma aparece como organizador de la venta ilegal de armas en la historia de Río Tercero y como jefe de Lourdes Di Natale, quien lo acusó en esa misma causa.",
+  "evidence": [
+   {
+    "in": "8AuoAWnpMoc",
+    "quote": "A Menen, por el contrabando de armas, le dictaron prisión domiciliaria en 2001"
+   },
+   {
+    "in": "0JYZapM0c4c",
+    "quote": "carlos menem firmó tres decretos secretos donde se autorizaba una venta de unas 6.500 toneladas de armamento de guerra a venezuela y panamá"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "8AuoAWnpMoc",
+  "b": "RSvZXltcUfc",
+  "kind": "persona",
+  "title": "menem en ambas historias",
+  "origin": "deducida",
+  "why": "Carlos Menem aparece en la historia de Di Natale por el contrabando de armas que ella denunció y en la crisis de 2001 como artífice de la convertibilidad que precedió al colapso.",
+  "evidence": [
+   {
+    "in": "8AuoAWnpMoc",
+    "quote": "A Menen, por el contrabando de armas, le dictaron prisión domiciliaria en 2001"
+   },
+   {
+    "in": "RSvZXltcUfc",
+    "quote": "recibió a Carlos Menem, quien venía de estar preso por la causa de contrabando de armas a Croacia y Ecuador."
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "0JYZapM0c4c",
+  "b": "iyiz5uATsNA",
+  "kind": "persona",
+  "title": "menem en ambas historias",
+  "origin": "deducida",
+  "why": "Carlos Menem tuvo un papel relevante en las dos historias: firmó los decretos de venta de armas y fue imputado por el contrabando y la voladura de Río Tercero; además, autorizó el rodaje de Evita en la Casa Rosada.",
+  "evidence": [
+   {
+    "in": "0JYZapM0c4c",
+    "quote": "carlos menem firmó tres decretos secretos donde se autorizaba una venta de unas 6.500 toneladas de armamento de guerra a venezuela y panamá"
+   },
+   {
+    "in": "iyiz5uATsNA",
+    "quote": "le preguntó a Menem si tenía el balcón o no y que él dijo que sí"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "0JYZapM0c4c",
+  "b": "RSvZXltcUfc",
+  "kind": "persona",
+  "title": "menem en ambas historias",
+  "origin": "deducida",
+  "why": "Carlos Menem aparece en ambas historias con papeles relevantes: firmó los decretos de venta de armas y su gobierno impulsó la convertibilidad que precedió a la crisis de 2001.",
+  "evidence": [
+   {
+    "in": "0JYZapM0c4c",
+    "quote": "carlos menem firmó tres decretos secretos donde se autorizaba una venta de unas 6.500 toneladas de armamento de guerra a venezuela y panamá"
+   },
+   {
+    "in": "RSvZXltcUfc",
+    "quote": "recibió a Carlos Menem, quien venía de estar preso por la causa de contrabando de armas a Croacia y Ecuador."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "RSvZXltcUfc",
+  "b": "iyiz5uATsNA",
+  "kind": "persona",
+  "title": "menem en ambas historias",
+  "origin": "deducida",
+  "why": "Carlos Menem aparece en ambas historias con un papel relevante: impulsó la convertibilidad y autorizó que Madonna filmara en la Casa Rosada.",
+  "evidence": [
+   {
+    "in": "iyiz5uATsNA",
+    "quote": "le preguntó a Menem si tenía el balcón o no y que él dijo que sí"
+   },
+   {
+    "in": "RSvZXltcUfc",
+    "quote": "recibió a Carlos Menem, quien venía de estar preso por la causa de contrabando de armas a Croacia y Ecuador."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "iyiz5uATsNA",
+  "b": "qraAAHUwtL4",
+  "kind": "persona",
+  "title": "menem y dos artistas",
+  "origin": "deducida",
+  "why": "Carlos Menem autorizó que Madonna filmara en la Casa Rosada y recibió a Charly García en Olivos en 1999.",
+  "evidence": [
+   {
+    "in": "iyiz5uATsNA",
+    "quote": "le preguntó a Menem si tenía el balcón o no y que él dijo que sí"
+   },
+   {
+    "in": "qraAAHUwtL4",
+    "quote": "Carlos Menem se puso el brazalete de Say No More"
+   }
+  ],
+  "confidence": 0.91
+ },
+ {
+  "a": "BwSHwyT7HHQ",
+  "b": "RSvZXltcUfc",
+  "kind": "persona",
+  "title": "cavallo en ambas historias",
+  "origin": "dicha",
+  "why": "Domingo Cavallo aparece como ministro de Economía durante las protestas de los jubilados y también como ministro de Economía durante la convertibilidad y la crisis de 2001.",
+  "evidence": [
+   {
+    "in": "BwSHwyT7HHQ",
+    "quote": "En diciembre de 2001, cuatro años después del fallecimiento de Norma, el final anunciado se posó levemente sobre la Casa Rosada."
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "AEwM1LcVoB4",
+  "b": "nRJ4mmJKgC0",
+  "kind": "persona",
+  "title": "el mismo juez federal",
+  "origin": "dicha",
+  "why": "Carlos Villafuerte Ruzo estuvo a cargo de la causa por la muerte de Carlos Menem Jr. y de la causa por la masacre de Ramallo.",
+  "evidence": [
+   {
+    "in": "AEwM1LcVoB4",
+    "quote": "Si viste el vídeo que hice sobre el accidente o atentado de carlos menem junior probablemente te acuerdes de él ya que también fue el juez de esa causa."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "3383AB6Fbz0",
+  "b": "X7N3s3XNcb8",
+  "kind": "persona",
+  "title": "el fraude de Wakefield",
+  "origin": "deducida",
+  "why": "Andrew Wakefield es una figura central en ambas historias por el estudio fraudulento de 1998 que vinculó la vacuna triple viral con el autismo.",
+  "evidence": [
+   {
+    "in": "3383AB6Fbz0",
+    "quote": "la revista médica the lancet publicó una investigación del médico británico andrew wakefield en esta investigación él examinó a 12 chicos con autismo y aseguró junto a sus colaboradores que había una conexión"
+   },
+   {
+    "in": "X7N3s3XNcb8",
+    "quote": "un gastroenterólogo británico llamado Andrew Wakefield publicó un estudio en The Lancet"
+   }
+  ],
+  "confidence": 1.0
+ },
+ {
+  "a": "BwSHwyT7HHQ",
+  "b": "qraAAHUwtL4",
+  "kind": "persona",
+  "title": "menem y los protagonistas",
+  "origin": "deducida",
+  "why": "Carlos Menem aparece como presidente frente a las protestas de Norma Plá y también en su encuentro con Charly García en Olivos en 1999. Su papel conecta la historia política de A con la biografía de B.",
+  "evidence": [
+   {
+    "in": "qraAAHUwtL4",
+    "quote": "Carlos Menem se puso el brazalete de Say No More"
+   },
+   {
+    "in": "BwSHwyT7HHQ",
+    "quote": "Después de casi dos años en el poder, el gobierno de Carlos Menem mandaba al congreso una de las leyes claves que marcarían su gestión."
+   }
+  ],
+  "confidence": 0.83
+ },
+ {
+  "a": "ySvikZmmtQs",
+  "b": "zXkl5w53piQ",
+  "kind": "persona",
+  "title": "marcelo en ambos motines",
+  "origin": "dicha",
+  "why": "Marcelo Brandán Juárez lideró el motín de los Doce Apóstoles en Sierra Chica y también fue cabecilla del motín de Caseros en 1996.",
+  "evidence": [
+   {
+    "in": "zXkl5w53piQ",
+    "quote": "en marzo de 1996 se produjo el motín de sierra chica a manos de los conocidos como los doce apóstoles si no conoces esa historia te invito a ver el vídeo."
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "6d29U4Ekrog",
+  "b": "mzStMtF-KgI",
+  "kind": "persona",
+  "title": "carlos Ruckauf en ambas historias",
+  "origin": "deducida",
+  "why": "Carlos Ruckauf aparece en las dos historias con papeles relevantes: anunció la intervención federal durante el estallido de Santiago del Estero y, como gobernador bonaerense, intervino en la toma de rehenes.",
+  "evidence": [
+   {
+    "in": "mzStMtF-KgI",
+    "quote": "Ese mismo día el ministro del interior Carlos Ruckauf confirmó la intervención federal a Santiago del Estero."
+   },
+   {
+    "in": "6d29U4Ekrog",
+    "quote": "la orden de carlos rückauf quien era el gobernador de buenos aires en ese entonces era que todos salgan con"
+   }
+  ],
+  "confidence": 1.0
+ },
+ {
+  "a": "0IYoPx7TSBA",
+  "b": "NUvNRzRLPaU",
+  "kind": "persona",
+  "title": "fabio Zerpa en ambas historias",
+  "origin": "deducida",
+  "why": "Fabio Zerpa intervino en las dos historias: rechazó la explicación oficial sobre las vacas mutiladas y difundió a Parravicini en los medios.",
+  "evidence": [
+   {
+    "in": "0IYoPx7TSBA",
+    "quote": "Fabio Zerpa, conocido ufólogo argentino, fue uno de los primeros en manifestarse en contra de la investigación."
+   },
+   {
+    "in": "NUvNRzRLPaU",
+    "quote": "fue justamente Serpa quien bautizó a Parravicini como el Nostradamus de América o el Nostradamus argentino"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "0IYoPx7TSBA",
+  "b": "QmQLvqxA1Kk",
+  "kind": "persona",
+  "title": "fabio Zerpa en ambas historias",
+  "origin": "deducida",
+  "why": "Fabio Zerpa interviene en las dos historias: en una rechaza la explicación oficial de las mutilaciones y en la otra aparece como figura que difundió el tema OVNI en Latinoamérica.",
+  "evidence": [
+   {
+    "in": "0IYoPx7TSBA",
+    "quote": "Fabio Zerpa, conocido ufólogo argentino, fue uno de los primeros en manifestarse en contra de la investigación."
+   },
+   {
+    "in": "QmQLvqxA1Kk",
+    "quote": "tomando nota de absolutamente todo el fenómeno: Fabio Serpa. Uruguayo de"
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "NUvNRzRLPaU",
+  "b": "QmQLvqxA1Kk",
+  "kind": "persona",
+  "title": "fabio Zerpa en ambas historias",
+  "origin": "deducida",
+  "why": "Fabio Zerpa aparece en las dos historias como ufólogo y figura de difusión mediática: hizo conocido a Parravicini y ayudó a instalar el tema OVNI en Latinoamérica.",
+  "evidence": [
+   {
+    "in": "NUvNRzRLPaU",
+    "quote": "fue justamente Serpa quien bautizó a Parravicini como el Nostradamus de América o el Nostradamus argentino"
+   },
+   {
+    "in": "QmQLvqxA1Kk",
+    "quote": "tomando nota de absolutamente todo el fenómeno: Fabio Serpa. Uruguayo de"
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "6d29U4Ekrog",
+  "b": "iyiz5uATsNA",
+  "kind": "persona",
+  "title": "ruckauf en dos episodios",
+  "origin": "deducida",
+  "why": "Carlos Ruckauf tuvo un papel relevante en ambas historias: durante la toma de rehenes ordenó que todos salieran con vida y, como vicepresidente a cargo del Ejecutivo, pidió boicotear Evita.",
+  "evidence": [
+   {
+    "in": "6d29U4Ekrog",
+    "quote": "la orden de carlos rückauf quien era el gobernador de buenos aires en ese entonces era que todos salgan con"
+   },
+   {
+    "in": "iyiz5uATsNA",
+    "quote": "el vicepresidente quedó a cargo del país. Él pidió boicotear la"
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "8AuoAWnpMoc",
+  "b": "XG0FfCIsX9M",
+  "kind": "persona",
+  "title": "mariano Grondona en ambas historias",
+  "origin": "deducida",
+  "why": "Mariano Grondona entrevistó a Lourdes Di Natale en 1998 y también tuvo un papel relevante en el relato mediático de la dictadura.",
+  "evidence": [
+   {
+    "in": "8AuoAWnpMoc",
+    "quote": "es exactamente en este año cuando Lourdes da una extensa entrevista a Mariano Grondona"
+   },
+   {
+    "in": "XG0FfCIsX9M",
+    "quote": "también frecuentaba el grupo Mariano Grondona, un periodista que tendría un protagonismo central"
+   }
+  ],
+  "confidence": 0.91
+ },
+ {
+  "a": "1iPX0wTLDvI",
+  "b": "HUR_LwnEasU",
+  "kind": "persona",
+  "title": "el perito Mariano Castex",
+  "origin": "dicha",
+  "why": "Mariano Castex intervino en ambos casos como perito de la defensa: en el de Pity Álvarez y en el de Horacio Conzi, donde intentó sostener su inimputabilidad.",
+  "evidence": [
+   {
+    "in": "HUR_LwnEasU",
+    "quote": "su perito de parte Mariano castex ya mencionado en el video del Pity Álvarez declaró que el empresario era un sujeto que delire"
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "1iPX0wTLDvI",
+  "b": "HDfHHIDMhgI",
+  "kind": "persona",
+  "title": "mariano Castex en ambos casos",
+  "origin": "deducida",
+  "why": "Mariano Castex fue perito forense contratado por la defensa de Pity Álvarez y también patólogo forense de la delegación de Amnistía Internacional que inspeccionó Carandiru.",
+  "evidence": [
+   {
+    "in": "1iPX0wTLDvI",
+    "quote": "Su familia contrata a Mariano Castex y él determina que el músico no comprendía la criminalidad de sus actos."
+   },
+   {
+    "in": "HDfHHIDMhgI",
+    "quote": "con un patólogo forense argentino llamado Mariano Castex"
+   }
+  ],
+  "confidence": 0.96
+ },
+ {
+  "a": "DQOlFsIrPMI",
+  "b": "lGAYMzWyIMo",
+  "kind": "persona",
+  "title": "finlay y los mosquitos",
+  "origin": "deducida",
+  "why": "Carlos Juan Finlay aparece en ambas historias por su papel en identificar a los mosquitos como transmisores de enfermedades. En una se lo vincula con la fiebre amarilla y en la otra con el Aedes aegypti.",
+  "evidence": [
+   {
+    "in": "lGAYMzWyIMo",
+    "quote": "El Médico cubano Carlos Juan finl fue el primero en identificar al mosquito aedes aipt como transmisor de enfermedades."
+   },
+   {
+    "in": "DQOlFsIrPMI",
+    "quote": "Y respecto a la fiebre amarilla, recién en 1881 el cubano Carlos Finlay se dio cuenta de que en lugares donde no había mosquitos no había fiebre amarilla."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "3QYyg-3ZxIw",
+  "b": "acAxt2X0FHM",
+  "kind": "persona",
+  "title": "perón en ambas historias",
+  "origin": "deducida",
+  "why": "Juan Domingo Perón es el blanco del atentado de 1955 y, décadas después, el expresidente cuya tumba fue profanada y cuyas manos fueron robadas.",
+  "evidence": [
+   {
+    "in": "3QYyg-3ZxIw",
+    "quote": "procedió a retirar o amputar las manos de los restos de quien en vida fuera el teniente general juan domingo perón"
+   },
+   {
+    "in": "acAxt2X0FHM",
+    "quote": "matar al presidente Juan Domingo Perón y tomar el poder por la fuerza"
+   }
+  ],
+  "confidence": 1.0
+ },
+ {
+  "a": "3QYyg-3ZxIw",
+  "b": "XSGVCEML6Gk",
+  "kind": "persona",
+  "title": "alberto Baños en ambas causas",
+  "origin": "dicha",
+  "why": "Alberto Baños reabrió la investigación por el robo de las manos de Perón y fue juez de instrucción inicial en la causa por la desaparición de Arshak Karhanyan.",
+  "evidence": [
+   {
+    "in": "XSGVCEML6Gk",
+    "quote": "tuvo a su cargo casos como la investigación sobre el robo de las manos de Perón, causa que reabrió en 1994 afirmando que había identificado un grupo que podría haber llevado a cabo el hecho."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "SagIuvaJKio",
+  "b": "si9s6jzrrJI",
+  "kind": "persona",
+  "title": "bin Laden en ambas historias",
+  "origin": "dicha",
+  "why": "Osama bin Laden aparece como líder de Al Qaeda en las dos historias: en la de Beirut se le atribuye llevar los ataques suicidas a escala global y en la del 11 de septiembre, aprobar y supervisar los atentados.",
+  "evidence": [
+   {
+    "in": "si9s6jzrrJI",
+    "quote": "marcó el punto más alto de la evolución de las tácticas suicidas y el uso del martirio como herramienta global"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "WpYFuuj64hw",
+  "b": "zXkl5w53piQ",
+  "kind": "persona",
+  "title": "beto de la Torre en Caseros",
+  "origin": "dicha",
+  "why": "Rubén Alberto de la Torre fue integrante de la banda del robo al Banco Río y también estuvo preso en Caseros, donde circulaba por las cañerías internas.",
+  "evidence": [
+   {
+    "in": "zXkl5w53piQ",
+    "quote": "beto de la torre el miembro de la banda que asaltó el banco río en 2006."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "LXcK2JqhxPs",
+  "b": "zXkl5w53piQ",
+  "kind": "persona",
+  "title": "patricia Bullrich en ambas",
+  "origin": "deducida",
+  "why": "Patricia Bullrich encabezó el operativo de las narco-valijas rusas y también el acto de clausura de la cárcel de Caseros.",
+  "evidence": [
+   {
+    "in": "LXcK2JqhxPs",
+    "quote": "la entonces ministra de Seguridad de la nación Bullrich y le pide una reunión urgente."
+   },
+   {
+    "in": "zXkl5w53piQ",
+    "quote": "le entregó las llaves de la cárcel a patricia bullrich en ese entonces secretaria de política criminal del gobierno de fernando de la rúa para simbolizar el cierre definitivo."
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "WpYFuuj64hw",
+  "b": "n6Ap_sUKYYw",
+  "kind": "persona",
+  "title": "rodolfo Palacios en ambas historias",
+  "origin": "deducida",
+  "why": "Rodolfo Palacios es el periodista y autor de «Sin armas ni rencores», fuente principal de la historia del robo, y también escribió el libro biográfico sobre Robledo Puch.",
+  "evidence": [
+   {
+    "in": "WpYFuuj64hw",
+    "quote": "el libro sin armas ni rencores de rodolfo palacios que por cierto recomiendo ampliamente"
+   },
+   {
+    "in": "n6Ap_sUKYYw",
+    "quote": "La columna vertebral de todo este video es el libro El ángel negro de Rodolfo Palacios, un hombre que entrevistó a Robledo Puch a medida que iba escribiendo este libro."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "Qg7GdmFuKu8",
+  "b": "T71GTD21dlU",
+  "kind": "persona",
+  "title": "de la Sota en ambas historias",
+  "origin": "deducida",
+  "why": "José Manuel de la Sota tuvo un papel relevante en las dos historias: negoció con los policías acuartelados y recibió y homenajeó a Marcos Castagno.",
+  "evidence": [
+   {
+    "in": "Qg7GdmFuKu8",
+    "quote": "El gobernador José Manuel de la Sota estaba fuera de la provincia en una gira por Centroamérica"
+   },
+   {
+    "in": "T71GTD21dlU",
+    "quote": "el gobernador de la sota en ese entonces el gobernador de córdoba lo recibió y los felicito"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "XG0FfCIsX9M",
+  "b": "dFIBSSvBB-4",
+  "kind": "contexto",
+  "title": "la represión contra estudiantes",
+  "origin": "dicha",
+  "why": "La historia sobre la dictadura menciona La Noche de los Lápices como parte de su repaso, y la otra cuenta en detalle los secuestros de estudiantes ocurridos en septiembre de 1976.",
+  "evidence": [
+   {
+    "in": "XG0FfCIsX9M",
+    "quote": "El video de la noche de los lápices disponible en este canal sirve como síntesis del nivel"
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "Qg7GdmFuKu8",
+  "b": "SkcHFXjnvsc",
+  "kind": "persona",
+  "title": "capitanich en ambas historias",
+  "origin": "deducida",
+  "why": "Jorge Capitanich aparece en la disputa política por la respuesta al acuartelamiento de Córdoba y, como gobernador del Chaco, pidió perdón por la masacre de Napalpí.",
+  "evidence": [
+   {
+    "in": "Qg7GdmFuKu8",
+    "quote": "desde el gobierno nacional Sergio Berni y Jorge Capitanich respondían que jamás habían recibido ninguna llamada"
+   },
+   {
+    "in": "SkcHFXjnvsc",
+    "quote": "el entonces gobernador del Chaco, Jorge Capitanich, pidió perdón en nombre del Estado Provincial"
+   }
+  ],
+  "confidence": 0.92
+ },
+ {
+  "a": "C_e0RUYQSZo",
+  "b": "Uq0PUlMrJnk",
+  "kind": "persona",
+  "title": "james Randi desenmascara a Popoff",
+  "origin": "dicha",
+  "why": "James Randi investigó y expuso el fraude de Peter Popoff, y también enfrentó a Uri Geller para desenmascarar sus supuestos poderes.",
+  "evidence": [
+   {
+    "in": "Uq0PUlMrJnk",
+    "quote": "El siguiente enfrentamiento de Randy ya lo comenté en otro video. El caso de Peter Popov, un telepredicador y curandero que aseguraba sanar a todo el mundo"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "qraAAHUwtL4",
+  "b": "vnupCPJSVlA",
+  "kind": "persona",
+  "title": "grinbank y el rock argentino",
+  "origin": "deducida",
+  "why": "Daniel Grinbank fue mánager de Charly García y Serú Girán, y organizó los shows de Guns N’ Roses en Argentina.",
+  "evidence": [
+   {
+    "in": "vnupCPJSVlA",
+    "quote": "Daniel Grinbank, un empresario productor de shows argentino, vio el panorama y decidió traer a los Guns N' Roses."
+   },
+   {
+    "in": "qraAAHUwtL4",
+    "quote": "Daniel Grinbank pasó a ser el manager"
+   }
+  ],
+  "confidence": 0.87
+ },
+ {
+  "a": "7baUGImDBJE",
+  "b": "si9s6jzrrJI",
+  "kind": "persona",
+  "title": "ronald Reagan en ambas historias",
+  "origin": "deducida",
+  "why": "Ronald Reagan aparece en ambas historias con un papel relevante: durante su presidencia se intensificó la vigilancia contra cultivos de marihuana y las tropas estadounidenses se retiraron del Líbano tras el atentado de Beirut.",
+  "evidence": [
+   {
+    "in": "si9s6jzrrJI",
+    "quote": "llegada de Ronald rean a la presidencia de Estados Unidos en 1981 se dio un giro significativo en la política exterior"
+   },
+   {
+    "in": "7baUGImDBJE",
+    "quote": "el presidente [...] Ronald Reagan comenzó a usar aviones espía para buscar plantaciones de marihuana"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "0DQUBeb-0cI",
+  "b": "ouhWSkbWCbo",
+  "kind": "persona",
+  "title": "juez en ambos casos",
+  "origin": "deducida",
+  "why": "Esteban Andrejin intervino en los dos casos: fue juez del tribunal que trató el doble homicidio del Mago Alex y coordinó el juicio por jurados contra Fernando Farré.",
+  "evidence": [
+   {
+    "in": "ouhWSkbWCbo",
+    "quote": "El proceso judicial contra Fernando comenzó el 29 de mayo de 2017 en los tribunales de San Isidro a cargo del juez coordinador Esteban Andrejin."
+   },
+   {
+    "in": "0DQUBeb-0cI",
+    "quote": "El Tribunal Oral en lo Criminal 4 de San Isidro integrado por los jueces Esteban Andrejin, Osvaldo Rossi y Federico Ecke dictó sentencia."
+   }
+  ],
+  "confidence": 0.97
+ },
+ {
+  "a": "wmczCd_3xUU",
+  "b": "zXkl5w53piQ",
+  "kind": "persona",
+  "title": "cóppola en ambas historias",
+  "origin": "deducida",
+  "why": "Guillermo Cóppola fue amigo de Armentano e imputado en la causa por su asesinato; también estuvo preso en Caseros en 1996 por una causa por presunto narcotráfico.",
+  "evidence": [
+   {
+    "in": "wmczCd_3xUU",
+    "quote": "Guillermo Cóppola fue el único imputado como autor intelectual del crimen, pero tampoco pasó nada y la causa terminó prescribiendo en 2013."
+   },
+   {
+    "in": "zXkl5w53piQ",
+    "quote": "en ese mismo año 1996 guillermo cóppola estuvo preso en caseros fue encerrado por una causa que lo señalaba como el presunto líder de una banda narco."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "5xwT0HuOpdI",
+  "b": "leeoTb1hKxI",
+  "kind": "persona",
+  "title": "susana Trimarco en ambas causas",
+  "origin": "dicha",
+  "why": "Susana Trimarco investigó la desaparición de Marita Verón y también se sumó como querellante en la causa por la desaparición de Guadalupe Lucero.",
+  "evidence": [
+   {
+    "in": "leeoTb1hKxI",
+    "quote": "Susana Trimarco, madre de Marita Verón, tema también ya tratado en este canal"
+   }
+  ],
+  "confidence": 0.96
+ },
+ {
+  "a": "2m-LjYh0nD0",
+  "b": "lDLbmPHS7B4",
+  "kind": "persona",
+  "title": "susana Giménez en ambas historias",
+  "origin": "deducida",
+  "why": "Susana Giménez homenajeó a Favaloro en su programa y entrevistó a Leo Mattioli; también fue a despedirlo al velatorio.",
+  "evidence": [
+   {
+    "in": "2m-LjYh0nD0",
+    "quote": "También fue al programa de Susana Jiménez."
+   },
+   {
+    "in": "lDLbmPHS7B4",
+    "quote": "las de Susana Giménez, que viajó a despedirlo"
+   }
+  ],
+  "confidence": 0.91
+ },
+ {
+  "a": "KKfRwt4RG_A",
+  "b": "gFNJuySNcqA",
+  "kind": "persona",
+  "title": "silvia Süller en ambas historias",
+  "origin": "deducida",
+  "why": "Silvia Süller denunció públicamente a Rímolo por ejercer sin títulos médicos y también fue víctima del robo de una caja de seguridad en el Banco Provincia.",
+  "evidence": [
+   {
+    "in": "gFNJuySNcqA",
+    "quote": "Dato de color, una de las víctimas de este robo fue la mediática Silvia Süller."
+   },
+   {
+    "in": "KKfRwt4RG_A",
+    "quote": "Mientras todo esto ocurría, Silvia Zuller se paseaba por todos los programas de televisión diciendo que Rímolo no tenía absolutamente ningún título y que no era médica."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "t7cHuuOkpJw",
+  "b": "vy6iyHPSffc",
+  "kind": "persona",
+  "title": "alexander Fleming y la penicilina",
+  "origin": "deducida",
+  "why": "Alexander Fleming aparece en ambas historias como descubridor de la penicilina. En la historia sobre resistencia a los antibióticos también se menciona su advertencia sobre la resistencia.",
+  "evidence": [
+   {
+    "in": "vy6iyHPSffc",
+    "quote": "En 1928, esporas de un hongo entraron por una ventana y cayeron en placas Petri que un tal Fleming tenía en un escritorio y eso dio inicio a la penicilina."
+   },
+   {
+    "in": "t7cHuuOkpJw",
+    "quote": "En septiembre de 1928, el bacteriólogo escocés Alexander Fleming volvió de vacaciones a su laboratorio"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "PSKoMqRiSGs",
+  "b": "ylPKQr_tZrY",
+  "kind": "persona",
+  "title": "enrique Márquez en ambas historias",
+  "origin": "deducida",
+  "why": "Enrique Márquez aparece en la historia de la casa de General Madariaga como referente de la refutación pseudocientífica y en la de las vírgenes que lloran como invitado de un informe sobre cómo simular el llanto.",
+  "evidence": [
+   {
+    "in": "PSKoMqRiSGs",
+    "quote": "También fue al lugar Enrique Márquez, el presidente del Centro Argentino de Investigación y Refutación de la Pseudociencia"
+   },
+   {
+    "in": "ylPKQr_tZrY",
+    "quote": "Luego junto a Enrique Márquez revelaron el mecanismo utilizado para generar el efecto"
+   }
+  ],
+  "confidence": 0.97
+ },
+ {
+  "a": "5B1PdCWUR6c",
+  "b": "XG0FfCIsX9M",
+  "kind": "persona",
+  "title": "videla en ambas historias",
+  "origin": "deducida",
+  "why": "Jorge Rafael Videla aparece en las dos historias como comandante del Ejército condenado por crímenes de lesa humanidad. Una trata de represores prófugos y la otra repasa la dictadura que él encabezó.",
+  "evidence": [
+   {
+    "in": "5B1PdCWUR6c",
+    "quote": "murió el dictador Jorge Rafael Videla a las 6:30 de la mañana en la cárcel común en el penal de Marcos Paz."
+   },
+   {
+    "in": "XG0FfCIsX9M",
+    "quote": "Jorge Rafael Videla, teniente general comandante general del ejército."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "4_B98auIULs",
+  "b": "QDhoZLgAw2U",
+  "kind": "persona",
+  "title": "josef Mengele en ambas historias",
+  "origin": "deducida",
+  "why": "Las dos historias tratan sobre Josef Mengele: una aborda su refugio temporal en Argentina y la otra sus experimentos en Auschwitz y la hipótesis sobre Cândido Godói.",
+  "evidence": [
+   {
+    "in": "4_B98auIULs",
+    "quote": "Otro fue Josef Mengele, también conocido como El ángel de la muerte, era doctor en medicina y antropología y capitán de la SS."
+   },
+   {
+    "in": "QDhoZLgAw2U",
+    "quote": "experimentos del médico nazi josef mengele"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "BwSHwyT7HHQ",
+  "b": "g_1e77pJZGA",
+  "kind": "persona",
+  "title": "cavallo en ambas historias",
+  "origin": "deducida",
+  "why": "Domingo Felipe Cavallo aparece como ministro de Economía en la historia de las protestas de jubilados y como el ministro que denunció públicamente a Yabrán en la historia sobre su presunta muerte.",
+  "evidence": [
+   {
+    "in": "BwSHwyT7HHQ",
+    "quote": "Antonio Erman González ya había sido reemplazado por Domingo Cavallo como ministro de Economía y la ley de convertibilidad ya estaba vigente."
+   },
+   {
+    "in": "g_1e77pJZGA",
+    "quote": "El ministro de Economía Cavallo lo denunció diciendo que era un líder mafioso."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "KKfRwt4RG_A",
+  "b": "aNRjvBbQQZg",
+  "kind": "persona",
+  "title": "el juez de ambas causas",
+  "origin": "deducida",
+  "why": "Mariano Bergés investigó la causa contra Rímolo y estuvo a cargo de la causa por la muerte de Walter Olmos.",
+  "evidence": [
+   {
+    "in": "aNRjvBbQQZg",
+    "quote": "Según el informe remitido por el juez Mariano bergés el cantante había ingerido el estupefaciente 30-40 minutos antes de su muerte."
+   },
+   {
+    "in": "KKfRwt4RG_A",
+    "quote": "A raíz de la denuncia de la familia de Díaz, el entonces juez Mariano Vergez tomó la causa y comenzó a investigar a Rímolo por estafa, ejercicio ilegal de la medicina y asociación ilícita."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "5-JEWW4zOZg",
+  "b": "9XBWL1H3y_M",
+  "kind": "persona",
+  "title": "el mismo abogado querellante",
+  "origin": "deducida",
+  "why": "Carlos Nayi representó a familiares de Corradini en la primera historia y a las familias de las víctimas del Neonatal en la segunda.",
+  "evidence": [
+   {
+    "in": "5-JEWW4zOZg",
+    "quote": "El fiscal de cámara Carlos Ferrer y el querellante Carlos Nayi presentaron recursos de casación."
+   },
+   {
+    "in": "9XBWL1H3y_M",
+    "quote": "Antes de entrar a tribunales, el abogado querellante Carlos Nayi, fue categórico."
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "-oGHg04dQkU",
+  "b": "BtvzhCk172A",
+  "kind": "persona",
+  "title": "el mismo fiscal en ambas causas",
+  "origin": "dicha",
+  "why": "Diego Molina Pico instruyó la causa por el crimen de María Marta García Belsunce y fue fiscal del juicio por la muerte de Alejandro Cohn.",
+  "evidence": [
+   {
+    "in": "BtvzhCk172A",
+    "quote": "Durante el juicio, el fiscal Diego Molina Pico, a quien seguramente recuerden por el caso María Marta García Belsunce, pidió un nuevo peritaje"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "BwSHwyT7HHQ",
+  "b": "_ywCGIH5Ak4",
+  "kind": "persona",
+  "title": "mauro Viale en ambas historias",
+  "origin": "deducida",
+  "why": "Mauro Viale aparece como conductor de televisión en la historia de las protestas de Norma Plá y como periodista involucrado en la cobertura del secuestro de Antonio Echarri.",
+  "evidence": [
+   {
+    "in": "BwSHwyT7HHQ",
+    "quote": "Visitó el programa de Mauro Viale y los intentos por ridiculizarla eran enormes desde los canales oficialistas."
+   },
+   {
+    "in": "_ywCGIH5Ak4",
+    "quote": "Y justamente con Mauro Viale la situación fue extrema. Programa a programa decía cosas que según él venían de buena fuente."
+   }
+  ],
+  "confidence": 0.83
+ },
+ {
+  "a": "QmQLvqxA1Kk",
+  "b": "b5MkXDeFi90",
+  "kind": "persona",
+  "title": "una ufóloga en ambas historias",
+  "origin": "deducida",
+  "why": "Andrea Pérez Simondini aparece vinculada al fenómeno OVNI latinoamericano y también participa como ufóloga en la historia de la explosión de Monte Grande.",
+  "evidence": [
+   {
+    "in": "QmQLvqxA1Kk",
+    "quote": "Junto con Andrea, su hija, fundó Visión Ovni en 1991"
+   },
+   {
+    "in": "b5MkXDeFi90",
+    "quote": "Andrea Pérez Simondini, presidenta de la comisión de estudio del fenómeno ovni de la República Argentina, llegó al lugar alrededor de las 7:30 de la mañana."
+   }
+  ],
+  "confidence": 0.88
+ },
+ {
+  "a": "-oGHg04dQkU",
+  "b": "NsK2l755Ff8",
+  "kind": "contexto",
+  "title": "coincidieron en el mismo penal",
+  "origin": "dicha",
+  "why": "Carlos Carrascosa, vinculado al caso García Belsunce, estuvo en el mismo penal que José Arce, condenado por el crimen de Rosana Galliano. La conexión concreta entre ambas historias es esa coincidencia durante sus encarcelamientos.",
+  "evidence": [
+   {
+    "in": "NsK2l755Ff8",
+    "quote": "compartió penal con carlos carrascosa acusado en ese momento por el homicidio de maría marta garcía belsunce"
+   }
+  ],
+  "confidence": 0.84
+ },
+ {
+  "a": "l1JZ9a_obUs",
+  "b": "ySvikZmmtQs",
+  "kind": "persona",
+  "title": "pedraza y Barreda en prisión",
+  "origin": "dicha",
+  "why": "Jorge Pedraza, cabecilla de los Doce Apóstoles, protegió a Ricardo Barreda durante su permanencia en prisión, conectando directamente ambas historias.",
+  "evidence": [
+   {
+    "in": "l1JZ9a_obUs",
+    "quote": "uno de sus grandes protectores en la cárcel fue Jorge Alberto Pedraza uno de los 12 apóstoles"
+   }
+  ],
+  "confidence": 0.89
+ },
+ {
+  "a": "2CBCqwn2w64",
+  "b": "WpYFuuj64hw",
+  "kind": "persona",
+  "title": "compartieron celda",
+  "origin": "dicha",
+  "why": "Fernando Araujo, ideólogo del robo al Banco Río, compartió celda con Arquímedes Puccio mientras cumplía condena.",
+  "evidence": [
+   {
+    "in": "2CBCqwn2w64",
+    "quote": "Hasta Fernando Araujo, el líder de la banda que llevó a cabo el robo del siglo, es decir el robo al banco Río de Acassuso, se cruzó con Arquímedes en una celda."
+   }
+  ],
+  "confidence": 0.96
+ },
+ {
+  "a": "nRJ4mmJKgC0",
+  "b": "xRfbAYb-shI",
+  "kind": "persona",
+  "title": "carlos Menem en ambas historias",
+  "origin": "dicha",
+  "why": "Carlos Menem aparece en las dos historias con un papel relevante: es el padre de Carlos Menem Jr. en la primera y fue procesado y absuelto por encubrimiento en la causa AMIA en la segunda.",
+  "evidence": [
+   {
+    "in": "nRJ4mmJKgC0",
+    "quote": "tan solo 2 años más tarde el 18 de julio de 1994 volaron la amia [...] respecto a este hecho ya hay un largo video en el canal"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "mzStMtF-KgI",
+  "b": "rWYWEayZeRE",
+  "kind": "persona",
+  "title": "carlos Juárez en ambas historias",
+  "origin": "dicha",
+  "why": "Carlos Juárez fue un dirigente cuya vivienda fue incendiada durante el estallido de 1993 y aparece como caudillo político y exgobernador en la historia del doble crimen de La Dársena.",
+  "evidence": [
+   {
+    "in": "mzStMtF-KgI",
+    "quote": "En 2004 intervinieron otra vez Santiago del Estero [...] luego del doble crimen de la dársena todo el arco político acompañó la iniciativa."
+   }
+  ],
+  "confidence": 0.94
+ },
+ {
+  "a": "HxJlr5td_14",
+  "b": "SagIuvaJKio",
+  "kind": "consecuencia",
+  "title": "el 11-S cambió GTA III",
+  "origin": "dicha",
+  "why": "Los atentados del 11 de septiembre hicieron que GTA III se postergara tres semanas y provocaron cambios en sus autos de policía, rutas de aviones y portada.",
+  "evidence": [
+   {
+    "in": "HxJlr5td_14",
+    "quote": "llegó el 11 de septiembre de 2001. Rockstar lo demoró tres semanas"
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "3VfqBq4CaF4",
+  "b": "jCARX3hKCyU",
+  "kind": "persona",
+  "title": "carmona estaba en el penal",
+  "origin": "dicha",
+  "why": "Roberto Carmona estaba alojado en San Martín y fue retirado por los guardias antes de la toma, que es el eje de la historia A. Su presencia lo vincula directamente con el motín, aunque no figure entre las personas enumeradas allí.",
+  "evidence": [
+   {
+    "in": "jCARX3hKCyU",
+    "quote": "El único antecedente de algo así fue en diciembre de 2007, cuando los acusados por el motín en la cárcel de San Martín fueron juzgados en celdas de policarbonato."
+   }
+  ],
+  "confidence": 0.87
+ },
+ {
+  "a": "8AuoAWnpMoc",
+  "b": "xRfbAYb-shI",
+  "kind": "contexto",
+  "title": "la AMIA en el fax",
+  "origin": "dicha",
+  "why": "El atentado a la AMIA figuraba en un fax que una amiga le mostró a Lourdes, junto a nombres vinculados con la trama que ella investigaba. La historia de la AMIA aborda ese mismo atentado y su investigación.",
+  "evidence": [
+   {
+    "in": "8AuoAWnpMoc",
+    "quote": "El encabezamiento era atentado a la embajada de Israel, atentado a la amia"
+   }
+  ],
+  "confidence": 0.82
+ },
+ {
+  "a": "2CBCqwn2w64",
+  "b": "CArC7YtRwFs",
+  "kind": "contexto",
+  "title": "represión y violencia criminal",
+  "origin": "dicha",
+  "why": "La historia del Clan Puccio menciona la participación de exagentes de la represión militar en grupos parapoliciales durante la democracia, mientras que la historia de Julio López trata sobre un sobreviviente de la dictadura desaparecido tras testificar contra un represor. La conexión es el contexto de la represión estatal y sus continuidades, no una persona compartida ni una consecuencia directa.",
+  "evidence": [
+   {
+    "in": "CArC7YtRwFs",
+    "quote": "Lo relaciona a grupos para policiales, también llamados manos de obra desocupada. Seguramente esos términos te suenen conocidos de la historia del clan Pucho."
+   }
+  ],
+  "confidence": 0.82
+ },
+ {
+  "a": "SagIuvaJKio",
+  "b": "unQokaVMWGw",
+  "kind": "contexto",
+  "title": "predicción sobre ataques estadounidenses",
+  "origin": "dicha",
+  "why": "La historia A relata los atentados del 11 de septiembre, y la historia B presenta una predicción atribuida a Baba Vanga sobre ataques contra estadounidenses como un supuesto acierto relacionado con ellos.",
+  "evidence": [
+   {
+    "in": "unQokaVMWGw",
+    "quote": "en el 89 dijo de acero atacarán a los hermanos americanos y en el 2001 pasó esto"
+   }
+  ],
+  "confidence": 0.86
+ },
+ {
+  "a": "1MB_GwRX8w4",
+  "b": "_3n54puJ-RI",
+  "kind": "contexto",
+  "title": "el naufragio del Titanic",
+  "origin": "dicha",
+  "why": "La historia A menciona los restos del Titanic como ejemplo de naufragio en el fondo marino, y la historia B relata el hundimiento que dejó esos restos.",
+  "evidence": [
+   {
+    "in": "1MB_GwRX8w4",
+    "quote": "nos encontramos con nada más y nada menos que los restos del Titanic. Respecto a toda su historia"
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "Z22oPkE9rmQ",
+  "b": "zyaysOcaHFw",
+  "kind": "contexto",
+  "title": "dos historias del Titanic",
+  "origin": "dicha",
+  "why": "Ambas historias tratan de experiencias particulares de sobrevivientes durante el hundimiento del Titanic, aunque se centran en personas distintas.",
+  "evidence": [
+   {
+    "in": "Z22oPkE9rmQ",
+    "quote": "la vez pasada cuando hice el vídeo sobre los huérfanos y los perros del titanic"
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "bAuA6UEa05w",
+  "b": "lJtN57dnHGc",
+  "kind": "persona",
+  "title": "relación entre Castro y Fort",
+  "origin": "dicha",
+  "why": "Ricardo Fort aparece en la historia sobre su vida y mantuvo una relación sentimental de seis meses con Juan Castro, protagonista de la otra historia.",
+  "evidence": [
+   {
+    "in": "bAuA6UEa05w",
+    "quote": "así como también el de ricardo fort en aquel año 1992 ricardo fort y juan castro tuvieron una breve relación de unos seis intensos meses."
+   }
+  ],
+  "confidence": 0.91
+ },
+ {
+  "a": "Ds_4285beVQ",
+  "b": "jCARX3hKCyU",
+  "kind": "persona",
+  "title": "de Zer entrevistó a Carmona",
+  "origin": "dicha",
+  "why": "José de Zer entrevistó en prisión a Roberto Carmona, el asesino cuya trayectoria criminal se cuenta en la otra historia. Carmona es una figura central en ambas historias.",
+  "evidence": [
+   {
+    "in": "Ds_4285beVQ",
+    "quote": "Por estas épocas entrevistó a Roberto Carmona, asesino cuya historia ya se cuenta en un video pasado."
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "CHYBBUYmQyk",
+  "b": "L-vPdPlLiPo",
+  "kind": "contexto",
+  "title": "comparación con la leche adulterada",
+  "origin": "dicha",
+  "why": "La polémica por los pollos importados fue comparada públicamente con el escándalo de la leche adulterada de 1991. Son casos distintos, pero la comparación entre ambos los vincula de forma concreta.",
+  "evidence": [
+   {
+    "in": "CHYBBUYmQyk",
+    "quote": "cuando dice la historia necesaria de la leche adulterada de espadones y demás hechos de corrupción en relación a la comida en esos años reciben muchos mensajes"
+   }
+  ],
+  "confidence": 0.93
+ },
+ {
+  "a": "2CBCqwn2w64",
+  "b": "Ds_4285beVQ",
+  "kind": "contexto",
+  "title": "de Zer cubrió el caso",
+  "origin": "dicha",
+  "why": "José de Zer cubrió la detención de los integrantes del Clan Puccio y entrevistó a Federico Puccio, conectando su trayectoria periodística con el caso.",
+  "evidence": [
+   {
+    "in": "Ds_4285beVQ",
+    "quote": "Puccio, caso también ya tratado en el canal: 'Señor Federico Pipo...'"
+   }
+  ],
+  "confidence": 0.96
+ },
+ {
+  "a": "WpYFuuj64hw",
+  "b": "wS74Qctk430",
+  "kind": "consecuencia",
+  "title": "un mensaje que se repite",
+  "origin": "dicha",
+  "why": "En el robo al Banco Macro, los boqueteros dejaron un mensaje en el polvillo que imitaba la nota del robo al Banco Río de Acassuso. La historia del Banco Río inspiró un elemento concreto del otro asalto.",
+  "evidence": [
+   {
+    "in": "wS74Qctk430",
+    "quote": "Dejaron en el lugar todas sus herramientas y un saludo escrito en el polvillo que al verlo rememora automáticamente al robo al banco río de Acasuzo ocurrido 6 años antes."
+   }
+  ],
+  "confidence": 0.91
+ },
+ {
+  "a": "LhBNWdZ-V2E",
+  "b": "rxvFvB0i-tA",
+  "kind": "consecuencia",
+  "title": "los Topos en Guadalajara",
+  "origin": "dicha",
+  "why": "El terremoto de 1985 dio origen a los Topos, que luego participaron en el rescate tras las explosiones de Guadalajara.",
+  "evidence": [
+   {
+    "in": "LhBNWdZ-V2E",
+    "quote": "el terremoto que azotó Ciudad de México en 1985, tema ya tratado en otro video de este canal"
+   }
+  ],
+  "confidence": 0.88
+ },
+ {
+  "a": "nRlk07qeb20",
+  "b": "ouhWSkbWCbo",
+  "kind": "persona",
+  "title": "comparten pabellón en Campana",
+  "origin": "dicha",
+  "why": "Julio César Grassi y Fernando Farré comparten el pabellón de reclusos de alta notoriedad en Campana. Grassi aparece en la historia A y Farré en la historia B.",
+  "evidence": [
+   {
+    "in": "nRlk07qeb20",
+    "quote": "Donde también se encuentra la Hiena Barrios y Fernando Farré; de ambas personas pueden encontrar informes en este canal."
+   }
+  ],
+  "confidence": 0.97
+ },
+ {
+  "a": "iojI9ZbbIE8",
+  "b": "xRfbAYb-shI",
+  "kind": "persona",
+  "title": "stinfale en ambas causas",
+  "origin": "dicha",
+  "why": "Víctor Stinfale aparece como organizador señalado en Time Warp y fue acusado de complicidad en el pago ilegal a Carlos Telleldín dentro de la causa por encubrimiento de la AMIA.",
+  "evidence": [
+   {
+    "in": "iojI9ZbbIE8",
+    "quote": "Además también defendió a Carlos Telleldín de cara al juicio por el atentado a la AMIA y se lo acusó de complicidad en el pago a Telleldín. Para profundizar en ese tema te invito a ver el video que hice."
+   }
+  ],
+  "confidence": 0.94
+ },
+ {
+  "a": "MYzrQBHe07I",
+  "b": "wmczCd_3xUU",
+  "kind": "persona",
+  "title": "amigos de la noche porteña",
+  "origin": "dicha",
+  "why": "Lanzetta y Armentano eran amigos y referentes de la vida nocturna porteña de los años noventa.",
+  "evidence": [
+   {
+    "in": "MYzrQBHe07I",
+    "quote": "Uno de esos reyes de la noche era, por ejemplo, Poli Armentano, quien fue asesinado se cree por un sicario [...] Si no viste el video que tengo publicado sobre su caso, te invito a verlo."
+   }
+  ],
+  "confidence": 0.87
+ },
+ {
+  "a": "NUvNRzRLPaU",
+  "b": "SagIuvaJKio",
+  "kind": "contexto",
+  "title": "la profecía del 11-S",
+  "origin": "dicha",
+  "why": "La historia de Parravicini aborda una psicografía de 1939 que después se interpretó como predicción del ataque a las Torres Gemelas; la otra historia reconstruye esos atentados.",
+  "evidence": [
+   {
+    "in": "NUvNRzRLPaU",
+    "quote": "luego del 11 de septiembre de 2001, la psicografía o mejor dicho la lectura de la psicografía se adaptó a las Torres Gemelas"
+   }
+  ],
+  "confidence": 0.94
+ },
+ {
+  "a": "7b57-bj5cAQ",
+  "b": "leeoTb1hKxI",
+  "kind": "consecuencia",
+  "title": "una alerta lleva su nombre",
+  "origin": "dicha",
+  "why": "La Alerta Sofía, llamada así por Sofía Herrera, también se activó durante la búsqueda de Guadalupe Lucero.",
+  "evidence": [
+   {
+    "in": "leeoTb1hKxI",
+    "quote": "Lleva ese nombre por Sofía Herrera, la niña de 3 años que desapareció en un camping de Río Grande"
+   }
+  ],
+  "confidence": 0.98
+ },
+ {
+  "a": "B7w7Yno0J-Q",
+  "b": "HDwQz0xM6jU",
+  "kind": "contexto",
+  "title": "el mismo compuesto explosivo",
+  "origin": "dicha",
+  "why": "La explosión de Beirut involucró nitrato de amonio almacenado en el puerto, y Breivik compró nitrato de amonio para fabricar la bomba de Oslo. Son usos distintos del mismo compuesto, no un vínculo causal entre ambos hechos.",
+  "evidence": [
+   {
+    "in": "HDwQz0xM6jU",
+    "quote": "Es el mismo compuesto que años más tarde causaría la devastadora explosión en el puerto de Beirut"
+   }
+  ],
+  "confidence": 0.84
+ },
+ {
+  "a": "OVHUngFBy0c",
+  "b": "eMk1Jr2jeXM",
+  "kind": "persona",
+  "title": "valor enfrentó a Ferreyra",
+  "origin": "dicha",
+  "why": "Luis Valor aparece como líder de la Superbanda en ambas historias. En la historia de Ferreyra, intentó ejecutarlo en Tucumán.",
+  "evidence": [
+   {
+    "in": "eMk1Jr2jeXM",
+    "quote": "El Gordo Valor viajó a Tucumán para intentar matar al Malevo Ferreyra... si te interesa más sobre esa anécdota, lo menciono en el vídeo que hice respecto al Malevo."
+   }
+  ],
+  "confidence": 0.99
+ },
+ {
+  "a": "GZCtwtknb1E",
+  "b": "eMk1Jr2jeXM",
+  "kind": "persona",
+  "title": "lohrmann y la Superbanda",
+  "origin": "dicha",
+  "why": "Rodolfo Lohrmann, líder de la banda que secuestró a Cristian Schaerer, estuvo vinculado en sus inicios a la Superbanda de Luis Valor, protagonista de la otra historia.",
+  "evidence": [
+   {
+    "in": "eMk1Jr2jeXM",
+    "quote": "La superbanda tuvo mucho vínculo con el Ruso Lohrmann; seguramente te acuerdes de él por el vídeo del secuestro de Christian Schaerer."
+   }
+  ],
+  "confidence": 0.88
+ },
+ {
+  "a": "eMk1Jr2jeXM",
+  "b": "n6Ap_sUKYYw",
+  "kind": "persona",
+  "title": "un encuentro en prisión",
+  "origin": "dicha",
+  "why": "Luis Valor conoció a Carlos Robledo Puch en prisión en 1975, vinculando la historia de la superbanda con la del asesino serial. Valor también fue a ver una película sobre Robledo Puch tras salir libre.",
+  "evidence": [
+   {
+    "in": "eMk1Jr2jeXM",
+    "quote": "Se fue con su mujer y sus hijos al cine a ver El Ángel, la película de Robledo Puch, de quien también se hizo un vídeo. El Gordo Valor conoció a Robledo Puch en 1975."
+   }
+  ],
+  "confidence": 0.87
+ },
+ {
+  "a": "0AVS5QOb5lE",
+  "b": "rx85VGLvXaM",
+  "kind": "contexto",
+  "title": "peritaje en Madrid",
+  "origin": "dicha",
+  "why": "La historia de Vucetich usa los atentados de Madrid como ejemplo de errores en el peritaje dactiloscópico, y la otra historia trata esos mismos atentados.",
+  "evidence": [
+   {
+    "in": "0AVS5QOb5lE",
+    "quote": "uno de los casos más notorios ocurrió en 2004 cuando un abogado de Oregon fue acusado injustamente de participar en los atentados de Madrid debido a una identificación errónea"
+   }
+  ],
+  "confidence": 0.91
+ },
+ {
+  "a": "ks_rJF0MmOI",
+  "b": "st8pgxTQeSk",
+  "kind": "persona",
+  "title": "daniel Lacase en ambas historias",
+  "origin": "dicha",
+  "why": "Daniel Lacase actuó como abogado de las víctimas de la masacre bancaria y años después fue portavoz del viudo de Nora Dalmasso.",
+  "evidence": [
+   {
+    "in": "st8pgxTQeSk",
+    "quote": "años después sería conocido por todo el país por su intervención como portavoz del viudo de Nora dalmazo en el impune crimen del golf club"
+   }
+  ],
+  "confidence": 0.96
+ },
+ {
+  "a": "5v1oL5-YTSs",
+  "b": "E7oOm9paYrA",
+  "kind": "contexto",
+  "title": "anotaciones sobre garrafas",
+  "origin": "dicha",
+  "why": "La investigación del atentado a Mazzeo se vincula con el arsenal de Feldman por las anotaciones sobre garrafas idénticas a las usadas en el artefacto explosivo.",
+  "evidence": [
+   {
+    "in": "5v1oL5-YTSs",
+    "quote": "se mencionó una posible conexión con el caso de saul feldman un contador a quien tan solo 28 días después de la muerte de Miriam se le descubrió un gran Arsenal [...] de él ya hablamos en otro video"
+   }
+  ],
+  "confidence": 0.86
+ }
+]

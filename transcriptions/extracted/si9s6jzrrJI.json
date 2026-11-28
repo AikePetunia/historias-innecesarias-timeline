@@ -1,0 +1,209 @@
+{
+ "meta": {
+  "video_id": "si9s6jzrrJI",
+  "video_title": "Historias Innecesarias: De la fe al terrorismo - El martirio",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a3339b5fb9db2132",
+  "transcript_words": 2381,
+  "seconds": 37.1,
+  "cost_usd_list": 0.16629639999999998,
+  "input_tokens": 58334,
+  "output_tokens": 4108,
+  "extracted_at": "2026-11-26T11:44:03"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "De la fe al terrorismo: cómo el martirio se convirtió en ataque suicida",
+  "category": "historia",
+  "summary": "El video repasa cómo la idea religiosa del martirio pasó a ser un arma política y militar en Medio Oriente. Recorre la diplomacia de Kissinger con Hafez al-Assad, la Revolución iraní y la relectura del sacrificio que hizo Jomeini durante la guerra Irán-Irak. Después sigue con el apoyo sirio-iraní a Hezbolá y el atentado contra los cuarteles de Beirut en 1983, hasta llegar a Al Qaeda y el 11 de septiembre.",
+  "start": {
+   "value": "1983-10",
+   "precision": "mes",
+   "evidence": {
+    "t": "11:49",
+    "quote": "en octubre de ese año dos camiones cargados de explosivos se detonaron en los cuarteles de Marines estadounidenses y paracaidistas franceses En beirut"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Beirut",
+    "region": "",
+    "country": "Líbano",
+    "main": true
+   },
+   {
+    "name": "Damasco",
+    "region": "",
+    "country": "Siria",
+    "main": false
+   },
+   {
+    "name": "Shatt al-Arab",
+    "region": "",
+    "country": "Irak",
+    "main": false
+   },
+   {
+    "name": "Sabra y Chatila",
+    "region": "Beirut",
+    "country": "Líbano",
+    "main": false
+   },
+   {
+    "name": "Torres Gemelas",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Pentágono",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Henry Kissinger",
+    "role": "Secretario de Estado de EE.UU.; en 1975 negoció con Assad en Damasco mientras impulsaba un acuerdo separado entre Egipto e Israel",
+    "evidence": {
+     "t": "03:41",
+     "quote": "en 1975 assad se enfrentó a Henry kissinger en una serie de reuniones clave en Damasco"
+    }
+   },
+   {
+    "name": "Hafez al-Assad",
+    "role": "Presidente de Siria; según el video, apoyó a Hezbolá y su inteligencia coordinó el atentado de Beirut de 1983",
+    "evidence": {
+     "t": "12:19",
+     "quote": "actuaron bajo la coordinación de los servicios de inteligencia sirios liderados por asad"
+    }
+   },
+   {
+    "name": "Ruhollah Jomeini",
+    "role": "Líder de la Revolución islámica de Irán; convirtió el martirio en herramienta política durante la guerra Irán-Irak",
+    "evidence": {
+     "t": "07:43",
+     "quote": "jomeini rompió con esta interpretación al declarar que inmolarse por la Revolución era una forma de resistencia legítima"
+    }
+   },
+   {
+    "name": "Saddam Hussein",
+    "role": "Líder de Irak que inició la guerra contra Irán en 1980",
+    "evidence": {
+     "t": "06:13",
+     "quote": "saddam hussein líder de Irak buscaba achar la reciente inestabilidad en Irán"
+    }
+   },
+   {
+    "name": "Ronald Reagan",
+    "role": "Presidente de EE.UU. desde 1981; sus tropas tuvieron que retirarse del Líbano después del atentado de Beirut",
+    "evidence": {
+     "t": "10:17",
+     "quote": "llegada de Ronald rean a la presidencia de Estados Unidos en 1981 se dio un giro significativo en la política exterior"
+    }
+   },
+   {
+    "name": "Osama bin Laden",
+    "role": "Líder de Al Qaeda; llevó los ataques suicidas a escala global",
+    "evidence": {
+     "t": "14:39",
+     "quote": "en manos de Osama Bin Laden se convirtió en una declaración de guerra global"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Atentado de Beirut de 1983: 241 soldados estadounidenses y 58 franceses muertos, uno de los atentados suicidas más mortales hasta ese momento",
+    "evidence": {
+     "t": "12:19",
+     "quote": "más mortales de la historia hasta ese momento matando a 241 soldados estadounidenses y 58 franceses"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Revolución islámica de Irán (1979)",
+    "relation": "Con ella Jomeini llegó al poder y desde ahí trasladó el martirio del plano espiritual al político",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:43",
+     "quote": "en 1979 la Revolución islámica liderada por el ayatollah jomeini transformó a Irán en una teocracia"
+    }
+   },
+   {
+    "subject": "Guerra Irán-Irak (1980-1988)",
+    "relation": "En esa guerra se usaron por primera vez jóvenes en misiones suicidas sobre campos minados, el antecedente directo de los ataques suicidas",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:13",
+     "quote": "decenas de miles de jóvenes iraníes fueron movilizados para cruzar Campos minados en misiones suicidas"
+    }
+   },
+   {
+    "subject": "Acuerdo separado Egipto-Israel impulsado por Kissinger (1975)",
+    "relation": "Partió la unidad árabe y llevó a Assad a desconfiar de EE.UU. y a buscar venganza",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:11",
+     "quote": "kissinger logró convencer a Egipto de firmar un acuerdo separado con Israel rompiendo la unidad árabe"
+    }
+   },
+   {
+    "subject": "Masacre de Sabra y Chatila (1982)",
+    "relation": "Por ella se desplegó en Beirut la fuerza estadounidense y francesa que fue blanco del atentado de 1983",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:49",
+     "quote": "esta fuerza fue desplegada después de las masacres de sabra y chatila"
+    }
+   },
+   {
+    "subject": "Invasión israelí del Líbano (1982)",
+    "relation": "Fue el contexto en que llegaron las tropas occidentales a Beirut",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:19",
+     "quote": "habían llegado en 1982 con el objetivo de en teoría estabilizar la región tras la invasión de Israel al Líbano"
+    }
+   },
+   {
+    "subject": "Atentados del 11 de septiembre de 2001",
+    "relation": "El video lo presenta como el punto más alto de la evolución de los ataques suicidas que nacieron en Beirut",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:12",
+     "quote": "marcó el punto más alto de la evolución de las tácticas suicidas y el uso del martirio como herramienta global"
+    }
+   }
+  ],
+  "doubts": "Corregí nombres del subtitulado: \"jaf salaz/asad\" es Hafez al-Assad, \"rigan/rean\" es Ronald Reagan, \"ges bola\" es Hezbolá y \"alcaeda\" es Al Qaeda. El video no nombra el acuerdo Egipto-Israel de 1975; probablemente sea el Sinaí II, pero eso es conocimiento propio. El video atribuye la coordinación del atentado de Beirut a la inteligencia siria de Assad; otras fuentes lo atribuyen sobre todo a Hezbolá/Yihad Islámica con apoyo de Irán. Llama a Hussein \"fundador\" del islam chiita, cuando en realidad fue nieto de Mahoma y tercer imán. Donde dice \"guerra simétrica\" probablemente quiso decir \"asimétrica\". Como fecha de inicio tomé el atentado de Beirut (octubre de 1983), que el video presenta como el momento en que el martirio se volvió ataque suicida, pero el video recorre de 1975 a 2001.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Richard Nixon",
+    "context": "presidente de EE.UU. cuando Kissinger era secretario de Estado"
+   },
+   {
+    "name": "Gerald Ford",
+    "context": "presidente de EE.UU. cuando Kissinger era secretario de Estado"
+   },
+   {
+    "name": "Husayn ibn Ali",
+    "context": "figura chiita cuyo martirio se recuerda en las procesiones de luto"
+   }
+  ]
+ }
+}

@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "video_id": "mFfajNERu5Y",
+  "video_title": "Historias Innecesarias: Los SIMS",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0845dc7b0018f4c8",
+  "transcript_words": 5137,
+  "seconds": 34.4,
+  "cost_usd_list": null,
+  "input_tokens": 9966,
+  "output_tokens": 3121,
+  "extracted_at": "2026-11-26T20:14:41"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "La historia y evolución de Los Sims",
+  "category": "cultura",
+  "summary": "Tras perder su casa en un incendio, Will Wright ideó un simulador centrado en la vida cotidiana y el comportamiento humano. Pese a las reticencias iniciales de la industria, el videojuego se transformó en un fenómeno cultural masivo con múltiples secuelas, expansiones y una activa comunidad creativa.",
+  "start": {
+   "value": "2000-02-04",
+   "precision": "dia",
+   "evidence": {
+    "t": "09:13",
+    "quote": "Finalmente, el juego se lanzó el 4 de febrero del 2000 y se convirtió en muy poco tiempo y contra todo pronóstico en uno de los más vendidos de la historia."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "26:53",
+    "quote": "Hoy en día, Los Sims 4 es estable, amplio y todavía está en expansión, ya que sigue sumando contenido, actualizaciones y parches."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Oakland",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Will Wright",
+    "role": "diseñador y creador de SimCity y Los Sims",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Fue creado por Will Wright, un diseñador que venía explorando desde los años 80 cómo convertir la simulación en una experiencia lúdica."
+    }
+   },
+   {
+    "name": "Jeff Braun",
+    "role": "empresario y cofundador de Maxis",
+    "evidence": {
+     "t": "02:31",
+     "quote": "Pero todo cambió cuando Will conoció a Jeff Brown, un empresario que vio potencial en el proyecto. Juntos fundaron la empresa Maxis en el garage de este último."
+    }
+   },
+   {
+    "name": "Rod Humble",
+    "role": "líder de desarrollo de Los Sims 3",
+    "evidence": {
+     "t": "17:53",
+     "quote": "Nuevamente sin Will, el grupo quedó liderado por Rod Hample y se propuso una visión completamente distinta."
+    }
+   },
+   {
+    "name": "Jack Thompson",
+    "role": "abogado que denunció a Los Sims 2 por presunto contenido para adultos",
+    "evidence": {
+     "t": "16:20",
+     "quote": "De hecho, un abogado, Jack Thompson... denunció públicamente al juego por mostrar contenido para adultos. Decía que sin el pixelado los Sims eran pornográficos."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Película de Los Sims producida por Margot Robbie (en desarrollo)",
+    "evidence": {
+     "t": "30:04",
+     "quote": "En paralelo, también se está desarrollando una película basada en el juego producida por Margot Robby."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Proyecto cinematográfico de Los Sims cancelado (2017)",
+    "evidence": {
+     "t": "30:04",
+     "quote": "Cabe destacar que ya en 2017 se intentó hacer una película al respecto con guion de Brian Lynch y producción de John Davis, pero se canceló por los altos costos."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Incendio de Oakland de 1991",
+    "relation": "Will Wright perdió su hogar en este desastre, lo que lo inspiró a diseñar un simulador enfocado en reconstruir una casa y organizar la rutina cotidiana.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:31",
+     "quote": "perdió su casa durante los terribles incendios que sufrió Oakland en ese año y pasó meses reconstruyendo su vida entera. Y esa experiencia de volver a empezar desde cero fue el disparador."
+    }
+   },
+   {
+    "subject": "Controversia del mod Hot Coffee de Grand Theft Auto: San Andreas (2005)",
+    "relation": "El antecedente judicial que impulsó al abogado Jack Thompson a denunciar el mod que retiraba la censura en Los Sims 2.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:20",
+     "quote": "De hecho, un abogado, Jack Thompson, luego de haber logrado que el GTA San Andreas reciba la calificación de solo para adultos por el mod coffee, denunció públicamente al juego."
+    }
+   }
+  ],
+  "doubts": "La transcripción transcribe fonéticamente nombres propios: 'Jeff Brown' en lugar de Jeff Braun, 'Rod Hample' por Rod Humble, 'Margot Robby' por Margot Robbie, 'Black I peace' por The Black Eyed Peas y 'mod coffee' por Hot Coffee.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Margot Robbie",
+    "context": "actriz y productora de la futura película de Los Sims"
+   },
+   {
+    "name": "Brian Lynch",
+    "context": "guionista del proyecto cancelado de película de Los Sims en 2017"
+   },
+   {
+    "name": "John Davis",
+    "context": "productor cinematográfico del proyecto cancelado de Los Sims en 2017"
+   },
+   {
+    "name": "El Rubius",
+    "context": "creador de contenido de YouTube mencionado por sus series narrativas en Los Sims 4"
+   },
+   {
+    "name": "Lyna Vallejos",
+    "context": "creadora de contenido de YouTube mencionada por sus series narrativas en Los Sims 4"
+   }
+  ]
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "video_id": "FA4Q0BCJ9so",
+  "video_title": "¿Donde surgió el ODIO hacia las PALOMAS?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "23293bebccdfa601",
+  "transcript_words": 859,
+  "seconds": 15.5,
+  "cost_usd_list": null,
+  "input_tokens": 3838,
+  "output_tokens": 1806,
+  "extracted_at": "2026-11-26T20:51:03"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "¿Dónde surgió el odio hacia las palomas?",
+  "category": "curiosidad",
+  "summary": "A pesar de haber sido domesticadas durante milenios, utilizadas como mensajeras y valoradas socialmente, las palomas pasaron a ser consideradas una plaga urbana en el siglo XX. El video explora las razones higiénicas, culturales y de control espacial detrás del rechazo moderno hacia estas aves, incluyendo la popularización del término 'ratas con alas'.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:02",
+    "quote": "las palomas empezaron a convertirse en un problema hace relativamente poco en la década de los 30 o de los 40"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "02:33",
+    "quote": "en el año 1966 el responsable de los jardines y los parques del ayuntamiento de nueva york popularizó el término ratas con alas"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Colin Jerolmack",
+    "role": "sociólogo e investigador del origen del rechazo social a las palomas",
+    "evidence": {
+     "t": "01:02",
+     "quote": "a colin forma que lo inspiró la caída una caca de paloma en su hombro y desde ahí se puso a investigar el porqué de nuestro odio visceral hacia las palomas"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción automática deforma el nombre del sociólogo Colin Jerolmack como 'colin forma que', y el del emperador romano Honorio como 'honor y'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Honorio",
+    "context": "emperador romano mencionado como ejemplo de figura histórica que tenía palomas de mascota"
+   },
+   {
+    "name": "Charles Darwin",
+    "context": "naturalista mencionado por recurrir a la cría de palomas para su teoría de la evolución"
+   },
+   {
+    "name": "Isaac Newton",
+    "context": "físico mencionado como analogía sobre la inspiración científica tras caerle una manzana"
+   }
+  ]
+ }
+}

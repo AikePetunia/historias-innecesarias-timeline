@@ -1,0 +1,264 @@
+{
+ "meta": {
+  "video_id": "LXcK2JqhxPs",
+  "video_title": "Historias Innecesarias: NarcoValijas Rusas",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "aedd709edd06b1e5",
+  "transcript_words": 5164,
+  "seconds": 43.9,
+  "cost_usd_list": 0.21605639999999998,
+  "input_tokens": 21153,
+  "output_tokens": 4675,
+  "extracted_at": "2026-11-26T12:00:12"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Narcovalijas de la embajada rusa",
+  "category": "crimen",
+  "summary": "Un empleado de la embajada rusa en Buenos Aires encuentra en el depósito de la escuela anexa 12 valijas con casi 390 kg de cocaína que iban a salir hacia Moscú como correo diplomático. Argentina y Rusia montan un operativo encubierto de 14 meses: cambian la droga por harina, le ponen cámaras y GPS y esperan a ver quién retira el cargamento. Al final hay detenciones en Moscú, Buenos Aires y Berlín, y juicios en los dos países.",
+  "start": {
+   "value": "2016-12-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "13:16",
+    "quote": "Así, el 13 de diciembre de 2016, se hace la denuncia formal a la Argentina."
+   }
+  },
+  "end": {
+   "value": "2024-11-08",
+   "precision": "dia",
+   "evidence": {
+    "t": "26:41",
+    "quote": "Esas nuevas penas se dictan el 8 de noviembre de 2024. Para Bliznyuk, 10 años de prisión y 8 para Chicalo."
+   }
+  },
+  "end_label": "nuevas condenas en Argentina tras recalificación de Casación",
+  "places": [
+   {
+    "name": "Embajada de la Federación Rusa (escuela anexa), calle Rodríguez Peña",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Mercado Central de Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto Internacional de Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Saavedra",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Comodoro Py",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Crematorio del Cementerio de la Chacarita",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Moscú",
+    "region": "",
+    "country": "Rusia",
+    "main": false
+   },
+   {
+    "name": "Berlín",
+    "region": "",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto de Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Andrei Kovalchuk",
+    "role": "cabecilla de la red («Señor K»), que se hacía pasar por coronel de la inteligencia militar rusa; detenido en Berlín y condenado a 18 años en Rusia",
+    "evidence": {
+     "t": "25:08",
+     "quote": "Para el señor K, presunto cabecilla, 18 años de prisión más una multa millonaria."
+    }
+   },
+   {
+    "name": "Ali Abyanov",
+    "role": "empleado administrativo de la embajada rusa que controlaba el depósito; condenado a 17 años en Rusia",
+    "evidence": {
+     "t": "08:43",
+     "quote": "El de dentro de la embajada será Ali Avianov, ciudadano ruso que trabajaba ahí desde agosto de 2011."
+    }
+   },
+   {
+    "name": "Iván Bliznyuk",
+    "role": "inspector de la Policía de la Ciudad y enlace con el Ministerio del Interior ruso; detenido en Ezeiza y condenado a 10 años en Argentina",
+    "evidence": {
+     "t": "19:28",
+     "quote": "en el aeropuerto internacional de Ezeiza, llega en un vuelo desde Roma Iván Blizniuk."
+    }
+   },
+   {
+    "name": "Alexander Chikalo",
+    "role": "maquinista naval que guardó las valijas y preparó la cocaína; detenido en Saavedra y condenado a 8 años en Argentina",
+    "evidence": {
+     "t": "20:30",
+     "quote": "en el barrio porteño de Saavedra, en otro operativo, cae Alexander Chicalo"
+    }
+   },
+   {
+    "name": "Vladimir Kalmykov",
+    "role": "comprador detenido en Moscú al retirar las valijas; condenado a 16 años",
+    "evidence": {
+     "t": "18:24",
+     "quote": "Uno se llamaba Vladimir Kalmikov, el otro Ishtimir Kudashmov."
+    }
+   },
+   {
+    "name": "Ishtimir Khudzhamov",
+    "role": "comprador detenido en Moscú al retirar las valijas; condenado a 13 años",
+    "evidence": {
+     "t": "25:08",
+     "quote": "Para Ishtimir Kudzamov, el otro, 13 años."
+    }
+   },
+   {
+    "name": "Víctor Koronelli",
+    "role": "embajador ruso en Argentina que denunció el hallazgo ante el gobierno argentino",
+    "evidence": {
+     "t": "13:16",
+     "quote": "Esa noche, el embajador Coroneel llama a la entonces ministra de Seguridad de la nación Bullrich"
+    }
+   },
+   {
+    "name": "Patricia Bullrich",
+    "role": "ministra de Seguridad de la Nación que encabezó el operativo y lo anunció en conferencia de prensa",
+    "evidence": {
+     "t": "13:16",
+     "quote": "la entonces ministra de Seguridad de la nación Bullrich y le pide una reunión urgente."
+    }
+   },
+   {
+    "name": "Julián Ercolini",
+    "role": "juez federal que autorizó el operativo de entrega controlada",
+    "evidence": {
+     "t": "13:47",
+     "quote": "Todo esto con autorización del juez Ercolini y con el aval explícito de los rusos."
+    }
+   },
+   {
+    "name": "Nikolái Pátrushev",
+    "role": "secretario del Consejo de Seguridad ruso, de visita en Buenos Aires; según versiones periodísticas, su avión se llevó las valijas con harina",
+    "evidence": {
+     "t": "16:53",
+     "quote": "aterrizaba en Buenos Aires Nikolai Patrushev, uno de los hombres más poderosos del Estado ruso"
+    }
+   },
+   {
+    "name": "Dmitri Feoktístov",
+    "role": "nuevo embajador ruso que asistió a la quema de la cocaína",
+    "evidence": {
+     "t": "22:32",
+     "quote": "incluido el nuevo embajador ruso en Buenos Aires, Dimitri Feoktistov."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Operativo «Doce Reinas»: 389 kg con 240 g de cocaína cambiados por harina comprada en el Mercado Central",
+    "evidence": {
+     "t": "14:18",
+     "quote": "comenzó el operativo 12 reinas."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Condenas en Rusia (2021-2022): Kovalchuk 18 años, Abyanov 17, Kalmykov 16 y Khudzhamov 13",
+    "evidence": {
+     "t": "25:08",
+     "quote": "el 13 de diciembre de 2021, el jurado declara culpables a los cuatro acusados"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "TOF N° 4 (abril de 2022): Bliznyuk 7 años y 6 meses, Chikalo 6 años; Casación los recalificó como coautores",
+    "evidence": {
+     "t": "25:39",
+     "quote": "en abril de 2022, el Tribunal Oral Federal número 4 de la Capital Federal dicta sentencia"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Desaparición del submarino ARA San Juan (2017)",
+    "relation": "Putin llamó para ofrecer ayuda en la búsqueda, lo que el video usa para mostrar la buena relación bilateral mientras el operativo seguía en marcha",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:05",
+     "quote": "cuando desapareció el submarino ARA San Juan, tema que hemos hablado en otro vídeo de este canal"
+    }
+   },
+   {
+    "subject": "Convención de Viena sobre Relaciones Diplomáticas (1961)",
+    "relation": "Sus artículos sobre la inviolabilidad de las embajadas y de la valija diplomática son lo que permitía esconder y mandar la cocaína sin controles",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:34",
+     "quote": "firmaron lo que se conoce como la Convención de Viena sobre relaciones diplomáticas."
+    }
+   },
+   {
+    "subject": "Audios filtrados de Karina Milei y denuncia de espionaje ruso (2025)",
+    "relation": "Bullrich, otra vez ministra, culpó a Rusia y el Kremlin convocó al embajador argentino, la primera convocatoria formal desde 2018: muestra el fin de la cooperación que hizo posible el operativo",
+    "self_reference": false,
+    "evidence": {
+     "t": "28:43",
+     "quote": "denunció una campaña rusa de espionaje y desinformación vinculada a unos audios filtrados de la hermana del"
+    }
+   }
+  ],
+  "doubts": "Los nombres salen del subtitulado y aparecen escritos de varias formas: Avianov/Vinov/Li Avianov (Ali Abyanov), Coronelli/Coroneel/Coronel Izhano (Koronelli), Kudashmov/Kudzamov (Khudzhamov). Al subtitulado le faltan datos: la edad de Kovalchuk (\"tiene en 2016 años\"), la fecha del hallazgo (\"a fines un empleado\") y \"Hacia los años 20\", que seguramente quiere decir los 2000. \"llevó las valijas con harina de 6\" probablemente es \"desde Ezeiza\". El nombre del juez (Ercolini) está completado como Julián Ercolini con conocimiento propio. Hay una inconsistencia de fechas: dice que las valijas llegaron a Moscú \"para mediados de diciembre\" de 2017, pero ubica la detención el 12 de diciembre. También dice que Koronelli fue trasladado a México \"en junio de ese año\", sin aclarar cuál. La fecha de inicio elegida es la denuncia del 13/12/2016; el hallazgo fue entre tres y cuatro semanas antes.",
+  "status": "resuelto",
+  "status_note": "Hubo condenas firmes en Rusia (2022) y en Argentina (nuevas penas en 2024; Casación negó la prisión domiciliaria en marzo de 2025), pero nunca se identificó a quién financió la droga ni se investigaron los envíos anteriores.",
+  "mentioned_people": [
+   {
+    "name": "Vladímir Putin",
+    "context": "presidente de Rusia"
+   },
+   {
+    "name": "Cristina Fernández de Kirchner",
+    "context": "presidenta argentina que firmó acuerdos con Rusia en 2015"
+   },
+   {
+    "name": "Mauricio Macri",
+    "context": "presidente argentino durante el operativo; viajó a Moscú en enero de 2018"
+   },
+   {
+    "name": "Javier Milei",
+    "context": "presidente argentino en 2025"
+   },
+   {
+    "name": "Karina Milei",
+    "context": "hermana del presidente, de quien se filtraron audios en 2025"
+   }
+  ]
+ }
+}

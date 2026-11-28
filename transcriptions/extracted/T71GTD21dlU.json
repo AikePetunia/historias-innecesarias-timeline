@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "video_id": "T71GTD21dlU",
+  "video_title": "La MENTIRA de la CAFETERA PARLANTE",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "15c7ea6822c3e57c",
+  "transcript_words": 984,
+  "seconds": 27.3,
+  "cost_usd_list": null,
+  "input_tokens": 4006,
+  "output_tokens": 3186,
+  "extracted_at": "2026-11-26T20:50:20"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La falsa cafetera parlante de Marcos Castagno",
+  "category": "curiosidad",
+  "summary": "Para sostener sus estudios, un joven cordobés fingió haber inventado una revolucionaria cafetera interactiva controlada por voz y haber obtenido una beca a Japón. El engaño creció tanto que fue agasajado por funcionarios públicos y despedido como un héroe en el aeropuerto, hasta que una inverosímil coartada terminó por destapar la farsa.",
+  "start": {
+   "value": "2000-04-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:36",
+    "quote": "todos los medios lo acompañaron al aeropuerto un 30 de abril y marcó simuló irse se despidió de todo esto chau y se fue"
+   }
+  },
+  "end": {
+   "value": "2000-05-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:06",
+    "quote": "marcos apareció nuevamente en la ciudad tan solo dos días después con un relato increíble"
+   }
+  },
+  "end_label": "confesión",
+  "places": [
+   {
+    "name": "Las Varillas",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Marcos Castagno",
+    "role": "estudiante que fingió haber creado la cafetera parlante",
+    "evidence": {
+     "t": "00:00",
+     "quote": "el es marcos castán no un chico que nació en una ciudad llamada las varillas que queda en córdoba"
+    }
+   },
+   {
+    "name": "José Manuel de la Sota",
+    "role": "gobernador de Córdoba que recibió y homenajeó a Castagno",
+    "evidence": {
+     "t": "03:06",
+     "quote": "el gobernador de la sota en ese entonces el gobernador de córdoba lo recibió y los felicito"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado transcribe el apellido del protagonista como «castán no» (corregido a Marcos Castagno). El año 2000 se deduce del contexto del relato (se mudó a estudiar en 2000 y confiesa poco después, antes de emplearse como camionero en marzo de 2001).",
+  "status": "resuelto",
+  "status_note": "La mentira se descubrió rápidamente al verificarse la inexistencia del vuelo y Castagno terminó confesando que el invento nunca existió.",
+  "mentioned_people": []
+ }
+}

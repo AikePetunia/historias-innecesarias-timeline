@@ -1,0 +1,79 @@
+/* Layout: lienzo infinito a pantalla completa con una línea del tiempo horizontal dibujada a mano; islas flotantes de controles; panel de detalle a la derecha (abajo en el celular). */
+:root {
+  color-scheme: light;
+  --bg: #FFFFFF;
+  --grid: #E4E6EB;
+  --ink: #0F0E26;
+  --muted: #6B6E78;
+  /* Colores del canal: azul del logo (#0191E2) y azul noche de su fondo (#010024).
+     --link es el azul para texto chico: en claro va un tono más oscuro para que se lea. */
+  --accent: #0191E2;
+  --link: #016FAD;
+  --on-accent: #010024;
+  --island: #FFFFFF;
+  --island-line: #DADDE3;
+  --sel: #FFE066;
+  --inferred: #8A8F99;
+  --c-crimen: #C92A2A;
+  --c-catastrofe: #D9480F;
+  --c-cultura: #7048E8;
+  --c-ciencia: #0C8599;
+  --c-curiosidad: #5C677D;
+  --c-politica: #C2255C;
+  --c-deporte: #2B8A3E;
+  --c-historia: #8D6E63;
+  --c-otro: #868E96;
+  --f-hand: "Shantell Sans", "Comic Sans MS", "Segoe Print", cursive;
+  --f-display: "Bricolage Grotesque", "Arial Narrow", system-ui, sans-serif;
+  --f-body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #010024; --grid: #1A1848; --ink: #EEEEF7; --muted: #A2A2C4; --accent: #0191E2; --link: #35A9EE;
+    --island: #0C0A35; --island-line: #29265C; --sel: #B59B2E; --inferred: #8281A6;
+    --c-crimen: #FF8787; --c-catastrofe: #FFA94D; --c-cultura: #B197FC; --c-ciencia: #66D9E8; --c-curiosidad: #A5ADBD; --c-politica: #F783AC; --c-deporte: #69DB7C; --c-historia: #BCAAA4; --c-otro: #ADB5BD;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"], .on-dark {
+  --bg: #010024; --grid: #1A1848; --ink: #EEEEF7; --muted: #A2A2C4; --accent: #0191E2; --link: #35A9EE;
+  --island: #0C0A35; --island-line: #29265C; --sel: #B59B2E; --inferred: #8281A6;
+  --c-crimen: #FF8787; --c-catastrofe: #FFA94D; --c-cultura: #B197FC; --c-ciencia: #66D9E8; --c-curiosidad: #A5ADBD; --c-politica: #F783AC; --c-deporte: #69DB7C; --c-historia: #BCAAA4; --c-otro: #ADB5BD;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 14px/1.5 var(--f-body); }
+[hidden] { display: none !important; }
+img { max-width: 100%; }
+:root { padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+
+/* Logo del canal: una versión por tema. */
+.marca { display: inline-flex; flex: none; }
+.marca img { display: block; width: auto; }
+.marca .m-oscuro { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .marca .m-claro { display: none; }
+  :root:not([data-theme="light"]) .marca .m-oscuro { display: block; }
+}
+:root[data-theme="dark"] .marca .m-claro { display: none; }
+:root[data-theme="dark"] .marca .m-oscuro { display: block; }
+
+/* Redes sociales */
+.redes { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.redes a { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 38px; height: 38px; border: 1.5px solid var(--island-line); border-radius: 999px; color: var(--ink) !important; text-decoration: none; }
+.redes a:hover { border-color: var(--accent); background: var(--grid); }
+.redes a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.redes.handles { justify-content: flex-start; }
+.redes.handles a { padding: 0 14px; font-size: 14px; }
+
+/* Botón de tema (ThemeToggle.astro) */
+.theme-toggle { font: inherit; color: var(--ink); background: transparent; border: 0; border-radius: 8px; width: 36px; height: 34px; padding: 0; display: inline-grid; place-items: center; flex: none; cursor: pointer; }
+.theme-toggle:hover { background: var(--grid); }
+.theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.theme-toggle .t-sun { display: none; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .theme-toggle .t-sun { display: block; }
+  :root:not([data-theme="light"]) .theme-toggle .t-moon { display: none; }
+}
+:root[data-theme="dark"] .theme-toggle .t-sun { display: block; }
+:root[data-theme="dark"] .theme-toggle .t-moon { display: none; }

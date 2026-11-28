@@ -1,0 +1,508 @@
+{
+ "meta": {
+  "video_id": "Y1S2AK_R0UI",
+  "video_title": "Historias Innecesarias: Sebastian Marset",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "55aa7783878d888a",
+  "transcript_words": 7157,
+  "seconds": 69.1,
+  "cost_usd_list": 0.32230440000000005,
+  "input_tokens": 25879,
+  "output_tokens": 8097,
+  "extracted_at": "2026-11-26T11:58:33"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Sebastián Marset, el narco uruguayo",
+  "category": "crimen",
+  "summary": "Repaso de la carrera de Sebastián Marset. Empezó como estibador de marihuana en Montevideo, armó contactos con el PCC en el penal de Libertad y montó desde Paraguay y Bolivia una red que mandaba cocaína a Europa por la hidrovía. El video cuenta el pasaporte que Uruguay le dio mientras estaba preso en Dubái y la crisis política que eso provocó, la operación A Ultranza PY, el asesinato del fiscal Marcelo Pecci, su fuga en Bolivia y su captura en 2026, después de la cual lo enviaron a la justicia de Estados Unidos.",
+  "start": {
+   "value": "2018",
+   "precision": "año",
+   "evidence": {
+    "t": "06:13",
+    "quote": "Salió en 2018 con 27 años, pero su vuelta al barrio duró poco"
+   }
+  },
+  "end": {
+   "value": "2026-03-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "34:29",
+    "quote": "la madrugada del viernes 13 de marzo de 2026 y nos ubicamos en el barrio Las Palmas en Santa Cruz de la Sierra"
+   }
+  },
+  "end_label": "captura en Bolivia y expulsión a Estados Unidos",
+  "places": [
+   {
+    "name": "Asunción",
+    "region": "Asunción",
+    "country": "Paraguay",
+    "main": true
+   },
+   {
+    "name": "Piedras Blancas, Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Puerto de Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Penal de Libertad",
+    "region": "San José",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "José Pedro Varela",
+    "region": "Lavalleja",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Las Toscas",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Capiatá",
+    "region": "Central",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Villeta",
+    "region": "Central",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Bahía Negra",
+    "region": "Alto Paraguay",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Curuguaty",
+    "region": "Canindeyú",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Dubái",
+    "region": "Dubái",
+    "country": "Emiratos Árabes Unidos",
+    "main": false
+   },
+   {
+    "name": "Isla Barú, Cartagena",
+    "region": "Bolívar",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Santa Cruz de la Sierra, barrio Las Palmas",
+    "region": "Santa Cruz",
+    "country": "Bolivia",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto Viru Viru",
+    "region": "Santa Cruz",
+    "country": "Bolivia",
+    "main": false
+   },
+   {
+    "name": "Corte Federal de Alexandria",
+    "region": "Virginia",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Hamburgo",
+    "region": "Hamburgo",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Amberes",
+    "region": "Amberes",
+    "country": "Bélgica",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sebastián Enrique Marset Cabrera",
+    "role": "narcotraficante uruguayo, líder de la red Marset-Insfrán",
+    "evidence": {
+     "t": "04:42",
+     "quote": "Ahí creció Sebastián Enrique Marset Cabrera, nacido el 10 de abril de 1991."
+    }
+   },
+   {
+    "name": "Juan Domingo Viveros Cartes",
+    "role": "alias Papacho, tío de Horacio Cartes, piloto de la avioneta con marihuana en 2012",
+    "evidence": {
+     "t": "05:12",
+     "quote": "pilotaba su tío, Juan Domingo Viveros Cartes, alias Papacho"
+    }
+   },
+   {
+    "name": "Horacio Cartes",
+    "role": "dueño de la avioneta que llevó marihuana a Uruguay en 2012; luego presidente de Paraguay",
+    "evidence": {
+     "t": "05:12",
+     "quote": "La avioneta era propiedad de Horacio Cartes, empresario que un año después iba a ser presidente de Paraguay"
+    }
+   },
+   {
+    "name": "Adriana de los Santos",
+    "role": "jueza de crimen organizado que procesó a Marset en 2013 (operación Halcón)",
+    "evidence": {
+     "t": "05:12",
+     "quote": "procesado por la jueza de crimen organizado Adriana de los Santos"
+    }
+   },
+   {
+    "name": "Alfredo Rondán",
+    "role": "amigo de infancia de Marset asesinado en 2018; Marset fue indagado por el crimen",
+    "evidence": {
+     "t": "06:13",
+     "quote": "Alfredo Rondán, un amigo de su infancia, fue citado a un encuentro en la rambla y apareció asesinado"
+    }
+   },
+   {
+    "name": "Gianina García Troche",
+    "role": "pareja de Marset, presa en Paraguay por lavado",
+    "evidence": {
+     "t": "07:45",
+     "quote": "el 75% al nombre de su pareja, Gianina García Troche"
+    }
+   },
+   {
+    "name": "Miguel Ángel Insfrán Galeano",
+    "role": "alias Tío Rico, socio paraguayo de Marset; señalado como el que transmitió la orden de matar a Pecci",
+    "evidence": {
+     "t": "08:15",
+     "quote": "conoció a Miguel Ángel Insfrán Galeano, alias Tío Rico, un operador paraguayo con su propia estructura"
+    }
+   },
+   {
+    "name": "José Insfrán",
+    "role": "pastor evangélico, hermano de Tío Rico; su centro religioso en Curuguaty lavaba dinero según la fiscalía",
+    "evidence": {
+     "t": "08:15",
+     "quote": "el hermano de Tío Rico, José Insfrán, un pastor evangélico"
+    }
+   },
+   {
+    "name": "Erico Galeano",
+    "role": "presidente del Deportivo Capiatá que fichó a Marset; luego senador condenado a 13 años por lavado",
+    "evidence": {
+     "t": "38:37",
+     "quote": "Eric Galiano, el presidente del Deportivo Capiatá que le dio la camiseta a Marset, llegó a senador"
+    }
+   },
+   {
+    "name": "Jorge Núñez",
+    "role": "técnico del Deportivo Capiatá",
+    "evidence": {
+     "t": "10:18",
+     "quote": "El técnico Jorge Núñez confesaría años después al Washington Post"
+    }
+   },
+   {
+    "name": "Mauricio Schwarzman",
+    "role": "falsificador de documentos de la organización, asesinado en Asunción en 2021",
+    "evidence": {
+     "t": "11:50",
+     "quote": "asesinaron a Mauricio Schwarzman, el hombre de la organización que gestionaba los documentos"
+    }
+   },
+   {
+    "name": "Guillermo Maciel",
+    "role": "subsecretario del Interior de Uruguay que advirtió por chat que Marset era un narco peligroso; renunció",
+    "evidence": {
+     "t": "12:50",
+     "quote": "el subsecretario del Interior, Guillermo Maciel, le escribe a la vicecanciller"
+    }
+   },
+   {
+    "name": "Carolina Ache",
+    "role": "vicecanciller de Uruguay durante el trámite del pasaporte; protocolizó los chats y renunció",
+    "evidence": {
+     "t": "29:24",
+     "quote": "Un mes después se publicaron los chats donde se alertaba que Marset era un narco muy peligroso y pesado y Carolina Ache renunció."
+    }
+   },
+   {
+    "name": "Alejandro Balbi",
+    "role": "abogado uruguayo de Marset que retiró el pasaporte",
+    "evidence": {
+     "t": "13:20",
+     "quote": "su abogado uruguayo Alejandro Balbi lo retire"
+    }
+   },
+   {
+    "name": "Fiorella Prato",
+    "role": "cónsul uruguaya en Emiratos que atendió a Marset",
+    "evidence": {
+     "t": "23:12",
+     "quote": "Y hablé con Fiorella Prato."
+    }
+   },
+   {
+    "name": "Marcelo Pecci",
+    "role": "fiscal antimafia paraguayo detrás de A Ultranza PY, asesinado en su luna de miel",
+    "evidence": {
+     "t": "16:22",
+     "quote": "Marcelo Pecci, 45 años, el fiscal antimafia más conocido de Paraguay"
+    }
+   },
+   {
+    "name": "Claudia Aguilera",
+    "role": "periodista, esposa de Marcelo Pecci, testigo del asesinato",
+    "evidence": {
+     "t": "16:22",
+     "quote": "Se casó con Claudia Aguilera, periodista"
+    }
+   },
+   {
+    "name": "Marisol Londoño",
+    "role": "marcadora en el asesinato de Pecci",
+    "evidence": {
+     "t": "16:53",
+     "quote": "de Marisol Londoño y Cristian Camilo Bedoya, también quedaron evidenciados en videos del hotel"
+    }
+   },
+   {
+    "name": "Cristian Camilo Bedoya",
+    "role": "marcador en el asesinato de Pecci, hijo de Marisol Londoño",
+    "evidence": {
+     "t": "16:53",
+     "quote": "de Marisol Londoño y Cristian Camilo Bedoya"
+    }
+   },
+   {
+    "name": "Francisco Correa",
+    "role": "coordinador del asesinato de Pecci y testigo clave, asesinado en la cárcel La Picota en 2025",
+    "evidence": {
+     "t": "18:24",
+     "quote": "llamado Francisco Correa, dijo que el encargo de asesinato venía de una de las redes más grandes"
+    }
+   },
+   {
+    "name": "Eduardo del Castillo",
+    "role": "ministro de Gobierno de Bolivia humillado por la fuga de Marset en 2023",
+    "evidence": {
+     "t": "21:12",
+     "quote": "llamó burro y corrupto al ministro de gobierno Eduardo del Castillo"
+    }
+   },
+   {
+    "name": "Patricia Martín",
+    "role": "periodista de Santo y Seña que entrevistó a Marset siendo prófugo",
+    "evidence": {
+     "t": "22:42",
+     "quote": "Patricia Martín, periodista del programa uruguayo Santo y Seña, voló a Asunción"
+    }
+   },
+   {
+    "name": "Francisco Bustillo",
+    "role": "canciller de Uruguay grabado pidiendo a Ache que perdiera el celular; renunció",
+    "evidence": {
+     "t": "27:19",
+     "quote": "el canciller Francisco Bustillo le dijo a H por audio una frase que no sabía que estaba siendo grabada"
+    }
+   },
+   {
+    "name": "Roberto Lafluf",
+    "role": "asesor presidencial uruguayo que pidió borrar los chats; renunció",
+    "evidence": {
+     "t": "29:24",
+     "quote": "el asesor presidencial Roberto Lafluf le pidió borrar las conversaciones"
+    }
+   },
+   {
+    "name": "Luis Alberto Heber",
+    "role": "ministro del Interior de Uruguay que renunció por el caso del pasaporte",
+    "evidence": {
+     "t": "29:54",
+     "quote": "aceptó las renuncias del ministro del Interior Luis Alberto Heber"
+    }
+   },
+   {
+    "name": "Federico Santoro",
+    "role": "tesorero uruguayo de Marset, condenado a 15 años en Estados Unidos",
+    "evidence": {
+     "t": "30:57",
+     "quote": "el tesorero uruguayo de Marset, Federico Santoro, extraditado a Estados Unidos"
+    }
+   },
+   {
+    "name": "Mónica Ferrero",
+    "role": "fiscal de corte de Uruguay cuya casa fue atacada en 2025; EE.UU. le atribuye la orden a Marset",
+    "evidence": {
+     "t": "31:57",
+     "quote": "un ataque a tiros y con una granada contra la casa de la fiscal de corte Mónica Ferrero"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "4,5 toneladas de cocaína incautadas en Hamburgo en 2019, la mayor incautación individual de la historia de Alemania hasta ese momento",
+    "evidence": {
+     "t": "02:41",
+     "quote": "convirtiéndose en la mayor incautación individual de la historia de Alemania hasta ese momento"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Operación A Ultranza PY (22/02/2022), el operativo antidrogas más grande de la historia de Paraguay",
+    "evidence": {
+     "t": "13:51",
+     "quote": "Paraguay despertó con el operativo antidrogas más grande de su historia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Entrevista a Marset prófugo en Santo y Seña (noviembre 2023), emitida en dos programas",
+    "evidence": {
+     "t": "22:42",
+     "quote": "una entrevista cara a cara que llenó dos programas enteros"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Estados Unidos ofreció 2 millones de dólares de recompensa y puso a Marset en la lista de los más buscados de la DEA (2025)",
+    "evidence": {
+     "t": "31:27",
+     "quote": "lo subió a la lista de los más buscados de la DEA y puso 2 millones de dólares de recompensa"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Juicio por jurados en Alexandria, Virginia, agendado para el 11 de enero de 2027",
+    "evidence": {
+     "t": "37:35",
+     "quote": "El juicio por jurados está agendado para el 11 de enero de 2027"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Asesinato del fiscal Marcelo Pecci en Barú (2022)",
+    "relation": "Crimen atribuido a la red de Marset y Tío Rico; nadie fue acusado formalmente como autor intelectual",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:24",
+     "quote": "el presidente colombiano señaló públicamente al jefe de esa red, Sebastián Marset"
+    }
+   },
+   {
+    "subject": "Fuga de Rocco Morabito de la Cárcel Central de Montevideo (2019)",
+    "relation": "Muestra cómo Uruguay se volvió base del narcotráfico internacional en los mismos años en que Marset armó su red",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:42",
+     "quote": "también se había escapado de la cárcel central el preso más pesado que tenía Uruguay, Rocco Morabito"
+    }
+   },
+   {
+    "subject": "Caso Nexus (Paraguay)",
+    "relation": "Audios de esa causa narco revelaron los 300.000 dólares pagados para que Capiatá fichara a Marset",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:18",
+     "quote": "unos audios del caso Nexus, otra causa narco paraguaya, iba a revelar la cifra completa"
+    }
+   },
+   {
+    "subject": "Primer Comando da Capital (PCC)",
+    "relation": "Marset armó su red internacional con presos del PCC en el penal de Libertad; en 2026 presos del PCC intentaron matar a Tío Rico",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:42",
+     "quote": "Marset se relacionó con presos del PCC, el Primero Comando da Capital"
+    }
+   },
+   {
+    "subject": "Ataque a la casa de la fiscal Mónica Ferrero (2025)",
+    "relation": "La acusación de Estados Unidos le atribuye a Marset la orden del ataque",
+    "self_reference": false,
+    "evidence": {
+     "t": "31:57",
+     "quote": "la acusación estadounidense terminó atribuyéndole a él la orden"
+    }
+   },
+   {
+    "subject": "Pablo Escobar",
+    "relation": "La DEA comparó a Marset con él, y Marset aparece junto a Escobar en el cuadro que le secuestraron",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:31",
+     "quote": "la DEA lo definió como un Pablo Escobar de la era moderna"
+    }
+   },
+   {
+    "subject": "Joaquín 'El Chapo' Guzmán",
+    "relation": "Aparece en el cuadro de Marset y lo condenó el mismo sistema judicial estadounidense que lo va a juzgar a él",
+    "self_reference": false,
+    "evidence": {
+     "t": "39:37",
+     "quote": "el Chapo cumple perpetua en una cárcel de máxima seguridad de Estados Unidos, condenado por el mismo sistema judicial"
+    }
+   }
+  ],
+  "doubts": "Varios nombres vienen deformados por el subtitulado y los corregí: \"Carolina H\" es Carolina Ache; \"Érico/Eric Galiano\" es Erico Galeano; \"Biseta\" es Villeta; \"Aultranza Py\" es A Ultranza PY; \"Zaquir Marset\" parece ser \"tanto Marset\"; \"bandera del PSC\" es PCC; \"Luis Paula Morim Santos\" es Luis Paulo Amorim Santos. Siguen dudosos: el alias boliviano \"Gabriel de Souza Beumer\", el edificio \"Palacio de de Patos\" y el grupo \"el Gucci\". La pareja aparece como Gianina y como Yanina. El video nombra a la fiscal Ferrero y también Ferreiro. Marset nació el 10 de abril y la fiesta de los 30 fue el 11 de abril. Tomé como inicio 2018, cuando sale de la cárcel y arranca el período que cubre la acusación de EE.UU. (2018-2026). El hecho central podría ubicarse en otra fecha. El video dice que Tony Montana es de El Padrino; en realidad es de Scarface. No nombra al presidente colombiano que señaló a Marset ni al nuevo presidente boliviano.",
+  "status": "en_curso",
+  "status_note": "Marset está preso en Alexandria (Virginia), se declaró no culpable y el juicio por jurados está fijado para enero de 2027. Por el crimen de Pecci no hay ningún acusado como autor intelectual.",
+  "mentioned_people": [
+   {
+    "name": "Luis Lacalle Pou",
+    "context": "presidente de Uruguay durante el escándalo del pasaporte"
+   },
+   {
+    "name": "Yamandú Orsi",
+    "context": "ganó el balotaje de 2024 en Uruguay"
+   },
+   {
+    "name": "Carlos Mata",
+    "context": "nombrado en el audio de Bustillo como posible intermediario"
+   },
+   {
+    "name": "Romeo Santos",
+    "context": "artista que llevó a Paraguay la productora de Marset"
+   },
+   {
+    "name": "Farruko",
+    "context": "hizo promociones con la productora de Marset"
+   },
+   {
+    "name": "Juanes",
+    "context": "hizo promociones con la productora de Marset"
+   },
+   {
+    "name": "David Beckham",
+    "context": "Marset eligió el número 23 en su honor"
+   },
+   {
+    "name": "Roberto Suárez Gómez",
+    "context": "narco boliviano pintado en el cuadro de Marset"
+   },
+   {
+    "name": "Gerardo Nieto",
+    "context": "tocó en la fiesta de cumpleaños de Marset"
+   }
+  ]
+ }
+}

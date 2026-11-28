@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "video_id": "NKc02n6VZRU",
+  "video_title": "Historias Innecesarias: Jeffrey Dahmer",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e36bc6dd200197f1",
+  "transcript_words": 1549,
+  "seconds": 29.6,
+  "cost_usd_list": null,
+  "input_tokens": 4687,
+  "output_tokens": 1571,
+  "extracted_at": "2026-11-26T21:54:25"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Jeffrey Dahmer",
+  "category": "crimen",
+  "summary": "Jeffrey Dahmer asesinó a numerosos hombres y jóvenes en Wisconsin, y ocultó sus crímenes durante años. Fue detenido en 1991 tras escapar una víctima; recibió varias cadenas perpetuas y murió en prisión en 1994.",
+  "start": {
+   "value": "1978",
+   "precision": "aproximada",
+   "evidence": {
+    "t": "01:02",
+    "quote": "A los 18 se mudó a un departamento en Milwaukee."
+   }
+  },
+  "end": {
+   "value": "1994-11",
+   "precision": "mes",
+   "evidence": {
+    "t": "06:40",
+    "quote": "En noviembre del 94 [...] Jeffrey murió en camino al hospital."
+   }
+  },
+  "end_label": "Muerte en prisión",
+  "places": [
+   {
+    "name": "Milwaukee",
+    "region": "Wisconsin",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Ohio",
+    "region": "Ohio",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jeffrey Dahmer",
+    "role": "Asesino serial condenado por los homicidios",
+    "evidence": {
+     "t": "05:39",
+     "quote": "El jurado lo declaró mentalmente sano y [...] fue sentenciado a 15 cadenas perpetuas."
+    }
+   },
+   {
+    "name": "Steven Hicks",
+    "role": "Primera víctima de Dahmer",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Jeffrey encontró a Steven Hicks haciendo dedo en la autopista."
+    }
+   },
+   {
+    "name": "Steven Tuomi",
+    "role": "Víctima de Dahmer",
+    "evidence": {
+     "t": "02:35",
+     "quote": "En 1987 [...] conoció a Steven Tuomi en un bar."
+    }
+   },
+   {
+    "name": "Konerak Sinthasomphone",
+    "role": "Víctima de Dahmer que logró escapar temporalmente y fue devuelta a su departamento por la policía",
+    "evidence": {
+     "t": "04:39",
+     "quote": "El joven logró escapar cuando Dahmer salió a comprar alcohol."
+    }
+   },
+   {
+    "name": "Tracy Edwards",
+    "role": "Última víctima de Dahmer, que escapó y alertó a la policía",
+    "evidence": {
+     "t": "05:09",
+     "quote": "Tracy Edwards, su última víctima, consiguió huir esposado."
+    }
+   },
+   {
+    "name": "Christopher Scarver",
+    "role": "Preso que golpeó mortalmente a Dahmer",
+    "evidence": {
+     "t": "06:40",
+     "quote": "Scarver dijo que golpeó dos veces a Dahmer en la cabeza con una pesa."
+    }
+   },
+   {
+    "name": "Jesse Anderson",
+    "role": "Preso que murió tras la pelea en la que fue herido Dahmer",
+    "evidence": {
+     "t": "06:40",
+     "quote": "Dahmer y Anderson terminaron muy heridos."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Ed Gein",
+    "relation": "El narrador lo compara con Dahmer al explicar qué lo llevó a investigar este caso.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Dije que Ed Gein parecía el asesino más cruel que había."
+    }
+   },
+   {
+    "subject": "Ted Bundy",
+    "relation": "El narrador incluye una grabación de Bundy como cierre de una temporada centrada principalmente en asesinos seriales.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:41",
+     "quote": "Les dejo una grabación de Ted Bundy, uno de los primeros asesinos seriales."
+    }
+   }
+  ],
+  "doubts": "La transcripción deforma algunos nombres y apellidos; se normalizaron como Jeffrey Dahmer, Steven Tuomi y Konerak Sinthasomphone. El año del primer homicidio no se dice explícitamente: se estima alrededor de 1978 a partir de que Dahmer tenía 18 años.",
+  "status": "resuelto",
+  "status_note": "Dahmer fue condenado a 15 cadenas perpetuas; murió en prisión en 1994.",
+  "mentioned_people": [
+   {
+    "name": "Lionel Dahmer",
+    "context": "Padre de Jeffrey Dahmer."
+   },
+   {
+    "name": "Joyce Flint",
+    "context": "Madre de Jeffrey Dahmer."
+   }
+  ]
+ }
+}

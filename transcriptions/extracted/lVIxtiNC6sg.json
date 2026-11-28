@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "video_id": "lVIxtiNC6sg",
+  "video_title": "Historias Innecesarias: Incendio en la Discoteca Utopia",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "db6fcdae211bb921",
+  "transcript_words": 3490,
+  "seconds": 26.2,
+  "cost_usd_list": null,
+  "input_tokens": 7768,
+  "output_tokens": 2894,
+  "extracted_at": "2026-11-26T20:13:41"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Incendio en la discoteca Utopía",
+  "category": "catastrofe",
+  "summary": "Durante una fiesta temática en una exclusiva discoteca de Lima, un espectáculo con fuego y animales salvajes desató un incendio incontrolable. La falta de medidas básicas de seguridad y la sobreventa de entradas provocaron la muerte por asfixia de 29 jóvenes. Los familiares emprendieron una larga batalla judicial contra los administradores y accionistas del local.",
+  "start": {
+   "value": "2002-07-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 20 de julio de 2002, cuando las luces de la discoteca Utopía ubicada en Lima, Perú, se apagaron de golpe, las más de 1000 personas que estaban en la pista de baile comenzaron a buscar una salida desesperadamente."
+   }
+  },
+  "end": {
+   "value": "2020",
+   "precision": "año",
+   "evidence": {
+    "t": "17:54",
+    "quote": "Fue extraditado recién en 2020. 2 años demoraron los trámites para devolverlo a su país para cumplir una condena de apenas cuatro."
+   }
+  },
+  "end_label": "extradición de Edgar Paz Rabines",
+  "places": [
+   {
+    "name": "Discoteca Utopía (Centro Comercial Jockey Plaza)",
+    "region": "Lima",
+    "country": "Perú",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Roberto Ferreiros",
+    "role": "barman y malabarista que inició el fuego",
+    "evidence": {
+     "t": "03:04",
+     "quote": "Además de los animales enjaulados, la organización de utopía contrató a Roberto Ferreiros, un barman que ya había trabajado muchas veces con el circo Fuentes Gasca."
+    }
+   },
+   {
+    "name": "Percy North",
+    "role": "administrador de la discoteca Utopía",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Alan Asisolajov y Edgar Paz Rabines eran los principales accionistas, mientras que el administrador se llamaba Percy North."
+    }
+   },
+   {
+    "name": "Alan Azizollahoff Gate",
+    "role": "accionista principal y presidente del directorio de Utopía",
+    "evidence": {
+     "t": "18:25",
+     "quote": "Danasi Solajov, un judío sudafricano millonario, presidente del directorio de utopía, fugó del Perú al día siguiente de la tragedia."
+    }
+   },
+   {
+    "name": "Edgar Paz Rabines",
+    "role": "accionista principal de la discoteca Utopía",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Alan Asisolajov y Edgar Paz Rabines eran los principales accionistas, mientras que el administrador se llamaba Percy North."
+    }
+   },
+   {
+    "name": "Fahed Mitre",
+    "role": "cantante y accionista minoritario de la discoteca absuelto por la justicia",
+    "evidence": {
+     "t": "16:20",
+     "quote": "Por su parte, el cantante Faet Mitre fue uno de los acusados con perfil previo más alto. Además de ser un reconocido cantante y compositor, era accionista en la disco. Fue considerado inocente."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Utopía, la película (2018)",
+    "evidence": {
+     "t": "09:41",
+     "quote": "Finalmente tuvieron la oportunidad de hacerlo al colaborar con una película de Netflix basada en la tragedia. Ahí muchos padres y madres pudieron reconstruir los últimos minutos junto a sus hijos."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Tragedia de Cromañón (2004)",
+    "relation": "Se compara como otra catástrofe emblemática en un local bailable por negligencia e incendio en América Latina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:11",
+     "quote": "En Argentina, la llamada masacre de Cromañón acaba de cumplir 20 años y tuvo un precedente en 1993 con el incendio de Kavies."
+    }
+   },
+   {
+    "subject": "Incendio del boliche Kheyvis (1993)",
+    "relation": "Se menciona como antecedente de tragedias en discotecas por fuego y negligencia en Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:11",
+     "quote": "En Argentina, la llamada masacre de Cromañón acaba de cumplir 20 años y tuvo un precedente en 1993 con el incendio de Kavies."
+    }
+   },
+   {
+    "subject": "Incendio de la discoteca Lobohombo (2000)",
+    "relation": "Tragedia similar citada en locales nocturnos latinoamericanos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:11",
+     "quote": "Tragedias similares se han registrado en Quito, Ecuador, la célebre discoteca Lobombo en México de F e incluso el mismo año del incendio de utopía hubo otro hecho prácticamente calcado."
+    }
+   },
+   {
+    "subject": "Incendio en el club nocturno La Guajira (2002)",
+    "relation": "Tragedia ocurrida el mismo año que Utopía bajo circunstancias similares en Venezuela.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:11",
+     "quote": "e incluso el mismo año del incendio de utopía hubo otro hecho prácticamente calcado en el club nocturno La Guajira en Venezuela."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe erróneamente 'Hocky Plaza' por Jockey Plaza, 'Asisolajov' por Azizollahoff, 'Faet Mitre' por Fahed Mitre, 'Kavies' por Kheyvis y 'Lobombo' por Lobohombo.",
+  "status": "resuelto",
+  "status_note": "Hubo condenas efectivas para el barman Roberto Ferreiros, el administrador Percy North y el accionista Edgar Paz Rabines tras ser extraditado en 2020, aunque el socio Alan Azizollahoff permanece prófugo.",
+  "mentioned_people": [
+   {
+    "name": "Hugo Boss",
+    "context": "Marca de la fragancia masculina cuyo lanzamiento inspiró la temática de la fiesta."
+   }
+  ]
+ }
+}

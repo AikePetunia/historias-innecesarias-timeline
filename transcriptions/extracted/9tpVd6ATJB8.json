@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "video_id": "9tpVd6ATJB8",
+  "video_title": "El DÍA del...INODORO?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e9ac69748e93ec23",
+  "transcript_words": 1311,
+  "seconds": 18.1,
+  "cost_usd_list": null,
+  "input_tokens": 4478,
+  "output_tokens": 2095,
+  "extracted_at": "2026-11-26T20:41:32"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Día Mundial del Inodoro y evolución del retrete",
+  "category": "curiosidad",
+  "summary": "Un repaso histórico sobre cómo la humanidad gestionó sus desechos desde la antigua Roma hasta las innovaciones sanitarias del siglo XIX en Gran Bretaña. Asimismo, aborda la instauración del Día Mundial del Inodoro por parte de la ONU para concientizar sobre la crisis de saneamiento que aún afecta a miles de millones de personas.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "05:05",
+    "quote": "por eso la onu decretó que cada 19 de noviembre es el día mundial del inodoro"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "05:05",
+    "quote": "se pusieron como objetivo que todo el mundo para el 2030 tenga acceso a un inodoro"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Alexander Cumming",
+    "role": "relojero e inventor que patentó el sifón en forma de S en 1775",
+    "evidence": {
+     "t": "02:02",
+     "quote": "sanders gaming mejor y aún más ese inodoro y en pocas palabras inventó lo más cercano al inodoro que conocemos actualmente lo patentó en 1775"
+    }
+   },
+   {
+    "name": "Joseph Bramah",
+    "role": "inventor que rediseñó las válvulas y mejoró la cisterna en 1778",
+    "evidence": {
+     "t": "02:33",
+     "quote": "tiempo después apareció el jousef brama un hombre que instalaba algunos de estos inodoros de cummins y fue notando las fallas que éstos tenían"
+    }
+   },
+   {
+    "name": "Albert Giblin",
+    "role": "inventor que perfeccionó el diseño en 1819",
+    "evidence": {
+     "t": "03:03",
+     "quote": "en 1819 alberti dribling y no haciéndolo mucho más similar al que conocemos actualmente"
+    }
+   },
+   {
+    "name": "Thomas Twyford",
+    "role": "fabricante que introdujo los inodoros íntegramente de cerámica en 1849",
+    "evidence": {
+     "t": "03:03",
+     "quote": "en 1849 tomás twyford creó los primeros inodoros de cerámica"
+    }
+   },
+   {
+    "name": "Thomas Crapper",
+    "role": "fontanero que patentó el sistema de flotante en 1880",
+    "evidence": {
+     "t": "03:33",
+     "quote": "en 1880 tomás crater inventó el flotante ese coso que como el nombre indica se mantiene a flote y hace que se cierra automáticamente el flujo de agua"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "Varios nombres propios aparecen deformados por el reconocimiento de voz: 'sanders gaming' por Alexander Cumming, 'jousef brama' por Joseph Bramah, 'alberti dribling' por Albert Giblin y 'tomás crater' por Thomas Crapper.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Isabel I de Inglaterra",
+    "context": "reina a quien su ahijado le presentó un primer diseño de inodoro con depósito en 1596"
+   }
+  ]
+ }
+}

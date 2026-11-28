@@ -1,0 +1,75 @@
+{
+ "meta": {
+  "video_id": "QyQSU72GzVw",
+  "video_title": "MISMO ADN en más de 40 CRIMENES",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3057e0945a21144f",
+  "transcript_words": 1333,
+  "seconds": 17.2,
+  "cost_usd_list": null,
+  "input_tokens": 4472,
+  "output_tokens": 1799,
+  "extracted_at": "2026-11-26T20:47:36"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El fantasma de Heilbronn",
+  "category": "crimen",
+  "summary": "Durante más de quince años, la policía europea rastreó a una supuesta asesina serial cuyo perfil genético aparecía en decenas de escenas del crimen en distintos países. La exhaustiva búsqueda dio un giro insólito cuando se descubrió el verdadero origen de las muestras periciales.",
+  "start": {
+   "value": "1993-05-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "25 de mayo de 1993 unos vecinos llaman a la policía porque una señora anciana que vivía ahí cerca hace muchos días que no contestaba"
+   }
+  },
+  "end": {
+   "value": "2009-12",
+   "precision": "mes",
+   "evidence": {
+    "t": "05:05",
+    "quote": "hasta que en diciembre de 2009 la policía alemana publicó un comunicado que es quizás el más vergonzoso de su historia la misteriosa y peligrosísima asesina serial jamás existió"
+   }
+  },
+  "end_label": "comunicado policial",
+  "places": [
+   {
+    "name": "Alemania",
+    "region": "",
+    "country": "Alemania",
+    "main": true
+   },
+   {
+    "name": "Francia",
+    "region": "",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Austria",
+    "region": "",
+    "country": "Austria",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Michèle Kiesewetter",
+    "role": "oficial de policía alemana asesinada en 2007",
+    "evidence": {
+     "t": "03:34",
+     "quote": "abril 2007 una oficial alemana llamada michelle case western muere en un extraño accidente y todo parecería indicar que fue un asesinato"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado automático transcribió el nombre de la oficial asesinada como «michelle case western», en referencia a Michèle Kiesewetter.",
+  "status": "resuelto",
+  "status_note": "Se esclareció que no existía tal asesina serial, sino que las muestras fueron contaminadas durante la fabricación de los hisopos por una operaria.",
+  "mentioned_people": []
+ }
+}

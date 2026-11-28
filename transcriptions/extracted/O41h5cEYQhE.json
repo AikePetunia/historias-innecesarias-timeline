@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "video_id": "O41h5cEYQhE",
+  "video_title": "Historias Innecesarias: Abel Guzman - El crimen de la peluquería Verdini",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a4f91ef02b04ebe2",
+  "transcript_words": 3875,
+  "seconds": 21.1,
+  "cost_usd_list": null,
+  "input_tokens": 7697,
+  "output_tokens": 2758,
+  "extracted_at": "2026-11-26T20:21:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El crimen de la peluquería Verdini",
+  "category": "crimen",
+  "summary": "Tras una discusión laboral al cierre de una peluquería en Recoleta, un empleado mató de un tiro en la cabeza a su compañero de trabajo frente a sus colegas y al dueño del local. El agresor escapó por una ventana y logró mantenerse prófugo durante más de dos meses hasta ser delatado y detenido en el conurbano bonaerense.",
+  "start": {
+   "value": "2024-03-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 20 de marzo de 2024 había sido un día habitual en la sucursal de la peluquería Verdini ubicada en el barrio Recoleta en Buenos Aires, Argentina."
+   }
+  },
+  "end": {
+   "value": "2024-06-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "18:59",
+    "quote": "El 12 de junio de 2024 el juez de instrucción Javier Sánchez Sarmiento concluyó la investigación y anunció que el caso se elevará a juicio oral y público."
+   }
+  },
+  "end_label": "elevación a juicio",
+  "places": [
+   {
+    "name": "Recoleta",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Moreno",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Abel Guzmán",
+    "role": "colorista de la peluquería Verdini y autor del homicidio",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Guzmán sacó un arma de su cintura y abrió fuego contra uno de sus compañeros de trabajo Germán Gabriel Medina."
+    }
+   },
+   {
+    "name": "Germán Gabriel Medina",
+    "role": "colorista de la peluquería Verdini y víctima del homicidio",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Abrió fuego contra uno de sus compañeros de trabajo Germán Gabriel Medina. [...] Fue un disparo certero a la cabeza."
+    }
+   },
+   {
+    "name": "Facundo Verdini",
+    "role": "dueño de la cadena de peluquerías Verdini y testigo presencial",
+    "evidence": {
+     "t": "05:06",
+     "quote": "Guzmán, de 43 años y una amplia trayectoria en el rubro del estilismo, era el hombre de confianza de Facundo Verdini, dueño de la cadena de peluquerías."
+    }
+   },
+   {
+    "name": "Javier Sánchez Sarmiento",
+    "role": "juez de instrucción a cargo del Juzgado Nacional en lo Criminal y Correccional N° 48",
+    "evidence": {
+     "t": "04:04",
+     "quote": "La investigación quedó a manos del Juzgado Nacional en lo Criminal y Correccional número 48 a cargo del doctor Sánchez Sarmiento."
+    }
+   },
+   {
+    "name": "Alejandro Cipolla",
+    "role": "abogado de Facundo Verdini",
+    "evidence": {
+     "t": "12:46",
+     "quote": "El abogado de Verdini, Alejandro Cipolla, solicitó custodia para el empresario."
+    }
+   },
+   {
+    "name": "Héctor Costa",
+    "role": "abogado defensor inicial de Abel Guzmán",
+    "evidence": {
+     "t": "19:29",
+     "quote": "En un principio al acusado lo representaba Héctor Costa, quien protagonizó un intercambio bastante polémico con los periodistas."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "El robo del siglo (2006)",
+    "relation": "Uno de los autores del asalto al Banco Río de Acassuso opinó públicamente sobre la fuga de Guzmán mientras estaba prófugo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:46",
+     "quote": "En paralelo, hasta Vitette Sellanes, uno de los autores del robo del siglo, opinaba del tema."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "en_curso",
+  "status_note": "Guzmán fue capturado tras dos meses prófugo, procesado con prisión preventiva y la causa fue elevada a juicio oral.",
+  "mentioned_people": [
+   {
+    "name": "Luis Mario Vitette Sellanes",
+    "context": "asaltante del Robo del Siglo que opinó en redes sobre la facilidad de Guzmán para esconderse siendo inexperto"
+   }
+  ]
+ }
+}

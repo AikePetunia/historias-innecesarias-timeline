@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "video_id": "ou918Mt4sDU",
+  "video_title": "Historias Innecesarias: Yiya y Petiso",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "327dda5b833e9e24",
+  "transcript_words": 1294,
+  "seconds": 23.0,
+  "cost_usd_list": null,
+  "input_tokens": 4163,
+  "output_tokens": 1211,
+  "extracted_at": "2026-11-26T21:55:49"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Yiya Murano y el Petiso Orejudo",
+  "category": "crimen",
+  "summary": "El video reúne dos casos de la historia criminal argentina: los envenenamientos atribuidos a Yiya Murano y los crímenes cometidos por Cayetano Santos Godino. Repasa sus víctimas, detenciones y destinos posteriores.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "vamos a hablar de risa murano"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "vamos a hablar de risa murano"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Montserrat",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ushuaia",
+    "region": "Tierra del Fuego",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Yiya Murano",
+    "role": "condenada por envenenar a amigas y conocida como la envenenadora de Montserrat",
+    "evidence": {
+     "t": "01:31",
+     "quote": "la policía detiene a [...] Murano"
+    }
+   },
+   {
+    "name": "Nilda Gamba",
+    "role": "amiga de Yiya Murano y víctima de envenenamiento",
+    "evidence": {
+     "t": "00:31",
+     "quote": "un 10 de febrero de 1979 [...] una amiga de ella"
+    }
+   },
+   {
+    "name": "Lelia Formisano",
+    "role": "amiga de Yiya Murano y víctima de envenenamiento",
+    "evidence": {
+     "t": "01:01",
+     "quote": "chicha formisano tomaron el té"
+    }
+   },
+   {
+    "name": "Cayetano Santos Godino",
+    "role": "asesino serial conocido como el Petiso Orejudo",
+    "evidence": {
+     "t": "02:32",
+     "quote": "cayetano santos godín o más conocido como el petiso orejudo"
+    }
+   },
+   {
+    "name": "Jesualdo Giordano",
+    "role": "niño asesinado por Cayetano Santos Godino",
+    "evidence": {
+     "t": "04:34",
+     "quote": "a un niño de tres años llamado [...] giordano"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado de algunos nombres está deformado. Se interpretan «risa murano» como Yiya Murano, «mil da gamba» como Nilda Gamba y «sexual 2 giordano» como Jesualdo Giordano. La tercera amiga aparece como «Mima Venturini», pero el nombre no se distingue con seguridad.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Mirtha Legrand",
+    "context": "El video cuenta que entrevistó a Yiya Murano después de su liberación."
+   },
+   {
+    "name": "Carlos Robledo Puch",
+    "context": "Se lo menciona al comienzo como otro asesino cuya historia es conocida por una película."
+   }
+  ]
+ }
+}

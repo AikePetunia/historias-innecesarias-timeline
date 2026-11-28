@@ -1,0 +1,214 @@
+{
+ "meta": {
+  "video_id": "1YM5u653Od0",
+  "video_title": "Historias Innecesarias: Sebastián Bordon",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e543ec5182fa10f4",
+  "transcript_words": 2342,
+  "seconds": 27.1,
+  "cost_usd_list": null,
+  "input_tokens": 5886,
+  "output_tokens": 3281,
+  "extracted_at": "2026-11-26T20:41:33"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso de Sebastián Bordón",
+  "category": "crimen",
+  "summary": "Durante su viaje de egresados en Mendoza, un estudiante bonaerense de 18 años sufrió una crisis nerviosa y quedó bajo custodia policial en un destacamento. Tras intentar escapar, efectivos policiales lo golpearon brutalmente, lo mantuvieron cautivo agonizando y armaron una red de falsos testimonios para encubrir su muerte.",
+  "start": {
+   "value": "1997-10-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:04",
+    "quote": "El 2 de octubre de 1997 por la mañana Sebastián le dice a la policía que quería volver con sus compañeros."
+   }
+  },
+  "end": {
+   "value": "2000",
+   "precision": "año",
+   "evidence": {
+    "t": "10:15",
+    "quote": "El juicio por el homicidio de Sebastián empezó en agosto de 2000 y duró cinco meses, fue el juicio más largo en la historia de Mendoza."
+   }
+  },
+  "end_label": "condena judicial",
+  "places": [
+   {
+    "name": "El Nihuil, San Rafael",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "El Sosneado, Malargüe",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cañón del Atuel",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Moreno",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sebastián Bordón",
+    "role": "víctima, estudiante secundario",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Sebastián Bordón nació un 11 de octubre de 1978 en plena dictadura militar argentina en Moreno, Buenos Aires."
+    }
+   },
+   {
+    "name": "Carlos Plácido Escobar",
+    "role": "comisario del destacamento de El Sosneado",
+    "evidence": {
+     "t": "02:04",
+     "quote": "y dejarlo a cargo del comisario Carlos Plácido Escobar. Sus compañeros y las docentes continúan el viaje y Escobar lleva a Sebastián hasta el destacamento del Nihuil."
+    }
+   },
+   {
+    "name": "Esteban Merelo",
+    "role": "cabo de la policía de Mendoza que custodiaba a Sebastián",
+    "evidence": {
+     "t": "02:34",
+     "quote": "Sebastián golpeó al policía que lo estaba vigilando, Esteban Merelo, y salió corriendo rápidamente."
+    }
+   },
+   {
+    "name": "Daniel Gómez",
+    "role": "oficial de la policía de Mendoza condenado por la golpiza y abandono",
+    "evidence": {
+     "t": "02:34",
+     "quote": "Atrás de él salen en un patrullero los oficiales Abelardo Cubillos, Daniel Gómez y Roberto Huallpa."
+    }
+   },
+   {
+    "name": "Abelardo Cubillos",
+    "role": "oficial de la policía de Mendoza condenado por lesiones graves y abandono",
+    "evidence": {
+     "t": "02:34",
+     "quote": "Atrás de él salen en un patrullero los oficiales Abelardo Cubillos, Daniel Gómez y Roberto Huallpa."
+    }
+   },
+   {
+    "name": "Roberto Huallpa",
+    "role": "oficial de la policía de Mendoza condenado por lesiones graves y abandono",
+    "evidence": {
+     "t": "02:34",
+     "quote": "Atrás de él salen en un patrullero los oficiales Abelardo Cubillos, Daniel Gómez y Roberto Huallpa."
+    }
+   },
+   {
+    "name": "Hugo Trentini",
+    "role": "comisario de la policía de Mendoza condenado por homicidio",
+    "evidence": {
+     "t": "10:15",
+     "quote": "y luego lo escondieron con el permiso de su jefe, el comisario Hugo Trentini."
+    }
+   },
+   {
+    "name": "Juan de Dios Atencio",
+    "role": "comisario mayor de la policía de Mendoza investigado por encubrimiento",
+    "evidence": {
+     "t": "09:14",
+     "quote": "El 5 de octubre de 1998 procesan por encubrimiento al comisario mayor Atencio."
+    }
+   },
+   {
+    "name": "Amanda Ledesma",
+    "role": "parapsicóloga e informante policial condenada por encubrimiento como falsa testigo",
+    "evidence": {
+     "t": "03:37",
+     "quote": "La otra, la parapsicóloga Amanda Ledesma, una informante de la policía que también dijo que vio a Sebastián en San Luis."
+    }
+   },
+   {
+    "name": "Humberto Vega Jiménez",
+    "role": "camionero y falso testigo",
+    "evidence": {
+     "t": "03:37",
+     "quote": "Uno fue el camionero Humberto Vega Jiménez, que dijo que levantó al chico en la ruta y lo lleva fuera de la provincia."
+    }
+   },
+   {
+    "name": "Luis Bordón",
+    "role": "padre de la víctima",
+    "evidence": {
+     "t": "04:07",
+     "quote": "Mientras tanto todos lo seguían buscando. Su padre Luis recorría toda Mendoza en búsqueda de su hijo."
+    }
+   },
+   {
+    "name": "Miriam Medina",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "04:07",
+     "quote": "Y su madre Miriam, que estaba en Buenos Aires, iba a la casa de cada senador e intendente."
+    }
+   },
+   {
+    "name": "Ana María Brava",
+    "role": "docente a cargo del viaje de egresados",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Lo cierto es que a raíz de ese ataque las docentes a cargo, Ana María Brava y Patricia Mabel Hándula, decidieron llevarlo con un médico."
+    }
+   },
+   {
+    "name": "Patricia Mabel Hándula",
+    "role": "docente a cargo del viaje de egresados",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Las docentes a cargo Ana María Brava y Patricia Mabel Hándula decidieron llevarlo con un médico que le dio Valium."
+    }
+   },
+   {
+    "name": "Juan Cruz Poblete",
+    "role": "baquiano que guio la búsqueda a caballo hasta el hallazgo del cuerpo",
+    "evidence": {
+     "t": "05:38",
+     "quote": "Este lugareño, Juan Cruz Poblete, se ofreció a acompañarlos. Decidieron ir hacia donde había buitres volando en círculos."
+    }
+   },
+   {
+    "name": "Arturo Lafalla",
+    "role": "gobernador de Mendoza",
+    "evidence": {
+     "t": "06:39",
+     "quote": "El 13 de octubre el gobernador Arturo Lafalla ordenó un sumario administrativo y separa de sus cargos a los policías sospechados."
+    }
+   },
+   {
+    "name": "Alejandro Cazabán",
+    "role": "primer ministro de Justicia y Seguridad de Mendoza tras la reforma policial",
+    "evidence": {
+     "t": "09:45",
+     "quote": "El primero en asumir el cargo de ministro fue Alejandro Cazabán."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtítulo transcribe fonéticamente el apellido de la docente Patricia Mabel como 'hándal de' (su apellido real es Hándula). El apellido del comisario Trentini aparece desfigurado como '30 y', 'trending' y '31 y'.",
+  "status": "resuelto",
+  "status_note": "La justicia provincial condenó a penas de entre 10 y 15 años de prisión a los policías autores de la golpiza y abandono y al comisario a cargo, y con 2 años y medio a los encubridores.",
+  "mentioned_people": [
+   {
+    "name": "Mauro Viale",
+    "context": "Periodista conductor del programa de televisión en el que un vecino defendió al cabo Merelo al aire."
+   }
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "meta": {
+  "video_id": "IY1JtetEESk",
+  "video_title": "Historias Innecesarias: Clemente Vera  - Caso de las Turistas Francesas",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2457a833df1a2eef",
+  "transcript_words": 1797,
+  "seconds": 28.2,
+  "cost_usd_list": null,
+  "input_tokens": 5108,
+  "output_tokens": 3704,
+  "extracted_at": "2026-11-26T20:35:23"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso de las turistas francesas y la condena a Clemente Vera",
+  "category": "crimen",
+  "summary": "Cassandre Bouvier y Houria Moumni fueron halladas asesinadas en la reserva Quebrada de San Lorenzo en Salta. Tras un proceso irregular, Gustavo Lasi fue condenado y los otros acusados absueltos, pero un tribunal revocó la absolución del baquiano Clemente Vera y le dictó prisión perpetua, desatando reclamos de inocencia incluso por parte del padre de una de las víctimas.",
+  "start": {
+   "value": "2011-07-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "un atroz crimen ocurrido el 29 de julio de 2011 en esa fecha cassandre bouvier y houria mounmi dos estudiantes e investigadoras francesas fueron halladas muertas"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "10:28",
+    "quote": "la situación procesal de vera está en manos de la corte suprema de justicia de la nación que analiza un recurso de queja presentado en 2017"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Quebrada de San Lorenzo",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Salta",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Penal de Villa Las Rosas",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Santos Clemente Vera",
+    "role": "baquiano y jardinero acusado del crimen, absuelto en juicio oral y luego condenado a prisión perpetua",
+    "evidence": {
+     "t": "02:19",
+     "quote": "confesó el crimen y dijo que lo había hecho con dos cómplices daniel vilte y clemente vera quien casualmente durante semanas se encargó de ser el baquiano que guió a la policía"
+    }
+   },
+   {
+    "name": "Cassandre Bouvier",
+    "role": "víctima de violación y asesinato",
+    "evidence": {
+     "t": "00:31",
+     "quote": "cassandre bouvier y houria mounmi dos estudiantes e investigadoras francesas fueron halladas muertas en la reserva natural quebrada de san lorenzo"
+    }
+   },
+   {
+    "name": "Houria Moumni",
+    "role": "víctima de violación y asesinato",
+    "evidence": {
+     "t": "00:31",
+     "quote": "cassandre bouvier y houria mounmi dos estudiantes e investigadoras francesas fueron halladas muertas en la reserva natural quebrada de san lorenzo"
+    }
+   },
+   {
+    "name": "Gustavo Lasi",
+    "role": "condenado a 30 años de prisión por el crimen de las turistas francesas",
+    "evidence": {
+     "t": "03:19",
+     "quote": "condenaron a gustavo lasi a la pena de 30 años de prisión por la violación homicidio y robo de pertenencias de ambas jóvenes"
+    }
+   },
+   {
+    "name": "Daniel Vilte",
+    "role": "sospechoso absuelto en el juicio por el beneficio de la duda",
+    "evidence": {
+     "t": "03:50",
+     "quote": "los otros dos imputados daniel vilte y santos clemente vera fueron absueltos por el beneficio de la duda"
+    }
+   },
+   {
+    "name": "Jean-Michel Bouvier",
+    "role": "padre de Cassandre Bouvier, impulsor del pedido de liberación de Clemente Vera y reapertura de la investigación",
+    "evidence": {
+     "t": "07:24",
+     "quote": "el padre de cassandre bouvier comenzó desde ese momento a pedir por su liberación"
+    }
+   },
+   {
+    "name": "Néstor Píccolo",
+    "role": "comisario que investigó la inocencia de Vera y fue hallado muerto",
+    "evidence": {
+     "t": "08:27",
+     "quote": "el comisario néstor piccolo fue uno de los pocos en oponerse al juez cuando quiso cerrar el expediente fue el primero en investigar la inocencia de vera pero cuatro meses después... apareció muerto"
+    }
+   },
+   {
+    "name": "Manuel Garrido",
+    "role": "abogado y presidente de Innocence Project Argentina, patrocinante de Clemente Vera",
+    "evidence": {
+     "t": "10:28",
+     "quote": "el abogado manuel garrido presidente de innocence project esta presentación que ya obtuvo en junio de 2021 un dictamen parcialmente favorable"
+    }
+   },
+   {
+    "name": "José Humberto Vargas",
+    "role": "abogado defensor de Clemente Vera",
+    "evidence": {
+     "t": "10:28",
+     "quote": "un recurso de queja presentado en 2017 por su abogado defensor josé humberto vargas"
+    }
+   },
+   {
+    "name": "Ángel Amadeo Longarte",
+    "role": "juez del juicio oral",
+    "evidence": {
+     "t": "03:19",
+     "quote": "los jueces ángel amadeo longarte carlos héctor pucheta y bernardo ruiz condenaron a gustavo lasi"
+    }
+   },
+   {
+    "name": "Carlos Héctor Pucheta",
+    "role": "juez del juicio oral",
+    "evidence": {
+     "t": "03:19",
+     "quote": "los jueces ángel amadeo longarte carlos héctor pucheta y bernardo ruiz condenaron a gustavo lasi"
+    }
+   },
+   {
+    "name": "Bernardo Ruiz",
+    "role": "juez del juicio oral",
+    "evidence": {
+     "t": "03:19",
+     "quote": "los jueces ángel amadeo longarte carlos héctor pucheta y bernardo ruiz condenaron a gustavo lasi"
+    }
+   },
+   {
+    "name": "Jean-Charles Chatard",
+    "role": "periodista francés que investigó el caso y escribió un libro sobre la hipótesis de encubrimiento",
+    "evidence": {
+     "t": "09:28",
+     "quote": "un periodista francés chatart realizó una investigación paralela para un libro lleva trabajando en la zona del crimen durante más de seis años"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Investigación periodística de Jean-Charles Chatard sobre el crimen de las turistas francesas",
+    "evidence": {
+     "t": "09:28",
+     "quote": "un periodista francés chatart realizó una investigación paralela para un libro lleva trabajando en la zona del crimen durante más de seis años"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Desaparición de María Cash (2011)",
+    "relation": "Ocurrió pocos días antes en Salta, lo que aumentó la presión social y mediática sobre las autoridades salteñas para cerrar rápidamente el caso de las turistas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:33",
+     "quote": "además tan sólo unos días antes habían denunciado la desaparición de maría cash en esa misma provincia salta estaba en el ojo de todos los medios"
+    }
+   },
+   {
+    "subject": "Caso María Soledad Morales (1990)",
+    "relation": "Se compara la hipótesis de que se incriminó a inocentes para proteger a 'hijos del poder' con lo ocurrido en el caso María Soledad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:28",
+     "quote": "fueron presos para proteger a los verdaderos culpables los llamados hijos del poder al igual que en el caso de maría soledad morales"
+    }
+   }
+  ],
+  "doubts": "En 09:18 el narrador menciona que 'en julio de 2011 Bouvier escribió una carta al presidente de Argentina Alberto Fernández', tratándose de un error evidente en el año o en el destinatario, dado que Fernández asumió en 2019 (la carta fue enviada probablemente en 2021). El nombre del periodista francés Chatard figura en el subtítulo como 'chat art'.",
+  "status": "en_curso",
+  "status_note": "La condena a prisión perpetua de Clemente Vera se encuentra bajo revisión de la Corte Suprema mediante un recurso de queja, mientras se denuncia la falta de investigación de otros perfiles genéticos hallados en la escena.",
+  "mentioned_people": [
+   {
+    "name": "Alberto Fernández",
+    "context": "presidente de la Nación a quien Jean-Michel Bouvier envió una carta pidiendo por la liberación de Vera"
+   }
+  ]
+ }
+}

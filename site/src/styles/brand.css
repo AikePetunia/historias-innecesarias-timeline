@@ -1,0 +1,21 @@
+.brand {
+  position: fixed; z-index: 25; left: 50%; transform: translateX(-50%); bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+  display: flex; flex-direction: column; align-items: center; text-align: center;
+  width: max-content; max-width: min(560px, calc(100vw - 24px));
+  background: var(--island); border: 1px solid var(--island-line); border-radius: 10px; box-shadow: 0 1px 2px rgba(0,0,0,.06), 0 6px 18px rgba(0,0,0,.12);
+}
+.brand-head { margin: 0; font-size: inherit; }
+.brand-toggle { all: unset; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; color: var(--link); border-radius: 10px; white-space: nowrap; }
+.brand-toggle:hover { background: var(--grid); }
+.brand-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.brand-toggle .chev { color: var(--muted); transition: transform .2s; }
+.brand-toggle[aria-expanded="true"] .chev { transform: rotate(180deg); }
+.brand-more { padding: 0 16px 12px; display: grid; gap: 6px; }
+.brand-more[hidden] { display: none; }
+.brand-more p { margin: 0; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.brand-more a { color: var(--link); }
+.brand-more .redes { padding-block: 4px; }
+@media (max-width: 640px) {
+  .brand { max-width: calc(100vw - 124px); }
+  .brand-toggle .marca img { height: 28px; }
+}

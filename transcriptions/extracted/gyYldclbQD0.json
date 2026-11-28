@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "video_id": "gyYldclbQD0",
+  "video_title": "Historias Innecesarias: Muertos del Everest",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "292ea3412699984b",
+  "transcript_words": 1336,
+  "seconds": 26.7,
+  "cost_usd_list": null,
+  "input_tokens": 4205,
+  "output_tokens": 1397,
+  "extracted_at": "2026-11-26T21:54:50"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Los muertos del Everest",
+  "category": "curiosidad",
+  "summary": "El video explica por qué muchos escaladores que mueren en el Everest quedan en la montaña y relata varios casos conocidos. También muestra cómo la falta de oxígeno y las condiciones extremas pueden dificultar los rescates y llevar a otros escaladores a seguir de largo.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El Everest es la cumbre más alta del mundo."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El Everest es la cumbre más alta del mundo."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Monte Everest",
+    "region": "Himalaya",
+    "country": "Nepal y China",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Peter Boardman",
+    "role": "alpinista desaparecido en el Everest cuyo cuerpo fue encontrado años después",
+    "evidence": {
+     "t": "02:03",
+     "quote": "Peter Wortman, que desapareció en 1982 y fue encontrado diez años después."
+    }
+   },
+   {
+    "name": "Tsewang Paljor",
+    "role": "alpinista fallecido en el desastre de 1996, conocido como Green Boots",
+    "evidence": {
+     "t": "02:33",
+     "quote": "Green Boots, botas verdes, cuyo nombre real es Chihuahua."
+    }
+   },
+   {
+    "name": "David Sharp",
+    "role": "alpinista que agonizó durante el descenso y murió sin que los escaladores que pasaban pudieran rescatarlo",
+    "evidence": {
+     "t": "03:03",
+     "quote": "Al lado de botas verdes quedó David Sharp, el caso que más indignación causó."
+    }
+   },
+   {
+    "name": "Mark Inglis",
+    "role": "alpinista con prótesis en ambas piernas que encontró a David Sharp y pidió instrucciones por radio",
+    "evidence": {
+     "t": "03:35",
+     "quote": "Se encontró con Mark English, un especialista que había perdido las dos piernas por congelación."
+    }
+   },
+   {
+    "name": "Francys Arsentiev",
+    "role": "alpinista que murió durante el descenso tras hacer cima sin oxígeno",
+    "evidence": {
+     "t": "04:06",
+     "quote": "Francés Arséne aspiraba a convertirse en la primera mujer en hacer cima sin oxígeno."
+    }
+   },
+   {
+    "name": "Sergei Arsentiev",
+    "role": "esposo de Francys que salió a buscarla y murió en la montaña",
+    "evidence": {
+     "t": "04:37",
+     "quote": "Se cruzaron con Sergei que subía a rescatar a Francys."
+    }
+   },
+   {
+    "name": "Bruce Herrod",
+    "role": "alpinista profesional que desapareció después de llegar a la cima y comunicarse por radio",
+    "evidence": {
+     "t": "05:07",
+     "quote": "Encontraron a Bruce Jarrott, un escalador profesional."
+    }
+   },
+   {
+    "name": "Lincoln Hall",
+    "role": "alpinista dado por muerto y encontrado vivo al día siguiente a gran altura",
+    "evidence": {
+     "t": "05:37",
+     "quote": "El caso de Lincoln Hole: en mayo del 2006 descendía de la cumbre."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Desastre del Everest de 1996",
+    "relation": "El temporal de ese día causó numerosas muertes y dejó cuerpos en la ruta, incluido el de Tsewang Paljor, conocido como Green Boots.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "En ese desastre del 96 un brusco cambio en las condiciones meteorológicas se cobró un total de 12 vidas."
+    }
+   }
+  ],
+  "doubts": "El subtitulado parece deformar varios nombres: «Peter Wortman» probablemente es Peter Boardman; «Chihuahua» probablemente es Tsewang Paljor; «Mark English» probablemente es Mark Inglis; «Francés Arséne» y «ser gay» parecen ser Francys y Sergei Arsentiev; «Bruce Jarrott» probablemente es Bruce Herrod. El video fecha el caso de Francys en 1998 y dice que su cuerpo se descubrió en 2007; no se completa ni se corrige esa cronología.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

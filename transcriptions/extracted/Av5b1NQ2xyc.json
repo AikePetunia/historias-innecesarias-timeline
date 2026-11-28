@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "video_id": "Av5b1NQ2xyc",
+  "video_title": "Historias Innecesarias: Masacre de Cromañon – El incendio que conmocionó Argentina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "45bd0b4ac5eac145",
+  "transcript_words": 6420,
+  "seconds": 24.3,
+  "cost_usd_list": null,
+  "input_tokens": 12154,
+  "output_tokens": 2856,
+  "extracted_at": "2026-11-26T20:40:07"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Masacre de Cromañón",
+  "category": "catastrofe",
+  "summary": "Durante un recital de la banda Callejeros en el local República de Cromañón, el uso de pirotecnia provocó un incendio en el techo del establecimiento. La sobreventa de entradas, salidas clausuradas y fallas estructurales causaron la muerte por asfixia de 194 personas, desencadenando una profunda crisis institucional y múltiples procesos penales.",
+  "start": {
+   "value": "2004-12-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Buenos Aires, Argentina, 30 de diciembre de 2004. La banda callejeros iba a tocar en República de Cromañón..."
+   }
+  },
+  "end": {
+   "value": "2016-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "35:29",
+    "quote": "...pero volvieron a prisión en abril de 2016 después de que Casación y la Corte dejaron firme la sentencia."
+   }
+  },
+  "end_label": "condena firme",
+  "places": [
+   {
+    "name": "República de Cromañón, barrio de Once",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Omar Chabán",
+    "role": "gerente y explotador comercial de Cromañón",
+    "evidence": {
+     "t": "02:34",
+     "quote": "...su gerente Omar Chaván decía lo siguiente."
+    }
+   },
+   {
+    "name": "Patricio Santos Fontanet",
+    "role": "cantante y líder de la banda Callejeros",
+    "evidence": {
+     "t": "02:03",
+     "quote": "...el cantante Patricio Fontanet advertía sobre el tema evidenciando lo naturalizado que estaba su uso."
+    }
+   },
+   {
+    "name": "Aníbal Ibarra",
+    "role": "jefe de Gobierno de la Ciudad de Buenos Aires destituido en juicio político",
+    "evidence": {
+     "t": "14:45",
+     "quote": "El encargado de coordinar ese operativo era Nival Ibarra, el jefe de gobierno de la ciudad de Buenos Aires."
+    }
+   },
+   {
+    "name": "Rafael Levi",
+    "role": "dueño del complejo inmobiliario donde funcionaba Cromañón",
+    "evidence": {
+     "t": "18:18",
+     "quote": "Eso había sido orden de quien era el dueño de toda esa propiedad, Rafael Levi."
+    }
+   },
+   {
+    "name": "Diego Argañarás",
+    "role": "mánager de Callejeros",
+    "evidence": {
+     "t": "21:56",
+     "quote": "...se detuvo a Diego Argañarás, el manager de callejeros..."
+    }
+   },
+   {
+    "name": "Lorenzo Bussi",
+    "role": "encargado de la seguridad contratada por Callejeros",
+    "evidence": {
+     "t": "21:56",
+     "quote": "...a Lorenzo Busi, el encargado de seguridad..."
+    }
+   },
+   {
+    "name": "Raúl Villarreal",
+    "role": "coordinador general del local y colaborador de Omar Chabán",
+    "evidence": {
+     "t": "21:56",
+     "quote": "...y a Raúl Villarreal, el coordinador general de local. Este último fue el único con prisión preventiva."
+    }
+   },
+   {
+    "name": "María Angélica Crotto",
+    "role": "jueza de instrucción de la causa",
+    "evidence": {
+     "t": "27:31",
+     "quote": "...pero no Aníbal Ibarra, que había sido sobreseído por la jueza Croto."
+    }
+   },
+   {
+    "name": "Carlos Díaz",
+    "role": "subcomisario de la Policía Federal condenado por cohecho",
+    "evidence": {
+     "t": "31:19",
+     "quote": "Al subcomisario Carlos Díaz, también a 18."
+    }
+   },
+   {
+    "name": "Fabiana Fiszbin",
+    "role": "exsubsecretaria de Control Comunal de CABA",
+    "evidence": {
+     "t": "31:19",
+     "quote": "A Raúl Villarreal, a un año de prisión en suspenso, a Fabiana Fisbin y a Ana María Fernández, exfuncionarias a 2 años y 4 meses."
+    }
+   },
+   {
+    "name": "Ana María Fernández",
+    "role": "exdirectora adjunta de Fiscalización y Control de CABA",
+    "evidence": {
+     "t": "31:19",
+     "quote": "...y a Ana María Fernández, exfuncionarias a 2 años y 4 meses."
+    }
+   },
+   {
+    "name": "Eduardo Vázquez",
+    "role": "baterista de Callejeros",
+    "evidence": {
+     "t": "37:35",
+     "quote": "Quien continúa preso es Eduardo Vázquez, baterista de callejeros. Fue condenado a 6 años de prisión por Cromañón..."
+    }
+   },
+   {
+    "name": "Roberto Calderini",
+    "role": "inspector del Gobierno de la Ciudad de Buenos Aires",
+    "evidence": {
+     "t": "37:03",
+     "quote": "En el cuarto y último juicio fue juzgado y condenado el expector del gobierno porteño, Roberto Calderini."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Disco: Rock and roles sin destino (2004) de Callejeros",
+    "evidence": {
+     "t": "00:00",
+     "quote": "El 30 era la última función de esa seguidilla de shows donde estaban presentando su nuevo disco, Rock and Roles, sin destino."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Incendio del supermercado Ycuá Bolaños (2004)",
+    "relation": "Omar Chabán advirtió al público minutos antes del recital diciendo que si prendían fuego iba a pasar lo mismo que en ese supermercado paraguayo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:06",
+     "quote": "Chaván, además, dijo, 'Va a pasar lo que pasó en el supermercado de Paraguay', haciendo referencia al incendio en el IUAOL, sucedido meses atrás..."
+    }
+   },
+   {
+    "subject": "Femicidio de Wanda Taddei (2010)",
+    "relation": "Eduardo Vázquez, baterista de Callejeros condenado por Cromañón, sigue detenido cumpliendo prisión perpetua por asesinar a su esposa.",
+    "self_reference": false,
+    "evidence": {
+     "t": "37:35",
+     "quote": "Fue condenado a 6 años de prisión por Cromañón, pero además tiene prisión perpetua por el femicidio de su esposa Wanda Tade Day en 2010."
+    }
+   }
+  ],
+  "doubts": "La transcripción escribe 'Chaván' por Omar Chabán, 'Fisbin' por Fabiana Fiszbin, 'Croto' por María Angélica Crotto, y 'IUAOL' por el supermercado Ycuá Bolaños.",
+  "status": "resuelto",
+  "status_note": "La justicia llevó adelante cuatro juicios orales que concluyeron con 21 condenados (empresarios, músicos, policías y funcionarios públicos), con sentencias confirmadas por la Corte Suprema.",
+  "mentioned_people": []
+ }
+}

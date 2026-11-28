@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "video_id": "PgDZiNB4Woo",
+  "video_title": "Historias Innecesarias: Oriel Briant",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1ac5cb25b6a73321",
+  "transcript_words": 3222,
+  "seconds": 17.6,
+  "cost_usd_list": null,
+  "input_tokens": 6935,
+  "output_tokens": 2333,
+  "extracted_at": "2026-11-26T20:33:28"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El femicidio de Oriel Briant",
+  "category": "crimen",
+  "summary": "En julio de 1984, la profesora de inglés Oriel Briant desapareció de su casa en City Bell y días después fue hallada asesinada brutalmente al costado de la ruta 2. Las sospechas recayeron de inmediato en su exmarido, Federico Pippo, y su entorno familiar, pero una cadena de negligencias periciales y nulidades procesales impidió que el caso llegara a una condena.",
+  "start": {
+   "value": "1984-07-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:03",
+    "quote": "pero la fría y lluviosa noche del 11 de julio de 1984 esta historia cambiaría y esa noche oriel se encontraba en su casa"
+   }
+  },
+  "end": {
+   "value": "1988",
+   "precision": "año",
+   "evidence": {
+    "t": "18:04",
+    "quote": "Esteban Pipo fue sobreseído en 1988 [...] su madre Angélica Romano fue sobreseída también en 1988 [...] por otro lado Federico Pipo que también se había sido sobreseído"
+   }
+  },
+  "end_label": "sobreseimiento",
+  "places": [
+   {
+    "name": "City Bell",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ruta 2",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Oriel Briant",
+    "role": "víctima de asesinato",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Aurelia Catalina Bryant o como la conocían todos hoy el Bryant era profesora de inglés"
+    }
+   },
+   {
+    "name": "Federico Pippo",
+    "role": "esposo de la víctima y principal sospechoso",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Estaba casada hacia ramas de 10 años con Federico Pipo un profesor de literatura y filosofía en la Universidad Nacional de la plata y empleado de la división balística"
+    }
+   },
+   {
+    "name": "Julio Desiderio Burlando",
+    "role": "juez de la causa",
+    "evidence": {
+     "t": "07:13",
+     "quote": "La declaración la hizo frente al juez Julio desiderio burlando padre del abogado Fernando burlando"
+    }
+   },
+   {
+    "name": "Carlos Davis",
+    "role": "alumno y allegado a Federico Pippo, imputado en la causa",
+    "evidence": {
+     "t": "06:43",
+     "quote": "El segundo en ser detenido fue Carlos Charly Davis un alumno de Pipo que según relataban los medios por aquellos años estaba comenzando una relación con su profesor"
+    }
+   },
+   {
+    "name": "José Alberto Mensi",
+    "role": "vidriero y pareja de Oriel, primer detenido y desvinculado",
+    "evidence": {
+     "t": "05:42",
+     "quote": "El primer detenido en esta causa fue José Alberto mensi un vidriero con el que Uriel había comenzado una relación mientras se separaba de Pipo"
+    }
+   },
+   {
+    "name": "Esteban Pippo",
+    "role": "hermano de Federico Pippo e imputado en la causa",
+    "evidence": {
+     "t": "08:47",
+     "quote": "había visto a Esteban Pipo hermano de Federico y a su madre Angélica Romano manejando el Renault 12 azul"
+    }
+   },
+   {
+    "name": "Angélica Romano",
+    "role": "madre de Federico Pippo e imputada en la causa",
+    "evidence": {
+     "t": "08:47",
+     "quote": "a Esteban Pipo hermano de Federico y a su madre Angélica Romano manejando el Renault 12 azul que pertenecía a Federico"
+    }
+   },
+   {
+    "name": "Néstor Romano",
+    "role": "primo de Federico Pippo y testigo clave que luego se desdijo",
+    "evidence": {
+     "t": "08:47",
+     "quote": "Néstor Romano primo de Pipo declaró que entre la noche del 9 de julio y la madru del 10 había visto a Esteban Pipo"
+    }
+   },
+   {
+    "name": "Denise Briant",
+    "role": "hermana de la víctima",
+    "evidence": {
+     "t": "05:42",
+     "quote": "La hermana de Uriel Denisse dijo públicamente que su hermana le tenía miedo a Pipo"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Juan Castro",
+    "relation": "El periodista realizó en su programa de televisión informes sobre el asesinato de Oriel Briant.",
+    "self_reference": true,
+    "evidence": {
+     "t": "17:03",
+     "quote": "Cientos de informes se hicieron incluido uno en el programa de Juan Castro de quien ya hablamos en este canal"
+    }
+   },
+   {
+    "subject": "Asesinato de Sharon Tate (1969)",
+    "relation": "Fue mencionado por la prensa de la época como parte de las hipótesis delirantes sobre rituales satánicos atribuidos a Pippo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:57",
+     "quote": "Otra hipótesis aseguraba que Pipo y Charlie pertenecían a la secta Moon y hasta comenzaron a relacionarlos con el crimen de Sharon tate a manos del Clan Manson en 1969"
+    }
+   },
+   {
+    "subject": "Guerra de Malvinas (1982)",
+    "relation": "Surgió como teoría conspirativa infundada alegando que Oriel había sido informante británica durante el conflicto bélico.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:27",
+     "quote": "Hasta se llegó a especular con que Uriel fue asesinada porque era un informante de los ingleses durante la Guerra de malvinas ocurrida dos años antes"
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "impune",
+  "status_note": "Los principales sospechosos fueron sobreseídos definitivamente en 1988 por irregularidades en las pruebas y la causa fue archivada sin condenados.",
+  "mentioned_people": [
+   {
+    "name": "Fernando Burlando",
+    "context": "Mencionado para identificar a su padre, el juez Julio Desiderio Burlando."
+   }
+  ]
+ }
+}

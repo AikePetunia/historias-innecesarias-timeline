@@ -1,0 +1,224 @@
+{
+ "meta": {
+  "video_id": "nRlk07qeb20",
+  "video_title": "Historias Innecesarias: Caso Padre Grassi",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "98d77b85816aa0d8",
+  "transcript_words": 4529,
+  "seconds": 28.7,
+  "cost_usd_list": null,
+  "input_tokens": 8684,
+  "output_tokens": 3869,
+  "extracted_at": "2026-11-26T20:30:12"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Padre Grassi",
+  "category": "crimen",
+  "summary": "El influyente sacerdote Julio César Grassi, fundador de la organización Felices los Niños y estrechamente vinculado a las esferas del poder político y mediático, fue expuesto públicamente por denuncias de abusos sexuales contra menores alojados en la institución. Tras un extenso proceso judicial repleto de presiones, irregularidades y repercusión televisiva, terminó siendo condenado a prisión efectiva.",
+  "start": {
+   "value": "2002-10-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:03",
+    "quote": "El programa salió al aire el 23 de octubre de 2002 con una nota a Grassi."
+   }
+  },
+  "end": {
+   "value": "2017-03-21",
+   "precision": "dia",
+   "evidence": {
+    "t": "24:51",
+    "quote": "Finalmente el 21 de marzo de 2017 la Corte Suprema de Justicia desestimó los recursos que presentó la defensa y confirmó la condena."
+   }
+  },
+  "end_label": "fallo de la Corte Suprema",
+  "places": [
+   {
+    "name": "Hurlingham",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Campana",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Río Gallegos",
+    "region": "Santa Cruz",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Julio César Grassi",
+    "role": "sacerdote católico, fundador de Felices los Niños y condenado por abuso de menores",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Julio César Grassi nació el 14 de agosto de 1956 en la provincia de Buenos Aires."
+    }
+   },
+   {
+    "name": "Gabriel",
+    "role": "víctima y primer denunciante público en el programa Telenoche Investiga",
+    "evidence": {
+     "t": "12:03",
+     "quote": "Hasta que llegaron a Gabriel, quien contó los abusos sufridos por el padre Grassi."
+    }
+   },
+   {
+    "name": "Ezequiel",
+    "role": "víctima y menor que declaró haber sido abusado por Grassi en 1998",
+    "evidence": {
+     "t": "13:36",
+     "quote": "El 30 de octubre de 2002 salió al aire un segundo informe y en esa emisión Ezequiel, otro menor de la fundación, contó más casos de abusos por parte del cura."
+    }
+   },
+   {
+    "name": "Luis",
+    "role": "víctima que denunció haber sufrido reiterados abusos en la sede de la fundación",
+    "evidence": {
+     "t": "17:42",
+     "quote": "El 10 de junio de 2006 apareció una nueva víctima: Luis tenía 17 años cuando denunció haber sido víctima de situaciones de abuso durante su internación en la fundación."
+    }
+   },
+   {
+    "name": "Justo Laguna",
+    "role": "obispo de Morón que apartó a Grassi de la presidencia de la fundación",
+    "evidence": {
+     "t": "09:27",
+     "quote": "Días después, Laguna decidió destituir a Grassi de su cargo de presidente de la fundación."
+    }
+   },
+   {
+    "name": "Raúl Portal",
+    "role": "conductor de televisión, defensor de Grassi y sucesor al frente de la fundación",
+    "evidence": {
+     "t": "14:38",
+     "quote": "En ese momento Raúl Portal, su principal defensor, ocupó el cargo de titular de la fundación."
+    }
+   },
+   {
+    "name": "Miguel Ángel Pierri",
+    "role": "abogado defensor de Grassi acusado de coaccionar testigos",
+    "evidence": {
+     "t": "16:09",
+     "quote": "El abogado defensor de Grassi, Miguel Ángel Pierri, se aprovechó de que Ezequiel no sabía leer y le hizo firmar un papel retractándose de su denuncia."
+    }
+   },
+   {
+    "name": "Alfredo Meade",
+    "role": "juez a cargo de inspeccionar la sede de la fundación durante la instrucción",
+    "evidence": {
+     "t": "11:33",
+     "quote": "En aquel momento el juez Alfredo Meade, quien ya tenía conocimiento de las denuncias anteriores contra Grassi, fue a hacer una inspección a la fundación."
+    }
+   },
+   {
+    "name": "Mónica López Osorno",
+    "role": "jueza que concedió la libertad restringida a Grassi en 2002",
+    "evidence": {
+     "t": "15:08",
+     "quote": "La jueza Mónica López Osorno ordenó la libertad de Grassi."
+    }
+   },
+   {
+    "name": "Carlos Navarrete",
+    "role": "juez de Santa Cruz que procesó a Grassi en 2008",
+    "evidence": {
+     "t": "18:13",
+     "quote": "Finalmente el primero de julio de 2008 el juez Carlos Navarrete de Santa Cruz procesó a Grassi por abuso sexual."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Ángeles Rawson (2013)",
+    "relation": "Miguel Ángel Pierri, abogado defensor de Grassi, también defendió al femicida Jorge Mangeri.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:09",
+     "quote": "Seguramente recuerdes a Pierri por la frase de su hijo en un programa de televisión cuando le preguntaron por Mangeri, el femicida de Ángeles Rawson."
+    }
+   },
+   {
+    "subject": "Caso Rodrigo 'La Hiena' Barrios",
+    "relation": "Barrios comparte el pabellón de reclusos famosos en la Unidad Penitenciaria 41 de Campana con Grassi.",
+    "self_reference": true,
+    "evidence": {
+     "t": "26:54",
+     "quote": "Grassi forma parte de lo que llaman actualmente el pabellón de los famosos donde también se encuentra la Hiena Barrios y Fernando Farré; de ambas personas pueden encontrar informes en este canal."
+    }
+   },
+   {
+    "subject": "Femicidio de Claudia Schaefer por Fernando Farré (2015)",
+    "relation": "Farré comparte el pabellón de reclusos de alta notoriedad en Campana con Grassi.",
+    "self_reference": true,
+    "evidence": {
+     "t": "26:54",
+     "quote": "Donde también se encuentra la Hiena Barrios y Fernando Farré; de ambas personas pueden encontrar informes en este canal."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "Julio César Grassi fue condenado a 15 años de prisión por abuso sexual y corrupción de menores, condena que la Corte Suprema dejó firme en 2017.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "Presidente de Argentina al momento de la creación de la fundación Felices los Niños."
+   },
+   {
+    "name": "Domingo Cavallo",
+    "context": "Ministro de Economía que facilitó la cesión de tierras y donaciones a la fundación."
+   },
+   {
+    "name": "Susana Giménez",
+    "context": "Conductora de televisión vinculada al negocio de colectas telefónicas mediante la empresa Hard Communication."
+   },
+   {
+    "name": "Jorge Rodríguez",
+    "context": "Empresario de Hard Communication y entonces pareja de Susana Giménez."
+   },
+   {
+    "name": "Rodolfo Galimberti",
+    "context": "Empresario socio de Hard Communication."
+   },
+   {
+    "name": "Jorge Born",
+    "context": "Empresario socio de Hard Communication."
+   },
+   {
+    "name": "Hilda 'Chiche' Duhalde",
+    "context": "Figura política que participaba en actos benéficos del padre Grassi."
+   },
+   {
+    "name": "Amalia Lacroze de Fortabat",
+    "context": "Empresaria y donante habitual de la fundación Felices los Niños."
+   },
+   {
+    "name": "Bernardo Neustadt",
+    "context": "Periodista vinculado al circuito mediático que frecuentaba Grassi."
+   },
+   {
+    "name": "Rodrigo Bueno",
+    "context": "Cantante de cuarteto en cuyo funeral el padre Grassi ofició la ceremonia religiosa."
+   },
+   {
+    "name": "Mauro Viale",
+    "context": "Conductor del programa televisivo en el cual Grassi rompió las restricciones impuestas por la justicia."
+   },
+   {
+    "name": "Eduardo Lorenzo",
+    "context": "Sacerdote que actuó como confesor de Grassi en el penal de Campana, posteriormente imputado por abusos."
+   }
+  ]
+ }
+}

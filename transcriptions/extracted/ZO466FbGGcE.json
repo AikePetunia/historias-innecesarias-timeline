@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "video_id": "ZO466FbGGcE",
+  "video_title": "Historias Innecesarias: El AVION argentino que CONTINUA desaparecido (TC-48)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "cc3e2891367b1e7a",
+  "transcript_words": 3178,
+  "seconds": 22.9,
+  "cost_usd_list": null,
+  "input_tokens": 6971,
+  "output_tokens": 2800,
+  "extracted_at": "2026-11-26T20:30:56"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La desaparición del avión TC-48",
+  "category": "catastrofe",
+  "summary": "En noviembre de 1965, un avión Douglas DC-4 de la Fuerza Aérea Argentina que transportaba cadetes recién egresados sufrió fallas en sus motores y desapareció entre Panamá y Costa Rica. Pese a la versión oficial de que cayó al mar Caribe, familiares y expedicionarios sostienen que se precipitó en la densa selva de Talamanca, donde continuaron buscándolo durante décadas.",
+  "start": {
+   "value": "1965-11-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:03",
+    "quote": "El miércoles 3 debían cubrir la base aérea de Howard en Panamá y el aeropuerto de San Salvador en El Salvador y digo debían porque nunca llegaron a destino."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Al día de hoy hay pura incertidumbre."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Cordillera de Talamanca",
+    "region": "Limón",
+    "country": "Costa Rica",
+    "main": true
+   },
+   {
+    "name": "Base Aérea de El Palomar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Puerto Limón",
+    "region": "Limón",
+    "country": "Costa Rica",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Mario Nello Zurro",
+    "role": "comandante del avión TC-48",
+    "evidence": {
+     "t": "01:00",
+     "quote": "El comandante era Mario Nello Zurro, quien el día del despegue se despidió de Regina, su hija de 8 años en ese entonces, y de su esposa Clyde."
+    }
+   },
+   {
+    "name": "Esteban Viberti",
+    "role": "segundo piloto del avión TC-48",
+    "evidence": {
+     "t": "01:00",
+     "quote": "El segundo piloto a bordo del TC-48 era Esteban Viberti, quien también se despidió de su hija Cecilia."
+    }
+   },
+   {
+    "name": "Cecilia Viberti",
+    "role": "hija del copiloto y líder de expediciones de búsqueda",
+    "evidence": {
+     "t": "15:27",
+     "quote": "Cecilia Viberti, la hija del capitán Esteban Viberti, quizás la más ferviente defensora de la teoría selvática, incluso ofrece una recompensa para quien aporte datos fehacientes."
+    }
+   },
+   {
+    "name": "Clyde Pereyra",
+    "role": "esposa del comandante Mario Nello Zurro",
+    "evidence": {
+     "t": "11:21",
+     "quote": "Clyde Pereyra, quien partió hacia Costa Rica donde buscó a su marido durante 18 meses."
+    }
+   },
+   {
+    "name": "Álvaro Protti",
+    "role": "piloto civil costarricense que tuvo el último contacto radial con el avión",
+    "evidence": {
+     "t": "04:05",
+     "quote": "El piloto Álvaro Protti, quien comandaba un Curtiss C-46 de Líneas Aéreas Costarricenses Sociedad Anónima rumbo a Miami."
+    }
+   },
+   {
+    "name": "Adolfo Teodoro Álvarez",
+    "role": "comandante en jefe de la Fuerza Aérea Argentina",
+    "evidence": {
+     "t": "07:09",
+     "quote": "Quien se encargó de escribir ese archivo fue el comandante en jefe de la Fuerza Aérea, el brigadier general Adolfo Teodoro Álvarez."
+    }
+   },
+   {
+    "name": "Ricardo Becerra",
+    "role": "militar retirado, hermano de un cadete desaparecido y autor de un libro sobre el caso",
+    "evidence": {
+     "t": "12:55",
+     "quote": "Según el libro TC-48: El avión de los cadetes, escrito por Ricardo Becerra, un ex teniente del Ejército y hermano del cadete Héctor."
+    }
+   },
+   {
+    "name": "Wilfredo Rojas",
+    "role": "geólogo costarricense que encabezó expediciones de búsqueda en la selva",
+    "evidence": {
+     "t": "17:32",
+     "quote": "Junto a ella trabajó Wilfredo Rojas, un hombre que se inició en la búsqueda en 1985 y que nunca abandonó los operativos."
+    }
+   },
+   {
+    "name": "José Campos",
+    "role": "responsable del Grupo Internacional de Búsqueda TC-48",
+    "evidence": {
+     "t": "18:03",
+     "quote": "José Campos, quien está a cargo del Grupo Internacional de Búsqueda TC-48, asegura que después de tantos años de tratar de encontrarlo sin llegar a un final positivo..."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "TC-48, el avión de los cadetes",
+    "evidence": {
+     "t": "12:55",
+     "quote": "Según el libro TC-48, el avión de los cadetes, escrito por Ricardo Becerra, un ex teniente del Ejército y hermano del cadete Héctor."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "La última búsqueda (2018)",
+    "evidence": {
+     "t": "17:32",
+     "quote": "Por otro lado, en 2018 se estrenó el documental La última búsqueda, que sigue a Cecilia en sus expediciones por la selva."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "La transcripción automática deforma varios nombres propios: 'marion el o sur' por Mario Nello Zurro, 'wta vino / bra vino' por Bravino, 'juan 2005' probablemente por Juan Tomilich o similar, y 'oscar güitos' por Oscar Vuistaz.",
+  "status": "sin_resolver",
+  "status_note": "La aeronave y sus 68 ocupantes continúan desaparecidos sin haberse localizado los restos del avión ni de los cuerpos.",
+  "mentioned_people": [
+   {
+    "name": "Arturo Umberto Illia",
+    "context": "presidente de la Nación Argentina que despidió a los cadetes en la pista de Mendoza"
+   },
+   {
+    "name": "Juan Carlos Onganía",
+    "context": "presidente de facto argentino que se entrevistó con la esposa del comandante y prometió investigar"
+   }
+  ]
+ }
+}

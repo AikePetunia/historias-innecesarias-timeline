@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "video_id": "sF8Cjo_W5bk",
+  "video_title": "El METEORITO que ARRUINÓ la VIDA de una mujer",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3a54176bd73a49e6",
+  "transcript_words": 900,
+  "seconds": 21.2,
+  "cost_usd_list": 0.08342440000000001,
+  "input_tokens": 10574,
+  "output_tokens": 2275,
+  "extracted_at": "2026-11-26T11:44:44"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Ann Hodges, la mujer golpeada por un meteorito",
+  "category": "curiosidad",
+  "summary": "En 1954 un meteorito atravesó el techo de una casa de Alabama, rebotó en una radio y golpeó a Ann Hodges mientras dormía la siesta. Es la única persona confirmada a la que le pegó un meteorito. Después hubo una disputa legal con la dueña de la casa por quedarse con la roca, la donaron a un museo y la fama repentina terminó afectando la vida de Ann.",
+  "start": {
+   "value": "1954-11-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:32",
+    "quote": "todo ocurrió un 30 de noviembre de 1954 mientras and dormía lo más tranca palanca una siesta en su casa de alabama"
+   }
+  },
+  "end": {
+   "value": "1972",
+   "precision": "año",
+   "evidence": {
+    "t": "03:06",
+    "quote": "tuvo una insuficiencia renal y murió a los 52 años en 1972"
+   }
+  },
+  "end_label": "muerte de Ann Hodges",
+  "places": [
+   {
+    "name": "Sylacauga",
+    "region": "Alabama",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Museo de Alabama",
+    "region": "Alabama",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Museo de meteoritos (Chaco)",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ann Hodges",
+    "role": "mujer golpeada por el meteorito mientras dormía la siesta",
+    "evidence": {
+     "t": "00:32",
+     "quote": "alguien se llama and house que pasó a la historia como la única persona en ser golpeada por un meteorito"
+    }
+   },
+   {
+    "name": "Birdie Guy",
+    "role": "dueña de la casa alquilada que reclamó el meteorito en un juicio",
+    "evidence": {
+     "t": "02:05",
+     "quote": "se la alquilaba junto a su marido a una mujer llamada birdie gay"
+    }
+   },
+   {
+    "name": "Eugene Hodges",
+    "role": "esposo de Ann; rechazó la oferta de compra de un museo",
+    "evidence": {
+     "t": "02:35",
+     "quote": "jim es el esposo de anne se negó a esta oferta"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Única persona confirmada golpeada por un meteorito",
+    "evidence": {
+     "t": "03:06",
+     "quote": "pasó a la historia como la única persona en ser golpeada por un meteorito"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Meteorito de unos 4 kg, la mitad más grande de una roca partida en dos",
+    "evidence": {
+     "t": "01:33",
+     "quote": "ese meteorito que pesaba unos 4 kilos más o menos era la mitad más grande de un meteorito mucho mayor"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Ann compró el meteorito a la dueña de la casa por unos 500 dólares y luego lo donaron al Museo de Alabama",
+    "evidence": {
+     "t": "02:35",
+     "quote": "terminaron donando el meteorito al museo de alabama"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Robo de meteoritos de un museo del Chaco (2019)",
+    "relation": "Ejemplo argentino de lo valiosos que son los meteoritos en el mercado negro, que es el motivo de la disputa por el meteorito de Ann",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:36",
+     "quote": "2019 en mi querida provincia del chaco tres personas entraron a un museo y se robaron tres meteoritos"
+    }
+   },
+   {
+    "subject": "Chico de 14 años golpeado en la mano por una supuesta roca espacial (2009)",
+    "relation": "Otro caso de persona golpeada por un meteorito, pero nunca se confirmó, a diferencia del de Ann Hodges",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:06",
+     "quote": "en el 2009 que un nene de 14 años dijo que una pequeña roca"
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice \"and house\" (es Ann Hodges) y \"birdie gay\" (es Birdie Guy). Al esposo lo llama \"jim\", pero se llamaba Eugene Hodges; puede ser un error del subtitulado o del video. El video no nombra la ciudad: que sea Sylacauga lo sé por conocimiento propio. Tampoco da el nombre del vecino que encontró la otra mitad (Julius McKinney, según fuentes externas). El \"museo de Alabama\" es el Alabama Museum of Natural History y el museo que ofreció comprarlo sería el Smithsonian, pero el video no da ninguno de los dos nombres. El robo del Chaco es de meteoritos de Campo del Cielo, cosa que el video tampoco dice. El video habla de 2019 como \"el año pasado\", así que sería de 2020.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "video_id": "zyaysOcaHFw",
+  "video_title": "HUERFANOS y PERROS en el TITANIC",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b1292dfc42d818c5",
+  "transcript_words": 1380,
+  "seconds": 25.2,
+  "cost_usd_list": null,
+  "input_tokens": 4498,
+  "output_tokens": 2837,
+  "extracted_at": "2026-11-26T20:51:28"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Huérfanos y perros en el Titanic",
+  "category": "catastrofe",
+  "summary": "Durante el trágico hundimiento del Titanic en 1912 se vivieron diversas historias particulares, entre ellas la de dos pequeños hermanos franceses que sobrevivieron solos en un bote tras haber sido secuestrados por su padre. Asimismo, varios animales viajaban a bordo del transatlántico, lo que derivó en dramáticas decisiones de algunos pasajeros que se negaron a abandonar a sus mascotas.",
+  "start": {
+   "value": "1912-04-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "14 abril de 1912 1.500 muertos aproximadamente de 2.200 personas que viajaban a bordo todo producido por chocar contra un icebergs."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "RMS Titanic (Océano Atlántico Norte)",
+    "region": "",
+    "country": "",
+    "main": true
+   },
+   {
+    "name": "Niza",
+    "region": "Provenza-Alpes-Costa Azul",
+    "country": "Francia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Michel Navratil",
+    "role": "Padre que secuestró a sus dos hijos y falleció en el hundimiento",
+    "evidence": {
+     "t": "02:05",
+     "quote": "marx él estaba casado con michael navrátil y habían tenido justamente a dos hijos [...] michael tomó una decisión espantosa que se podría resumir en que decidió secuestrar a sus hijos."
+    }
+   },
+   {
+    "name": "Marcelle Caretto",
+    "role": "Madre de los niños rescatados del Titanic",
+    "evidence": {
+     "t": "01:35",
+     "quote": "llegó a los diarios de francia más precisamente a los diarios de niza donde una mujer llamada marcel careto lo leyó y automáticamente reconoció a esos dos chicos."
+    }
+   },
+   {
+    "name": "Michel Marcel Navratil",
+    "role": "Niño sobreviviente del naufragio rescatado sin sus padres",
+    "evidence": {
+     "t": "02:36",
+     "quote": "michael había decidido instalarse en chicago con sus dos hijos edmond y michael hijo [...] mickael hijo logró convertirse en profesor de filosofía y murió recién en el 2001."
+    }
+   },
+   {
+    "name": "Edmond Navratil",
+    "role": "Niño sobreviviente del naufragio rescatado sin sus padres",
+    "evidence": {
+     "t": "02:36",
+     "quote": "michael había decidido instalarse en chicago con sus dos hijos edmond y michael hijo [...] en cuanto a los niños en un murió a los 43 años después de haber peleado en la segunda guerra mundial."
+    }
+   },
+   {
+    "name": "Margaret Hays",
+    "role": "Sobreviviente que acogió temporalmente a los hermanos Navratil en Nueva York",
+    "evidence": {
+     "t": "01:04",
+     "quote": "margaret hize otra tripulante del barco que también estaba en el bote decidió hacerse cargo de estos niños y se los llevó a vivir con ella a eeuu."
+    }
+   },
+   {
+    "name": "Ann Elizabeth Isham",
+    "role": "Pasajera de primera clase que se negó a subir a un bote para no dejar a su gran danés",
+    "evidence": {
+     "t": "05:07",
+     "quote": "es la historia del gran danés de and y jump and era una mujer de 50 años soltera sin hijos que solo tenía su perro."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Titanic (1997)",
+    "evidence": {
+     "t": "00:00",
+     "quote": "hoy vamos a hablar de la historia que inspiró a la mejor película de todos los tiempos y esto lo voy a discutir a muerte con quien sea titanic."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Segunda Guerra Mundial",
+    "relation": "Conflicto bélico en el que combatió Edmond Navratil años después de sobrevivir al Titanic",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:36",
+     "quote": "en un murió a los 43 años después de haber peleado en la segunda guerra mundial."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma varios nombres propios: 'marcel careto' por Marcelle Caretto; 'margaret hize' por Margaret Hays; 'an y jump' por Ann Elizabeth Isham; y 'gaming de picón ve' por el perro Gamin de Pycombe.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "video_id": "aNRjvBbQQZg",
+  "video_title": "Historias Innecesarias: Walter Olmos, su enigmático final",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "306194545ce706ab",
+  "transcript_words": 3013,
+  "seconds": 44.1,
+  "cost_usd_list": null,
+  "input_tokens": 6674,
+  "output_tokens": 5841,
+  "extracted_at": "2026-11-26T20:29:11"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Muerte de Walter Olmos",
+  "category": "cultura",
+  "summary": "Narra la vida y el meteórico ascenso del cantante cuartetero catamarqueño Walter Olmos, desde sus orígenes en la pobreza extrema hasta convertirse en el ahijado artístico de Rodrigo Bueno. Su carrera quedó trágicamente interrumpida a los veinte años al dispararse en la cabeza en un hotel de San Cristóbal mientras manipulaba un arma frente a sus músicos.",
+  "start": {
+   "value": "2002-09-07",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:13",
+    "quote": "El 7 de septiembre de 2002 Walter estaba hospedado en la habitación 22 de un hotel del barrio Porteño de San Cristóbal."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "13:49",
+    "quote": "El sumario fue caratulado como averiguación de suicidio a pesar de que los Testigos declararon que la muerte de Olmos fue un accidente."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "San Cristóbal, CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Fernando del Valle de Catamarca",
+    "region": "Catamarca",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ingeniero Budge",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Walter Olmos",
+    "role": "cantante de cuarteto fallecido al dispararse accidentalmente",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Vamos a conocer la historia de Walter Olmos sus inicios su Lamentablemente corta Pero no por eso no intensa trayectoria y su inesperada muerte."
+    }
+   },
+   {
+    "name": "Noemí del Valle Nieto",
+    "role": "madre de Walter Olmos",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Su madre Noemí Nieto quedó embarazada a los 15 años y Walter sería el primero de sus nueve hijos."
+    }
+   },
+   {
+    "name": "Rodrigo Bueno",
+    "role": "cantante de cuarteto que apadrinó a Walter Olmos",
+    "evidence": {
+     "t": "05:05",
+     "quote": "Walter estaba a punto de encontrarse con otro gran cuartetero Rodrigo en el año 2000."
+    }
+   },
+   {
+    "name": "Vanesa Passaro",
+    "role": "pareja de Walter Olmos",
+    "evidence": {
+     "t": "08:10",
+     "quote": "El foco de los problemas estaba puesto en Vanesa su pareja Vanesa pasar o era una de harina conocida."
+    }
+   },
+   {
+    "name": "Mariano Bergés",
+    "role": "juez de instrucción porteño a cargo de la causa",
+    "evidence": {
+     "t": "12:48",
+     "quote": "Según el informe remitido por el juez Mariano bergés el cantante había ingerido el estupefaciente 30-40 minutos antes de su muerte."
+    }
+   },
+   {
+    "name": "Carlos Antonio Alba",
+    "role": "titular del arma de fuego con la que se disparó Walter Olmos",
+    "evidence": {
+     "t": "13:19",
+     "quote": "El juez de instrucción Porteño comprobó que la pistola bersa calibre 22 efectivamente figuraba nombre de Carlos Antonio Alba."
+    }
+   },
+   {
+    "name": "José Luis Gozalo",
+    "role": "mánager de Walter Olmos y propietario del boliche donde fue velado",
+    "evidence": {
+     "t": "06:39",
+     "quote": "Representado por José Luis Gonzalo el mismo manager de Rodrigo Walter Olmos la locomotora catamarqueña comenzó su carrera."
+    }
+   },
+   {
+    "name": "Fernando Cerezo",
+    "role": "músico catamarqueño que impulsó la carrera de Walter Olmos",
+    "evidence": {
+     "t": "04:35",
+     "quote": "Con esa banda conoció a Fernando cerezo una de las personas más reconocidas en el ambiente artístico musical de esa provincia."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Álbum A pura sangre (2000)",
+    "evidence": {
+     "t": "07:40",
+     "quote": "El 23 de septiembre de ese año o alter lanzó su disco Debut a pura sangre y lo presentó en una actuación que hizo en tucumán."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Álbum homenaje Siempre estás aquí (2016)",
+    "evidence": {
+     "t": "15:53",
+     "quote": "En el año 2016 grabó un disco con esos temas hallados sumado a temas de autoría de Walter en un disco homenaje que se llamó siempre estás aquí."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Muerte de Rodrigo Bueno (2000)",
+    "relation": "accidente fatal del ídolo del cuarteto que precipitó a Walter Olmos como su heredero musical",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:10",
+     "quote": "Pese a ese dolor y reemplazable fue un hecho que terminó impulsando la carrera de Walter presentándose casi directamente como su discípulo y heredero del Cuarteto."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe 'José Luis Gonzalo' en vez de José Luis Gozalo, y 'Vanesa pasar o' en lugar de Vanesa Passaro.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Carlos «La Mona» Jiménez",
+    "context": "ídolo del cuarteto a quien Walter Olmos imitaba en sus comienzos y con quien compartió escenario"
+   }
+  ]
+ }
+}

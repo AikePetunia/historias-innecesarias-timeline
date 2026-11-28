@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "video_id": "Os9-Dt0m4Cw",
+  "video_title": "Historias Innecesarias: Extinciones Masivas",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "180ee04c93168114",
+  "transcript_words": 3637,
+  "seconds": 19.1,
+  "cost_usd_list": 0.13912839999999999,
+  "input_tokens": 17652,
+  "output_tokens": 2229,
+  "extracted_at": "2026-11-26T19:35:36"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Las cinco extinciones masivas y el cuello de botella de Toba",
+  "category": "ciencia",
+  "summary": "Recorrido por las cinco grandes extinciones masivas de la historia de la Tierra: la del Ordovícico, la del Devónico tardío, la del Pérmico (la «gran mortandad»), la del Triásico-Jurásico y la del Cretácico, que terminó con los dinosaurios no avianos. Para cada una se explican el ecosistema de la época, las causas (glaciaciones, vulcanismo, anoxia oceánica, el asteroide) y quiénes sobrevivieron. Cierra con la erupción del supervolcán Toba, que según una teoría dejó a la humanidad con muy pocos individuos, y con una reflexión sobre lo frágil que es la vida.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:33",
+    "quote": "si hablamos de extinciones masivas, de esas que borran casi toda la vida del planeta, hay cinco que se destacan."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Península de Yucatán (cráter del impacto del asteroide)",
+    "region": "Yucatán",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Traps siberianos",
+    "region": "Siberia",
+    "country": "Rusia",
+    "main": false
+   },
+   {
+    "name": "Provincia Magmática del Atlántico Central",
+    "region": "Océano Atlántico",
+    "country": "",
+    "main": false
+   },
+   {
+    "name": "Meseta del Decán",
+    "region": "",
+    "country": "India",
+    "main": false
+   },
+   {
+    "name": "Volcán Toba, isla de Sumatra",
+    "region": "Sumatra",
+    "country": "Indonesia",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Colapso de civilizaciones",
+    "relation": "El autor aclara que este video trata sobre la extinción de la vida, no sobre la desaparición de civilizaciones, que tendrá un video aparte.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:30",
+     "quote": "no estoy hablando de civilizaciones porque ya habrá un video sobre eso"
+    }
+   },
+   {
+    "subject": "Dinosaurios",
+    "relation": "Los dinosaurios no avianos desaparecieron en la quinta extinción; el autor anuncia un video específico sobre ellos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "14:16",
+     "quote": "Pronto habrá un video específicamente sobre dinosaurios"
+    }
+   },
+   {
+    "subject": "Origen del Homo sapiens y extinción de otras especies humanas",
+    "relation": "Se resume cómo el Homo sapiens quedó como la única especie humana después de que se extinguieran los neandertales y otras; el autor anuncia un video propio sobre eso.",
+    "self_reference": true,
+    "evidence": {
+     "t": "17:22",
+     "quote": "es una historia compleja que también ya tendrá su propio video"
+    }
+   },
+   {
+    "subject": "Erupción del supervolcán Toba (hace unos 74.000 años)",
+    "relation": "Según la teoría que cuenta el video, esta erupción provocó el cuello de botella genético que dejó apenas unos 1000 Homo sapiens.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:22",
+     "quote": "Ocurrió hace unos 74,000 años cuando recién entrábamos en escena."
+    }
+   }
+  ],
+  "doubts": "Varias cifras salen deformadas por el subtitulado. «hace unos 44 millones de años» para la primera extinción (Ordovícico-Silúrico) seguramente es 444 millones. «372,000ones» es 372 millones (Devónico tardío). «2011 millones» es 201 millones (Triásico-Jurásico). «cientos de miles de millones de años» de vulcanismo es imposible y debe ser un error de transcripción o de locución. «anfibios de casi 4 kg» probablemente es 4 m. «miriápodos de 2,5» probablemente es 2,5 m. «naves primitivas» es «aves primitivas». «periodo demónico/Debónico» es Devónico. «región del DEC» es la meseta del Decán. «Tba» es Toba. «pozo borrado Santa Fe» es Pozo Borrado (Santa Fe), que se nombra solo como comparación de población. «estomatopóridos» es estromatopóridos. «peces ócios/socios» es peces óseos.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

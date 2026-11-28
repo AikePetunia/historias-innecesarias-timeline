@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "video_id": "unQokaVMWGw",
+  "video_title": "Historias Innecesarias: Baba Vanga",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "aca86f60b84b2d8c",
+  "transcript_words": 840,
+  "seconds": 27.4,
+  "cost_usd_list": null,
+  "input_tokens": 3559,
+  "output_tokens": 1424,
+  "extracted_at": "2026-11-26T21:56:02"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Las predicciones de Baba Vanga",
+  "category": "curiosidad",
+  "summary": "El video repasa predicciones atribuidas a Baba Vanga, algunas presentadas como aciertos y otras como errores, y enumera sus supuestos pronósticos para 2019 y para siglos posteriores. También señala que se mezclaron tantas profecías que resulta difícil saber cuáles fueron realmente suyas.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "decidí tratar en esta edición algo de lo que se está hablando mucho en las redes últimamente que son las predicciones de baba banga"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "decidí tratar en esta edición algo de lo que se está hablando mucho en las redes últimamente que son las predicciones de baba banga"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "República de Macedonia",
+    "region": "",
+    "country": "Macedonia del Norte",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Baba Vanga",
+    "role": "vidente a quien se atribuyen las predicciones que analiza el video",
+    "evidence": {
+     "t": "00:00",
+     "quote": "bava banga era una vidente europea nacida en república de macedonia en 1911"
+    }
+   },
+   {
+    "name": "Vladímir Putin",
+    "role": "presidente ruso sobre quien Baba Vanga habría predicho un intento de asesinato",
+    "evidence": {
+     "t": "02:03",
+     "quote": "el presidente de rusia que en este momento es putin lo intentarían matar"
+    }
+   },
+   {
+    "name": "Donald Trump",
+    "role": "presidente estadounidense sobre quien Baba Vanga habría predicho una enfermedad",
+    "evidence": {
+     "t": "02:03",
+     "quote": "a donald citó sufriría una enfermedad que le generaría traumas en el cerebro y sordera"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Nostradamus y sus predicciones para 2019",
+    "relation": "El video compara las profecías atribuidas a Nostradamus sobre el fin del mundo con las de Baba Vanga.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "el amigo nostradamus también dijo que el mundo se va a terminar el 2019"
+    }
+   },
+   {
+    "subject": "Atentados del 11 de septiembre de 2001",
+    "relation": "El video presenta una predicción atribuida a Baba Vanga sobre ataques contra los estadounidenses como un supuesto acierto relacionado con los atentados.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:02",
+     "quote": "en el 89 dijo de acero atacarán a los hermanos americanos y en el 2001 pasó esto"
+    }
+   },
+   {
+    "subject": "Tsunami de Indonesia de 2018",
+    "relation": "El video vincula un tsunami ocurrido poco antes de la grabación con una predicción atribuida a Baba Vanga para 2019.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:32",
+     "quote": "hace una semana un tsunami bastante grande en indonesia"
+    }
+   }
+  ],
+  "doubts": "El subtitulado de «de acero» parece deformar la frase «acero atacarán», atribuida a Baba Vanga en relación con los atentados de 2001; el video no precisa de manera fiable cuáles profecías son auténticas.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Adolf Hitler",
+    "context": "El video alude a la Segunda Guerra Mundial al mencionar una supuesta predicción sobre su inicio."
+   },
+   {
+    "name": "Iósif Stalin",
+    "context": "Se menciona al hablar de una supuesta predicción de su muerte."
+   },
+   {
+    "name": "Pablito Lezcano",
+    "context": "Se lo nombra en un comentario humorístico sobre el año 2019."
+   },
+   {
+    "name": "Cristiano Ronaldo",
+    "context": "Se lo nombra de pasada en el mismo comentario humorístico."
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "Se la menciona en broma al hablar de predicciones para el futuro lejano."
+   }
+  ]
+ }
+}

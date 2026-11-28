@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "video_id": "WGtShqBwQRs",
+  "video_title": "Historias Innecesarias: Pena de muerte - De la HORCA a la INYECCIÓN",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fcfca347f9559580",
+  "transcript_words": 3770,
+  "seconds": 21.5,
+  "cost_usd_list": null,
+  "input_tokens": 7759,
+  "output_tokens": 3005,
+  "extracted_at": "2026-11-26T20:31:18"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Historia y debate sobre la pena de muerte",
+  "category": "crimen",
+  "summary": "Un recorrido por la evolución histórica de la pena de muerte y los distintos métodos de ejecución utilizados a lo largo del tiempo, desde la antigüedad hasta la inyección letal moderna. También se analizan los argumentos a favor y en contra de esta práctica, haciendo foco en los casos de condenas erróneas y la crueldad de los procedimientos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "en la edición de hoy vamos a hablar sobre la pena de muerte y no solo vamos a hacer un repaso histórico sino que vamos a ver cuál es la situación al día de hoy"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "en la edición de hoy vamos a hablar sobre la pena de muerte y no solo vamos a hacer un repaso histórico sino que vamos a ver cuál es la situación al día de hoy"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "William Kemmler",
+    "role": "primer preso ejecutado mediante la silla eléctrica en 1890",
+    "evidence": {
+     "t": "04:34",
+     "quote": "En 1890 se inventa la silla eléctrica en Estados Unidos. En ese mismo año se utiliza por primera vez con el preso William Kemmler."
+    }
+   },
+   {
+    "name": "Sakae Menda",
+    "role": "condenado a muerte en Japón en 1950 y absuelto tras 33 años de prisión",
+    "evidence": {
+     "t": "08:46",
+     "quote": "En Japón, Sakae Menda fue condenado a muerte en 1950 por un asesinato que no cometió; después de 33 años preso fue declarado inocente en 1983."
+    }
+   },
+   {
+    "name": "Earl Washington Jr.",
+    "role": "condenado a muerte en Estados Unidos exonerado por una prueba de ADN",
+    "evidence": {
+     "t": "09:16",
+     "quote": "En 2001, Earl Washington Jr. estuvo a punto de ser ejecutado en la silla eléctrica en Texas, pero días antes una prueba de ADN demostró su inocencia."
+    }
+   },
+   {
+    "name": "Víctor Saldaño",
+    "role": "argentino sentenciado a muerte en Texas que lleva décadas en el corredor de la muerte",
+    "evidence": {
+     "t": "11:48",
+     "quote": "Actualmente hay un argentino condenado a muerte por inyección letal en Estados Unidos. Es el caso de Víctor Saldaño, que hace 25 años se encuentra en el corredor de la muerte."
+    }
+   },
+   {
+    "name": "Willie Francis",
+    "role": "joven que sobrevivió a un primer intento de ejecución en la silla eléctrica en 1946",
+    "evidence": {
+     "t": "14:21",
+     "quote": "Uno de los casos más emblemáticos es el de Willie Francis, un adolescente de 17 años que fue ejecutado en la silla eléctrica en 1946. Willie sobrevivió al primer intento."
+    }
+   },
+   {
+    "name": "Charles Brooks Jr.",
+    "role": "primer ejecutado mediante inyección letal en Estados Unidos en 1982",
+    "evidence": {
+     "t": "15:23",
+     "quote": "La inyección letal se utilizó por primera vez en 1982 en la ejecución de Charles Brooks y es en la actualidad el método de ejecución más utilizado en Estados Unidos."
+    }
+   },
+   {
+    "name": "Jay Chapman",
+    "role": "médico forense que desarrolló el protocolo de tres fármacos para la inyección letal",
+    "evidence": {
+     "t": "15:54",
+     "quote": "Los legisladores contactaron a un médico forense, Jay Chapman, para que los ayude... Él desarrolló la secuencia farmacológica que se iba a utilizar."
+    }
+   },
+   {
+    "name": "Roswell Lee Evans",
+    "role": "farmacéutico citado por estados norteamericanos para defender el uso de midazolam en ejecuciones",
+    "evidence": {
+     "t": "19:36",
+     "quote": "Muchos de esos estados confiaron en el doctor Roswell Lee Evans para justificar las razones por las cuales se utiliza midazolam."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Juicios por brujería de Salem (1692)",
+    "relation": "mencionado como antecedente histórico del uso de la horca por acusaciones infundadas",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:32",
+     "quote": "En 1692 en Salem, una pequeña aldea de Massachusetts, más de 150 personas entre las que había niños y niñas fueron encarceladas acusadas de brujería; 20 de esas personas fueron colgadas de la horca."
+    }
+   },
+   {
+    "subject": "Ejecución de Ted Bundy (1989)",
+    "relation": "ejemplo de ejecución en silla eléctrica ampliamente mediatizada",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:06",
+     "quote": "Años después, algunas ejecuciones comenzaron a ser transmitidas casi por cadena nacional, como la del asesino Ted Bundy, ejecutado en la silla eléctrica en 1989."
+    }
+   },
+   {
+    "subject": "Ejecución de Saddam Hussein (2006)",
+    "relation": "ejemplo de viralización global de una ejecución en la horca a través de internet",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:37",
+     "quote": "Con la aparición de internet, las ejecuciones comenzaron a tener un poder de viralización atroz, como sucedió con Saddam Hussein en 2006; su video siendo ejecutado en la horca recorrió el mundo."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe nombres fonéticamente con errores: 'mendas acay' por Sakae Menda, 'Air Washington Junior' por Earl Washington Jr., 'Jake Chapman' por Jay Chapman, y omite el nombre de Clayton Lockett en 20:06 antes de relatar su ejecución fallida en Oklahoma.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Sócrates",
+    "context": "filósofo griego ejecutado con veneno en la antigüedad"
+   },
+   {
+    "name": "Ted Bundy",
+    "context": "asesino en serie ejecutado en la silla eléctrica en 1989"
+   },
+   {
+    "name": "Saddam Hussein",
+    "context": "expresidente iraquí ejecutado en la horca en 2006"
+   }
+  ]
+ }
+}

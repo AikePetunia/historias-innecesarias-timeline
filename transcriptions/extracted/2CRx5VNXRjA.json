@@ -1,0 +1,207 @@
+{
+ "meta": {
+  "video_id": "2CRx5VNXRjA",
+  "video_title": "Historias Innecesarias: El secuestro de Diego Peralta",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ea8639d12192075b",
+  "transcript_words": 2339,
+  "seconds": 30.6,
+  "cost_usd_list": null,
+  "input_tokens": 5870,
+  "output_tokens": 4477,
+  "extracted_at": "2026-11-26T20:37:28"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro de Diego Peralta",
+  "category": "crimen",
+  "summary": "En julio de 2002, Diego Peralta fue interceptado y secuestrado en El Jagüel camino al colegio por una banda armada que exigía un cuantioso rescate creyendo erróneamente que la familia tenía dinero. A pesar de que su padre reunió y pagó el dinero acordado, el joven ya había sido asesinado por sus captores, lo que desató una gran movilización social y un largo reclamo de justicia encabezado por su madre.",
+  "start": {
+   "value": "2002-07-05",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:01",
+    "quote": "5 de julio de 2002 7 y 30 de la mañana era un viernes como cualquier otro diego peralta de 17 años se tomó un remís desde su casa en el jagüey para ir al colegio."
+   }
+  },
+  "end": {
+   "value": "2010-11",
+   "precision": "mes",
+   "evidence": {
+    "t": "09:44",
+    "quote": "En noviembre de 2010 se realizó otro juicio esta vez para condenar a carlos ramón pipí uno de los autores materiales del secuestro y posterior homicidio."
+   }
+  },
+  "end_label": "condena a Carlos Ramón Garzón",
+  "places": [
+   {
+    "name": "El Jagüel",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Plátanos, Berazategui",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ezpeleta, Quilmes",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Diego Peralta",
+    "role": "víctima de secuestro extorsivo y homicidio",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Diego Peralta de 17 años se tomó un remís desde su casa en el Jagüel para ir al colegio."
+    }
+   },
+   {
+    "name": "Luis Peralta",
+    "role": "padre de la víctima, quien atendió los llamados y pagó el rescate",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Sonó el teléfono en la casa de Diego, quien lo atendió fue Luis Peralta, su padre."
+    }
+   },
+   {
+    "name": "Emilse Silva",
+    "role": "madre de la víctima y referente del reclamo de justicia",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Estaba acompañado de Emilse Silva, madre de Diego."
+    }
+   },
+   {
+    "name": "Hernández",
+    "role": "subcomisario a cargo inicial de la investigación, detenido por extorsión",
+    "evidence": {
+     "t": "04:04",
+     "quote": "Ese mismo día detuvieron al subcomisario Hernández, quien estaba a cargo de la investigación en el caso Peralta."
+    }
+   },
+   {
+    "name": "Ricardo Schiariti",
+    "role": "mentalista que intervino mediáticamente durante la búsqueda",
+    "evidence": {
+     "t": "05:05",
+     "quote": "En los medios hasta psíquicos o mentalistas como Ricardo Schiariti realizaban supuestas investigaciones para saber dónde estaba Diego."
+    }
+   },
+   {
+    "name": "José Pablo García",
+    "role": "vecino de la víctima, secuestrador delator condenado a 5 años",
+    "evidence": {
+     "t": "08:11",
+     "quote": "Detuvieron al primer sospechoso, un vecino de Diego llamado José Pablo García, que incriminó a los otros miembros de la banda."
+    }
+   },
+   {
+    "name": "Marcelo Cejas",
+    "role": "integrante de la banda que confesó el crimen, condenado a prisión perpetua",
+    "evidence": {
+     "t": "09:13",
+     "quote": "La confesión que permitió saber con exactitud cómo actuó la banda fue la de Marcelo Chelo Cejas, que fue el único en reconocer el hecho."
+    }
+   },
+   {
+    "name": "Julio César Rotella",
+    "role": "integrante de la banda condenado a prisión perpetua",
+    "evidence": {
+     "t": "09:13",
+     "quote": "En 2007 fueron condenados a cadena perpetua Marcelo Cejas, Julio César Rotella, David Chaca Pereyra, Rosa Pistillo y Enrique Baty Báez."
+    }
+   },
+   {
+    "name": "David Pereyra",
+    "role": "integrante de la banda condenado a prisión perpetua",
+    "evidence": {
+     "t": "09:13",
+     "quote": "Fueron condenados a cadena perpetua Marcelo Cejas, Julio César Rotella, David Chaca Pereyra, Rosa Pistillo y Enrique Baty Báez."
+    }
+   },
+   {
+    "name": "Rosa Pistillo",
+    "role": "integrante de la banda condenada a prisión perpetua",
+    "evidence": {
+     "t": "09:13",
+     "quote": "Fueron condenados a cadena perpetua Marcelo Cejas, Julio César Rotella, David Chaca Pereyra, Rosa Pistillo y Enrique Baty Báez."
+    }
+   },
+   {
+    "name": "Enrique Báez",
+    "role": "integrante de la banda condenado a prisión perpetua",
+    "evidence": {
+     "t": "09:13",
+     "quote": "Fueron condenados a cadena perpetua Marcelo Cejas, Julio César Rotella, David Chaca Pereyra, Rosa Pistillo y Enrique Baty Báez."
+    }
+   },
+   {
+    "name": "Lauro Shimabukuro",
+    "role": "integrante de la banda condenado a 10 años de prisión",
+    "evidence": {
+     "t": "09:13",
+     "quote": "En ese mismo juicio Lauro el Chino Shimabukuro fue condenado a 10 años de prisión."
+    }
+   },
+   {
+    "name": "Carlos Ramón Garzón",
+    "role": "cabecilla y autor material del crimen, condenado a prisión perpetua",
+    "evidence": {
+     "t": "09:44",
+     "quote": "Se realizó otro juicio, esta vez para condenar a Carlos Ramón Pipí, uno de los autores materiales del secuestro y posterior homicidio."
+    }
+   },
+   {
+    "name": "Carlos Ferreiro Pella",
+    "role": "juez de la causa, denunciado por la familia por mal desempeño",
+    "evidence": {
+     "t": "10:15",
+     "quote": "No iba a descansar hasta que todos los culpables estén presos, incluida la brigada antisecuestros y el juez Ferreiro."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Secuestro de Cristian Schaerer (2003)",
+    "relation": "Caso testigo de la oleada de secuestros extorsivos en Argentina a comienzos de los años 2000.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Te invito a que cuando finalices este vídeo veas los que tengo publicados sobre el caso de Cristian Schaerer y de Axel Blumberg."
+    }
+   },
+   {
+    "subject": "Secuestro y asesinato de Axel Blumberg (2004)",
+    "relation": "Caso paradigmático de la serie de secuestros extorsivos ocurridos en los mismos años en Argentina.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Te invito a que cuando finalices este vídeo veas los que tengo publicados sobre el caso de Cristian Schaerer y de Axel Blumberg."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente 'el jagüey' por El Jagüel, 'espeleta' por Ezpeleta, 'cristian jetter' por Cristian Schaerer y 'ferreiro pella' por el juez Carlos Ferreiro Pella. También en la sentencia final a Garzón se menciona 'cadena perpetua' y luego en el audio del noticiero 'casi 30 años de prisión'.",
+  "status": "resuelto",
+  "status_note": "Los autores materiales y cómplices del secuestro y crimen fueron condenados en dos juicios orales en 2007 y 2010.",
+  "mentioned_people": [
+   {
+    "name": "Mirtha Legrand",
+    "context": "Conductora televisiva mencionada como parte de las falsas predicciones de Ricardo Schiariti."
+   },
+   {
+    "name": "Palito Ortega",
+    "context": "Músico y político mencionado en las predicciones fallidas de Ricardo Schiariti."
+   }
+  ]
+ }
+}

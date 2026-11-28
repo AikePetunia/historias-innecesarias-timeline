@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "video_id": "i4UlhvTOkGQ",
+  "video_title": "El ARGENTINO que INVENTÓ la maquina de HACER LLOVER",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9be8839262d5cd6f",
+  "transcript_words": 1068,
+  "seconds": 12.0,
+  "cost_usd_list": null,
+  "input_tokens": 4175,
+  "output_tokens": 1319,
+  "extracted_at": "2026-11-26T20:55:19"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La máquina de hacer llover de Juan Baigorri Velar",
+  "category": "curiosidad",
+  "summary": "A fines de los años 30, un ingeniero argentino afirmó haber inventado un dispositivo capaz de generar precipitaciones y fue desafiado a probarlo en zonas afectadas por la sequía. Aunque ganó una enorme popularidad y despertó el escepticismo de la comunidad científica, terminó retirándose sin revelar el funcionamiento de su creación.",
+  "start": {
+   "value": "1938",
+   "precision": "año",
+   "evidence": {
+    "t": "01:01",
+    "quote": "en el 1938 se reunió con ronald mclaren el gerente de ferrocarril central argentino y ronald le dijo que ese apoyo está quiere que te crea está asesor en santiago del estero"
+   }
+  },
+  "end": {
+   "value": "1972",
+   "precision": "año",
+   "evidence": {
+    "t": "05:07",
+    "quote": "baigorrí murió en 1972 casi sumido en la pobreza hasta el día de hoy no se sabe nada de las máquinas ni si siguen existiendo"
+   }
+  },
+  "end_label": "muerte de Baigorri Velar",
+  "places": [
+   {
+    "name": "Villa Luro",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estación Pinto",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Juan Baigorri Velar",
+    "role": "ingeniero geofísico e inventor de la máquina de hacer llover",
+    "evidence": {
+     "t": "00:00",
+     "quote": "este es juan baigorrí velar nación entre ríos en el 1892 estudio en el colegio nacional de buenos aires y se fue a vivir a italia donde se recibió de ingeniero geofísico"
+    }
+   },
+   {
+    "name": "Ronald MacRae",
+    "role": "gerente del Ferrocarril Central Argentino que financió la primera prueba",
+    "evidence": {
+     "t": "01:01",
+     "quote": "en el 1938 se reunió con ronald mclaren el gerente de ferrocarril central argentino y ronald le dijo que ese apoyo está"
+    }
+   },
+   {
+    "name": "Alfredo Galmarini",
+    "role": "director del Servicio Meteorológico Nacional que cuestionó el invento",
+    "evidence": {
+     "t": "02:01",
+     "quote": "apareció alfredo galmarini el director del servicio meteorológico nacional y le dijo hwan chúpame un huevo porque la ayuda de santiago del estero ya las habíamos previsto hace varios días"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtítulo transcribe 'ronald mclaren', pero históricamente se suele referenciar como Ronald MacRae. Baigorri predijo lluvia para el 3 de enero de 1939 en Buenos Aires.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Marcelo Tinelli",
+    "context": "mencionado como ejemplo hipotético sobre el sesgo de confirmación"
+   }
+  ]
+ }
+}

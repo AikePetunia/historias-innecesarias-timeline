@@ -1,0 +1,198 @@
+{
+ "meta": {
+  "video_id": "fwEnVUsSg1A",
+  "video_title": "Historias Innecesarias: Jose Luis Calva Zepeda (Canibal de La Guerrero)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "cdc9a02d1aed347f",
+  "transcript_words": 3994,
+  "seconds": 47.1,
+  "cost_usd_list": null,
+  "input_tokens": 7973,
+  "output_tokens": 6250,
+  "extracted_at": "2026-11-26T20:24:45"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "José Luis Calva Zepeda: El caníbal de la Guerrero",
+  "category": "crimen",
+  "summary": "En octubre de 2007, tras la desaparición de Alejandra Galeana, la policía descubrió en el departamento de José Luis Calva Zepeda restos humanos mutilados y trozos de carne cocinándose en una sartén. La investigación reveló otros femicidios anteriores cometidos por el escritor y poeta aficionado, apodado por la prensa «el caníbal de la Guerrero». Su caso concluyó abruptamente cuando apareció ahorcado en su celda semanas antes de afrontar el juicio.",
+  "start": {
+   "value": "2007-10-05",
+   "precision": "dia",
+   "evidence": {
+    "t": "08:35",
+    "quote": "El 5 de octubre ella salió de su domicilio para ir a trabajar pero nunca llegó."
+   }
+  },
+  "end": {
+   "value": "2007-12-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "20:00",
+    "quote": "El martes 11 de diciembre, un día antes del primer careo entre los familiares de Alejandra y Calva, esta mañana fue encontrado muerto en su celda del Reclusorio Oriente."
+   }
+  },
+  "end_label": "muerte del acusado",
+  "places": [
+   {
+    "name": "Colonia Guerrero, Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Chimalhuacán",
+    "region": "Estado de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Reclusorio Oriente, Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José Luis Calva Zepeda",
+    "role": "Asesino en serie y poeta aficionado apodado «el caníbal de la Guerrero»",
+    "evidence": {
+     "t": "01:00",
+     "quote": "José Luis Calva Zepeda nació el 20 de junio de 1969. Su padre, Esteban Calva Téllez, falleció cuando él tenía 2 años."
+    }
+   },
+   {
+    "name": "Alejandra Galeana Garabito",
+    "role": "Pareja y víctima de femicidio y desmembramiento",
+    "evidence": {
+     "t": "07:03",
+     "quote": "Iniciado 2007, José Luis comenzó a frecuentar una farmacia muy cercana a su domicilio, ahí conoció a Alejandra Galeana Garabito, de 32 años."
+    }
+   },
+   {
+    "name": "Verónica Consuelo Hernández Casarrubia",
+    "role": "Expareja y víctima de femicidio en 2004",
+    "evidence": {
+     "t": "05:32",
+     "quote": "Le presenta a José Luis a Verónica Consuelo Hernández Casarrubia, madre soltera y empleada de una farmacia."
+    }
+   },
+   {
+    "name": "Judith Casarrubia",
+    "role": "Madre de Verónica Hernández Casarrubia",
+    "evidence": {
+     "t": "16:54",
+     "quote": "Judith Casarrubia, la madre de Verónica, reconoce a Calva. Acto seguido lleva a la fiscalía fotografías de Verónica y José Luis juntos."
+    }
+   },
+   {
+    "name": "Juan Carlos Monroy Pérez",
+    "role": "Amante y cómplice en el ocultamiento del cadáver de Verónica Hernández",
+    "evidence": {
+     "t": "17:25",
+     "quote": "En paralelo, la policía fue a interrogar a Juan Carlos, quien confesó que acudió a un llamado de José Luis y que al llegar se encontró a Verónica Casarrubia agonizando."
+    }
+   },
+   {
+    "name": "Fabiola Calva Zepeda",
+    "role": "Hermana de José Luis Calva Zepeda",
+    "evidence": {
+     "t": "19:30",
+     "quote": "Su hermana Fabiola era la única persona que lo iba a visitar y cada tanto le daba dinero."
+    }
+   },
+   {
+    "name": "Rodolfo Rojo Urquieta",
+    "role": "Coordinador general de Servicios Periciales que peritó los restos de carne hallados",
+    "evidence": {
+     "t": "15:19",
+     "quote": "El coordinador general de Servicios Periciales de ese entonces, Rodolfo Rojo Urquieta, dijo que se comprobó que el tejido era músculo humano."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Caminando",
+    "evidence": {
+     "t": "04:31",
+     "quote": "Incluso publicó un libro llamado Caminando, donde plasma constantes descripciones de su persona, de hechos de violencia, de sadismo y de canibalismo."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Réquiem para un alma en pena (obra teatral)",
+    "evidence": {
+     "t": "08:03",
+     "quote": "Convenció al dueño de un bar café [...] de estrenar una obra de teatro en ese lugar: Réquiem para un alma en pena."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Instintos caníbales",
+    "evidence": {
+     "t": "18:58",
+     "quote": "Es ahí dentro donde José Luis comienza a escribir un nuevo relato llamado Instintos caníbales."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso de Gumaro de Dios (2004)",
+    "relation": "Antecedente de canibalismo en la historia criminal mexicana citado como comparación al inicio del video.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "En la historia criminal mexicana han habido casos de canibalismo, por ejemplo en 2004 detuvieron a Gumaro de Dios, quien había matado a un amigo y se había comido parte de su muslo."
+    }
+   },
+   {
+    "subject": "Caso de Francisco Maldonado (2004)",
+    "relation": "Parricidio y canibalismo en Michoacán citado como caso previo de antropofagia en México.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "En ese mismo año, pero unos meses atrás, en Michoacán Francisco Maldonado mató a su padre y comió su cerebro."
+    }
+   },
+   {
+    "subject": "Caso de Carlos Constantino Machuca (2004)",
+    "relation": "Antecedente criminal mexicano de un hombre que asesinó a un amigo para preparar tamales con sus restos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "Carlos Constantino Machuca mató a un amigo luego de una discusión, lo trozó y estaba listo para preparar unos tamales con su carne cuando lo detuvieron."
+    }
+   },
+   {
+    "subject": "Femicidio de «La Jarocha» (2007)",
+    "relation": "Crimen contra una trabajadora sexual cuyo desmembramiento presentaba el mismo patrón y del que Calva Zepeda era sospechoso.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:28",
+     "quote": "Cabe aclarar que José Luis también era sospechoso de un crimen ocurrido en abril de 2007, el de la trabajadora sexual La Jarocha."
+    }
+   }
+  ],
+  "doubts": "Se fija el 5 de octubre de 2007 (desaparición de Alejandra Galeana) como fecha de inicio del hecho central, ya que su búsqueda derivó en el allanamiento y destape público del «caníbal de la Guerrero», aunque el video narra antecedentes desde su infancia y el femicidio de Verónica Hernández en marzo de 2004.",
+  "status": "impune",
+  "status_note": "Calva Zepeda murió ahorcado en su celda en diciembre de 2007 antes de que concluyera la investigación y pudiera ser sentenciado.",
+  "mentioned_people": [
+   {
+    "name": "Gumaro de Dios",
+    "context": "Homicida caníbal mexicano de 2004 mencionado como antecedente"
+   },
+   {
+    "name": "Francisco Maldonado",
+    "context": "Parricida caníbal de Michoacán mencionado al inicio"
+   },
+   {
+    "name": "Carlos Constantino Machuca",
+    "context": "Homicida que intentó cocinar tamales con carne humana en 2004"
+   }
+  ]
+ }
+}

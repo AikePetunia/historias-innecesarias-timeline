@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "video_id": "TtHg3EqW6bw",
+  "video_title": "VUELVE el YAGUARETE a CHACO?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b73220984c42a143",
+  "transcript_words": 1178,
+  "seconds": 22.3,
+  "cost_usd_list": null,
+  "input_tokens": 4295,
+  "output_tokens": 2278,
+  "extracted_at": "2026-11-26T20:42:26"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Proyecto de reproducción del yaguareté en El Impenetrable",
+  "category": "ciencia",
+  "summary": "Tras décadas sin registros confirmados en la región chaqueña, el hallazgo de huellas y la filmación de un yaguareté silvestre motivó un plan de conservación para salvar la especie. Con el objetivo de reproducirlo, especialistas trasladaron a una hembra criada en cautiverio para intentar un apareamiento controlado en El Impenetrable.",
+  "start": {
+   "value": "2019-09",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:31",
+    "quote": "pero en septiembre de 2019 aparecieron huellas por lo tanto a raíz de la aparición de esas huellas se instalaron varias cámaras trampa"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "04:15",
+    "quote": "sin embargo aún no se sabe si la junta tuvo éxito o no solo resta esperar y chequear horas y horas de grabaciones"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Parque Nacional El Impenetrable",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estancia La Fidelidad",
+    "region": "Formosa",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Esteros del Iberá",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Asesinato del dueño de la estancia La Fidelidad",
+    "relation": "El homicidio del propietario de la estancia motivó que la fracción chaqueña de las tierras fuera convertida en Parque Nacional.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:40",
+     "quote": "pertenecían a un hombre que fue asesinado cuando este hombre murió o mejor dicho lo mataron la parte chaqueña de la estancia se convirtió en un parque nacional"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente el nombre del yaguareté Qaramta como «caranta» y la organización ambientalista Rewilding Argentina como «re bailén» y «re guay lengua».",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Gildo Insfrán",
+    "context": "Gobernador de Formosa, mencionado por la falta de leyes y controles contra la caza furtiva en su provincia."
+   }
+  ]
+ }
+}

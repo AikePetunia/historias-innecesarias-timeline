@@ -1,0 +1,133 @@
+{
+ "meta": {
+  "video_id": "IFyTvUJ-XQQ",
+  "video_title": "Historias Innecesarias: El crimen de Anahi Benitez - Marcos Bazan",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5239d8f1b0ed4366",
+  "transcript_words": 2307,
+  "seconds": 21.9,
+  "cost_usd_list": null,
+  "input_tokens": 5828,
+  "output_tokens": 2632,
+  "extracted_at": "2026-11-26T20:38:25"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El femicidio de Anahí Benítez y el caso de Marcos Bazán",
+  "category": "crimen",
+  "summary": "En 2017, la adolescente Anahí Benítez desapareció tras salir a caminar en Lomas de Zamora y días después su cuerpo fue hallado en una reserva natural. La investigación derivó en la detención y condena a perpetua de Marcos Bazán a partir del controvertido rastreo de un perro, mientras que la defensa y organizaciones de derechos humanos denuncian que se trató de una causa armada.",
+  "start": {
+   "value": "2017-07-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "Sábado 29 de julio de 2017, 5 y media de la tarde. Anahí Benítez, de 16 años, está a punto de salir a caminar al parque municipal Eva Perón."
+   }
+  },
+  "end": {
+   "value": "2020-03-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "13:38",
+    "quote": "Y finalmente el 27 de marzo de 2020 Marcos Bazán fue condenado a cadena perpetua."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Lomas de Zamora",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Reserva Natural Santa Catalina, Llavallol",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Anahí Benítez",
+    "role": "víctima de femicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Hoy vamos a conocer la historia del femicidio de Anahí Benítez, un caso aberrante ocurrido hace muy pocos años en nuestro país."
+    }
+   },
+   {
+    "name": "Marcos Bazán",
+    "role": "vecino de la reserva condenado a prisión perpetua cuya defensa sostiene su inocencia",
+    "evidence": {
+     "t": "00:00",
+     "quote": "La de Marcos Bazán, un hombre que asegura su inocencia y es respaldado por varias organizaciones de derechos humanos."
+    }
+   },
+   {
+    "name": "Silvia Pérez",
+    "role": "madre de Anahí Benítez",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Anahí le avisa a Silvia, su mamá, que está a punto de salir."
+    }
+   },
+   {
+    "name": "Diego Tula",
+    "role": "entrenador y guía del perro rastreador Bruno",
+    "evidence": {
+     "t": "05:49",
+     "quote": "A pedido de la fiscal, un entrenador de perros, Diego Tula, fue a la casa de Anahí sin la policía científica."
+    }
+   },
+   {
+    "name": "Marcelo Villalba",
+    "role": "imputado que tenía el teléfono de la víctima y cuyo perfil genético coincidió con el semen hallado en el cuerpo",
+    "evidence": {
+     "t": "10:36",
+     "quote": "Apareció el celular de Anahí y otro nombre se sumaría a la lista de detenidos: Marcelo Villalba."
+    }
+   },
+   {
+    "name": "Juan Carlos Lombardi",
+    "role": "especialista en búsqueda con perros propuesto por la defensa de Bazán",
+    "evidence": {
+     "t": "09:34",
+     "quote": "El especialista Juan Carlos Lombardi declaró que se nota el mal proceder del binomio en el rastro y en el protocolo de búsqueda."
+    }
+   },
+   {
+    "name": "Damián Lozano",
+    "role": "jefe de operaciones de la comisaría 9ª de Parque Barón detenido por narcotráfico y trata",
+    "evidence": {
+     "t": "12:37",
+     "quote": "La comisaría 9ª de Parque Barón... se vio involucrada en una investigación por narcotráfico y trata de personas. Su jefe de operaciones, Damián Lozano, fue detenido."
+    }
+   },
+   {
+    "name": "Ricardo Kupferschmidt",
+    "role": "perito especialista en búsqueda de personas con perros que declaró en el juicio",
+    "evidence": {
+     "t": "13:38",
+     "quote": "En el juicio, otro especialista en búsqueda de personas con perros, Ricardo Cooperbank, sostuvo que el guía indujo al perro a hacer una marcación."
+    }
+   },
+   {
+    "name": "Hugo Carrión",
+    "role": "fiscal del juicio",
+    "evidence": {
+     "t": "14:40",
+     "quote": "El fiscal Hugo Carrión alegó que el rastrillaje de ese único perro es una prueba indubitable."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El video menciona que la condena a Marcos Bazán ocurrió el 27 de marzo de 2020, cuando históricamente el veredicto en primera instancia se dictó entre mayo y junio de ese año debido a suspensiones judiciales por la pandemia de COVID-19. El perito canino mencionado como 'Ricardo Cooperbank' en los subtítulos corresponde a Ricardo Kupferschmidt.",
+  "status": "resuelto",
+  "status_note": "Marcos Bazán fue condenado a prisión perpetua en 2020, mientras que Marcelo Villalba fue declarado no apto para enfrentar el juicio oral.",
+  "mentioned_people": []
+ }
+}

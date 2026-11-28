@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "video_id": "1bGiIEoRjfo",
+  "video_title": "Historias Innecesarias: Caso Silvia Saravia - Jorge Neuss",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c09aee6c7ec79138",
+  "transcript_words": 3394,
+  "seconds": 25.9,
+  "cost_usd_list": null,
+  "input_tokens": 7197,
+  "output_tokens": 3586,
+  "extracted_at": "2026-11-26T20:22:36"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Silvia Saravia - Jorge Neuss",
+  "category": "crimen",
+  "summary": "En octubre de 2020, el empresario Jorge Neuss asesinó a balazos a su esposa Silvia Saravia en el baño de su residencia en el country Martindale y luego se quitó la vida. Aunque allegados intentaron instalar versiones de un pacto suicida, las pericias forenses confirmaron que se trató de un femicidio cometido tras meses de violencia doméstica creciente.",
+  "start": {
+   "value": "2020-10-10",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "10 de octubre de 2020 Pilar Buenos Aires Argentina Poco después del mediodía Jorge justo Neus de 72 años y Silvia saravia de 69 fueron hallados muertos en el baño."
+   }
+  },
+  "end": {
+   "value": "2021-08-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "17:28",
+    "quote": "El 16 de agosto de 2021 la justicia archivó la causa con el empresario Jorge justo Neus sindicado como único responsable."
+   }
+  },
+  "end_label": "archivo de la causa",
+  "places": [
+   {
+    "name": "Country Martindale, Pilar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Hospital Austral, Pilar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Silvia Saravia",
+    "role": "víctima de femicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Jorge justo Neus de 72 años y Silvia saravia de 69 fueron hallados muertos en el baño de su hogar."
+    }
+   },
+   {
+    "name": "Jorge Justo Neuss",
+    "role": "empresario y femicida",
+    "evidence": {
+     "t": "17:28",
+     "quote": "El 16 de agosto de 2021 la justicia archivó la causa con el empresario Jorge justo Neus sindicado como único responsable."
+    }
+   },
+   {
+    "name": "Lucila Neuss",
+    "role": "hija de la víctima y el femicida, testigo clave",
+    "evidence": {
+     "t": "05:43",
+     "quote": "la noche del 9 de octubre de 2020 saravia le había pedido a Lucila su hija que la dejara dormir en su casa para evitar dormir con su marido."
+    }
+   },
+   {
+    "name": "Patricio Neuss",
+    "role": "hijo del matrimonio, primero en ingresar al lugar del hecho",
+    "evidence": {
+     "t": "07:45",
+     "quote": "El primero en llegar fue Patricio que vivía pocas cuadras en el mismo country minutos después de las 13 logró abrir la puerta de una patada."
+    }
+   },
+   {
+    "name": "María José Basiglio",
+    "role": "fiscal de la Unidad Especializada en Violencia de Género de Pilar",
+    "evidence": {
+     "t": "08:48",
+     "quote": "La noche del domingo 11 de octubre la fiscal María José basiglio de la unidad especializada en violencia de género de Pilar tomó declaraciones de Testigos."
+    }
+   },
+   {
+    "name": "Nicolás Ceballos",
+    "role": "juez de garantías N° 6 de Pilar que sobreseyó a Neuss por muerte",
+    "evidence": {
+     "t": "17:28",
+     "quote": "El juez de garantía 6 de la localidad bonaerense de Pilar Nicolás Ceballos determinó sobreseer a Neus por el hecho de encontrarse extinguida la acción penal a raíz de su muerte."
+    }
+   },
+   {
+    "name": "Gabriela Rangel",
+    "role": "directora del Malba y amiga de la víctima",
+    "evidence": {
+     "t": "14:55",
+     "quote": "días después del crimen Gabriel Rangel directora del Museo de Arte latinoamericano y amiga de Silvia dijo públicamente uno de los aspectos más ominosos de este asesinato..."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Récord de subasta de caballo de polo (yegua Pepa, 2010)",
+    "evidence": {
+     "t": "02:36",
+     "quote": "en 2010 logró un hito significativo cuando la yua fina Peppa fue subastada en casi 700,000 Estableciendo un precio récord para un caballo de Polo en ese momento."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Femicidio de Claudia Schaefer por Fernando Farré (2015)",
+    "relation": "Ocurrió en el mismo country Martindale y el caso se convirtió en un antecedente directo de debate mediático y social sobre femicidios en barrios cerrados de élite.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "el hecho ocurre en el mismo country donde Fernando farr había matado a Claudia jeffer en 2015 5 años atrás ese caso al igual que el de Sarabia expusieron una realidad oculta."
+    }
+   },
+   {
+    "subject": "Crimen de María Marta García Belsunce (2002)",
+    "relation": "García Belsunce fue compañera de facultad de Saravia y fue asesinada en un country de la misma localidad (Carmel de Pilar), compartiendo el hermetismo inicial del entorno.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:37",
+     "quote": "había sido compañera de facultad de María Marta García belsunce asesinada en 2002 en el country carmel también de Pilar."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático escribe 'Neus' en lugar de 'Neuss', 'farr' por 'Farré', y deforma el nombre de Claudia Schaefer como 'Claudia jeffer' o 'Silvia shaffer'.",
+  "status": "resuelto",
+  "status_note": "La fiscalía y la justicia determinaron que Jorge Neuss fue el único responsable del femicidio y cerraron la causa por extinción de la acción penal debido a su suicidio.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "presidente en los años 90 con quien Jorge Neuss jugaba al golf"
+   },
+   {
+    "name": "Néstor Kirchner",
+    "context": "presidente que en 2004 rescindió la concesión del espacio radioeléctrico a Thales Spectrum"
+   },
+   {
+    "name": "Hernán Neuss",
+    "context": "abuelo de Jorge Neuss y fundador de la empresa de sodas y gaseosas"
+   },
+   {
+    "name": "Germán Neuss",
+    "context": "hermano y socio comercial de Jorge Neuss"
+   }
+  ]
+ }
+}

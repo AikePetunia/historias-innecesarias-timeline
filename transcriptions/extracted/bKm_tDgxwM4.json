@@ -1,0 +1,213 @@
+{
+ "meta": {
+  "video_id": "bKm_tDgxwM4",
+  "video_title": "Historias Innecesarias: Los ABUSOS en la IGLESIA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7c514a391adc0c3a",
+  "transcript_words": 4069,
+  "seconds": 40.7,
+  "cost_usd_list": null,
+  "input_tokens": 8270,
+  "output_tokens": 5471,
+  "extracted_at": "2026-11-26T20:53:24"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Abusos sexuales en la Iglesia católica",
+  "category": "crimen",
+  "summary": "Exposición sobre el esquema sistemático de abusos sexuales infantiles y encubrimiento institucional en la Iglesia católica a nivel mundial y en Argentina. Se describen los métodos recurrentes de traslado y protección de sacerdotes, los hitos que destaparon la crisis global y las causas judiciales más resonantes en el país.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "abusos sexuales en la iglesia católica no voy a dar muchas vueltas con la introducción porque como verán el vídeo es un tanto largo"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "22:04",
+    "quote": "es triste pero pasaron 18 años desde la investigación en boston y pocas cosas cambiaron la institución en sí misma tiene que cambiar muchas cosas"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Ciudad del Vaticano",
+    "region": "Roma",
+    "country": "Ciudad del Vaticano",
+    "main": true
+   },
+   {
+    "name": "Boston",
+    "region": "Massachusetts",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Luján de Cuyo",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Bernard Law",
+    "role": "arzobispo de Boston señalado como principal encubridor de sacerdotes abusadores",
+    "evidence": {
+     "t": "01:03",
+     "quote": "bernard lou era el arzobispo de la diócesis de boston y fue acusado como el principal encubridor de todo esto"
+    }
+   },
+   {
+    "name": "John Geoghan",
+    "role": "sacerdote estadounidense acusado de abusar de más de un centenar de niños",
+    "evidence": {
+     "t": "01:34",
+     "quote": "el caso más grave es quizás el del padre jon el culpable de haber abusado de unos 130 niños"
+    }
+   },
+   {
+    "name": "Julio César Grassi",
+    "role": "sacerdote argentino y titular de la Fundación Felices los Niños condenado por abuso sexual",
+    "evidence": {
+     "t": "06:08",
+     "quote": "gracia era un sacerdote católico fundador de la fundación felices los niños conocido por ser bastante mediático"
+    }
+   },
+   {
+    "name": "Eduardo Lorenzo",
+    "role": "sacerdote y confesor de Grassi investigado por abusos",
+    "evidence": {
+     "t": "07:08",
+     "quote": "un dato curioso es que el confesor del padre grassi eduardo lorenzo también está detenido por abusar de un adolescente"
+    }
+   },
+   {
+    "name": "Nicola Corradi",
+    "role": "sacerdote italiano trasladado a Argentina, imputado por abusos a menores en el Instituto Próvolo",
+    "evidence": {
+     "t": "08:08",
+     "quote": "fueron acusados por abuso sexual con acceso carnal los curas nicola corradi y horacio y corbacho"
+    }
+   },
+   {
+    "name": "Horacio Corbacho",
+    "role": "sacerdote imputado por abusos a menores en el Instituto Próvolo",
+    "evidence": {
+     "t": "08:08",
+     "quote": "fueron acusados por abuso sexual con acceso carnal los curas nicola corradi y horacio y corbacho"
+    }
+   },
+   {
+    "name": "Kumiko Kosaka",
+    "role": "monja imputada como partícipe necesaria en los abusos del Instituto Próvolo",
+    "evidence": {
+     "t": "09:08",
+     "quote": "otra acusada por el caso pero voló en nuestro país es la monja comecocos acá está acusada de ser partícipe necesaria en los abusos"
+    }
+   },
+   {
+    "name": "Fernando Karadima",
+    "role": "sacerdote chileno condenado por abusos reiterados a menores",
+    "evidence": {
+     "t": "11:47",
+     "quote": "el más resonante es el caso del cura fernando karadima condenado por abusos sexuales a menores en los años 80 y 90"
+    }
+   },
+   {
+    "name": "Juan Barros",
+    "role": "obispo chileno acusado de encubrir los abusos cometidos por Fernando Karadima",
+    "evidence": {
+     "t": "11:47",
+     "quote": "el papá francisco fue a chile y defendió al obispo juan barros quien está acusado de encubrir durante décadas los abusos de karadima"
+    }
+   },
+   {
+    "name": "Marcial Maciel",
+    "role": "sacerdote mexicano y fundador de los Legionarios de Cristo destituido por abusos sexuales",
+    "evidence": {
+     "t": "13:20",
+     "quote": "el padre marcial maciel fue castigado y relevado en 2006 del sacerdocio bajo el pontificado de benedicto 16 por haber abusado de menores"
+    }
+   },
+   {
+    "name": "George Pell",
+    "role": "cardenal y alto funcionario vaticano procesado en Australia por agresiones a menores",
+    "evidence": {
+     "t": "13:20",
+     "quote": "el cardenal george pell algo así como que en estas dos lugares abajo del papá enfrenta en australia procesos por agresiones contra menores"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Spotlight (2015)",
+    "evidence": {
+     "t": "01:03",
+     "quote": "investigaciones en las que se basó la película ganadora de los spotlight"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Sodoma (2019) de Frédéric Martel",
+    "evidence": {
+     "t": "10:46",
+     "quote": "en el libro sodoma diferente él se afirma que casi el 80% de los sacerdotes del vaticano son gays"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Investigación de The Boston Globe sobre abusos en la Iglesia (2002)",
+    "relation": "Fue la investigación periodística que destapó la primera gran ola de revelaciones sobre pedofilia y encubrimiento clerical.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:03",
+     "quote": "todo surgió en 2002 cuando una investigación del diario the boston globe destapó uno de los mayores escándalos de pedofilia en la iglesia católica"
+    }
+   },
+   {
+    "subject": "Caso del cura Julio César Grassi",
+    "relation": "Constituyó el caso judicial más mediático de abusos eclesiásticos en Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:08",
+     "quote": "y eso nos lleva a la tercer ola y a los dos casos más importantes en nuestro país en primer lugar el caso julio césar grassi"
+    }
+   },
+   {
+    "subject": "Caso del Instituto Próvolo",
+    "relation": "Evidenció el mecanismo internacional de traslado de sacerdotes denunciados desde Italia hacia Argentina y los abusos cometidos en Mendoza.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:38",
+     "quote": "en segundo lugar lo que nos une con italia los abusos en el probowl o un hogar para chicos hipoacúsicos en mendoza"
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deforma varios nombres propios: 'bernard lou' (Bernard Law), 'padre jon' (John Geoghan), 'comecocos acá' (Kumiko Kosaka), 'diferente él' (Frédéric Martel) y 'gustavo sánchez' (Gustavo Zanchetta).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Juan Pablo II",
+    "context": "papa que designó cardenal a Bernard Law y desestimó denuncias de víctimas"
+   },
+   {
+    "name": "Benedicto XVI",
+    "context": "papa bajo cuyo pontificado se aplicaron sanciones canónicas a algunos clérigos acusados"
+   },
+   {
+    "name": "Papa Francisco",
+    "context": "sumo pontífice mencionado por ratificar el celibato y respaldar inicialmente al obispo Juan Barros en Chile"
+   }
+  ]
+ }
+}

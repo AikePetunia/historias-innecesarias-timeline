@@ -1,0 +1,172 @@
+{
+ "meta": {
+  "video_id": "RITSPLW0y8Y",
+  "video_title": "Historias Innecesarias: El caso Melissa Lucio",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2151a0b456d14858",
+  "transcript_words": 2708,
+  "seconds": 30.0,
+  "cost_usd_list": 0.1533044,
+  "input_tokens": 58860,
+  "output_tokens": 3248,
+  "extracted_at": "2026-11-26T19:34:48"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso Melissa Lucio",
+  "category": "crimen",
+  "summary": "En 2007 murió María, una nena de 2 años, en Harlingen, Texas. Su madre, Melissa Lucio, fue interrogada durante horas sin abogado y terminó diciendo una frase ambigua que la fiscalía usó como confesión. En 2008 la condenaron a muerte. Años después, un documental, nuevos abogados y la condena por corrupción del fiscal reabrieron el caso. El video repasa las irregularidades del proceso y la pelea judicial para anular la sentencia.",
+  "start": {
+   "value": "2007-02-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:04",
+    "quote": "El 15 de febrero de 2007, su hija menor, María, de apenas 2 años, fue encontrada inconsciente"
+   }
+  },
+  "end": {
+   "value": "2024-10",
+   "precision": "mes",
+   "evidence": {
+    "t": "14:17",
+    "quote": "el giro decisivo llegó en octubre de 2024, cuando el juez Arturo Nelson, el mismo que había presidido el juicio original, firmó un fallo"
+   }
+  },
+  "end_label": "fallo del juez que la declara inocente y recomienda anular la condena (todavía sin resolución definitiva)",
+  "places": [
+   {
+    "name": "Harlingen",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Departamento de policía del condado de Cameron",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Prisión de mujeres de Gatesville",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Huntsville",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Melissa Lucio",
+    "role": "madre acusada y condenada a muerte por la muerte de su hija",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Melisa Lucio fue condenada a muerte en Texas en 2008 por la muerte de su hija"
+    }
+   },
+   {
+    "name": "María",
+    "role": "víctima, hija de 2 años de Melissa Lucio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "una niña de apenas 2 años llamada María"
+    }
+   },
+   {
+    "name": "Armando Villalobos",
+    "role": "fiscal del condado de Cameron que acusó a Lucio, después condenado por corrupción",
+    "evidence": {
+     "t": "06:02",
+     "quote": "Se trataba de Armando Villalobos, una figura política local en plena campaña de reelección"
+    }
+   },
+   {
+    "name": "Arturo Nelson",
+    "role": "juez del juicio original que en 2024 firmó el fallo declarándola inocente",
+    "evidence": {
+     "t": "14:17",
+     "quote": "el juez Arturo Nelson, el mismo que había presidido el juicio original, firmó un fallo de 62 páginas"
+    }
+   },
+   {
+    "name": "Esperanza",
+    "role": "madre de Melissa Lucio, pidió clemencia",
+    "evidence": {
+     "t": "16:21",
+     "quote": "¿Qué significa ese rosario para usted, señora Esperanza?"
+    }
+   },
+   {
+    "name": "Amanda Knox",
+    "role": "activista que se pronunció a favor de frenar la ejecución",
+    "evidence": {
+     "t": "09:03",
+     "quote": "figuras públicas como la activista Manda KNX o Kim Kardashian"
+    }
+   },
+   {
+    "name": "Kim Kardashian",
+    "role": "celebridad que hizo campaña en Twitter contra la ejecución",
+    "evidence": {
+     "t": "09:03",
+     "quote": "Kim Kardashian utilizó su plataforma de Twitter para hacer un llamado a sus millones de seguidores"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "The State of Texas vs. Melissa (2020)",
+    "evidence": {
+     "t": "08:03",
+     "quote": "Un documental titulado de State of Texas versus Melissa, que se puede ver completo en YouTube"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Ejecución programada para el 27 de abril de 2022, suspendida 48 horas antes por la Corte de Apelaciones Criminales de Texas",
+    "evidence": {
+     "t": "12:15",
+     "quote": "faltando solo 48 horas para su ejecución, la Corte de Apelaciones Criminales de Texas frenó absolutamente todo"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Armando Villalobos condenado en 2014 a 13 años de prisión por sobornos",
+    "evidence": {
+     "t": "09:03",
+     "quote": "en 2014 fue condenado a 13 años de prisión por aceptar sobornos y manipular procesos judiciales"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Víctor Saldaño (condenado a muerte en Texas, 1996)",
+    "relation": "Otro latino, en este caso argentino, condenado a muerte en Texas en un juicio con prejuicios raciales; el video lo usa como ejemplo del mismo patrón de fallas del sistema judicial texano",
+    "self_reference": true,
+    "evidence": {
+     "t": "16:53",
+     "quote": "En 1996, el argentino Víctor Saldaño también fue condenado a muerte en ese mismo estado"
+    }
+   }
+  ],
+  "doubts": "\"Manda KNX\" se interpretó como Amanda Knox. El fiscal que en abril de 2022 se negó a frenar la ejecución no aparece con nombre en el video (sería el fiscal de distrito de Cameron, Luis Saenz, según conocimiento propio). \"Jeff Lee\" en el audio de la llamada no está claro: puede ser un nombre mal reconocido. La fecha de la suspensión (25 de abril de 2022) sale de restar 48 horas al 27 de abril. El video no da el apellido de María (según conocimiento propio, Mariah Alvarez). El video dice que Melissa tenía 38 años en el interrogatorio, 39 en la condena y 53 en 2022.",
+  "status": "en_curso",
+  "status_note": "En julio de 2025, cuando se publicó el video, la recomendación del juez de anular la condena seguía esperando la decisión de la Corte de Apelaciones Penales de Texas, y Melissa seguía presa sin fecha de ejecución.",
+  "mentioned_people": [
+   {
+    "name": "Greg Abbott",
+    "context": "gobernador de Texas que podía decidir sobre la ejecución en 2022"
+   },
+   {
+    "name": "Víctor Saldaño",
+    "context": "argentino condenado a muerte en Texas en 1996, caso comparado"
+   }
+  ]
+ }
+}

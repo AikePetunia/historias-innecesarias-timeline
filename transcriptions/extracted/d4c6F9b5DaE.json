@@ -1,0 +1,179 @@
+{
+ "meta": {
+  "video_id": "d4c6F9b5DaE",
+  "video_title": "Historias Innecesarias: Tragedia de Armero",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c7fb39b9e81153d6",
+  "transcript_words": 3044,
+  "seconds": 29.7,
+  "cost_usd_list": 0.15206039999999998,
+  "input_tokens": 16151,
+  "output_tokens": 3476,
+  "extracted_at": "2026-11-26T19:29:00"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Tragedia de Armero",
+  "category": "catastrofe",
+  "summary": "En noviembre de 1985 una erupción del Nevado del Ruiz derritió parte de su glaciar y generó lahares que bajaron por los ríos y sepultaron el pueblo de Armero, en Tolima. Durante meses los científicos habían advertido el riesgo e incluso existía un mapa que marcaba a Armero como zona roja, pero no se evacuó a nadie. El video repasa el rescate, el caso de Omayra Sánchez, las demandas contra el Estado y cómo se recuerda hoy a las víctimas.",
+  "start": {
+   "value": "1985-11-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "La noche del 13 de noviembre de 1985, los habitantes de Armeros se preparaban para dormir."
+   }
+  },
+  "end": {
+   "value": "2013",
+   "precision": "año",
+   "evidence": {
+    "t": "15:54",
+    "quote": "en 2013, se promulgó la ley 1632, que declaraba armero patrimonio histórico de la nación"
+   }
+  },
+  "end_label": "Ley 1632 que declara a Armero patrimonio histórico y memorial de las víctimas",
+  "places": [
+   {
+    "name": "Armero",
+    "region": "Tolima",
+    "country": "Colombia",
+    "main": true
+   },
+   {
+    "name": "Volcán Nevado del Ruiz",
+    "region": "Tolima / Caldas",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Chinchiná",
+    "region": "Caldas",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Villamaría",
+    "region": "Caldas",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Ibagué",
+    "region": "Tolima",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Lérida",
+    "region": "Tolima",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Honda",
+    "region": "Tolima",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Armero Guayabal",
+    "region": "Tolima",
+    "country": "Colombia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Omayra Sánchez",
+    "role": "víctima, niña de 13 años que pasó casi 60 horas atrapada y se convirtió en símbolo de la tragedia",
+    "evidence": {
+     "t": "08:44",
+     "quote": "Entre los casos más recordados está el de Omaira Sánchez, una niña de 13 años"
+    }
+   },
+   {
+    "name": "Frank Fournier",
+    "role": "fotógrafo autor de la imagen premiada de Omayra Sánchez",
+    "evidence": {
+     "t": "10:17",
+     "quote": "Su muerte fue registrada por el fotógrafo Frank Fournier, cuya imagen obtuvo varios importantes premios"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Fotografía de Omayra Sánchez tomada por Frank Fournier, ganadora de varios premios importantes",
+    "evidence": {
+     "t": "10:17",
+     "quote": "cuya imagen obtuvo varios importantes premios y se transformó en el símbolo de la tragedia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Ley 1632 de 2013: declara a Armero patrimonio histórico de la nación",
+    "evidence": {
+     "t": "15:54",
+     "quote": "se promulgó la ley 1632, que declaraba armero patrimonio histórico de la nación"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Más de 25.000 muertos, 40.000 damnificados y unos 5.000 desaparecidos",
+    "evidence": {
+     "t": "10:17",
+     "quote": "más de 25,000 personas murieron, 40,000 quedaron damnificadas y alrededor de 5,000 desaparecidas"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Toma del Palacio de Justicia (1985)",
+    "relation": "Pasó una semana antes y concentró la atención del gobierno, los medios y las fuerzas armadas, así que la actividad del volcán quedó en segundo plano",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:05",
+     "quote": "El 6 de noviembre de 1985, el país entero quedó paralizado por la"
+    }
+   },
+   {
+    "subject": "Erupción del Vesubio y destrucción de Pompeya (79 d. C.)",
+    "relation": "Sirve de ejemplo de flujo piroclástico para diferenciarlo del lahar que sepultó Armero",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:33",
+     "quote": "una nube ardiente de gas y ceniza como la que sepultó Pompella en el año"
+    }
+   },
+   {
+    "subject": "Inundación de Villa Epecuén (1985)",
+    "relation": "Las inundaciones que llevaron al abandono de Epecuén, en Argentina, ocurrieron al mismo tiempo que la tragedia de Armero",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:53",
+     "quote": "en Argentina había inundaciones feroces ocurriendo en paralelo. De hecho, fueron las que llevaron al abandono de Pecuén"
+    }
+   },
+   {
+    "subject": "Lahar del Nevado del Ruiz de 1845",
+    "relation": "Fue el antecedente de una avalancha de lodo del mismo volcán que mató a más de 1000 personas y que con el tiempo se olvidó",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:02",
+     "quote": "1845, cuando un desprendimiento de lodo por una erupción menor había matado a más de 1000 personas"
+    }
+   }
+  ],
+  "doubts": "Correcciones del subtitulado: \"Armeros\" = Armero; \"a sufrado\" = río Azufrado; \"Laguniza\"/\"lagonilla\" = río Lagunilla; \"Omir\"/\"Omaira\" = Omayra Sánchez; \"Pecuén\" = Epecuén; \"Pompella\" = Pompeya; \"Vill María\" = Villamaría. El \"Instituto Colombiano de Geología y Minería\" sería Ingeominas, hoy Servicio Geológico Colombiano. Las cifras no cierran: el video dice que el pueblo tenía más de 25.000 habitantes y que murieron más de 25.000 personas, además de unos 5.000 desaparecidos. También dice que Fournier fotografió la muerte de Omayra, aunque la foto se habría tomado poco antes de que muriera. Según el video, Juan Pablo II visitó el lugar unos 6 meses después; por conocimiento propio la visita fue en julio de 1986, unos 8 meses después. El video menciona sin más detalle un fallo de la Corte Constitucional de 1999. El fragmento del noticiero sobre Chinchiná y Villamaría parece hablar de los lahares de esa zona (Caldas), no de Armero.",
+  "status": "impune",
+  "status_note": "Algunas sentencias reconocieron una responsabilidad parcial del Estado por no prevenir la tragedia, pero la mayoría de las demandas se archivaron por fuerza mayor y ningún funcionario fue condenado penalmente.",
+  "mentioned_people": [
+   {
+    "name": "Juan Pablo II",
+    "context": "Papa que visitó Armero después de que lo declararan camposanto"
+   }
+  ]
+ }
+}

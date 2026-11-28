@@ -1,0 +1,326 @@
+{
+ "meta": {
+  "video_id": "XrjlaXd2_VY",
+  "video_title": "Historias Innecesarias: Parasitos",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "69c4a1b06a2d0dba",
+  "transcript_words": 5459,
+  "seconds": 42.6,
+  "cost_usd_list": 0.630164,
+  "input_tokens": 66084,
+  "output_tokens": 5075,
+  "extracted_at": "2026-11-26T19:21:52"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Parásitos: historia de la parasitología y los casos más extremos",
+  "category": "ciencia",
+  "summary": "Recorrido por el mundo de los parásitos, desde los ácaros Demodex que viven en la cara hasta los descubrimientos que fundaron la parasitología, con un capítulo sobre el mal de Chagas y el trabajo de Carlos Chagas y Salvador Mazza. Repasa parásitos humanos como la tenia, el gusano de Guinea, el Toxoplasma y la Naegleria fowleri, con casos recientes. También muestra parásitos de animales que castran, manipulan o deforman a sus huéspedes, y cómo el cambio climático lleva los parásitos a lugares nuevos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:30",
+    "quote": "Un parásito es un organismo que vive en otro ser vivo, el huésped"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Minas Gerais (zona rural)",
+    "region": "Minas Gerais",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Jujuy",
+    "region": "Jujuy",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Rauch",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "El Cairo",
+    "region": "",
+    "country": "Egipto",
+    "main": false
+   },
+   {
+    "name": "Hospital militar en Argelia",
+    "region": "",
+    "country": "Argelia",
+    "main": false
+   },
+   {
+    "name": "Beijing",
+    "region": "",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Santa Marta",
+    "region": "Magdalena",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Minnesota",
+    "region": "Minnesota",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Bélgica",
+    "region": "",
+    "country": "Bélgica",
+    "main": false
+   },
+   {
+    "name": "Costa de Marfil",
+    "region": "",
+    "country": "Costa de Marfil",
+    "main": false
+   },
+   {
+    "name": "Australia",
+    "region": "",
+    "country": "Australia",
+    "main": false
+   },
+   {
+    "name": "Campo de golf cerca de Tokio",
+    "region": "",
+    "country": "Japón",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Antonie van Leeuwenhoek",
+    "role": "comerciante neerlandés que observó Giardia en su materia fecal en 1681 y fundó la microbiología",
+    "evidence": {
+     "t": "03:03",
+     "quote": "Anthony van Leeuwenhoek no era médico ni biólogo"
+    }
+   },
+   {
+    "name": "Theodor Bilharz",
+    "role": "médico alemán que descubrió el Schistosoma haematobium en El Cairo en 1851",
+    "evidence": {
+     "t": "03:34",
+     "quote": "un médico alemán de 26 años llamado Theodor Bilharz, trabajando en el Cairo"
+    }
+   },
+   {
+    "name": "Patrick Manson",
+    "role": "médico escocés que demostró en 1877 que los mosquitos transmiten la filariasis",
+    "evidence": {
+     "t": "04:06",
+     "quote": "otro médico, esta vez escocés, llamado Patrick Manson"
+    }
+   },
+   {
+    "name": "Alphonse Laveran",
+    "role": "médico francés que descubrió el plasmodium, agente de la malaria",
+    "evidence": {
+     "t": "04:36",
+     "quote": "Alphonse Laveran, médico francés, observó al microscopio una gota de sangre"
+    }
+   },
+   {
+    "name": "Ronald Ross",
+    "role": "cirujano británico que identificó al mosquito Anopheles como vector de la malaria en 1897",
+    "evidence": {
+     "t": "04:36",
+     "quote": "un cirujano del ejército británico llamado Ronald Ross"
+    }
+   },
+   {
+    "name": "Carlos Chagas",
+    "role": "médico brasileño que descubrió la enfermedad de Chagas, su parásito y su vector",
+    "evidence": {
+     "t": "05:07",
+     "quote": "Carlos Justiniano Ribeiro das Chagas, médico de Río de Janeiro"
+    }
+   },
+   {
+    "name": "Berenice Soares de Moura",
+    "role": "primera paciente humana confirmada del mal de Chagas (1909)",
+    "evidence": {
+     "t": "06:08",
+     "quote": "Esa niña se llamaba Berenice y se había transformado en el primer caso humano confirmado"
+    }
+   },
+   {
+    "name": "Salvador Mazza",
+    "role": "médico argentino, fundador de la MEPRA en Jujuy e impulsor del reconocimiento del Chagas en Argentina",
+    "evidence": {
+     "t": "06:40",
+     "quote": "Salvador Mazza, médico nacido en Rauch, provincia de Buenos Aires"
+    }
+   },
+   {
+    "name": "Friedrich Küchenmeister",
+    "role": "parasitólogo alemán que vinculó las serpientes ardientes bíblicas con el gusano de Guinea",
+    "evidence": {
+     "t": "02:32",
+     "quote": "un parasitólogo alemán, Friedrich Küchenmeister, propuso que quizás esas ardientes eran literalmente gusanos de Guinea"
+    }
+   },
+   {
+    "name": "Satoshi Ōmura",
+    "role": "científico japonés que aisló la bacteria productora de la avermectina",
+    "evidence": {
+     "t": "15:33",
+     "quote": "un científico japonés llamado Satoshi Omura recolectó muestras de tierra"
+    }
+   },
+   {
+    "name": "Jimmy Carter",
+    "role": "expresidente de EE. UU. que impulsó desde el Carter Center la erradicación del gusano de Guinea",
+    "evidence": {
+     "t": "18:35",
+     "quote": "el expresidente estadounidense Jimmy Carter, ya retirado de la Casa Blanca, decidió usar su Carter Center"
+    }
+   },
+   {
+    "name": "Jaroslav Flegr",
+    "role": "parasitólogo que estudió los efectos del Toxoplasma en la conducta humana",
+    "evidence": {
+     "t": "20:09",
+     "quote": "Un parasitólogo llamado Jaroslav Flegr publicó durante décadas estudios"
+    }
+   },
+   {
+    "name": "Maria Callas",
+    "role": "cantante de ópera a la que se atribuyó el mito de haber comido huevos de tenia para adelgazar",
+    "evidence": {
+     "t": "09:42",
+     "quote": "se decía que María Callas, la cantante de ópera más grande del siglo XX, había comido estos huevos de tenia"
+    }
+   },
+   {
+    "name": "Estefanía Villamizar",
+    "role": "niña de 10 años muerta por Naegleria fowleri en Santa Marta en 2023",
+    "evidence": {
+     "t": "21:10",
+     "quote": "una niña de 10 años llamada Estefanía Villamizar"
+    }
+   },
+   {
+    "name": "Marlon Zambrano",
+    "role": "adolescente peruano que sobrevivió a la Naegleria fowleri en 2024",
+    "evidence": {
+     "t": "21:42",
+     "quote": "un adolescente de 17 años, Marlon Zambrano, contrajo la ameba en otra piscina y logró sobrevivir"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "La hermanastra fea",
+    "evidence": {
+     "t": "10:13",
+     "quote": "seguramente relacionado al estreno de la película La hermanastra fea"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Primer caso documentado de Ophidascaris robertsi en un humano (Australia, 2023)",
+    "evidence": {
+     "t": "22:13",
+     "quote": "Fue el primer caso documentado de presencia de este parásito en cualquier humano del mundo."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Primer caso documentado de cisticercosis diseminada por ingerir huevos de tenia a propósito para adelgazar (Beijing, 2022)",
+    "evidence": {
+     "t": "10:43",
+     "quote": "se convirtió en el primer caso documentado en la historia médica de cisticercosis diseminada"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "En 2025 hubo solo 10 casos humanos de gusano de Guinea en el mundo",
+    "evidence": {
+     "t": "19:07",
+     "quote": "en 2025 hubo solo 10 casos humanos confirmados en todo el planeta"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La OMS aprobó en 2021 la primera vacuna contra la malaria",
+    "evidence": {
+     "t": "31:23",
+     "quote": "una vacuna contra la malaria fue aprobada por la Organización Mundial de la Salud"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Vacuna CruziVax contra el Chagas en desarrollo en el CONICET",
+    "evidence": {
+     "t": "07:10",
+     "quote": "el CONICET viene desarrollando hace años una vacuna llamada CruziVax"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Mosquitos (video del canal)",
+    "relation": "Los mosquitos son vectores de la malaria y la filariasis, dos enfermedades parasitarias que el video explica",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:36",
+     "quote": "De los mosquitos hablamos largo y tendido en otro video"
+    }
+   },
+   {
+    "subject": "Hallazgo de Ötzi, el hombre de hielo (1991)",
+    "relation": "En los intestinos de la momia encontraron huevos de Trichuris, prueba de que los parásitos acompañan al ser humano desde la prehistoria",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:02",
+     "quote": "En septiembre de 1991, cuando se descubrió el cadáver de Ötzi"
+    }
+   },
+   {
+    "subject": "Erradicación de la viruela",
+    "relation": "Es la única enfermedad humana erradicada, y el gusano de Guinea sería la segunda",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:07",
+     "quote": "sería la segunda enfermedad humana erradicada de la historia después de la viruela"
+    }
+   },
+   {
+    "subject": "Muerte de Jimmy Carter (2024)",
+    "relation": "Carter murió sin llegar a ver erradicado el gusano de Guinea, la meta de su programa",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:07",
+     "quote": "Murió el 29 de diciembre de 2024 a los 100 años."
+    }
+   }
+  ],
+  "doubts": "Video temático sin hecho central. El video dice que Ötzi tenía unos 3.000 años de antigüedad (en general se le calculan unos 5.300) y fecha el papiro de Ebers en el 900 a.C. (suele datarse hacia el 1550 a.C.). La cita de las serpientes ardientes está en Números 21, no en un \"capítulo 21\" del Antiguo Testamento. \"desde que Salla describió en 1965\" parece un error del subtitulado: la Naegleria fowleri fue descripta en 1965 por Fowler y Carter. El apellido de la paciente Berenice (Soares de Moura) y la identificación de Antonie van Leeuwenhoek salen de conocimiento propio. \"Ophiascaris\" se corrigió a Ophidascaris robertsi. Los nombres Estefanía Villamizar y Marlon Zambrano se tomaron tal como aparecen en el subtitulado. El video dice que Mazza murió en México, sin nombrar la ciudad (fue en Monterrey).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

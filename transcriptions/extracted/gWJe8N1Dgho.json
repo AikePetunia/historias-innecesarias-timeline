@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "video_id": "gWJe8N1Dgho",
+  "video_title": "Historias Innecesarias: Caso Ramoncito - Secta satánica",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a2100175b54bb364",
+  "transcript_words": 1319,
+  "seconds": 22.7,
+  "cost_usd_list": null,
+  "input_tokens": 4243,
+  "output_tokens": 1150,
+  "extracted_at": "2026-11-26T21:52:36"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Ramoncito",
+  "category": "crimen",
+  "summary": "Ramón Ignacio González, un niño de 12 años que vivía en Mercedes, Corrientes, fue asesinado en un crimen que la investigación vinculó con un grupo religioso y rituales. El caso llevó a condenas y detenciones, mientras seguían abiertas preguntas sobre la autoría intelectual y posibles conexiones con otras redes delictivas.",
+  "start": {
+   "value": "2006-10-06",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "viernes 6 de octubre de 2006 ciudad de Mercedes en Corrientes"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "07:12",
+    "quote": "no se descarta que pueda haber otras células o ramificaciones"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Mercedes",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Unquillo",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ramón Ignacio González",
+    "role": "víctima, niño asesinado a los 12 años",
+    "evidence": {
+     "t": "00:00",
+     "quote": "ramón ignacio gonzález alias ramón citó un chico de 12 años"
+    }
+   },
+   {
+    "name": "Norma González",
+    "role": "madre de Ramón, denunció su desaparición",
+    "evidence": {
+     "t": "00:31",
+     "quote": "su madre norma realiza la denuncia a la policía"
+    }
+   },
+   {
+    "name": "Ramonita",
+    "role": "testigo del crimen y sobreviviente vinculada al grupo",
+    "evidence": {
+     "t": "01:01",
+     "quote": "una niña vecina de ramón llamada ramonita fue testigo de todo lo que le hicieron"
+    }
+   },
+   {
+    "name": "Patricia López",
+    "role": "enfermera imputada; el relato dice que fue absuelta y luego declarada culpable de drogar a Ramón",
+    "evidence": {
+     "t": "05:40",
+     "quote": "absolvieron a patricia lópez una enfermera que estuvo presente el día de las torturas"
+    }
+   },
+   {
+    "name": "Daniel Alegre",
+    "role": "condenado en el segundo juicio por su participación en el caso",
+    "evidence": {
+     "t": "05:40",
+     "quote": "en el 2015 se hizo un segundo juicio y se condenó a daniel alegre"
+    }
+   },
+   {
+    "name": "Martha Pelloni",
+    "role": "monja que cuidó a Ramonita y denunció presuntos pagos a miembros de la secta",
+    "evidence": {
+     "t": "06:12",
+     "quote": "la monja martha pelloni fue la encargada de cuidar a ramonita"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado llama a la madre solo Norma, sin apellido; se la identifica como Norma González por el apellido de Ramón, pero la transcripción no lo confirma. El apellido de Ramonita no se menciona. La transcripción presenta de forma confusa el estado judicial de Patricia López: dice que fue absuelta y luego que el máximo tribunal la consideró culpable.",
+  "status": "en_curso",
+  "status_note": "Hubo condenas y detenciones, pero el video señala que continuaban la investigación sobre la autoría intelectual y la financiación, y que no se descartaban otras ramificaciones.",
+  "mentioned_people": []
+ }
+}

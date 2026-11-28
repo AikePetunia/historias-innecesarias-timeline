@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "video_id": "lzl-93KYYkY",
+  "video_title": "Historias Innecesarias: Dionisio Diaz - El niño heroe de Uruguay",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ba36592e24d115b4",
+  "transcript_words": 1429,
+  "seconds": 24.8,
+  "cost_usd_list": null,
+  "input_tokens": 4755,
+  "output_tokens": 3580,
+  "extracted_at": "2026-11-26T20:18:45"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Dionisio Díaz: El niño héroe de Uruguay",
+  "category": "crimen",
+  "summary": "En mayo de 1929, en una zona rural de Treinta y Tres, un anciano atacó a faconazos a su familia, asesinando a su hija y a un pariente. Pese a sufrir heridas mortales, su nieto de casi nueve años logró proteger a su hermanita de catorce meses y caminar varios kilómetros hasta un puesto policial para salvarle la vida.",
+  "start": {
+   "value": "1929-05-09",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:01",
+    "quote": "La noche del 9 de mayo de 1929 en la víspera del noveno cumpleaños de Dionisio el ambiente en el rancho era tenso."
+   }
+  },
+  "end": {
+   "value": "1929-09-06",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:10",
+    "quote": "un giro inesperado ocurrió el 6 de septiembre de 1929 cuando el cuerpo del abuelo Juan Díaz fue encontrado flotando en una laguna."
+   }
+  },
+  "end_label": "hallazgo del cuerpo del atacante",
+  "places": [
+   {
+    "name": "El Oro",
+    "region": "Treinta y Tres",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Mendizábal",
+    "region": "Treinta y Tres",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Dionisio Díaz",
+    "role": "niño víctima y rescatista de su hermana",
+    "evidence": {
+     "t": "00:00",
+     "quote": "nació un niño llamado Dionisio Díaz. Nadie podía imaginar entonces que este pequeño se convertiría en una leyenda nacional."
+    }
+   },
+   {
+    "name": "Juan Díaz",
+    "role": "abuelo de Dionisio y autor de los ataques",
+    "evidence": {
+     "t": "01:33",
+     "quote": "de repente y en un arrebato de furia Juan Díaz arremetió contra su hija María Luisa con el facón."
+    }
+   },
+   {
+    "name": "María Luisa Díaz",
+    "role": "madre de Dionisio, asesinada por Juan Díaz",
+    "evidence": {
+     "t": "02:05",
+     "quote": "María Luisa cayó mortalmente herida tras recibir dos puñaladas profundas."
+    }
+   },
+   {
+    "name": "Eduardo Faciolo",
+    "role": "tío de Dionisio, asesinado por defender a la familia",
+    "evidence": {
+     "t": "02:05",
+     "quote": "El tío Eduardo acudió rápidamente al oír los gritos pero Juan Díaz enloquecido lo enfrentó en el patio."
+    }
+   },
+   {
+    "name": "Marina Ramos",
+    "role": "hermana menor de Dionisio, sobreviviente del ataque",
+    "evidence": {
+     "t": "02:05",
+     "quote": "Dionisio pese al dolor de sus heridas logró tomar a su hermanita Marina y refugiarse en el rancho de Eduardo."
+    }
+   },
+   {
+    "name": "Luis Ramos",
+    "role": "padre de Marina Ramos",
+    "evidence": {
+     "t": "01:01",
+     "quote": "fruto de su relación con Luis Ramos un esquilador y contrabandista. El viejo Juan Díaz despreciaba a Ramos."
+    }
+   },
+   {
+    "name": "Lalo González",
+    "role": "ex policía que recibió a la pequeña Marina en su casa",
+    "evidence": {
+     "t": "03:38",
+     "quote": "antes de entrar Dionisio dejó a Marina en la casa de Lalo González un ex policía que vivía cerca."
+    }
+   },
+   {
+    "name": "Antonio Pisano",
+    "role": "médico que intervino quirúrgicamente a Dionisio de urgencia",
+    "evidence": {
+     "t": "04:08",
+     "quote": "El médico Antonio Pisano quedó estupefacto al ver la magnitud de la herida de Dionisio, realizó una cirugía de emergencia."
+    }
+   },
+   {
+    "name": "José Flores Sánchez",
+    "role": "periodista que popularizó la historia bajo el seudónimo Pedro de Santillana",
+    "evidence": {
+     "t": "04:38",
+     "quote": "el periodista José Flores Sánchez bajo el seudónimo de Pedro de Santillana rescató la historia en un conmovedor artículo para El País."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Película sobre Dionisio Díaz dirigida por Carlos Alonso (década de 1930)",
+    "evidence": {
+     "t": "05:41",
+     "quote": "En los años 30 el productor Carlos Alonso realizó una de las primeras películas del cine uruguayo sobre este tema."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "El romance de Dionisio Díaz (1947), de Serafín J. García",
+    "evidence": {
+     "t": "05:41",
+     "quote": "En 1947 el poeta Serafín García publicó El romance de Dionisio Díaz."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Monumento en granito de Dionisio Díaz en el Parque Colón de Treinta y Tres, de José Belloni (1954)",
+    "evidence": {
+     "t": "05:41",
+     "quote": "En 1954 se inauguró en el parque Colón de Treinta y Tres un monumento en granito del niño obra del escultor José Belloni."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "El pequeño Dionisio (1979), de Ariel Pino Boaz y Sebastián Rivero Amaro",
+    "evidence": {
+     "t": "06:12",
+     "quote": "En 1979 los maestros Ariel Pino Boaz y Sebastián Rivero Amaro publicaron El pequeño Dionisio."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Sangre inocente: La muerte de Dionisio Díaz (2016), de Graciano Pascale",
+    "evidence": {
+     "t": "06:12",
+     "quote": "En 2016 el periodista uruguayo Graciano Pascale publicó Sangre inocente: La muerte de Dionisio Díaz."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "El crimen de la ternera",
+    "relation": "Caso policial contemporáneo que acaparó la atención pública en Uruguay y opacó inicialmente el suceso de Dionisio Díaz.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:38",
+     "quote": "opacada por otro suceso coincidente que salpicó a una ilustre familia y monopolizó las crónicas policiales uruguayas el llamado crimen de la ternera que ya tendrá su respectivo video."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe '33' en lugar de 'Treinta y Tres' y 'José beoni' en lugar del conocido escultor uruguayo José Belloni.",
+  "status": "resuelto",
+  "status_note": "El caso fue esclarecido; el abuelo Juan Díaz fue el autor material de los ataques y su cadáver apareció meses después atado a una piedra en una laguna.",
+  "mentioned_people": [
+   {
+    "name": "Luis Alberto Lacalle Herrera",
+    "context": "Presidente uruguayo bajo cuyo mandato se aprobó la ley que nombró escuelas en honor a Dionisio Díaz."
+   }
+  ]
+ }
+}

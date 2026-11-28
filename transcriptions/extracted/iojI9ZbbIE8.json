@@ -1,0 +1,288 @@
+{
+ "meta": {
+  "video_id": "iojI9ZbbIE8",
+  "video_title": "Historias Innecesarias: Time Warp 2016",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "081b13ca4d097660",
+  "transcript_words": 6436,
+  "seconds": 33.1,
+  "cost_usd_list": null,
+  "input_tokens": 11210,
+  "output_tokens": 4656,
+  "extracted_at": "2026-11-26T20:37:42"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Time Warp 2016",
+  "category": "crimen",
+  "summary": "Durante una fiesta electrónica multitudinaria en Costa Salguero, cinco jóvenes perdieron la vida y varios sufrieron intoxicaciones graves debido a una combinación de hacinamiento extremo, altas temperaturas, corte deliberado de agua corriente y consumo de sustancias. La causa judicial destapó un entramado de sobreventa de entradas, nulo control estatal e irregularidades empresariales que culminó con el apartamiento de los investigadores y el posterior sobreseimiento de los principales imputados.",
+  "start": {
+   "value": "2016-04-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "El 15 de abril de 2016 se realizó en Argentina, más precisamente en el predio Costa Salguero en Buenos Aires, la tercera edición de la fiesta alemana de música electrónica Time Warp."
+   }
+  },
+  "end": {
+   "value": "2020-03",
+   "precision": "mes",
+   "evidence": {
+    "t": "33:26",
+    "quote": "En marzo de 2020, Stinfale y Santángelo fueron sobreseídos, y todo parece indicar que lo mismo ocurrirá con Conci, Ávila, Penise y Garat."
+   }
+  },
+  "end_label": "sobreseimiento",
+  "places": [
+   {
+    "name": "Costa Salguero",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Francisco Bertotti",
+    "role": "víctima fatal",
+    "evidence": {
+     "t": "10:16",
+     "quote": "En total murieron cinco chicos: Francisco Bertotti, Bruno Boni, Andrés Valdez, Nicolás Becerra y Martín Bazzano."
+    }
+   },
+   {
+    "name": "Bruno Boni",
+    "role": "víctima fatal",
+    "evidence": {
+     "t": "10:16",
+     "quote": "En total murieron cinco chicos: Francisco Bertotti, Bruno Boni, Andrés Valdez, Nicolás Becerra y Martín Bazzano."
+    }
+   },
+   {
+    "name": "Andrés Valdez",
+    "role": "víctima fatal",
+    "evidence": {
+     "t": "10:16",
+     "quote": "En total murieron cinco chicos: Francisco Bertotti, Bruno Boni, Andrés Valdez, Nicolás Becerra y Martín Bazzano."
+    }
+   },
+   {
+    "name": "Nicolás Becerra",
+    "role": "víctima fatal",
+    "evidence": {
+     "t": "10:16",
+     "quote": "En total murieron cinco chicos: Francisco Bertotti, Bruno Boni, Andrés Valdez, Nicolás Becerra y Martín Bazzano."
+    }
+   },
+   {
+    "name": "Martín Bazzano",
+    "role": "víctima fatal",
+    "evidence": {
+     "t": "10:16",
+     "quote": "En total murieron cinco chicos: Francisco Bertotti, Bruno Boni, Andrés Valdez, Nicolás Becerra y Martín Bazzano."
+    }
+   },
+   {
+    "name": "Víctor Stinfale",
+    "role": "abogado y titular señalado como organizador detrás de Energy Group",
+    "evidence": {
+     "t": "15:27",
+     "quote": "Stinfale es un abogado mediático con matrícula suspendida desde 2006, era la cara visible de la empresa Energy Group que distribuye y comercializa en Argentina la bebida energizante Speed."
+    }
+   },
+   {
+    "name": "Martín Gontad",
+    "role": "organizador y titular de la productora 2net",
+    "evidence": {
+     "t": "13:54",
+     "quote": "La promoción de la Time Warp estuvo a cargo de la productora local 2net, dirigida por Martín Gontad, quien en diciembre de 2004 fundó Soundexet."
+    }
+   },
+   {
+    "name": "Adrián Conci",
+    "role": "titular de Dell Producciones",
+    "evidence": {
+     "t": "16:59",
+     "quote": "El titular de Dell Producciones era Adrián Conci y su apoderado legal era Maximiliano Ávila."
+    }
+   },
+   {
+    "name": "Maximiliano Ávila",
+    "role": "apoderado legal de Dell Producciones",
+    "evidence": {
+     "t": "16:59",
+     "quote": "El titular de Dell Producciones era Adrián Conci y su apoderado legal era Maximiliano Ávila."
+    }
+   },
+   {
+    "name": "Walter Santángelo",
+    "role": "socio de Energy Group",
+    "evidence": {
+     "t": "18:01",
+     "quote": "Quienes figuraban en los papeles como creadores de Energy Group eran la expareja de Stinfale, Andrea Karina Fasano, y el socio del abogado, Walter Santángelo."
+    }
+   },
+   {
+    "name": "Carlos Penise",
+    "role": "responsable de seguridad y control de accesos de la fiesta",
+    "evidence": {
+     "t": "20:07",
+     "quote": "Otros imputados en la causa fueron Carlos 'El Chino' Penise y Carlos María Garat, ambos empleados de Dell y ambos a cargo de la seguridad del evento."
+    }
+   },
+   {
+    "name": "Carlos María Garat",
+    "role": "responsable del plan de evacuación de la fiesta",
+    "evidence": {
+     "t": "20:07",
+     "quote": "El primero tenía que supervisar el acceso y el segundo era responsable del plan de evacuación."
+    }
+   },
+   {
+    "name": "Federico Delgado",
+    "role": "fiscal federal a cargo de la investigación penal",
+    "evidence": {
+     "t": "14:26",
+     "quote": "Martín Gontad fue uno de los señalados por el fiscal de la causa, Federico Delgado, durante los primeros pasos de su investigación."
+    }
+   },
+   {
+    "name": "Sebastián Casanello",
+    "role": "juez federal de la causa",
+    "evidence": {
+     "t": "14:57",
+     "quote": "El juez Sebastián Casanello lo imputó en la causa y lo citó a indagatoria."
+    }
+   },
+   {
+    "name": "Matías Álvarez Dorrego",
+    "role": "titular de la Agencia Gubernamental de Control (AGC) de CABA",
+    "evidence": {
+     "t": "23:40",
+     "quote": "Para la Time Warp, la AGC estaba a cargo de Matías Álvarez Dorrego, quien fue denunciado en el fuero federal después de las cinco muertes."
+    }
+   },
+   {
+    "name": "Alberto Pandiani",
+    "role": "oficial de Prefectura Naval a cargo del operativo de seguridad exterior",
+    "evidence": {
+     "t": "20:38",
+     "quote": "Penise reconoció que cerca de las tres de la mañana le entregó al jefe del operativo de la Prefectura, el oficial Alberto Pandiani, una bolsa de consorcio de color gris llena de pastillas."
+    }
+   },
+   {
+    "name": "Facundo González",
+    "role": "presidente de Multiticket S.A. y apoderado de Dell Producciones",
+    "evidence": {
+     "t": "21:08",
+     "quote": "Facundo González, de 40 años, era el presidente de Multiticket Sociedad Anónima, la empresa encargada de la venta de entradas, era apoderado de Dell y estuvo en Costa Salguero."
+    }
+   },
+   {
+    "name": "Fernando Burlando",
+    "role": "abogado defensor de Adrián Conci",
+    "evidence": {
+     "t": "25:11",
+     "quote": "El primero en aparecer fue Fernando Burlando, quien era el abogado de Adrián Conci."
+    }
+   },
+   {
+    "name": "Mariano Cúneo Libarona",
+    "role": "abogado defensor de Víctor Stinfale",
+    "evidence": {
+     "t": "25:41",
+     "quote": "Luego Mariano Cúneo Libarona, quien defendió a Stinfale, despegó a su cliente y acusó a los fallecidos de ser los culpables de lo que pasó."
+    }
+   },
+   {
+    "name": "Matías Morla",
+    "role": "abogado de Facundo González y promotor de la recusación contra el fiscal Delgado",
+    "evidence": {
+     "t": "26:11",
+     "quote": "Otro abogado en aparecer fue Matías Morla, estrecho amigo de Víctor Stinfale y abogado de Facundo González."
+    }
+   },
+   {
+    "name": "María Eugenia Capuchetti",
+    "role": "jueza federal interviniente en una etapa posterior del expediente",
+    "evidence": {
+     "t": "34:29",
+     "quote": "En uno de los últimos dictámenes de la jueza Capuchetti se habla de ciertas anomalías cardíacas de los chicos que tenían previamente."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "El éxtasis del poder (Manuel Jove)",
+    "evidence": {
+     "t": "39:41",
+     "quote": "Quiero agradecer desde ya a Manuel Jove por chequear el guion antes de publicarse y además es el autor del libro 'El éxtasis del poder', libro en el cual me basé para hacer este video."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Tragedia de Cromañón (2004)",
+    "relation": "Se compara la reacción social y mediática de responsabilizar a las víctimas con lo sucedido en Cromañón frente a una tragedia producto de fallas de control estatal y sobreventa.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:49",
+     "quote": "Hasta llegaron a decir que merecían lo que les había pasado porque se lo habían buscado, algo muy similar a lo que sucedió tiempo antes en otra tragedia evitable: Cromañón."
+    }
+   },
+   {
+    "subject": "Causa por encubrimiento del atentado a la AMIA",
+    "relation": "Víctor Stinfale fue procesado e inhabilitado como abogado tras ser acusado de complicidad en el pago ilegal a Carlos Telleldín en dicha causa.",
+    "self_reference": true,
+    "evidence": {
+     "t": "15:58",
+     "quote": "Además también defendió a Carlos Telleldín de cara al juicio por el atentado a la AMIA y se lo acusó de complicidad en el pago a Telleldín. Para profundizar en ese tema te invito a ver el video que hice."
+    }
+   }
+  ],
+  "doubts": "Nombres fonéticamente deformados en transcripción automática: 'Time World' por Time Warp, 'martín contad' por Martín Gontad, 'adrian el pozo con si' por Adrián Conci, 'carlos peniche' por Carlos Penise, 'bruno von y' por Bruno Boni, y 'martín basando' por Martín Bazzano.",
+  "status": "impune",
+  "status_note": "Los principales organizadores y empresarios fueron sobreseídos y a más de cinco años del hecho no hay ninguna condena por las cinco muertes.",
+  "mentioned_people": [
+   {
+    "name": "Alexander Shulgin",
+    "context": "químico que investigó extensamente el MDMA en los años 70"
+   },
+   {
+    "name": "Diego Maradona",
+    "context": "exfutbolista, mencionado como cliente célebre defendido por Víctor Stinfale"
+   },
+   {
+    "name": "Moria Casán",
+    "context": "vedette y actriz mencionada como clienta defendida por Víctor Stinfale"
+   },
+   {
+    "name": "Monzer Al Kassar",
+    "context": "traficante de armas mencionado como defendido por Víctor Stinfale"
+   },
+   {
+    "name": "Carlos Telleldín",
+    "context": "imputado en la causa AMIA asistido legalmente por Víctor Stinfale"
+   },
+   {
+    "name": "Horacio Rodríguez Larreta",
+    "context": "jefe de gobierno porteño que anunció la suspensión de permisos para fiestas electrónicas tras el hecho"
+   },
+   {
+    "name": "Roberto Gallardo",
+    "context": "juez de la Ciudad que dictó una medida cautelar prohibiendo bailes comerciales tras la tragedia"
+   },
+   {
+    "name": "Lisandro Fastman",
+    "context": "juez porteño que revocó la cautelar de Gallardo y dispuso una inhabilitación provisoria focalizada"
+   },
+   {
+    "name": "Jorge Rial",
+    "context": "conductor televisivo que entrevistó a Matías Morla sobre el caso"
+   }
+  ]
+ }
+}

@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "video_id": "Eu9sPOLkbTU",
+  "video_title": "Historias Innecesarias: DAVID MANNING - ¿El MEJOR crítico de CINE?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "885a19b41f72ab18",
+  "transcript_words": 923,
+  "seconds": 33.9,
+  "cost_usd_list": null,
+  "input_tokens": 3904,
+  "output_tokens": 4181,
+  "extracted_at": "2026-11-26T20:47:00"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "David Manning y el escándalo de las críticas inventadas por Sony",
+  "category": "curiosidad",
+  "summary": "En el año 2000, afiches de cine comenzaron a citar reseñas entusiastas atribuidas a David Manning, un supuesto crítico de un periódico local. Un periodista descubrió que dicho crítico no existía y que había sido creado por ejecutivos de Sony Pictures para promocionar sus propios estrenos, lo que derivó en una demanda colectiva.",
+  "start": {
+   "value": "2000-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:00",
+    "quote": "primero su nombre apareció en la película 'el patriota' que se estrenó en junio del año 2000."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:04",
+    "quote": "como resultado de todo este juicio son y tuvo que indemnizar con cinco dólares es decir con el valor de la entrada a cada espectador."
+   }
+  },
+  "end_label": "fallo judicial e indemnización",
+  "places": [
+   {
+    "name": "Ridgefield",
+    "region": "Connecticut",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "David Manning",
+    "role": "crítico de cine ficticio inventado por el área de marketing de Sony Pictures",
+    "evidence": {
+     "t": "00:00",
+     "quote": "empezaron a aparecer críticas de un tal david mining un tipo que supuestamente y por la poca información que se tenía de él trabajaba para él ridgefield press."
+    }
+   },
+   {
+    "name": "John Horn",
+    "role": "periodista que descubrió y expuso públicamente que David Manning no existía",
+    "evidence": {
+     "t": "01:34",
+     "quote": "al poco tiempo este periodista llamado john holmes larga un artículo donde explica que el crítico david mining no existía."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "El patriota (2000)",
+    "evidence": {
+     "t": "00:00",
+     "quote": "primero su nombre apareció en la película 'el patriota' que se estrenó en junio del año 2000."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Destino de caballero (2001)",
+    "evidence": {
+     "t": "00:32",
+     "quote": "aparecían afiches de un montón de películas como el destino de caballero donde mencionaba que head ledger era una nueva promesa."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "The Animal (2001)",
+    "evidence": {
+     "t": "00:32",
+     "quote": "when the animals donde aseguraba que la película iba a ganar un oscar."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Hackeo a Sony Pictures (2014)",
+    "relation": "Ciberataque posterior a la misma compañía que filtró documentos internos sobre sus insólitas estrategias publicitarias.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:04",
+     "quote": "y ahí no terminan los bardos con sonny porque en 2016 corea del norte- jaque a la base de datos de sony y difunde todos los power points con las estrategias comerciales."
+    }
+   }
+  ],
+  "doubts": "El video menciona que el periodista investigó el caso en '2011' [01:03], pero ocurrió en 2001. El periodista de Newsweek aludido es John Horn, deformado por el audio como 'john holmes' [01:34]. El hackeo a Sony se ubica en el video en 2016 [03:04], aunque ocurrió a fines de 2014. El diario 'Ridgefield Press' pertenece a Ridgefield, Connecticut, Estados Unidos, datos geográficos no explicitados en el relato.",
+  "status": "resuelto",
+  "status_note": "Sony reconoció la maniobra y debió pagar indemnizaciones de cinco dólares por entrada a los espectadores demandantes.",
+  "mentioned_people": [
+   {
+    "name": "Heath Ledger",
+    "context": "actor elogiado en la crítica inventada para el afiche de Destino de caballero"
+   },
+   {
+    "name": "David Koresh",
+    "context": "líder de la secta de los Davidianos en Waco, mencionado al pasar por un fallido al pronunciar el nombre de David Manning"
+   }
+  ]
+ }
+}

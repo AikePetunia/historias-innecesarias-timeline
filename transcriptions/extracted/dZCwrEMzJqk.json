@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "video_id": "dZCwrEMzJqk",
+  "video_title": "Historias Innecesarias: Caso Sebastian Cabello",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9e2c809dd1e1a491",
+  "transcript_words": 3034,
+  "seconds": 29.1,
+  "cost_usd_list": null,
+  "input_tokens": 7100,
+  "output_tokens": 3650,
+  "extracted_at": "2026-11-26T20:14:46"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Sebastián Cabello",
+  "category": "crimen",
+  "summary": "En agosto de 1999, Sebastián Cabello corría una picada sobre la avenida Cantilo a más de 130 km/h cuando embistió por detrás al auto de Celia González Carman y su hija Vanina, provocando la muerte de ambas atrapadas en las llamas. El hecho desató una extensa batalla legal liderada por el viudo Sergio Rosales para lograr una condena por dolo eventual en siniestros viales.",
+  "start": {
+   "value": "1999-08-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "La madrugada del 30 de agosto de 1999, un choque fatal sacudió Buenos Aires. Un joven de 19 años que corría una picada envistió a más de 130 km/h al auto"
+   }
+  },
+  "end": {
+   "value": "2006-11-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "14:25",
+    "quote": "El 15 de noviembre de 2006, el máximo tribunal declaró inadmisible el recurso extraordinario, dejando firme la sentencia reducida de 3 años y confirmó su libertad."
+   }
+  },
+  "end_label": "fallo de la Corte Suprema",
+  "places": [
+   {
+    "name": "Avenida Lugones y Cantilo",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Tortuguitas",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sebastián Cabello",
+    "role": "conductor que provocó el choque fatal mientras corría una picada",
+    "evidence": {
+     "t": "01:03",
+     "quote": "El Honda Civic que las chocó era conducido por Sebastián Cabello, un joven de 19 años que estaba corriendo una picada contra otro auto."
+    }
+   },
+   {
+    "name": "Celia González Carman",
+    "role": "víctima fatal del choque",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Ese 30 de agosto, apenas pasadas las 1:55 de la madrugada, Celia iba manejando por la avenida Cantilo en un Renault 6"
+    }
+   },
+   {
+    "name": "Vanina Rosales",
+    "role": "hija de Celia y víctima fatal de 3 años",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Celia iba manejando por la avenida Cantilo en un Renault 6 junto a su hija Vanina de 3 años."
+    }
+   },
+   {
+    "name": "Sergio Rosales",
+    "role": "viudo y padre de las víctimas que encabezó el reclamo de justicia",
+    "evidence": {
+     "t": "03:37",
+     "quote": "En ese momento Sergio Rosales, viudo de Celia y padre de Vanina, comenzó a aparecer en los medios pidiendo justicia."
+    }
+   },
+   {
+    "name": "José María Campagnoli",
+    "role": "fiscal de instrucción que pidió la detención de Cabello por violar la inhabilitación para conducir",
+    "evidence": {
+     "t": "05:09",
+     "quote": "Uno de esos testigos fue clave. lo vio al volante en la zona de Flores y firmó una declaración. Con eso, el fiscal José María Campañoli pidió su detención."
+    }
+   },
+   {
+    "name": "Vicente Cisneros",
+    "role": "juez de instrucción que ordenó la detención de Cabello",
+    "evidence": {
+     "t": "05:09",
+     "quote": "El juez Vicente Cisneros aceptó el pedido y el primero de diciembre de 1999 Cabello volvió a ser arrestado."
+    }
+   },
+   {
+    "name": "Alejandro Novak",
+    "role": "abogado defensor de Sebastián Cabello",
+    "evidence": {
+     "t": "07:13",
+     "quote": "El abogado de cabello, Alejandro Novac, decía que no había pruebas suficientes para mantenerlo preso"
+    }
+   },
+   {
+    "name": "Pablo Ubiña",
+    "role": "fiscal del juicio oral",
+    "evidence": {
+     "t": "10:19",
+     "quote": "El fiscal Pablo Ubiña, luego de explicar que Cabello no solo aceptó el riesgo de matar, sino que además había actuado con desprecios hacia las consecuencias de sus actos"
+    }
+   },
+   {
+    "name": "Marcelo Parrilli",
+    "role": "abogado de la querella en representación de la familia Rosales",
+    "evidence": {
+     "t": "10:19",
+     "quote": "El abogado de la querella, Marcelo Parril, fue más allá. pidió 15 años de prisión y planteó que este caso podía sentar un precedente."
+    }
+   },
+   {
+    "name": "Ángela Ledesma",
+    "role": "jueza de la Cámara de Casación Penal que votó por reducir la pena",
+    "evidence": {
+     "t": "13:23",
+     "quote": "los jueces Ángel Aledesma, Guillermo Tragan y Eduardo Rigui resolvieron el 2 de septiembre de 2005 reducirle la pena."
+    }
+   },
+   {
+    "name": "Guillermo Tragant",
+    "role": "juez de la Cámara de Casación Penal que votó por reducir la condena",
+    "evidence": {
+     "t": "13:23",
+     "quote": "los jueces Ángel Aledesma, Guillermo Tragan y Eduardo Rigui resolvieron el 2 de septiembre de 2005 reducirle la pena."
+    }
+   },
+   {
+    "name": "Eduardo Riggi",
+    "role": "juez de la Cámara de Casación Penal que votó por reducir la condena",
+    "evidence": {
+     "t": "13:23",
+     "quote": "los jueces Ángel Aledesma, Guillermo Tragan y Eduardo Rigui resolvieron el 2 de septiembre de 2005 reducirle la pena."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Tragedia de LAPA (1999)",
+    "relation": "El accidente aéreo ocurrió al día siguiente del choque y desvió la atención mediática del caso en un primer momento.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:04",
+     "quote": "Y si bien el día siguiente el caso ya estaba en la etapa de los principales medios... fue rápidamente eclipsado por la tragedia del APA."
+    }
+   }
+  ],
+  "doubts": "Errores evidentes de subtitulado corregidos: 'APA' por la aerolínea LAPA; los nombres 'Ángel Aledesma', 'Guillermo Tragan', 'Eduardo Rigui', 'Marcelo Parril' y 'Alejandro Novac' corresponden a Ángela Ledesma, Guillermo Tragant, Eduardo Riggi, Marcelo Parrilli y Alejandro Novak.",
+  "status": "resuelto",
+  "status_note": "Cabello fue condenado a 3 años de prisión por homicidio culposo tras la reducción de Casación, sentencia que quedó firme por la Corte Suprema.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "Mencionado por Rosales al temer que si ganaba las elecciones nombrara como ministro de Justicia al líder del estudio de abogados de Cabello."
+   },
+   {
+    "name": "Néstor Kirchner",
+    "context": "Mencionado por Rosales como el presidente entrante bajo cuya gestión sintió que el panorama judicial mejoró."
+   }
+  ]
+ }
+}

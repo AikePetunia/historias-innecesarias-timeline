@@ -1,0 +1,308 @@
+{
+ "meta": {
+  "video_id": "iyiz5uATsNA",
+  "video_title": "Historias Innecesarias: Madonna en Argentina",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b92469cdf8570c3e",
+  "transcript_words": 3334,
+  "seconds": 47.5,
+  "cost_usd_list": 0.58268,
+  "input_tokens": 60126,
+  "output_tokens": 5084,
+  "extracted_at": "2026-11-26T11:42:53"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Madonna filma Evita en Argentina y logra el balcón de la Casa Rosada",
+  "category": "cultura",
+  "summary": "En 1996 Madonna llegó a Buenos Aires para protagonizar Evita, la película de Alan Parker. La recibieron pintadas peronistas en su contra, amenazas y un gobierno que tomaba distancia. Encerrada en su hotel y seguida por fans, entre ellos una imitadora de Lomas del Mirador, buscó por su cuenta a Menem para conseguir el permiso de filmar en el balcón de la Casa Rosada. El video también repasa la Eva Perón argentina que se filmó en paralelo y la polémica que hubo cuando Evita se estrenó en el país.",
+  "start": {
+   "value": "1996-03-09",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Buenos Aires. Sábado 9 de marzo de 1996. La Plaza de Mayo está cerrada desde la tarde"
+   }
+  },
+  "end": {
+   "value": "1997-02-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "16:51",
+    "quote": "Evita se estrenó en el país el 20 de febrero de 1997 con más de 20 policías"
+   }
+  },
+  "end_label": "estreno de Evita en Argentina",
+  "places": [
+   {
+    "name": "Casa Rosada / Plaza de Mayo",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Aeropuerto Internacional de Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Lomas del Mirador",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Quinta de Olivos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Delta del Tigre",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Edificio del Concejo Deliberante",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Estadio de River Plate",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Calle Lavalle",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Budapest",
+    "region": "",
+    "country": "Hungría",
+    "main": false
+   },
+   {
+    "name": "Los Ángeles",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Madonna",
+    "role": "protagonista de Evita; consiguió el balcón de la Casa Rosada al reunirse en privado con Menem",
+    "evidence": {
+     "t": "11:38",
+     "quote": "Madona consiguió verlo por su cuenta. Según su diario, un helicóptero la llevó a cenar con el presidente"
+    }
+   },
+   {
+    "name": "Alan Parker",
+    "role": "director británico de Evita",
+    "evidence": {
+     "t": "02:47",
+     "quote": "el proyecto quedó en manos del director británico Alan Parker"
+    }
+   },
+   {
+    "name": "Carlos Menem",
+    "role": "presidente argentino; primero negó el balcón y después autorizó filmar en la Casa Rosada",
+    "evidence": {
+     "t": "12:09",
+     "quote": "le preguntó a Menem si tenía el balcón o no y que él dijo que sí"
+    }
+   },
+   {
+    "name": "Sandra Mato",
+    "role": "fan e imitadora de Madonna de Lomas del Mirador, bailaba en la puerta del hotel y organizó una marcha de apoyo",
+    "evidence": {
+     "t": "06:26",
+     "quote": "Era Sandra Mato. Tenía 22 años y vivía en Lomas del Mirador"
+    }
+   },
+   {
+    "name": "Alberto Brito Lima",
+    "role": "exdiputado de la derecha peronista, señalado por las pintadas contra Madonna; protestó en el estreno",
+    "evidence": {
+     "t": "03:49",
+     "quote": "un grupo de la derecha peronista que dirigía un exdiputado, Alberto Brito Lima"
+    }
+   },
+   {
+    "name": "Jonathan Pryce",
+    "role": "actor británico que interpretó a Perón en Evita",
+    "evidence": {
+     "t": "07:57",
+     "quote": "el actor británico Jonathan Price, que hacía de Perón"
+    }
+   },
+   {
+    "name": "Antonio Banderas",
+    "role": "actor de Evita, presente en la reunión con Menem en Olivos",
+    "evidence": {
+     "t": "12:09",
+     "quote": "residencia presidencial de Olivos con Parker, Banderas y Price"
+    }
+   },
+   {
+    "name": "Oliver Stone",
+    "role": "director que intentó antes hacer la película y no consiguió el balcón de Menem",
+    "evidence": {
+     "t": "02:47",
+     "quote": "Oliver Stone llegó a reunirse con Menem, que según la prensa de la época le negó el balcón"
+    }
+   },
+   {
+    "name": "Roberto Galán",
+    "role": "conductor de televisión que se opuso públicamente a que Madonna hiciera de Evita",
+    "evidence": {
+     "t": "04:20",
+     "quote": "el conductor Roberto Galán daba su opinión sobre la lección de la cantante"
+    }
+   },
+   {
+    "name": "Esther Goris",
+    "role": "protagonista de la película argentina Eva Perón (1996), también filmó en el balcón",
+    "evidence": {
+     "t": "14:49",
+     "quote": "La protagonizó Ester Goris"
+    }
+   },
+   {
+    "name": "Carlos Ruckauf",
+    "role": "vicepresidente a cargo del Ejecutivo que pidió boicotear Evita sin haberla visto",
+    "evidence": {
+     "t": "15:19",
+     "quote": "el vicepresidente quedó a cargo del país. Él pidió boicotear la"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Evita (1996), dirigida por Alan Parker",
+    "evidence": {
+     "t": "08:27",
+     "quote": "aclaró que la película se llamaba Evita"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Eva Perón (1996), protagonizada por Esther Goris, candidata argentina al Óscar",
+    "evidence": {
+     "t": "15:19",
+     "quote": "fue la candidata del país al Óscar, aunque no quedó nominada"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Evita ganó tres Globos de Oro, uno para Madonna",
+    "evidence": {
+     "t": "15:19",
+     "quote": "la película ganó tres globos de oro y uno fue para Madonna"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Evita ganó el Óscar a la mejor canción (1997)",
+    "evidence": {
+     "t": "18:24",
+     "quote": "En marzo, Evita ganó el Óscar a la mejor canción"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Diario de rodaje de Madonna, primera traducción al castellano presentada en Buenos Aires (2023)",
+    "evidence": {
+     "t": "18:54",
+     "quote": "la primera traducción al castellano del diario que Madona escribió durante el rodaje"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Evita, disco conceptual de 1976 convertido en musical",
+    "evidence": {
+     "t": "02:47",
+     "quote": "había nacido en 1976 como un disco de dos autores ingleses"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Gira The Girlie Show de Madonna en River (1993)",
+    "relation": "En su visita anterior la Iglesia la atacó y el gobierno anunció que Menem no la recibiría, un antecedente del rechazo de 1996.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:06",
+     "quote": "en octubre de 1993 había llegado con su gira mundial para dar dos conciertos"
+    }
+   },
+   {
+    "subject": "Visita de Michael Jackson a la Casa Rosada (1993)",
+    "relation": "Muestra que Menem sí recibía a estrellas mientras se negaba a ver a Madonna.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:17",
+     "quote": "Ese mismo mes había recibido Michael Jackson en la Casa Rosada para una visita breve"
+    }
+   },
+   {
+    "subject": "Rolling Stones en Argentina y en la Quinta de Olivos (1995)",
+    "relation": "Menem los recibió con pizza y champagne; el video compara esa visita con la reunión con el elenco de Evita.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:17",
+     "quote": "los Rolling Stones fueron a tocar a River, los recibió en la residencia presidencial de Olivos con pizza y champagne"
+    }
+   },
+   {
+    "subject": "Brad Pitt en Mendoza (1996)",
+    "relation": "Otra estrella de Hollywood que llegó a filmar al país un mes después del rodaje de Eva Perón en el balcón.",
+    "self_reference": true,
+    "evidence": {
+     "t": "14:49",
+     "quote": "Brad Pitt rumbo a Mendoza. Pero eso ya fue contado en otro video de este canal"
+    }
+   },
+   {
+    "subject": "Guerra de Malvinas (1982)",
+    "relation": "Se usó contra el director inglés y la película: hubo pintadas y críticas que invocaban la guerra.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:49",
+     "quote": "una pintada pedía la muerte para él y para su flote inglesa en alusión a la guerra de Malvinas"
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice \"seisa\" (Ezeiza), \"estadio de arriba\" (River), \"Mene Maivos\" (Menem en Olivos), \"Routup\" (supuestamente Ruckauf; el video solo lo llama \"vicepresidente\") y \"Plaza de Mar\" (es probable que sea Plaza de Mayo). El video no nombra al cardenal de 1993 (seguramente Antonio Quarracino), ni al ministro del Interior, ni al hotel. Las cifras del presupuesto de Eva Perón están ilegibles (\"$,000\"). La fecha en que Madonna se iba a ir, el \"17 de mayo\", choca con la cronología del rodaje, que fue en marzo. \"Su voz anunció\" probablemente quiere decir \"su vocera\". La traducción del diario se presentó en marzo de 2023.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Eva Perón",
+    "context": "personaje que interpreta Madonna, hablaba desde el balcón"
+   },
+   {
+    "name": "Michael Jackson",
+    "context": "recibido por Menem en la Casa Rosada en 1993"
+   },
+   {
+    "name": "Tina Turner",
+    "context": "nombrada por Roberto Galán en sus críticas"
+   },
+   {
+    "name": "Juan Domingo Perón",
+    "context": "personaje de la película"
+   }
+  ]
+ }
+}

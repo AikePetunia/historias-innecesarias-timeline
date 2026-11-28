@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "video_id": "2dOXtrlA63w",
+  "video_title": "Historias Innecesarias: GAS TÓXICO en AVELLANEDA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3d6f13afe78139e0",
+  "transcript_words": 1075,
+  "seconds": 25.3,
+  "cost_usd_list": null,
+  "input_tokens": 4359,
+  "output_tokens": 3395,
+  "extracted_at": "2026-11-26T20:27:07"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Escape de gas cianhídrico en Avellaneda",
+  "category": "catastrofe",
+  "summary": "El vertido ilegal de residuos industriales en la red cloacal generó gas cianhídrico que emergió por las cañerías de una vivienda familiar en Avellaneda. La intoxicación fulminante causó la muerte inmediata de cuatro integrantes de la familia y de los tres miembros del equipo médico que acudió a socorrerlos.",
+  "start": {
+   "value": "1993-09-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "27 de septiembre de 1993. La mañana transcurría como cualquier otra en Avellaneda, Buenos Aires."
+   }
+  },
+  "end": {
+   "value": "2006",
+   "precision": "año",
+   "evidence": {
+    "t": "06:07",
+    "quote": "Logró llegar a un acuerdo en 2006, 13 años después de los hechos."
+   }
+  },
+  "end_label": "acuerdo civil",
+  "places": [
+   {
+    "name": "Avellaneda",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Manuel Nin",
+    "role": "víctima mortal intoxicada en su domicilio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Manuel Nin comenzó a sentirse mareado y repentinamente perdió el conocimiento."
+    }
+   },
+   {
+    "name": "María Ángela",
+    "role": "esposa de Manuel Nin y víctima mortal",
+    "evidence": {
+     "t": "00:00",
+     "quote": "María Ángela, su esposa, llamó a su hijo Horacio, quien vivía solo una cuadra, y le pidió que vaya de manera urgente."
+    }
+   },
+   {
+    "name": "Horacio Nin",
+    "role": "hijo de Manuel y María Ángela, víctima mortal",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Horacio llamó a emergencias y luego salió rumbo a la casa de sus padres junto a su esposa Rosa."
+    }
+   },
+   {
+    "name": "Rosa",
+    "role": "esposa de Horacio Nin, víctima mortal",
+    "evidence": {
+     "t": "00:00",
+     "quote": "salió rumbo a la casa de sus padres junto a su esposa Rosa. Llegaron corriendo y entraron rápidamente."
+    }
+   },
+   {
+    "name": "Viviana Otero de Turcuto",
+    "role": "médica de la ambulancia de emergencias, víctima mortal",
+    "evidence": {
+     "t": "00:31",
+     "quote": "De ahí bajaron la doctora Viviana Otero de Turcuto, el enfermero Orlando Cáceres y el camillero Roberto Boitesco, quienes también entraron a la casa."
+    }
+   },
+   {
+    "name": "Orlando Cáceres",
+    "role": "enfermero del servicio de emergencias, víctima mortal",
+    "evidence": {
+     "t": "00:31",
+     "quote": "De ahí bajaron la doctora Viviana Otero de Turcuto, el enfermero Orlando Cáceres y el camillero Roberto Boitesco"
+    }
+   },
+   {
+    "name": "Roberto Boitesco",
+    "role": "camillero de la ambulancia de emergencias, víctima mortal",
+    "evidence": {
+     "t": "00:31",
+     "quote": "el enfermero Orlando Cáceres y el camillero Roberto Boitesco, quienes también entraron a la casa."
+    }
+   },
+   {
+    "name": "Romina Nin",
+    "role": "hija de Horacio y Rosa, descubridora de los cuerpos e impulsora de la demanda civil",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Al rato Romina, hija de Horacio Rosa, se extrañó porque sus padres no volvían de lo de sus abuelos, por lo que salió corriendo hacia allá."
+    }
+   },
+   {
+    "name": "Juan Ernesto García",
+    "role": "transportista procesado por contaminación seguida de muerte",
+    "evidence": {
+     "t": "04:04",
+     "quote": "Se procesó por contaminación seguida de muerte al transportista Juan Ernesto García y a Juan Manuel Sánchez, quienes trabajaban en el depósito de camiones."
+    }
+   },
+   {
+    "name": "Juan Manuel Sánchez",
+    "role": "empleado de depósito de camiones procesado por contaminación seguida de muerte",
+    "evidence": {
+     "t": "04:04",
+     "quote": "a Juan Manuel Sánchez, quienes trabajaban en el depósito de camiones."
+    }
+   },
+   {
+    "name": "Ernesto Piccio",
+    "role": "empresario de curtiembre imputado en la causa penal",
+    "evidence": {
+     "t": "04:04",
+     "quote": "Por otro lado, a los empresarios de la curtiembre, Ernesto Picio y Luciano Mandolo, también se les abrió una causa por contaminación."
+    }
+   },
+   {
+    "name": "Luciano Mandolo",
+    "role": "empresario de curtiembre imputado en la causa penal",
+    "evidence": {
+     "t": "04:04",
+     "quote": "a los empresarios de la curtiembre, Ernesto Picio y Luciano Mandolo, también se les abrió una causa por contaminación."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Ley Nacional 24.605 (Día Nacional de la Conciencia Ambiental)",
+    "evidence": {
+     "t": "05:06",
+     "quote": "En 1995, el Senado de la Nación y la Cámara de Diputados promulgaron la Ley 24,605, que en conmemoración a este hecho declara todos los 27 de septiembre como día nacional de la conciencia ambiental."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "La esposa de Manuel Nin es mencionada inicialmente como 'María Ángela' y luego como 'Angélica'. El apellido del camillero aparece como 'Boitesco' (frecuentemente registrado como Boytschenko) y el del dueño de la curtiembre como 'Picio' (habitualmente Piccio).",
+  "status": "impune",
+  "status_note": "La causa penal prescribió sin que ninguno de los empresarios o transportistas imputados cumpliera condena de prisión.",
+  "mentioned_people": [
+   {
+    "name": "María Julia Alsogaray",
+    "context": "Secretaria de Recursos Naturales y Ambiente Humano de la Nación en ese momento"
+   },
+   {
+    "name": "Baldomero Álvarez de Olivera",
+    "context": "Intendente de Avellaneda en ese momento"
+   }
+  ]
+ }
+}

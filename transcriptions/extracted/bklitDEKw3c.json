@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "video_id": "bklitDEKw3c",
+  "video_title": "Historias Innecesarias: Caso Lola Chomnalez",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b13e9d2bf2ea824d",
+  "transcript_words": 3937,
+  "seconds": 30.1,
+  "cost_usd_list": 0.17978439999999998,
+  "input_tokens": 61790,
+  "output_tokens": 3400,
+  "extracted_at": "2026-11-26T19:27:05"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Lola Chomnalez",
+  "category": "crimen",
+  "summary": "Lola Chomnalez tenía 15 años. Era una adolescente porteña que pasaba las fiestas con la familia de su madrina en Barra de Balizas, Uruguay, y desapareció después de salir sola a caminar por la playa. Dos días más tarde encontraron su cuerpo semienterrado en los médanos. La investigación pasó por decenas de sospechosos, seis jueces y varios fiscales. Al final una búsqueda genética por parentesco en la base de datos criminal uruguaya identificó al dueño de la sangre hallada en su mochila.",
+  "start": {
+   "value": "2014-12-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "28 de diciembre de 2014."
+   }
+  },
+  "end": {
+   "value": "2024-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "19:26",
+    "quote": "A mediados de abril de 2024, la condena a Sena fue una sorpresiva novedad"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Barra de Balizas",
+    "region": "Rocha",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Aguas Dulces",
+    "region": "Rocha",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Chuy",
+    "region": "Rocha",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Belgrano",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cerro Pan de Azúcar",
+    "region": "Maldonado",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Lola Chomnalez",
+    "role": "víctima, adolescente argentina de 15 años asesinada",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Cuando Lola Chomnalés llegó a Uruguay el 26 de diciembre de 2014"
+    }
+   },
+   {
+    "name": "Claudia Fernández",
+    "role": "madrina de Lola, con quien pasaba las fiestas; estuvo detenida y fue liberada",
+    "evidence": {
+     "t": "00:31",
+     "quote": "su madrina Claudia Fernández le sacó una foto bajando del micro"
+    }
+   },
+   {
+    "name": "Hernán",
+    "role": "marido de la madrina; estuvo detenido y fue liberado",
+    "evidence": {
+     "t": "08:44",
+     "quote": "Hernán estuvo detenido al igual que su esposa, pero ambos fueron liberados"
+    }
+   },
+   {
+    "name": "Valentín",
+    "role": "hijo adolescente de la madrina, sospechado en los medios y descartado",
+    "evidence": {
+     "t": "02:07",
+     "quote": "para encontrarse con el hijo de él, Valentín"
+    }
+   },
+   {
+    "name": "Adriana Belmonte",
+    "role": "madre de Lola, impulsora de la investigación",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Adriana Belmonte, su amiga de hacia 25 años y madre de Lola"
+    }
+   },
+   {
+    "name": "Diego Chomnalez",
+    "role": "padre de Lola, impulsor de la investigación",
+    "evidence": {
+     "t": "14:20",
+     "quote": "Diego y Adriana, los padres de Lola, formaron un equipo de investigación"
+    }
+   },
+   {
+    "name": "Ángel Eduardo Moreira Martínez",
+    "role": "cuidacoches alias «el Cachila»; primero sospechoso, luego absuelto y finalmente condenado a 8 años por encubrimiento",
+    "evidence": {
+     "t": "20:29",
+     "quote": "Ángel Eduardo Moreira Martínez, alias el Cachila"
+    }
+   },
+   {
+    "name": "Leonardo David Sena",
+    "role": "autor material del crimen, condenado a 27 años y 6 meses de prisión",
+    "evidence": {
+     "t": "17:54",
+     "quote": "coincidía en más de un 99% con la sangre de Leonardo David Sena"
+    }
+   },
+   {
+    "name": "Natalia Sandberg",
+    "role": "genetista, directora del Registro Nacional de Huellas Genéticas de Uruguay; ideó la búsqueda genética por parentesco",
+    "evidence": {
+     "t": "15:21",
+     "quote": "A la genetista Natalia Sandberg, directora del Registro Nacional de Huellas Genéticas"
+    }
+   },
+   {
+    "name": "López",
+    "role": "jueza que interrogó a sospechosos al inicio de la causa",
+    "evidence": {
+     "t": "09:45",
+     "quote": "tras ingresar esposado a la oficina de la jueza López"
+    }
+   },
+   {
+    "name": "Huguito",
+    "role": "sospechoso detenido y liberado",
+    "evidence": {
+     "t": "12:48",
+     "quote": "Al poco tiempo detuvieron a otro sospechoso, Huguito"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Triple homicidio en el Cerro Pan de Azúcar (Uruguay)",
+    "relation": "Un condenado por ese triple homicidio era pariente por vía materna (posible medio hermano) de Sena, y su perfil en la base genética permitió llegar al asesino de Lola",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:22",
+     "quote": "vinculado con un triple homicidio de prefectos en el cerro Pan de Azúcar"
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe el apellido «Chobnalés» o «Chomnalés». La forma correcta es Chomnalez. El video no da el apellido de Hernán, el marido de la madrina. El nombre de la jueza aparece solo como «López». Falta en el audio el año en que empezó la base genética criminal uruguaya («desde ha…»). Los antecedentes de Sena son confusos: primero se habla de la violación de una menor de 15 años y después de un abuso a «un adolescente» en 2009. Además, se dice que la base empezó 2 años después de esa violación y que así Sena eludió a la justicia «ocho largos años». Las víctimas del triple homicidio del Cerro Pan de Azúcar aparecen como «prefectos», y puede ser un error del subtitulado. La frase «11 años después del crimen» sugiere que el video es de 2025. La hora de la desaparición, cerca de las 14, fue discutida.",
+  "status": "resuelto",
+  "status_note": "En abril de 2024 Leonardo David Sena fue condenado a 27 años y 6 meses como autor del crimen, y Ángel Moreira, «el Cachila», a 8 años por encubrimiento.",
+  "mentioned_people": [
+   {
+    "name": "Beatriz Chomnalez",
+    "context": "chef reconocida, abuela paterna de Lola"
+   }
+  ]
+ }
+}

@@ -1,0 +1,148 @@
+{
+ "meta": {
+  "video_id": "fH3iuMvOwvI",
+  "video_title": "Historias Innecesarias: Ed Gein",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fe8d71f0b6f92415",
+  "transcript_words": 1395,
+  "seconds": 26.8,
+  "cost_usd_list": null,
+  "input_tokens": 4469,
+  "output_tokens": 1413,
+  "extracted_at": "2026-11-26T21:54:23"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Ed Gein, el carnicero de Plainfield",
+  "category": "crimen",
+  "summary": "Ed Gein asesinó a dos mujeres y profanó tumbas, usando restos humanos para fabricar objetos en su granja de Wisconsin. La desaparición de la dueña de una ferretería llevó a la policía hasta su casa y reveló la dimensión de sus crímenes.",
+  "start": {
+   "value": "1957-11",
+   "precision": "mes",
+   "evidence": {
+    "t": "03:05",
+    "quote": "Su última víctima fue la dueña de una ferretería, Bernice Warden. En noviembre del 57"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "06:08",
+    "quote": "Tras el juicio, hubo varias películas inspiradas en él."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Plainfield",
+    "region": "Wisconsin",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "La Crosse",
+    "region": "Wisconsin",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Dallas",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ed Gein",
+    "role": "asesino y profanador de tumbas",
+    "evidence": {
+     "t": "03:36",
+     "quote": "La policía fue directamente a la granja de Ed y se encontraron con lo peor."
+    }
+   },
+   {
+    "name": "Mary Hogan",
+    "role": "víctima asesinada en 1954",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Al entrar, Ed le disparó con un revólver calibre 32."
+    }
+   },
+   {
+    "name": "Bernice Warden",
+    "role": "víctima asesinada en 1957 y dueña de una ferretería",
+    "evidence": {
+     "t": "03:05",
+     "quote": "Su última víctima fue la dueña de una ferretería, Bernice Warden."
+    }
+   },
+   {
+    "name": "Augusta Gein",
+    "role": "madre de Ed Gein, cuya muerte precedió a sus profanaciones de tumbas",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Augusta falleció un 29 de diciembre de 1945."
+    }
+   },
+   {
+    "name": "Henry Gein",
+    "role": "hermano de Ed Gein, hallado muerto tras un incendio en 1944",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Finalmente su cuerpo fue hallado boca abajo y tenía signos de haber sido golpeado."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Psicosis",
+    "evidence": {
+     "t": "06:08",
+     "quote": "Tras el juicio, hubo varias películas inspiradas en él. Psikosis"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Bates Motel",
+    "evidence": {
+     "t": "06:08",
+     "quote": "la serie Bat Motel"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "La masacre de Texas (Leatherface)",
+    "evidence": {
+     "t": "06:08",
+     "quote": "Leatherface"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "El silencio de los inocentes",
+    "evidence": {
+     "t": "06:08",
+     "quote": "el asesino del silencio de los inocentes"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "American Horror Story, personaje Bloody Face",
+    "evidence": {
+     "t": "06:08",
+     "quote": "el personaje Bloody Face de American Horror Story"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "La transcripción parece deformar varios nombres propios: «Edgin», «Edward Theodor Gain», «Augusta Lerk» y «Bernis». Se normalizan como Ed Gein, Edward Theodore Gein, Augusta Gein y Bernice Warden. El video menciona que hubo un juicio, pero no especifica su resultado ni la fecha.",
+  "status": "resuelto",
+  "status_note": "Ed Gein fue identificado, confesó y terminó internado en un hospital psiquiátrico; la transcripción no detalla el veredicto del juicio.",
+  "mentioned_people": []
+ }
+}

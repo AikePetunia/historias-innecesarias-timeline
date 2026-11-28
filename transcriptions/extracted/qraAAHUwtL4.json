@@ -1,0 +1,822 @@
+{
+ "meta": {
+  "video_id": "qraAAHUwtL4",
+  "video_title": "Historias Innecesarias: Charly Garcia",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b4c78a7f13969bd4",
+  "transcript_words": 17204,
+  "seconds": 100.7,
+  "cost_usd_list": 0.5900284,
+  "input_tokens": 49392,
+  "output_tokens": 12078,
+  "extracted_at": "2026-11-26T11:56:27"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Charly García: vida y carrera",
+  "category": "cultura",
+  "summary": "Biografía de Charly García desde su infancia de niño prodigio en Caballito hasta 2026. Recorre Sui Generis, La Máquina de Hacer Pájaros, Serú Girán y su carrera solista, con sus choques con la censura de la dictadura, sus detenciones, sus internaciones y sus escándalos. El hilo que atraviesa el video es el recital de Ferro de 1982, con la ciudad de cartón bombardeada.",
+  "start": {
+   "value": "1982-12-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Domingo 26 de diciembre de 1982. En la cancha de Ferro hay unas 25.000 personas."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estadio de Ferro Carril Oeste (Caballito)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Caballito, calle José María Moreno",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Instituto Social Militar Dámaso Centeno",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Campo de Mayo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Luna Park",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Búzios",
+    "region": "Río de Janeiro",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Estadio Obras Sanitarias",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Electric Lady Studios, Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Club Atenas, Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Estadio Pacífico, Mendoza",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Clínica Villa Guadalupe (Av. Scalabrini Ortiz)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Villa Gesell",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Dolores",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Puerto Madero",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Quinta de Olivos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hotel Aconcagua, Mendoza",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Quito",
+    "region": "Pichincha",
+    "country": "Ecuador",
+    "main": false
+   },
+   {
+    "name": "Festival de Viña del Mar",
+    "region": "Valparaíso",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Cosquín",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Basílica de Luján",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Teatro Colón",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Santa Fe y Coronel Díaz (Palermo)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Charly García",
+    "role": "protagonista, músico",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Charly García, a sus 31 años, se convirtió en el primer solista del rock argentino en llenar una cancha de fútbol."
+    }
+   },
+   {
+    "name": "Carmen Moreno",
+    "role": "madre de Charly, productora de radio; pidió su internación en 1994",
+    "evidence": {
+     "t": "59:08",
+     "quote": "lo internaron por la fuerza a pedido de su madre."
+    }
+   },
+   {
+    "name": "Carlos Jaime García",
+    "role": "padre de Charly, murió en 1983",
+    "evidence": {
+     "t": "25:05",
+     "quote": "en 1983 falleció su padre, Carlos Jaime, de un enfisema."
+    }
+   },
+   {
+    "name": "Enrique García Moreno",
+    "role": "hermano menor de Charly, murió en un choque en 1986",
+    "evidence": {
+     "t": "39:25",
+     "quote": "su hermano menor, Enrique, murió en un choque en la ruta yendo a un show."
+    }
+   },
+   {
+    "name": "Julieta Sandoval",
+    "role": "profesora de piano de la infancia",
+    "evidence": {
+     "t": "01:32",
+     "quote": "La profesora Julieta Sandoval iba a darle clases a su casa"
+    }
+   },
+   {
+    "name": "Sergio Marchi",
+    "role": "biógrafo de Charly, fuente del video",
+    "evidence": {
+     "t": "02:03",
+     "quote": "según su biógrafo Sergio Marchi, nadie se dio cuenta salvo su profesora."
+    }
+   },
+   {
+    "name": "Nito Mestre",
+    "role": "compañero en Sui Generis",
+    "evidence": {
+     "t": "04:40",
+     "quote": "Se llamaba Carlos Alberto Mestre y le decían Nito."
+    }
+   },
+   {
+    "name": "Pierre Bayona",
+    "role": "vecino y primer mánager de Sui Generis",
+    "evidence": {
+     "t": "06:10",
+     "quote": "fue Pierre Bayona, alias el gordo Pierre, un vecino de enfrente de los García Moreno, que se había convertido en su manager"
+    }
+   },
+   {
+    "name": "Jorge Álvarez",
+    "role": "productor del sello Talent (Microfón); sacó dos canciones de un disco de Sui Generis",
+    "evidence": {
+     "t": "08:44",
+     "quote": "Jorge Álvarez sacó Botas Locas sobre el servicio militar y Juan Represión sobre la policía."
+    }
+   },
+   {
+    "name": "María Rosa Yorio",
+    "role": "primera esposa de Charly",
+    "evidence": {
+     "t": "13:22",
+     "quote": "El 16 de septiembre de 1976 Charly y María Rosa se casaron por civil."
+    }
+   },
+   {
+    "name": "Raymundo Gleyzer",
+    "role": "camarógrafo de la película Adiós Sui Generis, desaparecido por la dictadura",
+    "evidence": {
+     "t": "10:18",
+     "quote": "el documentalista Raimundo Gleyser, fue secuestrado y desaparecido por la dictadura."
+    }
+   },
+   {
+    "name": "Bebe Kamin",
+    "role": "director de la película Adiós Sui Generis",
+    "evidence": {
+     "t": "10:18",
+     "quote": "una película dirigida por Bebe Karrim"
+    }
+   },
+   {
+    "name": "Miguel García",
+    "role": "hijo de Charly",
+    "evidence": {
+     "t": "13:52",
+     "quote": "El 4 de marzo de 1977 nació su hijo, Miguel"
+    }
+   },
+   {
+    "name": "Marisa Zoca Pedreira",
+    "role": "bailarina brasileña, pareja de Charly",
+    "evidence": {
+     "t": "14:24",
+     "quote": "Charly se fue con Marisa Zoka Pedreira, una bailarina brasileña del ballet de Oscar Araiz"
+    }
+   },
+   {
+    "name": "David Lebón",
+    "role": "integrante de Serú Girán",
+    "evidence": {
+     "t": "15:26",
+     "quote": "Charly subió también con David Lebón, que había sido guitarrista de Pescado Rabioso"
+    }
+   },
+   {
+    "name": "Oscar Moro",
+    "role": "baterista de La Máquina de Hacer Pájaros y Serú Girán",
+    "evidence": {
+     "t": "15:56",
+     "quote": "Llamó a Oscar Moro, que venía de La Máquina"
+    }
+   },
+   {
+    "name": "Pedro Aznar",
+    "role": "bajista de Serú Girán, coautor de Tango",
+    "evidence": {
+     "t": "15:56",
+     "quote": "un joven bajista llamado Pedro Aznar de tan solo 18 años."
+    }
+   },
+   {
+    "name": "Daniel Grinbank",
+    "role": "mánager de Serú Girán y de Charly",
+    "evidence": {
+     "t": "17:57",
+     "quote": "Daniel Grinbank pasó a ser el manager"
+    }
+   },
+   {
+    "name": "Patricia Perea",
+    "role": "corresponsal del Expreso Imaginario que inspiró Peperina",
+    "evidence": {
+     "t": "18:57",
+     "quote": "la corresponsal del Expreso Imaginario, Patricia Perea, escribió sobre el show"
+    }
+   },
+   {
+    "name": "Luis Alberto Spinetta",
+    "role": "músico, amigo y supuesto rival; coautor de canciones",
+    "evidence": {
+     "t": "19:27",
+     "quote": "Charly y Spinetta tocaron juntos varias noches en obras."
+    }
+   },
+   {
+    "name": "Fito Páez",
+    "role": "tecladista de la banda de Charly",
+    "evidence": {
+     "t": "23:32",
+     "quote": "un rosarino de 19 años que tocaba los teclados con Juan Carlos Baglietto se le arrodilló delante. Se llamaba Fito Páez."
+    }
+   },
+   {
+    "name": "León Gieco",
+    "role": "músico invitado y amigo",
+    "evidence": {
+     "t": "23:01",
+     "quote": "León Gieco, que por un tema de contratos figura en los créditos como Ricardo Gómez."
+    }
+   },
+   {
+    "name": "Joe Blaney",
+    "role": "ingeniero y productor de Clics Modernos y otros discos",
+    "evidence": {
+     "t": "25:05",
+     "quote": "El ingeniero fue Joe Blaney, que venía de grabar con The Clash."
+    }
+   },
+   {
+    "name": "Fernando Samalea",
+    "role": "baterista de Charly durante nueve años",
+    "evidence": {
+     "t": "38:54",
+     "quote": "Se quedó Samalea, que iba a ser su baterista durante los 9 años siguientes."
+    }
+   },
+   {
+    "name": "Carlos García López",
+    "role": "guitarrista (el Negro), presente en Mendoza 1987 y en Villa Gesell 1996",
+    "evidence": {
+     "t": "40:57",
+     "quote": "con el guitarrista Carlos Negro García López, que venía del heavy metal"
+    }
+   },
+   {
+    "name": "Federico Peralta Ramos",
+    "role": "artista que le pidió tocar el himno",
+    "evidence": {
+     "t": "49:17",
+     "quote": "Federico Peralta Ramos, un artista plástico que venía de la vanguardia del Di Tella"
+    }
+   },
+   {
+    "name": "Carlos Horacio Hidalgo",
+    "role": "denunció a Charly por ultraje a los símbolos patrios",
+    "evidence": {
+     "t": "50:50",
+     "quote": "un ciudadano llamado Carlos Horacio Hidalgo lo denunció por ultraje a los símbolos patrios."
+    }
+   },
+   {
+    "name": "Néstor Blondi",
+    "role": "juez federal que cerró la causa por el himno",
+    "evidence": {
+     "t": "50:50",
+     "quote": "El juez federal Néstor Blondy escuchó la grabación y cerró la causa."
+    }
+   },
+   {
+    "name": "Carlos Novelli",
+    "role": "pastor evangélico de la granja para adictos",
+    "evidence": {
+     "t": "55:29",
+     "quote": "la granja para adictos de un pastor evangélico llamado Carlos Novelli."
+    }
+   },
+   {
+    "name": "Hernán Bernasconi",
+    "role": "juez federal de Dolores que tomó declaración a Charly por apología del delito",
+    "evidence": {
+     "t": "1:03:45",
+     "quote": "declarar ante el juez federal de Dolores, Hernán Bernasconi, por apología al delito."
+    }
+   },
+   {
+    "name": "Mercedes Sosa",
+    "role": "cantante, amiga y colaboradora",
+    "evidence": {
+     "t": "1:06:17",
+     "quote": "grabaron juntos Alta Fidelidad, Mercedes cantando canciones de Charly con Charly produciendo y tocando."
+    }
+   },
+   {
+    "name": "María Gabriela Epumer",
+    "role": "guitarrista de Charly durante casi una década",
+    "evidence": {
+     "t": "1:22:19",
+     "quote": "El 30 de junio de 2003 murió María Gabriela Epumer a los 39 años."
+    }
+   },
+   {
+    "name": "Hebe de Bonafini",
+    "role": "presidenta de Madres de Plaza de Mayo, se opuso al número de los muñecos de 1999",
+    "evidence": {
+     "t": "1:08:19",
+     "quote": "Hebe de Bonafini, presidenta de las Madres de Plaza de Mayo, se opuso."
+    }
+   },
+   {
+    "name": "Carlos Menem",
+    "role": "presidente que recibió a Charly en Olivos en 1999",
+    "evidence": {
+     "t": "1:09:24",
+     "quote": "Carlos Menem se puso el brazalete de Say No More"
+    }
+   },
+   {
+    "name": "Palito Ortega",
+    "role": "antiguo rival que lo demandó en 1977 y después lo hospedó en su quinta de Luján",
+    "evidence": {
+     "t": "1:25:24",
+     "quote": "Palito lo demandó y la primera vez que se vieron las caras fue frente a un juez."
+    }
+   },
+   {
+    "name": "Andrés Calamaro",
+    "role": "músico de la banda Las Ligas",
+    "evidence": {
+     "t": "37:48",
+     "quote": "Andrés Calamaro, que había estado en Ferro"
+    }
+   },
+   {
+    "name": "Willy Iturri",
+    "role": "baterista de Yendo de la cama al living",
+    "evidence": {
+     "t": "23:01",
+     "quote": "más el baterista Willy Turry y algunos invitados"
+    }
+   },
+   {
+    "name": "Gustavo Mosquera",
+    "role": "director de Lo que vendrá, película en la que Charly actuó y puso la música",
+    "evidence": {
+     "t": "47:04",
+     "quote": "Lo que Vendrá, una película de Gustavo Mosquera sobre una Buenos Aires futura y autoritaria"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Adiós Sui Generis (1976), dirigida por Bebe Kamin",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Adiós Sui Generis se estrenó finalmente el 2 de septiembre de 1976, prohibida para menores de 18 años."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Pubis angelical (música de Charly García)",
+    "evidence": {
+     "t": "21:59",
+     "quote": "componiendo la música de la película Pubis angelical."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Lo que vendrá, de Gustavo Mosquera",
+    "evidence": {
+     "t": "47:04",
+     "quote": "en la que Charly compuso la música y además actuó, ya que hizo de enfermero."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Primer solista del rock argentino en llenar una cancha de fútbol (Ferro, 1982)",
+    "evidence": {
+     "t": "00:30",
+     "quote": "se convirtió en el primer solista del rock argentino en llenar una cancha de fútbol."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Esquina Charly García Corner en Nueva York (noviembre de 2023)",
+    "evidence": {
+     "t": "25:36",
+     "quote": "Esa esquina, desde noviembre de 2023, se llama oficialmente Charly García Corner."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Tapa del primer número de Rolling Stone Argentina (1998)",
+    "evidence": {
+     "t": "1:06:17",
+     "quote": "Charly fue la tapa del primer número de Rolling Stone Argentina."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Doctor honoris causa de la UBA (19 de agosto de 2025)",
+    "evidence": {
+     "t": "1:39:42",
+     "quote": "El 19 de agosto de 2025 la Universidad de Buenos Aires lo nombró doctor honoris causa."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Konex de Brillante (2025), primer músico de rock en recibirlo",
+    "evidence": {
+     "t": "1:40:45",
+     "quote": "El 11 de noviembre de 2025 recibió en persona el Konex de Brillante"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Musical Invasiones, no bombardeen Buenos Aires (2026), con Elena Roger",
+    "evidence": {
+     "t": "1:41:16",
+     "quote": "Invasiones, no bombardeen Buenos Aires, un musical protagonizado por Elena Roger"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Biografía de Charly García escrita por Sergio Marchi",
+    "evidence": {
+     "t": "02:03",
+     "quote": "según su biógrafo Sergio Marchi"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Guerra de Malvinas (1982)",
+    "relation": "La prohibición de la música en inglés durante la guerra le dio aire al rock nacional, y el uso de lo recaudado en el festival solidario dio origen a No bombardeen Buenos Aires.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:59",
+     "quote": "Con la guerra, las radios y los canales de televisión dejaron de pasar música cantada en inglés."
+    }
+   },
+   {
+    "subject": "Festival de la Solidaridad Latinoamericana (1982)",
+    "relation": "Charly tocó allí, sintió que lo usaron y de esa bronca nació No bombardeen Buenos Aires.",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:01",
+     "quote": "Charly dijo tiempo después que se sintió usado. De esa bronca salió No bombardeen Buenos Aires."
+    }
+   },
+   {
+    "subject": "Desaparición de Raymundo Gleyzer (1976)",
+    "relation": "Uno de los camarógrafos de la película Adiós Sui Generis fue secuestrado por la dictadura.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:18",
+     "quote": "el documentalista Raimundo Gleyser, fue secuestrado y desaparecido por la dictadura."
+    }
+   },
+   {
+    "subject": "Desaparición de Jorge Moura (1977)",
+    "relation": "Por su hermano desaparecido, Virus se bajó del festival de 1982.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:29",
+     "quote": "Los hermanos Moura tenían un hermano mayor, Jorge, secuestrado por la dictadura en el 77"
+    }
+   },
+   {
+    "subject": "Masacre de Ezeiza (1973)",
+    "relation": "Forma parte del clima político en el que Sui Generis grabó Pequeñas anécdotas sobre las instituciones, con canciones censuradas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:13",
+     "quote": "En 1973 volvió Perón, masacre en Ezeiza, su muerte el primero de julio de 1974"
+    }
+   },
+   {
+    "subject": "Vuelos de la muerte de la dictadura",
+    "relation": "Charly quiso evocarlos tirando muñecos al río desde helicópteros en el recital de Puerto Madero de 1999.",
+    "self_reference": false,
+    "evidence": {
+     "t": "1:08:19",
+     "quote": "Quería tirar muñecos al agua desde helicópteros para evocar a los vuelos de la muerte de la dictadura."
+    }
+   },
+   {
+    "subject": "Indultos de Carlos Menem a los militares",
+    "relation": "Por eso lo criticaron cuando fue a tocar a Olivos en 1999.",
+    "self_reference": false,
+    "evidence": {
+     "t": "1:09:24",
+     "quote": "lo criticaron por ir a tocar para el presidente de los indultos a los militares"
+    }
+   },
+   {
+    "subject": "Causas armadas por el juez Hernán Bernasconi (caso Coppola, 1996)",
+    "relation": "El mismo juez que le tomó declaración a Charly por apología del delito terminó procesado por armar causas contra famosos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "1:04:46",
+     "quote": "Ese mismo juez terminó procesado por armar causas contra famosos"
+    }
+   },
+   {
+    "subject": "Ley de Punto Final y levantamiento carapintada (1987)",
+    "relation": "Contexto político en el que salió Parte de la religión.",
+    "self_reference": false,
+    "evidence": {
+     "t": "39:55",
+     "quote": "había pasado por la ley de punto final y por el levantamiento carapintada en Semana Santa."
+    }
+   },
+   {
+    "subject": "Expulsión de Diego Maradona del Mundial 1994",
+    "relation": "Cuatro meses después, Maradona apareció de sorpresa en el cumpleaños de Charly en la televisión.",
+    "self_reference": false,
+    "evidence": {
+     "t": "58:32",
+     "quote": "Diego Maradona, 4 meses después de que lo hayan echado del Mundial de Estados Unidos."
+    }
+   },
+   {
+    "subject": "Suicidio de Kurt Cobain (1994)",
+    "relation": "Charly lo comparó con su cambio de pelo a rubio platinado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "56:31",
+     "quote": "Cobain tuvo que matarse y yo, en cambio, me tiño el pelo y ya está."
+    }
+   }
+  ],
+  "doubts": "Es una biografía de toda la vida de Charly García sin un único hecho central. Como fecha de inicio puse el recital de Ferro del 26/12/1982, que abre y estructura el video. Nombres corregidos del subtitulado: \"Bebe Karrim\" → Bebe Kamin; \"Raimundo Gleyser\" → Raymundo Gleyzer; \"Willy Turry\" → Willy Iturri; \"Néstor Blondy\" → Néstor Blondi; \"Huberto Sagramosso\" → Uberto Sagramoso; \"Snar\"/\"Nard\" → Aznar; \"Levon\" → Lebón; \"Samalega\" → Samalea; \"Espineta\" → Spinetta; \"Daniel Griezmann\" (33:03) es casi seguro Daniel Grinbank; \"Felipe Piña\" → Felipe Pigna; \"Marcelo poca vida\" → Marcelo Pocavida; \"Orión's Betoven\" → Orions Beethoven; \"Iria Kuriaki\" → Illya Kuryaki; \"Escalabrini Ortiz\" → Scalabrini Ortiz; \"Pitaucher\", \"Pipo\" y \"The Walk Spanish\" no se pueden identificar. El apellido de la madre (Moreno) y el nombre Carlos Jaime García del padre se deducen de \"García Moreno\". El video ubica el recital de Piano Bar en el Luna Park en mayo sin decir el año (probablemente 1985). No dice el año de Lo que vendrá. Cuenta que en julio de 2026 Argentina le ganó a Inglaterra la semifinal del Mundial; no lo verifiqué. Algunas fechas quedan ambiguas en la narración, como la de Kill Gil, \"después de cinco años\", que salió en 2010.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Juan Domingo Perón",
+    "context": "su vuelta y muerte, contexto de 1973-74"
+   },
+   {
+    "name": "Isabel Perón",
+    "context": "asunción tras la muerte de Perón"
+   },
+   {
+    "name": "Jorge Rafael Videla",
+    "context": "dictador; su esposa presidía la Fundación de Genética Humana"
+   },
+   {
+    "name": "Roberto Viola",
+    "context": "sucedió a Videla en 1981"
+   },
+   {
+    "name": "Juan Carlos Onganía",
+    "context": "las morsas de Canción de Alicia en el país"
+   },
+   {
+    "name": "José López Rega",
+    "context": "los brujos de Canción de Alicia en el país"
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "context": "ganó las elecciones de 1983"
+   },
+   {
+    "name": "Augusto Pinochet",
+    "context": "dictador chileno cuando Charly tocó en Chile"
+   },
+   {
+    "name": "Astor Piazzolla",
+    "context": "elogió a los nuevos músicos de rock"
+   },
+   {
+    "name": "Pat Metheny",
+    "context": "le gustaron las grabaciones caseras de Aznar"
+   },
+   {
+    "name": "Jimi Hendrix",
+    "context": "fundador de Electric Lady; tocó el himno en Woodstock"
+   },
+   {
+    "name": "Richard Hambleton",
+    "context": "autor de la silueta de la tapa de Clics Modernos"
+   },
+   {
+    "name": "Juan Carlos Baglietto",
+    "context": "Fito Páez tocaba en su banda"
+   },
+   {
+    "name": "Eduardo Angeloz",
+    "context": "candidato radical apoyado en la gira de 1989"
+   },
+   {
+    "name": "Gustavo Cerati",
+    "context": "tocó en Tango 4"
+   },
+   {
+    "name": "Sandro",
+    "context": "cantó Rompan todo en Tango 4"
+   },
+   {
+    "name": "Tato Bores",
+    "context": "usó el himno de Charly en un sketch"
+   },
+   {
+    "name": "Kurt Cobain",
+    "context": "su suicidio en 1994"
+   },
+   {
+    "name": "Diego Maradona",
+    "context": "invitado sorpresa en el cumpleaños de 1994"
+   },
+   {
+    "name": "Susana Giménez",
+    "context": "lo entrevistó varias veces en su programa"
+   },
+   {
+    "name": "Marcelo Tinelli",
+    "context": "Charly apareció en Ritmo de la Noche"
+   },
+   {
+    "name": "Juan Alberto Badía",
+    "context": "periodista que lo entrevistó"
+   },
+   {
+    "name": "Mario Mactas",
+    "context": "le preguntó por lo de Mendoza en 1988"
+   },
+   {
+    "name": "Jorge Guinzburg",
+    "context": "lo entrevistó en Peor es Nada en 1991"
+   },
+   {
+    "name": "Fernando Bravo",
+    "context": "lo entrevistó tras lo de Mendoza en 1987"
+   },
+   {
+    "name": "Don Francisco",
+    "context": "conductor de Noche de Gigantes en Chile"
+   },
+   {
+    "name": "Jorge Lanata",
+    "context": "lo entrevistó en Día D y en La Luna"
+   },
+   {
+    "name": "Joaquín Sabina",
+    "context": "lo invitó a tocar y a grabar"
+   },
+   {
+    "name": "Fernando de la Rúa",
+    "context": "su gobierno organizaba el ciclo Argentina en vivo"
+   },
+   {
+    "name": "Alberto Flamarique",
+    "context": "ministro de Trabajo que daba una conferencia en el hotel durante el salto"
+   },
+   {
+    "name": "Néstor Kirchner",
+    "context": "presente cuando Charly tocó el himno en Plaza de Mayo en 2004"
+   },
+   {
+    "name": "Fabiana Cantilo",
+    "context": "corista de la banda"
+   },
+   {
+    "name": "Marcelo Pocavida",
+    "context": "músico punk con el que se peleó en 2008"
+   },
+   {
+    "name": "Felipe Pigna",
+    "context": "lo entrevistó en 2011"
+   },
+   {
+    "name": "Alejandro Fantino",
+    "context": "lo entrevistó en 2013"
+   },
+   {
+    "name": "Bebe Contepomi",
+    "context": "lo entrevistó en 2017"
+   },
+   {
+    "name": "Sting",
+    "context": "cantó con él In the city en 2025"
+   },
+   {
+    "name": "Elena Roger",
+    "context": "protagonista del musical Invasiones"
+   },
+   {
+    "name": "Marcelo Moura",
+    "context": "explicó por qué Virus se bajó del festival de 1982"
+   }
+  ]
+ }
+}

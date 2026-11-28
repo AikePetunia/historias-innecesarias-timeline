@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "video_id": "NbMEzzxf_I4",
+  "video_title": "Historias Innecesarias: La FAMILIA que se SECUESTRÓ a SI MISMA (Thierry Tilly)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "26b5edb409ded339",
+  "transcript_words": 3284,
+  "seconds": 24.5,
+  "cost_usd_list": null,
+  "input_tokens": 6904,
+  "output_tokens": 3182,
+  "extracted_at": "2026-11-26T20:48:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La familia que se secuestró a sí misma: el caso de Thierry Tilly",
+  "category": "crimen",
+  "summary": "Un hábil estafador logra infiltrarse en una adinerada familia aristocrática francesa, convenciéndola de pertenecer a una orden secreta amenazada por complots oscuros. Bajo manipulación psicológica extrema, los familiares se recluyen por años en su castillo y entregan toda su fortuna antes de que las denuncias permitan rescatarlos.",
+  "start": {
+   "value": "1999",
+   "precision": "año",
+   "evidence": {
+    "t": "00:31",
+    "quote": "parís año 1999 killing tv3 formaba parte de una familia muy importante y adinerada ella estaba buscando a alguien que sepa de informática"
+   }
+  },
+  "end": {
+   "value": "2012-11-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "16:29",
+    "quote": "el 13 de noviembre de 2012 tanto él como los bucks gonzález fueron declarados culpables till y fue condenado a ocho años de prisión"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Monflanquin",
+    "region": "Aquitania",
+    "country": "Francia",
+    "main": true
+   },
+   {
+    "name": "París",
+    "region": "Île-de-France",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Oxford",
+    "region": "Oxfordshire",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Zúrich",
+    "region": "Zúrich",
+    "country": "Suiza",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Thierry Tilly",
+    "role": "estafador y manipulador de la familia Védrines",
+    "evidence": {
+     "t": "00:31",
+     "quote": "un abogado amigo de ella vincent la contactó con tierra y thaily un hombre que según este amigo tenía muchos conocimientos"
+    }
+   },
+   {
+    "name": "Ghislaine de Védrines",
+    "role": "víctima y primera integrante de la familia cooptada por Tilly",
+    "evidence": {
+     "t": "00:31",
+     "quote": "parís año 1999 killing tv3 formaba parte de una familia muy importante y adinerada ella estaba buscando a alguien que sepa de informática"
+    }
+   },
+   {
+    "name": "Jean Marchand",
+    "role": "esposo de Ghislaine que desconfió de Tilly y denunció el caso",
+    "evidence": {
+     "t": "06:42",
+     "quote": "pero de los dos se había uno que desconfiaba un poco bien el marido de glenn no confiaba anti glee y hasta sospechaba que su esposa lo estaba engañando"
+    }
+   },
+   {
+    "name": "Jacques Gonzalez",
+    "role": "cómplice de Tilly y líder ficticio de la Blue Light Foundation",
+    "evidence": {
+     "t": "08:15",
+     "quote": "en teoría todo el dinero iba a ir a jacques gonzález el líder de la fundación que iba a destinar todo ese dinero a la construcción de hospitales"
+    }
+   },
+   {
+    "name": "Philippe de Védrines",
+    "role": "hermano de Ghislaine que escapó del encierro en 2008 y pidió ayuda",
+    "evidence": {
+     "t": "14:56",
+     "quote": "en ese mismo año philip uno de los hermanos de gillane decidió escapar lo logró después de una pelea física con otros de sus familiares"
+    }
+   },
+   {
+    "name": "Christine de Védrines",
+    "role": "víctima de torturas físicas y psicológicas bajo el encierro",
+    "evidence": {
+     "t": "13:56",
+     "quote": "y acá viene la parte más oscura de la historia como según til y cristina la condena de la familia de la pobreza [...] obligó a bilin ya charles a torturar la"
+    }
+   },
+   {
+    "name": "Charles de Védrines",
+    "role": "hermano de Ghislaine sometido a las órdenes de Tilly",
+    "evidence": {
+     "t": "03:07",
+     "quote": "uno de los hermanos de gillane charles que era ginecólogo la esposa del christine y sus respectivos hijos"
+    }
+   },
+   {
+    "name": "Guillemette de Védrines",
+    "role": "matriarca de la familia Védrines",
+    "evidence": {
+     "t": "03:07",
+     "quote": "terminaba de conformar la familia la madre de guilin y sus hermanos guillemette"
+    }
+   },
+   {
+    "name": "Daniel Picotin",
+    "role": "abogado especializado en sectas contratado para liberar a la familia",
+    "evidence": {
+     "t": "14:56",
+     "quote": "al mismo tiempo esos se contactaron con daniel pico ting un abogado especializado en sectas"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Líderes de cultos y sectas (Charles Manson, David Berg, Anne Hamilton-Byrne)",
+    "relation": "Casos previos de manipulación psicológica extrema abordados en el canal como antecedente para comparar con los métodos de Tilly.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "en vídeos anteriores ya vimos lo que los líderes de cultos son capaces de hacer charles manson david verg ann hamilton burn por sólo poner algunos ejemplos"
+    }
+   }
+  ],
+  "doubts": "Los subtítulos deformaron los nombres en francés: 'killing tv3' / 'guilani' / 'dillane' (Ghislaine de Védrines), 'el rey marchant' / 'en el mar sant' (Jean Marchand), 'almón flanklin' / 'montblanc win' (Monflanquin), 'sachs / dax gonzález' (Jacques Gonzalez) y 'daniel pico ting' (Daniel Picotin).",
+  "status": "resuelto",
+  "status_note": "Thierry Tilly y Jacques Gonzalez fueron condenados en noviembre de 2012 a ocho y cuatro años de prisión respectivamente.",
+  "mentioned_people": [
+   {
+    "name": "Charles Manson",
+    "context": "Mencionado al inicio como ejemplo histórico de líder manipulador de cultos."
+   },
+   {
+    "name": "David Berg",
+    "context": "Líder de culto mencionado como antecedente de manipulación psicológica."
+   },
+   {
+    "name": "Anne Hamilton-Byrne",
+    "context": "Líder de secta mencionada como antecedente al inicio del video."
+   },
+   {
+    "name": "Isabel II del Reino Unido",
+    "context": "Citada entre las supuestas personalidades a las que Tilly decía tener acceso."
+   },
+   {
+    "name": "Juan Carlos I de España",
+    "context": "Mencionado por Tilly en sus relatos fantasiosos sobre contactos de su red secreta."
+   }
+  ]
+ }
+}

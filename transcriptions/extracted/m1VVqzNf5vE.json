@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "video_id": "m1VVqzNf5vE",
+  "video_title": "El día que CANCELARON a SINEAD O'CONNOR",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "361d5c77a4ba8ee2",
+  "transcript_words": 1218,
+  "seconds": 17.7,
+  "cost_usd_list": null,
+  "input_tokens": 4311,
+  "output_tokens": 2134,
+  "extracted_at": "2026-11-26T20:44:13"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La protesta y cancelación de Sinéad O'Connor",
+  "category": "cultura",
+  "summary": "En 1992, durante una presentación en vivo en Saturday Night Live, la cantante Sinéad O'Connor rompió una fotografía del papa Juan Pablo II para denunciar los abusos sexuales dentro de la Iglesia católica. La acción provocó una ola masiva de indignación pública, repudio mediático y boicots que destruyeron el auge comercial de su carrera musical.",
+  "start": {
+   "value": "1992-10-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:02",
+    "quote": "el 3 de octubre actúa en el programa en vivo más importante de eeuu saturday night live"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "07:07",
+    "quote": "hoy en día ese acto esa denuncia es aplaudida por mucha gente hasta tomada como un acto de valentía pero quizás y sólo quizás sea es bastante bastante tarde"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Sinéad O'Connor",
+    "role": "cantante irlandesa protagonista de la protesta televisiva y blanco del boicot público",
+    "evidence": {
+     "t": "02:32",
+     "quote": "mostró una foto del papa juan pablo segundo la rompió en ocho pedazos la tiró frente a la cámara"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Nothing Compares 2 U",
+    "evidence": {
+     "t": "01:01",
+     "quote": "segundo álbum el cual contenía una canción originalmente escrita por prince llamada nothing compares to you"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Prince",
+    "context": "compositor original del tema Nothing Compares 2 U"
+   },
+   {
+    "name": "Bob Marley",
+    "context": "autor de la canción War que O'Connor interpretó en SNL"
+   },
+   {
+    "name": "Juan Pablo II",
+    "context": "papa de la Iglesia católica cuya foto fue destruida en la protesta"
+   },
+   {
+    "name": "Bob Dylan",
+    "context": "músico en cuyo recital homenaje fue abucheada O'Connor"
+   },
+   {
+    "name": "Madonna",
+    "context": "cantante que criticó la acción de O'Connor"
+   }
+  ]
+ }
+}

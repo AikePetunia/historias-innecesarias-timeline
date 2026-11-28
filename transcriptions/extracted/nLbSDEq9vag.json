@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "video_id": "nLbSDEq9vag",
+  "video_title": "El hombre que producía cerveza en su estómago",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "73192e27904aad07",
+  "transcript_words": 383,
+  "seconds": 9.8,
+  "cost_usd_list": null,
+  "input_tokens": 3337,
+  "output_tokens": 1122,
+  "extracted_at": "2026-11-26T20:54:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El hombre que producía cerveza en su estómago",
+  "category": "curiosidad",
+  "summary": "Un hombre de 46 años comenzó a padecer lagunas mentales, mareos y síntomas persistentes de ebriedad extrema sin haber ingerido alcohol, lo que le provocó accidentes y la pérdida de su empleo. Tras años de diagnósticos fallidos y sospechas de alcoholismo, los análisis médicos revelaron que sufría el síndrome de fermentación intestinal, originado por un hongo que transformaba los carbohidratos en etanol dentro de su propio sistema digestivo.",
+  "start": {
+   "value": "2013",
+   "precision": "año",
+   "evidence": {
+    "t": "00:03",
+    "quote": "Un psiquiatra hasta le recetó antidepresivos en el 2013, pero de nada sirvió."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:35",
+    "quote": "Finalmente, gracias a distintas terapias, pudieron controlar la flora microintestinal de este tipo y ya se está recuperando después de años de ser visto como un borracho."
+   }
+  },
+  "end_label": "recuperación médica",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "El relato no menciona la identidad del paciente, la ciudad exacta en Estados Unidos donde ocurrieron los hechos ni la fecha precisa de su diagnóstico y recuperación.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

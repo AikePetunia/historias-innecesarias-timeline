@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "video_id": "lvYPVUMrxEc",
+  "video_title": "Historias Innecesarias: Mundiales, robos y mascotas",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ce7b3a2f7a760a42",
+  "transcript_words": 6842,
+  "seconds": 34.1,
+  "cost_usd_list": null,
+  "input_tokens": 12337,
+  "output_tokens": 4386,
+  "extracted_at": "2026-11-26T20:29:44"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Mundiales, robos y mascotas",
+  "category": "deporte",
+  "summary": "Un repaso cronológico por las anécdotas más insólitas, curiosidades reglamentarias, mascotas emblemáticas y episodios delictivos —como los robos y el destino del trofeo Jules Rimet— ocurridos a lo largo de las ediciones de la Copa del Mundo de fútbol desde 1930 hasta la antesala de Catar 2022.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:30",
+    "quote": "En este video vamos a recorrer cronológicamente cada mundial hasta Qatar 2022, pero no de una manera meramente deportiva, sino más bien de la mano de historias muy bizarras."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:30",
+    "quote": "En este video vamos a recorrer cronológicamente cada mundial hasta Qatar 2022."
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "Jules Rimet",
+    "role": "presidente de la FIFA e impulsor de la creación de la Copa del Mundo",
+    "evidence": {
+     "t": "01:31",
+     "quote": "15 largos años después, el presidente de la FIFA de ese entonces, Jules Rimet, impulsó la creación del Mundial."
+    }
+   },
+   {
+    "name": "Abel Lafleur",
+    "role": "escultor francés que diseñó y fabricó el trofeo original del Mundial",
+    "evidence": {
+     "t": "03:02",
+     "quote": "El encargado de fabricar la estatuilla fue Abel Lafleur, que diseñó una copa de 55 cm y 4 kg con la figura de Niké."
+    }
+   },
+   {
+    "name": "Ottorino Barassi",
+    "role": "vicepresidente de la Federación Italiana de Fútbol que escondió el trofeo durante la Segunda Guerra Mundial",
+    "evidence": {
+     "t": "08:07",
+     "quote": "Ottorino Barassi, el vicepresidente de la Federación Italiana, decidió retirar el trofeo de la bóveda para evitar que fuera encontrada por los alemanes y optó por esconderla nada más y nada menos que en una caja de zapatos."
+    }
+   },
+   {
+    "name": "Silvio Gazzaniga",
+    "role": "escultor italiano que diseñó el trofeo actual de la Copa del Mundo en 1973",
+    "evidence": {
+     "t": "19:28",
+     "quote": "El ganador fue Silvio Gazzaniga, quien en 1973 elaboró el nuevo trofeo, el que seguramente todos conocemos."
+    }
+   },
+   {
+    "name": "Antonio Pereira",
+    "role": "autor intelectual del robo del trofeo Jules Rimet en Brasil en 1983",
+    "evidence": {
+     "t": "25:05",
+     "quote": "El cerebro del robo fue el gerente de banco Antonio Pereira, que frecuentemente iba a la confederación y se percató de que la Copa del Mundo estaba en una vitrina muy vulnerable."
+    }
+   },
+   {
+    "name": "Juan Carlos Hernández",
+    "role": "joyero argentino que fundió la Copa del Mundo robada en Brasil",
+    "evidence": {
+     "t": "25:05",
+     "quote": "El robo fue obra de un grupo entre los que había un argentino, el joyero Juan Carlos Hernández... El joyero Hernández inmediatamente la derritió."
+    }
+   },
+   {
+    "name": "Roberto Rojas",
+    "role": "arquero de la selección chilena que simuló haber sido herido por una bengala cortándose la cara con un bisturí",
+    "evidence": {
+     "t": "28:35",
+     "quote": "Roberto Rojas, el arquero chileno, al ver una bengala caer desde las tribunas cerca suyo, se cortó la cara con un bisturí que tenía escondido."
+    }
+   },
+   {
+    "name": "Andrés Escobar",
+    "role": "futbolista colombiano asesinado tras convertir un gol en contra en el Mundial de 1994",
+    "evidence": {
+     "t": "31:43",
+     "quote": "El defensor colombiano Andrés Escobar fue asesinado por haber metido un gol en contra en el partido ante Estados Unidos que los dejó fuera del mundial."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Historias insólitas de los mundiales de fútbol (Luciano Wernicke)",
+    "evidence": {
+     "t": "00:00",
+     "quote": "hace muy poco tiempo me regalaron un libro llamado Historias insólitas de los mundiales de fútbol de Luciano Wernicke. Lo leí y me di cuenta al instante que era un video."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Masacre de Múnich (1972)",
+    "relation": "A raíz del ataque terrorista en los Juegos Olímpicos de 1972, las entradas del Mundial Alemania 1974 incluyeron un seguro para los espectadores.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:30",
+     "quote": "a raíz del atentado en los Juegos Olímpicos de Munich 2 años atrás el valor de las entradas incluía un seguro para los espectadores."
+    }
+   },
+   {
+    "subject": "Guerra de Malvinas (1982)",
+    "relation": "El Mundial España 1982 inició un día antes del final de la guerra, generando pedidos de exclusión y tensiones entre selecciones británicas y Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:03",
+     "quote": "En 1982 la sede fue España. El mundial comenzó un día antes de que finalice la guerra de Malvinas."
+    }
+   },
+   {
+    "subject": "Dictadura militar argentina y centro clandestino ESMA",
+    "relation": "El Mundial de 1978 se disputó bajo el régimen militar argentino a metros de uno de los principales centros clandestinos de detención.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:00",
+     "quote": "4 años después, en 1978, nos tocó a nosotros, Argentina, nuevamente en un contexto político nefasto, en medio de una dictadura. Sin ir más lejos, uno de los centros clandestinos de detención estaba ubicado en la Escuela de Mecánica de la Armada."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deforma varios nombres propios: 'Jules Ret' (Jules Rimet), 'Abel La Flur' (Abel Lafleur), 'Niqueé' (Niké), 'Otorino Barasi' (Ottorino Barassi), 'Silvio Gazaniga' (Silvio Gazzaniga), 'Sidan' (Zinédine Zidane), 'Diana Rose' (Diana Ross) y 'Vitorino Pozo' (Vittorio Pozzo).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Benito Mussolini",
+    "context": "dictador italiano que ejerció presión y amenazas políticas durante los mundiales de 1934 y 1938"
+   },
+   {
+    "name": "Adolf Hitler",
+    "context": "dictador alemán que anexó Austria al mapa del Tercer Reich antes del Mundial de 1938"
+   },
+   {
+    "name": "Jorge Rafael Videla",
+    "context": "dictador argentino durante el desarrollo del Mundial de 1978"
+   },
+   {
+    "name": "Joseph Blatter",
+    "context": "presidente de la FIFA durante el Mundial Sudáfrica 2010"
+   },
+   {
+    "name": "Pelé",
+    "context": "astro del fútbol brasileño, mencionado por su debut y títulos mundiales"
+   },
+   {
+    "name": "Diego Armando Maradona",
+    "context": "futbolista argentino, mencionado por el gol contra Inglaterra en 1986 y su dopaje positivo en 1994"
+   },
+   {
+    "name": "Carlos Salvador Bilardo",
+    "context": "director técnico de Colombia en 1982 y de Argentina campeón en 1986, mencionado por sus cábalas"
+   },
+   {
+    "name": "Diana Ross",
+    "context": "cantante estadounidense que falló un penal en la ceremonia inaugural de Estados Unidos 1994"
+   },
+   {
+    "name": "Ricky Martin",
+    "context": "cantante puertorriqueño autor de la canción oficial del Mundial Francia 1998"
+   }
+  ]
+ }
+}

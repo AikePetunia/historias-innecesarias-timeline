@@ -1,0 +1,216 @@
+{
+ "meta": {
+  "video_id": "3LWNacYGwTg",
+  "video_title": "Historias Innecesarias: BADFINGER: Éxito, catástrofe y Breaking Bad",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5ab09b240cccb8b5",
+  "transcript_words": 1649,
+  "seconds": 27.7,
+  "cost_usd_list": null,
+  "input_tokens": 4921,
+  "output_tokens": 3524,
+  "extracted_at": "2026-11-26T20:25:33"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La trágica historia de Badfinger",
+  "category": "cultura",
+  "summary": "Apadrinados por The Beatles a fines de los años sesenta, los miembros de Badfinger alcanzaron fama internacional gracias a grandes éxitos de pop y rock. Sin embargo, un leonino contrato firmado con un manager inescrupuloso vació sus cuentas y sumió al grupo en una crisis legal y económica irreversible, derivando en los trágicos suicidios de sus principales compositores.",
+  "start": {
+   "value": "1965",
+   "precision": "año",
+   "evidence": {
+    "t": "01:00",
+    "quote": "tenemos que remontarnos a 1965 en una localidad galesa llamada Swansea donde [...] decidieron formar una banda que luego de varias ideas se llamó The Iveys."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "09:18",
+    "quote": "Polley vivió mucho tiempo más y murió recién en 2009 con 87 años jamás pisó la cárcel."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Swansea",
+    "region": "Gales",
+    "country": "Reino Unido",
+    "main": true
+   },
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Pete Ham",
+    "role": "guitarrista, compositor y líder de Badfinger",
+    "evidence": {
+     "t": "01:00",
+     "quote": "los guitarristas Pete Ham y David Jenkins el bajista Ron Griffiths y el baterista Mike Gibbins decidieron formar una banda"
+    }
+   },
+   {
+    "name": "Tom Evans",
+    "role": "bajista, compositor y vocalista de Badfinger",
+    "evidence": {
+     "t": "01:30",
+     "quote": "uno de los guitarristas Jenkins decidió abandonar la banda y fue reemplazado por Tom Evans"
+    }
+   },
+   {
+    "name": "Joey Molland",
+    "role": "guitarrista y cantante de Badfinger",
+    "evidence": {
+     "t": "03:05",
+     "quote": "Ron Griffiths decide abandonar la banda [...] e ingresa al guitarrista y cantante Joey Molland"
+    }
+   },
+   {
+    "name": "Mike Gibbins",
+    "role": "baterista de Badfinger",
+    "evidence": {
+     "t": "01:00",
+     "quote": "el bajista Ron Griffiths y el baterista Mike Gibbins decidieron formar una banda"
+    }
+   },
+   {
+    "name": "Stan Polley",
+    "role": "manager y estafador de la banda",
+    "evidence": {
+     "t": "04:37",
+     "quote": "Y acá es cuando entra en escena Stan Polley un hombre que entre otras cosas era investigado por la Corte Suprema de Estados Unidos por supuesto lavado de dinero"
+    }
+   },
+   {
+    "name": "Mal Evans",
+    "role": "road manager de The Beatles",
+    "evidence": {
+     "t": "01:30",
+     "quote": "Mal Evans el road manager de The Beatles había escuchado hablar sobre The Iveys por lo que decidió ir a verlos"
+    }
+   },
+   {
+    "name": "Peter Asher",
+    "role": "encargado de contratar talentos para Apple Records",
+    "evidence": {
+     "t": "02:02",
+     "quote": "se la recomendó a Peter Asher el ex cuñado de Paul McCartney [...] y al mismo tiempo encargado de contratar a los nuevos talentos de Apple Records"
+    }
+   },
+   {
+    "name": "Ron Griffiths",
+    "role": "bajista original de The Iveys / Badfinger",
+    "evidence": {
+     "t": "01:00",
+     "quote": "el bajista Ron Griffiths y el baterista Mike Gibbins decidieron formar una banda"
+    }
+   },
+   {
+    "name": "David Jenkins",
+    "role": "guitarrista original de The Iveys",
+    "evidence": {
+     "t": "01:00",
+     "quote": "los guitarristas Pete Ham y David Jenkins"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Baby Blue (1971)",
+    "evidence": {
+     "t": "04:06",
+     "quote": "Straight Up disco que contenía canciones como Day After Day y Baby Blue"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Without You (1970)",
+    "evidence": {
+     "t": "03:05",
+     "quote": "El nombre fue No Dice e incluía una canción icónica como Without You"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Come and Get It (1970)",
+    "evidence": {
+     "t": "02:33",
+     "quote": "Paul McCartney les regaló una canción que había compuesto Come and Get It tema que daba inicio al primer disco de Badfinger"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Breaking Bad (2008-2013)",
+    "evidence": {
+     "t": "00:00",
+     "quote": "el 29 de septiembre de 2013 [...] muchas personas nos preparábamos para disfrutar del gran final de la serie"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "The Concert for Bangladesh (1971)",
+    "relation": "Concierto benéfico organizado por George Harrison en el que Pete Ham participó como músico en el escenario.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:39",
+     "quote": "Pete Ham incluso subió en el mítico concierto por Bangladesh a tocar Here Comes the Sun"
+    }
+   },
+   {
+    "subject": "Final de The Sopranos (2007)",
+    "relation": "Se lo compara por el fenómeno de resurgimiento de una canción clásica en las listas de ventas a partir de su uso en el desenlace de la serie.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:18",
+     "quote": "casi igualándose a lo que generó el uso de Don't Stop Believin' en el capítulo final de Los Soprano"
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe Swan en vez de Swansea, 'peit ham' por Pete Ham, 'puley' por Polley, y 'de evis' por The Iveys. Todos los nombres fueron corregidos.",
+  "status": "impune",
+  "status_note": "Stan Polley defraudó a la banda y vació sus cuentas bancarias, pero falleció en 2009 sin haber sido condenado a prisión.",
+  "mentioned_people": [
+   {
+    "name": "Paul McCartney",
+    "context": "Miembro de The Beatles que compuso y regaló a la banda la canción Come and Get It."
+   },
+   {
+    "name": "John Lennon",
+    "context": "Miembro de The Beatles con quien Badfinger colaboró en proyectos solistas."
+   },
+   {
+    "name": "George Harrison",
+    "context": "Miembro de The Beatles que contrató a la banda en Apple Records y los invitó a colaborar."
+   },
+   {
+    "name": "Harry Nilsson",
+    "context": "Músico que grabó una célebre y millonaria versión de Without You."
+   },
+   {
+    "name": "Mariah Carey",
+    "context": "Cantante que popularizó un exitoso cover de Without You en 1993."
+   },
+   {
+    "name": "James Taylor",
+    "context": "Cantante contratado por Apple Records al mismo tiempo que la banda."
+   }
+  ]
+ }
+}

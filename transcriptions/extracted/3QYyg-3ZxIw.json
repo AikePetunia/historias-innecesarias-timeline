@@ -1,0 +1,202 @@
+{
+ "meta": {
+  "video_id": "3QYyg-3ZxIw",
+  "video_title": "Historias Innecesarias: El ROBO de las MANOS de PERON",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2931cdda7beec30d",
+  "transcript_words": 2070,
+  "seconds": 27.1,
+  "cost_usd_list": null,
+  "input_tokens": 5445,
+  "output_tokens": 3626,
+  "extracted_at": "2026-11-26T20:44:43"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El robo de las manos de Juan Domingo Perón",
+  "category": "crimen",
+  "summary": "En 1987, la tumba del expresidente Juan Domingo Perón en el Cementerio de la Chacarita fue profanada y le cortaron las manos, exigiendo un rescate millonario a dirigentes del peronismo. La investigación judicial se vio envuelta en muertes dudosas, pistas falsas e hipótesis que apuntaban a servicios de inteligencia y logias masónicas, sin llegar nunca a esclarecerse.",
+  "start": {
+   "value": "1987",
+   "precision": "año",
+   "evidence": {
+    "t": "03:36",
+    "quote": "pero diez años después en 1987 tres personas recibieron una carta donde se les notificaba de que la tumba de perón había sido profanada"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "10:12",
+    "quote": "hoy en día se desconocen por completo a los profanadores de la tumba la causa no tiene ningún imputado y prácticamente ninguna pista firme"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Cementerio de la Chacarita",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Quinta Presidencial de Olivos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Juan Domingo Perón",
+    "role": "expresidente argentino cuyo féretro fue profanado y le sustrajeron las manos",
+    "evidence": {
+     "t": "04:07",
+     "quote": "procedió a retirar o amputar las manos de los restos de quien en vida fuera el teniente general juan domingo perón"
+    }
+   },
+   {
+    "name": "Jaime Far Suau",
+    "role": "juez a cargo de la investigación del robo, fallecido en un dudoso accidente vial",
+    "evidence": {
+     "t": "05:38",
+     "quote": "el juez de la causa era jaime falso quien inspeccionó la bóveda junto al jefe de la comisaría 29"
+    }
+   },
+   {
+    "name": "Carlos Zunino",
+    "role": "comisario de la Policía Federal que investigó el caso y sobrevivió a un disparo en la cabeza",
+    "evidence": {
+     "t": "06:08",
+     "quote": "a los pocos meses su niño logró sobrevivir a un intento de asalto donde le dispararon en la cabeza"
+    }
+   },
+   {
+    "name": "Juan Ángel Pirker",
+    "role": "jefe de la Policía Federal Argentina que participó de la inspección inicial y falleció repentinamente",
+    "evidence": {
+     "t": "05:38",
+     "quote": "el jefe de la policía federal juan ángel pirker al poco tiempo el juez falso que estaba acostumbrado a cientos de amenazas murió"
+    }
+   },
+   {
+    "name": "Paulino Lavagno",
+    "role": "sereno del cementerio que falleció tras recibir una golpiza",
+    "evidence": {
+     "t": "06:08",
+     "quote": "paulino el a baño el portero del cementerio murió luego de una brutal golpiza"
+    }
+   },
+   {
+    "name": "María del Carmen Melo",
+    "role": "allegada a la tumba que fue asesinada cuando intentaba aportar datos a los investigadores",
+    "evidence": {
+     "t": "06:40",
+     "quote": "maría del carmen melo quien frecuentaba la tumba de perón también fue asesinada cuando se supone estaba intentando contactarse con los investigadores"
+    }
+   },
+   {
+    "name": "Alberto Baños",
+    "role": "juez que reabrió la causa judicial en 1994 tras el hallazgo de llaves de la bóveda",
+    "evidence": {
+     "t": "08:40",
+     "quote": "hasta que en 1994 se reabrió la causa ya que en el sótano de una comisaría aparecieron las 12 llaves... en ese momento el caso pasó a manos del juez baños"
+    }
+   },
+   {
+    "name": "Licio Gelli",
+    "role": "líder de la logia masónica Propaganda Due, vinculado por una de las hipótesis a una venganza por un pacto incumplido",
+    "evidence": {
+     "t": "07:10",
+     "quote": "según esta hipótesis licio gelli el jefe de esa logia fue clave las negociaciones para que se le devuelva al cadáver de evita perón"
+    }
+   },
+   {
+    "name": "Carlos Grosso",
+    "role": "dirigente peronista que recibió una de las cartas extorsivas",
+    "evidence": {
+     "t": "03:36",
+     "quote": "las cartas las recibieron carlos bros o unos de los jefes del peronismo vicente leónidas a di titular del partido justicialista y el jefe de la cgt guardini"
+    }
+   },
+   {
+    "name": "Vicente Leónidas Saadi",
+    "role": "presidente del Partido Justicialista que recibió una de las cartas extorsivas",
+    "evidence": {
+     "t": "03:36",
+     "quote": "vicente leónidas a di titular del partido justicialista y el jefe de la cgt guardini"
+    }
+   },
+   {
+    "name": "Saúl Ubaldini",
+    "role": "secretario general de la CGT que recibió una de las cartas extorsivas",
+    "evidence": {
+     "t": "03:36",
+     "quote": "y el jefe de la cgt guardini la carta desea exactamente por la presente llegó a su conocimiento que el grupo al cual represento procedió a retirar o amputar las manos"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Secuestro del cadáver de Eva Perón (1955)",
+    "relation": "Antecedente directo de profanación y manipulación de cuerpos presidenciales por parte de sectores militares en Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:04",
+     "quote": "el cadáver de evita queda en la cgt y el 23 de noviembre es básicamente secuestrado bajo órdenes de aranburu"
+    }
+   },
+   {
+    "subject": "Robo del cadáver de Pedro Eugenio Aramburu por Montoneros (1974)",
+    "relation": "Hecho similar mencionado como antecedente en el país para forzar la repatriación del cuerpo de Evita.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:42",
+     "quote": "en 1974 montoneros robó el cuerpo de aranburu para justamente negociar lo por el cuerpo de evita que se encontraba en italia"
+    }
+   },
+   {
+    "subject": "Robo del diente de Manuel Belgrano (1902)",
+    "relation": "Antecedente histórico citado para ilustrar otras profanaciones y sustracciones a próceres en Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:12",
+     "quote": "cuando exhumaron los restos de belgrano en los ministros gonzález y richard y se robaron 1 un diente de el"
+    }
+   }
+  ],
+  "doubts": "Varios nombres propios fueron deformados por los subtítulos automáticos y se corrigieron según la bibliografía histórica del caso: 'jaime falso' por Jaime Far Suau; 'carlos 1' y 'su niño' por el comisario Carlos Zunino; 'guardini' por Saúl Ubaldini; 'carlos bros o' por Carlos Grosso; 'vicente leónidas a di' por Vicente Leónidas Saadi; 'carlos mory kane' por Carlos Moori Koenig; y 'paulino el a baño' por Paulino Lavagno.",
+  "status": "sin_resolver",
+  "status_note": "La causa judicial no tiene imputados ni pruebas concluyentes sobre los responsables de la profanación.",
+  "mentioned_people": [
+   {
+    "name": "Eva Perón",
+    "context": "esposa de Perón, cuyo cuerpo fue secuestrado y profanado tras el golpe de 1955"
+   },
+   {
+    "name": "Pedro Eugenio Aramburu",
+    "context": "dictador bajo cuyas órdenes se sustrajo el féretro de Eva Perón"
+   },
+   {
+    "name": "Jorge Rafael Videla",
+    "context": "dictador que ordenó retirar los féretros de Perón y Evita de la Quinta de Olivos"
+   },
+   {
+    "name": "Isabel Martínez de Perón",
+    "context": "expresidenta y viuda de Perón, quien había dejado un poema dentro del féretro profanado"
+   },
+   {
+    "name": "José López Rega",
+    "context": "ministro de Perón apodado 'el Brujo', señalado en una hipótesis sobre ritos esotéricos"
+   },
+   {
+    "name": "Fray Mamerto Esquiú",
+    "context": "fraile y figura religiosa cuyo corazón incorrupto fue robado en 2008"
+   }
+  ]
+ }
+}

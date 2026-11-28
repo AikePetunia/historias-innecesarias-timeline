@@ -1,0 +1,256 @@
+{
+ "meta": {
+  "video_id": "eMk1Jr2jeXM",
+  "video_title": "Historias Innecesarias: El Gordo Valor",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f3e001c80c933d4a",
+  "transcript_words": 3665,
+  "seconds": 74.8,
+  "cost_usd_list": null,
+  "input_tokens": 7594,
+  "output_tokens": 9969,
+  "extracted_at": "2026-11-26T20:51:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El Gordo Valor",
+  "category": "crimen",
+  "summary": "Crónica de la trayectoria de Luis «El Gordo» Valor, líder de la célebre «Superbanda» dedicada a asaltar bancos y blindados durante las décadas de 1980 y 1990 en Argentina. La historia aborda su cinematográfica fuga del penal de Devoto, el tiroteo en el que murió un policía y su tensa relación con la cúpula corrupta de la Policía Bonaerense.",
+  "start": {
+   "value": "1989",
+   "precision": "año",
+   "evidence": {
+    "t": "03:06",
+    "quote": "En el año 1989 la policía mató a Kiko... con la muerte de Chávez, el Gordo Valor y la Garza Sosa pasaron a ser los líderes de la superbanda."
+   }
+  },
+  "end": {
+   "value": "1999",
+   "precision": "año",
+   "evidence": {
+    "t": "10:48",
+    "quote": "El juicio contra él y la Garza Sosa comenzó en 1999... fue condenado por ese homicidio a 20 años de prisión."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Gran Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cárcel de Devoto",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "General Rodríguez",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Luis Alberto Valor",
+    "role": "Líder de la superbanda de asaltantes de bancos y blindados",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Vamos a hablar de quién es considerado el ladrón más famoso de bancos y blindados en nuestro país, el Gordo Valor. Empecemos: Luis Alberto Valor González nació en San Fernando."
+    }
+   },
+   {
+    "name": "Hugo Sosa",
+    "role": "Lugarteniente y colíder de la superbanda",
+    "evidence": {
+     "t": "03:06",
+     "quote": "Con la muerte de Chávez, el Gordo Valor y la Garza Sosa, otro miembro de la banda, pasaron a ser los líderes de la superbanda."
+    }
+   },
+   {
+    "name": "Mario Rodríguez",
+    "role": "Comisario de la Policía Bonaerense enfrentado a Valor, acusado de corrupción y armado de causas",
+    "evidence": {
+     "t": "06:13",
+     "quote": "Déjame presentarte a quién va a pasar a ser el enemigo del Gordo Valor: Mario 'el Chorizo' Rodríguez."
+    }
+   },
+   {
+    "name": "Carlos Soto",
+    "role": "Primer líder de la superbanda",
+    "evidence": {
+     "t": "02:35",
+     "quote": "Para ese entonces, el líder de la superbanda de la cual el Gordo era parte era el Cabezón Carlos Soto."
+    }
+   },
+   {
+    "name": "Pedro Tato Ruiz",
+    "role": "Líder de la superbanda tras la muerte de Carlos Soto",
+    "evidence": {
+     "t": "03:06",
+     "quote": "Soto murió en un tiroteo con la policía y lo reemplazó Pedro Tato Ruiz, que corrió la misma suerte que su antecesor y murió en 1987."
+    }
+   },
+   {
+    "name": "Kiko Chávez",
+    "role": "Líder de la superbanda abatido por la policía en 1989",
+    "evidence": {
+     "t": "03:06",
+     "quote": "Pasó a ser líder Kiko Chávez... pero en el año 1989 la policía mató a Kiko cuando quiso robar un Renault 18."
+    }
+   },
+   {
+    "name": "Claudio Calabrese",
+    "role": "Sargento de policía asesinado en el asalto a un camión blindado",
+    "evidence": {
+     "t": "09:47",
+     "quote": "La policía intentó frustrar el asalto, pero el sargento Claudio Calabrese, que iba en el colectivo, recibió un tiro en la cabeza y murió en el acto."
+    }
+   },
+   {
+    "name": "Emilio Nielsen",
+    "role": "Miembro de la superbanda que se fugó junto a Valor del penal de Devoto",
+    "evidence": {
+     "t": "08:46",
+     "quote": "Junto a sus secuaces la Garza Sosa, Emilio Nielsen, Carlos Paolillo y Julio Pacheco robaron uniformes de guardiacárceles."
+    }
+   },
+   {
+    "name": "Carlos Paolillo",
+    "role": "Miembro de la superbanda fugado de la cárcel de Devoto",
+    "evidence": {
+     "t": "08:46",
+     "quote": "Junto a sus secuaces la Garza Sosa, Emilio Nielsen, Carlos Paolillo y Julio Pacheco robaron uniformes de guardiacárceles."
+    }
+   },
+   {
+    "name": "Julio Pacheco",
+    "role": "Miembro de la superbanda fugado de la cárcel de Devoto",
+    "evidence": {
+     "t": "08:46",
+     "quote": "Junto a sus secuaces la Garza Sosa, Emilio Nielsen, Carlos Paolillo y Julio Pacheco robaron uniformes de guardiacárceles."
+    }
+   },
+   {
+    "name": "Rubén Piromalli",
+    "role": "Exmiembro de la superbanda asesinado en un tiroteo en el año 2000",
+    "evidence": {
+     "t": "18:00",
+     "quote": "El caso de Rubén 'el Jarro' Piromalli: el Jarro había formado parte de la superbanda del Gordo Valor, pero había sido detenido."
+    }
+   },
+   {
+    "name": "Rubén de la Torre",
+    "role": "Miembro de la superbanda durante los años ochenta y noventa",
+    "evidence": {
+     "t": "19:34",
+     "quote": "Rubén 'Beto' de la Torre, conocido por haber participado en el robo del siglo, también fue miembro de esta superbanda en la época de los 80 y en los 90."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Autobiografía de Luis Valor prologada por Andrés Calamaro",
+    "evidence": {
+     "t": "15:58",
+     "quote": "Sacó un libro con prólogo de Andrés Calamaro y además es probable que hagan una serie de su vida."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Masacre de Ramallo (1999)",
+    "relation": "Ilustra el accionar violento e impunidad de la Policía Bonaerense en la misma época.",
+    "self_reference": true,
+    "evidence": {
+     "t": "06:13",
+     "quote": "Si viste el vídeo de la masacre de Ramallo, sabrás que en esta época la superbanda no era la única en auge; también era el peor momento de la Maldita Policía."
+    }
+   },
+   {
+    "subject": "Mario Malevo Ferreyra",
+    "relation": "Comisario tucumano al que Valor intentó asesinar para vengar la muerte de otro delincuente.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:37",
+     "quote": "El Gordo Valor viajó a Tucumán para intentar matar al Malevo Ferreyra... si te interesa más sobre esa anécdota, lo menciono en el vídeo que hice respecto al Malevo."
+    }
+   },
+   {
+    "subject": "Secuestro de Cristian Schaerer (2003)",
+    "relation": "Rodolfo Lohrmann, imputado principal de ese secuestro, estuvo vinculado en sus inicios a la superbanda de Valor.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:35",
+     "quote": "La superbanda tuvo mucho vínculo con el Ruso Lohrmann; seguramente te acuerdes de él por el vídeo del secuestro de Christian Schaerer."
+    }
+   },
+   {
+    "subject": "Carlos Robledo Puch",
+    "relation": "Asesino serial a quien Valor conoció en prisión en 1975 y cuya película fue a ver tras salir libre.",
+    "self_reference": true,
+    "evidence": {
+     "t": "13:57",
+     "quote": "Se fue con su mujer y sus hijos al cine a ver El Ángel, la película de Robledo Puch, de quien también se hizo un vídeo. El Gordo Valor conoció a Robledo Puch en 1975."
+    }
+   },
+   {
+    "subject": "Masacre de Andreani (1996)",
+    "relation": "Tiroteo orquestado por la policía que provocó el pase a retiro del comisario Mario Rodríguez.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:43",
+     "quote": "El Chorizo Rodríguez se retiró de las fuerzas policiales acorralado por sospechas sobre el rol que tuvo en un episodio conocido como la masacre de Andreani."
+    }
+   },
+   {
+    "subject": "Robo al Banco Río de Acassuso (2006)",
+    "relation": "Rubén de la Torre, partícipe de dicho robo, integró previamente la superbanda del Gordo Valor.",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:34",
+     "quote": "Rubén 'Beto' de la Torre, conocido por haber participado en el robo del siglo, también fue miembro de esta superbanda."
+    }
+   }
+  ],
+  "doubts": "Se toma 1989 como fecha de inicio por ser el año en que Valor asume el liderazgo de la Superbanda, si bien sus antecedentes delictivos arrancan en los años setenta y la célebre fuga de Devoto ocurrió en 1994. Para el cierre se fija 1999 por la sentencia condenatoria a 20 años de cárcel relatada, aunque su liberación penal definitiva data del 5 de julio de 2018. El subtítulo automático deforma el apellido de Alfredo Yabrán como «sabrán».",
+  "status": "resuelto",
+  "status_note": "Luis Valor y Hugo Sosa fueron juzgados y condenados en 1999 a 20 años de prisión por asaltos y el homicidio del sargento Calabrese.",
+  "mentioned_people": [
+   {
+    "name": "Juan Domingo Perón",
+    "context": "Presidente argentino cuya muerte precipitó el pase a la clandestinidad del grupo en el que militaba Valor."
+   },
+   {
+    "name": "Rodolfo Lohrmann",
+    "context": "Delincuente vinculado a la superbanda y posteriormente prófugo por secuestros extorsivos."
+   },
+   {
+    "name": "Daniel Carrizo",
+    "context": "Ladrón torturado y asesinado en Tucumán por cuya muerte Valor intentó atentar contra Ferreyra."
+   },
+   {
+    "name": "Arquímedes Puccio",
+    "context": "Líder del clan Puccio a quien Valor conoció durante su permanencia en la cárcel."
+   },
+   {
+    "name": "Andrés Calamaro",
+    "context": "Músico argentino que escribió el prólogo de la autobiografía de Luis Valor."
+   },
+   {
+    "name": "Marcelo Tinelli",
+    "context": "Conductor y productor mencionado como interesado en producir una serie sobre la vida de Valor."
+   },
+   {
+    "name": "Alfredo Yabrán",
+    "context": "Empresario cuyas firmas eran blanco predilecto de los asaltos de la banda según Valor."
+   }
+  ]
+ }
+}

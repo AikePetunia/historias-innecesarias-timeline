@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "video_id": "mzTd5bTuuKc",
+  "video_title": "Historias Innecesarias: El ACCIDENTE del Big Bayou Canot",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3871b6dce57d6b6c",
+  "transcript_words": 633,
+  "seconds": 20.3,
+  "cost_usd_list": null,
+  "input_tokens": 3671,
+  "output_tokens": 2353,
+  "extracted_at": "2026-11-26T20:26:01"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El accidente ferroviario del Big Bayou Canot",
+  "category": "catastrofe",
+  "summary": "En septiembre de 1993, un remolcador desorientado por la densa niebla impactó contra un puente ferroviario en Alabama y desplazó las vías. Minutos más tarde, un tren de pasajeros descarriló sobre la estructura dañada y cayó al agua, provocando un grave incendio y decenas de víctimas fatales.",
+  "start": {
+   "value": "1993-09-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "22 de septiembre de 1993 el tren Antrax Sunset se dirigía desde Los Ángeles California hasta Miami Florida."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:35",
+    "quote": "la empresa propietaria del puente quienes debían encargarse de su mantenimiento tampoco fue declarada responsable del accidente"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Big Bayou Canot",
+    "region": "Alabama",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Río Mobile",
+    "region": "Alabama",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Willie Odom",
+    "role": "Piloto a cargo del remolcador Mauvilla al momento del choque contra el puente",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Pero había dejado a cargo al inexperto Willy odom. Willy no sabía leer con exactitud el radar de la embarcación."
+    }
+   },
+   {
+    "name": "Andrew Stabler",
+    "role": "Capitán del remolcador Mauvilla",
+    "evidence": {
+     "t": "00:32",
+     "quote": "El capitán era Andrew statler Pero había dejado a cargo al inexperto Willy odom."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado automático transcribe erróneamente 'Antrax' por Amtrak (el tren Sunset Limited), 'maila' por el remolcador Mauvilla y 'Andrew statler' por el capitán Andrew Stabler.",
+  "status": "resuelto",
+  "status_note": "La causa del desastre fue esclarecida por las investigaciones; no se dictaron cargos penales y la empresa de remolcadores indemnizó civilmente a víctimas y familiares.",
+  "mentioned_people": []
+ }
+}

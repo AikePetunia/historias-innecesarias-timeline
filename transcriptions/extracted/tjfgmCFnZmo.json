@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "video_id": "tjfgmCFnZmo",
+  "video_title": "El ORIGEN de la PLASTILINA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2aebd1a4a67f12a3",
+  "transcript_words": 1110,
+  "seconds": 40.2,
+  "cost_usd_list": null,
+  "input_tokens": 4200,
+  "output_tokens": 5388,
+  "extracted_at": "2026-11-26T20:41:06"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El origen de Play-Doh",
+  "category": "curiosidad",
+  "summary": "A principios de los años treinta, una empresa en crisis fabricó un compuesto para limpiar el hollín de los empapelados. Décadas después, ante la obsolescencia del producto por los nuevos sistemas de calefacción, la sugerencia de una maestra convirtió la masa limpiadora en la célebre plastilina para modelar infantil.",
+  "start": {
+   "value": "1956",
+   "precision": "año",
+   "evidence": {
+    "t": "03:04",
+    "quote": "y así es como en 1956 mcvicker puso rainbow craft company inc una empresa que por supuesto se desprendía de cuto el producto"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "04:34",
+    "quote": "hoy en día se sigue produciendo play doh en cantidades que no te podés imaginar"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Cleo McVicker",
+    "role": "dueño de Kutol Products que consiguió el contrato para proveer el compuesto limpiador",
+    "evidence": {
+     "t": "00:30",
+     "quote": "inicios de 1930 cleo mcvicker tenía una empresa llamada cutter products dedicada a la fabricación de jabón"
+    }
+   },
+   {
+    "name": "Noah McVicker",
+    "role": "hermano de Cleo e inventor de la masa maleable para limpiar empapelados",
+    "evidence": {
+     "t": "01:01",
+     "quote": "pero el hermano de cleo no logró fabricar algo que era muy para eso mezclo agua sal harina"
+    }
+   },
+   {
+    "name": "Joseph McVicker",
+    "role": "hijo de Cleo y cofundador de Rainbow Crafts Company para relanzar la masa como juguete",
+    "evidence": {
+     "t": "02:02",
+     "quote": "la empresa quedó en manos de su hijo joe ser rouseff un capo le quedó hermano es una empresa que estaba al borde de la quiebra"
+    }
+   },
+   {
+    "name": "Kay Zufall",
+    "role": "maestra jardinera y cuñada de Joseph McVicker que advirtió el potencial lúdico de la masa y sugirió el nombre Play-Doh",
+    "evidence": {
+     "t": "02:02",
+     "quote": "la cuñada de rouseff katrin su falker es la responsable de que toda esta historia cambie por completo katrin era docente"
+    }
+   },
+   {
+    "name": "Bob Keeshan",
+    "role": "conductor del programa infantil Captain Kangaroo que popularizó el producto en televisión",
+    "evidence": {
+     "t": "03:34",
+     "quote": "mcvicar le mostró este producto a bhuiyan más conocido como capten kanga roo capitán canguro el conductor del programa infantil más visto de la época"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "How Do You Know (2010)",
+    "evidence": {
+     "t": "05:05",
+     "quote": "la historia que acabas de escuchar seguramente la oíste en la película who do you know pero en un contexto bastante más cursi"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtitulado automático deforma varios nombres: 'cutter products' es Kutol Products; 'el hermano de cleo no' es Noah McVicker; 'joe ser rouseff' y 'sánchez' refieren a Joseph (Joe) McVicker; 'katrin su falker' y 'katrin zuffa' a Kay Zufall; 'bhuiyan' a Bob Keeshan; 'who do you know' a la película 'How Do You Know'. Se fija 1956 como fecha de inicio por ser el año de fundación de Rainbow Crafts y el lanzamiento formal de Play-Doh, aunque el limpiador original comenzó en los años 30. La transcripción no especifica país ni ciudad (Cincinnati, EE. UU.), pero se desprende de las compañías y emisiones citadas.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

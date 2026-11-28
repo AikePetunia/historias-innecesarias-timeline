@@ -1,0 +1,208 @@
+{
+ "meta": {
+  "video_id": "QY1P7hph_YE",
+  "video_title": "Historias Innecesarias: Walter Bulacio",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5882840ca4b56c78",
+  "transcript_words": 4889,
+  "seconds": 25.7,
+  "cost_usd_list": null,
+  "input_tokens": 9095,
+  "output_tokens": 3257,
+  "extracted_at": "2026-11-26T20:20:00"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Walter Bulacio",
+  "category": "crimen",
+  "summary": "Walter Bulacio, un joven de 17 años, fue detenido de forma arbitraria por la Policía Federal en las afueras de un recital de Patricio Rey y sus Redonditos de Ricota. Tras sufrir severas golpizas en la comisaría 35, falleció una semana después producto de las heridas. El caso se convirtió en un emblema contra la violencia institucional y derivó en una histórica condena internacional contra el Estado argentino.",
+  "start": {
+   "value": "1991-04-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "19 de abril de 1991 Buenos Aires Argentina Walter bulacio un joven de 17 años se dirige emocionado al estadio obras sanitarias para ver a su banda favorita"
+   }
+  },
+  "end": {
+   "value": "2013-11",
+   "precision": "mes",
+   "evidence": {
+    "t": "23:20",
+    "quote": "recién el 8 de noviembre de 2013 22 años después de la muerte de Walter comenzó el juicio oral contra el comisario Miguel Ángel Expósito"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Comisaría 35 (Núñez)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estadio Obras Sanitarias",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Aldo Bonzi",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Walter Bulacio",
+    "role": "víctima",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Walter bulacio un joven de 17 años se dirige emocionado al estadio obras sanitarias para ver a su banda favorita"
+    }
+   },
+   {
+    "name": "Miguel Ángel Expósito",
+    "role": "comisario a cargo de la comisaría 35",
+    "evidence": {
+     "t": "14:26",
+     "quote": "la abogada de la familia de Walter del Carmen verdú solicitó la detención del comisario Miguel Ángel Expósito por torturas seguidas de muerte él era el titular de la comisaría 35"
+    }
+   },
+   {
+    "name": "María Ramona Armas de Bulacio",
+    "role": "abuela de la víctima y referente del reclamo de justicia",
+    "evidence": {
+     "t": "12:17",
+     "quote": "su abuela María Ramona armas de bulacio que luchó incansablemente para obtener justicia por su nieto"
+    }
+   },
+   {
+    "name": "Víctor Bulacio",
+    "role": "padre de la víctima",
+    "evidence": {
+     "t": "10:14",
+     "quote": "señor Víctor su hijo no lo van a devolver ya está en manos de Dios Pero qué lo alienta a seguir adelante"
+    }
+   },
+   {
+    "name": "María del Carmen Verdú",
+    "role": "abogada patrocinante de la familia Bulacio y referente de CORREPI",
+    "evidence": {
+     "t": "14:26",
+     "quote": "tiempo después la abogada de la familia de Walter del Carmen verdú solicitó la detención del comisario Miguel Ángel Expósito"
+    }
+   },
+   {
+    "name": "Pablo Molina",
+    "role": "abogado defensor del comisario Miguel Ángel Expósito",
+    "evidence": {
+     "t": "14:26",
+     "quote": "su abogado Pablo Molina quien años después sería abogado de Alfredo yabrán decía la situación del comisario sigue siendo la de procesado"
+    }
+   },
+   {
+    "name": "Mónica Cuñarro",
+    "role": "fiscal de la causa",
+    "evidence": {
+     "t": "20:44",
+     "quote": "la fiscal de la causa Mónica cuñarro solicita el apartamiento del abogado Molina por entender que el letrado había obstruido el trámite normal del juicio"
+    }
+   },
+   {
+    "name": "Carlos Alberto Solari",
+    "role": "cantante de Patricio Rey y sus Redonditos de Ricota",
+    "evidence": {
+     "t": "12:49",
+     "quote": "el indio Solari líder del grupo explicó que ellos expresaban su solidaridad de una manera diferente a través de su música y actuaciones"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Ayer soñé con Walter (1991)",
+    "evidence": {
+     "t": "11:14",
+     "quote": "Fabiana cantilo publicó el disco algo mejor que incluía la canción ayer Soñé con Walter cantada junto a Fito paes"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Arde Buenos Aires (Los Fabulosos Cadillacs)",
+    "evidence": {
+     "t": "15:28",
+     "quote": "se publicó el disco el león uno de los más aclamados de Los Fabulosos cadillacs ahí se incluyó la canción ard de Buenos Aires dedicada a Walter"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Sin condena",
+    "evidence": {
+     "t": "17:05",
+     "quote": "En ese año el caso fue llevado a la ficción en un capítulo de sin condena"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Juguetes perdidos (Patricio Rey y sus Redonditos de Ricota)",
+    "evidence": {
+     "t": "18:38",
+     "quote": "los redonditos de ricota publican el álbum bl velito que incluye la canción juguetes perdidos para muchos dedicada a Walter"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Yo sabía (2011)",
+    "evidence": {
+     "t": "22:17",
+     "quote": "En 2011 cuando se cumplieron 20 años del caso se estrenó el documental yo sabía donde Además del caso bulacio se muestran otros"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso María Soledad Morales (1990)",
+    "relation": "Las marchas del silencio organizadas por los compañeros de Walter se inspiraron en las movilizaciones populares de Catamarca por María Soledad Morales.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:39",
+     "quote": "siguiendo los pasos que siguió por ejemplo el pueblo de catamarca los estudiantes decidimos decir basta"
+    }
+   },
+   {
+    "subject": "Masacre de Ingeniero Budge (1987)",
+    "relation": "Citada como antecedente clave de violencia policial en democracia antes del caso Bulacio.",
+    "self_reference": false,
+    "evidence": {
+     "t": "27:29",
+     "quote": "una pelea que llevaba muchos años sacre de bugen 1987 asesinato de Agustín Ramírez en el 88"
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "impune",
+  "status_note": "La causa por la muerte y torturas de Walter prescribió en 2002; el comisario Expósito solo fue condenado en 2013 a 3 años de prisión en suspenso por privación ilegítima de la libertad.",
+  "mentioned_people": [
+   {
+    "name": "Alfredo Yabrán",
+    "context": "Empresario mencionado porque su posterior abogado fue Pablo Molina, defensor del comisario Expósito."
+   },
+   {
+    "name": "Matilde Menéndez",
+    "context": "Exfuncionaria mencionada en testimonios de archivo durante una marcha estudiantil."
+   },
+   {
+    "name": "Fabiana Cantilo",
+    "context": "Cantante que compuso un tema dedicado a Walter Bulacio."
+   },
+   {
+    "name": "Fito Páez",
+    "context": "Músico que participó junto a Fabiana Cantilo en el tema dedicado a Bulacio."
+   }
+  ]
+ }
+}

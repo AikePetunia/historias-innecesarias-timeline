@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "video_id": "dYga7ML8hso",
+  "video_title": "Historias Innecesarias: Astrología",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1c784a5ce753688b",
+  "transcript_words": 2921,
+  "seconds": 17.0,
+  "cost_usd_list": null,
+  "input_tokens": 6453,
+  "output_tokens": 2053,
+  "extracted_at": "2026-11-26T20:32:02"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Astrología",
+  "category": "cultura",
+  "summary": "Un análisis sobre el origen histórico de la astrología y su evolución desde la Antigüedad hasta su popularización contemporánea. El video indaga en el debate entre la mirada científica y la perspectiva de astrólogos modernos, contrastando el pensamiento escéptico y sesgos cognitivos con la búsqueda humana de sentido.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:02",
+    "quote": "la astrología está presente entre nosotros prácticamente desde que nacemos no sólo porque nos preguntan de qué signo somos sino porque la vemos constantemente"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "17:04",
+    "quote": "en la próxima edición de historias innecesarias te invito a dejar un like a suscribirte"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Fabricio Ballarini",
+    "role": "Científico y divulgador consultado sobre la falta de evidencia científica de la astrología",
+    "evidence": {
+     "t": "07:12",
+     "quote": "como bien me explicó fabricio vaccari ni la astrología se intentó comprobar durante muchísimo tiempo pero se observó que no había una influencia de los astros"
+    }
+   },
+   {
+    "name": "María Florencia Silva",
+    "role": "Astróloga y música consultada",
+    "evidence": {
+     "t": "08:44",
+     "quote": "para este vídeo se habló con maría florencia silva astróloga y música"
+    }
+   },
+   {
+    "name": "Gael Policano Rossi",
+    "role": "Astrólogo consultado conocido como Astro Mostra",
+    "evidence": {
+     "t": "08:44",
+     "quote": "y con gael policano rossi también conocido como astro mostra y para mi sorpresa ambos están de acuerdo en que no la astrología no es una ciencia"
+    }
+   },
+   {
+    "name": "Bertram Forer",
+    "role": "Psicólogo creador del experimento sobre el efecto de validación subjetiva",
+    "evidence": {
+     "t": "11:25",
+     "quote": "el año 1948 el psicólogo forer le dio a varios estudiantes un test de personalidad y le dijo que cada uno fue escrito especialmente para ellos"
+    }
+   },
+   {
+    "name": "Helio Solaris",
+    "role": "Profesor creador del zodíaco argentino en la década de 1980",
+    "evidence": {
+     "t": "05:38",
+     "quote": "cerca de 1985 el profesor elio solaris que no afirmaba ser descendiente directo del cacique tranquilo creó el zodíaco argentino"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "James Randi",
+    "relation": "Ilusionista y divulgador escéptico que replicó el experimento del efecto Forer sobre la credulidad hacia los horóscopos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "11:56",
+     "quote": "tiempo después james randi de quien se hizo un vídeo replicó el experimento con los mismos resultados"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'fabricio vaccari ni' en lugar de Fabricio Ballarini, 'lilly suyas' en lugar de Lily Sullos, y 'elio solaris' probablemente en referencia a Helio Solaris.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Ronald Reagan",
+    "context": "Presidente estadounidense mencionado por recurrir a consultas astrológicas durante los años ochenta."
+   },
+   {
+    "name": "Lily Sullos",
+    "context": "Astróloga mediática mencionada como referencia de los horóscopos de revistas en los años noventa."
+   },
+   {
+    "name": "Diego Maradona",
+    "context": "Mencionado de forma metafórica como figura en la que la gente proyecta su fe cotidiana."
+   }
+  ]
+ }
+}

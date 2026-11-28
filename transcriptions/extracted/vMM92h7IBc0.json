@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "video_id": "vMM92h7IBc0",
+  "video_title": "Las GALLETITAS que VENDIERON sin VENDER",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1e6a52935a6a297e",
+  "transcript_words": 1165,
+  "seconds": 13.8,
+  "cost_usd_list": null,
+  "input_tokens": 4239,
+  "output_tokens": 1360,
+  "extracted_at": "2026-11-26T20:48:41"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La campaña de desabastecimiento de las galletitas Toddy",
+  "category": "curiosidad",
+  "summary": "En 2012, PepsiCo lanzó al mercado argentino las galletitas Toddy y enfrentó una demanda inicial que superó el stock disponible. El equipo de marketing aprovechó el furor en redes sociales para restringir deliberadamente la distribución y generar una histeria colectiva de consumo.",
+  "start": {
+   "value": "2012",
+   "precision": "año",
+   "evidence": {
+    "t": "02:03",
+    "quote": "en el año 2012 la marca de polvo de cacao todo y decidió lanzar sus propias galletitas para competir con la única más o menos que había en ese entonces que era pepitos"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "05:05",
+    "quote": "y así es como todo gastando muy poca plata inicialmente cosechó cientos de fanáticos de un día al otro"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado automático transcribe sistemáticamente la marca de galletitas 'Toddy' como 'todo y' o 'todo'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,359 @@
+{
+ "meta": {
+  "video_id": "RO37e1I-IxM",
+  "video_title": "Historias Innecesarias: Triangulo de las Bermudas",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2f9da4f8a5b5a379",
+  "transcript_words": 4579,
+  "seconds": 59.4,
+  "cost_usd_list": 0.2465524,
+  "input_tokens": 19610,
+  "output_tokens": 6817,
+  "extracted_at": "2026-11-26T11:59:49"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El Triángulo de las Bermudas: cómo se fabricó el mito",
+  "category": "curiosidad",
+  "summary": "El video arranca con la desaparición del Vuelo 19, cinco bombarderos de la Marina estadounidense que se perdieron frente a Florida en 1945. Desde ahí reconstruye cómo una serie de naufragios y accidentes sin relación entre sí se fueron sumando en notas de prensa, revistas paranormales y best sellers hasta formar la leyenda del Triángulo de las Bermudas. También cuenta cómo un bibliotecario de Arizona volvió a las fuentes originales de cada caso para ponerlos a prueba.",
+  "start": {
+   "value": "1945-12-05",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "5 de diciembre de 1945. 100 km mar adentro frente a la costa de Florida, un teniente que vuela solo capta voces nerviosas en una radio."
+   }
+  },
+  "end": {
+   "value": "1975",
+   "precision": "año",
+   "evidence": {
+    "t": "19:52",
+    "quote": "El libro de Kush salió en 1975, El misterio del triángulo de las Bermudas resuelto."
+   }
+  },
+  "end_label": "publicación del libro de Kusche que desmonta el mito",
+  "places": [
+   {
+    "name": "Triángulo de las Bermudas (entre Miami, Bermudas y San Juan de Puerto Rico)",
+    "region": "Océano Atlántico",
+    "country": "Internacional",
+    "main": true
+   },
+   {
+    "name": "Base aeronaval de Fort Lauderdale",
+    "region": "Florida",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Cayos del norte de las Bahamas / Gran Bahama",
+    "region": "",
+    "country": "Bahamas",
+    "main": false
+   },
+   {
+    "name": "Cayos de Florida",
+    "region": "Florida",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Bimini",
+    "region": "",
+    "country": "Bahamas",
+    "main": false
+   },
+   {
+    "name": "Fosa de Puerto Rico",
+    "region": "Océano Atlántico",
+    "country": "Internacional",
+    "main": false
+   },
+   {
+    "name": "Universidad Estatal de Arizona",
+    "region": "Arizona",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Martha's Vineyard",
+    "region": "Massachusetts",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Tamarac",
+    "region": "Florida",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Miami",
+    "region": "Florida",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Charles Taylor",
+    "role": "teniente instructor y líder del Vuelo 19 que se desorientó y llevó a los aviones mar adentro",
+    "evidence": {
+     "t": "05:36",
+     "quote": "El instructor asignado era Charles Taylor."
+    }
+   },
+   {
+    "name": "Robert Cox",
+    "role": "teniente que volaba solo y captó las transmisiones del Vuelo 19 perdido",
+    "evidence": {
+     "t": "07:10",
+     "quote": "A las 15:40, el teniente Cox, quien volaba solo, captó la transmisión, \"No sé dónde estamos.\""
+    }
+   },
+   {
+    "name": "Katherine Taylor",
+    "role": "madre de Charles Taylor, logró que la Marina cambiara el dictamen a 'causa desconocida'",
+    "evidence": {
+     "t": "09:42",
+     "quote": "La madre de Taylor, Katherine, no aceptó el veredicto y peleó contra la Marina"
+    }
+   },
+   {
+    "name": "Edward Van Winkle Jones",
+    "role": "corresponsal de prensa en Miami, primero en agrupar las desapariciones en una nota de 1950",
+    "evidence": {
+     "t": "11:44",
+     "quote": "alguien sería Edward Van Winkle Jones, corresponsal de prensa en Miami."
+    }
+   },
+   {
+    "name": "George X. Sand",
+    "role": "cronista de pesca de Florida, primero en dibujar el triángulo en la revista Fate (1952)",
+    "evidence": {
+     "t": "12:14",
+     "quote": "Ahí un tal George X. Sand, cronista de pesca de Florida"
+    }
+   },
+   {
+    "name": "Allan W. Eckert",
+    "role": "escritor que en 1962 publicó diálogos de radio del Vuelo 19 y una frase inventada",
+    "evidence": {
+     "t": "12:14",
+     "quote": "en 1962, un escritor llamado Alan Eckert publicó en una revista de veteranos un artículo sobre los cinco bombarderos"
+    }
+   },
+   {
+    "name": "Vincent Gaddis",
+    "role": "periodista que acuñó el nombre 'Triángulo de las Bermudas' en la revista Argosy (1964)",
+    "evidence": {
+     "t": "13:17",
+     "quote": "la revista Argosy publicó \"El mortal triángulo de las Bermudas\" de Vincent Gaddis"
+    }
+   },
+   {
+    "name": "Charles Berlitz",
+    "role": "autor del best seller 'El triángulo de las Bermudas' (1974) que masificó el mito",
+    "evidence": {
+     "t": "13:17",
+     "quote": "Charles Berlitz era el nieto del fundador de las escuelas Berlitz"
+    }
+   },
+   {
+    "name": "Lawrence David Kusche",
+    "role": "bibliotecario y piloto de la Universidad Estatal de Arizona que desmontó el mito en su libro de 1975",
+    "evidence": {
+     "t": "16:20",
+     "quote": "Ese hombre era Lawrence Kusche, era bibliotecario de referencia en la Universidad Estatal de Arizona y además piloto."
+    }
+   },
+   {
+    "name": "Joshua Slocum",
+    "role": "navegante desaparecido en 1909, atribuido falsamente al triángulo",
+    "evidence": {
+     "t": "04:35",
+     "quote": "Uno de los siguientes casos que se le atribuyen es el de Joshua Slocum"
+    }
+   },
+   {
+    "name": "Cristóbal Colón",
+    "role": "navegante cuyas anomalías de brújula y luz en 1492 se atribuyeron al triángulo",
+    "evidence": {
+     "t": "03:34",
+     "quote": "nos tenemos que remontar a octubre de 1492. Para esa época, Cristóbal Colón ya"
+    }
+   },
+   {
+    "name": "Edgar Cayce",
+    "role": "psíquico cuya profecía sobre la Atlántida en Bimini inspiró a Berlitz",
+    "evidence": {
+     "t": "13:48",
+     "quote": "Berlitz creía en las profecías del psíquico Edgar Cayce"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "El triángulo de las Bermudas, de Charles Berlitz (1974), cerca de 20 millones de ejemplares",
+    "evidence": {
+     "t": "14:18",
+     "quote": "Su libro El triángulo de las Bermudas salió en 1974 y vendió cerca de 20 millones de ejemplares en 30 idiomas"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "El misterio del triángulo de las Bermudas resuelto, de Lawrence Kusche (1975)",
+    "evidence": {
+     "t": "19:52",
+     "quote": "El libro de Kush salió en 1975, El misterio del triángulo de las Bermudas resuelto."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Artículo 'El mortal triángulo de las Bermudas' de Vincent Gaddis, revista Argosy (febrero de 1964)",
+    "evidence": {
+     "t": "13:17",
+     "quote": "la revista Argosy publicó \"El mortal triángulo de las Bermudas\" de Vincent Gaddis"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental de ABC y la televisión pública estadounidense basado en el trabajo de Kusche (1976)",
+    "evidence": {
+     "t": "20:23",
+     "quote": "En 1976, la ABC y la televisión pública estadounidense hicieron un documental impecable basado en su trabajo."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "In Search Of..., episodio sobre el triángulo, conducido por Leonard Nimoy (1977)",
+    "evidence": {
+     "t": "20:53",
+     "quote": "la serie In Search Of, conducida por Leonard Nimoy, le dedicó un episodio"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Encuentros cercanos del tercer tipo (1977), de Steven Spielberg",
+    "evidence": {
+     "t": "20:53",
+     "quote": "Spielberg consagró el mito en el cine con Encuentros Cercanos del Tercer Tipo"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Serie de History Channel sobre el triángulo (2022)",
+    "evidence": {
+     "t": "23:25",
+     "quote": "en 2022 History Channel estrenaba otra serie nueva sobre el triángulo"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Desaparición del USS Cyclops (1918)",
+    "relation": "Es el caso que encabeza las listas del triángulo; el video lo explica como un buque sobrecargado que se partió en una tormenta.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:05",
+     "quote": "El Cyclops, un carbonero gigante de la nave de unos 165 m de largo, zarpó en marzo de ese año de Barbados rumbo a Baltimore"
+    }
+   },
+   {
+    "subject": "Goleta fantasma Carroll A. Deering (1921)",
+    "relation": "Le sumó al mito la capa fantasmal; el video sostiene que la tripulación abandonó el barco ordenadamente.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:05",
+     "quote": "la goleta Carroll A. Deering encalló con comida"
+    }
+   },
+   {
+    "subject": "Desaparición del Star Tiger (Avro Tudor, 1948)",
+    "relation": "Uno de los casos de posguerra que alimentaron el mito, con un modelo de avión que tenía mal historial técnico.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:13",
+     "quote": "En enero de 1948, el Star Tiger, un avión de pasajeros británico, modelo Avro Tudor"
+    }
+   },
+   {
+    "subject": "Desaparición del DC-3 San Juan–Miami (diciembre de 1948)",
+    "relation": "Otro caso sumado al mito, aunque el avión despegó con baterías a media carga y la radio funcionando mal.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:43",
+     "quote": "En diciembre de 1948, un DC-3 charter que iba de San Juan a Miami, se perdió de noche"
+    }
+   },
+   {
+    "subject": "Desaparición del Star Ariel (1949)",
+    "relation": "Avión gemelo del Star Tiger perdido con buen tiempo; después de estos casos se retiraron los Avro Tudor del transporte de pasajeros.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:43",
+     "quote": "En enero de 1949, un avión gemelo del Star Tiger y de la misma aerolínea, se perdió con buen tiempo"
+    }
+   },
+   {
+    "subject": "Naufragio del SS Marine Sulphur Queen",
+    "relation": "Berlitz lo presentó como un caso del triángulo, pero la Guardia Costera concluyó que el buque nunca debió haber zarpado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:19",
+     "quote": "como el del Marín Sulfur Queen, un petrolero de guerra reconvertido para transportar 15,000 toneladas de azufre fundido"
+    }
+   },
+   {
+    "subject": "Camino de Bimini (1968)",
+    "relation": "Formación rocosa que los creyentes tomaron como prueba de la Atlántida y en la que Berlitz basó su teoría.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:18",
+     "quote": "unos buzos encontraron cerca de ahí una formación rocosa submarina con aspecto de camino"
+    }
+   },
+   {
+    "subject": "Desaparición del vuelo MH370 de Malaysia Airlines (2014)",
+    "relation": "Prueba de que el mito sigue vivo: hubo titulares que lo compararon con el Triángulo de las Bermudas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:57",
+     "quote": "cuando en 2014 se perdió el vuelo de Malaysia Airlines del otro lado del planeta"
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe 'Kush' y 'Kusche'; el nombre correcto es Lawrence David Kusche. 'Alan Eckert' sería Allan W. Eckert. El nombre de pila del teniente Cox (Robert) y la denominación 'Vuelo 19' no aparecen en el video: salen de conocimiento propio. El buque 'Gaines Mills' sería el SS Gaines Mill y el 'Marín Sulfur Queen' es el SS Marine Sulphur Queen; el video no da la fecha de ese naufragio (sería 1963). Sobre la carga del Cyclops, el video dice '1.000 toneladas' de manganeso, cuando las fuentes hablan de unas 10.000; puede ser un error del subtitulado. El video dice que Kusche murió en 2024 a los 83 años. Elegí 1975 como cierre (el libro de Kusche), pero también podría tomarse 1947, cuando la Marina cambió el dictamen.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Bartolomé de las Casas",
+    "context": "autor del resumen del diario de Colón"
+   },
+   {
+    "name": "Rodrigo de Triana",
+    "context": "marinero que avistó tierra en 1492"
+   },
+   {
+    "name": "Carl Sagan",
+    "context": "elogió el libro de Kusche"
+   },
+   {
+    "name": "Isaac Asimov",
+    "context": "elogió el libro de Kusche"
+   },
+   {
+    "name": "Leonard Nimoy",
+    "context": "conductor de la serie In Search Of"
+   },
+   {
+    "name": "Steven Spielberg",
+    "context": "director de Encuentros cercanos del tercer tipo"
+   }
+  ]
+ }
+}

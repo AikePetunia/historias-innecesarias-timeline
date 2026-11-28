@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "video_id": "v4xsg2ZyPDE",
+  "video_title": "Historias Innecesarias: Submarino Ara San Juan - Argentina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b586af6ae61cde50",
+  "transcript_words": 5747,
+  "seconds": 23.0,
+  "cost_usd_list": null,
+  "input_tokens": 10161,
+  "output_tokens": 2688,
+  "extracted_at": "2026-11-26T20:19:17"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Hundimiento del submarino ARA San Juan",
+  "category": "catastrofe",
+  "summary": "El submarino ARA San Juan perdió contacto en noviembre de 2017 mientras navegaba por el mar argentino de regreso a Mar del Plata, lo que dio inicio a una masiva búsqueda internacional. Tras meses de incertidumbre y reclamos de las familias por presuntas irregularidades y ocultamiento oficial, los restos de la nave fueron localizados a más de 900 metros de profundidad al cumplirse un año de su desaparición.",
+  "start": {
+   "value": "2017-11-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 15 de noviembre de 2017 a las 7:30 de la mañana algo pasó con el submarino ARA San Juan en las aguas del mar argentino."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "30:44",
+    "quote": "Al momento de la publicación de este video todo está dado para que los cuatro vayan a juicio oral, pero nada indica que la investigación se vaya a expandir a otras personas."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Mar Argentino",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Base Naval de Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ushuaia",
+    "region": "Tierra del Fuego",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Enrique Balbi",
+    "role": "jefe de prensa y vocero de la Armada Argentina",
+    "evidence": {
+     "t": "09:15",
+     "quote": "Enrique Balbi, jefe de prensa de la Fuerza Armada, fue el encargado de anunciar a los medios nacionales que el submarino estaba desaparecido."
+    }
+   },
+   {
+    "name": "Claudio Javier Villamide",
+    "role": "comandante de la Fuerza de Submarinos de la Armada procesado en la causa",
+    "evidence": {
+     "t": "22:00",
+     "quote": "Uno de los más apuntados fue Claudio Javier Villamide, jefe de submarinos de la Armada y el último en entablar contacto con el ARA San Juan."
+    }
+   },
+   {
+    "name": "Luis Enrique López Mazzeo",
+    "role": "comandante de Adiestramiento y Alistamiento Naval de la Armada procesado en la causa",
+    "evidence": {
+     "t": "30:44",
+     "quote": "Años más tarde se confirmó el procesamiento del ex comandante de la fuerza de submarinos Claudio Villamide, del ex comandante de adiestramiento y alistamiento naval Luis Enrique López Mazzeo."
+    }
+   },
+   {
+    "name": "Héctor Alonso",
+    "role": "jefe del Estado Mayor del Comando de la Fuerza de Submarinos procesado en la causa",
+    "evidence": {
+     "t": "30:44",
+     "quote": "Del ex jefe del Estado Mayor del Comando de la Fuerza de Submarinos Héctor Alonso y del ex jefe del departamento de operaciones Hugo Miguel Correa."
+    }
+   },
+   {
+    "name": "Hugo Miguel Correa",
+    "role": "jefe del Departamento de Operaciones de la Fuerza de Submarinos procesado en la causa",
+    "evidence": {
+     "t": "30:44",
+     "quote": "Y del ex jefe del departamento de operaciones Hugo Miguel Correa. Al momento de la publicación de este video todo está dado para que los cuatro vayan a juicio oral."
+    }
+   },
+   {
+    "name": "Marta Yáñez",
+    "role": "jueza federal a cargo de la causa judicial",
+    "evidence": {
+     "t": "25:36",
+     "quote": "La doctora Yáñez va a poder con toda la información ser categórica o por sí o por no en cuanto a esa respuesta."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Espionaje ilegal a familiares del ARA San Juan",
+    "relation": "Causa penal derivada en la que se investigó el espionaje de la AFI sobre los familiares mientras reclamaban por la búsqueda del submarino.",
+    "self_reference": false,
+    "evidence": {
+     "t": "31:15",
+     "quote": "Se descubrió que el gobierno argentino mediante la AFI, la Agencia Federal de Inteligencia, había espiado a los familiares de los tripulantes mientras se desarrollaba la búsqueda."
+    }
+   }
+  ],
+  "doubts": "En 23:01 se menciona el pase a retiro del almirante 'Marcelo' con audio cortado (corresponde a Marcelo Srur, jefe de la Armada, pero no se lo incluyó en personas al quedar incompleto en el relato). En 25:36 la transcripción fonética dice 'doctora xz' por la jueza Marta Yáñez.",
+  "status": "en_curso",
+  "status_note": "Cuatro altos mandos de la Armada fueron procesados a la espera de juicio oral, mientras que la investigación sobre eventuales responsabilidades políticas quedó cerrada.",
+  "mentioned_people": [
+   {
+    "name": "Mauricio Macri",
+    "context": "presidente de la Nación durante la desaparición del submarino y sobreseído en la causa por presunto espionaje a los familiares"
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "conductora de televisión en cuya mesa participaron familiares de tripulantes y el vocero de la Armada"
+   }
+  ]
+ }
+}

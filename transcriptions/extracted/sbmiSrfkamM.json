@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "video_id": "sbmiSrfkamM",
+  "video_title": "Historias Innecesarias: El pastor, la periodista y las torturas (Secuestro de Sonia Molina)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "820a8141eea326c5",
+  "transcript_words": 4396,
+  "seconds": 18.0,
+  "cost_usd_list": null,
+  "input_tokens": 8629,
+  "output_tokens": 2233,
+  "extracted_at": "2026-11-26T20:34:01"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro y torturas de Sonia Molina",
+  "category": "crimen",
+  "summary": "En Coronel Suárez, una mujer logró escapar tras permanecer tres meses secuestrada en condiciones inhumanas y sometida a brutales torturas. Los captores resultaron ser una conocida periodista de la televisión local y su pareja, un supuesto pastor evangélico que captaba personas vulnerables mediante engaños religiosos y promesas de ayuda comunitaria.",
+  "start": {
+   "value": "2012-11-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "12 de noviembre de 2012 sonia marisol molina de 33 años deambulaba por las calles de coronel suárez en estado de desnutrición y con golpes en todo el cuerpo"
+   }
+  },
+  "end": {
+   "value": "2014-05-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "26:30",
+    "quote": "el 27 de mayo se conoció la sentencia [...] jesús olivera al tener un cargo más en su contra que su pareja fue condenado a 18 años de prisión y estefanía heit a 13"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Coronel Suárez",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Río Colorado",
+    "region": "Río Negro",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Bahía Blanca",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sonia Marisol Molina",
+    "role": "víctima de secuestro, torturas y reducción a la servidumbre",
+    "evidence": {
+     "t": "00:30",
+     "quote": "sonia marisol molina de 33 años deambulaba por las calles de coronel suárez en estado de desnutrición y con golpes en todo el cuerpo al ser socorrida denunció que había estado secuestrada"
+    }
+   },
+   {
+    "name": "Estefanía Heit",
+    "role": "periodista local y secuestradora de Sonia Molina, condenada a prisión",
+    "evidence": {
+     "t": "01:01",
+     "quote": "una de las personas que mantuvo secuestrada son era una reconocida periodista local estefanía hate suárez"
+    }
+   },
+   {
+    "name": "Jesús Olivera",
+    "role": "falso pastor evangélico y secuestrador de Sonia Molina, condenado a prisión",
+    "evidence": {
+     "t": "02:32",
+     "quote": "estefanía hate había comenzado a salir con jesús olivera un supuesto gurú o pastor evangélico"
+    }
+   },
+   {
+    "name": "Ana María Corrado",
+    "role": "fiscal de la causa",
+    "evidence": {
+     "t": "22:20",
+     "quote": "la fiscal de la causa anamaría corrado declaró estar consternada por el relato de sonia"
+    }
+   },
+   {
+    "name": "Olga Heit",
+    "role": "madre de Estefanía Heit",
+    "evidence": {
+     "t": "14:49",
+     "quote": "la madre de estefanía olga hate acusaba a jesus olivera de instigar a estefanía para secuestrar a sonia"
+    }
+   },
+   {
+    "name": "Gustavo Avellaneda",
+    "role": "abogado de Sonia Molina",
+    "evidence": {
+     "t": "28:01",
+     "quote": "gustavo avellaneda quien fue el abogado de sonia molina explicó en 2021 que ese caso fue la primera vez en la que se ventiló en un debate oral"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "Jesús Olivera fue condenado a 18 años de prisión y Estefanía Heit a 13 años por reducción a la servidumbre, lesiones graves, estafas y abuso sexual en el caso de Olivera.",
+  "mentioned_people": [
+   {
+    "name": "Susana Giménez",
+    "context": "conductora de televisión con quien Heit solía compararse mediáticamente"
+   },
+   {
+    "name": "Ricardo Móccero",
+    "context": "intendente de Coronel Suárez al momento del hecho"
+   }
+  ]
+ }
+}

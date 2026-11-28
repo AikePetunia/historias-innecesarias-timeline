@@ -1,0 +1,293 @@
+{
+ "meta": {
+  "video_id": "PxbxhINRlwQ",
+  "video_title": "Historias Innecesarias: Jorge \"El Gigante\" Gonzalez",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "375d261decb76dc8",
+  "transcript_words": 3593,
+  "seconds": 48.0,
+  "cost_usd_list": 0.1857164,
+  "input_tokens": 16773,
+  "output_tokens": 4910,
+  "extracted_at": "2026-11-26T11:54:31"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Jorge \"El Gigante\" González: del básquet a la lucha libre",
+  "category": "deporte",
+  "summary": "La vida de Jorge González, un chico pobre de El Colorado, Formosa. Por su estatura enorme lo descubrieron para el básquet, llegó a la selección y fue elegido en el draft de la NBA, pero nunca jugó allí. Ted Turner lo llevó a la lucha libre en la WCW, después pasó a la WWF y a Japón, y tuvo su noche más grande ante Undertaker en WrestleMania IX. Al final, la acromegalia y la diabetes lo dejaron enfermo y con pocos recursos en su provincia.",
+  "start": {
+   "value": "1993-04-04",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Las Vegas, 4 de abril de 1993. El César's Palace está decorado como un coliseo romano"
+   }
+  },
+  "end": {
+   "value": "2010-09",
+   "precision": "mes",
+   "evidence": {
+    "t": "18:33",
+    "quote": "Murió en septiembre de 2010 a los 44 años por complicaciones de la diabetes y problemas cardíacos."
+   }
+  },
+  "end_label": "muerte",
+  "places": [
+   {
+    "name": "Caesars Palace, Las Vegas",
+    "region": "Nevada",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "El Colorado",
+    "region": "Formosa",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Club Hindú, Resistencia",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Gimnasia y Esgrima de La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cañada de Gómez",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Madrid",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Atlanta",
+    "region": "Georgia",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Luna Park",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Tokyo Dome",
+    "region": "Tokio",
+    "country": "Japón",
+    "main": false
+   },
+   {
+    "name": "La Rioja",
+    "region": "La Rioja",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Martín",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jorge Alberto González",
+    "role": "protagonista; basquetbolista formoseño y luchador profesional (El Gigante / Giant González)",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Jorge Alberto González nació ahí el 31 de enero de 1966 en una familia pobre de cinco hermanos."
+    }
+   },
+   {
+    "name": "Harvey Wippleman",
+    "role": "manager de Giant González en la WWF, que le pasó el trapo con cloroformo en WrestleMania IX",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Harvey Whiplan, le alcanza un trapo con cloroformo."
+    }
+   },
+   {
+    "name": "The Undertaker",
+    "role": "rival de González en WrestleMania IX y durante 1993 en la WWF",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Undertaker, el enterrador, entra al ring con un buitre vivo."
+    }
+   },
+   {
+    "name": "León Najnudel",
+    "role": "entrenador que lo llevó a Gimnasia de La Plata, a la selección y a Cañada de Gómez",
+    "evidence": {
+     "t": "02:05",
+     "quote": "El siguiente en llevárselo fue León Nchnudel, el entrenador que después fundaría la Liga Nacional de Basket en 1983"
+    }
+   },
+   {
+    "name": "Ted Turner",
+    "role": "dueño de los Atlanta Hawks y de la WCW, que le propuso pasarse a la lucha libre",
+    "evidence": {
+     "t": "06:40",
+     "quote": "Ese hombre era Ted Turner, que además de ser dueño de los Haws, era dueño de la CNN y de la WCW"
+    }
+   },
+   {
+    "name": "Leila Guerriero",
+    "role": "cronista que reconstruyó su vida y lo visitó en 2006",
+    "evidence": {
+     "t": "07:11",
+     "quote": "Leila Guerriero, la cronista que reconstruyó su vida con más detalle"
+    }
+   },
+   {
+    "name": "Ric Flair",
+    "role": "campeón de la WCW con quien peleó por el título en 1991",
+    "evidence": {
+     "t": "08:44",
+     "quote": "En 1991 la empresa lo puso a pelear por el título contra Flirt febrero y junio se enfrentaron 14 veces"
+    }
+   },
+   {
+    "name": "Jim Ross",
+    "role": "comentarista de la WCW que lo describió y contó que Wippleman lo ayudaba con dinero",
+    "evidence": {
+     "t": "09:14",
+     "quote": "Jim Ross, uno de los comentaristas de la WCW, lo definió como un amor"
+    }
+   },
+   {
+    "name": "The Great Muta",
+    "role": "estrella de New Japan que le ganó en febrero de 1995",
+    "evidence": {
+     "t": "13:54",
+     "quote": "en febrero de 1995 perdió con The Great Muta, una de sus estrellas"
+    }
+   },
+   {
+    "name": "Alberto Cormillot",
+    "role": "médico en cuya clínica bajó 12 kg en 1987",
+    "evidence": {
+     "t": "02:35",
+     "quote": "el mes que pasó en la clínica de Alberto Cormillot, el médico de las dietas más famoso del país"
+    }
+   },
+   {
+    "name": "Gerardo Sofovich",
+    "role": "conductor que lo entrevistó en televisión en 1987",
+    "evidence": {
+     "t": "03:05",
+     "quote": "al programa de Gerardo Sofovic, uno de los más vistos de la televisión argentina"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Baywatch (episodio emitido el 4 de octubre de 1993 con Jorge González como atracción de feria)",
+    "evidence": {
+     "t": "13:18",
+     "quote": "Ese mismo día salió al aire en un capítulo de Baywatch"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Draft NBA 1988: elegido por los Atlanta Hawks en la tercera ronda, puesto 54",
+    "evidence": {
+     "t": "04:38",
+     "quote": "Los Hawks lo habían elegido en el draft, la elección anual de novatos de la NBA en la tercera ronda puesto 54."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Medalla de bronce con la selección argentina en el Sudamericano de 1985",
+    "evidence": {
+     "t": "02:05",
+     "quote": "se lo llevó a la selección, que en 1985 se quedó con el bronce del"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Rivalidad con Undertaker elegida la peor del año 1993 por boletines especializados",
+    "evidence": {
+     "t": "12:16",
+     "quote": "boletines especializados en la lucha la eligieron como la peor rivalidad del año"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Victoria en 2:16 ante 64.500 personas en el Tokyo Dome (21 de marzo de 1991)",
+    "evidence": {
+     "t": "09:14",
+     "quote": "El 21 de marzo de 1991, en el Tokyo Dom, delante de 64,500 personas, ganó en 2 minutos y 16 segundos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Entrevista en el programa de televisión «Código» (c. 2005)",
+    "evidence": {
+     "t": "00:31",
+     "quote": "recibió en su casa de Formosa a las cámaras de código, un programa de televisión"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Estatua y placa con su nombre en El Colorado",
+    "evidence": {
+     "t": "19:04",
+     "quote": "hay una placa con su nombre en la plaza principal del"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Fundación de la Liga Nacional de Básquet (1983)",
+    "relation": "La fundó León Najnudel, el entrenador que formó a González y lo llevó a la selección",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:05",
+     "quote": "el entrenador que después fundaría la Liga Nacional de Basket en 1983"
+    }
+   },
+   {
+    "subject": "Partido benéfico de Carlos Menem en el Luna Park (1989)",
+    "relation": "González jugó en el equipo del presidente Menem al volver de la frustrada experiencia en la NBA",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:09",
+     "quote": "En su equipo jugaba con la 10 el presidente Carlos Menem"
+    }
+   }
+  ],
+  "doubts": "Nombres que el subtitulado deforma: \"Harvey Whiplan/Whiplementan/Whiplman\" es Harvey Wippleman; \"Nchnudel/Nnoodel/Noodle\" es León Najnudel; \"Steve Car\" es Steve Kerr; \"Flirt/Flir\" es Ric Flair; \"Sofovic\" es Sofovich; \"Tokyo Dom\" es el Tokyo Dome; \"en camisa\" seguramente es \"en camilla\". El nombre del programa (\"código\"/\"Al código\") no es seguro. La estatura cambia según la fuente: 2,29, 2,31 y 2,44 m anunciados. La entrevista sería de 2005 (el video dice 12 años después de 1993). El video da como fecha de muerte solo septiembre de 2010, sin el día. Para la fecha de inicio elegí WrestleMania IX porque el video arranca con esa noche, aunque es una biografía completa (1966-2010).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "presidente que jugó con él un partido benéfico en el Luna Park en 1989"
+   },
+   {
+    "name": "Steve Kerr",
+    "context": "elegido cuatro puestos antes en el draft de 1988"
+   }
+  ]
+ }
+}

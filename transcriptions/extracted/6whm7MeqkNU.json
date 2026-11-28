@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "6whm7MeqkNU",
+  "video_title": "Historias Innecesarias: WD-40 - ACEITE para MISILES",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "648d5c75a05ea488",
+  "transcript_words": 801,
+  "seconds": 17.3,
+  "cost_usd_list": null,
+  "input_tokens": 3813,
+  "output_tokens": 1925,
+  "extracted_at": "2026-11-26T20:40:03"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El origen y desarrollo del WD-40",
+  "category": "curiosidad",
+  "summary": "En 1953, una pequeña empresa química estadounidense desarrolló una fórmula para proteger de la corrosión al misil balístico Atlas. Al descubrir que los empleados se llevaban el líquido para usarlo en sus casas, la compañía comenzó a envasarlo y venderlo masivamente para uso doméstico.",
+  "start": {
+   "value": "1953",
+   "precision": "año",
+   "evidence": {
+    "t": "00:30",
+    "quote": "para eso nos aumentamos en el año 1953 cuando la compañía rock & chemical company que claramente se dedicaba a hacer productos químicos para cohetes"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Norman Larsen",
+    "role": "Químico y director de Rocket Chemical Company que desarrolló la fórmula de WD-40 y decidió comercializarla al público",
+    "evidence": {
+     "t": "00:30",
+     "quote": "la compañía estaba dirigida por el químico normal arséne y estaban buscando un producto más específicamente para un misil"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Origen de la masa Play-Doh",
+    "relation": "Se compara como otro caso de un producto industrial creado para un fin que terminó comercializándose exitosamente para un uso doméstico totalmente distinto.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "bastante similar al que hicimos hace muy poquitas semanas de plaid un vídeo tremendo que no está sponsoreado por play 2... un producto que nace para una cosa y termina siendo cualquier otra cosa"
+    }
+   }
+  ],
+  "doubts": "En 00:30 la transcripción automática deforma el nombre del químico Norman Larsen como 'normal arséne'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

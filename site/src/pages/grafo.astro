@@ -1,0 +1,266 @@
+---
+// Vista "grafo". Modo "conexiones": historias unidas por un hecho concreto.
+// Modo "personas": quiénes aparecen juntas en varias historias (no es una conexión: es un punto de partida).
+import ViewShell from "../layouts/ViewShell.astro";
+import SearchBar from "../components/SearchBar.astro";
+import FocusButton from "../components/FocusButton.astro";
+import { CATS, REL } from "../lib/data";
+import { stories, byId, keptConnections, miniJSON, people, personInfo, whoIs } from "../lib/views";
+import { packedLayout, forceLayout, separate, bounds, type Box } from "../lib/force";
+
+// --- conexiones
+const cIds = [...new Set(keptConnections.flatMap((c) => [c.a, c.b]))];
+const R = 24;
+// cada historia ocupa su círculo más el título de abajo
+const storyBox = (): Box => ({ w: 190, up: R + 14, down: R + 34 });
+const L1 = packedLayout(cIds, keptConnections.map((c) => [c.a, c.b]), storyBox, 175, 2.2);
+const p1 = L1.pos;
+const N1 = cIds.map((id) => ({ s: byId[id], x: p1[id].x, y: p1[id].y, r: R }));
+// se abre mirando el grupo más grande: arranca en la historia con más conexiones
+const degree = (id: string) => keptConnections.filter((c) => c.a === id || c.b === id).length;
+const hub = p1[[...cIds].sort((a, b) => degree(b) - degree(a))[0]];
+
+// --- personas
+// Solo cuenta participar en un video. Que a alguien se lo nombre de pasada (un nombre en una boleta, una referencia
+// de época) no une a nadie. Entran quienes participan en dos o más videos y coinciden en alguno con otra de ellas,
+// así todas las que se ven tienen al menos una línea, y cada línea se puede explicar.
+const takesPart = (id: string, key: string) => !!byId[id]?.people.some((x) => x.key === key);
+const candidates = people.map((p) => ({ ...p, list: p.stories.filter((id) => takesPart(id, p.key)) })).filter((p) => p.list.length >= 2);
+const links: { a: string; b: string; shared: string[] }[] = [];
+for (let i = 0; i < candidates.length; i++) for (let j = i + 1; j < candidates.length; j++) {
+  const shared = candidates[i].list.filter((id) => candidates[j].list.includes(id));
+  if (shared.length) links.push({ a: candidates[i].key, b: candidates[j].key, shared });
+}
+links.sort((x, y) => x.shared.length - y.shared.length); // las más fuertes se dibujan arriba
+const linkedKeys = new Set(links.flatMap((l) => [l.a, l.b]));
+const top = candidates.filter((p) => linkedKeys.has(p.key));
+const counts = top.map((p) => p.list.length), lo = Math.sqrt(Math.min(...counts)), hi = Math.sqrt(Math.max(...counts));
+// el nombre se parte en dos renglones si es largo
+const wrap = (name: string) => {
+  const words = name.split(" ");
+  if (name.length <= 15 || words.length < 2) return [name];
+  let best = 1, diff = Infinity;
+  for (let i = 1; i < words.length; i++) {
+    const d = Math.abs(words.slice(0, i).join(" ").length - words.slice(i).join(" ").length);
+    if (d < diff) { diff = d; best = i; }
+  }
+  return [words.slice(0, best).join(" "), words.slice(best).join(" ")];
+};
+const persons = top.map((p) => {
+  // si todas sus historias tienen restricción de edad, no se muestra foto ni descripción de Wikipedia
+  const open = p.list.some((id) => !byId[id].ageRestricted);
+  return {
+    key: p.key, name: p.name, list: p.list, all: p.stories.filter((id) => byId[id]), n: p.list.length, lines: wrap(p.name),
+    r: Math.round(32 + ((Math.sqrt(p.list.length) - lo) / (hi - lo || 1)) * 24),
+    src: open ? personInfo(p.key)?.src : undefined,
+    who: whoIs(p).text,
+    initials: p.name.split(" ").filter((w) => /^\p{Lu}/u.test(w)).slice(0, 2).map((w) => w[0]).join(""),
+  };
+});
+const pBy = Object.fromEntries(persons.map((p) => [p.key, p]));
+const pBox = (key: string): Box => {
+  const p = pBy[key];
+  return { w: Math.max(p.r * 2, Math.max(...p.lines.map((l) => l.length)) * 9) + 48, up: p.r + 28, down: p.r + p.lines.length * 19 + 30 };
+};
+const L2 = packedLayout(persons.map((p) => p.key), links.map((l) => [l.a, l.b] as [string, string]), pBox, 200, 1.7, 60);
+const P = L2.pos;
+const degreeP = (key: string) => links.filter((l) => l.a === key || l.b === key).length;
+const hubP = P[[...persons].sort((a, b) => degreeP(b.key) - degreeP(a.key))[0].key];
+
+// el nombre de un video en un texto; los de restricción de edad no lo muestran
+const videoName = (id: string) => (byId[id].ageRestricted ? "un video con restricción de edad" : `«${byId[id].title}»`);
+const sharedStories = [...new Set(links.flatMap((l) => l.shared))];
+const roleIn = (id: string, key: string) => byId[id].people.find((x) => x.key === key)?.role ?? "";
+const panelData = {
+  stories: Object.fromEntries(sharedStories.map((id) => {
+    const s = byId[id];
+    const roles = Object.fromEntries(s.people.filter((x) => x.key && linkedKeys.has(x.key)).map((x) => [x.key!, roleIn(id, x.key!)]));
+    return [id, { t: s.title, slug: s.slug, d: s.dateText, r: s.ageRestricted ? 1 : 0, roles }];
+  })),
+  people: Object.fromEntries(persons.map((p) => [p.key, {
+    name: p.name, who: p.who, src: p.src ?? "", n: p.n, total: p.all.length, ini: p.initials,
+    near: links.filter((l) => l.a === p.key || l.b === p.key).map((l) => [l.a === p.key ? l.b : l.a, l.shared] as [string, string[]])
+      .sort((x, y) => y[1].length - x[1].length || pBy[x[0]].name.localeCompare(pBy[y[0]].name)),
+  }])),
+};
+
+const isolated = stories.length - cIds.length;
+const dash: Record<string, string> = { consecuencia: "", persona: "7 5", contexto: "2 5" };
+const short = (t: string, n = 26) => (t.length > n ? t.slice(0, n - 1).trimEnd() + "…" : t);
+const used = cIds.map((id) => byId[id]);
+---
+<ViewShell title="Grafo de conexiones · Historias Innecesarias, en el tiempo" description="Las historias del canal conectadas por hechos concretos: la misma persona, una que llevó a la otra o el mismo momento. También quiénes coinciden en un mismo video." current="grafo" miniData={miniJSON(used)} zoom>
+  <div class="vhead vcompact">
+    <div class="vrow">
+      <h1>Grafo</h1>
+      <span class="seg" role="radiogroup" aria-label="Modo del grafo">
+        <button type="button" role="radio" aria-checked="true" data-mode="p">Personas</button>
+        <button type="button" role="radio" aria-checked="false" data-mode="c">Conexiones</button>
+      </span>
+      <div class="dimsearch">
+        <SearchBar />
+      </div>
+    </div>
+    <div class="vsay" id="g-desc-p">
+      <p><b>¿Quiénes coinciden en un mismo video?</b> Tocá una persona o una línea para ver en cuál, y qué hizo cada una.</p>
+      <details>
+        <summary>Cómo leerlo</summary>
+        <p>Cada círculo es una persona que participa en dos o más videos: son {persons.length}. Una línea une a dos que participan en el mismo video, y es más gruesa cuantos más comparten. Coincidir en un video no quiere decir que tengan una relación entre sí. Las menciones de pasada no cuentan, por ejemplo un nombre escrito en una boleta. Fotos de Wikimedia Commons, con autor y licencia en la ficha de cada persona.</p>
+      </details>
+    </div>
+    <div class="vsay" id="g-desc-c" hidden>
+      <p><b>¿Qué casos se enganchan entre sí?</b> Cada círculo es una historia y cada línea, un hecho concreto que las une.</p>
+      <details>
+        <summary>Cómo leerlo</summary>
+        <p>Sirve para seguir una cadena de una historia a otra. Tocá una historia para verla. Hay {cIds.length} conectadas; en las otras {isolated} todavía no encontramos un hecho concreto que las una con otra.</p>
+      </details>
+    </div>
+    <p id="search-status" role="status" hidden></p>
+  </div>
+
+  <div class="gwrap">
+    <div class="gkey" data-only="c" hidden>
+      <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4h28" stroke="var(--accent)" stroke-width="2.5"/></svg>{REL.consecuencia}</span>
+      <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4h28" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="7 5"/></svg>{REL.persona}</span>
+      <span><svg width="30" height="8" aria-hidden="true"><path d="M1 4h28" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="2 5"/></svg>{REL.contexto}</span>
+    </div>
+    <p class="ghint">Arrastrá para moverte · Ctrl + rueda o pellizco para acercar</p>
+    <FocusButton />
+
+    <div class="vscroll" id="g-p">
+      <svg viewBox={`0 0 ${L2.width} ${L2.height}`} width={L2.width} height={L2.height} data-k0="0.75" data-start={`${Math.round(hubP.x)} ${Math.round(hubP.y)}`} role="img" aria-label="Personas que coinciden en un mismo video">
+        <defs>
+          {persons.map((p) => <clipPath id={`cp-${p.key}`}><circle cx={P[p.key].x} cy={P[p.key].y} r={p.r} /></clipPath>)}
+        </defs>
+        <g class="plinks" stroke="var(--accent)" fill="none">
+          {links.map((l) => (
+            <line data-a={l.a} data-b={l.b} x1={P[l.a].x} y1={P[l.a].y} x2={P[l.b].x} y2={P[l.b].y}
+              stroke-width={Math.min(8, 1.4 + (l.shared.length - 1) * 1.6)} stroke-opacity={Math.min(0.8, 0.32 + (l.shared.length - 1) * 0.18)} />
+          ))}
+        </g>
+        {/* zona ancha e invisible sobre cada línea, para poder tocarla */}
+        <g class="phits">
+          {links.map((l) => (
+            <line data-a={l.a} data-b={l.b} x1={P[l.a].x} y1={P[l.a].y} x2={P[l.b].x} y2={P[l.b].y}>
+              <title>{pBy[l.a].name} y {pBy[l.b].name} participan en {l.shared.map(videoName).join(", ")}</title>
+            </line>
+          ))}
+        </g>
+        {persons.map((p) => {
+          const { x, y } = P[p.key];
+          return (
+            <g class="pnode" data-person={p.key} data-name={p.name} data-stories={p.list.join(" ")} tabindex="0" role="button" aria-label={`${p.name}, participa en ${p.n} videos`}>
+              <circle cx={x} cy={y} r={p.r} fill="var(--island)" />
+              <text x={x} y={y + 6} text-anchor="middle" font-size="18" font-weight="800" class="muted">{p.initials}</text>
+              {p.src && <image href={p.src} x={x - p.r} y={y - p.r} width={p.r * 2} height={p.r * 2} clip-path={`url(#cp-${p.key})`} preserveAspectRatio="xMidYMin slice" />}
+              <circle class="ring" cx={x} cy={y} r={p.r} fill="none" stroke="var(--accent)" stroke-width="2.5" />
+              <text class="halo" text-anchor="middle" font-size="16" font-weight="800">
+                {p.lines.map((line, i) => <tspan x={x} y={y + p.r + 20 + i * 19}>{line}</tspan>)}
+              </text>
+            </g>
+          );
+        })}
+      </svg>
+    </div>
+
+    <div class="vscroll" id="g-c" hidden>
+      <svg viewBox={`0 0 ${L1.width} ${L1.height}`} width={L1.width} height={L1.height} data-k0="0.8" data-start={`${Math.round(hub.x)} ${Math.round(hub.y)}`} role="img" aria-label="Grafo de conexiones entre historias">
+        <defs>
+          <pattern id="veil" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="var(--bg)"/><path d="M0 0v8" stroke="var(--muted)" stroke-width="3" opacity=".5"/></pattern>
+          {N1.map((n) => <clipPath id={`c1-${n.s.id}`}><circle cx={n.x} cy={n.y} r={n.r} /></clipPath>)}
+        </defs>
+        <g class="vlinks" fill="none" stroke="var(--accent)" stroke-width="2.4" opacity=".8">
+          {keptConnections.map((c) => <path d={`M${p1[c.a].x} ${p1[c.a].y}L${p1[c.b].x} ${p1[c.b].y}`} data-a={c.a} data-b={c.b} stroke-dasharray={dash[c.kind] || ""} pathLength={dash[c.kind] ? undefined : 1}>{!byId[c.a].ageRestricted && !byId[c.b].ageRestricted && <title>{c.title}: {c.why}</title>}</path>)}
+        </g>
+        {N1.map((n) => (
+          <g data-sid={n.s.id} tabindex="0" role="button" aria-label={n.s.ageRestricted ? "Restricción de edad" : n.s.title}>
+            {n.s.ageRestricted ? <circle cx={n.x} cy={n.y} r={n.r} fill="url(#veil)" /> :
+              <image href={`https://i.ytimg.com/vi/${n.s.id}/mqdefault.jpg`} x={n.x - n.r * 1.78} y={n.y - n.r} width={n.r * 3.56} height={n.r * 2} clip-path={`url(#c1-${n.s.id})`} preserveAspectRatio="xMidYMid slice" />}
+            <circle cx={n.x} cy={n.y} r={n.r} fill="none" stroke={`var(--c-${n.s.cat})`} stroke-width="3" />
+            <text x={n.x} y={n.y + n.r + 16} text-anchor="middle" font-size="13" font-weight="700" class={`halo${n.s.ageRestricted ? " muted" : ""}`} data-age-title={n.s.ageRestricted ? short(n.s.title) : undefined}>{n.s.ageRestricted ? "Restricción de edad" : short(n.s.title)}</text>
+          </g>
+        ))}
+      </svg>
+    </div>
+
+    <aside class="gpanel" id="g-panel" aria-live="polite" hidden></aside>
+  </div>
+
+  <script type="application/json" id="g-people" set:html={JSON.stringify(panelData).replace(/</g, "\\u003c")} />
+  <script type="application/json" id="cats-data" set:html={JSON.stringify(CATS)} />
+  <script>
+    import "../scripts/graph.ts";
+    import "../scripts/dimsearch.ts";
+  </script>
+</ViewShell>
+
+<style is:global>
+  .gkey, .ghint { position: absolute; z-index: 2; pointer-events: none; font-size: 12px; color: var(--muted); background: color-mix(in srgb, var(--island) 90%, transparent); border: 1px solid var(--island-line); border-radius: 8px; }
+  .gkey { top: 10px; left: 10px; display: grid; gap: 4px; padding: 8px 10px; }
+  .gkey[hidden] { display: none; }
+  .gkey span { display: flex; align-items: center; gap: 8px; }
+  .ghint { bottom: 10px; left: 10px; margin: 0; padding: 6px 10px; }
+  svg text.halo { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+
+  /* modo personas */
+  .phits line { stroke: transparent; stroke-width: 16; pointer-events: stroke; cursor: pointer; }
+  .pnode { cursor: pointer; transition: opacity .18s; }
+  .plinks line { transition: opacity .18s; }
+  .pnode:hover .ring, .pnode:focus-visible .ring { stroke: var(--ink); stroke-width: 4; }
+  .pnode:focus { outline: none; }
+  svg.searching .pnode { opacity: .14; }
+  svg.searching .pnode.hit { opacity: 1; }
+  svg.searching .plinks line:not(.hit) { opacity: .08; }
+  /* persona elegida: quedan ella y quienes coinciden con ella. Son las mismas líneas del grafo completo. */
+  svg.picking .pnode { opacity: .14; }
+  svg.picking .pnode.on { opacity: 1; }
+  svg.picking .pnode.me .ring { stroke: var(--sel); stroke-width: 6; }
+  svg.picking .plinks line { opacity: .06; }
+  svg.picking .plinks line.on { opacity: 1; stroke-opacity: .85; }
+  svg.picking .phits line:not(.on) { pointer-events: none; }
+
+  /* ficha dentro del grafo: no flota sobre la página, así que no queda suelta al scrollear */
+  .gpanel { position: absolute; z-index: 3; top: 10px; left: 10px; bottom: 10px; width: min(360px, calc(100% - 20px)); overflow: auto; display: flex; flex-direction: column; gap: 10px; padding: 14px; background: var(--island); border: 1px solid var(--island-line); border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,.3); }
+  .gpanel[hidden] { display: none; }
+  .gpanel > * { flex: none; }
+  .gpanel .gback { align-self: flex-start; padding: 8px 12px; font: 700 13px/1 var(--f-body); color: var(--ink); background: transparent; border: 1.5px solid var(--island-line); border-radius: 999px; cursor: pointer; }
+  .gpanel .gback:hover { border-color: var(--accent); }
+  .gpanel .ghead-p { display: flex; gap: 12px; align-items: center; }
+  .gpanel .face { position: relative; flex: none; width: 72px; height: 72px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; font-weight: 800; color: var(--muted); border: 2px solid var(--accent); }
+  .gpanel .face img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; }
+  .gpanel h2 { margin: 0; font: 800 19px/1.2 var(--f-display); }
+  .gpanel p { margin: 0; font-size: 13px; line-height: 1.45; color: var(--muted); }
+  .gpanel .gmain, .gpanel .galt { display: block; text-align: center; padding: 10px 12px; border-radius: 8px; font: 700 14px/1.2 var(--f-body); text-decoration: none; border: 1.5px solid var(--accent); }
+  .gpanel .gmain { background: var(--accent); color: var(--on-accent); }
+  .gpanel .galt { color: var(--ink); border-color: var(--island-line); }
+  .gpanel .gacts { display: grid; gap: 8px; }
+  .gpanel h3 { margin: 4px 0 0; font: 800 13px/1.2 var(--f-display); }
+  .gpanel .gnote { margin-top: -6px; font-size: 12px; }
+  .gpair { border: 1px solid var(--island-line); border-radius: 9px; }
+  .gpair > summary { cursor: pointer; display: flex; justify-content: space-between; gap: 8px; align-items: baseline; padding: 8px 10px; font-size: 13px; font-weight: 700; list-style: none; border-radius: 9px; }
+  .gpair > summary::-webkit-details-marker { display: none; }
+  .gpair > summary::before { content: "▸"; color: var(--muted); }
+  .gpair[open] > summary::before { content: "▾"; }
+  .gpair > summary span { flex: 1; }
+  .gpair > summary small { color: var(--muted); font-weight: 400; white-space: nowrap; }
+  .gpair > summary:hover { background: var(--grid); }
+  .gpair > summary:focus-visible { outline: 2px solid var(--accent); }
+  .gwhy { margin: 0 10px 10px; padding-top: 8px; border-top: 1px dashed var(--island-line); display: grid; gap: 4px; }
+  .gwhy a { color: var(--link); font-weight: 700; font-size: 13px; }
+  .gpanel .gwhy p { color: var(--ink); }
+  .gpanel .gwhy p b { color: var(--muted); font-weight: 700; }
+  .gpair .ggo { margin: 0 10px 10px; padding: 6px 10px; font: 700 12px/1 var(--f-body); color: var(--ink); background: var(--grid); border: 0; border-radius: 999px; cursor: pointer; }
+  @media (max-width: 640px) {
+    .gpanel { top: auto; right: 8px; left: 8px; bottom: 8px; width: auto; max-height: 76%; gap: 8px; padding: 10px; }
+    /* en el celular la respuesta a "qué los une" tiene que verse sin scrollear la ficha */
+    .gpanel .face { width: 44px; height: 44px; }
+    .gpanel h2 { font-size: 16px; }
+    .gpanel .gacts { grid-template-columns: 1fr 1fr; }
+    .gpanel .gmain, .gpanel .galt { padding: 8px; font-size: 13px; }
+    .gpanel .gnote { display: none; }
+    .ghint { display: none; }
+    .gkey { font-size: 11px; padding: 6px 8px; }
+    /* con la ficha abierta, los botones de zoom la taparían */
+    body:has(.gpanel:not([hidden])) .vzoom { display: none; }
+  }
+</style>

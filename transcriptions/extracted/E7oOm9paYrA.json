@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "video_id": "E7oOm9paYrA",
+  "video_title": "Historias Innecesarias: Saul Feldman y su arsenal",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0ff75ec40f455f93",
+  "transcript_words": 3665,
+  "seconds": 47.1,
+  "cost_usd_list": null,
+  "input_tokens": 7640,
+  "output_tokens": 5428,
+  "extracted_at": "2026-11-26T20:20:26"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Saúl Feldman y su arsenal",
+  "category": "crimen",
+  "summary": "Un incendio accidental en una vivienda de Montevideo dejó al descubierto el arsenal clandestino más grande en la historia de Uruguay. Al intentar ser interrogado, el dueño de las armas, un reservado contador, abatió a un policía y resistió atrincherado durante horas hasta morir en un violento tiroteo.",
+  "start": {
+   "value": "2009-10-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "31 de octubre de 2009 Uruguay por la madrugada se originó un incendio en una vivienda ubicada en la calle elv Al 4210 en el barrio de aires puros."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "20:09",
+    "quote": "tiempo después la causa volvió a ser archivada."
+   }
+  },
+  "end_label": "archivo definitivo de la causa",
+  "places": [
+   {
+    "name": "Barrio Aires Puros",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Shangrilá",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Saúl Feldman Zerman",
+    "role": "propietario del arsenal clandestino que abatió a un agente policial y murió tras resistir atrincherado",
+    "evidence": {
+     "t": "03:05",
+     "quote": "se pudo conocer la identidad del dueño de la propiedad saul feldman serman quien se encontraba en otra casa que tenía en shangrilá."
+    }
+   },
+   {
+    "name": "Jorge Díaz",
+    "role": "juez penal especializado en crimen organizado a cargo de la investigación",
+    "evidence": {
+     "t": "02:04",
+     "quote": "se comunicó con el juez de turno en crimen organizado Jorge Díaz quien le ordenó que se asegurara el perímetro."
+    }
+   },
+   {
+    "name": "Fernando Rivero",
+    "role": "comisario de la seccional 12 que intervino inicialmente tras el reporte de los bomberos",
+    "evidence": {
+     "t": "01:33",
+     "quote": "se contactaron en cambio con Fernando Rivero el comisario de la seccional do en ese momento saltándose la cadena de Mando."
+    }
+   },
+   {
+    "name": "Alfredo Clavijo Araujo",
+    "role": "comandante del agrupamiento GEO que dirigió el ingreso al búnker de Feldman",
+    "evidence": {
+     "t": "08:21",
+     "quote": "el comandante del agrupamiento Geo el entonces Teniente primero Alfredo clavijo Araujo Establece que luego del uso de cargas explosivas logró ingresar."
+    }
+   },
+   {
+    "name": "Ricardo Percivale",
+    "role": "fiscal penal del caso",
+    "evidence": {
+     "t": "09:53",
+     "quote": "Por otro lado el fiscal fue el Dr Ricardo percivale en 11 meses se produjo la declaración testimonial de 86 testigos."
+    }
+   },
+   {
+    "name": "Jorge Batlle",
+    "role": "expresidente de Uruguay que declaró como testigo y acusó a referentes del MPP de vinculación con el arsenal",
+    "evidence": {
+     "t": "10:23",
+     "quote": "se produjo la declaración testimonial de 86 testigos incluyendo [...] y hasta el expresidente Jorge Valle."
+    }
+   },
+   {
+    "name": "Héctor Amodio Pérez",
+    "role": "exguerrillero de Tupamaros que afirmó haber instruido a Feldman en el manejo de armas durante la década de 1960",
+    "evidence": {
+     "t": "04:06",
+     "quote": "amodio Pérez perteneciente a la organización guerrillera de izquierda tupamaros declaró haberlo entrenado Durante los años 60."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Atentado con paquete bomba a Miriam Mazzeo (2009)",
+    "relation": "hecho ocurrido dos semanas antes que se investigó por un instructivo para fabricar explosivos hallado en poder de Feldman",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:21",
+     "quote": "un paquete bomba había matado a Miriam maso Soto una docente de pronto habrá un video al respecto para explayar más sobre ese caso."
+    }
+   },
+   {
+    "subject": "Toma del Centro de Instrucción de la Marina por Tupamaros (1970)",
+    "relation": "asalto guerrillero investigado como posible procedencia histórica de parte de las armas halladas",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:29",
+     "quote": "se comenzó a especular que las armas halladas eran algunas que fueron robadas en el centro de instrucción de la Marina en 1970 cuando el mln copó el lugar."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe 'Jorge Valle' por Jorge Batlle, 'Miriam maso Soto' por Miriam Mazzeo Soto, 'calle elv' por calle Elba, y 'seccional do' por seccional 12. La causa se archivó inicialmente en diciembre de 2010, pero tras su reapertura se archivó de forma definitiva sin precisar fecha exacta en el video.",
+  "status": "sin_resolver",
+  "status_note": "La causa judicial concluyó archivada sin lograr determinar el origen de las armas ni las conexiones de Feldman con terceros u organizaciones.",
+  "mentioned_people": [
+   {
+    "name": "José Mujica",
+    "context": "candidato presidencial del Frente Amplio emplazado por Jorge Batlle durante la campaña electoral"
+   },
+   {
+    "name": "Luis Alberto Lacalle",
+    "context": "candidato presidencial que competía en el balotaje de 2009 contra José Mujica"
+   },
+   {
+    "name": "Julio Marenales",
+    "context": "dirigente tupamaro emplazado por Batlle que respondió públicamente con una parodia"
+   },
+   {
+    "name": "José Paulo Vieira de Mello",
+    "context": "narcotraficante detenido cuya posible vinculación con Feldman fue investigada y descartada"
+   }
+  ]
+ }
+}

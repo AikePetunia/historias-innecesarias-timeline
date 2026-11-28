@@ -1,0 +1,180 @@
+{
+ "meta": {
+  "video_id": "nFna3BNxr2A",
+  "video_title": "Historias Innecesarias: La tragedia de los Andes - Historia Completa (La Sociedad de la Nieve)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7ce15709d5658c69",
+  "transcript_words": 4027,
+  "seconds": 21.6,
+  "cost_usd_list": null,
+  "input_tokens": 7937,
+  "output_tokens": 2910,
+  "extracted_at": "2026-11-26T20:42:48"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La tragedia de los Andes",
+  "category": "catastrofe",
+  "summary": "En octubre de 1972, un avión militar uruguayo que transportaba a un equipo de rugby y sus allegados se estrelló en la cordillera de los Andes. Tras suspenderse la búsqueda oficial, los sobrevivientes soportaron temperaturas extremas, aludes y la falta total de alimento recurriendo a los cuerpos de los fallecidos, hasta que dos de ellos lograron cruzar las montañas a pie y conseguir auxilio.",
+  "start": {
+   "value": "1972-10-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:00",
+    "quote": "Por la tarde del 13 de octubre de 1972 el avión volvió a despegar hacia Santiago de Chile."
+   }
+  },
+  "end": {
+   "value": "1972-12-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "18:01",
+    "quote": "El 22 de diciembre Parrado subió a uno de los helicópteros... Al otro día los restantes fueron rescatados y atendidos rápidamente."
+   }
+  },
+  "end_label": "rescate de los sobrevivientes",
+  "places": [
+   {
+    "name": "Cordillera de los Andes",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Fernando",
+    "region": "O'Higgins",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Mendoza",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Julio César Ferradas",
+    "role": "piloto del vuelo 571 de la Fuerza Aérea Uruguaya",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Incluidos el piloto Julio César Cerrados y el copiloto Dante y la Curará."
+    }
+   },
+   {
+    "name": "Dante Lagurara",
+    "role": "copiloto del avión",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Y el copiloto Dante y la Curará, sin embargo por el mal tiempo tuvieron que aterrizar en Mendoza."
+    }
+   },
+   {
+    "name": "Fernando Parrado",
+    "role": "sobreviviente que caminó diez días a través de la cordillera para pedir ayuda",
+    "evidence": {
+     "t": "12:25",
+     "quote": "Canessa y Parrado siguieron caminando hacia el oeste ya que recordemos pensaban que estaba en el territorio chileno."
+    }
+   },
+   {
+    "name": "Roberto Canessa",
+    "role": "sobreviviente que cruzó la cordillera junto a Parrado en busca de rescate",
+    "evidence": {
+     "t": "12:25",
+     "quote": "Canessa y Parrado siguieron caminando hacia el oeste ya que recordemos pensaban que estaba en el territorio chileno."
+    }
+   },
+   {
+    "name": "Antonio Vizintín",
+    "role": "sobreviviente que inició la expedición final y regresó al fuselaje tras lesionarse",
+    "evidence": {
+     "t": "12:25",
+     "quote": "Sin embargo a los dos días Vicentín se lesionó y volvió al avión pero antes decidió dejar sus raciones de comida."
+    }
+   },
+   {
+    "name": "Sergio Catalán",
+    "role": "arriero chileno que encontró a los sobrevivientes y alertó a las autoridades",
+    "evidence": {
+     "t": "13:26",
+     "quote": "Ese hombre era Sergio Catalán, un arriero que había llevado a su ganado a pastar."
+    }
+   },
+   {
+    "name": "Roy Harley",
+    "role": "sobreviviente que rescató compañeros durante el alud y fotografió la estadía",
+    "evidence": {
+     "t": "05:10",
+     "quote": "También en ese segundo día uno de los jugadores, Roy Harley, encontró su cámara de fotos."
+    }
+   },
+   {
+    "name": "Marcelo Pérez del Castillo",
+    "role": "capitán del equipo de rugby, fallecido durante la avalancha",
+    "evidence": {
+     "t": "10:19",
+     "quote": "Lamentablemente ocho personas fallecieron por el alud, entre ellos Marcelo Pérez, el capitán del equipo."
+    }
+   },
+   {
+    "name": "Numa Turcatti",
+    "role": "último sobreviviente en fallecer antes del rescate",
+    "evidence": {
+     "t": "11:53",
+     "quote": "El 11 de diciembre, el día 60, falleció la víctima número 29, Numa Turcatti."
+    }
+   },
+   {
+    "name": "Javier Methol",
+    "role": "sobreviviente",
+    "evidence": {
+     "t": "21:06",
+     "quote": "En junio de 2015 falleció uno de los sobrevivientes, Javier Methol."
+    }
+   },
+   {
+    "name": "Arturo Nogueira",
+    "role": "pasajero fallecido en la montaña a causa de gangrena",
+    "evidence": {
+     "t": "11:53",
+     "quote": "A mediados de noviembre fallecieron dos pasajeros más, Arturo No 20 y Rafael Echevarren, ambos tenían gangrena."
+    }
+   },
+   {
+    "name": "Rafael Echavarren",
+    "role": "pasajero fallecido en la montaña a causa de gangrena",
+    "evidence": {
+     "t": "11:53",
+     "quote": "Fallecieron dos pasajeros más, Arturo No 20 y Rafael Echevarren, ambos tenían gangrena."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "¡Viven! (Piers Paul Read)",
+    "evidence": {
+     "t": "20:35",
+     "quote": "Sobre esta historia se publicaron unos 13 libros, de los cuales el primero, Viven, fue hecho película en 1993."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "¡Viven! (1993)",
+    "evidence": {
+     "t": "20:35",
+     "quote": "De los cuales el primero, Viven, fue hecho película en 1993."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "La transcripción automática alteró varios nombres propios: 'Julio César Cerrados' por Ferradas; 'Dante y la Curará' por Dante Lagurara; 'Arturo No 20' por Arturo Nogueira; 'Echevarren' por Echavarren; 'Vicentín' por Vizintín.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

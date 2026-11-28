@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "video_id": "zEb1fT-WP1c",
+  "video_title": "El otro ROBO DEL SIGLO (Mario Fendrich)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "295cc631ae7ecc3f",
+  "transcript_words": 1559,
+  "seconds": 21.0,
+  "cost_usd_list": null,
+  "input_tokens": 4736,
+  "output_tokens": 2569,
+  "extracted_at": "2026-11-26T20:54:04"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El robo de Mario Fendrich al Banco Nación",
+  "category": "crimen",
+  "summary": "En 1994, el subtesorero Mario Fendrich sustrajo más de tres millones de pesos de la sucursal del Banco Nación en Santa Fe tras alterar el temporizador de la bóveda. Tras permanecer prófugo durante más de tres meses, se entregó a la justicia y fue sentenciado a prisión, llevándose a la tumba el paradero del botín.",
+  "start": {
+   "value": "1994-09-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "El viernes 23 de septiembre de 1994 mario le dijo a su mujer que se iba a ir a pescar después del trabajo así que la saludó salió de su casa y se fue para el banco."
+   }
+  },
+  "end": {
+   "value": "1996-11-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:34",
+    "quote": "El 12 de noviembre de 1996 lo condenaron a 8 años de prisión más precisamente a 8 años 2 meses y 15 días de prisión."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Santa Fe",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cuba",
+    "region": "Cuba",
+    "country": "Cuba",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Mario Fendrich",
+    "role": "subtesorero del Banco Nación y autor del robo",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Él es Mario Fendrich y trabajaba en el Banco Nación de Santa Fe como subtesorero y era algo así como el empleado ejemplar."
+    }
+   },
+   {
+    "name": "Juan José Sagardía",
+    "role": "tesorero del Banco Nación y superior de Fendrich",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Su superior Juan José Sagardía estaba de licencia en un viaje por un congreso y Mario le dejó una nota escrita por su puño y letra dentro de la bóveda."
+    }
+   },
+   {
+    "name": "Rogelio Picazzo",
+    "role": "amigo de Fendrich investigado como presunto ideólogo del robo",
+    "evidence": {
+     "t": "04:34",
+     "quote": "Un amigo de Mario llamado Rogelio Picazzo estuvo acusado de ser el ideólogo de este plan pero finalmente se demostró que eso era mentira."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Récord Guinness al mayor robo individual e incruento de la historia criminal",
+    "evidence": {
+     "t": "07:05",
+     "quote": "Mario entró en el libro de récord Guinness por llevar a cabo el mayor robo individual e incruento, que quiere decir que no fue cruel, que no se derramó sangre."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Robo al Banco Río de Acassuso (2006)",
+    "relation": "Citado como el caso más célebre denominado 'el robo del siglo' en Argentina y comparado por la empatía popular que despertaron los asaltantes.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Si hoy en día hablamos del robo del siglo automáticamente pensamos en el robo al banco Río de Acassuso cuya historia ya conté en otro video."
+    }
+   }
+  ],
+  "doubts": "El narrador dice en [06:35] que Fendrich sufrió un ACV y falleció en 'diciembre del 2008', cuando en realidad su muerte en Cuba ocurrió en diciembre de 2018 (a los 77 años). En el subtítulo se lee 'mario friend' por Mario Fendrich y 'sufrió una sede' por 'sufrió un ACV'.",
+  "status": "resuelto",
+  "status_note": "Fendrich se entregó, confesó y fue condenado a más de 8 años de prisión en 1996, aunque el dinero sustraído nunca fue hallado.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Monzón",
+    "context": "boxeador y femicida santafesino cuya muerte en un accidente en enero de 1995 motivó a Fendrich a elegir esa fecha para entregarse buscando pasar desapercibido"
+   }
+  ]
+ }
+}

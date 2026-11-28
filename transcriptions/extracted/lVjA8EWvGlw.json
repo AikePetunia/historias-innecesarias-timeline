@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "video_id": "lVjA8EWvGlw",
+  "video_title": "Historias Innecesarias: Caso de Solange Grabenheimer",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ffb8f3105884084e",
+  "transcript_words": 2605,
+  "seconds": 22.7,
+  "cost_usd_list": null,
+  "input_tokens": 6108,
+  "output_tokens": 2934,
+  "extracted_at": "2026-11-26T20:45:28"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso de Solange Grabenheimer",
+  "category": "crimen",
+  "summary": "Solange Grabenheimer fue asesinada en el departamento que compartía con su amiga de la infancia en Vicente López. La investigación judicial se concentró casi con exclusividad en su compañera de vivienda, basándose en cuestionadas estimaciones periciales de la hora de muerte, hasta que la causa llegó a juicio y concluyó en absolución.",
+  "start": {
+   "value": "2007-01-10",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:34",
+    "quote": "determinó que Solange murió entre 18 y 24 horas antes del hallazgo, es decir aproximadamente entre la 1 y las 7 de la mañana de ese 10 de enero."
+   }
+  },
+  "end": {
+   "value": "2013",
+   "precision": "año",
+   "evidence": {
+    "t": "14:28",
+    "quote": "Finalmente en 2013 la Sala 3 de la Cámara de Casación bonaerense confirmó el fallo. Finalmente Lucila fue declarada como inocente."
+   }
+  },
+  "end_label": "confirmación judicial de la absolución",
+  "places": [
+   {
+    "name": "Vicente López",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Isidro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Solange Grabenheimer",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Año 2007, Solange Grabenheimer y Lucila Frend eran grandes amigas y por eso vivían hace varios años juntas en un departamento en Vicente López."
+    }
+   },
+   {
+    "name": "Lucila Frend",
+    "role": "compañera de departamento de la víctima, imputada y absuelta por el crimen",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Solange Grabenheimer y Lucila Frend eran grandes amigas y por eso vivían hace varios años juntas en un departamento en Vicente López."
+    }
+   },
+   {
+    "name": "Santiago Abramovich",
+    "role": "novio de la víctima que halló el cuerpo",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Solange le envió un mensaje de texto a su novio Santiago Abramovich donde le decía que ya había llegado al departamento."
+    }
+   },
+   {
+    "name": "Eugenio Aranda",
+    "role": "médico forense que examinó la escena del crimen y estimó la hora de muerte",
+    "evidence": {
+     "t": "02:33",
+     "quote": "El primero en llegar a la escena después de Lucila y Santiago por supuesto fue el forense Eugenio Aranda."
+    }
+   },
+   {
+    "name": "Alejandro Guevara",
+    "role": "fiscal de la causa que acusó a Lucila Frend",
+    "evidence": {
+     "t": "05:37",
+     "quote": "La hipótesis en primer lugar planteada por el fiscal Guevara comenzó a tomar cada vez más impulso con los medios."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Acusada (2018)",
+    "evidence": {
+     "t": "14:58",
+     "quote": "En 2018 el caso volvió a salir a la luz a raíz del estreno de la película Acusada que, si bien se aclaró que no está basada en el caso, tiene algunas similitudes."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso María Marta García Belsunce",
+    "relation": "Caso criminal argentino citado por la condena social previa y las semejanzas en las sospechas sobre el entorno íntimo y el comportamiento del duelo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:38",
+     "quote": "Y a estas alturas es casi imposible no pensar en casos similares como García Belsunce o Lindy Chamberlain."
+    }
+   },
+   {
+    "subject": "Caso Lindy Chamberlain",
+    "relation": "Caso judicial internacional citado como paralelismo donde la opinión pública prejuzgó la culpabilidad de una persona por no reaccionar con el dolor esperado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:38",
+     "quote": "Y a estas alturas es casi imposible no pensar en casos similares como García Belsunce o Lindy Chamberlain."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe incorrectamente 'lucy la frente' por Lucila Frend. El fiscal es Alejandro Guevara, identificado solo como fiscal Guevara en la narración.",
+  "status": "sin_resolver",
+  "status_note": "Lucila Frend fue absuelta de forma definitiva por falta de pruebas y el autor material del asesinato nunca fue identificado.",
+  "mentioned_people": [
+   {
+    "name": "Roberto Damboriana",
+    "context": "abogado de la familia Grabenheimer mencionado durante los alegatos por sus declaraciones en televisión"
+   }
+  ]
+ }
+}

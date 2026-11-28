@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "video_id": "X40dOSXTsh0",
+  "video_title": "El EXPERIMENTO de la BALSA del...¿SEXO?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2fbf89fa3f67a425",
+  "transcript_words": 1408,
+  "seconds": 19.5,
+  "cost_usd_list": null,
+  "input_tokens": 4566,
+  "output_tokens": 2396,
+  "extracted_at": "2026-11-26T20:49:23"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El experimento de la balsa Acali",
+  "category": "ciencia",
+  "summary": "El científico hispano-mexicano Santiago Genovés diseñó un controvertido experimento para estudiar la violencia humana, encerrando a once personas de diversos orígenes en una precaria balsa para cruzar el Atlántico. A pesar de los intentos del investigador por generar conflictos y del sensacionalismo de la prensa que bautizó la nave como 'la balsa del sexo', los tripulantes lograron convivir pacíficamente.",
+  "start": {
+   "value": "1973-03-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:34",
+    "quote": "el 13 de marzo de 1973 la balsa fue arrastrada hasta el mar abierto y quedó ahí flotando rumbo a su destino"
+   }
+  },
+  "end": {
+   "value": "1973",
+   "precision": "año",
+   "evidence": {
+    "t": "05:08",
+    "quote": "finalmente y después de 101 días cruzó el atlántico y cumplió su objetivo"
+   }
+  },
+  "end_label": "fin de la expedición",
+  "places": [
+   {
+    "name": "Océano Atlántico",
+    "region": "",
+    "country": "",
+    "main": true
+   },
+   {
+    "name": "Cozumel",
+    "region": "Quintana Roo",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Santiago Genovés",
+    "role": "antropólogo y director del experimento",
+    "evidence": {
+     "t": "00:00",
+     "quote": "santiago genovés un científico español exiliado en méxico que se había dedicado siempre a estudiar el comportamiento violento en el ser humano"
+    }
+   },
+   {
+    "name": "Maria Björnstam",
+    "role": "capitana de la balsa",
+    "evidence": {
+     "t": "02:02",
+     "quote": "decidió nombrar como capitana maría voz rumano una sueca de 30 años y además le dio los roles más importantes a las mujeres"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción menciona el inicio de la expedición el 13 de marzo de 1973, aunque históricamente la balsa Acali zarpó el 13 de mayo de 1973. Además, el subtitulado automático deforma el apellido de la capitana sueca Maria Björnstam como 'maría voz rumano'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

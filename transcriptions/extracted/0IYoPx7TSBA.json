@@ -1,0 +1,132 @@
+{
+ "meta": {
+  "video_id": "0IYoPx7TSBA",
+  "video_title": "Historias Innecesarias: Vacas Mutiladas (Chupacabras - OVNIS)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5d79deae65be032c",
+  "transcript_words": 2762,
+  "seconds": 17.2,
+  "cost_usd_list": null,
+  "input_tokens": 6420,
+  "output_tokens": 2151,
+  "extracted_at": "2026-11-26T20:34:21"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La ola de vacas mutiladas en Argentina",
+  "category": "curiosidad",
+  "summary": "En medio de una profunda crisis socioeconómica en 2002, la aparición de cientos de animales de campo con cortes aparentemente quirúrgicos desató una histeria colectiva en Argentina. Entre teorías sobre ovnis y el mítico chupacabras, la cobertura televisiva alimentó el misterio hasta la llegada de una explicación científica oficial.",
+  "start": {
+   "value": "2002-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "01:01",
+    "quote": "Todo comenzó en abril 2002 cuando se registraron los primeros casos en la localidad de Salliqueló."
+   }
+  },
+  "end": {
+   "value": "2002",
+   "precision": "año",
+   "evidence": {
+    "t": "14:25",
+    "quote": "Finalmente después de varias investigaciones, el SENASA, el Servicio Nacional de Sanidad y Calidad Agroalimentaria, dio su veredicto."
+   }
+  },
+  "end_label": "informe oficial del SENASA",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Salliqueló",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "General Pico",
+    "region": "La Pampa",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Fabio Zerpa",
+    "role": "ufólogo que rechazó la conclusión oficial del SENASA",
+    "evidence": {
+     "t": "16:28",
+     "quote": "Fabio Zerpa, conocido ufólogo argentino, fue uno de los primeros en manifestarse en contra de la investigación."
+    }
+   },
+   {
+    "name": "Alberto Pariani",
+    "role": "médico veterinario de la Universidad Nacional de La Pampa que analizó restos de animales",
+    "evidence": {
+     "t": "12:22",
+     "quote": "Creo que debe estar el doctor Alberto Pariani que es también médico veterinario."
+    }
+   },
+   {
+    "name": "Óscar González Quevedo",
+    "role": "sacerdote jesuita y parapsicólogo que sostenía la hipótesis de engaños humanos",
+    "evidence": {
+     "t": "12:53",
+     "quote": "Esta última hipótesis era defendida por el padre González Quevedo."
+    }
+   },
+   {
+    "name": "Kenneth Rommel",
+    "role": "agente del FBI asignado en 1979 para investigar mutilaciones de ganado en EE. UU.",
+    "evidence": {
+     "t": "04:05",
+     "quote": "Y el agente designado fue Kenneth Rommel y aceptó el caso antes de retirarse después de haber estado 28 años trabajando."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Species (1995)",
+    "evidence": {
+     "t": "11:18",
+     "quote": "En el verano de 1995 se estrenó en ese país la película Species, donde la protagonista casualmente era muy similar a las posteriores descripciones del supuesto chupacabras."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Giselle Rímolo",
+    "relation": "Noticia policial y mediática que en 2002 desplazó la atención pública de las vacas mutiladas en los canales de televisión.",
+    "self_reference": true,
+    "evidence": {
+     "t": "17:00",
+     "quote": "Otras noticias comenzaron a ganar lugar en pantalla por aquellos años, como por ejemplo el caso Rímolo, recientemente comentado en este canal."
+    }
+   },
+   {
+    "subject": "Investigación del FBI sobre mutilaciones de ganado (1979)",
+    "relation": "Antecedente en Nuevo México en el que las autoridades descartaron causas paranormales y atribuyeron las mutilaciones a depredadores naturales.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:05",
+     "quote": "Fue justamente por los casos en ese lugar que el FBI decidió en 1979 realizar una investigación y el agente designado fue Kenneth Rommel."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deforma varios topónimos rurales bonaerenses y pampeanos (por ejemplo 'la ubu' en 01:33, probablemente Uriburu; 'la troca' en 01:33; o 'dos reis' en 15:26, probablemente Coronel Dorrego).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Samuel Chiche Gelblung",
+    "context": "Conductor de televisión que realizaba móviles en vivo sobre los análisis forenses a las vacas mutiladas."
+   }
+  ]
+ }
+}

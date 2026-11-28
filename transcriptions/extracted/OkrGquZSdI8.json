@@ -1,0 +1,230 @@
+{
+ "meta": {
+  "video_id": "OkrGquZSdI8",
+  "video_title": "Actualización de Historias Innecesarias (Puch - Yuyo Barragan - Piñel y más)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6abad424313d83fc",
+  "transcript_words": 1931,
+  "seconds": 30.2,
+  "cost_usd_list": null,
+  "input_tokens": 5188,
+  "output_tokens": 4111,
+  "extracted_at": "2026-11-26T20:44:37"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Actualización de Historias Innecesarias",
+  "category": "otro",
+  "summary": "Damián Kuc presenta una recopilación de novedades, datos adicionales y testimonios enviados por seguidores sobre varios casos tratados previamente en el canal. Incluye detalles inéditos sobre Raúl Piñel, reclusos de Sierra Chica, cameos en la película del Robo del Siglo, el hacker Yuyo Barragán, disturbios en el recital de los Ramones y declaraciones recientes de Robledo Puch.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "toda esa gente me empezó a aportar información nueva y antes de que esa información quede olvidada o perdida en algún word en mi computadora decido volcarla en un vídeo."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "10:56",
+    "quote": "a medida que los vayan encontrando los iré subiendo porque me parece relevante para gente que ha visto esos vídeos."
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "Raúl Piñel",
+    "role": "homicida internado en un neuropsiquiátrico tras asesinar a su padre",
+    "evidence": {
+     "t": "01:01",
+     "quote": "este muchacho asesinó y se comió a su padre y pasaron dos cosas."
+    }
+   },
+   {
+    "name": "Pelado Maradona",
+    "role": "exrecluso partícipe del motín de Sierra Chica vuelto a detener en 2020",
+    "evidence": {
+     "t": "02:33",
+     "quote": "el pelao maradona un recluso que se hizo bastante conocido entre sus compañeros por justamente jugar al fútbol con la cabeza de uno de los muertos en el motín bueno en julio de 2020 lo volvieron a detener."
+    }
+   },
+   {
+    "name": "Fernando Araujo",
+    "role": "ideólogo del robo al Banco Río que realiza un cameo en su adaptación cinematográfica",
+    "evidence": {
+     "t": "03:04",
+     "quote": "fernando araújo quien planeó todo aparece en la película disfrazado de repartidor de pizza."
+    }
+   },
+   {
+    "name": "Sebastián García Bolster",
+    "role": "partícipe del robo al Banco Río que realiza un cameo en la película",
+    "evidence": {
+     "t": "03:04",
+     "quote": "sebastián garcía bolster alias 'el ingeniero' aparece al principio de la película en la escena de peretti y franchela."
+    }
+   },
+   {
+    "name": "Ariel Winograd",
+    "role": "director de la película El robo del siglo",
+    "evidence": {
+     "t": "03:34",
+     "quote": "me habló nada más y nada menos que ariel winograd que es básicamente el director de la película."
+    }
+   },
+   {
+    "name": "Rubén Alberto de la Torre",
+    "role": "partícipe del robo al Banco Río con un cameo en la película",
+    "evidence": {
+     "t": "03:34",
+     "quote": "beto de la torre también hace un cambio de la película y aparece pidiéndole los papeles a beto de la torre."
+    }
+   },
+   {
+    "name": "Miguel Sileo",
+    "role": "negociador del Grupo Halcón durante el robo al Banco Río",
+    "evidence": {
+     "t": "03:34",
+     "quote": "miguel si leo el negociador de la historia real aparece en la película haciendo un pequeño cambio."
+    }
+   },
+   {
+    "name": "José Teruggi",
+    "role": "líder de la organización coercitiva Luz",
+    "evidence": {
+     "t": "04:04",
+     "quote": "josé teruggi era uno de los líderes justamente de esta organización."
+    }
+   },
+   {
+    "name": "Julio Barragán",
+    "role": "hacker argentino sobre quien se aportan nuevas anécdotas",
+    "evidence": {
+     "t": "04:35",
+     "quote": "relacionado al uso barragán el primer hacker argentino."
+    }
+   },
+   {
+    "name": "Juan Manuel Núñez",
+    "role": "fanático entrevistado tras los disturbios por entradas de los Ramones en 1996",
+    "evidence": {
+     "t": "06:39",
+     "quote": "ese chico se llama juan manuel núñez hoy en día tiene 42 años y me logré contactar con él."
+    }
+   },
+   {
+    "name": "Carlos Eduardo Robledo Puch",
+    "role": "múltiple homicida que concedió una entrevista radial solicitando su muerte",
+    "evidence": {
+     "t": "09:21",
+     "quote": "robledo puch hace muy pocos días dio una entrevista telefónica a una radio de la plata donde volvió a insistir con algo que también mencionó en el vídeo que es que básicamente quiere morir."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "El robo del siglo (2020)",
+    "evidence": {
+     "t": "03:04",
+     "quote": "en relación al vídeo el robo del siglo no es tanto una actualización del caso sino más bien algo relacionado a la película."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso de Raúl Piñel",
+    "relation": "El autor actualiza el estado de internación y testimonios sobre la detención del homicida tras su video anterior.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:01",
+     "quote": "empezamos a mi parecer con la actualización más fuerte que es la relacionada al caso de raúl piñel también conocido como el caníbal lecter argentino."
+    }
+   },
+   {
+    "subject": "Motín de Sierra Chica (1996)",
+    "relation": "Informa sobre la posterior detención por drogas de uno de los reclusos mencionados en el informe previo.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:33",
+     "quote": "en relación al vídeo del motín de sierra chica también conocido como el motín de los doce apóstoles si lo viste seguramente te acuerdas del pelao maradona."
+    }
+   },
+   {
+    "subject": "Robo al Banco Río de Acassuso (2006)",
+    "relation": "Aporta datos de color sobre los cameos de los delincuentes reales y el negociador en el filme sobre el asalto.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:04",
+     "quote": "tema número 3 en relación al vídeo el robo del siglo no es tanto una actualización del caso sino más bien algo relacionado a la película."
+    }
+   },
+   {
+    "subject": "Secta Luz",
+    "relation": "Menciona rumores sobre el supuesto fallecimiento o desaparición de uno de sus líderes tras el video emitido.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:04",
+     "quote": "ahora vamos con un vídeo un poco más reciente el de la organización coercitiva luz."
+    }
+   },
+   {
+    "subject": "Caso de Yuyo Barragán",
+    "relation": "Comparte testimonios de allegados del hacker sobre sus últimos años de vida tras la publicación de su biografía.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:35",
+     "quote": "porque es relacionado al uso barragán el primer hacker argentino un vídeo que pensé que no iba a tener éxito."
+    }
+   },
+   {
+    "subject": "Disturbios por las entradas de Ramones y Coca-Cola (1996)",
+    "relation": "Incluye el testimonio de uno de los protagonistas de los disturbios vistos en el informe sobre la visita de la banda.",
+    "self_reference": true,
+    "evidence": {
+     "t": "06:07",
+     "quote": "otro tema vídeo sobre la visita de los ramones argentina y esa fallida campaña publicitaria de las tapitas de cocacola a cambio de entrada."
+    }
+   },
+   {
+    "subject": "Crímenes de Carlos Robledo Puch",
+    "relation": "Comenta una entrevista telefónica reciente dada por el recluso a una radio platense.",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:21",
+     "quote": "y por último tema robledo puch hace muy pocos días dio una entrevista telefónica a una radio de la plata."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Guillermo Francella",
+    "context": "Actor coprotagonista de la película El robo del siglo."
+   },
+   {
+    "name": "Diego Peretti",
+    "context": "Actor coprotagonista de la película El robo del siglo."
+   },
+   {
+    "name": "Freddie Mercury",
+    "context": "Músico británico con quien Yuyo Barragán afirmaba haber tenido un amorío."
+   },
+   {
+    "name": "René Favaloro",
+    "context": "Médico cardiólogo argentino mencionado por Robledo Puch como referencia de suicidio con un disparo al corazón."
+   },
+   {
+    "name": "Jorge Ibáñez",
+    "context": "Primer cómplice delictivo de Robledo Puch, a quien este responsabiliza de las muertes."
+   }
+  ]
+ }
+}

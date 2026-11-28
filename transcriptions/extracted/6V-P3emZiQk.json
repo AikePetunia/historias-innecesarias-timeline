@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "video_id": "6V-P3emZiQk",
+  "video_title": "Historias Innecesarias: Pablo Damian Grottini",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ef73e6c1d7237273",
+  "transcript_words": 3078,
+  "seconds": 19.6,
+  "cost_usd_list": null,
+  "input_tokens": 6729,
+  "output_tokens": 2283,
+  "extracted_at": "2026-11-26T20:29:38"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Pablo Damián Grottini",
+  "category": "crimen",
+  "summary": "Un empleado de una funeraria de Ramallo queda bajo sospecha tras la muerte repentina de su hermano, su hija adoptiva y su madre en el mismo hospital entre 2019 y 2022. La investigación judicial se activa al detectarse maniobras irregulares con los sueros y búsquedas comprometedoras en su computadora.",
+  "start": {
+   "value": "2019-07",
+   "precision": "mes",
+   "evidence": {
+    "t": "02:02",
+    "quote": "Julio de 2019, una de las primeras situaciones que padeció la familia fue la muerte de Germán Grottini."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "17:27",
+    "quote": "Actualmente, al momento de la publicación de este video, la investigación continúa abierta."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Ramallo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Nicolás de los Arroyos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Pablo Damián Grottini",
+    "role": "acusado por el triple homicidio calificado de su hermano, su hija y su madre",
+    "evidence": {
+     "t": "00:00",
+     "quote": "La historia de Pablo Damián Grottini, apodado hasta ahora sin mucho fundamento como el asesino serial de Ramallo."
+    }
+   },
+   {
+    "name": "Germán Grottini",
+    "role": "hermano del acusado, fallecido en el hospital en 2019",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Una de las primeras situaciones que padeció la familia fue la muerte de Germán Grottini, un joven que todos definieron en el pueblo como sano."
+    }
+   },
+   {
+    "name": "Ailén Grottini",
+    "role": "hija adoptiva de diez años del acusado, fallecida en 2021",
+    "evidence": {
+     "t": "05:06",
+     "quote": "En julio de 2021 Pablo Damián perdería un integrante más de su familia: su hija Ailén, de 10 años."
+    }
+   },
+   {
+    "name": "Teresita Noemí Di Martino",
+    "role": "madre del acusado, fallecida en 2022",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Llegó a su trabajo y dijo que su madre, Teresita Noemí de 61 años, había muerto en el hospital San Felipe."
+    }
+   },
+   {
+    "name": "María Belén Baños",
+    "role": "fiscal de la UFI N° 12 de San Nicolás a cargo de la causa",
+    "evidence": {
+     "t": "08:44",
+     "quote": "Fue recibida por la UFI número 12 de San Nicolás a cargo de María Belén Baños. De esa manera el cuerpo de Teresita quedó en manos de la justicia."
+    }
+   },
+   {
+    "name": "Jorge Ingrata",
+    "role": "abogado defensor de Pablo Grottini",
+    "evidence": {
+     "t": "11:50",
+     "quote": "Grottini fue y es defendido por el abogado Jorge Ingrata. Este aseguró que todo lo que hay en la causa son indicios y no pruebas contundentes."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción menciona 'barrio naya', correspondiente al barrio Naya en Ramallo.",
+  "status": "en_curso",
+  "status_note": "Al momento del video, la causa se encontraba en etapa de instrucción con Grottini detenido e imputado por homicidio agravado.",
+  "mentioned_people": []
+ }
+}

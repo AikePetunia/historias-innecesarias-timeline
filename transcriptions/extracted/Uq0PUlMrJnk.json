@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "video_id": "Uq0PUlMrJnk",
+  "video_title": "Historias Innecesarias: James Randi vs Uri Geller – La batalla que desenmascaró a un ilusionista",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b1195b7078b1fc59",
+  "transcript_words": 3823,
+  "seconds": 35.4,
+  "cost_usd_list": null,
+  "input_tokens": 8161,
+  "output_tokens": 4051,
+  "extracted_at": "2026-11-26T20:49:31"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "James Randi vs. Uri Geller",
+  "category": "curiosidad",
+  "summary": "El ilusionista y escapista James Randi emprendió una cruzada mediática para desenmascarar a supuestos psíquicos y curanderos que engañaban al público. Su enfrentamiento más célebre fue contra Uri Geller, a quien expuso en vivo en televisión al controlar rigurosamente las condiciones de sus trucos.",
+  "start": {
+   "value": "1973",
+   "precision": "año",
+   "evidence": {
+    "t": "06:57",
+    "quote": "En 1973, Uri Geller es invitado al programa de televisión de Johnny Carson, sin dudas uno de los programas más vistos de la época."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Toronto",
+    "region": "Ontario",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Australia",
+    "region": "",
+    "country": "Australia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "James Randi",
+    "role": "Ilusionista, escapista y divulgador escéptico que desenmascaró a falsos psíquicos",
+    "evidence": {
+     "t": "02:40",
+     "quote": "esa confianza o quizás hasta incredulidad de la gente podía ser aprovechada por otras personas y se dedicó, en pocas palabras, a desenmascarar a estafadores."
+    }
+   },
+   {
+    "name": "Uri Geller",
+    "role": "Ilusionista que aseguraba poseer poderes psíquicos y doblar metales con la mente",
+    "evidence": {
+     "t": "04:50",
+     "quote": "comenzó a actuar como mago en algunos bares, pero él no se presentaba como justamente un mago, sino como una persona con poderes psíquicos sobrenaturales."
+    }
+   },
+   {
+    "name": "Johnny Carson",
+    "role": "Conductor de televisión que puso a prueba a Uri Geller bajo instrucciones de James Randi",
+    "evidence": {
+     "t": "06:57",
+     "quote": "Carson, que era amigo de James, quien ya había estado previamente en el programa, se comunicó con él y lo invitó a intentar demostrar que lo de Uri eran puros trucos."
+    }
+   },
+   {
+    "name": "José Álvarez",
+    "role": "Artista que personificó al falso médium Carlos en el engaño mediático ideado por Randi",
+    "evidence": {
+     "t": "10:08",
+     "quote": "Carlos, if you believe him, is a spiritual messenger who occupies the body of this 19yeold Puerto Rican artist, Jose Alvarez."
+    }
+   },
+   {
+    "name": "Peter Popoff",
+    "role": "Telepredicador y supuesto sanador milagroso desenmascarado por Randi",
+    "evidence": {
+     "t": "11:40",
+     "quote": "Peter Popov se hizo literalmente millonario con los diezmos. Nadie podía creer como Peter adivinaba todos los problemas de la gente y Randy se obsesionó con él"
+    }
+   },
+   {
+    "name": "Elizabeth Popoff",
+    "role": "Esposa de Peter Popoff que le transmitía información de los fieles por radio",
+    "evidence": {
+     "t": "14:45",
+     "quote": "a juzgar por su voz, no es un señor barbudo, sino que Dios es mujer, más específicamente la esposa de Popov, Elizabeth."
+    }
+   },
+   {
+    "name": "James Hydrick",
+    "role": "Supuesto psíquico puesto en evidencia por Randi al impedirle soplar para mover objetos",
+    "evidence": {
+     "t": "16:24",
+     "quote": "Más adelante se enfrentó a James Hedrick, que decía que podía mover lápices y hasta pasar páginas de libros."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Récord de permanencia bajo el agua en un ataúd sellado (104 minutos en 1956)",
+    "evidence": {
+     "t": "01:07",
+     "quote": "En febrero de 1956 batió un récord al permanecer 104 minutos en un ataúd metálico sellado sumergido en una piscina. Incluso con ese acto rompió el récord de Harry Houdini"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso de Peter Popoff",
+    "relation": "Telepredicador a quien Randi investigó y descubrió que recibía datos de sus fieles por un audífono oculto",
+    "self_reference": true,
+    "evidence": {
+     "t": "10:38",
+     "quote": "El siguiente enfrentamiento de Randy ya lo comenté en otro video. El caso de Peter Popov, un telepredicador y curandero que aseguraba sanar a todo el mundo"
+    }
+   },
+   {
+    "subject": "Accidente de TuSám en el tanque de agua",
+    "relation": "Randi sufrió una lesión vertebral realizando el mismo truco de escape que le falló al mentalista argentino TuSám",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:38",
+     "quote": "Tuvieron que rescatarlo y dato de color es el mismo truco que le salió mal a Tusam."
+    }
+   }
+  ],
+  "doubts": "El reconocimiento automático distorsionó varios nombres: 'Randal James Hamilton Swing' por Randall James Hamilton Zwinge; 'Lis Cooper' por Alice Cooper; 'James Hedrick/Hidrick' por James Hydrick; 'Uriger/Uriguela' por Uri Geller; 'Popov' por Popoff.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Harry Blackstone",
+    "context": "Ilusionista que inspiró la vocación de James Randi durante su juventud"
+   },
+   {
+    "name": "Harry Houdini",
+    "context": "Mítico escapista cuyo récord bajo el agua fue superado por Randi"
+   },
+   {
+    "name": "Alice Cooper",
+    "context": "Músico a quien Randi asesoró en el diseño de ilusiones para sus conciertos"
+   },
+   {
+    "name": "TuSám",
+    "context": "Mentalista e hipnotizador argentino mencionado por haber fallado en el mismo truco del tanque de agua"
+   },
+   {
+    "name": "Mago Emanuel",
+    "context": "Ilusionista argentino citado como ejemplo de espectáculo de magia honesto"
+   },
+   {
+    "name": "Criss Angel",
+    "context": "Mago contemporáneo mencionado de paso por el narrador"
+   }
+  ]
+ }
+}

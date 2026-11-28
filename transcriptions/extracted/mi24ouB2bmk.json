@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "video_id": "mi24ouB2bmk",
+  "video_title": "Historias Innecesarias: La historia REAL de los PEAKY BLINDERS (NO SPOILER)",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5cf78f67cc96dd6c",
+  "transcript_words": 1290,
+  "seconds": 19.1,
+  "cost_usd_list": null,
+  "input_tokens": 4184,
+  "output_tokens": 961,
+  "extracted_at": "2026-11-26T21:52:33"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La historia real de los Peaky Blinders",
+  "category": "historia",
+  "summary": "Los Peaky Blinders fueron una pandilla juvenil y criminal de Birmingham, activa sobre todo desde fines del siglo XIX. La serie homónima toma elementos de esa historia, aunque el grupo real tuvo menos poder y su declive se aceleró con los cambios sociales y la Primera Guerra Mundial.",
+  "start": {
+   "value": "1890",
+   "precision": "aproximada",
+   "evidence": {
+    "t": "01:41",
+    "quote": "La historia real se sitúa aproximadamente en el 1890."
+   }
+  },
+  "end": {
+   "value": "1930",
+   "precision": "decada",
+   "evidence": {
+    "t": "06:18",
+    "quote": "En la década de 1930 [...] la pandilla [...] iba desapareciendo."
+   }
+  },
+  "end_label": "Desaparición progresiva de la pandilla",
+  "places": [
+   {
+    "name": "Birmingham",
+    "region": "West Midlands",
+    "country": "Inglaterra",
+    "main": true
+   },
+   {
+    "name": "Londres",
+    "region": "Gran Londres",
+    "country": "Inglaterra",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Billy Kimber",
+    "role": "Líder de los Birmingham Boys y rival de los Peaky Blinders",
+    "evidence": {
+     "t": "05:18",
+     "quote": "Los Birmingham Boys liderada por Billy Kimber."
+    }
+   },
+   {
+    "name": "Steven Knight",
+    "role": "Creador de la serie Peaky Blinders, inspirada parcialmente en la historia del grupo",
+    "evidence": {
+     "t": "06:49",
+     "quote": "Steven Knight, el creador de la serie, se inspiró en su historia familiar."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Peaky Blinders",
+    "evidence": {
+     "t": "06:49",
+     "quote": "Si está inspirada en hechos reales."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "La transcripción deforma varios nombres de miembros de la pandilla; no se incluyen porque no es posible identificarlos con seguridad. El video sitúa el inicio aproximadamente en 1890 y describe el declive durante la década de 1930.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Cillian Murphy",
+    "context": "Actor que interpreta al protagonista de la serie y es comparado con los miembros reales de la pandilla."
+   }
+  ]
+ }
+}

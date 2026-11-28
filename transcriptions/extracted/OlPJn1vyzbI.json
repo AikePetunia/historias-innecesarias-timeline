@@ -1,0 +1,177 @@
+{
+ "meta": {
+  "video_id": "OlPJn1vyzbI",
+  "video_title": "Historias Innecesarias: ROD STEWART en ARGENTINA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "abeab9a52f6a9517",
+  "transcript_words": 1021,
+  "seconds": 26.0,
+  "cost_usd_list": null,
+  "input_tokens": 4107,
+  "output_tokens": 3315,
+  "extracted_at": "2026-11-26T20:25:11"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La visita de Rod Stewart en el Mundial 78",
+  "category": "curiosidad",
+  "summary": "Tras ganar una apuesta futbolera a Elton John, el cantante británico viajó a presenciar la Copa del Mundo de 1978. Durante su estadía en Buenos Aires, sobrevivió a un violento asalto a tiros en una parrilla antes de abandonar el país apresuradamente.",
+  "start": {
+   "value": "1978-06-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:02",
+    "quote": "El 2 de junio fueron a ver el partido inaugural de Argentina que jugaba contra Hungría en el estadio Monumental."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "04:35",
+    "quote": "Luego de una llamada telefónica de su esposa quien le pidió que vuelva a su casa de manera inmediata [...] se volvió sin ver los siguientes partidos."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Rod Stewart",
+    "role": "cantante británico de visita en Argentina durante el Mundial",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Rod Stewart y Elton John se encontraban juntos comiendo [...] el mundial Argentina 78 se acercaba."
+    }
+   },
+   {
+    "name": "Elton John",
+    "role": "músico británico que financió el viaje tras perder una apuesta sobre la clasificación al Mundial",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Finalmente Escocia clasificó y Elton tuvo que pagarle el viaje a Rod."
+    }
+   },
+   {
+    "name": "Néstor Celasco",
+    "role": "director del sello discográfico Music Hall en Argentina",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Néstor Celasco, quien en ese momento era el director del sello discográfico Music Hall [...] fue uno de los primeros en enterarse."
+    }
+   },
+   {
+    "name": "Peter Deantoni",
+    "role": "mánager de rock y asistente de Rod Stewart durante su estadía en el país",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Peter Deantoni, quien en ese momento era mánager de Vox Dei, fue el encargado de ocupar ese rol."
+    }
+   },
+   {
+    "name": "Bomi Bulsara",
+    "role": "acompañante de Rod Stewart en el viaje y padre de Freddie Mercury",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Rod no llegó solo, sino que viajó acompañado de Bomi Bulsara, el padre de Freddie Mercury."
+    }
+   },
+   {
+    "name": "Jorge Ben Jor",
+    "role": "músico brasileño que demandó a Stewart por plagiar su canción «Taj Mahal»",
+    "evidence": {
+     "t": "05:05",
+     "quote": "El compositor brasileño lo demandó y la justicia falló a su favor, pero terminaron haciendo un arreglo extrajudicial."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Ole Ola (Mulher Brasileira) (1978)",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Rod, quien venía de publicar la canción Olé Olá hecha para la selección de Escocia."
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Taj Mahal (1972)",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Ahí escuchó una canción cuyo estribillo se le quedó grabado en la memoria: Taj Mahal de Jorge Ben Jor."
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Da Ya Think I'm Sexy? (1978)",
+    "evidence": {
+     "t": "05:05",
+     "quote": "Meses después, Rod, copiando atrozmente la canción que mencioné al principio, publicó el exitazo Do Ya Think I'm Sexy?."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Rod: The Autobiography (2012)",
+    "evidence": {
+     "t": "03:34",
+     "quote": "Años más tarde escribiría en su autobiografía: «¿Cuántas veces en la vida te invitan a ver a un par de ladrones...»."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Copa Mundial de Fútbol de 1978",
+    "relation": "Fue el evento deportivo que motivó la visita de Stewart a la Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "El mundial Argentina 78 se acercaba [...] y ambos personajes querían ver a sus países Escocia e Inglaterra respectivamente levantando la copa."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Jorge Rafael Videla",
+    "context": "dictador al frente de la junta militar gobernante al momento del viaje"
+   },
+   {
+    "name": "Freddie Mercury",
+    "context": "músico británico mencionado por el parentesco con su padre Bomi"
+   },
+   {
+    "name": "Diego Maradona",
+    "context": "futbolista que le autografió una pelota que luego le regalaron a Stewart"
+   },
+   {
+    "name": "Daniel Angelici",
+    "context": "dirigente deportivo que aparece en una fotografía junto a Stewart"
+   },
+   {
+    "name": "Guillermo Barros Schelotto",
+    "context": "exfutbolista y entrenador que aparece retratado junto a Stewart"
+   },
+   {
+    "name": "Gustavo Barros Schelotto",
+    "context": "exfutbolista y entrenador retratado junto a Stewart"
+   }
+  ]
+ }
+}

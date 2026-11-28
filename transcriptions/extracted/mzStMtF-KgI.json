@@ -1,0 +1,204 @@
+{
+ "meta": {
+  "video_id": "mzStMtF-KgI",
+  "video_title": "Historias Innecesarias: El estallido - Santiagueñazo",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "00e0b6dd26b333c3",
+  "transcript_words": 4425,
+  "seconds": 34.4,
+  "cost_usd_list": null,
+  "input_tokens": 8623,
+  "output_tokens": 4387,
+  "extracted_at": "2026-11-26T20:25:01"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El Santiagueñazo",
+  "category": "politica",
+  "summary": "En diciembre de 1993, una grave crisis económica y meses de sueldos impagos a los empleados públicos desencadenaron un masivo estallido social en Santiago del Estero. La multitud incendió y saqueó los edificios de los tres poderes provinciales y las viviendas de destacados dirigentes políticos, forzando la intervención federal.",
+  "start": {
+   "value": "1993-12-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:35",
+    "quote": "El jueves 16 de diciembre de 1993 al mediodía la calma de la siesta santiagueña se vio interrumpida. Cientos de trabajadores del sector público [...] iniciaron una marcha."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "27:24",
+    "quote": "Finalmente con la ciudad militarizada y en medio de ensordecedores chiflidos arribó el interventor federal Juan Schiaretti."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Santiago del Estero",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "La Banda",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Aldo Mujica",
+    "role": "gobernador de Santiago del Estero renunciante antes del estallido",
+    "evidence": {
+     "t": "02:33",
+     "quote": "El 28 de octubre de 1993 sin saber cómo solucionarlo y con la mayoría de los sueldos públicos sin pagos Carlos Aldo Mujica renunció a la gobernación."
+    }
+   },
+   {
+    "name": "Fernando Martín Lobo",
+    "role": "vicegobernador a cargo de la gobernación durante los disturbios",
+    "evidence": {
+     "t": "02:33",
+     "quote": "Carlos Aldo Mujica renunció a la gobernación dejando su lugar al vicegobernador Fernando Martín Lobo."
+    }
+   },
+   {
+    "name": "Carlos Juárez",
+    "role": "exgobernador y senador nacional cuya vivienda fue incendiada",
+    "evidence": {
+     "t": "17:03",
+     "quote": "Luego llegó el turno de la casa de Carlos Juárez [...] Su hogar ardía en llamas mientras la gente saqueaba absolutamente todo."
+    }
+   },
+   {
+    "name": "José Zavalía",
+    "role": "diputado radical que disparó desde el balcón de su casa a los manifestantes",
+    "evidence": {
+     "t": "18:36",
+     "quote": "Luego se vivieron momentos de tensión cuando dos grupos de manifestantes se enfrentaron fuera de la casa de José Zavalía el presidente de la UCR radical."
+    }
+   },
+   {
+    "name": "Juan Schiaretti",
+    "role": "interventor federal designado por el gobierno nacional",
+    "evidence": {
+     "t": "27:24",
+     "quote": "Arribó el interventor federal Juan Schiaretti mano derecha de Cavallo en aquel entonces suspendió el recorte salarial pagó los meses adeudados."
+    }
+   },
+   {
+    "name": "Carlos Ruckauf",
+    "role": "ministro del Interior de la Nación que anunció la intervención federal",
+    "evidence": {
+     "t": "26:23",
+     "quote": "Ese mismo día el ministro del interior Carlos Ruckauf confirmó la intervención federal a Santiago del Estero."
+    }
+   },
+   {
+    "name": "César Iturre",
+    "role": "exgobernador y diputado nacional cuya vivienda fue saqueada e incendiada",
+    "evidence": {
+     "t": "14:30",
+     "quote": "La casa de César Iturre fue la primera parada gran aliado de Juárez había sido el anterior gobernador y en ese momento se desempeñaba como diputado nacional."
+    }
+   },
+   {
+    "name": "Miguel Brevetta Rodríguez",
+    "role": "exvocero y exsecretario de comunicación provincial cuya casa fue saqueada",
+    "evidence": {
+     "t": "16:02",
+     "quote": "Otro grupo se dirigió hasta la casa de Miguel Brevetta Rodríguez el vocero gubernamental de Mujica y también exsecretario de comunicación."
+    }
+   },
+   {
+    "name": "Raúl Dargoltz",
+    "role": "historiador y dramaturgo enjuiciado y absuelto por una querella tras escribir sobre el hecho",
+    "evidence": {
+     "t": "29:29",
+     "quote": "Salvo a Raúl Dargoltz quien escribió un libro y una obra teatral en base al hecho [...] terminó absuelto."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Libro y obra teatral sobre el Santiagueñazo de Raúl Dargoltz",
+    "evidence": {
+     "t": "29:29",
+     "quote": "Raúl Dargoltz quien escribió un libro y una obra teatral en base al hecho donde se mencionaban los consoladores encontrados."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Carlos Juárez y Nina Aragonés de Juárez",
+    "relation": "Matrimonio que concentró el poder político provincial durante décadas y cuyas propiedades fueron atacadas en el estallido.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Carlos Juárez de quien ya hablamos en otro video y quien junto a su esposa concentraron el poder político y económico de la provincia durante años."
+    }
+   },
+   {
+    "subject": "Doble crimen de La Dársena (2003)",
+    "relation": "Escándalo y crisis institucional que provocó la intervención federal definitiva de Santiago del Estero en 2004 y desplazó a los Juárez.",
+    "self_reference": false,
+    "evidence": {
+     "t": "31:02",
+     "quote": "En 2004 intervinieron otra vez Santiago del Estero [...] luego del doble crimen de la dársena todo el arco político acompañó la iniciativa."
+    }
+   },
+   {
+    "subject": "Crisis de diciembre de 2001",
+    "relation": "Estallido social nacional que coronó el ciclo de puebladas y protestas provinciales iniciado en la década de 1990.",
+    "self_reference": false,
+    "evidence": {
+     "t": "31:02",
+     "quote": "El mencionado ciclo de puebladas llegó a su pico en diciembre de 2001 cuando luego de intensas protestas de la Rúa huyó en helicóptero."
+    }
+   },
+   {
+    "subject": "Puebladas de Cutral Có y Plaza Huincul (1996)",
+    "relation": "Levantamiento social posterior en la Patagonia que integró el ciclo de protestas y dio origen al movimiento piquetero.",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:29",
+     "quote": "A partir de 1994 levantamientos similares fueron sucediendo en Cutral Có donde se podría decir se inició el movimiento piquetero."
+    }
+   }
+  ],
+  "doubts": "El subtítulo automático deforma nombres propios, transcribiendo 'de la rruga' por de la Rúa, 'Miguel Ángel grada' por Miguel Granda y omite detalles ortográficos corregidos en el texto.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Carlos Saúl Menem",
+    "context": "Presidente de la Nación durante las protestas e intervenciones."
+   },
+   {
+    "name": "Domingo Felipe Cavallo",
+    "context": "Ministro de Economía de la Nación que exigía el ajuste fiscal a las provincias."
+   },
+   {
+    "name": "Juan Pablo II",
+    "context": "Papa que condecoró a Carlos Menem en Roma mientras se producían los disturbios."
+   },
+   {
+    "name": "Mario Ferreyra",
+    "context": "Excomisario tucumano prófugo buscado intensamente en esa misma fecha."
+   },
+   {
+    "name": "Fernando de la Rúa",
+    "context": "Presidente de la Nación en 2001 mencionado al hablar de la caída de su gobierno."
+   },
+   {
+    "name": "Mercedes Aragonés de Juárez",
+    "context": "Esposa de Carlos Juárez cuyas pertenencias fueron saqueadas durante el ataque a su casa."
+   }
+  ]
+ }
+}

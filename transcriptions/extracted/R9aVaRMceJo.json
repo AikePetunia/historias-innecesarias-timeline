@@ -1,0 +1,429 @@
+{
+ "meta": {
+  "video_id": "R9aVaRMceJo",
+  "video_title": "Historias Innecesarias: El Mochaorejas - Daniel Arizmendi Lopez",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e56911dece70b483",
+  "transcript_words": 4780,
+  "seconds": 64.0,
+  "cost_usd_list": 0.2611964,
+  "input_tokens": 20013,
+  "output_tokens": 7388,
+  "extracted_at": "2026-11-26T11:58:59"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El Mochaorejas: Daniel Arizmendi López, el secuestrador más temido de México",
+  "category": "crimen",
+  "summary": "Daniel Arizmendi López fue tejedor de ropa de bebé, policía judicial por poco tiempo y ladrón de autos. A mediados de los 90, en plena crisis del efecto tequila y con la protección de policías corruptos de Morelos, armó una banda familiar de secuestro. Su marca fue mutilar las orejas de los rehenes para presionar a las familias. El video repasa sus casos más brutales, el grupo especial del gobierno que lo persiguió, su captura en 1998, las entrevistas en las que se mostró sin remordimiento y una larga historia judicial que siguió abierta décadas después.",
+  "start": {
+   "value": "1995-06-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:46",
+    "quote": "el 11 de junio de 1995, secuestró a su primera víctima documentada, Martín Gómez"
+   }
+  },
+  "end": {
+   "value": "2026-03",
+   "precision": "mes",
+   "evidence": {
+    "t": "23:37",
+    "quote": "En marzo de 2026 le dictaron una nueva condena de 25 años y medio por el secuestro del comerciante de jamones de 1997."
+   }
+  },
+  "end_label": "nueva condena tras la reposición de procesos",
+  "places": [
+   {
+    "name": "Toreo de Cuatro Caminos, Naucalpan",
+    "region": "Estado de México",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Cuernavaca",
+    "region": "Morelos",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Ciudad Nezahualcóyotl",
+    "region": "Estado de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Miacatlán",
+    "region": "Morelos",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Coyoacán",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Penal del Altiplano (ex La Palma)",
+    "region": "Estado de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Carretera México-Iguala",
+    "region": "Morelos",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Daniel Arizmendi López",
+    "role": "secuestrador apodado el Mochaorejas, jefe de la banda",
+    "evidence": {
+     "t": "01:32",
+     "quote": "cuyo verdadero nombre era Daniel Arismendi López, el criminal más buscado de México apodado el Mochaorejas"
+    }
+   },
+   {
+    "name": "Raúl Nieto del Río",
+    "role": "víctima del último secuestro, asesinado al ser raptado en agosto de 1998",
+    "evidence": {
+     "t": "00:31",
+     "quote": "el secuestrado, Raúl Nieto del Río, había muerto dos minutos después de ser raptado"
+    }
+   },
+   {
+    "name": "Aurelio Arizmendi López",
+    "role": "hermano y cómplice: cobraba los rescates, torturaba y mutilaba; capturado en junio de 1998",
+    "evidence": {
+     "t": "08:21",
+     "quote": "Su hermano Aurelio cobraba los rescates, torturaba y mutilaba"
+    }
+   },
+   {
+    "name": "Lourdes",
+    "role": "esposa de Arizmendi, enfermera e integrante de la banda; condenada a 23 años",
+    "evidence": {
+     "t": "08:21",
+     "quote": "su esposa Lourdes era enfermera y también estaba involucrada"
+    }
+   },
+   {
+    "name": "Daniel Arizmendi (hijo)",
+    "role": "hijo e integrante de la banda; detenido a tiros en Cuernavaca, condenado a 17 años",
+    "evidence": {
+     "t": "08:21",
+     "quote": "también sus hijos Daniel y Sandra"
+    }
+   },
+   {
+    "name": "Sandra Arizmendi",
+    "role": "hija e integrante de la banda, detenida en mayo de 1998",
+    "evidence": {
+     "t": "08:21",
+     "quote": "también sus hijos Daniel y Sandra"
+    }
+   },
+   {
+    "name": "Dulce Paz",
+    "role": "amante de Arizmendi e integrante de la banda; liberada en 2026 al anularse su confesión por tortura",
+    "evidence": {
+     "t": "24:08",
+     "quote": "cinco de sus coacusados salieron libres porque sus confesiones se anularon por tortura. Entre ellos, su amante, Dulce Paz."
+    }
+   },
+   {
+    "name": "Catarino Arizmendi",
+    "role": "padre de Daniel, tejedor alcohólico y violento",
+    "evidence": {
+     "t": "05:13",
+     "quote": "Su padre, Catarino, era tejedor."
+    }
+   },
+   {
+    "name": "Martín Gómez",
+    "role": "primera víctima documentada, gasolinero secuestrado en 1995",
+    "evidence": {
+     "t": "06:46",
+     "quote": "secuestró a su primera víctima documentada, Martín Gómez, un"
+    }
+   },
+   {
+    "name": "Leobardo Pineda",
+    "role": "víctima, vendedor de pastas al que le cortaron la primera oreja; asesinado",
+    "evidence": {
+     "t": "07:16",
+     "quote": "Leobardo Pineda, un hombre que vendía pastas, llevaba unos 64 días secuestrado"
+    }
+   },
+   {
+    "name": "Raúl Nava Ricaño",
+    "role": "víctima, joven hijo de empresarios fruteros asesinado en mayo de 1997",
+    "evidence": {
+     "t": "08:51",
+     "quote": "secuestraron a Raúl Navarricano, un joven hijo de empresarios fruteros"
+    }
+   },
+   {
+    "name": "Josefina Ricaño",
+    "role": "madre de Raúl Nava Ricaño, fundadora de México Unido Contra la Delincuencia",
+    "evidence": {
+     "t": "09:21",
+     "quote": "Josefina fundó México Unido Contra la Delincuencia"
+    }
+   },
+   {
+    "name": "Gumersindo Ruiz Noriega",
+    "role": "víctima, empresario español fundador de La Europea, liberado sin mutilaciones",
+    "evidence": {
+     "t": "09:51",
+     "quote": "secuestró a Mercindo Ruiz Noriega, fundador de la licorería La Europea"
+    }
+   },
+   {
+    "name": "Gabriel Gutiérrez Gómez",
+    "role": "víctima, empresario español secuestrado en su rancho en junio de 1998 y liberado",
+    "evidence": {
+     "t": "10:23",
+     "quote": "en junio de 1998 le tocó a Gabriel Gutiérrez Gómez, otro empresario español"
+    }
+   },
+   {
+    "name": "Jaime Mayor Oreja",
+    "role": "ministro del Interior de España que presionó a México por los españoles secuestrados",
+    "evidence": {
+     "t": "10:54",
+     "quote": "El ministro del Interior español, que por cierto y valga la ironía se llamaba Jaime Mayor Oreja"
+    }
+   },
+   {
+    "name": "Armando Martínez Salgado",
+    "role": "jefe del grupo antisecuestros de Morelos, sorprendido tirando un cadáver; la unidad protegía a la banda",
+    "evidence": {
+     "t": "11:54",
+     "quote": "encabezados por su jefe, el comandante Armando Martínez Salgado"
+    }
+   },
+   {
+    "name": "Jorge Carrillo Olea",
+    "role": "gobernador de Morelos que cayó en mayo de 1998 por el escándalo de la unidad antisecuestros",
+    "evidence": {
+     "t": "12:24",
+     "quote": "al gobernador de Morelos, Jorge Carrillo Olea, un general retirado, ex zar antidrogas y fundador del Cisen"
+    }
+   },
+   {
+    "name": "Alberto Pliego Fuentes",
+    "role": "comandante estrella del grupo especial que capturó a Arizmendi; luego preso por proteger al cártel de Juárez",
+    "evidence": {
+     "t": "12:24",
+     "quote": "un comandante estrella llamado Alberto Pliego Fuentes"
+    }
+   },
+   {
+    "name": "Genaro García Luna",
+    "role": "integrante joven del grupo especial que persiguió al Mochaorejas; luego condenado en EE.UU.",
+    "evidence": {
+     "t": "12:24",
+     "quote": "había un joven llamado Genaro García Luna, quien hizo mucha carrera en la búsqueda del Mochaorejas"
+    }
+   },
+   {
+    "name": "Javier Alatorre",
+    "role": "conductor de TV Azteca que entrevistó a Arizmendi tras su captura",
+    "evidence": {
+     "t": "18:00",
+     "quote": "TV Azteca mandó a su conductor estrella, Javier Alatorre, a entrevistarlo"
+    }
+   },
+   {
+    "name": "Julio Scherer García",
+    "role": "periodista que entrevistó a Arizmendi en el penal para un libro",
+    "evidence": {
+     "t": "21:34",
+     "quote": "Julio Scherer, el periodista más respetado de México, lo entrevistó en el penal para un libro"
+    }
+   },
+   {
+    "name": "Humberto Padgett",
+    "role": "periodista que le dedicó dos capítulos en su libro Jauría",
+    "evidence": {
+     "t": "21:34",
+     "quote": "Humberto Padgett le dedicó dos capítulos de Jauría"
+    }
+   },
+   {
+    "name": "Olga Wornat",
+    "role": "periodista que se comunicó con él durante años; su investigación dio origen a la serie de ViX",
+    "evidence": {
+     "t": "21:34",
+     "quote": "la periodista Olga Wornat lo trató por carta y por"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Serie dramática de ViX basada en la investigación de Olga Wornat, la más vista de la plataforma (enero de 2026)",
+    "evidence": {
+     "t": "22:05",
+     "quote": "en enero de 2026, casi tres décadas después de su captura, se convirtió en la más vista en la historia de la plataforma ViX"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Libro de Julio Scherer con entrevista a Arizmendi en el penal",
+    "evidence": {
+     "t": "21:34",
+     "quote": "lo entrevistó en el penal para un libro"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Jauría, de Humberto Padgett (dos capítulos)",
+    "evidence": {
+     "t": "21:34",
+     "quote": "Humberto Padgett le dedicó dos capítulos de Jauría"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Dos películas caseras con el apodo Mochaorejas en el título (1998)",
+    "evidence": {
+     "t": "21:34",
+     "quote": "ya había dos películas caseras circulando con su apodo en el título"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Condena mítica de 393 años según la prensa; las sentencias firmes rondaban los 158 años",
+    "evidence": {
+     "t": "22:37",
+     "quote": "la cifra mítica de 393 años que se repite hasta el día de hoy"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Secuestro de Alfredo Harp Helú (1994)",
+    "relation": "El secuestro del presidente de Banamex mostró que en México se podía secuestrar a cualquiera y es el antecedente de la ola de secuestros",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:10",
+     "quote": "Alfredo Harp Helú, presidente de Banamex, el banco más grande de México y primo de Carlos Slim"
+    }
+   },
+   {
+    "subject": "Efecto tequila (crisis de diciembre de 1994)",
+    "relation": "El derrumbe económico duplicó los delitos en la capital y disparó la industria del secuestro",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:41",
+     "quote": "lo que los mexicanos llaman el error de diciembre, lo que en el resto del mundo conocemos como el efecto tequila"
+    }
+   },
+   {
+    "subject": "Ola de secuestros en Argentina tras la crisis de 2001",
+    "relation": "El autor la compara con la ola de secuestros mexicana, también con complicidad policial",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:12",
+     "quote": "Tal cual lo vivimos en Argentina post crisis de 2001."
+    }
+   },
+   {
+    "subject": "Clan Puccio",
+    "relation": "El autor compara la banda familiar de Arizmendi con la empresa familiar de secuestros de los Puccio",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:21",
+     "quote": "básicamente una pyme familiar al mejor estilo puccio"
+    }
+   },
+   {
+    "subject": "Alfredo Ríos Galeana",
+    "relation": "Expolicía y asaltante de bancos; bajo su influencia se formó en las cárceles la generación de secuestradores de los 90",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:12",
+     "quote": "El padrino criminal de esa generación fue Alfredo Ríos Galeana"
+    }
+   },
+   {
+    "subject": "Escándalo de la unidad antisecuestros de Morelos (1998)",
+    "relation": "La unidad antisecuestros secuestraba y protegía a la banda de los Arizmendi; el escándalo hizo caer al gobernador",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:54",
+     "quote": "le brindaba protección a las bandas de la zona, entre ellas a la banda de los hermanos Arizmendi"
+    }
+   },
+   {
+    "subject": "Condena de Genaro García Luna en Estados Unidos (2024)",
+    "relation": "El agente que hizo carrera con la captura del Mochaorejas fue condenado a 38 años por narcotráfico",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:08",
+     "quote": "fue condenado en Estados Unidos en 2024 a 38 años de prisión por narcotráfico"
+    }
+   },
+   {
+    "subject": "Detención de Alberto Pliego Fuentes (2005)",
+    "relation": "El comandante que capturó a Arizmendi cayó preso por proteger a un capo del cártel de Juárez y murió en el Altiplano en 2007",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:08",
+     "quote": "fue detenido en 2005 por proteger a un capo del cártel de Juárez y murió de cáncer en 2007"
+    }
+   },
+   {
+    "subject": "Cruzada Nacional contra el Crimen y la Delincuencia (Ernesto Zedillo, 1998)",
+    "relation": "Zedillo la lanzó nueve días después de la captura y al año siguiente se endurecieron las penas por secuestro",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:34",
+     "quote": "el presidente Zedillo lanzó la cruzada nacional contra el crimen y la delincuencia"
+    }
+   },
+   {
+    "subject": "Secuestradores de «hombres llamas»",
+    "relation": "Según la agencia EFE, la historia del Mochaorejas inspiró a esa banda",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:34",
+     "quote": "su historia llegó a inspirar a los secuestradores de hombres llamas"
+    }
+   }
+  ],
+  "doubts": "La fecha de captura no es precisa: la PGR habló del lunes 17 por la noche y la Procuraduría del Estado de México del martes 18 de madrugada, en agosto de 1998 (el mes se deduce del contexto). El subtitulado dice «Miahuatlán» como lugar de nacimiento; probablemente sea Miacatlán, Morelos, pero no está confirmado. «Raúl Navarricano» se interpretó como Raúl Nava Ricaño. «Mercindo Ruiz Noriega» sería Gumersindo Ruiz Noriega (sin verificar). «Piego Fuentes» se corrigió a Pliego Fuentes. El video solo dice «Lourdes» para la esposa y no da su apellido. «Hombres llamas» no queda claro, puede ser un error del subtitulado. No se da el título de la serie de ViX. Se tomó como inicio el primer secuestro documentado (1995); el hecho que abre el video es el secuestro de Nieto y la captura en agosto de 1998.",
+  "status": "resuelto",
+  "status_note": "Arizmendi fue condenado a muchos años de prisión y sigue preso. En 2023 se ordenó reponer procesos por tortura, en 2025 lo absolvieron de una causa y en marzo de 2026 recibió una nueva condena.",
+  "mentioned_people": [
+   {
+    "name": "Ernesto Zedillo",
+    "context": "presidente de México en el momento de la captura"
+   },
+   {
+    "name": "Carlos Slim",
+    "context": "primo de Alfredo Harp Helú"
+   },
+   {
+    "name": "Joaquín «El Chapo» Guzmán",
+    "context": "sus abogados defendieron después a Arizmendi"
+   },
+   {
+    "name": "Alfredo Harp Helú",
+    "context": "banquero secuestrado en 1994, antecedente de la ola de secuestros"
+   }
+  ]
+ }
+}

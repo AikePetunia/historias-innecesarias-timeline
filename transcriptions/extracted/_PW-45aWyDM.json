@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "video_id": "_PW-45aWyDM",
+  "video_title": "Historias Innecesarias: Caso Fraticelli",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2197011950805e7a",
+  "transcript_words": 2429,
+  "seconds": 13.2,
+  "cost_usd_list": null,
+  "input_tokens": 5932,
+  "output_tokens": 1690,
+  "extracted_at": "2026-11-26T20:40:32"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Fraticelli",
+  "category": "crimen",
+  "summary": "Una adolescente de 15 años aparece muerta en su habitación de Rufino con bolsas en la cabeza y pastillas a su alrededor. Sus padres, entre ellos un juez penal de instrucción, son rápidamente acusados y condenados a prisión perpetua por homicidio calificado. Con los años, peritajes viciados y profundas fallas procesales desmoronan la acusación en un proceso que transformó la justicia santafesina.",
+  "start": {
+   "value": "2000-05-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:02",
+    "quote": "a las 8 de la mañana del día es decir del 20 de mayo uno de sus padres fue a la habitación de su hija [...] y se encontró con natalia en su cama de costado muerta"
+   }
+  },
+  "end": {
+   "value": "2016-02-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:15",
+    "quote": "El 18 de febrero de 2016 la corte suprema dejó firme la absolución de carlos fraticelli del crimen el falso cerró definitivamente el caso"
+   }
+  },
+  "end_label": "fallo definitivo",
+  "places": [
+   {
+    "name": "Rufino",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Melincué",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Venado Tuerto",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Natalia Fraticelli",
+    "role": "víctima hallada muerta en su habitación",
+    "evidence": {
+     "t": "00:31",
+     "quote": "natalia fraticelli de 15 años y con una distrofia cerebral en pocas palabras epilepsia se fue a lo de una amiga"
+    }
+   },
+   {
+    "name": "Carlos Fraticelli",
+    "role": "padre de la víctima y ex juez de instrucción penal, condenado y luego absuelto",
+    "evidence": {
+     "t": "01:02",
+     "quote": "su padre el juez de instrucción penal de rufino carlos fraticelli estaba en un hotel con una amante"
+    }
+   },
+   {
+    "name": "Graciela Dieser",
+    "role": "madre de la víctima, condenada, luego absuelta; se suicidó en 2012",
+    "evidence": {
+     "t": "00:31",
+     "quote": "solamente estaba su madre graciela dieser ya que su hermano franco se había ido a lo de su abuela"
+    }
+   },
+   {
+    "name": "Carlos Risso",
+    "role": "juez penal de Melincué a cargo de la primera etapa investigativa",
+    "evidence": {
+     "t": "03:36",
+     "quote": "el juez penal de melincué carlos risso dijo que natalia era un estorbo para la familia y aseguró que el homicidio fue perpetrado por tres personas o más"
+    }
+   },
+   {
+    "name": "Ulises Cardoso",
+    "role": "médico forense que examinó inicialmente el cuerpo",
+    "evidence": {
+     "t": "03:06",
+     "quote": "El primer especialista en analizar el cadáver ulises cardoso dictaminó que todo fue un suicidio por la ingesta de psicofármacos"
+    }
+   },
+   {
+    "name": "Luis Pettinari",
+    "role": "perito forense que realizó la autopsia",
+    "evidence": {
+     "t": "04:06",
+     "quote": "uno de los peritos que realizó la autopsia luís pettinari afirmó que el hueso hioides de el cuello estaba"
+    }
+   },
+   {
+    "name": "Fernando Vidal",
+    "role": "juez de sentencia que condenó a perpetua al matrimonio",
+    "evidence": {
+     "t": "06:09",
+     "quote": "finalmente el 14 de mayo de ese mismo año el juez fernando vidal los condenó ambos recibieron la pena de prisión perpetua"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Crimen de María Soledad Morales (1990)",
+    "relation": "En el gobierno santafesino temían que las derivaciones institucionales del caso Fraticelli llevaran a una intervención federal de la provincia como sucedió en Catamarca.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:50",
+     "quote": "personas del gobierno de santa fe llegaron a decir en notas periodísticas que no querían que el caso fraticelli se convierta en un caso como el de maría soledad morales que terminó provocando la intervención federal"
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "La justicia cerró la causa de manera definitiva con la absolución firme de los acusados, catalogando el hecho judicialmente como suicidio.",
+  "mentioned_people": [
+   {
+    "name": "María Soledad Morales",
+    "context": "Víctima de femicidio en Catamarca citada por el impacto político que generó su caso."
+   }
+  ]
+ }
+}

@@ -1,0 +1,156 @@
+{
+ "meta": {
+  "video_id": "jD0Uk5dZaJY",
+  "video_title": "Historias Innecesarias: ANTRAX en Argentina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "bbee3ad4497c9fa0",
+  "transcript_words": 2922,
+  "seconds": 35.4,
+  "cost_usd_list": null,
+  "input_tokens": 6669,
+  "output_tokens": 5000,
+  "extracted_at": "2026-11-26T20:34:37"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Psicosis por el ántrax en Argentina",
+  "category": "historia",
+  "summary": "En el contexto de conmoción mundial posterior al 11 de septiembre y los ataques bioterroristas en Estados Unidos, una vecina de Parque Patricios recibió una carta sospechosa desde Miami. El pánico colectivo y las precipitadas declaraciones oficiales desataron una alarma nacional que concluyó cuando los análisis confirmaron que no se trataba de la bacteria letal.",
+  "start": {
+   "value": "2001-10-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:21",
+    "quote": "el 14 de octubre de 2001 llegó desde miami una carta al departamento de una señora en parque patricios buenos aires"
+   }
+  },
+  "end": {
+   "value": "2001-11-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "16:09",
+    "quote": "finalmente el primero de noviembre andrés ruiz el director del malbrán anunció que el bacilo que se encontró en el sobre de patricia no era ántrax"
+   }
+  },
+  "end_label": "anuncio oficial de falso positivo",
+  "places": [
+   {
+    "name": "Parque Patricios",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Miami",
+    "region": "Florida",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Patricia",
+    "role": "destinataria de la carta sospechosa en Parque Patricios",
+    "evidence": {
+     "t": "06:21",
+     "quote": "la señora que para el público se llamaba patricia se asustó por lo que puso el sobre sin abrir en una bolsa de plástico"
+    }
+   },
+   {
+    "name": "Jorge San Juan",
+    "role": "jefe de terapia intensiva del Hospital Muñiz",
+    "evidence": {
+     "t": "07:22",
+     "quote": "el jefe de terapia intensiva del hospital muñiz jorge san juan llamó a patricia para darle la peor noticia el sobre había dado positivo"
+    }
+   },
+   {
+    "name": "Héctor Lombardo",
+    "role": "ministro de Salud de la Nación",
+    "evidence": {
+     "t": "09:26",
+     "quote": "el ministro de salud de la nación de aquel entonces héctor lombardo confirmó públicamente que una carta proveniente de los estados unidos... contenía las esporas"
+    }
+   },
+   {
+    "name": "Andrés Ruiz",
+    "role": "director del Instituto Malbrán",
+    "evidence": {
+     "t": "16:09",
+     "quote": "andrés ruiz el director del malbrán anunció que el bacilo que se encontró en el sobre de patricia no era ántrax sino un bacilo thuringiensis atípico"
+    }
+   },
+   {
+    "name": "Antonio Brailovsky",
+    "role": "defensor adjunto de la Ciudad de Buenos Aires",
+    "evidence": {
+     "t": "16:39",
+     "quote": "el defensor adjunto de la ciudad de buenos aires antonio brailovsky denunció a lombardo el ministro de salud por infundir el temor público"
+    }
+   },
+   {
+    "name": "Bruce Edwards Ivins",
+    "role": "científico investigado en Estados Unidos por los ataques bioterroristas con ántrax",
+    "evidence": {
+     "t": "18:41",
+     "quote": "el fbi realizó una extensa investigación sobre bruce edwards ivins quien había admitido haber estado realizando ensayos no autorizados con ántrax"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Atentados del 11 de septiembre de 2001",
+    "relation": "Hecho previo inmediato que desencadenó la psicosis y los protocolos de alerta ante ataques bioterroristas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:31",
+     "quote": "hace tan sólo un mes se había llevado a cabo el atentado a las torres gemelas y eeuu aún estaba obviamente conmocionado por el hecho"
+    }
+   },
+   {
+    "subject": "Atentados a la Embajada de Israel y la AMIA",
+    "relation": "Antecedentes de atentados en territorio argentino que sustentaban el temor de que el país fuera blanco terrorista.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:21",
+     "quote": "el país ya tenía antecedentes de hechos terroristas el atentado contra la embajada de israel en 1992 y a la sede de la amia en 1994"
+    }
+   },
+   {
+    "subject": "Mutilación de ganado en Argentina (2002)",
+    "relation": "Fenómeno posterior que sucedió a la crisis y desplazó la atención pública y mediática.",
+    "self_reference": true,
+    "evidence": {
+     "t": "20:15",
+     "quote": "hasta que en abril de 2002 una nueva noticia tomó todo el protagonismo y la atención mediática las vacas mutiladas pero eso ya te lo conté"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe de manera errónea 'thomas johnson' al referirse a Tommy Thompson (secretario de Salud y Servicios Humanos de EE.UU.) y en la introducción deforma un título anterior como 'cesc el ritmo lo'.",
+  "status": "no_aplica",
+  "status_note": "Se determinó científicamente que el sobre no contenía ántrax patógeno y se trató de una falsa alarma sanitaria.",
+  "mentioned_people": [
+   {
+    "name": "Fernando de la Rúa",
+    "context": "Presidente de la Nación que conformó el comité de crisis ante la presunta amenaza."
+   },
+   {
+    "name": "Tom Daschle",
+    "context": "Senador estadounidense a cuya oficina llegó una carta con ántrax en Washington."
+   },
+   {
+    "name": "Fernando Peña",
+    "context": "Humorista y conductor radial citado por sus comentarios satíricos sobre la paranoia del ántrax."
+   }
+  ]
+ }
+}

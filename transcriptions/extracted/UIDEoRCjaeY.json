@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "video_id": "UIDEoRCjaeY",
+  "video_title": "Historias Innecesarias: Tragedia de Mocoa - Avalancha en Colombia",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8a2e6524b9ba06c9",
+  "transcript_words": 2793,
+  "seconds": 21.6,
+  "cost_usd_list": null,
+  "input_tokens": 6723,
+  "output_tokens": 2625,
+  "extracted_at": "2026-11-26T20:12:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Tragedia de Mocoa",
+  "category": "catastrofe",
+  "summary": "En la madrugada del 1 de abril de 2017, lluvias torrenciales provocaron el desbordamiento de tres ríos en Mocoa, desatando una avalancha de lodo y escombros que destruyó numerosos barrios y dejó más de 300 muertos. Diversos informes técnicos habían advertido con anticipación sobre la vulnerabilidad y el riesgo de la zona sin que las autoridades tomaran medidas preventivas. Años más tarde, la justicia determinó la responsabilidad del Estado colombiano por omisión y ordenó indemnizar a las víctimas.",
+  "start": {
+   "value": "2017-04-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "La madrugada del primero de abril de 2017 en Mocoa, una ciudad al sur de Colombia rodeada de montañas, empezó a llover con una fuerza que no se veía hacia años."
+   }
+  },
+  "end": {
+   "value": "2022",
+   "precision": "año",
+   "evidence": {
+    "t": "14:17",
+    "quote": "Y en 2022, después de años de reclamos y procesos judiciales, el Tribunal Administrativo emitió un fallo que reconoció lo que muchas de las víctimas venían denunciando desde el primer día"
+   }
+  },
+  "end_label": "fallo judicial",
+  "places": [
+   {
+    "name": "Mocoa",
+    "region": "Putumayo",
+    "country": "Colombia",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Juan Manuel Santos",
+    "role": "presidente de Colombia durante la tragedia",
+    "evidence": {
+     "t": "06:00",
+     "quote": "A las pocas horas del desastre, el presidente Juan Manuel Santos llegó a Mocoa, declaró el estado de calamidad y prometió que el gobierno nacional iba a encargarse de la reconstrucción."
+    }
+   },
+   {
+    "name": "Benilda Campo",
+    "role": "damnificada que buscaba a sus familiares entre los escombros",
+    "evidence": {
+     "t": "04:27",
+     "quote": "Hasta aquí llegó Benilda Campo para buscar entre el Barro y Rocas a su madrina y a otros 11 familiares que dormían en esta casa cuando pasó la avalancha."
+    }
+   },
+   {
+    "name": "Jorge Sanguino",
+    "role": "damnificado que perdió a familiares en la avalancha",
+    "evidence": {
+     "t": "04:58",
+     "quote": "En otro punto del sector está Jorge Sanguino. Perdió a su hermano, a su cuñada, a su sobrinos."
+    }
+   },
+   {
+    "name": "Luis Eduardo Marulanda",
+    "role": "rescatista que había advertido técnicamente sobre el riesgo de avalancha",
+    "evidence": {
+     "t": "11:12",
+     "quote": "El veterano rescatista Luis Eduardo Marulanda, que nos acompañó en la travesía [...] Dice que hace un año presentó un completo informe con sustentación técnica que anunciaba la avalancha en Mocoa"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "En 2022, el Tribunal Administrativo determinó la responsabilidad del Estado colombiano por omitir las advertencias previas y ordenó indemnizar a las víctimas.",
+  "mentioned_people": [
+   {
+    "name": "Papa Francisco",
+    "context": "expresó públicamente su pesar y rezó por las víctimas de la tragedia"
+   }
+  ]
+ }
+}

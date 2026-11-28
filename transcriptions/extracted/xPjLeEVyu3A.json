@@ -1,0 +1,124 @@
+{
+ "meta": {
+  "video_id": "xPjLeEVyu3A",
+  "video_title": "Historias Innecesarias: Hablemos de aborto",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "11941586542394f2",
+  "transcript_words": 6332,
+  "seconds": 32.6,
+  "cost_usd_list": null,
+  "input_tokens": 10862,
+  "output_tokens": 3703,
+  "extracted_at": "2026-11-26T20:41:00"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El debate sobre el aborto",
+  "category": "politica",
+  "summary": "Un recorrido explicativo sobre los fundamentos biológicos, históricos y religiosos en torno al inicio de la vida y el debate sobre la interrupción voluntaria del embarazo. Se examinan las consecuencias sanitarias de la clandestinidad, los aspectos legales en Argentina y los puntos principales del proyecto de ley tratado a fines de 2020.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "02:01",
+    "quote": "Hoy vamos a tocar el tema del aborto desde las evidencias y desde los argumentos legales."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "32:40",
+    "quote": "Actualmente en Argentina se está debatiendo la legalización del aborto."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Sixto V",
+    "role": "Papa de la Iglesia católica que apoyó en 1588 la tesis de la hominización inmediata",
+    "evidence": {
+     "t": "05:04",
+     "quote": "A partir de 1588 cuando el papa Sixto Quinto apoyó de manera oficial la tesis de la hominización inmediata."
+    }
+   },
+   {
+    "name": "Gregorio XIV",
+    "role": "Papa de la Iglesia católica que revocó en 1591 la postura de Sixto V sobre el feto no animado",
+    "evidence": {
+     "t": "05:35",
+     "quote": "En 1591 el sucesor de Sixto, Gregorio 14, cambió nuevamente la historia diciendo que donde no hay homicidio a feto animado no ha de aplicarse un castigo más estricto."
+    }
+   },
+   {
+    "name": "Pío IX",
+    "role": "Papa de la Iglesia católica que oficializó la hominización inmediata y la excomunión por aborto en 1869",
+    "evidence": {
+     "t": "07:07",
+     "quote": "Ese mismo Papa quince años después oficializaría también y de forma oficial la tesis de la hominización inmediata publicando Apostolicae Sedis."
+    }
+   },
+   {
+    "name": "Jérôme Lejeune",
+    "role": "Genetista francés que descubrió la trisomía 21 y fundamentó la postura provida ante la Iglesia católica",
+    "evidence": {
+     "t": "07:38",
+     "quote": "Descubrió que la causa de lo que conocemos como síndrome de Down era la presencia de una copia adicional del cromosoma 21 y eso llevó al Vaticano la idea de la genética."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Fallo F.A.L. de la Corte Suprema de Justicia (2012)",
+    "relation": "Sentencia que desjudicializó el acceso a los abortos no punibles contemplados en el Código Penal y ordenó la aplicación de protocolos hospitalarios.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:24",
+     "quote": "En 2012 la Corte Suprema determinó que ese trámite no era necesario además instó a los centros de salud a implementar un protocolo sobre el procedimiento."
+    }
+   },
+   {
+    "subject": "Conferencia Internacional sobre la Población y el Desarrollo de El Cairo (1994)",
+    "relation": "Cumbre internacional que definió el aborto inseguro como problema de salud pública, ante la cual el Estado argentino presentó objeciones provida.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:43",
+     "quote": "En 1994 los estados de unos 180 países participaron en lo que se conoció como la Conferencia de la Población y Desarrollo realizada en El Cairo."
+    }
+   },
+   {
+    "subject": "Consenso de Montevideo sobre Población y Desarrollo (2013)",
+    "relation": "Acuerdo regional latinoamericano que instó a los países a reducir la mortalidad materna revisando las leyes sobre interrupción voluntaria del embarazo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:46",
+     "quote": "El documento final conocido como Consenso de Montevideo plantea nuevamente la preocupación por las muertes maternas provocadas por abortos inseguros."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deforma varios nombres y términos en latín: 'sixto quinto' (Sixto V), 'gregorio 14' (Gregorio XIV), 'pio 9º' (Pío IX), 'la post y lee cada de sedes' (la bula o constitución apostólica Apostolicae Sedis) y 'a cero hombres ya un' / 'layún' / 'leyú' (Jérôme Lejeune).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Lynn Morgan",
+    "context": "Antropóloga citada respecto al concepto de 'parto social' previo al nacimiento biológico mediante ecografías."
+   },
+   {
+    "name": "Clemente XI",
+    "context": "Papa que en 1708 estableció como fiesta católica la Inmaculada Concepción."
+   }
+  ]
+ }
+}

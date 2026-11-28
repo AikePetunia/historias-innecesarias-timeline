@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "video_id": "1W3wXylUARw",
+  "video_title": "INGLATERRA invadida por FANTASMAS (GhostWatch)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3d933eeff0732d70",
+  "transcript_words": 1255,
+  "seconds": 24.9,
+  "cost_usd_list": null,
+  "input_tokens": 4359,
+  "output_tokens": 2981,
+  "extracted_at": "2026-11-26T20:42:04"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El pánico de Ghostwatch en la BBC",
+  "category": "cultura",
+  "summary": "En la noche de Halloween de 1992, la televisión británica emitió un falso especial en vivo sobre una casa embrujada conducido por periodistas reconocidos. La puesta en escena resultó tan convincente que generó terror masivo en los televidentes, llamadas desesperadas a las autoridades y secuelas psicológicas en el público.",
+  "start": {
+   "value": "1992-10-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "viajamos a 1992 más específicamente a octubre al 31 de octubre por supuesto de ese año para este halloween la bbc de inglaterra había anunciado que iba a transmitir un programa en vivo."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "06:15",
+    "quote": "sin embargo quedó todo medio ahí en la nada."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estudios de la BBC",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Michael Parkinson",
+    "role": "presentador del programa en el estudio de la BBC",
+    "evidence": {
+     "t": "01:02",
+     "quote": "iba a estar conducido por periodistas muy conocidos como mike el parkinson sarah wynn mike smith y craig charles."
+    }
+   },
+   {
+    "name": "Sarah Greene",
+    "role": "presentadora y cronista desde la casa embrujada",
+    "evidence": {
+     "t": "01:02",
+     "quote": "iba a estar conducido por periodistas muy conocidos como mike el parkinson sarah wynn mike smith y craig charles."
+    }
+   },
+   {
+    "name": "Mike Smith",
+    "role": "presentador del programa en el estudio de la BBC",
+    "evidence": {
+     "t": "01:02",
+     "quote": "mike smith y craig charles hopkinson smith iban a estar en el estudio de la bbc hablando con expertos en asuntos paranormales."
+    }
+   },
+   {
+    "name": "Craig Charles",
+    "role": "cronista humorístico desde la casa embrujada",
+    "evidence": {
+     "t": "01:02",
+     "quote": "iba a estar conducido por periodistas muy conocidos como mike el parkinson sarah wynn mike smith y craig charles."
+    }
+   },
+   {
+    "name": "Pam Early",
+    "role": "madre ficticia de la familia en la casa supuestamente embrujada",
+    "evidence": {
+     "t": "01:33",
+     "quote": "en esa casa embrujada vivía pan early con sus hijas susan y kim."
+    }
+   },
+   {
+    "name": "Susan Early",
+    "role": "hija ficticia que supuestamente sufría arañazos y posesión durante la transmisión",
+    "evidence": {
+     "t": "01:33",
+     "quote": "incluso susan que aparecía con extraños arañazos en todo el cuerpo."
+    }
+   },
+   {
+    "name": "Martin Denham",
+    "role": "joven televidente que se suicidó tras convencerse de la veracidad del programa",
+    "evidence": {
+     "t": "05:14",
+     "quote": "incluso en chicos llamado martín dyn aunque tenía un leve retraso madurativo se suicidó cinco días después de ver el programa."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Ghostwatch (1992)",
+    "evidence": {
+     "t": "00:31",
+     "quote": "El programa que se iba a llamar ghost watch iba a desarrollarse de la siguiente manera."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "The Blair Witch Project (1999)",
+    "relation": "Se menciona como referente cinematográfico posterior del recurso de falso documental que se hace pasar por realidad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:45",
+     "quote": "mucho antes de cosas increíbles como el proyecto the blair witch que es meca de lo falso queriendo hacerse pasar por realidad."
+    }
+   },
+   {
+    "subject": "La guerra de los mundos (1938)",
+    "relation": "Se compara con la histórica emisión de radio de Orson Welles por haber generado histeria colectiva al confundirse una ficción con un hecho real.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:15",
+     "quote": "una historia muy similar a lo que sucedió con la guerra de los mundos."
+    }
+   }
+  ],
+  "doubts": "Los nombres propios en inglés sufrieron distorsiones fonéticas en el subtitulado automático: 'mike el parkinson' corresponde a Michael Parkinson, 'sarah wynn' a Sarah Greene y 'martín dyn' a Martin Denham.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

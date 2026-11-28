@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "video_id": "RAf7eY_8XTw",
+  "video_title": "Historias Innecesarias: Explosión en Rosario - Salta 2141",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b7a7be66d94bd1ed",
+  "transcript_words": 2200,
+  "seconds": 22.5,
+  "cost_usd_list": null,
+  "input_tokens": 5701,
+  "output_tokens": 2606,
+  "extracted_at": "2026-11-26T20:36:57"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Explosión del edificio de la calle Salta 2141 en Rosario",
+  "category": "catastrofe",
+  "summary": "Una masiva fuga de gas durante el intento de cambio de un regulador provocó el colapso y derrumbe de un complejo de edificios en pleno centro de Rosario, dejando 22 muertos y decenas de heridos. La posterior investigación judicial expuso negligencias cruzadas entre la prestataria del servicio, la administración y los gasistas intervinientes.",
+  "start": {
+   "value": "2013-08-06",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:38",
+    "quote": "Y así fue como a las nueve y treinta y ocho de ese 6 de agosto de 2013 todo voló por los aires."
+   }
+  },
+  "end": {
+   "value": "2019-07-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:16",
+    "quote": "El 2 de julio de 2019 el tribunal integrado por los magistrados Rodolfo Zvala, Carlos Leiva y Marcela Canavesio dictaron sentencia por el delito de estrago culposo agravado."
+   }
+  },
+  "end_label": "sentencia",
+  "places": [
+   {
+    "name": "Calle Salta 2141, Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos García",
+    "role": "gasista matriculado que manipuló el regulador del edificio y único condenado",
+    "evidence": {
+     "t": "09:14",
+     "quote": "Osvaldo Carlos García, el gasista quien manipuló el regulador de gas que generó la fuga masiva que produjo la explosión."
+    }
+   },
+   {
+    "name": "Pablo Miño",
+    "role": "ayudante del gasista Carlos García",
+    "evidence": {
+     "t": "02:04",
+     "quote": "El gasista Carlos García y su ayudante Pablo Miño ingresaron al edificio para cambiar el regulador."
+    }
+   },
+   {
+    "name": "Mariela Calvillo",
+    "role": "administradora del consorcio del edificio siniestrado",
+    "evidence": {
+     "t": "01:02",
+     "quote": "La administradora del edificio Mariela Calvillo se contactó con la Asociación de Gasistas."
+    }
+   },
+   {
+    "name": "Patricia Bilotta",
+    "role": "jueza de instrucción que procesó a los imputados",
+    "evidence": {
+     "t": "08:13",
+     "quote": "De acuerdo con el procesamiento dictado por la jueza rosarina Patricia Bilotta, se trató de una cadena de negligencias."
+    }
+   },
+   {
+    "name": "Rodolfo Zvala",
+    "role": "juez del tribunal de juicio",
+    "evidence": {
+     "t": "10:16",
+     "quote": "El tribunal integrado por los magistrados Rodolfo Zvala, Carlos Leiva y Marcela Canavesio dictaron sentencia."
+    }
+   },
+   {
+    "name": "Carlos Leiva",
+    "role": "juez del tribunal de juicio",
+    "evidence": {
+     "t": "10:16",
+     "quote": "El tribunal integrado por los magistrados Rodolfo Zvala, Carlos Leiva y Marcela Canavesio dictaron sentencia."
+    }
+   },
+   {
+    "name": "Marcela Canavesio",
+    "role": "jueza del tribunal de juicio",
+    "evidence": {
+     "t": "10:16",
+     "quote": "El tribunal integrado por los magistrados Rodolfo Zvala, Carlos Leiva y Marcela Canavesio dictaron sentencia."
+    }
+   },
+   {
+    "name": "Mariela Bozzo",
+    "role": "vecina del edificio que inició los reclamos por falta de presión de gas",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Mariela Bozzo, que vivía en el piso 9 de un edificio ubicado en la calle Salta 2141 en Rosario, llamó a la guardia de Litoral Gas."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Atentado a la AMIA (1994)",
+    "relation": "Testigos y vecinos compararon la magnitud de los destrozos y la polvareda con la explosión de la mutual judía.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:10",
+     "quote": "Fue igual que la AMIA, igual que la AMIA."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente algunos apellidos de imputados de Litoral Gas, como 'dossier' (por Guillermo Oller) y 'viviana al extra' (Viviana Leegstra).",
+  "status": "resuelto",
+  "status_note": "La justicia condenó al gasista Carlos García a cuatro años de prisión por estrago culposo agravado y absolvió a los diez imputados restantes de Litoral Gas y de la administración del consorcio.",
+  "mentioned_people": []
+ }
+}

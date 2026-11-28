@@ -1,0 +1,230 @@
+{
+ "meta": {
+  "video_id": "B7w7Yno0J-Q",
+  "video_title": "Historias Innecesarias: Explosión de Beirut",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "cb02e1ddb06eeef0",
+  "transcript_words": 3301,
+  "seconds": 35.5,
+  "cost_usd_list": 0.1863284,
+  "input_tokens": 60943,
+  "output_tokens": 4066,
+  "extracted_at": "2026-11-26T11:43:34"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Explosión del puerto de Beirut",
+  "category": "catastrofe",
+  "summary": "En 2014 se guardaron en un galpón del puerto de Beirut miles de toneladas de nitrato de amonio que venían en un barco abandonado. Quedaron ahí durante años sin medidas de seguridad, aunque hubo varias advertencias. En agosto de 2020, en plena pandemia, un incendio terminó en una de las explosiones no nucleares más grandes de la historia, filmada desde cientos de ángulos. El video repasa las causas, los daños, la crisis libanesa y una investigación judicial que sigue trabada por los fueros y la presión política.",
+  "start": {
+   "value": "2020-08-04",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:15",
+    "quote": "A las 6:08 de la tarde del 4 de agosto, una primera explosión menor alertó a los vecinos del puerto."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "18:24",
+    "quote": "hasta el momento de la publicación de este video 3 de agosto de 2025, nadie fue condenado ni juzgado por el hecho"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Puerto de Beirut (almacén/hangar 12)",
+    "region": "Beirut",
+    "country": "Líbano",
+    "main": true
+   },
+   {
+    "name": "Chipre",
+    "region": "",
+    "country": "Chipre",
+    "main": false
+   },
+   {
+    "name": "Halifax",
+    "region": "Nueva Escocia",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Texas City",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Georgia",
+    "region": "",
+    "country": "Georgia",
+    "main": false
+   },
+   {
+    "name": "Mozambique",
+    "region": "",
+    "country": "Mozambique",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Igor Grechushkin",
+    "role": "empresario ruso dueño del barco MV Rhosus, que abandonó la nave y a su tripulación en Beirut",
+    "evidence": {
+     "t": "20:25",
+     "quote": "el propietario del barco, Igor Grechuskin, abandonó la nave en Beirut"
+    }
+   },
+   {
+    "name": "Hassan Diab",
+    "role": "primer ministro del Líbano al momento de la explosión; renunció seis días después y fue imputado por negligencia",
+    "evidence": {
+     "t": "15:48",
+     "quote": "imputar por negligencia grave nada menos que al ex primer ministro Hassan Diab y a tres exministros"
+    }
+   },
+   {
+    "name": "Fadi Sawan",
+    "role": "primer juez de instrucción de la causa por la explosión, apartado por la Corte de Casación en febrero de 2021",
+    "evidence": {
+     "t": "15:18",
+     "quote": "El primer juez designado, Fad Saan, actuó con determinación."
+    }
+   },
+   {
+    "name": "Tarek Bitar",
+    "role": "segundo juez de instrucción de la causa por la explosión, frenado por recusaciones y con orden de arresto del fiscal general",
+    "evidence": {
+     "t": "16:18",
+     "quote": "El segundo juez, Tarek Vitar, retomó el expediente y llegó aún más lejos."
+    }
+   },
+   {
+    "name": "Ghassan Oweidat",
+    "role": "fiscal general del Líbano; Bitar lo imputó por obstrucción y él ordenó arrestar al juez y liberar a los detenidos",
+    "evidence": {
+     "t": "17:21",
+     "quote": "acusó al entonces fiscal general Gasán Oididad de obstrucción"
+    }
+   },
+   {
+    "name": "Abbas Ibrahim",
+    "role": "jefe de seguridad citado a declarar por el juez Bitar",
+    "evidence": {
+     "t": "16:18",
+     "quote": "al jefe de seguridad, Abbas Ibrahim, entre otros"
+    }
+   },
+   {
+    "name": "Saad Hariri",
+    "role": "ex primer ministro; renunció tras las protestas de 2019 y, según el video, fue citado a declarar por Bitar",
+    "evidence": {
+     "t": "16:18",
+     "quote": "incluyendo al ex primer ministro Jariri"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Considerada la tercera explosión no nuclear más potente de la historia (equivalente a unas 100 toneladas de TNT)",
+    "evidence": {
+     "t": "10:39",
+     "quote": "Técnicamente fue la tercera explosión no nuclear más potente de la historia."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Más de 220 muertos, más de 7.000 heridos y más de 300.000 personas sin hogar",
+    "evidence": {
+     "t": "08:07",
+     "quote": "Murieron más de 220 personas, más de 7,000 resultaron heridas"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Explosión de Halifax (1917)",
+    "relation": "El video la ubica como una de las dos explosiones no nucleares más potentes que la de Beirut, también en un puerto y con un barco cargado de explosivos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:39",
+     "quote": "La primera fue en 1917 en Halifax, Canadá, donde un buque francés cargado con municiones chocó contra otro barco"
+    }
+   },
+   {
+    "subject": "Desastre de Texas City (1947)",
+    "relation": "Antecedente comparable: un barco con nitrato de amonio se incendió y explotó en un muelle.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:39",
+     "quote": "la segunda fue en 1947 en Texas, Estados Unidos, cuando un barco que también tenía nitrato de amonio se incendió"
+    }
+   },
+   {
+    "subject": "Protestas en el Líbano (2019)",
+    "relation": "Muestran la crisis económica y política que había antes de la explosión; terminaron con la renuncia de Saad Hariri.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:47",
+     "quote": "estallaron protestas masivas que llevaron a la renuncia del entonces primer ministro Sad Hariri"
+    }
+   },
+   {
+    "subject": "Pandemia de COVID-19 (2020)",
+    "relation": "Por el encierro, el mundo siguió la explosión en tiempo real y la viralizó; además ya tenía saturados los hospitales de Beirut.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:47",
+     "quote": "estábamos en pleno 2020, el año del encierro, los barbijos, las videollamadas y los hospitales desbordados"
+    }
+   },
+   {
+    "subject": "Atentados del 11 de septiembre de 2001",
+    "relation": "Comparado como otro de los pocos hechos recientes registrados en video con tanto detalle.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:57",
+     "quote": "El 11 de septiembre de 2001 fue uno."
+    }
+   },
+   {
+    "subject": "Atentado de la maratón de Boston (2013)",
+    "relation": "Comparado como otro hecho con muchísimo registro audiovisual.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:57",
+     "quote": "El atentado en la maratón de Boston otro."
+    }
+   },
+   {
+    "subject": "Tsunami del océano Índico (2004)",
+    "relation": "Comparado como otra catástrofe con muchísimo registro audiovisual.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:57",
+     "quote": "También el tsunami de 2004 en el sudeste asiático"
+    }
+   },
+   {
+    "subject": "Explosiones de Tianjin (2015)",
+    "relation": "Comparada como otra explosión industrial en un puerto filmada desde muchos ángulos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:57",
+     "quote": "o la explosión en Tianjin, China en 2015"
+    }
+   }
+  ],
+  "doubts": "El nombre del barco aparece como \"MV Rossus\"; el real es MV Rhosus. \"deudas pagas\" seguramente quiere decir \"impagas\", y \"cuotas hectáreas\" quiere decir \"cuotas sectarias\". Los nombres de los jueces y del fiscal vienen deformados en la transcripción (\"Fad Saan/Sauan/Zahuaná\", \"Vitar/habitar\", \"Gasán Oididad/Obeidat\") y se corrigieron a Fadi Sawan, Tarek Bitar y Ghassan Oweidat. El video dice que Bitar citó a Saad Hariri; según lo que sé, el ex primer ministro imputado fue Hassan Diab, así que puede ser un error del video o del subtitulado. Hay una contradicción en el intervalo entre explosiones: dice que todo ocurrió en 40 segundos y que hubo 34 segundos entre una y otra. El monto recaudado por la Cruz Roja está ilegible (\"18,illon y5 de euros\"). \"hilos\" significa \"silos\". El barco de Halifax era francés (el Mont-Blanc) y la ciudad de Texas es Texas City, que el video no nombra. El video se publicó el 3 de agosto de 2025.",
+  "status": "en_curso",
+  "status_note": "La investigación se reactivó en enero de 2025, pero cuando se publicó el video (agosto de 2025) nadie había sido juzgado ni condenado, y los altos funcionarios seguían protegidos por sus fueros.",
+  "mentioned_people": []
+ }
+}

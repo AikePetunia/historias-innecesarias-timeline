@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "video_id": "iBY3QYQpZTY",
+  "video_title": "Historias Innecesarias: HORMIGAS - De ARGENTINA al MUNDO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c04c2633147407b1",
+  "transcript_words": 3682,
+  "seconds": 20.3,
+  "cost_usd_list": null,
+  "input_tokens": 8188,
+  "output_tokens": 2274,
+  "extracted_at": "2026-11-26T20:31:45"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Hormigas: De Argentina al mundo",
+  "category": "ciencia",
+  "summary": "Explicación sobre el origen, la biología y la dispersión global de la hormiga argentina y otras especies invasoras de la región. Se describe cómo el transporte humano accidental facilitó la creación de supercolonias intercontinentales sin competencia interna, transformándolas en una amenaza para los ecosistemas de todo el planeta.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En la edición de hoy vamos a hablar de hormigas, más específicamente aún de la hormiga argentina."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En la edición de hoy vamos a hablar de hormigas, más específicamente aún de la hormiga argentina."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Cuenca del Paraná",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Madeira",
+    "region": "Madeira",
+    "country": "Portugal",
+    "main": false
+   },
+   {
+    "name": "Nueva Orleans",
+    "region": "Luisiana",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Las hormigas argentinas firman la paz en Europa (artículo de El País, 2002)",
+    "evidence": {
+     "t": "15:58",
+     "quote": "el primero de mayo de 2002, el diario El País de Madrid publicó una nota titulada Las hormigas argentinas firman la paz en Europa."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Especies invasoras (hipopótamos de Pablo Escobar y castores en Tierra del Fuego)",
+    "relation": "Casos previos tratados en el canal para ilustrar cómo la acción humana introduce especies que provocan daños ecológicos y económicos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "10:21",
+     "quote": "en videos anteriores de este canal, como cuando hablamos de los hipopótamos de Pablo Escobar, los siervos castores, o como cuando hablamos del invasor pensado, nuestros perritos. Explicamos que una especie se considera invasora..."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deforma varios nombres científicos: 'linepitema umile' por Linepithema humile, 'solenopsis invicta' por Solenopsis invicta, 'feidole obstusospinosa' por Pheidole obtusospinosa, y 'miresia' por Myrmecia.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Pablo Escobar",
+    "context": "Mencionado al pasar como ejemplo de introducción intencional de una especie exótica invasora (hipopótamos en Colombia)."
+   }
+  ]
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "meta": {
+  "video_id": "AEwM1LcVoB4",
+  "video_title": "Historias Innecesarias: La masacre de Ramallo – El asalto que terminó en tragedia",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8bf8048139522160",
+  "transcript_words": 2698,
+  "seconds": 22.3,
+  "cost_usd_list": null,
+  "input_tokens": 6297,
+  "output_tokens": 3087,
+  "extracted_at": "2026-11-26T20:51:10"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La masacre de Ramallo",
+  "category": "crimen",
+  "summary": "Tres delincuentes asaltaron la sucursal del Banco Nación en Villa Ramallo y tomaron rehenes tras verse rodeados por la policía. Tras horas de infructuosa negociación, los asaltantes intentaron escapar utilizando a los rehenes como escudos humanos en un vehículo, el cual fue acribillado indiscriminadamente por cientos de efectivos policiales.",
+  "start": {
+   "value": "1999-09-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "16 de septiembre de 1999 a las 8 de la mañana de ese día tres ladrones aprovecharon la entrada de un cartero para entrar al banco nación de villa ramallo."
+   }
+  },
+  "end": {
+   "value": "2004",
+   "precision": "año",
+   "evidence": {
+    "t": "12:21",
+    "quote": "Por todo este hecho hubo dos juicios uno en 2002 donde se juzgó a los ladrones y otro en 2004 donde se juzgó a los policías."
+   }
+  },
+  "end_label": "condena a policías en el segundo juicio",
+  "places": [
+   {
+    "name": "Villa Ramallo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Nicolás de los Arroyos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Martín René Saldaña",
+    "role": "asaltante y presunto líder de la banda",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Los ladrones eran martín rené tito saldaña javier hernández y carlos martínez."
+    }
+   },
+   {
+    "name": "Javier Hernández",
+    "role": "asaltante abatido durante la balacera policial",
+    "evidence": {
+     "t": "05:11",
+     "quote": "De esa manera la policía asesinó al gerente al contador y al ladrón javier hernández."
+    }
+   },
+   {
+    "name": "Carlos Martínez",
+    "role": "asaltante sobreviviente y condenado",
+    "evidence": {
+     "t": "05:11",
+     "quote": "El segundo ladrón martínez logró sobrevivir."
+    }
+   },
+   {
+    "name": "Carlos Chaves",
+    "role": "gerente del banco y rehén asesinado",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Tomaron de rehenes a seis personas entre los que se encontraban el gerente del banco carlos chávez su esposa flora la clave y el contador del banco carlos santillán."
+    }
+   },
+   {
+    "name": "Flora Lacave",
+    "role": "esposa del gerente y rehén sobreviviente",
+    "evidence": {
+     "t": "05:42",
+     "quote": "Flora la esposa del gerente se salvó de la muerte ya que un balazo fue desviado al impactar con el brazo de ese delincuente."
+    }
+   },
+   {
+    "name": "Carlos Santillán",
+    "role": "contador del banco y rehén asesinado",
+    "evidence": {
+     "t": "05:11",
+     "quote": "De esa manera la policía asesinó al gerente al contador y al ladrón javier hernández."
+    }
+   },
+   {
+    "name": "Pablo Bressi",
+    "role": "negociador policial",
+    "evidence": {
+     "t": "01:31",
+     "quote": "El negociador de la policía era pablo bressi y uno de los ladrones le dijo si atacan al banco va a morir mucha gente."
+    }
+   },
+   {
+    "name": "Carlos Villafuerte Ruzo",
+    "role": "juez federal a cargo de la causa",
+    "evidence": {
+     "t": "03:04",
+     "quote": "El juez del caso que también estaba fuera del banco era carlos villafuerte russo."
+    }
+   },
+   {
+    "name": "Jorge Larrosa",
+    "role": "fotógrafo de Página/12 que registró el robo de evidencia policial",
+    "evidence": {
+     "t": "06:42",
+     "quote": "Uno de esos periodistas que salió corriendo a la escena fue jorge larrosa que estaba cubriendo el caso para el diario página/12."
+    }
+   },
+   {
+    "name": "Gerardo Askasibar",
+    "role": "jefe táctico del Grupo Halcón",
+    "evidence": {
+     "t": "07:44",
+     "quote": "Quien confesó haber dado la orden de disparar fue el jefe táctico del grupo halcón gerardo askasibar."
+    }
+   },
+   {
+    "name": "Carlos Pereyra",
+    "role": "subcomisario y jefe del GEOF de la Policía Federal",
+    "evidence": {
+     "t": "08:14",
+     "quote": "El subcomisario carlos pereira jefe del geof sostuvo que sus hombres no abrieron fuego."
+    }
+   },
+   {
+    "name": "Aldo Cabral",
+    "role": "cabo primero policial que proveyó apoyo logístico a los asaltantes",
+    "evidence": {
+     "t": "10:49",
+     "quote": "El primer condenado más allá del único ladrón que sobrevivió fue aldo cabral el cabo primero del comando de patrullas de san nicolás."
+    }
+   },
+   {
+    "name": "Oscar Parodi",
+    "role": "suboficial policial condenado por el homicidio del gerente Chaves",
+    "evidence": {
+     "t": "11:20",
+     "quote": "El segundo oficial detenido fue oscar parodi acusado de homicidio según las pericias de gendarmería uno de los proyectiles que el disparo provocó la muerte del gerente chávez."
+    }
+   },
+   {
+    "name": "Alberto Castillo",
+    "role": "policía fotografiado sustrayendo el bolso con el handy policial",
+    "evidence": {
+     "t": "11:20",
+     "quote": "En tercer lugar el hombre que aparece corriendo con el bolso en la foto de la rosa alberto castillo del comando radioeléctrico de san nicolás."
+    }
+   },
+   {
+    "name": "Norberto Fabricio Céspedes",
+    "role": "miembro de la banda de asaltantes condenado",
+    "evidence": {
+     "t": "09:14",
+     "quote": "Se detuvieron a dos sospechosos más uno de ellos será norberto fabricio céspedes."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Muerte de Carlos Menem Jr. (1995)",
+    "relation": "Ambos casos compartieron al juez federal Carlos Villafuerte Ruzo y surgieron versiones de que los asaltantes buscaban documentos sobre el hecho en el banco.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:35",
+     "quote": "Si viste el vídeo que hice sobre el accidente o atentado de carlos menem junior probablemente te acuerdes de él ya que también fue el juez de esa causa."
+    }
+   },
+   {
+    "subject": "Robo al Banco Río de Acassuso (2006)",
+    "relation": "El cambio de protocolos policiales ante tomas de rehenes derivado de la masacre permitió a los asaltantes planificar el asalto de 2006.",
+    "self_reference": true,
+    "evidence": {
+     "t": "15:26",
+     "quote": "Fernando araujo el líder del robo al banco río de acassuso el famoso robo del siglo dijo en una entrevista que sin ese desgraciado suceso no hubiésemos podido planear el asalto."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe erróneamente 'flora la clave' por Flora Lacave y 'russo' por Villafuerte Ruzo.",
+  "status": "resuelto",
+  "status_note": "Se condenó judicialmente tanto a miembros de la banda en 2002 como a varios de los policías ejecutores en 2004, aunque la muerte de Saldaña en la celda no se esclareció completamente.",
+  "mentioned_people": [
+   {
+    "name": "Eduardo Duhalde",
+    "context": "gobernador de la provincia de Buenos Aires al momento del asalto"
+   },
+   {
+    "name": "Osvaldo Lorenzo",
+    "context": "ministro de Seguridad bonaerense que renunció tras la masacre"
+   },
+   {
+    "name": "Fernando Araujo",
+    "context": "ideólogo del robo al Banco Río de Acassuso"
+   }
+  ]
+ }
+}

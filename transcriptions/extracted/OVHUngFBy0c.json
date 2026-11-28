@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "video_id": "OVHUngFBy0c",
+  "video_title": "Historias Innecesarias: El Malevo Ferreyra – El fugitivo más famoso de Argentina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9b4780e0e7e0c18e",
+  "transcript_words": 2410,
+  "seconds": 28.0,
+  "cost_usd_list": null,
+  "input_tokens": 6013,
+  "output_tokens": 3597,
+  "extracted_at": "2026-11-26T20:53:57"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El Malevo Ferreyra",
+  "category": "crimen",
+  "summary": "El comisario tucumano Mario «Malevo» Ferreyra forjó un perfil violento y mediático marcado por denuncias de gatillo fácil y torturas. Tras ser condenado a perpetua por un triple homicidio en 1993, protagonizó una cinematográfica fuga con una granada en los tribunales y, años más tarde, un desenlace trágico transmitido en vivo por televisión.",
+  "start": {
+   "value": "1991-10-10",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:09",
+    "quote": "El 10 de octubre de 1991 comenzó la peor etapa del malevo pero también comenzó su final en la una de Robles fueron asesinados tres presuntos delincuentes."
+   }
+  },
+  "end": {
+   "value": "2008-11-21",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:17",
+    "quote": "El 21 de noviembre unos 20 efectivos de la policía fueron a su Finca [...] el malevo se llegó el arma a la cabeza y se disparó frente a su familia."
+   }
+  },
+  "end_label": "suicidio",
+  "places": [
+   {
+    "name": "San Miguel de Tucumán",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Laguna de Robles",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Zorro Muerto",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Andrés",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Mario Oscar Ferreyra",
+    "role": "comisario policial tucumano, autor de ejecuciones sumarias y prófugo de la justicia",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Mario Oscar Ferreira más conocido como El malevo Ferreira nació el 17 de junio de 1945 en los Pereira en San Miguel tucumán."
+    }
+   },
+   {
+    "name": "Antonio Domingo Bussi",
+    "role": "gobernador de facto y luego constitucional de Tucumán que conmutó la condena de Ferreyra",
+    "evidence": {
+     "t": "08:16",
+     "quote": "el gobernador de tucumán Antonio domingo bussi decidió conmutar la pena del ex comisario malevo Ferreira de cadena perpetua a 20 años de prisión."
+    }
+   },
+   {
+    "name": "Daniel Carrizo",
+    "role": "miembro de la banda Los Gardelitos torturado y asesinado en sede policial",
+    "evidence": {
+     "t": "02:36",
+     "quote": "En el 1988 fue acusado por la tortura y muerte de Daniel carrizo otro miembro de los gardelitos."
+    }
+   },
+   {
+    "name": "Luis Valor",
+    "role": "jefe de la superbanda de asaltos que intentó ejecutar a Ferreyra en Tucumán",
+    "evidence": {
+     "t": "03:06",
+     "quote": "Esa venganza incluía nada más y nada menos que al gordo valor un famosísimo líder de una superbanda que en los 80 y en los 90 robaba bancos."
+    }
+   },
+   {
+    "name": "Luis Pino Miranda",
+    "role": "agente policial que testificó que Ferreyra ordenó la ejecución de Laguna de Robles",
+    "evidence": {
+     "t": "06:10",
+     "quote": "El agente Luis vino Miranda que había formado parte del grupo del malevo reafirmó esa acusación que el malevo ordenó la ejecución."
+    }
+   },
+   {
+    "name": "Daniel Bejas",
+    "role": "juez federal que libró la orden de detención de Ferreyra por crímenes de lesa humanidad",
+    "evidence": {
+     "t": "09:47",
+     "quote": "En el 2008 el juez Federal Daniel vejas ordenó la detención del malevo ferreyra por presuntos delitos cometidos durante la última dictadura militar."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Familia Pomar",
+    "relation": "Caso policial argentino recomendado por el presentador a su audiencia al cierre del video.",
+    "self_reference": true,
+    "evidence": {
+     "t": "13:20",
+     "quote": "Y si te gustan en los casos argentinos te recomiendo hurgar en mi canal que hay varios Sí es por mí te recomiendo ampliamente el del caso pomar."
+    }
+   },
+   {
+    "subject": "Claudio «El Gusano» Menocchio",
+    "relation": "Caso de un asesino serial recomendado por el presentador al final del episodio.",
+    "self_reference": true,
+    "evidence": {
+     "t": "13:20",
+     "quote": "te recomiendo ampliamente el del caso pomar y el del gusano menoquio principalmente."
+    }
+   }
+  ],
+  "doubts": "El audio transcribe erróneamente 'la una de Robles' por 'Laguna de Robles', 'Luis vino Miranda' por 'Luis Pino Miranda', 'Daniel vejas' por el juez Daniel Bejas, y menciona 'San Gabriel' como finca cuando el lugar de residencia era San Andrés.",
+  "status": "resuelto",
+  "status_note": "Ferreyra fue condenado a perpetua en 1993 por el triple crimen de Laguna de Robles, y en 2008 se suicidó antes de ser detenido por una causa de lesa humanidad.",
+  "mentioned_people": [
+   {
+    "name": "Arturo Illia",
+    "context": "Presidente de la Nación derrocado en 1966, mencionado al relatar los supuestos choques de Ferreyra con montoneros."
+   },
+   {
+    "name": "Juan Carlos Alsogaray",
+    "context": "Militante montonero al que Ferreyra se jactaba de haber abatido en Tucumán en 1975."
+   },
+   {
+    "name": "José Domato",
+    "context": "Gobernador de Tucumán durante el acuartelamiento policial liderado por Ferreyra en 1990."
+   },
+   {
+    "name": "Enrique Prode Correa",
+    "context": "Delincuente por cuyo homicidio Ferreyra fue absuelto por falta de pruebas en 1986."
+   }
+  ]
+ }
+}

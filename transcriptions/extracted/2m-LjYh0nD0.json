@@ -1,0 +1,334 @@
+{
+ "meta": {
+  "video_id": "2m-LjYh0nD0",
+  "video_title": "Historias Innecesarias: Doctor Rene Favaloro",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e54492ae7ed9f2c3",
+  "transcript_words": 6096,
+  "seconds": 49.1,
+  "cost_usd_list": 0.2726724,
+  "input_tokens": 67016,
+  "output_tokens": 5954,
+  "extracted_at": "2026-11-26T19:34:49"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "René Favaloro: del primer bypass coronario a su suicidio",
+  "category": "ciencia",
+  "summary": "René Favaloro nació en La Plata y trabajó doce años como médico rural en Jacinto Aráuz. Después se fue a la Cleveland Clinic, donde en 1967 hizo el primer bypass coronario. Volvió a la Argentina, creó la Fundación Favaloro y se convirtió en una figura pública muy querida. A fines de los 90 la fundación se hundió en deudas, entre ellas pagos que el PAMI nunca le hizo, y él cayó en una depresión profunda.",
+  "start": {
+   "value": "1967-05-09",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Era el 9 de mayo de 1967"
+   }
+  },
+  "end": {
+   "value": "2000-07-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "28:18",
+    "quote": "El 29 de julio del año 2000, Fabaloro hizo su rutina de todos los días."
+   }
+  },
+  "end_label": "suicidio",
+  "places": [
+   {
+    "name": "Cleveland Clinic, Cleveland",
+    "region": "Ohio",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Jacinto Aráuz",
+    "region": "La Pampa",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Plata (barrio El Mondongo)",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Fundación Favaloro, Av. Belgrano 1746",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Sanatorio Güemes",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "René Favaloro",
+    "role": "cirujano cardiovascular, creador del bypass coronario y fundador de la Fundación Favaloro; protagonista",
+    "evidence": {
+     "t": "00:00",
+     "quote": "el Dr. René Favoro estaba a punto de hacer historia"
+    }
+   },
+   {
+    "name": "Juan Bautista Favaloro",
+    "role": "padre de René, carpintero",
+    "evidence": {
+     "t": "01:06",
+     "quote": "Juan Bautista Fabaloro e Ida Rafaeli le dieron la bienvenida a su hijo René"
+    }
+   },
+   {
+    "name": "Ida Raffaelli",
+    "role": "madre de René, modista",
+    "evidence": {
+     "t": "01:06",
+     "quote": "Juan Bautista Fabaloro e Ida Rafaeli le dieron la bienvenida a su hijo René"
+    }
+   },
+   {
+    "name": "Cesárea (abuela de Favaloro)",
+    "role": "abuela que tuvo un papel central en su crianza",
+    "evidence": {
+     "t": "01:06",
+     "quote": "Su abuela Cesárea tuvo un rol central en su crianza"
+    }
+   },
+   {
+    "name": "María Antonia Delgado",
+    "role": "esposa de Favaloro, murió en 1998",
+    "evidence": {
+     "t": "03:10",
+     "quote": "En 1951 se casó con María Antonia Delgado, Tony para los amigos"
+    }
+   },
+   {
+    "name": "Juan José Favaloro",
+    "role": "hermano de René, cofundador de la clínica de Jacinto Aráuz; murió en un accidente",
+    "evidence": {
+     "t": "05:16",
+     "quote": "René llamó a su hermano Juan José"
+    }
+   },
+   {
+    "name": "Luis de la Fuente",
+    "role": "cofundador de la Fundación Favaloro y colaborador en el Sanatorio Güemes",
+    "evidence": {
+     "t": "11:50",
+     "quote": "uno de sus hombres de mayor confianza, Luis de la Fuente"
+    }
+   },
+   {
+    "name": "Alejandro Bertolotti",
+    "role": "jefe de cirugía cardiovascular del Hospital Universitario de la Fundación Favaloro; explica la técnica del bypass",
+    "evidence": {
+     "t": "08:49",
+     "quote": "Alejandro Bertolotti, jefe del departamento de cirugía cardiovascular"
+    }
+   },
+   {
+    "name": "Fernando de la Rúa",
+    "role": "presidente que recibió la carta de auxilio de Favaloro y la leyó demasiado tarde",
+    "evidence": {
+     "t": "27:47",
+     "quote": "al entonces presidente de la nación, Fernando de la Arruga"
+    }
+   },
+   {
+    "name": "Víctor Alderete",
+    "role": "titular del PAMI entre 1993 y 1995, época de las facturas impagas a la fundación",
+    "evidence": {
+     "t": "30:21",
+     "quote": "cuando el organismo era dirigido por Víctor Alderete"
+    }
+   },
+   {
+    "name": "Horacio Rodríguez Larreta",
+    "role": "interventor del PAMI en 2000, cuando se dijo que la deuda con la fundación no figuraba en los libros",
+    "evidence": {
+     "t": "30:21",
+     "quote": "con Horacio Rodríguez la Red interviniendo la obra social de los jubilados"
+    }
+   },
+   {
+    "name": "Mirtha Legrand",
+    "role": "conductora que lo recibió en sus almuerzos televisivos",
+    "evidence": {
+     "t": "18:00",
+     "quote": "como los almuerzos de Mirta Legrant"
+    }
+   },
+   {
+    "name": "Susana Giménez",
+    "role": "conductora que lo homenajeó en su programa con pacientes trasplantados",
+    "evidence": {
+     "t": "19:31",
+     "quote": "También fue al programa de Susana Jiménez."
+    }
+   },
+   {
+    "name": "Jairo",
+    "role": "cantante que le dedicó una canción en el homenaje del programa de Susana Giménez",
+    "evidence": {
+     "t": "21:04",
+     "quote": "una canción Jairo que vino con su ritalista"
+    }
+   },
+   {
+    "name": "Eduardo Falú",
+    "role": "folclorista operado por Favaloro que le dedicó la canción El agradecido",
+    "evidence": {
+     "t": "32:26",
+     "quote": "Eduardo Falú, folclorista operado por Fabaloro, le había dedicado la canción El agradecido"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Primer bypass coronario de la historia (Cleveland Clinic, 9 de mayo de 1967)",
+    "evidence": {
+     "t": "00:00",
+     "quote": "se convirtió en la primera persona en someterse a un bypass a coronario"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Western – Ataque 77 (2003)",
+    "evidence": {
+     "t": "31:53",
+     "quote": "En 2003, Ataque 77 publicó la canción Wester."
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "La argentinidad al palo – Bersuit Vergarabat (2004)",
+    "evidence": {
+     "t": "31:53",
+     "quote": "es mencionado en la argentinidad al palo de Bersit Bergarab"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "El agradecido – Eduardo Falú",
+    "evidence": {
+     "t": "32:26",
+     "quote": "le había dedicado la canción El agradecido"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Nota del New York Times sobre Favaloro (1992)",
+    "evidence": {
+     "t": "18:00",
+     "quote": "En 1992, el New York Times hizo una gran nota sobre él"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Asteroide con el nombre de Favaloro",
+    "evidence": {
+     "t": "32:26",
+     "quote": "aunque hasta haya un asteroide con su nombre"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La Universidad Nacional de La Plata digitalizó su tesis en 2019",
+    "evidence": {
+     "t": "02:40",
+     "quote": "su tesis fue digitalizada por la Universidad Nacional de La Plata en 2019"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "CONADEP (Comisión Nacional sobre la Desaparición de Personas, 1983-1984)",
+    "relation": "Favaloro fue miembro de la comisión por un tiempo cuando volvió la democracia",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:22",
+     "quote": "se integró por un tiempo a la Comisión Nacional de Desaparición de Personas"
+    }
+   },
+   {
+    "subject": "Deuda del PAMI con la Fundación Favaloro y corrupción en el PAMI de Víctor Alderete (1993-1995)",
+    "relation": "Las facturas que el PAMI nunca pagó fueron parte de la quiebra que llevó a Favaloro al suicidio",
+    "self_reference": false,
+    "evidence": {
+     "t": "30:21",
+     "quote": "la fundación no podía cobrar deudas con entidades como el Pami facturas emitidas entre 1993 y 1995"
+    }
+   },
+   {
+    "subject": "Crisis económica argentina de fin de la convertibilidad (1998-2001)",
+    "relation": "La recesión ahogó las finanzas de la fundación; Favaloro murió antes del colapso de 2001",
+    "self_reference": false,
+    "evidence": {
+     "t": "25:45",
+     "quote": "el diagnóstico de un país en estado terminal, pero no llegaría a ver su caída final"
+    }
+   },
+   {
+    "subject": "Afiliación obligatoria al peronismo en el primer gobierno de Perón",
+    "relation": "Como se negó a afiliarse al partido peronista, perdió el puesto en el hospital de La Plata y terminó de médico rural",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:40",
+     "quote": "debía adoptar la doctrina peronista y anotarse en el partido"
+    }
+   },
+   {
+    "subject": "Hiperinflación de 1989 y elecciones presidenciales de 1989",
+    "relation": "Contexto de su recordada entrevista televisiva, donde habló del esfuerzo, de los impuestos y de los candidatos",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:53",
+     "quote": "En 1989, en plena hiperinflación durante el gobierno de Alfonsín"
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma el apellido (\"Fabaloro\", \"Favoro\", \"Favalor\"); se corrigió a Favaloro. Apellido de la madre: Raffaelli (en el audio, \"Rafaeli\"). \"Sanatorio Gües\" se interpretó como Sanatorio Güemes y \"golpe militar de la Nuce\" como el de Lanusse (1971). \"Abaldo\" serían los valdenses. \"Juan Fúz\" (el músico que acompaña a Jairo) no se pudo identificar. \"Cita Rosa\", autora de la copla final, no está claro quién es. La canción de Ataque 77 figura como \"Wester\": probablemente \"Western\". El texto dice que volvió \"al mediodía para cenar\". Sobre las deudas: el video habla de 18 millones en total y de un pedido de \"6,0000000\" a De la Rúa, con la cifra mal transcripta. La fundación se habría creado \"menos de 5 años\" después de 1971; el video no da el año exacto. Es una biografía: como inicio se tomó el primer bypass, y como cierre la muerte.",
+  "status": "no_aplica",
+  "status_note": "Fue un suicidio. El video señala la deuda impaga del PAMI y la corrupción que Favaloro había denunciado, pero no menciona ninguna causa judicial.",
+  "mentioned_people": [
+   {
+    "name": "Juan Domingo Perón",
+    "context": "presidente cuando Favaloro se negó a afiliarse al peronismo"
+   },
+   {
+    "name": "Alejandro Agustín Lanusse",
+    "context": "gobernaba la dictadura cuando Favaloro volvió a la Argentina en 1971"
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "context": "presidente durante la hiperinflación de 1989"
+   },
+   {
+    "name": "Carlos Menem",
+    "context": "candidato y después presidente; Favaloro lo conocía desde los 70"
+   },
+   {
+    "name": "Eduardo Angeloz",
+    "context": "candidato al que Favaloro dijo que votaría en 1989"
+   },
+   {
+    "name": "Roberto Alemann",
+    "context": "exministro de Economía que Favaloro citó por su frase sobre los impuestos"
+   },
+   {
+    "name": "Domingo Cavallo",
+    "context": "compartió mesa con Favaloro en un almuerzo de Mirtha Legrand"
+   },
+   {
+    "name": "José de San Martín",
+    "context": "prócer que Favaloro admiraba y estudiaba"
+   }
+  ]
+ }
+}

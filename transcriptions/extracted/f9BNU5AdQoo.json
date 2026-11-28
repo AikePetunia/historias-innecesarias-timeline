@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "video_id": "f9BNU5AdQoo",
+  "video_title": "El COSITO de la PIZZA es ARGENTINO y se llama SEPI",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "32af2605b7785841",
+  "transcript_words": 1013,
+  "seconds": 13.5,
+  "cost_usd_list": null,
+  "input_tokens": 4197,
+  "output_tokens": 1471,
+  "extracted_at": "2026-11-26T20:44:57"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La invención del SEPI, el cosito de la pizza",
+  "category": "curiosidad",
+  "summary": "Cansado de que el queso de las pizzas a domicilio se quedara pegado al cartón de la caja, el argentino Claudio Daniel Troglia ideó un trípode plástico para evitarlo. A pesar de haberlo patentado en Argentina, la proliferación de copias no autorizadas lo llevó a no renovar los derechos, permitiendo que años más tarde fuera registrado en Estados Unidos como una creación extranjera.",
+  "start": {
+   "value": "1974-02-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:33",
+    "quote": "Finalmente y después de un intenso tramiterío, el 28 de febrero de 1974, Claudio logró que le den la patente de su invento, el CEPI, separador de pizza."
+   }
+  },
+  "end": {
+   "value": "1985",
+   "precision": "año",
+   "evidence": {
+    "t": "03:38",
+    "quote": "Finalmente, en el 85, Carmela Vital lo patentó en Estados Unidos con el mismo diseño que el que tenía el de nuestro amigo Troglia."
+   }
+  },
+  "end_label": "patente en Estados Unidos",
+  "places": [
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Tigre",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Claudio Daniel Troglia",
+    "role": "inventor del SEPI (separador de pizza)",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Año 70, Claudio Daniel Troglia, un joven que añoraba, buena palabra con ser piloto comercial, descubrió que había algo que le molestaba un montón."
+    }
+   },
+   {
+    "name": "Carmela Vitale",
+    "role": "patentó el invento en Estados Unidos",
+    "evidence": {
+     "t": "03:38",
+     "quote": "Finalmente, en el 85, Carmela Vital lo patentó en Estados Unidos con el mismo diseño que el que tenía el de nuestro amigo Troglia."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

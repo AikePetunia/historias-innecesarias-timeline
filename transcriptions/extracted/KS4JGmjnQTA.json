@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "video_id": "KS4JGmjnQTA",
+  "video_title": "El PETER PAN de la VIDA REAL (Frederic Bourdin)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "598d1acb1669bc89",
+  "transcript_words": 2739,
+  "seconds": 29.6,
+  "cost_usd_list": null,
+  "input_tokens": 6356,
+  "output_tokens": 3786,
+  "extracted_at": "2026-11-26T20:54:33"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Frédéric Bourdin",
+  "category": "crimen",
+  "summary": "Frédéric Bourdin, un impostor serial francés con un largo historial de suplantación de menores, asumió en 1997 la identidad de Nicholas Barclay, un adolescente estadounidense desaparecido años antes en Texas. A pesar de notorias diferencias físicas, logró engañar a las autoridades y convivir durante meses con la familia del joven en Estados Unidos, hasta que las sospechas de un detective privado y una agente del FBI revelaron su verdadero origen.",
+  "start": {
+   "value": "1997-10",
+   "precision": "mes",
+   "evidence": {
+    "t": "05:38",
+    "quote": "En octubre de 1997 frederic estaba en una correccional en españa detenido por hacerse pasar por un adolescente."
+   }
+  },
+  "end": {
+   "value": "1998-09-09",
+   "precision": "dia",
+   "evidence": {
+    "t": "13:14",
+    "quote": "El 9 de septiembre de 1998 frederic se declaró culpable... lo condenaron a seis años de cárcel."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "San Antonio",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Pirineos Atlánticos",
+    "region": "Nueva Aquitania",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Alexandria",
+    "region": "Virginia",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Frédéric Bourdin",
+    "role": "impostor serial francés que usurpó la identidad de Nicholas Barclay",
+    "evidence": {
+     "t": "02:33",
+     "quote": "en el documental hablaban de frederick bording un francés de 30 años que se hacía pasar por niños y que casualmente era idéntico a francisco hernández fernández"
+    }
+   },
+   {
+    "name": "Nicholas Barclay",
+    "role": "adolescente estadounidense desaparecido en 1994 cuya identidad fue suplantada por Bourdin",
+    "evidence": {
+     "t": "06:39",
+     "quote": "el chico que estaba con él podría llegar a ser nicolás barkley desaparecido el 13 de junio de 1994 a los 13 años"
+    }
+   },
+   {
+    "name": "Charlie Parker",
+    "role": "detective privado que detectó las inconsistencias físicas de Bourdin y descubrió la farsa",
+    "evidence": {
+     "t": "09:11",
+     "quote": "un detective privado llamado charlie parker recibió el llamado de un productor de un programa informativo"
+    }
+   },
+   {
+    "name": "Nancy Fisher",
+    "role": "agente del FBI a cargo de verificar la nacionalidad de Bourdin y pedir las muestras de ADN",
+    "evidence": {
+     "t": "11:12",
+     "quote": "una agente del fbi llamada nancy fisher que había entrevistado al supuesto a nicolás ni bien llegó a estados unidos no había quedado muy conforme"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Natalia Barnett (La huérfana de la vida real)",
+    "relation": "Se menciona como antecedente de video del canal sobre un adulto haciéndose pasar por menor de edad.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "si les gustó la historia necesaria de la huérfana quédense porque ésta también les va a gustar"
+    }
+   }
+  ],
+  "doubts": "En el subtitulado, el apellido Barclay aparece como 'barkley' y deformado como 'bär crate', Bourdin como 'werner'/'bryant'/'bording', y '12 de mengele' corresponde a Josef Mengele.",
+  "status": "resuelto",
+  "status_note": "Bourdin confesó su verdadera identidad, se declaró culpable en 1998 y cumplió una condena federal en Estados Unidos antes de ser deportado a Francia.",
+  "mentioned_people": [
+   {
+    "name": "Josef Mengele",
+    "context": "mencionado en referencia a experimentos de cambio de color de ojos con químicos"
+   },
+   {
+    "name": "Michael Jackson",
+    "context": "músico al que Bourdin imitaba y del cual bailaba coreografías"
+   }
+  ]
+ }
+}

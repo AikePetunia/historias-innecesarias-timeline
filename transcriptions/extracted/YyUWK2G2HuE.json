@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "video_id": "YyUWK2G2HuE",
+  "video_title": "Historias Innecesarias: El ITALPARK y su \"MALDICIÓN\"",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ebfb4d7b5fc0fd7e",
+  "transcript_words": 2372,
+  "seconds": 20.5,
+  "cost_usd_list": null,
+  "input_tokens": 5834,
+  "output_tokens": 2484,
+  "extracted_at": "2026-11-26T20:49:36"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La tragedia del Italpark",
+  "category": "catastrofe",
+  "summary": "En julio de 1990, una falla mecánica en el juego Matterhorn del Italpark provocó la muerte de una adolescente y heridas graves a su amiga. El trágico suceso expuso la falta de mantenimiento y controles estatales, derivando en la clausura definitiva del parque de diversiones más emblemático de Buenos Aires.",
+  "start": {
+   "value": "1990-07-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:12",
+    "quote": "la tarde del 29 de julio de 1990 un grupo de amigos decidió ir a lita el parque a pasar el día"
+   }
+  },
+  "end": {
+   "value": "1996",
+   "precision": "año",
+   "evidence": {
+    "t": "09:48",
+    "quote": "El dinero fue cobrado por la mamá de karina en 1996 y sabes cuál fue la razón por la cual se demoró más de seis años en definir"
+   }
+  },
+  "end_label": "indemnización civil",
+  "places": [
+   {
+    "name": "Italpark",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Roxana Alaimo",
+    "role": "víctima fatal del desprendimiento del vagón del juego Matterhorn",
+    "evidence": {
+     "t": "08:16",
+     "quote": "el carro donde iban roxana ley mu y karina benítez salió disparado literalmente el carro se soltó de la estructura [...] y roxana de 15 años falleció en el acto"
+    }
+   },
+   {
+    "name": "Karina Benítez",
+    "role": "sobreviviente que resultó gravemente herida en el juego Matterhorn",
+    "evidence": {
+     "t": "08:16",
+     "quote": "karina resultó gravemente herida y roxana de 15 años falleció en el acto"
+    }
+   },
+   {
+    "name": "Carlos Grosso",
+    "role": "intendente de Buenos Aires que decretó la clausura definitiva del Italpark",
+    "evidence": {
+     "t": "08:46",
+     "quote": "pasados cuatro meses del accidente quien en ese entonces era intendente carlos grosso decidió clausurar lo definitivamente"
+    }
+   },
+   {
+    "name": "Rodolfo Herrender",
+    "role": "operario fallecido al instalar antiguos juegos del Italpark en Argenpark",
+    "evidence": {
+     "t": "11:21",
+     "quote": "el hombre que colocó esos juegos en su nuevo lugar rodolfo ja render casual o así o tras ser golpeado por un coche de la montaña rusa y murió"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Parque Interama (Parque de la Ciudad)",
+    "relation": "Parque de diversiones estatal inaugurado por la dictadura militar en 1982 que compitió con Italpark y cerró en 2003 por falta de mantenimiento.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:37",
+     "quote": "un hombre llamado osvaldo cacciatore quien estuvo a cargo del gobierno de buenos aires durante la última dictadura militar propuso construir un llamado según el parques o fito geográfico y de diversiones"
+    }
+   },
+   {
+    "subject": "Parque Japonés de Retiro (1911)",
+    "relation": "Primer gran parque de diversiones en el predio donde décadas después funcionaría el Italpark, clausurado tras incendiarse en 1930.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "surge a comienzos del siglo 20 más específicamente el 3 de febrero de 1911 cuando se inauguró el parque japonés"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente 'shannon' en lugar de la familia Zanon; 'ley mu' por Roxana Alaimo; y 'rodolfo ja render' por Rodolfo Herrender.",
+  "status": "resuelto",
+  "status_note": "La justicia determinó la condena solidaria de la familia propietaria y la Municipalidad de Buenos Aires por daños y perjuicios, abonándose la indemnización en 1996.",
+  "mentioned_people": [
+   {
+    "name": "Osvaldo Cacciatore",
+    "context": "intendente de facto de la Ciudad de Buenos Aires que impulsó la construcción de Interama"
+   },
+   {
+    "name": "Richard Battaglia",
+    "context": "diseñador y constructor que participó en la edificación del parque Interama"
+   },
+   {
+    "name": "Fabiana Cantilo",
+    "context": "música anunciada en las publicidades de recitales en el Parque de la Ciudad"
+   }
+  ]
+ }
+}

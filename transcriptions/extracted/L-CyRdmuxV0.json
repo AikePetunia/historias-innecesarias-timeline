@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "video_id": "L-CyRdmuxV0",
+  "video_title": "Es ILEGAL sacarle FOTOS a la TORRE EIFFEL de NOCHE (Ft Agustin \"Soy Rada\" Aristaran)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c1c320be71aaea84",
+  "transcript_words": 884,
+  "seconds": 11.9,
+  "cost_usd_list": null,
+  "input_tokens": 3867,
+  "output_tokens": 1276,
+  "extracted_at": "2026-11-26T20:44:44"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Por qué es ilegal fotografiar la Torre Eiffel de noche",
+  "category": "curiosidad",
+  "summary": "Explicación de los motivos legales por los cuales comercializar fotografías nocturnas de la Torre Eiffel infringe la propiedad intelectual. Si bien la estructura arquitectónica pasó a dominio público, la instalación artística de iluminación nocturna permanece protegida por los derechos de autor franceses.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "02:02",
+    "quote": "hay algo llamado libertad de panorama que es lo que permite que vos puedas sacar una foto o grabar un vídeo de un horizonte"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:35",
+    "quote": "demás está decir que hasta hoy en día nadie fue multado o nadie fue preso por sacar una foto o grabar un vídeo de la torre eiffel de noche"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Torre Eiffel, París",
+    "region": "Isla de Francia",
+    "country": "Francia",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Gustave Eiffel",
+    "role": "Ingeniero y constructor de la Torre Eiffel",
+    "evidence": {
+     "t": "01:01",
+     "quote": "La torre Eiffel en sí fue construida entre 1887 y 1889 por nuestro amigo Gustave Eiffel."
+    }
+   },
+   {
+    "name": "Pierre Bideau",
+    "role": "Diseñador de la iluminación nocturna de la Torre Eiffel en 1985",
+    "evidence": {
+     "t": "03:03",
+     "quote": "se activa justamente un hermoso juego de luces que fue instalado en 1985 por Pierre Bideau y todavía están protegidos por los derechos de autor."
+    }
+   },
+   {
+    "name": "Agustín Aristarán",
+    "role": "Comediante invitado que personifica a Gustave Eiffel",
+    "evidence": {
+     "t": "00:00",
+     "quote": "una porquería la torre Eiffel un cosito de hierro que te subes arriba y ni siquiera ves la torre Eiffel desde ahí."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado automático transcribe el apellido del diseñador de iluminación Pierre Bideau de forma errónea como 'viudez' (03:03). Del mismo modo, Gustave Eiffel aparece transcripto como 'gusta efe' y castellanizado como 'gustavo eiffel'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

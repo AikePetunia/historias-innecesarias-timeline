@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "video_id": "gCofW5moODE",
+  "video_title": "Historias Innecesarias: Action Park - El parque más PELIGROSO del MUNDO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fb12aaf5ea7272e0",
+  "transcript_words": 2925,
+  "seconds": 42.5,
+  "cost_usd_list": null,
+  "input_tokens": 6917,
+  "output_tokens": 4937,
+  "extracted_at": "2026-11-26T20:36:51"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Action Park",
+  "category": "crimen",
+  "summary": "Un parque de diversiones y complejo acuático en Nueva Jersey cobró notoriedad por el diseño temerario y desregulado de sus atracciones mecánicas y acuáticas. Operado casi enteramente por adolescentes y en un ambiente descontrolado con venta libre de alcohol, el predio acumuló cientos de heridos y varias muertes durante casi dos décadas. Tras enfrentar juicios, maniobras fraudulentas con seguros truchos y una profunda crisis financiera, el parque cerró definitivamente por quiebra.",
+  "start": {
+   "value": "1978",
+   "precision": "año",
+   "evidence": {
+    "t": "02:13",
+    "quote": "En 1978 finalizaron la construcción e inauguraron el Action Park, uno de los primeros parques acuáticos modernos de Estados Unidos."
+   }
+  },
+  "end": {
+   "value": "1996",
+   "precision": "año",
+   "evidence": {
+    "t": "16:42",
+    "quote": "Finalmente, en 1996, Action Park se declaró en bancarrota y sus puertas cerraron para siempre."
+   }
+  },
+  "end_label": "quiebra y cierre del parque",
+  "places": [
+   {
+    "name": "Vernon",
+    "region": "Nueva Jersey",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Eugene Mulvihill",
+    "role": "Fundador y dueño de Action Park",
+    "evidence": {
+     "t": "16:11",
+     "quote": "El gobierno comenzó a investigarlo y finalmente Jin se declaró culpable de fraude, robo y conspiración junto a otros cargos y fue ordenado a entregar el control del parque."
+    }
+   },
+   {
+    "name": "Robert Brennan",
+    "role": "Socio financiero de Eugene Mulvihill",
+    "evidence": {
+     "t": "16:42",
+     "quote": "A mediados de los 90, Bob, el socio de Jin, que conseguía el dinero para los nuevos juegos, fue declarado culpable de fraude y de lavado de dinero..."
+    }
+   },
+   {
+    "name": "Andy Mulvihill",
+    "role": "Hijo de Eugene Mulvihill que intentó relanzar la marca en 2014",
+    "evidence": {
+     "t": "17:13",
+     "quote": "Si bien él falleció en 2012, su hijo Andy en 2014 revivió el nombre de Action Park."
+    }
+   },
+   {
+    "name": "Joe Hession",
+    "role": "Exempleado del parque que adquirió el predio en 2018",
+    "evidence": {
+     "t": "17:43",
+     "quote": "Finalmente, en 2018, el complejo fue comprado por un exempleado de Class Park, Joe Heson."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Action Point (2018)",
+    "evidence": {
+     "t": "17:43",
+     "quote": "En ese mismo año, Johnny Knoxville anunció que iba a filmar una película inspirada en el parque."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Tragedia del Italpark (1990)",
+    "relation": "Parque de diversiones argentino cerrado tras una muerte provocada por falta de mantenimiento, citado como antecedente de negligencia en centros de entretenimiento.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Si conocés este canal hace mucho tiempo, seguro ya hayas visto el video sobre Lital Park, el parque de diversiones argentino que fue cerrado luego de una trágica muerte..."
+    }
+   }
+  ],
+  "doubts": "El subtitulado transcribe fonéticamente nombres propios y lugares: 'Bernon' por Vernon, 'Eugene Mulvig Hill' o 'Jin' por Eugene Mulvihill, 'Robert Brenan' por Robert Brennan, 'Joe Heson' por Joe Hession y 'Lital Park' por Italpark.",
+  "status": "impune",
+  "status_note": "A pesar de las al menos seis muertes registradas y los múltiples accidentes por negligencia en los juegos, nadie fue condenado penalmente por los fallecimientos y el parque terminó cerrando por quiebra comercial.",
+  "mentioned_people": [
+   {
+    "name": "Hugh Hefner",
+    "context": "Fundador de Playboy que abrió un club en Vernon e impulsó el turismo en la zona"
+   },
+   {
+    "name": "Johnny Knoxville",
+    "context": "Actor y comediante que desarrolló una película cómica inspirada en la historia del parque"
+   }
+  ]
+ }
+}

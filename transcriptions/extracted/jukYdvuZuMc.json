@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "video_id": "jukYdvuZuMc",
+  "video_title": "Historias Innecesarias: La avalancha humana de Hillsborough",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "964c030abc743f3b",
+  "transcript_words": 2166,
+  "seconds": 18.5,
+  "cost_usd_list": null,
+  "input_tokens": 5877,
+  "output_tokens": 2317,
+  "extracted_at": "2026-11-26T20:15:55"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La tragedia de Hillsborough",
+  "category": "catastrofe",
+  "summary": "Durante una semifinal de la FA Cup en el estadio de Hillsborough, una negligente gestión del ingreso de hinchas del Liverpool provocó una mortífera avalancha humana contra el alambrado perimetral. Las autoridades policiales encubrieron su responsabilidad culpando a las víctimas y difundiendo falsedades en la prensa, iniciando una larga lucha de los familiares por la verdad.",
+  "start": {
+   "value": "1989-04-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 15 de abril de ese año, en el estadio de Hillsburg Sheffield, se jugaba la semifinal de la copa entre Liverpool y el Nottingham Forest."
+   }
+  },
+  "end": {
+   "value": "2019",
+   "precision": "año",
+   "evidence": {
+    "t": "13:20",
+    "quote": "En 2019, el ex superintendente jefe de la policía, David Dackinfield, fue llevado a juicio por homicidio involuntario [...] Pero el jurado lo absolvió"
+   }
+  },
+  "end_label": "absolución judicial de David Duckenfield",
+  "places": [
+   {
+    "name": "Estadio Hillsborough, Sheffield",
+    "region": "South Yorkshire",
+    "country": "Reino Unido",
+    "main": true
+   },
+   {
+    "name": "Liverpool",
+    "region": "Merseyside",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "David Duckenfield",
+    "role": "superintendente jefe de policía a cargo del operativo del partido",
+    "evidence": {
+     "t": "04:06",
+     "quote": "el superintendente David Dackinfield ordenó la apertura de otra puerta, la C, permitiendo el ingreso de miles de personas de manera descontrolada."
+    }
+   },
+   {
+    "name": "Peter Wright",
+    "role": "jefe de policía de South Yorkshire responsable del encubrimiento y alteración de pruebas",
+    "evidence": {
+     "t": "08:55",
+     "quote": "El jefe de policía, Peter Wright estuvo al frente de esta operación aprobando la alteración de los testimonios"
+    }
+   },
+   {
+    "name": "Ray Lewis",
+    "role": "árbitro del partido entre Liverpool y Nottingham Forest",
+    "evidence": {
+     "t": "05:08",
+     "quote": "A las 3:06 de la tarde, el árbitro Rey Lewis detuvo el partido al darse cuenta de que algo grave ocurría en la tribuna."
+    }
+   },
+   {
+    "name": "Tony Bland",
+    "role": "víctima de la tragedia que falleció tras permanecer cuatro años en estado vegetativo",
+    "evidence": {
+     "t": "12:01",
+     "quote": "En 1993 murió Tony Bland, una de las víctimas que había quedado en estado vegetativo. Con su muerte, la cifra oficial de víctimas subió a 96."
+    }
+   },
+   {
+    "name": "Andrew Devine",
+    "role": "víctima que falleció en 2021 debido a las secuelas neurológicas sufridas en el estadio",
+    "evidence": {
+     "t": "13:51",
+     "quote": "En 2021 y a consecuencia de las secuelas neurológicas que sufrió en el desastre, murió Andrew Devine, convirtiéndose así en la víctima número 97."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Tragedia de Heysel (1985)",
+    "relation": "Desastre previo con hinchas de Liverpool que derivó en la instalación de vallas y un enfoque policial represivo que propició Hillsborough.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:03",
+     "quote": "El desastre de Hisel en 1985, donde murieron 39 personas, ya había advertido sobre los riesgos latentes."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deforma varios nombres propios: 'Hillsburg' por Hillsborough, 'Dackinfield' por Duckenfield, 'Rey Lewis' por Ray Lewis, 'Margaret Tcher' por Margaret Thatcher, 'Hisel'/'Haisel' por Heysel, 'Epic Lane'/'leping lane' por Leppings Lane, y 'Desan'/'The Sue' por el diario The Sun.",
+  "status": "impune",
+  "status_note": "Pese a que la investigación de 2016 concluyó que hubo homicidio involuntario por negligencia policial, el único jefe policial juzgado penalmente fue absuelto en 2019 y nadie cumplió prisión.",
+  "mentioned_people": [
+   {
+    "name": "Margaret Thatcher",
+    "context": "primera ministra británica al momento de los hechos que recorrió el estadio al día siguiente"
+   }
+  ]
+ }
+}

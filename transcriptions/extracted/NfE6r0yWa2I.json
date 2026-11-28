@@ -1,0 +1,180 @@
+{
+ "meta": {
+  "video_id": "NfE6r0yWa2I",
+  "video_title": "Historias Innecesarias: Desastre de Ramstein",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b95d97a731d0555a",
+  "transcript_words": 2534,
+  "seconds": 30.5,
+  "cost_usd_list": 0.538884,
+  "input_tokens": 58874,
+  "output_tokens": 3395,
+  "extracted_at": "2026-11-26T19:21:40"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desastre de Ramstein",
+  "category": "catastrofe",
+  "summary": "En 1988, durante el Flugtag de la base aérea estadounidense de Ramstein, en Alemania, tres aviones de los Frecce Tricolori chocaron en el aire mientras hacían la maniobra del corazón. Uno de ellos cayó sobre el público y se incendió. Murieron 70 personas y hubo cientos de heridos. El video cuenta los errores en la respuesta de emergencia, los cambios en las reglas de los shows aéreos en Europa y la sospecha de que el choque tuviera que ver con el caso Ustica, porque dos de los pilotos eran testigos en esa causa.",
+  "start": {
+   "value": "1988-08-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Domingo 28 de agosto de 1988, base aérea de Ramstein, al sudoeste de Alemania."
+   }
+  },
+  "end": {
+   "value": "1989-09",
+   "precision": "mes",
+   "evidence": {
+    "t": "11:14",
+    "quote": "la Comisión de Defensa del Bundestag emitió en septiembre del 89 un informe que estableció distancias mínimas obligatorias"
+   }
+  },
+  "end_label": "informe de la Comisión de Defensa del Bundestag",
+  "places": [
+   {
+    "name": "Base aérea de Ramstein",
+    "region": "Renania-Palatinado",
+    "country": "Alemania",
+    "main": true
+   },
+   {
+    "name": "Landstuhl Regional Medical Center",
+    "region": "Renania-Palatinado",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Luxemburgo",
+    "region": "",
+    "country": "Luxemburgo",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ivo Nutarelli",
+    "role": "teniente coronel, solista (Pony 10) de los Frecce Tricolori, cuyo error provocó el choque; murió en el accidente; testigo en la causa Ustica",
+    "evidence": {
+     "t": "03:32",
+     "quote": "venía el solista, Pony 10, el teniente coronel Ivo Nutarelli"
+    }
+   },
+   {
+    "name": "Mario Naldini",
+    "role": "teniente coronel, líder de la formación (Pony 1); murió al eyectarse; testigo en la causa Ustica",
+    "evidence": {
+     "t": "03:01",
+     "quote": "El que iba al frente de la formación era el teniente coronel Mario Naldini"
+    }
+   },
+   {
+    "name": "Giorgio Alessio",
+    "role": "capitán, piloto Pony 2 de los Frecce Tricolori; murió al eyectarse",
+    "evidence": {
+     "t": "03:01",
+     "quote": "iba el capitán Giorgio Alessio, 31 años, piamontés"
+    }
+   },
+   {
+    "name": "Kim John Strader",
+    "role": "capitán estadounidense, piloto del helicóptero Black Hawk de evacuación médica que el avión destruyó",
+    "evidence": {
+     "t": "08:07",
+     "quote": "Dentro, sentado en los controles, estaba el capitán Kim John Strader."
+    }
+   },
+   {
+    "name": "Mark David Young",
+    "role": "sobreviviente; tenía 4 años y sufrió quemaduras graves; su padre murió",
+    "evidence": {
+     "t": "09:10",
+     "quote": "un chico de 4 años llamado Mark David Young"
+    }
+   },
+   {
+    "name": "Rosario Priore",
+    "role": "juez a cargo de la causa Ustica; descartó la hipótesis de sabotaje en Ramstein",
+    "evidence": {
+     "t": "12:48",
+     "quote": "incluido el propio juez Priore que tenía todo el interés del mundo en encontrar una conspiración real"
+    }
+   },
+   {
+    "name": "Andrea Purgatori",
+    "role": "periodista italiano que investigó durante décadas la conexión entre Ustica y Ramstein",
+    "evidence": {
+     "t": "12:17",
+     "quote": "El periodista Andrea Purgatori dedicó décadas a investigar la conexión Ustica-Ramstein."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "La banda alemana Rammstein tomó su nombre de este desastre",
+    "evidence": {
+     "t": "13:18",
+     "quote": "eligieron Rammstein en referencia a este desastre, pero por un error tipográfico lo pusieron con doble M"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Los Frecce Tricolori sacaron para siempre la maniobra cardioide de su repertorio",
+    "evidence": {
+     "t": "11:45",
+     "quote": "nunca más realizaron la maniobra cardioide. Se borró del repertorio para siempre."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Balance: 70 muertos (67 espectadores y 3 pilotos) y 346 heridos",
+    "evidence": {
+     "t": "11:14",
+     "quote": "La cifra final de heridos fue de 346 y de fallecidos 70."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Masacre de Ustica (1980)",
+    "relation": "Naldini y Nutarelli eran testigos en esa causa y tenían que declarar la semana siguiente a Ramstein, lo que alimentó la teoría de un sabotaje para callarlos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:03",
+     "quote": "eran testigos en una de las causas judiciales más oscuras de Italia, la causa Ustica"
+    }
+   },
+   {
+    "subject": "Rammstein (banda)",
+    "relation": "La banda tomó su nombre de la base y del desastre.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:18",
+     "quote": "este hecho dejó un claro legado que es la banda Rammstein"
+    }
+   },
+   {
+    "subject": "Grupo de Contacto para la Defensa de Ucrania (Grupo de Ramstein)",
+    "relation": "Desde la guerra de Ucrania en 2022, la misma base es el centro logístico de Estados Unidos para el frente ucraniano y sede de esas reuniones.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:01",
+     "quote": "es ahí donde se reúne cada tanto el grupo de contacto de defensa de Ucrania"
+    }
+   }
+  ],
+  "doubts": "\"Trapponi 1\" (06:04) seguramente es un error del subtitulado por \"Pony 1\". El sobreviviente aparece como \"Mark David Young\" y como \"Mark David Yang\"; se usó Young. \"Fluctag\" es \"Flugtag\". En 15:01 dice \"no es uno de los nodos más activos\", pero por el contexto parece que quiso decir \"es uno de los nodos más activos\". El video explica el nombre de la banda Rammstein por un error de tipeo; es lo que dice el video, sin verificar. Las fechas de Ustica (junio de 1980) y del informe del Bundestag (septiembre de 1989) salen del video.",
+  "status": "resuelto",
+  "status_note": "La investigación oficial italiana atribuyó el choque a un error humano del solista, y la justicia italiana descartó la hipótesis de sabotaje.",
+  "mentioned_people": [
+   {
+    "name": "Boris Brejcha",
+    "context": "DJ y productor alemán, sobreviviente del desastre a los 6 años"
+   }
+  ]
+ }
+}

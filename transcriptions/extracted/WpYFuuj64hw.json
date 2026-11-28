@@ -1,0 +1,243 @@
+{
+ "meta": {
+  "video_id": "WpYFuuj64hw",
+  "video_title": "Historias Innecesarias: La HISTORIA REAL detras del ROBO DEL SIGLO (Banco Rio Acassuso)",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7389cada82522a07",
+  "transcript_words": 3597,
+  "seconds": 45.3,
+  "cost_usd_list": 0.1999804,
+  "input_tokens": 60427,
+  "output_tokens": 4955,
+  "extracted_at": "2026-11-26T11:45:13"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El robo al Banco Río de Acassuso («el robo del siglo»)",
+  "category": "crimen",
+  "summary": "En enero de 2006, una banda simuló un asalto con toma de rehenes en la sucursal del Banco Río de Acassuso. Mientras uno de ellos negociaba con la policía, el resto vaciaba las cajas de seguridad de la bóveda. Se fueron por un túnel que habían cavado durante más de un año hasta los desagües pluviales. El video repasa cómo se armó el plan, quiénes lo llevaron a cabo, cómo la banda terminó descubierta y qué fue de cada uno después.",
+  "start": {
+   "value": "2006-01-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "bienvenidos al robo al banco río de acassuso 13 de enero de 2006"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "13:50",
+    "quote": "en cuanto a las condenas de la torre fue condenado a 15 años de prisión araujo a 14"
+   }
+  },
+  "end_label": "condenas y posterior reducción de penas",
+  "places": [
+   {
+    "name": "Banco Río, sucursal Acassuso",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Isidro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Uruguay",
+    "region": "",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Chaco",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Fernando Araujo",
+    "role": "ideólogo y líder de la banda; cavó el túnel; asesoró la película",
+    "evidence": {
+     "t": "02:04",
+     "quote": "él es fernando araujo nació en san isidro en una familia de clase alta es artista plástico"
+    }
+   },
+   {
+    "name": "Sebastián García Bolster",
+    "role": "«el Ingeniero», construyó el dique en el desagüe y abrió el túnel; condenado, dice ser inocente",
+    "evidence": {
+     "t": "03:35",
+     "quote": "se contacta con sebastián garcía bolster también llamado el ingeniero"
+    }
+   },
+   {
+    "name": "Rubén Alberto de la Torre",
+    "role": "«Beto», integrante de la banda disfrazado de médico; fue el primer detenido",
+    "evidence": {
+     "t": "04:06",
+     "quote": "le contaron el plan a rubén alberto de la torre que había sido miembro de una banda"
+    }
+   },
+   {
+    "name": "Luis Mario Vitette Sellanes",
+    "role": "negociador de la banda con la policía, «el hombre del traje gris»; expulsado a Uruguay",
+    "evidence": {
+     "t": "04:06",
+     "quote": "ahí se unió a la banda luís mario vitette sellanes el rol de marito en todo el plan fue clave"
+    }
+   },
+   {
+    "name": "Julián Zalloechevarría",
+    "role": "«el Paisa», chofer de la combi que esperaba a la banda a la salida de la alcantarilla",
+    "evidence": {
+     "t": "06:10",
+     "quote": "julián zalloechevarría más conocido como 'el paisa' él iba a ser el chofer"
+    }
+   },
+   {
+    "name": "Alicia Di Tulio",
+    "role": "esposa de De la Torre; su confesión permitió a la policía detener a la banda",
+    "evidence": {
+     "t": "12:18",
+     "quote": "alicia di tulio era la mujer de uno de los ladrones de alberto de la torre"
+    }
+   },
+   {
+    "name": "Miguel Sileo",
+    "role": "negociador policial durante la toma del banco",
+    "evidence": {
+     "t": "09:13",
+     "quote": "seguía negociando con la policía más precisamente con miguel si leo"
+    }
+   },
+   {
+    "name": "Rodolfo Palacios",
+    "role": "periodista, autor del libro «Sin armas ni rencores», principal fuente del video",
+    "evidence": {
+     "t": "14:51",
+     "quote": "el libro sin armas ni rencores de rodolfo palacios que por cierto recomiendo ampliamente"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Película sobre el robo, estrenada el 15 de enero de 2020, con Guillermo Francella como Vitette y Diego Peretti como Araujo (El robo del siglo)",
+    "evidence": {
+     "t": "14:51",
+     "quote": "la película del robo que se estrena el 15 de enero del 2020 en nuestro país guillermo franchella encarnará luís vitete"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Sin armas ni rencores, de Rodolfo Palacios",
+    "evidence": {
+     "t": "14:51",
+     "quote": "fernando confesó en el libro sin armas ni rencores de rodolfo palacios"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Libro de Luis Mario Vitette Sellanes sobre el robo",
+    "evidence": {
+     "t": "15:52",
+     "quote": "apareció como actor en un videoclip y recientemente publicó un libro sobre el robo"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Botín: 19 millones de dólares y unos 80 kilos de joyas de 146 cajas de seguridad",
+    "evidence": {
+     "t": "01:32",
+     "quote": "mucho dinero 19 millones de dólares y unos 80 kilos de joyas"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Considerado el mejor robo de la historia policial argentina y uno de los cuatro mejores del mundo",
+    "evidence": {
+     "t": "16:54",
+     "quote": "este robo está considerado como el mejor de la historia policial argentina"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Masacre de Ramallo (1999)",
+    "relation": "Después de Ramallo, la policía cambió su forma de actuar en las tomas de rehenes y pasó a priorizar la espera. Esa espera le dio tiempo a la banda.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:13",
+     "quote": "el 17 de septiembre de 1999 había ocurrido en la masacre de ramallo"
+    }
+   },
+   {
+    "subject": "Crisis de 2001 y el corralito",
+    "relation": "El video la usa para explicar por qué el público simpatizó con los ladrones que le robaron a un banco.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:24",
+     "quote": "cinco años después de la crisis del 2001 cuando los bancos le robaron a prácticamente todo el pueblo argentino"
+    }
+   },
+   {
+    "subject": "Pepita la Pistolera (Margarita Di Tulio)",
+    "relation": "Ladrona conocida de fines de los 90 y hermana de Alicia Di Tulio, la mujer que delató a la banda.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:48",
+     "quote": "era la hermana de pepita la pistolera una ladrona muy conocida de fines de los 90"
+    }
+   },
+   {
+    "subject": "La casa de papel (serie)",
+    "relation": "El video dice que es muy probable que el robo haya inspirado la serie.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:54",
+     "quote": "es altamente probable que haya inspirado a la casa de papel"
+    }
+   }
+  ],
+  "doubts": "El video dice que «en el 2002» se redujeron las condenas. No puede ser, porque el robo fue en 2006: es probable que el subtitulado o el narrador se hayan equivocado de año. No se dan fechas de las condenas. Dos integrantes no tienen nombre completo, «el Doc» y un tal «Luis» («su nombre es llamado luis»), y por eso no aparecen en personas. Se dice que había 23 rehenes, pero el reparto por pisos suma 13 (3+2+8). Al final se habla de «siete tipos». El tiempo de negociación de Vitette aparece como «durante horas» y como «durante dos horas». No se entiende a qué hora bajó la policía al túnel («a las y 230»). «Luisa Ortega» es seguramente el director Luis Ortega, por «El Ángel». «Miguel si leo» se interpretó como Miguel Sileo. El video no dice el título de la película; «El robo del siglo» se agrega por conocimiento propio.",
+  "status": "resuelto",
+  "status_note": "Los cinco integrantes identificados fueron detenidos y condenados, y después se les redujeron las penas. Hoy están libres. «El Doc» y «Luis» nunca fueron identificados y solo se recuperó un 25% del botín.",
+  "mentioned_people": [
+   {
+    "name": "Mirtha Legrand",
+    "context": "Vitette dijo que le había robado joyas cuando era escruchante"
+   },
+   {
+    "name": "Guillermo Francella",
+    "context": "interpreta a Vitette en la película"
+   },
+   {
+    "name": "Diego Peretti",
+    "context": "interpreta a Araujo en la película"
+   },
+   {
+    "name": "Luis Ortega",
+    "context": "director de El Ángel; Araujo fue a la avant premiere y se hizo su amigo"
+   },
+   {
+    "name": "Andrés Calamaro",
+    "context": "amigo de Fernando Araujo"
+   },
+   {
+    "name": "Gustavo «Gato» Gaudio",
+    "context": "amigo de Fernando Araujo"
+   },
+   {
+    "name": "Fernando Samalea",
+    "context": "amigo de Fernando Araujo"
+   }
+  ]
+ }
+}

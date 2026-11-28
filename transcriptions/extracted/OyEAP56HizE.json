@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "video_id": "OyEAP56HizE",
+  "video_title": "Historias Innecesarias: Caso Ariel Malvino",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a4ca4e653ad3d749",
+  "transcript_words": 3226,
+  "seconds": 30.7,
+  "cost_usd_list": null,
+  "input_tokens": 6962,
+  "output_tokens": 3920,
+  "extracted_at": "2026-11-26T20:25:31"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Ariel Malvino",
+  "category": "crimen",
+  "summary": "En enero de 2006, el estudiante de abogacía Ariel Malvino fue asesinado a golpes por un grupo de jóvenes correntinos en las playas de Ferrugem, Brasil. Los acusados huyeron a la Argentina y, amparados por los vínculos políticos y judiciales de sus familias, dilataron el proceso judicial durante casi dos décadas.",
+  "start": {
+   "value": "2006-01-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:01",
+    "quote": "En enero de 2006 Ariel viajó a veranear con sus amigos a Brasil específicamente a ferrugem el 19 de enero por la noche fue con sus amigos y amigas a recorrer la zona"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "18:20",
+    "quote": "Al menos hasta el momento de la publicación de este video no hay nueva fecha para el juicio por el caso malvino."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Ferrugem",
+    "region": "Santa Catarina",
+    "country": "Brasil",
+    "main": true
+   },
+   {
+    "name": "Corrientes",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ariel Malvino",
+    "role": "víctima",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Ariel de 23 años estudiaba derecho en la universidad de belgrano y cada mañana a las 12 cuando salía de cursar iba a su casa a almorzar"
+    }
+   },
+   {
+    "name": "Alberto Malvino",
+    "role": "padre de la víctima",
+    "evidence": {
+     "t": "01:01",
+     "quote": "mientras su Padre Alberto trabajaba en el colegio de escribanos"
+    }
+   },
+   {
+    "name": "Patricia Malvino",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "01:01",
+     "quote": "iba a su casa a almorzar con su madre Patricia"
+    }
+   },
+   {
+    "name": "Andrés Gallino Yan",
+    "role": "acusado de iniciar los golpes a Ariel Malvino",
+    "evidence": {
+     "t": "03:04",
+     "quote": "Andrés gallino identificado como Quien comenzó a golpear Ariel"
+    }
+   },
+   {
+    "name": "Horacio Pozo",
+    "role": "acusado de golpear a traición a Ariel Malvino",
+    "evidence": {
+     "t": "03:04",
+     "quote": "Horacio pozo identificado Como quien lo golpeó desde atrás"
+    }
+   },
+   {
+    "name": "Eduardo Brown Billinghurst",
+    "role": "acusado de arrojar la piedra contra el abdomen de la víctima",
+    "evidence": {
+     "t": "03:35",
+     "quote": "Eduardo Brown billingur Como quien le arrojó la piedra en el abdomen y propietario del vehículo en el que huyeron"
+    }
+   },
+   {
+    "name": "Horacio Pozo (padre)",
+    "role": "subsecretario de Turismo de Corrientes y padre de uno de los acusados",
+    "evidence": {
+     "t": "04:36",
+     "quote": "Horacio pozo era hijo de Horacio pozo padre quien era subsecretario de turismo de la provincia"
+    }
+   },
+   {
+    "name": "Juan Carlos García Dietze",
+    "role": "abogado de la familia Malvino",
+    "evidence": {
+     "t": "11:12",
+     "quote": "El letrado Juan Carlos García ditze destacó la decisión de la justicia brasileña de imputar"
+    }
+   },
+   {
+    "name": "Elaide de Souza Freitas",
+    "role": "jueza brasileña que elevó la causa a juicio por jurados",
+    "evidence": {
+     "t": "14:45",
+     "quote": "la jueza que entiende en la causa el Aide de Souza freitas entendió que está probada la autoría de los hechos y decidió que vayan a juicio"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Crimen de Fernando Báez Sosa (2020)",
+    "relation": "Caso de homicidio grupal violento a la salida de un boliche, ocurrido exactamente en la misma fecha (19 de enero) catorce años después.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "un grupo de rugbiers había asesinado brutalmente a Fernando báez Sosa en Villa hessel Buenos Aires ese caso del cual en algún momento haré su respectivo video"
+    }
+   },
+   {
+    "subject": "Caso María Soledad Morales (1990)",
+    "relation": "Citado por la cobertura mediática como antecedente de impunidad y protección judicial a los llamados «hijos del poder».",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:09",
+     "quote": "ocurrió en el caso María Soledad Morales ocurrió en el caso del doble crimen de la dársena Y de alguna manera también ocurre en este caso"
+    }
+   },
+   {
+    "subject": "Doble crimen de La Dársena (2003)",
+    "relation": "Mencionado en informes televisivos de archivo como ejemplo de casos de impunidad vinculados al poder político provincial.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:09",
+     "quote": "ocurrió en el caso del doble crimen de la dársena Y de alguna manera también ocurre en este caso de Ferrer y que generalmente están ligados íntimamente con la impunidad"
+    }
+   }
+  ],
+  "doubts": "En el subtitulado, el apellido del acusado figura como 'billingur' (se corrigió a Brown Billinghurst), el abogado de la familia como 'ditze' (García Dietze) y la jueza como 'el Aide de Souza freitas' (Elaíde de Souza Freitas).",
+  "status": "en_curso",
+  "status_note": "La causa se encuentra radicada en la justicia brasileña esperando la reprogramación del juicio oral por jurados tras sucesivas suspensiones y postergaciones.",
+  "mentioned_people": [
+   {
+    "name": "Fernando Báez Sosa",
+    "context": "joven asesinado por rugbiers en Villa Gesell en 2020, mencionado como paralelismo"
+   },
+   {
+    "name": "Carlos Soto Dávila",
+    "context": "juez federal correntino que se excusó por tener vínculos con las familias de los sospechosos"
+   },
+   {
+    "name": "Lautaro Brown Billinghurst",
+    "context": "hermano de uno de los imputados que también estuvo presente durante la noche del crimen"
+   }
+  ]
+ }
+}

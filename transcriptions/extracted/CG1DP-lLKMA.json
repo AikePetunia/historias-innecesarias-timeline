@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "video_id": "CG1DP-lLKMA",
+  "video_title": "Historias Innecesarias: ¿Un ARGENTINO a cargo del ROBO de la MONA LISA?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9315a677c2bb0a92",
+  "transcript_words": 1787,
+  "seconds": 35.6,
+  "cost_usd_list": null,
+  "input_tokens": 5051,
+  "output_tokens": 4623,
+  "extracted_at": "2026-11-26T20:55:42"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El robo de la Mona Lisa",
+  "category": "crimen",
+  "summary": "En 1911, un exempleado del Museo del Louvre descolgó la Mona Lisa y se la llevó oculta bajo su ropa, convirtiendo la obra en un fenómeno mediático internacional. Dos años después fue capturado al intentar venderla en Italia, dando pie además al mito sobre la supuesta autoría intelectual de un estafador argentino.",
+  "start": {
+   "value": "1911-08-21",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:01",
+    "quote": "El 21 de agosto el museo estaba cerrado, era lunes. Vincenzo Perugia había trabajado en la empresa que diseñó el cofre de vidrio que cubría la pintura."
+   }
+  },
+  "end": {
+   "value": "1914",
+   "precision": "aproximada",
+   "evidence": {
+    "t": "05:05",
+    "quote": "Fue condenado a 1 año y 15 días de cárcel pero le terminaron reduciendo la condena sólo siete meses y nueve días."
+   }
+  },
+  "end_label": "condena a Vincenzo Perugia",
+  "places": [
+   {
+    "name": "Museo del Louvre, París",
+    "region": "Isla de Francia",
+    "country": "Francia",
+    "main": true
+   },
+   {
+    "name": "Florencia",
+    "region": "Toscana",
+    "country": "Italia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Vincenzo Perugia",
+    "role": "autor material del robo de la pintura",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Ese día Vincenzo entró al museo vestido exactamente igual como los empleados de mantenimiento, esperó que el salón estuviese vacío y como si nada descolgó el cuadro."
+    }
+   },
+   {
+    "name": "Louis Béroud",
+    "role": "pintor que advirtió la ausencia de la obra en el museo",
+    "evidence": {
+     "t": "02:31",
+     "quote": "Al otro día, el martes 22 de agosto, el pintor Louis Béroud fue al lugar para copiar la Mona Lisa."
+    }
+   },
+   {
+    "name": "Alfredo Geri",
+    "role": "coleccionista de arte que denunció a Perugia a la policía",
+    "evidence": {
+     "t": "04:34",
+     "quote": "Hasta que vio un aviso en el diario de un coleccionista de arte italiano, Alfredo Geri, que quería comprar cuadros."
+    }
+   },
+   {
+    "name": "Eduardo de Valfierno",
+    "role": "supuesto aristócrata y estafador argentino señalado como autor intelectual",
+    "evidence": {
+     "t": "06:08",
+     "quote": "Les presento a Eduardo Valfierno. No hay foto porque todo lo que se sabe de él son puras teorías y suposiciones."
+    }
+   },
+   {
+    "name": "Yves Chaudron",
+    "role": "presunto falsificador de arte cómplice de Valfierno",
+    "evidence": {
+     "t": "07:09",
+     "quote": "Contrató a este falsificador y le encargó que haga seis copias de la Mona Lisa."
+    }
+   },
+   {
+    "name": "Karl Decker",
+    "role": "periodista que difundió la historia de la estafa de Valfierno",
+    "evidence": {
+     "t": "06:08",
+     "quote": "En el 1932 el periodista Karl Decker publicó un artículo en el Saturday Evening Post."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Artículo de Karl Decker en The Saturday Evening Post (1932)",
+    "evidence": {
+     "t": "06:08",
+     "quote": "En el 1932 el periodista Karl Decker publicó un artículo en el Saturday Evening Post."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Sospechas sobre Pablo Picasso por compra de arte robada",
+    "relation": "Picasso fue interrogado e investigado como sospechoso durante la búsqueda del cuadro por tener antecedentes de adquisición de obras robadas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:04",
+     "quote": "En el transcurso de la investigación hasta Pablo Picasso fue sospechoso, ya que tenía antecedentes en la compra de arte robada."
+    }
+   }
+  ],
+  "doubts": "El subtitulado transcribió 'vicenç o perú ya' por Vincenzo Perugia, 'louis be road' por Louis Béroud, y 'karl lakers' / 'karol de que' por Karl Decker. El año de la condena de Perugia (1914) se deduce a partir del lapso de 'dos años y 111 días' desde el robo de agosto de 1911 y la referencia al inicio de la Primera Guerra Mundial.",
+  "status": "resuelto",
+  "status_note": "La pintura fue recuperada a fines de 1913 en Florencia y Perugia fue condenado a prisión.",
+  "mentioned_people": [
+   {
+    "name": "Leonardo da Vinci",
+    "context": "autor de la obra la Gioconda"
+   },
+   {
+    "name": "Francisco I de Francia",
+    "context": "rey de Francia que adquirió la obra tras la estadía de Da Vinci"
+   },
+   {
+    "name": "Napoleón Bonaparte",
+    "context": "trasladó temporalmente el cuadro a las Tullerías"
+   },
+   {
+    "name": "Sigmund Freud",
+    "context": "psicoanalista que analizó la enigmática sonrisa del cuadro"
+   },
+   {
+    "name": "Lisa Gherardini",
+    "context": "esposa de Francesco del Giocondo y supuesta modelo del cuadro"
+   },
+   {
+    "name": "Pablo Picasso",
+    "context": "pintor investigado como sospechoso por tener antecedentes de comprar arte robada"
+   }
+  ]
+ }
+}

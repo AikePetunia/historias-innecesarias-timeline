@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "video_id": "PtL2Fzb9fmE",
+  "video_title": "Historias Innecesarias: Pseudociencias y Dioxido de Cloro",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7fc7e6e43f73910c",
+  "transcript_words": 3666,
+  "seconds": 24.4,
+  "cost_usd_list": null,
+  "input_tokens": 7361,
+  "output_tokens": 2930,
+  "extracted_at": "2026-11-26T20:44:07"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Pseudociencias y dióxido de cloro",
+  "category": "ciencia",
+  "summary": "Análisis divulgativo sobre el funcionamiento de las pseudociencias y el surgimiento del dióxido de cloro o suplemento mineral milagroso. Se repasa el origen del producto a través de Jim Humble y su posterior difusión por figuras como Josep Pàmies y Andreas Kalcker durante la pandemia de COVID-19.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Cuando empezó todo el revuelo por el dióxido de cloro me puse a investigar cuál fue el origen de todo eso esperando encontrarme quizás una respuesta casi científica."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "20:03",
+    "quote": "Este vídeo se basa en lo que sabemos a raíz de la evidencia actual y si en algún momento se presenta otra evidencia que avale al dióxido de cloro como tratamiento contra algo bienvenido sea."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Cataluña",
+    "region": "Cataluña",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Guadalajara",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jim Humble",
+    "role": "minero y fundador de la iglesia Génesis 2, creador del suplemento mineral milagroso (MMS)",
+    "evidence": {
+     "t": "09:51",
+     "quote": "En 2006 un libro llamado la solución mineral milagrosa del Siglo 21 donde justamente cuenta la historia de los trabajadores y la malaria y promociona su medicina."
+    }
+   },
+   {
+    "name": "Josep Pàmies",
+    "role": "agricultor y divulgador de terapias alternativas multado por promocionar el dióxido de cloro",
+    "evidence": {
+     "t": "14:28",
+     "quote": "El primero fue Joseph que fue multado hace años en Cataluña por difundir que este suplemento curaba absolutamente todo."
+    }
+   },
+   {
+    "name": "Andreas Kalcker",
+    "role": "promotor del dióxido de cloro como cura contra el COVID-19 y otras enfermedades",
+    "evidence": {
+     "t": "14:58",
+     "quote": "El otro referente de este producto aún un poco más peligroso [...] es Andreas se hizo muy conocido cuando inicios de la pandemia del covid 19 se viralizó un video."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "La solución mineral milagrosa del siglo XXI (2006)",
+    "evidence": {
+     "t": "09:51",
+     "quote": "En 2006 un libro llamado la solución mineral milagrosa del Siglo 21 donde justamente cuenta la historia de los trabajadores y la malaria."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "James Randi y la refutación de la homeopatía",
+    "relation": "Explica la falta de base científica de la homeopatía citando la demostración pública donde Randi ingirió un frasco entero de pastillas homeopáticas.",
+    "self_reference": true,
+    "evidence": {
+     "t": "07:42",
+     "quote": "Y eso nos lleva al otro vídeo donde James Randy se toma un frasco entero de medicina homeopáticas y nada sucede."
+    }
+   },
+   {
+    "subject": "Origen del movimiento antivacunas y la biodescodificación",
+    "relation": "Aborda los antecedentes de la desinformación médica y la pseudociencia de origen germánico.",
+    "self_reference": true,
+    "evidence": {
+     "t": "06:11",
+     "quote": "Otra pseudociencia es la famosa biodescodificación germana tema del cual ya hablamos en el vídeo sobre el origen de los antivacunas."
+    }
+   },
+   {
+    "subject": "Desaparición de la familia Pomar (2009)",
+    "relation": "Se muestra un archivo televisivo donde un parapsicólogo usaba un péndulo para asegurar erróneamente que la familia Pomar seguía con vida.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:35",
+     "quote": "Yo he preguntado si la familia pomar está con vida y parapsicológicamente obtengo la respuesta que yo vengo teniendo desde hace días que los cuatro están con vida."
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma nombres propios: 'Jim Humble' figura como 'gym', 'Jam', 'handle', 'hamlet' y 'sin hamblr'; 'Josep Pàmies' aparece solo como 'Joseph'; 'Andreas Kalcker' aparece solo como 'Andreas'; y 'Samuel Hahnemann' aparece como 'Samuel hallman'. La conductora de televisión que ingirió dióxido de cloro en vivo (Viviana Canosa) no es nombrada de forma explícita.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Franz Joseph Gall",
+    "context": "médico creador de la frenología en el siglo XIX"
+   },
+   {
+    "name": "Samuel Hahnemann",
+    "context": "médico alemán fundador de la homeopatía"
+   },
+   {
+    "name": "James Randi",
+    "context": "ilusionista y divulgador escéptico citado por sus desmentidas a la homeopatía"
+   }
+  ]
+ }
+}

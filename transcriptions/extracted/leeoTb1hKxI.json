@@ -1,0 +1,234 @@
+{
+ "meta": {
+  "video_id": "leeoTb1hKxI",
+  "video_title": "Historias Innecesarias: Caso Guadalupe Lucero",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5a1ab422a7ce6ba3",
+  "transcript_words": 3202,
+  "seconds": 34.5,
+  "cost_usd_list": 0.563448,
+  "input_tokens": 60242,
+  "output_tokens": 4076,
+  "extracted_at": "2026-11-26T19:21:44"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición de Guadalupe Lucero",
+  "category": "crimen",
+  "summary": "Una nena de 5 años desaparece en pocos minutos mientras jugaba a las escondidas con sus primos en la vereda de un cumpleaños familiar en el barrio 544 Viviendas de San Luis. Siguió una búsqueda enorme, con cientos de allanamientos, la Alerta Sofía, una investigación federal por trata, videntes, un falso confesor y un comisario que después quedó involucrado en el caso Loan. Casi cinco años más tarde, la imputación del abuelo paterno en una causa provincial por abuso sexual llevó a la familia a pedir que se lo investigue en el expediente principal.",
+  "start": {
+   "value": "2021-06-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "San Luis, Argentina, lunes 14 de junio de 2021. Son alrededor de las 7 de la tarde"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "16:21",
+    "quote": "El caso Guadalupe Lucero es, al menos hasta el día de hoy, un caso abierto."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Barrio 544 Viviendas (Vélez Sarsfield), San Luis capital",
+    "region": "San Luis",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Potrero de los Funes",
+    "region": "San Luis",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Monte Caseros",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Casa Rosada",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Guadalupe Lucero",
+    "role": "víctima, niña de 5 años desaparecida",
+    "evidence": {
+     "t": "01:01",
+     "quote": "es el barrio donde ese lunes jugaba Guadalupe Lucero"
+    }
+   },
+   {
+    "name": "Yamila Cialone",
+    "role": "madre de Guadalupe, impulsora de la búsqueda",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Yamila Cialone, la madre de la niña, tenía 28 años en ese momento"
+    }
+   },
+   {
+    "name": "Eric Lucero",
+    "role": "padre de Guadalupe",
+    "evidence": {
+     "t": "01:01",
+     "quote": "El padre se llamaba Eric Lucero"
+    }
+   },
+   {
+    "name": "Silvia Domínguez",
+    "role": "abuela materna, vocera constante de la familia",
+    "evidence": {
+     "t": "01:32",
+     "quote": "incluida la abuela Silvia Domínguez"
+    }
+   },
+   {
+    "name": "Georgina",
+    "role": "tía y madrina de Guadalupe, dueña del cumpleaños",
+    "evidence": {
+     "t": "01:32",
+     "quote": "cumpleaños de su hermana Georgina, que además era la madrina de la pequeña"
+    }
+   },
+   {
+    "name": "Emma",
+    "role": "prima de 3 años, testigo que dio la alarma",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Se enoja, entra a la casa y dice tres palabras, \"Guada no está\""
+    }
+   },
+   {
+    "name": "Roque Lucero",
+    "role": "abuelo paterno, imputado en 2026 por abuso sexual de una menor en causa provincial; la familia pide investigarlo por la desaparición",
+    "evidence": {
+     "t": "13:46",
+     "quote": "la fiscal Córdoba imputó formalmente a Roque Lucero"
+    }
+   },
+   {
+    "name": "Darío Neira",
+    "role": "jefe de la Policía de San Luis, confirmó el uso de videntes en la búsqueda",
+    "evidence": {
+     "t": "07:35",
+     "quote": "el entonces jefe de la policía de San Luis, Darío Neira, dio de declaración pública"
+    }
+   },
+   {
+    "name": "Susana Trimarco",
+    "role": "querellante en la causa desde la Fundación María de los Ángeles",
+    "evidence": {
+     "t": "07:05",
+     "quote": "Susana Trimarco, madre de Marita Verón"
+    }
+   },
+   {
+    "name": "Sergio",
+    "role": "hombre de 25 años con esquizofrenia que se autoinculpó falsamente en 2022",
+    "evidence": {
+     "t": "09:07",
+     "quote": "un varón de 25 años llamado Sergio se presentó por su propia voluntad en la comisaría segunda"
+    }
+   },
+   {
+    "name": "Walter Maciel",
+    "role": "comisario que, según la madre, participó de los operativos iniciales; luego detenido en el caso Loan",
+    "evidence": {
+     "t": "10:41",
+     "quote": "la segunda pista que surgió tiempo después fue la del comisario Walter Maciel"
+    }
+   },
+   {
+    "name": "Antonella Córdoba",
+    "role": "fiscal de Género de San Luis que imputó a Roque Lucero por abuso sexual",
+    "evidence": {
+     "t": "13:15",
+     "quote": "La fiscal a cargo, Antonella Córdoba, ordenó las primeras medidas"
+    }
+   },
+   {
+    "name": "Soledad Poma de Otaegui",
+    "role": "abogada de la familia, pidió incorporar las denuncias contra Roque Lucero a la causa federal",
+    "evidence": {
+     "t": "14:49",
+     "quote": "la abogada de la familia, Soledad Poma de Otaegui, presentó un escrito ante la justicia federal"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Activación de la Alerta Sofía el 16 de junio de 2021",
+    "evidence": {
+     "t": "03:34",
+     "quote": "El 16 de junio, dos días después, se activó la alerta Sofía"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Recompensa de 5 millones de pesos, nunca cobrada",
+    "evidence": {
+     "t": "15:50",
+     "quote": "ofreció una recompensa de 5 millones de pesos que nunca se cobró"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Unos 475 allanamientos en siete provincias y más de 180 líneas de investigación",
+    "evidence": {
+     "t": "08:06",
+     "quote": "se hicieron unos 475 allanamientos en San Luis, Mendoza, Córdoba, Neuquén, Río Negro, La Pampa y Salta"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Desaparición de Sofía Herrera (2008)",
+    "relation": "La Alerta Sofía que se activó en este caso lleva su nombre",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:04",
+     "quote": "Lleva ese nombre por Sofía Herrera, la niña de 3 años que desapareció en un camping de Río Grande"
+    }
+   },
+   {
+    "subject": "Caso Marita Verón",
+    "relation": "Su madre, Susana Trimarco, se sumó como querellante a la causa de Guadalupe desde su fundación",
+    "self_reference": true,
+    "evidence": {
+     "t": "07:05",
+     "quote": "Susana Trimarco, madre de Marita Verón, tema también ya tratado en este canal"
+    }
+   },
+   {
+    "subject": "Desaparición de Loan Peña (2024)",
+    "relation": "El comisario Walter Maciel, señalado como parte de los operativos iniciales por Guadalupe, fue detenido por presunto encubrimiento en ese caso",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:43",
+     "quote": "Maciel apareció en la primera línea de otro caso que conmocionó al país, la desaparición de Loan Peña"
+    }
+   }
+  ],
+  "doubts": "Al cierre el video dice «14 de julio de 2021», pero al principio da el 14 de junio de 2021 (que coincide con la Alerta Sofía del 16 de junio); se tomó junio. El apellido de la madre aparece como «Cialone» y «Sialone»; se usó Cialone. Sobre Roque Lucero, la denuncia de 2024 habla de una menor de 15 años y al final se menciona «una menor de 8 años»: no queda claro si es un error o si se refiere a la segunda denuncia. El presidente que recibió a la madre en agosto de 2021 no se nombra en el video; se infiere que es Alberto Fernández. Los nombres «Darío Neira» y «Soledad Poma de Otaegui» pueden estar deformados por el subtitulado. La participación de Maciel en la búsqueda nunca fue confirmada oficialmente.",
+  "status": "sin_resolver",
+  "status_note": "Al publicarse el video no había imputados, cuerpo ni certezas; la familia pidió en mayo de 2026 que se investigue al abuelo paterno.",
+  "mentioned_people": [
+   {
+    "name": "Alberto Fernández",
+    "context": "presidente que recibió a la madre en Casa Rosada en agosto de 2021 (no se lo nombra)"
+   }
+  ]
+ }
+}

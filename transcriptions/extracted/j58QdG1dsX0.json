@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "video_id": "j58QdG1dsX0",
+  "video_title": "George Washington, la AGRICULTURA y un BURRO (QEPD Burrito)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7e4c5e405b678385",
+  "transcript_words": 971,
+  "seconds": 23.9,
+  "cost_usd_list": null,
+  "input_tokens": 3984,
+  "output_tokens": 2883,
+  "extracted_at": "2026-11-26T20:46:12"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "George Washington y el burro Royal Gift",
+  "category": "historia",
+  "summary": "Interesado en mejorar la producción agrícola en sus tierras de Virginia, George Washington gestionó ante la Corona española la importación de burros de pura raza para cruzarlos con yeguas y obtener mulas de tiro resistentes. Tras una larga travesía naval y terrestre, el asno sobreviviente, apodado Royal Gift, sentó las bases para el desarrollo de esta cruza en los nacientes Estados Unidos.",
+  "start": {
+   "value": "1785-10-07",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:31",
+    "quote": "El burro tardó 160 días en llegar, un 7 de octubre de 1785, y fue llamado Royal Gift, regalo real."
+   }
+  },
+  "end": {
+   "value": "1796",
+   "precision": "año",
+   "evidence": {
+    "t": "03:32",
+    "quote": "Para 1793... decidió dejarlo ahí para que viva tranquilito los días que le quedaban, o mejor dicho los años, porque se murió recién tres años después."
+   }
+  },
+  "end_label": "muerte de Royal Gift",
+  "places": [
+   {
+    "name": "Campos de Virginia",
+    "region": "Virginia",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Carolina del Sur",
+    "region": "Carolina del Sur",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "España",
+    "region": "",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "George Washington",
+    "role": "General, terrateniente y futuro presidente estadounidense que solicitó los burros para mejorar la agricultura",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Antes de ser presidente, nuestro amigo Washington estuvo unos años de retiro en unos campos de Virginia donde se dedicó plenamente a su pasión, que era la agricultura."
+    }
+   },
+   {
+    "name": "Carlos III de España",
+    "role": "Rey de España que autorizó y obsequió los burros a Washington",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Logró que una petición efectivamente llegue al rey Carlos III. El rey, que le tenía un cierto aprecio a Washington, aceptó y le regaló un burro."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Washington (History Channel, 2020)",
+    "evidence": {
+     "t": "04:32",
+     "quote": "Te recomiendo que veas este viernes, sábado y domingo, es decir 3, 4 y 5 de julio, en History Channel el especial Washington a partir de las 10 y media de la noche."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "La fecha exacta de defunción de Royal Gift (1796) se deduce del cálculo expuesto en el video: su retiro en 1793 y su fallecimiento tres años más tarde. En [02:31] el audio transcribe 'según 7 de octubre', interpretado como 'un 7 de octubre'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

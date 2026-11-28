@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "video_id": "pkx6CMOyUMI",
+  "video_title": "Historias Innecesarias: La Mataviejitas",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9065aeb55d5ce468",
+  "transcript_words": 4819,
+  "seconds": 17.0,
+  "cost_usd_list": null,
+  "input_tokens": 9236,
+  "output_tokens": 2842,
+  "extracted_at": "2026-11-26T20:22:23"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La Mataviejitas: los crímenes de Juana Barraza",
+  "category": "crimen",
+  "summary": "Entre finales de la década de 1990 y 2006, casi cincuenta ancianas fueron asesinadas en la Ciudad de México por una persona que fingía brindar asistencia social. La investigación policial estuvo marcada por prejuicios y detenciones erróneas hasta que un testigo presenció el último ataque y permitió capturar a la expromotora de lucha libre Juana Barraza.",
+  "start": {
+   "value": "1998",
+   "precision": "año",
+   "evidence": {
+    "t": "00:00",
+    "quote": "entre 1998 y 2006 casi 50 ancianas fueron asesinadas en México DF la policía desconcertada buscó un asesino que entrara dentro de los cánones habituales"
+   }
+  },
+  "end": {
+   "value": "2008-03-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "24:13",
+    "quote": "El 31 de marzo de 2008 fue condenada a 759 años de prisión y recluida en la cárcel de Santa Marta catitla"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Pachuca de Soto",
+    "region": "Hidalgo",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Juana Barraza Samperio",
+    "role": "asesina en serie condenada",
+    "evidence": {
+     "t": "00:00",
+     "quote": "para hablar sobre Juana Barraza San perio una de las asesinas más famosas de la historia criminal mexicana"
+    }
+   },
+   {
+    "name": "Feggy Ostrosky",
+    "role": "psicóloga especialista que evaluó a Juana Barraza",
+    "evidence": {
+     "t": "03:03",
+     "quote": "según Fey ostrovski una psicóloga que estudió largamente a Juan Barraza"
+    }
+   },
+   {
+    "name": "Patricia Payán Vidaña",
+    "role": "oficial forense que conectó los crímenes de ancianas",
+    "evidence": {
+     "t": "09:46",
+     "quote": "Patricia Payán vidaña sin embargo era una persona demasiado curiosa Como oficial secretaria de coordinación territorial y especializada en ciencias forenses tenía acceso a esos truculentos casos"
+    }
+   },
+   {
+    "name": "Matilde Sánchez",
+    "role": "enfermera detenida y liberada erróneamente por la policía",
+    "evidence": {
+     "t": "15:57",
+     "quote": "El 9 de enero de 2004 la policía mexicana anunció A los cuatro vientos que había Atrapado al asesina su nombre era Matilde Sánchez y trabajaba como enfermera"
+    }
+   },
+   {
+    "name": "Araceli Vázquez García",
+    "role": "condenada y encarcelada erróneamente como La Mataviejitas",
+    "evidence": {
+     "t": "16:59",
+     "quote": "en abril de 2004 y apremiados por presentar ante los medios resultados concretos cayó presa Araceli Vázquez García"
+    }
+   },
+   {
+    "name": "Jorge Mario Tablas Silva",
+    "role": "vendedor ambulante encarcelado erróneamente como sospechoso",
+    "evidence": {
+     "t": "18:30",
+     "quote": "la policía anunció la arresto de Jorge Mario tabla Silva como otro posible candidato a ser el Mataviejitas"
+    }
+   },
+   {
+    "name": "Bernardo Bátiz Vázquez",
+    "role": "procurador general de justicia del Distrito Federal",
+    "evidence": {
+     "t": "20:03",
+     "quote": "Mientras tanto el procurador General de Justicia del DF Bernardo batis Vázquez decía que debía encontrar al asesino serial"
+    }
+   },
+   {
+    "name": "Ana María de los Reyes",
+    "role": "última víctima asesinada",
+    "evidence": {
+     "t": "21:05",
+     "quote": "cuando fue a visitar a Ana María de Los Reyes Una señora de 81 años con la que tenía una amistad se topó con el horror"
+    }
+   },
+   {
+    "name": "Joel López",
+    "role": "testigo presencial que persiguió y denunció a la sospechosa",
+    "evidence": {
+     "t": "20:33",
+     "quote": "Joel López volvía del trabajo aquel 25 de enero de 2006 un poco más tarde de lo habitual"
+    }
+   },
+   {
+    "name": "Miguel Ángel Quiroz",
+    "role": "recluso con quien Barraza contrajo matrimonio en prisión",
+    "evidence": {
+     "t": "27:18",
+     "quote": "En 2015 ya hacía tiempo que Juana se escribía cartas asiduamente con Miguel Ángel Quiroz encerrado por robo y asesinato"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Goyo Cárdenas",
+    "relation": "Asesino serial mexicano previo conocido como 'el estrangulador de Tacuba', citado como antecedente histórico en el país.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:19",
+     "quote": "para hablar del último registrado con estas características había que remontarse a gojo denas conocido como el estrangulador de Tacuba"
+    }
+   },
+   {
+    "subject": "Thierry Paulin",
+    "relation": "Asesino serial francés cuyas víctimas también eran ancianas y cuyo caso sirvió para capacitar a los investigadores mexicanos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:23",
+     "quote": "Los investigadores se detuvieron en el caso de thierry paulin un asesino serial francés cuyo objetivo también eran las ancianas Los investigadores mexicanos llegaron a hacer una capacitación"
+    }
+   }
+  ],
+  "doubts": "La psicóloga Feggy Ostrosky es subtitulada fonéticamente como 'Fey ostrovski'. Jorge Mario Tablas Silva figura en el subtítulo como 'tabla Silva'. El penal de Santa Martha Acatitla aparece transcripto como 'Santa Marta catitla'.",
+  "status": "resuelto",
+  "status_note": "Juana Barraza fue detenida in fraganti en 2006 y condenada en 2008 a 759 años de prisión.",
+  "mentioned_people": [
+   {
+    "name": "Ted Bundy",
+    "context": "Mencionado como arquetipo clásico masculino de asesino serial en el imaginario colectivo."
+   },
+   {
+    "name": "John Wayne Gacy",
+    "context": "Mencionado como ejemplo clásico de asesino serial masculino."
+   },
+   {
+    "name": "Jeffrey Dahmer",
+    "context": "Mencionado como ejemplo clásico de asesino serial masculino."
+   }
+  ]
+ }
+}

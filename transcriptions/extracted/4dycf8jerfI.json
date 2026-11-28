@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "video_id": "4dycf8jerfI",
+  "video_title": "Historias Innecesarias: La GRAN ESTAFA argentina - Tesoro Regional Rosario",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "846c37cca30a5863",
+  "transcript_words": 2188,
+  "seconds": 55.1,
+  "cost_usd_list": null,
+  "input_tokens": 5667,
+  "output_tokens": 6489,
+  "extracted_at": "2026-11-26T20:34:04"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La estafa al Tesoro Regional Rosario",
+  "category": "crimen",
+  "summary": "En diciembre de 1992, una banda criminal orquestó un elaborado engaño con documentos falsos e intervención telefónica para hacerse pasar por inspectores del Banco Central. Con la excusa del recambio de billetes de australes a pesos, retiraron 30 millones de dólares de la sucursal Rosario del Banco de Santa Fe sin disparar un solo tiro.",
+  "start": {
+   "value": "1992-12-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:03",
+    "quote": "El 22 de diciembre de 1992 por la tarde el jefe del tesoro de la sucursal rosario del banco provincial de Santa Fe Norberto Schiavetti recibió un fax."
+   }
+  },
+  "end": {
+   "value": "2012-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "12:23",
+    "quote": "Recién en abril de 2012 condenó a los hermanos Colia y al uruguayo Sergio Tursan Osti a la pena de 4 años de cárcel."
+   }
+  },
+  "end_label": "condena judicial",
+  "places": [
+   {
+    "name": "Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Aeropuerto de San Fernando",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Lanús",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Héctor Rima",
+    "role": "cabecilla de la banda de estafadores",
+    "evidence": {
+     "t": "07:14",
+     "quote": "El cabecilla de toda la banda era Héctor Tito Rima, era conocido en el mundo del hampa por realizar una innumerable cantidad de pequeñas estafas."
+    }
+   },
+   {
+    "name": "Norberto Schiavetti",
+    "role": "jefe del tesoro de la sucursal Rosario del Banco Provincial de Santa Fe y víctima del engaño",
+    "evidence": {
+     "t": "02:03",
+     "quote": "El jefe del tesoro de la sucursal rosario del banco provincial de Santa Fe Norberto Schiavetti recibió un fax en su teléfono directo."
+    }
+   },
+   {
+    "name": "Hugo Tenaglia",
+    "role": "empleado del Banco Provincial de Santa Fe trasladado a Buenos Aires con los estafadores",
+    "evidence": {
+     "t": "03:36",
+     "quote": "Schiavetti, un empleado del banco llamado Hugo Tenaglia, un chofer y un custodio armado se dirigieron hacia el aeropuerto Fisherton en Rosario."
+    }
+   },
+   {
+    "name": "Gregorio Colia",
+    "role": "miembro de la banda y dueño de la imprenta donde se falsificó la documentación",
+    "evidence": {
+     "t": "07:44",
+     "quote": "La banda la completaban los hermanos Gregorio y Néstor Colia, un ciudadano uruguayo llamado Tursan Osti y dos empleados del banco de Santa Fe."
+    }
+   },
+   {
+    "name": "Néstor Colia",
+    "role": "miembro de la banda y dueño de la imprenta donde se falsificó la documentación",
+    "evidence": {
+     "t": "07:44",
+     "quote": "La banda la completaban los hermanos Gregorio y Néstor Colia, un ciudadano uruguayo llamado Tursan Osti."
+    }
+   },
+   {
+    "name": "Sergio Tursan Osti",
+    "role": "miembro de la banda de nacionalidad uruguaya",
+    "evidence": {
+     "t": "12:23",
+     "quote": "Condenó a los hermanos Colia y al uruguayo Sergio Tursan Osti a la pena de 4 años de cárcel."
+    }
+   },
+   {
+    "name": "Lorenzo Marino",
+    "role": "empleado infiel del Banco Provincial de Santa Fe que aportó datos clave",
+    "evidence": {
+     "t": "07:44",
+     "quote": "Y dos empleados del banco de Santa Fe, Lorenzo Marino y Héctor Mena."
+    }
+   },
+   {
+    "name": "Héctor Mena",
+    "role": "empleado infiel del Banco Provincial de Santa Fe que aportó datos clave",
+    "evidence": {
+     "t": "07:44",
+     "quote": "Y dos empleados del banco de Santa Fe, Lorenzo Marino y Héctor Mena."
+    }
+   },
+   {
+    "name": "Raúl Ansil",
+    "role": "empleado de la imprenta y miembro de la banda que delató la maniobra a un informante policial",
+    "evidence": {
+     "t": "10:20",
+     "quote": "Ansil es detenido, lo primero que dijo fue que él no había confesado nada al pai pero si somos realistas toda la banda comenzó a caer después de su declaración."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso María Soledad Morales (1990)",
+    "relation": "Se menciona como el suceso que acaparaba la atención del país en enero de 1993 cuando detuvieron al primer sospechoso de la estafa.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:20",
+     "quote": "Así es como el 7 de enero de 1993, mientras el país vivía el minuto a minuto de los juicios por el caso de María Soledad Morales, Ansil es detenido."
+    }
+   },
+   {
+    "subject": "Incidente del cenicero de Susana Giménez y Huberto Roviralta (1998)",
+    "relation": "Hecho mediático ocurrido el mismo día en que se elevó a juicio la causa penal por la estafa.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:21",
+     "quote": "La causa fue elevada a juicio recién el 12 de febrero de 1998; dato de color, ese mismo día se generó la famosa pelea entre Susana Giménez y Huberto Roviralta."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'abril de 2012' para las condenas de los hermanos Colia y Tursan Osti, a pesar de que inmediatamente después relata la detención de Tito Rima en abril de 2005 tras doce años prófugo (puede ser un error del reconocimiento de voz por '2001' o una fecha tardía de sentencia). Asimismo, varios nombres propios aparecen deformados por la fonética automática ('eschi avti' por Schiavetti, 't San osti' por Tursan Osti).",
+  "status": "resuelto",
+  "status_note": "La maniobra fue esclarecida y la mayoría de los integrantes fueron juzgados y condenados, aunque la causa contra el cabecilla Tito Rima prescribió y casi la totalidad del dinero nunca fue recuperada.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "Presidente argentino en funciones que firmó el decreto de convertibilidad y cambio del austral al peso."
+   },
+   {
+    "name": "María Soledad Morales",
+    "context": "Víctima de femicidio en Catamarca cuyo juicio se desarrollaba al momento de las detenciones."
+   },
+   {
+    "name": "Susana Giménez",
+    "context": "Figura pública mencionada por un incidente mediático ocurrido el día de la elevación a juicio de la causa."
+   },
+   {
+    "name": "Huberto Roviralta",
+    "context": "Expareja de Susana Giménez mencionado por el incidente mediático de 1998."
+   }
+  ]
+ }
+}

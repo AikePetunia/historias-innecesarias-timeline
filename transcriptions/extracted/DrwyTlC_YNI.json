@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "video_id": "DrwyTlC_YNI",
+  "video_title": "Historias Innecesarias: La VERDADERA historia de WINNIE POOH y DUMBO",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "772425ca0cc9fa6f",
+  "transcript_words": 1616,
+  "seconds": 23.7,
+  "cost_usd_list": null,
+  "input_tokens": 4574,
+  "output_tokens": 1216,
+  "extracted_at": "2026-11-26T21:53:00"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Las historias reales detrás de Winnie the Pooh y Dumbo",
+  "category": "cultura",
+  "summary": "El video cuenta las historias que inspiraron a Winnie the Pooh y a Dumbo: la osa Winnie, que conoció al niño Christopher Robin, y Jumbo, el elefante africano explotado en zoológicos y circos. También describe el impacto de la fama de los cuentos en Christopher y las versiones contradictorias sobre la muerte de Jumbo.",
+  "start": {
+   "value": "1914",
+   "precision": "año",
+   "evidence": {
+    "t": "00:30",
+    "quote": "Nos remontamos al 1914, durante la primera guerra mundial."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Zoológico de Londres",
+    "region": "Londres",
+    "country": "Reino Unido",
+    "main": true
+   },
+   {
+    "name": "África",
+    "region": "",
+    "country": "",
+    "main": false
+   },
+   {
+    "name": "París",
+    "region": "Isla de Francia",
+    "country": "Francia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Harry Colebourn",
+    "role": "veterinario canadiense que llevó a Winnie a Europa y la entregó al zoológico de Londres",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Un soldado veterinario llamado Eric Coleman nos atravesó el Atlántico con una pequeña cosa."
+    }
+   },
+   {
+    "name": "Christopher Robin Milne",
+    "role": "niño que visitaba a Winnie y cuya relación con sus peluches inspiró los cuentos de Winnie the Pooh",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Entra en escena Christopher; para ese entonces Winnie ya era una osa adulta."
+    }
+   },
+   {
+    "name": "Alan Alexander Milne",
+    "role": "escritor y padre de Christopher Robin, autor de los cuentos inspirados en su hijo y sus juguetes",
+    "evidence": {
+     "t": "02:34",
+     "quote": "Alan Alexander veía a su hijo como inspiración para cuentos."
+    }
+   },
+   {
+    "name": "Matthew Scott",
+    "role": "cuidador de Jumbo en el zoológico de Londres y su compañero más cercano",
+    "evidence": {
+     "t": "05:09",
+     "quote": "El único compañero que Jumbo tuvo en toda su vida en el zoológico fue Matthew Scott, su cuidador."
+    }
+   },
+   {
+    "name": "Abraham Bartlett",
+    "role": "dueño del zoológico de Londres que mantuvo y explotó a Jumbo",
+    "evidence": {
+     "t": "04:38",
+     "quote": "El dueño de este zoológico era Abraham Bartlett y vio en Jumbo una mina de marfil."
+    }
+   },
+   {
+    "name": "P. T. Barnum",
+    "role": "empresario circense que compró y exhibió a Jumbo",
+    "evidence": {
+     "t": "06:10",
+     "quote": "Lo vendió al empresario P. T. Barnum."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Cuentos de Winnie the Pooh, inspirados en Christopher Robin Milne y sus peluches",
+    "evidence": {
+     "t": "02:34",
+     "quote": "No tardó en plasmar esa relación de su hijo con el animal en uno de ellos; ahí nace Winnie Pooh."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "The Greatest Showman (2017), mencionada como referencia a P. T. Barnum",
+    "evidence": {
+     "t": "06:10",
+     "quote": "Por la película The Greatest Showman."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Freaks (1932)",
+    "relation": "El video menciona que P. T. Barnum ya había sido nombrado en una historia anterior sobre Freaks.",
+    "self_reference": true,
+    "evidence": {
+     "t": "06:10",
+     "quote": "Ya lo nombramos en la historia innecesaria sobre Freaks."
+    }
+   }
+  ],
+  "doubts": "El subtitulado parece deformar varios nombres: «Eric Coleman» probablemente es Harry Colebourn; «Christoph­er Road» es Christopher Robin Milne; «Alan Alexander Main» es A. A. Milne; «Piti Borja» es P. T. Barnum. La transcripción atribuye a Christopher una hija llamada «Rose Marie» y una esposa cuyo nombre aparece como «Leslie de Selling Work», datos inciertos que se omiten. El relato de la muerte de Jumbo en 1885 presenta dos versiones y no establece cuál ocurrió.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

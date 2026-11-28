@@ -1,0 +1,534 @@
+{
+ "meta": {
+  "video_id": "lzmoPLdFfS4",
+  "video_title": "Historias Innecesarias: Gilda",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d461b66a8b518860",
+  "transcript_words": 7087,
+  "seconds": 88.0,
+  "cost_usd_list": 0.3441484,
+  "input_tokens": 25092,
+  "output_tokens": 9504,
+  "extracted_at": "2026-11-26T11:57:55"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Gilda: el choque en la Ruta 12 y el nacimiento de una santa popular",
+  "category": "cultura",
+  "summary": "El video cuenta cómo Miriam Alejandra Bianchi pasó de maestra jardinera a cantante de cumbia en el circuito de las bailantas de los 90, con conflictos con su productor peruano. También cuenta el choque frontal de su micro contra un camión en la Ruta 12, en Entre Ríos, en 1996. Repasa el juicio al camionero, el santuario que levantó un herrero en el lugar del accidente, los crímenes en el entorno del productor y el legado de Gilda en el cine y en las canchas.",
+  "start": {
+   "value": "1996-09-07",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Sábado 7 de septiembre de 1996. Son las 7 de la tarde, llueve y sobre la ruta nacional 12, kilómetro 129"
+   }
+  },
+  "end": {
+   "value": "2000-03-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "28:57",
+    "quote": "El 31 de marzo del 2000, la sala penal del Superior Tribunal de Entre Ríos confirmó la sentencia."
+   }
+  },
+  "end_label": "confirmación de la condena al camionero",
+  "places": [
+   {
+    "name": "Ruta Nacional 12, kilómetro 129, Ceibas",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cementerio de la Chacarita",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Villa Devoto",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Villa Lugano",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Gualeguaychú",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Chajarí",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Salvador de Jujuy",
+    "region": "Jujuy",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Baile Meteoro, Liniers",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Tropitango, El Talar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Miriam Alejandra Bianchi (Gilda)",
+    "role": "cantante de cumbia, víctima fatal del choque",
+    "evidence": {
+     "t": "04:40",
+     "quote": "Miriam Alejandra Bianchi nació el 11 de octubre de 1961 en Villa Devoto"
+    }
+   },
+   {
+    "name": "Fabricio Cagnin",
+    "role": "hijo de Gilda, sobreviviente del choque; denunció a su tío por los derechos de las canciones",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Se llama Fabricio y su hermana Mariel, de 11 años."
+    }
+   },
+   {
+    "name": "Mariel Cagnin",
+    "role": "hija de Gilda, víctima fatal del choque",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Se llama Fabricio y su hermana Mariel, de 11 años."
+    }
+   },
+   {
+    "name": "Isabel Scioli (Tita)",
+    "role": "madre de Gilda, víctima fatal del choque",
+    "evidence": {
+     "t": "04:40",
+     "quote": "su madre, Isabel Sioli, a la que todos le decían Tita, era profesora de piano"
+    }
+   },
+   {
+    "name": "Juan Carlos \"Toti\" Giménez",
+    "role": "tecladista y director musical de Gilda, sobreviviente herido del choque",
+    "evidence": {
+     "t": "07:45",
+     "quote": "Juan Carlos Jiménez, al que todo el mundo le decía Toti"
+    }
+   },
+   {
+    "name": "José \"Cholo\" Olaza Villajuan",
+    "role": "productor peruano y dueño de Clan Music; primer productor de Gilda, acusado de amenazarla",
+    "evidence": {
+     "t": "03:36",
+     "quote": "Un productor peruano al que todos le decían el Cholo, José Olaya Villajuan"
+    }
+   },
+   {
+    "name": "Raúl Cagnin",
+    "role": "marido de Gilda y padre de Fabricio y Mariel",
+    "evidence": {
+     "t": "06:44",
+     "quote": "A Raúl Cagnin lo conoció de joven. Él venía de una familia de escobederos."
+    }
+   },
+   {
+    "name": "Renato Santana Alves",
+    "role": "camionero brasileño que causó el choque, condenado",
+    "evidence": {
+     "t": "20:07",
+     "quote": "manejado por Renato Santana Alves, un chofer de San Pablo de alrededor de 30 años"
+    }
+   },
+   {
+    "name": "Gustavo Babini",
+    "role": "bajista suplente, víctima fatal del choque",
+    "evidence": {
+     "t": "19:05",
+     "quote": "lo reemplazó el bajista de Crema Americana, la vieja banda de Covers, Gustavo Babini"
+    }
+   },
+   {
+    "name": "Enrique Tolosa",
+    "role": "guitarrista, víctima fatal del choque",
+    "evidence": {
+     "t": "20:38",
+     "quote": "Enrique Tolosa, el guitarrista"
+    }
+   },
+   {
+    "name": "Raúl La Rosa",
+    "role": "percusionista, víctima fatal del choque",
+    "evidence": {
+     "t": "20:38",
+     "quote": "Raúl La Rosa, percusionista"
+    }
+   },
+   {
+    "name": "Marcelo Inamorato",
+    "role": "bajista titular que no viajó porque le habían robado los documentos",
+    "evidence": {
+     "t": "19:05",
+     "quote": "Al bajista titular, Marcelo Inamorato, le habían robado los documentos en Villa Fiorito"
+    }
+   },
+   {
+    "name": "Ricardo Fuentes",
+    "role": "sonidista, sobreviviente del choque",
+    "evidence": {
+     "t": "21:09",
+     "quote": "Ricardo Fuentes, el sonidista, iba 3 asientos detrás del chofer"
+    }
+   },
+   {
+    "name": "Edwin Manrique",
+    "role": "bongosero, sobreviviente herido del choque",
+    "evidence": {
+     "t": "21:09",
+     "quote": "Edwin Manrique, el bongosero, sobrevivió con lesiones."
+    }
+   },
+   {
+    "name": "Buby Morales",
+    "role": "músico que publicó el aviso para buscar cantante",
+    "evidence": {
+     "t": "07:14",
+     "quote": "El aviso lo había publicado un músico llamado Buby Morales"
+    }
+   },
+   {
+    "name": "Reinaldo Lío",
+    "role": "manager de Gilda en su última etapa, en Leader Music",
+    "evidence": {
+     "t": "14:25",
+     "quote": "Lío aceptó manejarle la carrera y Gilda firmó con Leader."
+    }
+   },
+   {
+    "name": "Roberto \"Kuky\" Pumar",
+    "role": "dueño del sello Leader Music, que editó a Gilda",
+    "evidence": {
+     "t": "14:25",
+     "quote": "Leader Music, el sello de Roberto Kuky Pumar"
+    }
+   },
+   {
+    "name": "Ricardo González",
+    "role": "custodio de Gilda; declaró que el Cholo la amenazaba",
+    "evidence": {
+     "t": "14:55",
+     "quote": "Ricardo González, un ex integrante de una fuerza de seguridad que Gilda contrató como custodio"
+    }
+   },
+   {
+    "name": "Marcelo Gopar",
+    "role": "locutor de Leader que le hizo la última entrevista",
+    "evidence": {
+     "t": "16:27",
+     "quote": "La última entrevista se la hizo Marcelo Gopar, locutor de Líder"
+    }
+   },
+   {
+    "name": "Sandra Smith",
+    "role": "conductora del programa de América donde Gilda cantó por última vez",
+    "evidence": {
+     "t": "18:29",
+     "quote": "en la charla con la conductora Sandra Smith contó que se iba a Entre Ríos"
+    }
+   },
+   {
+    "name": "Alejandro Margulis",
+    "role": "biógrafo de Gilda",
+    "evidence": {
+     "t": "08:48",
+     "quote": "otros como Margulis, el propio biógrafo de Gilda"
+    }
+   },
+   {
+    "name": "Carlos Massa",
+    "role": "herrero que levantó el santuario en el km 129",
+    "evidence": {
+     "t": "24:48",
+     "quote": "La segunda fue un herrero, Carlos Massa, que vivía en Buenos Aires"
+    }
+   },
+   {
+    "name": "Rita Monzón",
+    "role": "esposa de Carlos Massa, co-propietaria del santuario",
+    "evidence": {
+     "t": "25:19",
+     "quote": "Massa y su mujer, Rita Monzón, pusieron un monolito al costado de la ruta 12"
+    }
+   },
+   {
+    "name": "Nancy Vizcarra",
+    "role": "sobrina de Massa, presidenta de un club de fans",
+    "evidence": {
+     "t": "24:48",
+     "quote": "una sobrina, Nancy Vizcarra, que presidía uno de los primeros clubs de fans de Gilda"
+    }
+   },
+   {
+    "name": "Gastón Alarcón",
+    "role": "fan que organiza los encuentros de \"gilderos\"",
+    "evidence": {
+     "t": "27:56",
+     "quote": "Gastón Alarcón, organiza encuentros de \"gilderos\" desde hace más de 20 años"
+    }
+   },
+   {
+    "name": "Patricia Caro",
+    "role": "perito policial en el juicio al camionero",
+    "evidence": {
+     "t": "28:27",
+     "quote": "la perito policial, Patricia Caro, dijo que eso contradecía la caja negra"
+    }
+   },
+   {
+    "name": "Guillermo Martínez Garbino",
+    "role": "abogado defensor del camionero",
+    "evidence": {
+     "t": "28:27",
+     "quote": "Uno de los defensores, Guillermo Martínez Garbino"
+    }
+   },
+   {
+    "name": "Carlos Chávez Navarrete",
+    "role": "cantante de Caricia asesinado en 1997, enfrentado con el Cholo",
+    "evidence": {
+     "t": "29:28",
+     "quote": "tenía un cantante llamado Carlos Chávez Navarrete"
+    }
+   },
+   {
+    "name": "Sandra González (la Reina)",
+    "role": "secretaria del Cholo, condenada a perpetua como entregadora de Chávez Navarrete",
+    "evidence": {
+     "t": "30:31",
+     "quote": "la secretaria del Cholo, Sandra González, apodada la reina"
+    }
+   },
+   {
+    "name": "José Carlos Olaza González (Cheo)",
+    "role": "hijo del Cholo, condenado por atropellar ciclistas en Palermo",
+    "evidence": {
+     "t": "32:35",
+     "quote": "Se llamaba José Carlos Olaza González, le decían Cheo"
+    }
+   },
+   {
+    "name": "Marcela Bimonte",
+    "role": "ciclista muerta en el atropello de Palermo de 2022",
+    "evidence": {
+     "t": "32:04",
+     "quote": "atropelló a cinco ciclistas y mató a Marcela Bimonte de 62 años"
+    }
+   },
+   {
+    "name": "Omar Eduardo Bianchi",
+    "role": "hermano de Gilda, abogado, denunciado por Fabricio por registrar canciones a su nombre",
+    "evidence": {
+     "t": "33:06",
+     "quote": "Omar Eduardo Bianchi, el hermano de Gilda, abogado, fue el padrino de Fabricio"
+    }
+   },
+   {
+    "name": "Natalia Oreiro",
+    "role": "protagonista de la película sobre Gilda de 2016",
+    "evidence": {
+     "t": "34:37",
+     "quote": "Fabricio la autorizó después de que Natalia Oreiro le mandara una carta y una canción"
+    }
+   },
+   {
+    "name": "Brenda Asnicar",
+    "role": "actriz de la serie sobre Gilda anunciada que nunca se estrenó",
+    "evidence": {
+     "t": "35:07",
+     "quote": "hubo una serie con Brenda Asnicar como Gilda que fue anunciada en 2018"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Película sobre Gilda (2016), con Natalia Oreiro: 941.795 espectadores, segunda película argentina del año",
+    "evidence": {
+     "t": "35:07",
+     "quote": "cerró el 2016 con 941,795 espectadores, la segunda película argentina del año"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Serie sobre Gilda con Brenda Asnicar (anunciada en 2018, nunca estrenada)",
+    "evidence": {
+     "t": "35:07",
+     "quote": "hubo una serie con Brenda Asnicar como Gilda que fue anunciada en 2018, pero que nunca se estrenó"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Disco póstumo Entre el Cielo y la Tierra (1997)",
+    "evidence": {
+     "t": "23:48",
+     "quote": "Entre el Cielo y la Tierra se publicó en 1997 y fue un suceso de ventas"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "No me arrepiento de este amor, versión rock de Attaque 77 (1998)",
+    "evidence": {
+     "t": "35:07",
+     "quote": "La primera versión de rock de No me arrepiento de este amor es de 1998, cuando Attaque 77 la grabó"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "No me arrepiento de este amor como canción de gol en el Mundial Sub-20 de Chile 2025 y base del canto del Mundial 2026",
+    "evidence": {
+     "t": "35:38",
+     "quote": "fue mutando y mutando hasta convertirse en la música emblema del Mundial 2026"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Crují, canción de Fabricio Cagnin sobre la noche del choque (2022)",
+    "evidence": {
+     "t": "21:39",
+     "quote": "le puso música a esa noche en una canción que se llama Crují"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Disco de oro por Corazón Valiente (marzo de 1996)",
+    "evidence": {
+     "t": "15:25",
+     "quote": "En marzo de 1996 en Metrópolis le entregaron el disco de oro por Corazón Valiente."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Bomberos Voluntarios de Ceibas, fundados en octubre de 1996 a raíz del choque",
+    "evidence": {
+     "t": "24:18",
+     "quote": "En octubre de 1996, un mes después, Paredes y otros vecinos de Ceibas constituyeron los bomberos voluntarios"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Muerte de Rodrigo Bueno (2000)",
+    "relation": "Otro ídolo popular muerto en la ruta 85 días después de la confirmación de la condena por el choque de Gilda; también tiene un santuario al costado de la autopista",
+    "self_reference": true,
+    "evidence": {
+     "t": "29:28",
+     "quote": "Rodrigo Bueno volcó su camioneta en la autopista Buenos Aires-La Plata a la altura de Berazategui"
+    }
+   },
+   {
+    "subject": "Leo Mattioli",
+    "relation": "Su video ya contaba la historia de los sellos Magenta y Leader Music, que editaron el primer y el último disco de Gilda",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:34",
+     "quote": "Ambos ya mencionados en el video sobre Leo Mattioli."
+    }
+   },
+   {
+    "subject": "Asesinato de Carlos Chávez Navarrete, cantante de Caricia (1997)",
+    "relation": "Crimen atribuido al Cholo Olaza, el productor que había amenazado de muerte a Gilda; el móvil fue el registro de canciones a nombre del productor",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:59",
+     "quote": "apareció, con 36 años, en el fondo de un zanjón en Alejandro Korn con 11 tiros"
+    }
+   },
+   {
+    "subject": "Atropello de ciclistas en los Bosques de Palermo (2022)",
+    "relation": "El conductor que mató a Marcela Bimonte era el hijo del Cholo Olaza y de su secretaria Sandra González",
+    "self_reference": false,
+    "evidence": {
+     "t": "32:04",
+     "quote": "un Ford Focus rojo se subió a la bicisenda de Figueroa Alcorta y Dorrego en los Bosques de Palermo"
+    }
+   },
+   {
+    "subject": "Denuncia de Fabricio Cagnin contra su tío Omar Bianchi por los derechos en SADAIC (2011)",
+    "relation": "Consecuencia de la muerte de Gilda: el hijo descubrió que las regalías de las canciones de su madre iban al tío",
+    "self_reference": false,
+    "evidence": {
+     "t": "33:06",
+     "quote": "al menos 10 canciones de su madre estaban registradas en Sadaic a nombre del tío"
+    }
+   }
+  ],
+  "doubts": "Al final el video dice \"lunes 7 de septiembre de 1996\", pero al principio dice sábado (el 7/9/1996 fue sábado). En la lista de víctimas el subtitulado junta \"Mariel Isabel Sioli\", que probablemente son Mariel (la hija) e Isabel Scioli (la madre). El apellido de la madre aparece como \"Sioli\" y lo corregí a Scioli. El del Cholo aparece como \"Olaya\" y como \"Olaza\" Villajuan. El del camionero, como \"Santana Alves\" y \"Santana D'Alves\". Toti aparece como \"Jiménez\"; usé Giménez, la grafía habitual. El video solo dice \"Margulis\" para el biógrafo; el nombre Alejandro lo agregué yo. La frase \"Raúl Cagnín, su fiel Teresa Seve\" está deformada: parece referirse a tres episodios de salud del padre (cuando Fabricio tenía 7 y 18 años, y en 2022). Hay giras confusas: dice \"en abril... Bolivia y en marzo otra por Perú\". La condena es \"alrededor de\" 2 años y medio en suspenso. El video no dice el título de la película de 2016. \"Saibas\" corresponde a Ceibas.",
+  "status": "resuelto",
+  "status_note": "El camionero fue condenado en 1999 a unos 2 años y medio de prisión en suspenso por homicidio culposo, y el Superior Tribunal de Entre Ríos confirmó la condena en 2000.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "presidente; la defensa del camionero lo culpó por no construir la autopista mesopotámica"
+   },
+   {
+    "name": "Ricky Maravilla",
+    "context": "cantante de cuyo entorno salieron Toti y el manager Reinaldo Lío"
+   },
+   {
+    "name": "Gladys La Bomba Tucumana",
+    "context": "modelo de cantante tropical femenina de los 90"
+   },
+   {
+    "name": "Lía Crucet",
+    "context": "cantante tropical y ex vedette, referente del género"
+   },
+   {
+    "name": "Alcides",
+    "context": "cantante de cumbia contemporáneo, autor de Violeta"
+   },
+   {
+    "name": "Andrés Calamaro",
+    "context": "su disco Alta Sociedad compitió en ventas con el disco póstumo"
+   },
+   {
+    "name": "Michael Jackson",
+    "context": "su disco Blood on the Dance Floor compitió en ventas con el disco póstumo"
+   },
+   {
+    "name": "Gauchito Gil",
+    "context": "santo popular con un altar dentro del santuario de Gilda"
+   },
+   {
+    "name": "Tito Alberti",
+    "context": "músico que tocaba en la casa de una vecina cuando Gilda era chica"
+   },
+   {
+    "name": "Celia Cruz",
+    "context": "una de las ídolas musicales de Gilda"
+   },
+   {
+    "name": "Gal Costa",
+    "context": "una de las ídolas musicales de Gilda"
+   },
+   {
+    "name": "Carlos Gardel",
+    "context": "uno de los ídolos musicales de Gilda"
+   }
+  ]
+ }
+}

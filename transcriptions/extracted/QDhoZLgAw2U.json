@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "video_id": "QDhoZLgAw2U",
+  "video_title": "Historias Innecesarias: Mengele y sus gemelos",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2be718ef8a98f3d3",
+  "transcript_words": 996,
+  "seconds": 20.6,
+  "cost_usd_list": null,
+  "input_tokens": 3798,
+  "output_tokens": 1055,
+  "extracted_at": "2026-11-26T21:53:49"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Mengele y los gemelos de Cândido Godói",
+  "category": "historia",
+  "summary": "El video explora la concentración inusual de gemelos en Cândido Godói, Brasil, y la hipótesis de que Josef Mengele hubiera experimentado allí. Presenta esa relación como una teoría, no como un hecho demostrado, y repasa los experimentos que Mengele realizó en Auschwitz.",
+  "start": {
+   "value": "1963",
+   "precision": "año",
+   "evidence": {
+    "t": "01:31",
+    "quote": "a partir de 1963 año de la llegada del médico la cifra de partos de gemelos se disparó"
+   }
+  },
+  "end": {
+   "value": "1979",
+   "precision": "año",
+   "evidence": {
+    "t": "05:04",
+    "quote": "Mengele falleció en una plaza brasileña en el 1979"
+   }
+  },
+  "end_label": "muerte sin juicio",
+  "places": [
+   {
+    "name": "Cândido Godói",
+    "region": "Rio Grande do Sul",
+    "country": "Brasil",
+    "main": true
+   },
+   {
+    "name": "Auschwitz",
+    "region": "Pequeña Polonia",
+    "country": "Polonia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Josef Mengele",
+    "role": "médico nazi de Auschwitz y presunto responsable de experimentos en Cândido Godói",
+    "evidence": {
+     "t": "01:01",
+     "quote": "experimentos del médico nazi josef mengele"
+    }
+   },
+   {
+    "name": "Jorge Camarasa",
+    "role": "periodista argentino que investigó la hipótesis sobre Mengele y los gemelos del pueblo",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Este estudio fue llevado a cabo por jorge camarasa un periodista argentino"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Experimentos de Josef Mengele en Auschwitz durante el Holocausto",
+    "relation": "El video los presenta como antecedente de su obsesión por los gemelos y como contexto para la hipótesis sobre Cândido Godói.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:31",
+     "quote": "mengele era el médico a cargo del campo de concentración y exterminio de auschwitz"
+    }
+   },
+   {
+    "subject": "Familia Ovitz en Auschwitz",
+    "relation": "El video relata las torturas y experimentos que Mengele realizó a integrantes de esta familia, como ejemplo de sus prácticas con personas con enanismo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:33",
+     "quote": "comenzó para ellos un calvario de ocho meses"
+    }
+   }
+  ],
+  "doubts": "La relación entre Mengele y los gemelos de Cândido Godói se presenta como una teoría y no queda demostrada. El video dice que Mengele llegó al pueblo en 1963, pero no aporta pruebas de esa llegada.",
+  "status": "impune",
+  "status_note": "Según el video, Mengele murió en 1979 y nunca fue juzgado por sus crímenes.",
+  "mentioned_people": []
+ }
+}

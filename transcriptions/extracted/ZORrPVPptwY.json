@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "video_id": "ZORrPVPptwY",
+  "video_title": "Historias Innecesarias: John Wayne y Lorena Bobbitt",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1cdcc80b20d617f2",
+  "transcript_words": 1532,
+  "seconds": 20.2,
+  "cost_usd_list": null,
+  "input_tokens": 4808,
+  "output_tokens": 2467,
+  "extracted_at": "2026-11-26T20:26:21"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso de John y Lorena Bobbitt",
+  "category": "crimen",
+  "summary": "Tras sufrir años de maltrato físico, psicológico y abuso sexual por parte de su esposo John Wayne Bobbitt, Lorena Bobbitt le amputó el pene con un cuchillo de cocina en su casa de Virginia. El hecho desató un circo mediático internacional sin precedentes y derivó en dos juicios muy polarizados sobre la violencia doméstica.",
+  "start": {
+   "value": "1993-06-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:33",
+    "quote": "dos días después el 23 de junio de 1993 se marcó un punto de inflexión en la tumultuosa relación esa noche... le cortó el pene a John con un cuchillo de cocina"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "10:21",
+    "quote": "finalmente el Jurado tras una deliberación cuidadosa la encontró No culpable por de insanidad temporal llevando a su posterior internación durante 45 días... fue oficialmente liberada."
+   }
+  },
+  "end_label": "declaración de no culpabilidad y liberación de Lorena Bobbitt",
+  "places": [
+   {
+    "name": "Manassas",
+    "region": "Virginia",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Lorena Bobbitt",
+    "role": "acusada de lesiones graves tras cortarle el pene a su esposo en respuesta a reiterados abusos",
+    "evidence": {
+     "t": "02:04",
+     "quote": "Lorena en un estado de angustia emocional y psicológica tomó una decisión drástica... le cortó el pene a John con un cuchillo de cocina"
+    }
+   },
+   {
+    "name": "John Wayne Bobbitt",
+    "role": "ex infante de marina, acusado de violencia de género y víctima de la amputación",
+    "evidence": {
+     "t": "00:00",
+     "quote": "John Wayne bobbit un ex Infante de Marina cruzó Caminos con Lorena en un baile de Marines en 1988"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Canción de Paquita la del Barrio y Ana Bárbara (2020)",
+    "evidence": {
+     "t": "12:06",
+     "quote": "en 2020 incluso fue nombrada en una nueva canción de Paquita la del barrio y Ana Bárbara"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Frankenpenis",
+    "evidence": {
+     "t": "12:36",
+     "quote": "más tarde hizo otra película llamada franken penis donde mostraba cómo se hacía una cirugía para agrandarse el pene"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Audiencias de confirmación de Clarence Thomas y denuncia de Anita Hill (1991)",
+    "relation": "Sirve como antecedente para entender cómo la sociedad y la justicia estadounidense trataban las denuncias de violencia y acoso sexual contra mujeres a principios de los años 90.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "en 1991 y es algo relevante porque es un gran contexto para entender la época... Clarence Thomas fue nombrado juez de la Corte Suprema a pesar de que... Anita Hill lo denunció"
+    }
+   }
+  ],
+  "doubts": "El video no especifica el año ni la fecha exacta de los veredictos y la posterior liberación de Lorena (ocurridos históricamente a inicios de 1994), mencionando únicamente que ocurrió tras fin de año y 45 días de internación.",
+  "status": "resuelto",
+  "status_note": "John Bobbitt fue absuelto por jurado del cargo de abuso sexual doloso, y Lorena fue declarada no culpable por insanidad temporal y liberada tras 45 días de evaluación psiquiátrica.",
+  "mentioned_people": [
+   {
+    "name": "Clarence Thomas",
+    "context": "Juez de la Corte Suprema de EE. UU. denunciado por acoso sexual en 1991."
+   },
+   {
+    "name": "Anita Hill",
+    "context": "Abogada que denunció a Clarence Thomas por acoso sexual durante su nominación."
+   },
+   {
+    "name": "Howard Stern",
+    "context": "Conductor de radio que organizó una colecta televisada para John Bobbitt."
+   },
+   {
+    "name": "Paquita la del Barrio",
+    "context": "Cantante mexicana que aludió a Lorena Bobbitt en una canción."
+   },
+   {
+    "name": "Ana Bárbara",
+    "context": "Cantante mexicana que aludió a Lorena Bobbitt en una canción compartida con Paquita la del Barrio."
+   }
+  ]
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "video_id": "5v1oL5-YTSs",
+  "video_title": "Historias Innecesarias: Caso Miriam Mazzeo - Bomba en Uruguay",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "be5ab68f68b35c5a",
+  "transcript_words": 1634,
+  "seconds": 22.0,
+  "cost_usd_list": null,
+  "input_tokens": 4862,
+  "output_tokens": 2612,
+  "extracted_at": "2026-11-26T20:19:56"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Miriam Mazzeo",
+  "category": "crimen",
+  "summary": "En octubre de 2009, una funcionaria universitaria recibió en su casa de Montevideo un paquete bomba despachado desde una terminal de ómnibus. La explosión provocó su muerte inmediata e hirió gravemente a un amigo de su hijo. Pese a múltiples hipótesis que abarcaron desde venganzas laborales hasta conflictos de herencia, el atentado permanece impune.",
+  "start": {
+   "value": "2009-10-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "3 de octubre de 2009 barrio buceo Montevideo Uruguay Miriam Mao Soto de 49 años [...] recibe en la puerta de su casa un paquete"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "08:44",
+    "quote": "A pesar de los años transcurridos, las múltiples investigaciones y las diversas teorías, el crimen sigue sin resolverse."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Buceo, Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Terminal Tres Cruces, Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Miriam Mazzeo Soto",
+    "role": "víctima fatal del atentado con paquete bomba",
+    "evidence": {
+     "t": "02:00",
+     "quote": "El paquete había explotado y causado la muerte instantánea de Miriam, además de provocar graves daños estructurales en la vivienda."
+    }
+   },
+   {
+    "name": "Carlos Díaz",
+    "role": "esposo de Miriam Mazzeo",
+    "evidence": {
+     "t": "01:00",
+     "quote": "mientras que Carlos Díaz esposo de Miriam había salido temprano a su segundo trabajo"
+    }
+   },
+   {
+    "name": "Andrés Díaz",
+    "role": "hijo de Miriam Mazzeo",
+    "evidence": {
+     "t": "01:00",
+     "quote": "su hijo Andrés de 14 años en ese entonces había salido a su clase de inglés a una cinco cuadras de distancia"
+    }
+   },
+   {
+    "name": "Facundo Quiroga",
+    "role": "amigo de Andrés Díaz, sobreviviente herido de gravedad por la explosión",
+    "evidence": {
+     "t": "02:00",
+     "quote": "Facundo Quiroga también resultó gravemente herido con quemaduras severas que requerirían su internación en el Centro Nacional de quemados"
+    }
+   },
+   {
+    "name": "Silvia Lovesio",
+    "role": "fiscal a cargo de la causa",
+    "evidence": {
+     "t": "07:13",
+     "quote": "la fiscal Silvia loveso que entonces llevaba el caso indicaba que se seguían dos hipótesis principales"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Saúl Feldman (2009)",
+    "relation": "Pocas semanas después del ataque a Mazzeo, se halló un gran arsenal en poder del contador Feldman con anotaciones sobre garrafas idénticas a las empleadas en el artefacto explosivo.",
+    "self_reference": true,
+    "evidence": {
+     "t": "08:13",
+     "quote": "se mencionó una posible conexión con el caso de saul feldman un contador a quien tan solo 28 días después de la muerte de Miriam se le descubrió un gran Arsenal [...] de él ya hablamos en otro video"
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe el apellido de la víctima como 'Mao Soto' o 'maseo' en vez de Mazzeo, y el apellido de la fiscal como 'loveso' en vez de Lovesio.",
+  "status": "sin_resolver",
+  "status_note": "A pesar de la reapertura de la causa judicial en 2023, no se ha identificado ni juzgado a los autores materiales o intelectuales del crimen.",
+  "mentioned_people": [
+   {
+    "name": "Eduardo Bonomi",
+    "context": "ministro del Interior uruguayo que declaró sobre las dificultades en la investigación"
+   }
+  ]
+ }
+}

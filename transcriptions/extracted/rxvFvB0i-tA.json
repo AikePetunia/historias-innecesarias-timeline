@@ -1,0 +1,230 @@
+{
+ "meta": {
+  "video_id": "rxvFvB0i-tA",
+  "video_title": "Historias Innecesarias: El TERREMOTO que DESTRUYÓ México",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "67b020c593ced2d3",
+  "transcript_words": 4044,
+  "seconds": 60.0,
+  "cost_usd_list": 0.3295828,
+  "input_tokens": 129817,
+  "output_tokens": 8067,
+  "extracted_at": "2026-11-26T19:31:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El terremoto de 1985 en la Ciudad de México",
+  "category": "catastrofe",
+  "summary": "Un sismo de magnitud 8.1 con epicentro frente a la costa de Michoacán derrumbó hospitales, edificios públicos y viviendas en la capital mexicana. El suelo blando del antiguo lago de Texcoco amplificó el movimiento, y las construcciones deficientes empeoraron el daño. El gobierno quedó desbordado y fueron los vecinos y voluntarios, como los Topos, quienes encabezaron el rescate. La tragedia dio origen al sistema de protección civil, a los macrosimulacros y a la alerta sísmica, que se pusieron a prueba en los sismos de 2017 y 2022.",
+  "start": {
+   "value": "1985-09-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 19 de septiembre de 1985 a las 7:19 de la mañana, la Ciudad de México se sacudió"
+   }
+  },
+  "end": {
+   "value": "1986",
+   "precision": "año",
+   "evidence": {
+    "t": "18:21",
+    "quote": "De esa crisis nació el Sistema Nacional de Protección Civil creado en 1986."
+   }
+  },
+  "end_label": "creación del Sistema Nacional de Protección Civil",
+  "places": [
+   {
+    "name": "Ciudad de México",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Costa de Michoacán (epicentro)",
+    "region": "Michoacán",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Hospital Juárez",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Edificio Nuevo León, Tlatelolco",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Multifamiliar Juárez",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Hotel Regis, Alameda Central",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Televisa Chapultepec",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Secretaría del Trabajo",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Talleres textiles de San Antonio Abad",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Estadio de béisbol del Seguro Social (morgue improvisada)",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Centro Médico",
+    "region": "Distrito Federal",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sergio Rod",
+    "role": "conductor del programa de radio «Batas, pijamas y pantuflas», que salía al aire desde un edificio que después se derrumbó",
+    "evidence": {
+     "t": "02:32",
+     "quote": "Sergio Rod, por ejemplo, comenzaba la clásica transmisión de batas, pijamas y pantuflas"
+    }
+   },
+   {
+    "name": "Lourdes Guerrero",
+    "role": "conductora de Televisa que narró el temblor en vivo hasta que se cortó la señal",
+    "evidence": {
+     "t": "03:33",
+     "quote": "En Televisa, la conductora Lourdes"
+    }
+   },
+   {
+    "name": "Jacobo Zabludovsky",
+    "role": "periodista de Televisa que recorrió la ciudad en auto relatando la destrucción por radio",
+    "evidence": {
+     "t": "04:33",
+     "quote": "Jacobo Safludowski tomó su auto y relató al aire lo que veía"
+    }
+   },
+   {
+    "name": "Félix Sordo",
+    "role": "periodista y locutor muerto en el derrumbe de Televisa",
+    "evidence": {
+     "t": "05:34",
+     "quote": "el periodista y locutor Félix Sordo, entre tantos otros, había fallecido en el derrumbe"
+    }
+   },
+   {
+    "name": "Plácido Domingo",
+    "role": "tenor que buscó a sus familiares entre los escombros y se quedó a coordinar rescatistas voluntarios",
+    "evidence": {
+     "t": "09:05",
+     "quote": "Señor Plácido Domingo, puesto que sus familiares fueron recobrados y ya sepultados"
+    }
+   },
+   {
+    "name": "Bernard Aulet",
+    "role": "coronel, jefe de la brigada de rescate francesa con perros entrenados",
+    "evidence": {
+     "t": "12:41",
+     "quote": "El coronel Bernard Aulet, jefe de la brigada francesa"
+    }
+   },
+   {
+    "name": "Miguel de la Madrid",
+    "role": "presidente de México, criticado por su lenta respuesta y abucheado en la inauguración del Mundial 86",
+    "evidence": {
+     "t": "18:51",
+     "quote": "en la inauguración el presidente Miguel de la Madrid fue recibido con abucheo"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Terremoto de México de 1957",
+    "relation": "Era el último gran sismo antes de 1985; como habían pasado casi treinta años, el miedo se diluyó y nunca se creó un sistema de protección civil.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:31",
+     "quote": "El recuerdo más reciente era el terremoto de 1957 de magnitud 7.7 que había derrumbado el ángel de la independencia"
+    }
+   },
+   {
+    "subject": "Copa Mundial de Fútbol México 1986",
+    "relation": "Por la destrucción se especuló con que México perdiera la sede; al final se jugó y el presidente fue abucheado en la inauguración.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:51",
+     "quote": "este desastre alcanzó a la Copa del Mundo de 1986"
+    }
+   },
+   {
+    "subject": "Terremoto de Puebla-Morelos del 19 de septiembre de 2017",
+    "relation": "Ocurrió el mismo día, 32 años después, horas después del macrosimulacro; mostró que las medidas tomadas tras 1985 redujeron el daño.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:25",
+     "quote": "el 19 de septiembre de 2017, un nuevo terremoto volvió a sacudir México con una coincidencia atroz"
+    }
+   },
+   {
+    "subject": "Caso Frida Sofía (Colegio Enrique Rébsamen, 2017)",
+    "relation": "Durante el sismo de 2017 la televisión cubrió el rescate de una niña atrapada que después resultó no existir.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:27",
+     "quote": "presentando a esa supuesta niña con un nombre, Frida Sofía"
+    }
+   },
+   {
+    "subject": "Terremoto de Michoacán-Colima del 19 de septiembre de 2022",
+    "relation": "Tercer sismo fuerte en la misma fecha, minutos después del simulacro; mostró otra vez los efectos de las reformas posteriores a 1985.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:29",
+     "quote": "El 19 de septiembre de 2022 hubo otro sismo, esta vez de magnitud 7.6 a 7.7"
+    }
+   },
+   {
+    "subject": "Los Topos (brigada de rescate mexicana)",
+    "relation": "Nacieron como voluntarios que rescataban gente en Tlatelolco durante el terremoto y después actuaron en desastres de todo el mundo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:08",
+     "quote": "conocidos como los topos. brigadas de rescate civiles"
+    }
+   }
+  ],
+  "doubts": "Hay dos horarios distintos: 7:17 para la ruptura frente a Michoacán y 7:19 para la llegada de las ondas a la ciudad. Nombres corregidos de la transcripción: \"Safludowski\" es Jacobo Zabludovsky y \"Tratelolco\"/\"Atelolco\" es Tlatelolco. \"Elio de Salinas Cirrosa\" sería el edificio de Salinas y Rocha y \"H Steel\" quizás el Hotel Hilton; no es seguro. El apellido del coronel francés \"Bernard Aulet\" puede estar deformado. El estadio de béisbol del Seguro Social sería el Parque Delta, pero el video no lo nombra así. El video no nombra el colegio de 2017; Rébsamen sale de conocimiento propio. Dice \"más de 6 millones de habitantes\" en el Distrito Federal, una cifra que parece baja. La réplica del 20 de septiembre figura como \"7.5 5\". La cifra de muertos es incierta: al menos 5.000 oficiales, y entre 10.000 y 30.000 según organizaciones civiles.",
+  "status": "no_aplica",
+  "status_note": "Desastre natural agravado por construcciones deficientes y corrupción en los permisos. El video no menciona ningún proceso judicial, y el número real de víctimas nunca se supo.",
+  "mentioned_people": [
+   {
+    "name": "Luisito Comunica",
+    "context": "youtuber que transmitió en vivo desde la calle durante el sismo de 2017"
+   }
+  ]
+ }
+}

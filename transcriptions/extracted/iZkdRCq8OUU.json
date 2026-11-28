@@ -1,0 +1,54 @@
+{
+ "meta": {
+  "video_id": "iZkdRCq8OUU",
+  "video_title": "La (cruda) VERDAD detrás de las RAZAS de PERROS",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "37022ce354b245b2",
+  "transcript_words": 792,
+  "seconds": 15.5,
+  "cost_usd_list": null,
+  "input_tokens": 3798,
+  "output_tokens": 1632,
+  "extracted_at": "2026-11-26T20:52:43"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "La verdad detrás de las razas de perros",
+  "category": "ciencia",
+  "summary": "Un repaso sobre el surgimiento de las razas caninas modernas a través de la cría selectiva y la endogamia iniciadas en el siglo XIX. El video expone las severas consecuencias genéticas y enfermedades crónicas que padecen diversas razas para cumplir con estándares estéticos humanos, promoviendo en su lugar la adopción.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:31",
+    "quote": "la mayoría de las razas de perros fueron creadas hace 100 años muy poco tiempo."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:31",
+    "quote": "la mayoría de las razas de perros fueron creadas hace 100 años muy poco tiempo."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Inglaterra",
+    "region": "",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

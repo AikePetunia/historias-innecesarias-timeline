@@ -1,0 +1,459 @@
+{
+ "meta": {
+  "video_id": "acAxt2X0FHM",
+  "video_title": "Historias Innecesarias: El peor atentado argentino - Bombardeos a Plaza de Mayo",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0387bb1372cb72f7",
+  "transcript_words": 3984,
+  "seconds": 62.3,
+  "cost_usd_list": 0.24557240000000002,
+  "input_tokens": 18445,
+  "output_tokens": 7234,
+  "extracted_at": "2026-11-26T12:00:13"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Bombardeo a Plaza de Mayo (1955)",
+  "category": "historia",
+  "summary": "El 16 de junio de 1955, aviones de la aviación naval, con apoyo de civiles armados, bombardearon y ametrallaron Plaza de Mayo y el centro porteño. Buscaban matar a Perón y tomar el poder. El video repasa cómo creció el enfrentamiento entre el peronismo, la oposición y la Iglesia, cuenta el ataque, la quema de iglesias que vino después, las condenas leves y el silencio que rodeó la masacre durante décadas.",
+  "start": {
+   "value": "1955-06-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "aquel jueves 16 de junio de 1955 sería diferente a todos los otros jueves"
+   }
+  },
+  "end": {
+   "value": "2008",
+   "precision": "año",
+   "evidence": {
+    "t": "22:52",
+    "quote": "Finalmente, en 2008, se lo consideró un delito de lesa humanidad"
+   }
+  },
+  "end_label": "declaración como delito de lesa humanidad",
+  "places": [
+   {
+    "name": "Plaza de Mayo",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Casa Rosada",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ministerio de Marina",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ministerio de Guerra",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Edificio de la CGT",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hospital Ramos Mejía",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Escuela de Mecánica de la Armada",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Base aérea de Morón",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto de Carrasco",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Juan Domingo Perón",
+    "role": "presidente de la Nación, blanco del magnicidio",
+    "evidence": {
+     "t": "00:30",
+     "quote": "matar al presidente Juan Domingo Perón y tomar el poder por la fuerza"
+    }
+   },
+   {
+    "name": "Aníbal Olivieri",
+    "role": "ministro de Marina y uno de los jefes de la sublevación; condenado a un año y seis meses",
+    "evidence": {
+     "t": "14:16",
+     "quote": "Aníbal Olivieri, oficial naval y ministro de Marina durante el gobierno peronista, era uno de los jefes de esta sublevación"
+    }
+   },
+   {
+    "name": "Benjamín Gargiulo",
+    "role": "jefe de la sublevación; se suicidó antes de conocer la condena",
+    "evidence": {
+     "t": "21:21",
+     "quote": "Benjamín Benedicto Garyulo se quitó la vida de un disparo en su oficina del Ministerio de la Marina"
+    }
+   },
+   {
+    "name": "Samuel Toranzo Calderón",
+    "role": "jefe de la sublevación condenado a perpetua, liberado por Lonardi y nombrado embajador en España",
+    "evidence": {
+     "t": "21:21",
+     "quote": "Torzo Calderón, por su parte, recibió cadena perpetua, la pena más alta impuesta por este hecho"
+    }
+   },
+   {
+    "name": "Jorge Alfredo Bassi",
+    "role": "capitán de fragata y aviador naval que propuso el ataque",
+    "evidence": {
+     "t": "08:40",
+     "quote": "Jorge Alfredo Basi, propuso llevar adelante un ataque en territorio argentino"
+    }
+   },
+   {
+    "name": "Miguel Ángel Zavala Ortiz",
+    "role": "dirigente radical conspirador; pidió amnistía para los sublevados",
+    "evidence": {
+     "t": "15:16",
+     "quote": "el dirigente radical Zavala Ortiz pidió la amnistía para los sublevados"
+    }
+   },
+   {
+    "name": "Eduardo Lonardi",
+    "role": "conspirador; después presidente de facto que reincorporó a los golpistas",
+    "evidence": {
+     "t": "20:21",
+     "quote": "Al frente quedó Eduardo Leonardi, cuya primera medida con respecto a los bombardeos en la plaza fue reincorporar a todos los golpistas"
+    }
+   },
+   {
+    "name": "Francisco Manrique",
+    "role": "conspirador decidido a matar a Perón",
+    "evidence": {
+     "t": "08:40",
+     "quote": "Francisco Manrique, Antonio Rivolta, Néstor Noriega y Eduardo Leonardi estaban decididos a matar a Perón"
+    }
+   },
+   {
+    "name": "Antonio Rivolta",
+    "role": "conspirador decidido a matar a Perón",
+    "evidence": {
+     "t": "08:40",
+     "quote": "Francisco Manrique, Antonio Rivolta, Néstor Noriega"
+    }
+   },
+   {
+    "name": "Néstor Noriega",
+    "role": "conspirador decidido a matar a Perón",
+    "evidence": {
+     "t": "08:40",
+     "quote": "Néstor Noriega y Eduardo Leonardi estaban decididos a matar a Perón"
+    }
+   },
+   {
+    "name": "Pedro Eugenio Aramburu",
+    "role": "participante de la conspiración, después presidente de facto",
+    "evidence": {
+     "t": "09:11",
+     "quote": "también el posterior presidente de facto, Pedro Eugenio Aramburu"
+    }
+   },
+   {
+    "name": "Luis Batlle Berres",
+    "role": "expresidente uruguayo que participó en la trama conspirativa",
+    "evidence": {
+     "t": "09:11",
+     "quote": "el expresidente uruguayo Luis Conrado Valleverres"
+    }
+   },
+   {
+    "name": "Walter Viader",
+    "role": "a cargo de organizar los grupos civiles armados",
+    "evidence": {
+     "t": "09:11",
+     "quote": "Walter Viader a cargo de la organización de los grupos civiles"
+    }
+   },
+   {
+    "name": "Héctor Hugo Di Pietro",
+    "role": "dirigente sindical que convocó por radio a la plaza",
+    "evidence": {
+     "t": "12:14",
+     "quote": "La voz era del dirigente Héctor Hugo Di Pietro"
+    }
+   },
+   {
+    "name": "Carlos Benito Jáuregui",
+    "role": "jefe de la SIDE, reunido con Perón esa mañana",
+    "evidence": {
+     "t": "16:18",
+     "quote": "estaba al mando del general de brigada Carlos Benito Jauregi"
+    }
+   },
+   {
+    "name": "Albert Nufer",
+    "role": "embajador de Estados Unidos reunido con Perón al ser alertado",
+    "evidence": {
+     "t": "16:48",
+     "quote": "una reunión que Perón tuvo con el embajador de los Estados Unidos, Albert Naffer"
+    }
+   },
+   {
+    "name": "Héctor Gilberti",
+    "role": "subinspector de la Policía Federal que habría atribuido a policías la quema de la bandera en Corpus Christi",
+    "evidence": {
+     "t": "07:38",
+     "quote": "El subinspector de la Policía Federal, Héctor Giliberti, le habría confesado a un familiar que fueron policías"
+    }
+   },
+   {
+    "name": "Ricardo Orona",
+    "role": "víctima fatal sobre la avenida Hipólito Yrigoyen",
+    "evidence": {
+     "t": "10:44",
+     "quote": "Ricardo Orona, de 55 años, fue una de las primeras víctimas"
+    }
+   },
+   {
+    "name": "Alejandro Agustín Lanusse",
+    "role": "militar del golpe de 1951, condenado brevemente",
+    "evidence": {
+     "t": "03:30",
+     "quote": "A ellos se sumaba Alejandro Agustín Lanuse, luego dictador entre 1971 y 1973"
+    }
+   },
+   {
+    "name": "Benjamín Andrés Menéndez",
+    "role": "jefe del intento de golpe de 1951, condenado brevemente",
+    "evidence": {
+     "t": "03:00",
+     "quote": "estuvo bajo el mando de Benjamín Andrés Menéndez"
+    }
+   },
+   {
+    "name": "Américo Ghioldi",
+    "role": "dirigente socialista que participó en la sublevación",
+    "evidence": {
+     "t": "22:21",
+     "quote": "como el socialista Merik Yoldi"
+    }
+   },
+   {
+    "name": "Oscar Vicchi",
+    "role": "dirigente conservador que participó en la sublevación",
+    "evidence": {
+     "t": "22:21",
+     "quote": "el conservador Ócar Vichi"
+    }
+   },
+   {
+    "name": "Mario Amadeo",
+    "role": "nacionalista católico que participó en la sublevación",
+    "evidence": {
+     "t": "22:21",
+     "quote": "los nacionalistas católicos Mario Amadeo y Luis María de Pablo Pardo"
+    }
+   },
+   {
+    "name": "Luis María de Pablo Pardo",
+    "role": "nacionalista católico que participó en la sublevación",
+    "evidence": {
+     "t": "22:21",
+     "quote": "Mario Amadeo y Luis María de Pablo Pardo"
+    }
+   },
+   {
+    "name": "Orlando Ramón Agosti",
+    "role": "mayor de la Fuerza Aérea condenado brevemente",
+    "evidence": {
+     "t": "21:51",
+     "quote": "los mayores de la Fuerza Aérea Orlando Agosti y Jorge Rojas Silveira"
+    }
+   },
+   {
+    "name": "Jorge Rojas Silveyra",
+    "role": "mayor de la Fuerza Aérea condenado brevemente",
+    "evidence": {
+     "t": "21:51",
+     "quote": "Orlando Agosti y Jorge Rojas Silveira"
+    }
+   },
+   {
+    "name": "José Francisco Suárez Mason",
+    "role": "militar condenado brevemente",
+    "evidence": {
+     "t": "21:51",
+     "quote": "Bartolomé Gallo y José Francisco Suárez Maon"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Declarado delito de lesa humanidad en 2008; después el Senado reconoció a las víctimas como beneficiarias de leyes de resarcimiento",
+    "evidence": {
+     "t": "22:52",
+     "quote": "el Senado aprobó que se reconociera a las víctimas de los bombardeos como beneficiarias de leyes de resarcimiento"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "308 civiles muertos identificados y más de 800 heridos estimados",
+    "evidence": {
+     "t": "18:50",
+     "quote": "solo 308 civiles fueron identificados e inclusive ese número nunca quedó del todo confirmado"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "34 aviones y 9.500 kg de bombas lanzadas",
+    "evidence": {
+     "t": "11:44",
+     "quote": "fueron 34 los aviones que descargaron bombas sobre la plaza"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Los aviones llevaban la inscripción «Cristo vence», que luego la resistencia peronista convirtió en «Perón vuelve»",
+    "evidence": {
+     "t": "17:19",
+     "quote": "Esos aviones tenían la inscripción cristo vence"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Atentado en Plaza de Mayo durante el acto de la CGT (15 de abril de 1953)",
+    "relation": "Fue un antecedente: los comandos antiperonistas ya habían atacado con bombas a civiles en la misma plaza",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:34",
+     "quote": "entre la multitud, de pronto explotó una bomba"
+    }
+   },
+   {
+    "subject": "Intento de golpe de Estado de Benjamín Menéndez (1951)",
+    "relation": "El video lo presenta como la antesala directa del bombardeo, con varios de los mismos militares",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:30",
+     "quote": "Aquel golpe fallido del 51 fue la antesala directa del bombardeo a la Plaza de Mayo"
+    }
+   },
+   {
+    "subject": "Procesión de Corpus Christi y quema de la bandera (11 de junio de 1955)",
+    "relation": "El escándalo por la bandera motivó el desfile aéreo de desagravio que sirvió de excusa para el ataque",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:09",
+     "quote": "para el jueves 16 se buscaría zanjar la polémica con un acto de desagravio"
+    }
+   },
+   {
+    "subject": "Quema de iglesias en Buenos Aires (junio de 1955)",
+    "relation": "Fue la represalia de la militancia peronista horas después del bombardeo",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:50",
+     "quote": "la respuesta de la militancia peronista fue un ataque a varios templos iglesias"
+    }
+   },
+   {
+    "subject": "Revolución Libertadora (golpe del 16 al 23 de septiembre de 1955)",
+    "relation": "El golpe que derrocó a Perón tres meses después; Lonardi reincorporó a los golpistas del bombardeo",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:20",
+     "quote": "el 23 de septiembre de 1955, apenas 3 meses después del bombardeo, hubo un nuevo golpe"
+    }
+   },
+   {
+    "subject": "Secuestro del cadáver de Eva Perón",
+    "relation": "Se cita como muestra del antiperonismo extremo que creció tras la muerte de Evita",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:30",
+     "quote": "el secuestro del cadáver de Eva\" son material suficiente para un video aparte"
+    }
+   },
+   {
+    "subject": "Última dictadura cívico-militar (1976-1983)",
+    "relation": "Muchos jóvenes militares del bombardeo encabezaron después esa dictadura",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:51",
+     "quote": "serían quienes encabezarían dos décadas después la última dictadura cívico-militar"
+    }
+   },
+   {
+    "subject": "Ataque a Pearl Harbor (1941)",
+    "relation": "Fue el modelo que imaginaron los conspiradores para su ataque sorpresa",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:09",
+     "quote": "replicar una acción parecida a la del ataque a Per Harbor"
+    }
+   }
+  ],
+  "doubts": "Correcciones del subtitulado: «Aisa» sería Ezeiza; «Torzo Calderón» sería Samuel Toranzo Calderón; «Garyulo» sería Benjamín Gargiulo; «Valleverres» sería Luis Batlle Berres; «Albert Naffer» sería Albert Nufer; «Merik Yoldi» sería Américo Ghioldi; «Ócar Vichi» sería Oscar Vicchi; «Alejandro Lance» sería Lanusse; «Suárez Maon» sería Suárez Mason. «Lonerdi» y «Leonardi» se refieren a Eduardo Lonardi. No estoy seguro de los nombres de las maestras víctimas («Viola Sara Buun», «Pilar Inesa Mesúa»), por eso no las incluí. Tampoco es seguro el nombre «Ricardo Orona». El video da dos cifras distintas: 9.500 kg de bombas y 13,8 toneladas de plomo. Además, la lista de militares «condenados brevemente» parece mezclar a los participantes del golpe de 1951 con los del bombardeo. El apellido del subinspector podría ser Gilberti o Giliberti.",
+  "status": "impune",
+  "status_note": "Ningún civil fue condenado. Los pocos militares condenados recibieron penas leves o fueron liberados después del golpe de 1955. Recién en 2008 se lo declaró delito de lesa humanidad.",
+  "mentioned_people": [
+   {
+    "name": "Eva Perón",
+    "context": "su muerte y el antiperonismo que creció después"
+   },
+   {
+    "name": "Luciano Benjamín Menéndez",
+    "context": "represor de la última dictadura, sobrino de Benjamín Andrés Menéndez"
+   },
+   {
+    "name": "Felipe Pigna",
+    "context": "historiador citado"
+   },
+   {
+    "name": "Arturo Rawson",
+    "context": "militar condenado brevemente, según el video"
+   },
+   {
+    "name": "Fortunato Giovannoni",
+    "context": "militar condenado brevemente, según el video"
+   },
+   {
+    "name": "Bautista Molina",
+    "context": "militar condenado brevemente, según el video"
+   },
+   {
+    "name": "Bartolomé Gallo",
+    "context": "condenado brevemente, según el video"
+   }
+  ]
+ }
+}

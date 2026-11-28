@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "video_id": "Ezhimjoqo0Y",
+  "video_title": "Historias Innecesarias: La guerra de la medianera en Mar del Plata",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8dcea91435b8e84b",
+  "transcript_words": 1498,
+  "seconds": 18.6,
+  "cost_usd_list": null,
+  "input_tokens": 4773,
+  "output_tokens": 2187,
+  "extracted_at": "2026-11-26T20:27:26"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La guerra de la medianera en Mar del Plata",
+  "category": "curiosidad",
+  "summary": "Un conflicto limítrofe entre dos chalés linderos en Mar del Plata desató una violenta disputa entre el contador Mauricio Yattah y su vecino, el juez Ricardo Borrazas. La escalada incluyó decenas de denuncias cruzadas, ataques físicos, incendios y la posterior destitución del magistrado.",
+  "start": {
+   "value": "1991-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "01:01",
+    "quote": "En abril de 1991 Borrazas y su mujer se mudaron a su nuevo chalet y se dieron cuenta que los pequeños arbustos que dividían ambas casas no eran suficiente."
+   }
+  },
+  "end": {
+   "value": "1997",
+   "precision": "año",
+   "evidence": {
+    "t": "05:05",
+    "quote": "Apeló contra su destitución pero el fallo quedó firme en 1997."
+   }
+  },
+  "end_label": "fallo de destitución firme",
+  "places": [
+   {
+    "name": "Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Mauricio Yattah",
+    "role": "propietario del chalet lindero y posterior precandidato presidencial",
+    "evidence": {
+     "t": "00:30",
+     "quote": "En el chalet del fondo solo vivían el ya para nada pequeño contador Mauricio Yattah y su madre."
+    }
+   },
+   {
+    "name": "Ricardo Borrazas",
+    "role": "juez y vecino enfrentado con Yattah",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Consigue un comprador: el juez Ricardo Borrazas y su esposa Olga Pristupa."
+    }
+   },
+   {
+    "name": "Olga Pristupa",
+    "role": "esposa de Ricardo Borrazas",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Consigue un comprador: el juez Ricardo Borrazas y su esposa Olga Pristupa."
+    }
+   },
+   {
+    "name": "Ernesto Jan de Rosas",
+    "role": "juez ad hoc designado en la causa",
+    "evidence": {
+     "t": "04:35",
+     "quote": "Finalmente se designó a un juez ad hoc, Ernesto Jan de Rosas, que sería el juez número 41 de la causa."
+    }
+   },
+   {
+    "name": "María Belén Moretta",
+    "role": "compañera de fórmula de Mauricio Yattah en las elecciones de 2015",
+    "evidence": {
+     "t": "06:40",
+     "quote": "Acompañame: Mauricio Yattah presidente, María Belén Moretta vice."
+    }
+   },
+   {
+    "name": "Víctor Hugo Leguizamón",
+    "role": "apoderado del Partido Popular de Mauricio Yattah",
+    "evidence": {
+     "t": "06:40",
+     "quote": "El apoderado del Partido Popular, Víctor Hugo Leguizamón, dijo que la objeción del color es extemporánea."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El apellido de Mauricio Yattah aparece transcripto fonéticamente como 'yat', 'yatá', 'yatai', 'shat' y 'zá'. El apellido del juez ad hoc aparece en el subtítulo como 'Jan de rosos'.",
+  "status": "resuelto",
+  "status_note": "El juez Borrazas fue destituido de su cargo con fallo firme en 1997, Yattah se mudó a Buenos Aires a fines de 1993 y la medianera nunca se construyó.",
+  "mentioned_people": [
+   {
+    "name": "Mauricio Macri",
+    "context": "candidato presidencial por el PRO en 2015 cuyo partido impugnó la boleta de Yattah"
+   },
+   {
+    "name": "Magnus Mefisto",
+    "context": "creador de contenidos mencionado como uno de los votantes de Yattah en 2015"
+   }
+  ]
+ }
+}

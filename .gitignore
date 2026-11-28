@@ -1,0 +1,31 @@
+# Transcripciones
+transcriptions/subs/
+transcriptions/txt/
+
+# Credenciales y configuración local
+.env*
+.vercel/
+.vercel-anon-backup/
+.claude/
+
+# Imágenes originales, sin optimizar
+.originales/
+
+# Dependencias y archivos generados
+node_modules/
+dist/
+.astro/
+__pycache__/
+*.pyc
+
+# Registros, copias de respaldo y archivos sueltos
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.bak
+*.bak-*
+*.err
+.DS_Store
+.idea/

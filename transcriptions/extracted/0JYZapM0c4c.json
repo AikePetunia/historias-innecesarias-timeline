@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "video_id": "0JYZapM0c4c",
+  "video_title": "Historias Innecesarias: Trafico de armas - Explosiones Rio Tercero",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ddb8951335c820cd",
+  "transcript_words": 3240,
+  "seconds": 42.4,
+  "cost_usd_list": null,
+  "input_tokens": 7076,
+  "output_tokens": 5580,
+  "extracted_at": "2026-11-26T20:42:15"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Tráfico de armas y las explosiones de Río Tercero",
+  "category": "crimen",
+  "summary": "Durante la década de 1990, el gobierno argentino desvió clandestinamente miles de toneladas de armamento militar hacia Ecuador y Croacia mediante decretos secretos. Para encubrir los faltantes antes de una auditoría, la Fábrica Militar de Río Tercero fue destruida en un ataque intencional que causó siete muertos, cientos de heridos y un prolongado entramado de encubrimiento e impunidad judicial.",
+  "start": {
+   "value": "1995-11-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:16",
+    "quote": "a las nueve de la mañana del 3 de noviembre de 1995 la fábrica militar de río tercero explotó destruyendo por completo a la fábrica y al menos tres barrios"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "19:23",
+    "quote": "en 2017 se volvió a investigar a menen por las explosiones y en teoría iría a juicio en córdoba en febrero de 2021"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Río Tercero",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Menem",
+    "role": "presidente de la Nación que firmó los decretos de venta de armas e imputado por contrabando y la voladura de la fábrica",
+    "evidence": {
+     "t": "01:39",
+     "quote": "carlos menem firmó tres decretos secretos donde se autorizaba una venta de unas 6.500 toneladas de armamento de guerra a venezuela y panamá"
+    }
+   },
+   {
+    "name": "Daniel Santoro",
+    "role": "periodista que denunció en Clarín el desvío ilegal de armamento hacia Ecuador",
+    "evidence": {
+     "t": "03:13",
+     "quote": "el periodista daniel santoro publicó en clarín un informe periodístico donde daba a conocer esos falsos decretos y la venta ilegal de armas"
+    }
+   },
+   {
+    "name": "Ricardo Monner Sans",
+    "role": "abogado que formuló la denuncia penal inicial por el contrabando de armas",
+    "evidence": {
+     "t": "03:45",
+     "quote": "en marzo de ese mismo año el abogado ricardo monner sanz realizó la denuncia penal en base a esas notas periodísticas"
+    }
+   },
+   {
+    "name": "Carlos Stornelli",
+    "role": "fiscal a cargo de la investigación penal sobre la venta ilegal de armas",
+    "evidence": {
+     "t": "04:16",
+     "quote": "A raíz de la denuncia penal el fiscal carlos stornelli comenzó la investigación."
+    }
+   },
+   {
+    "name": "Jorge Urso",
+    "role": "juez federal a cargo de la causa por el tráfico ilegal de armas",
+    "evidence": {
+     "t": "04:16",
+     "quote": "Los jueces a cargo irán jorge cursos julio speroni y marcelo aguinsky."
+    }
+   },
+   {
+    "name": "Luis Sarlenga",
+    "role": "interventor de Fabricaciones Militares que confesó el mecanismo del tráfico e involucró al entorno de Menem",
+    "evidence": {
+     "t": "13:12",
+     "quote": "sarlenga el interventor de fabricaciones militares decidió hablar se quebró dijo que era un traidor y contó todo"
+    }
+   },
+   {
+    "name": "Emir Yoma",
+    "role": "cuñado del presidente Menem, señalado como organizador de la maniobra de venta de armas",
+    "evidence": {
+     "t": "13:42",
+     "quote": "después de esas declaraciones en mier soma quedó detenido como presunto organizador de la asociación ilícita"
+    }
+   },
+   {
+    "name": "Ana Gritti",
+    "role": "abogada y viuda de una víctima, querellante que demostró que la explosión no fue un accidente sino un hecho intencional",
+    "evidence": {
+     "t": "11:38",
+     "quote": "ana gritti esposa de francisco del mazo... descubrió en un peritaje que él trotyl no se enciende solo con el fuego y que necesita un detonador"
+    }
+   },
+   {
+    "name": "Horacio Estrada",
+    "role": "capitán investigado por supervisar los envíos a Ecuador, hallado muerto de un disparo tras declarar ante la Justicia",
+    "evidence": {
+     "t": "12:42",
+     "quote": "declara en la causa ante el juez urso el capitán horacio estrada... cuatro días después... es hallado muerto en su oficina con un disparo en la cabeza"
+    }
+   },
+   {
+    "name": "Lourdes Di Natale",
+    "role": "secretaria de Emir Yoma y testigo clave que aportó agendas de la maniobra, fallecida al caer de un décimo piso",
+    "evidence": {
+     "t": "15:14",
+     "quote": "quien también declaró en la causa fue lourdes di natale secretaria de mi idioma que entregó a la justicia cuatro agendas"
+    }
+   },
+   {
+    "name": "Diego Palleros",
+    "role": "intermediario y traficante de armas que se fugó a Sudáfrica tras ser citado por la Justicia",
+    "evidence": {
+     "t": "11:08",
+     "quote": "uno de los presuntos traficantes diego palleros es citado por el poder judicial para declarar pero escapó hacia sudáfrica"
+    }
+   },
+   {
+    "name": "Oscar Camilión",
+    "role": "ministro de Defensa procesado y condenado por el contrabando agravado de armamento",
+    "evidence": {
+     "t": "17:53",
+     "quote": "tanto menem como el ex ministro de defensa oscar camilión y el minero soma fueron absueltos... pero dos años después en 2013 se apeló al caso... y se condenó a carlos menem a 7 años... y a camilión a 5 años y medio"
+    }
+   },
+   {
+    "name": "Edberto González de la Vega",
+    "role": "coronel y militar implicado en los cobros y condenado en 2014 por las explosiones de Río Tercero",
+    "evidence": {
+     "t": "18:53",
+     "quote": "se condenó a cuatro acusados gato cornejo torino gonzález de la vega y frank todos militares retirados e ingenieros"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Muerte de Carlos Menem Jr. (1995)",
+    "relation": "Ocurrió poco después de iniciadas las revelaciones del tráfico de armas y se sospecha una posible vinculación con este entramado.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:45",
+     "quote": "el 15 de marzo murió en extrañas circunstancias carlitos menem junior el hijo del presidente pero de ese tema se hizo un vídeo"
+    }
+   },
+   {
+    "subject": "Atentado a la Embajada de Israel y Atentado a la AMIA",
+    "relation": "Fueron vinculados en documentos y faxes que poseía la secretaria Lourdes Di Natale junto a las ventas de armas y lavado de dinero.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:48",
+     "quote": "el encabezamiento era atentado a la embajada desde el atentado a la amia ventas de armas a croacia y ecuador narcotráfico lavado de dinero"
+    }
+   }
+  ],
+  "doubts": "Nombres fonéticamente deformados por los subtítulos automáticos fueron corregidos: 'cursos' por Urso, 'en mier soma' / 'mi idioma' por Emir Yoma, 'ana greedy' por Ana Gritti y 'gato cornejo torino' por Marcelo Gatto y Jorge Cornejo Torino.",
+  "status": "en_curso",
+  "status_note": "Aunque hubo cuatro militares condenados en 2014 por las explosiones y la causa del tráfico prescribió para Menem por dilación temporal, el expresidente continuaba procesado y pendiente de juicio oral por las explosiones al momento del video.",
+  "mentioned_people": [
+   {
+    "name": "Fernando de la Rúa",
+    "context": "presidente de la Nación en funciones cuando la Cámara Federal confirmó los procesamientos en 2001"
+   },
+   {
+    "name": "Armando Gostanián",
+    "context": "expresidente de la Casa de Moneda en cuya quinta Carlos Menem cumplió la prisión domiciliaria"
+   },
+   {
+    "name": "Carlos Menem Jr.",
+    "context": "hijo del presidente fallecido en marzo de 1995, cuya muerte se sospecha relacionada al contrabando de armas"
+   },
+   {
+    "name": "Alfredo Yabrán",
+    "context": "empresario mencionado en las anotaciones y faxes sobre contrabando y atentados que poseía Di Natale"
+   },
+   {
+    "name": "Monzer Al Kassar",
+    "context": "traficante de armas sirio mencionado en los faxes y documentos investigados por Di Natale"
+   }
+  ]
+ }
+}

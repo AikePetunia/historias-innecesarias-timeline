@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "video_id": "mI1lkiaKOUE",
+  "video_title": "El DIPUTRUCHO - El diputado que NO ERA diputado",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1ff9f1caad4e35e7",
+  "transcript_words": 1009,
+  "seconds": 15.1,
+  "cost_usd_list": null,
+  "input_tokens": 4057,
+  "output_tokens": 1726,
+  "extracted_at": "2026-11-26T20:41:47"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El escándalo del «diputrucho»",
+  "category": "politica",
+  "summary": "Durante el debate parlamentario para privatizar Gas del Estado, el oficialismo necesitó reunir quórum y sentó a falsos legisladores en las bancas. Un periodista descubrió a un asesor de avanzada edad votando en el recinto, desatando uno de los mayores escándalos políticos de la década de 1990.",
+  "start": {
+   "value": "1992-03-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "26 de marzo de 1992 en la cámara de diputados de este hermoso país llamado Argentina se estaba discutiendo algo bastante bastante importante como si se privatizaba o no la empresa Gas del Estado."
+   }
+  },
+  "end": {
+   "value": "1995",
+   "precision": "año",
+   "evidence": {
+    "t": "04:34",
+    "quote": "En el 95, recién en el 95, Manuel Samid fue sentenciado a ocho meses de prisión en suspenso y Kenan a dos meses de prisión en suspenso."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Cámara de Diputados de la Nación",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Juan Abraham Kenan",
+    "role": "Asesor parlamentario que usurpó una banca para dar quórum ficticio",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Ese señor era Juan Abraham Keinán, el asesor del diputado Manuel Samid."
+    }
+   },
+   {
+    "name": "Manuel Samid",
+    "role": "Diputado nacional que hizo sentar a su asesor en una banca",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Ese señor era Juan Abraham Keinán, el asesor del diputado Manuel Samid."
+    }
+   },
+   {
+    "name": "Armando Vidal",
+    "role": "Periodista parlamentario que interceptó y desenmascaró a Kenan",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Rápidamente uno de estos periodistas, Armando Vidal, corriendo las escaleras justo cuando los diputados y los diputados estaban dejando el recinto, se acercó al señor."
+    }
+   },
+   {
+    "name": "Alberto Pierri",
+    "role": "Presidente de la Cámara de Diputados durante la votación",
+    "evidence": {
+     "t": "02:34",
+     "quote": "El presidente de la cámara Alberto Pierri decide levantar la sesión por falta de quórum, algunos diputados del justicialismo le piden esperar un poco más."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Diputrucho (tango compuesto por un exdiputado)",
+    "evidence": {
+     "t": "05:05",
+     "quote": "Y hasta hay un tango llamado Diputrucho escrito por un ex diputado."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtítulo transcribe 'Keinán' por Juan Abraham Kenan. En 02:02 se menciona a Felipe Solá al inicio de una frase o fragmento de archivo, pero no queda claro si emitía declaraciones testimoniales en ese momento.",
+  "status": "resuelto",
+  "status_note": "La justicia condenó en 1995 a Manuel Samid y a Juan Abraham Kenan a penas de prisión en suspenso.",
+  "mentioned_people": [
+   {
+    "name": "Felipe Solá",
+    "context": "Diputado o funcionario de la época mencionado en el archivo de audio"
+   }
+  ]
+ }
+}

@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "video_id": "9vmbi5lvniI",
+  "video_title": "DISNEY contra PARAGUAY",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a68d33d3b6a86d8d",
+  "transcript_words": 797,
+  "seconds": 16.4,
+  "cost_usd_list": null,
+  "input_tokens": 3807,
+  "output_tokens": 1942,
+  "extracted_at": "2026-11-26T20:47:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El juicio de Disney contra la empresa paraguaya Mickey",
+  "category": "curiosidad",
+  "summary": "En 1993, The Walt Disney Company demandó a la empresa paraguaya de alimentos Mickey S.R.L. por el uso indebido de su marca y logotipo. La justicia de Paraguay desestimó las demandas del gigante estadounidense debido a que la firma local había registrado legalmente la marca décadas antes y en un rubro comercial diferente.",
+  "start": {
+   "value": "1993",
+   "precision": "año",
+   "evidence": {
+    "t": "01:34",
+    "quote": "llegaron los 90 más específicamente 1993 fecha en la cual walt disney company decidió demandar a mikel sl por el uso de su imagen"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "02:04",
+    "quote": "sin embargo la corte suprema de justicia en las tres instancias que duró este juicio falló en contra de walt disney a favor de mikel"
+   }
+  },
+  "end_label": "fallo judicial de la Corte Suprema",
+  "places": [
+   {
+    "name": "Paraguay",
+    "region": "",
+    "country": "Paraguay",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Pascual Blasco",
+    "role": "inmigrante italiano y fundador de la verdulería y posterior empresa alimenticia Mickey",
+    "evidence": {
+     "t": "00:00",
+     "quote": "pasqual blasco era un inmigrante italiano que se había asentado en paraguay y decidió poner una pequeña frutería y verdulería en 1935"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Disputa marcaria entre Pumper Nic y Burger King",
+    "relation": "Conflicto legal similar por el uso y registro de marcas de comida rápida en Argentina.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:37",
+     "quote": "algo muy similar a lo que pasó en nuestro país con burger king y pumper nic historia que ya conté en otro vídeo"
+    }
+   },
+   {
+    "subject": "Registro del logo de McDonald's en Paraguay y Ecuador",
+    "relation": "Casos análogos donde personas locales registraron marcas multinacionales antes de su desembarco en el país.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:07",
+     "quote": "pasó algo parecido en paraguay también con mcdonald's un hombre había registrado el logo de la marca es decir la m en los arcos amarillos a su nombre"
+    }
+   }
+  ],
+  "doubts": "La transcripción automática transcribe erróneamente la marca 'Mickey' como 'mikel' o 'micay'. El video no menciona el año exacto en que la Corte Suprema emitió su fallo definitivo.",
+  "status": "resuelto",
+  "status_note": "La justicia paraguaya falló en todas las instancias a favor de la empresa local Mickey S.R.L.",
+  "mentioned_people": [
+   {
+    "name": "Walt Disney",
+    "context": "Mencionado en referencia a la corporación demandante The Walt Disney Company."
+   }
+  ]
+ }
+}

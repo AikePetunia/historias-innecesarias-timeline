@@ -1,0 +1,256 @@
+{
+ "meta": {
+  "video_id": "nRJ4mmJKgC0",
+  "video_title": "Carlos Menem Jr: Actualización",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1669ce31e3648822",
+  "transcript_words": 2326,
+  "seconds": 26.8,
+  "cost_usd_list": null,
+  "input_tokens": 5851,
+  "output_tokens": 3978,
+  "extracted_at": "2026-11-26T20:26:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Muerte de Carlos Menem Jr.",
+  "category": "crimen",
+  "summary": "El hijo del presidente Carlos Menem murió tras precipitarse a tierra el helicóptero que piloteaba junto al corredor Silvio Oltra. Aunque inicialmente la justicia catalogó el hecho como un accidente por choque contra cables, la familia materna y diversas pericias sostuvieron la hipótesis de un atentado a balazos vinculado a tensiones políticas.",
+  "start": {
+   "value": "1995-03-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:13",
+    "quote": "Lo cierto es que el 15 de marzo de 1995 por la mañana Carlitos Llama a Silvio oltra para invitarlo a volar."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "14:03",
+    "quote": "si bien la causa No tiene avances sólidos hasta el momento de la publicación de este video por lo menos no fue archivada y continúa abierta"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "San Nicolás",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Quinta de Olivos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Don Torcuato",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Menem Jr.",
+    "role": "víctima y piloto del helicóptero, hijo del presidente",
+    "evidence": {
+     "t": "05:13",
+     "quote": "Carlitos menem Junior quien había empezado a trabajar en casa rosada se Estaba preparando para un Rally y decidió volar en helicóptero hasta Santa Fe"
+    }
+   },
+   {
+    "name": "Silvio Oltra",
+    "role": "víctima y copiloto del helicóptero",
+    "evidence": {
+     "t": "06:46",
+     "quote": "Silvio oltra murió prácticamente en el acto mientras que a Carlitos se lo llevaron agonizando hasta el hospital de San Nicolás"
+    }
+   },
+   {
+    "name": "Carlos Menem",
+    "role": "presidente de la Nación y padre de la víctima",
+    "evidence": {
+     "t": "01:34",
+     "quote": "Carlos saul menem asumió como presidente de la nación Argentina el 8 de julio de 1989"
+    }
+   },
+   {
+    "name": "Zulema Yoma",
+    "role": "madre de la víctima e impulsora de la hipótesis del atentado",
+    "evidence": {
+     "t": "08:19",
+     "quote": "mientras menem ya comenzaba a respaldar fuertemente la teoría del accidente su lema sostenía que había sido un asesinato"
+    }
+   },
+   {
+    "name": "Carlos Villafuerte Ruzo",
+    "role": "juez federal a cargo de la causa",
+    "evidence": {
+     "t": "01:04",
+     "quote": "testimonios de figuras claves y por sobre todas las cosas autorizadas para hablar del tema como el juez de la causa Carlos villafuerte ruso"
+    }
+   },
+   {
+    "name": "Carlos Alomar",
+    "role": "juez inicial del caso",
+    "evidence": {
+     "t": "07:17",
+     "quote": "cuando las tareas terminaron el juez alomar dispuso que se trasladen los restos del helicóptero"
+    }
+   },
+   {
+    "name": "Miguel Lukow",
+    "role": "perito de la escena del hecho, posteriormente asesinado",
+    "evidence": {
+     "t": "07:17",
+     "quote": "Miguel lukau fue el perito encargado de revisar la escena"
+    }
+   },
+   {
+    "name": "Héctor Penin",
+    "role": "comisario a cargo de preservar la escena del impacto",
+    "evidence": {
+     "t": "07:17",
+     "quote": "en el lugar de la caída el comisario Héctor penin hace retirar a todos y pone una cinta para preservar los restos"
+    }
+   },
+   {
+    "name": "Carlos Corach",
+    "role": "ministro del Interior advertido sobre un posible atentado",
+    "evidence": {
+     "t": "10:24",
+     "quote": "un espí de la Side Aguilar risy había alertado al ministro del interior korach sobre un posible atentado contra el hijo del presidente"
+    }
+   },
+   {
+    "name": "Mario Aguilar Rizzi",
+    "role": "agente de la SIDE que advirtió sobre un atentado",
+    "evidence": {
+     "t": "10:24",
+     "quote": "un espí de la Side Aguilar risy había alertado al ministro del interior korach sobre un posible atentado contra el hijo del presidente"
+    }
+   },
+   {
+    "name": "Zulemita Menem",
+    "role": "hermana de la víctima",
+    "evidence": {
+     "t": "07:47",
+     "quote": "En paralelo al hospital llegaron sulema madre de Carlitos y su otra hija zulemita"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Menem Junior: La muerte del hijo del presidente (2024)",
+    "evidence": {
+     "t": "00:00",
+     "quote": "recientemente se estrenó la primera producción original Argentina de Max el documental menem Junior la muerte del hijo del presidente"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Atentado a la embajada de Israel en Argentina (1992)",
+    "relation": "Primer atentado en Buenos Aires vinculado al alineamiento internacional y cambio de promesas del gobierno de Menem a Medio Oriente.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:07",
+     "quote": "un coche bomba impactó contra la embajada de Israel en Buenos Aires fue uno de los primeros ataques terroristas de esas características en la región"
+    }
+   },
+   {
+    "subject": "Atentado a la AMIA (1994)",
+    "relation": "Segundo atentado terrorista en Buenos Aires vinculado a los cambios en la política exterior del gobierno de Menem.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:10",
+     "quote": "tan solo 2 años más tarde el 18 de julio de 1994 volaron la amia [...] respecto a este hecho ya hay un largo video en el canal"
+    }
+   },
+   {
+    "subject": "Causa por la venta ilegal de armas a Ecuador y Croacia",
+    "relation": "Causa de contrabando militar sobre la que Menem Jr. habría visto carpetas en Casa Rosada antes de morir.",
+    "self_reference": true,
+    "evidence": {
+     "t": "08:19",
+     "quote": "él en casa rosada había visto carpetas con información importante relacionada a la venta de armas ilegal a Ecuador y Croacia tema también ya hablado en el canal"
+    }
+   },
+   {
+    "subject": "Explosiones de Río Tercero (1995)",
+    "relation": "Explosión intencional en la fábrica militar para encubrir faltantes de la venta ilegal de armas investigada durante el mismo gobierno.",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:53",
+     "quote": "las explosiones de la fábrica militar de Río tercero lugar vinculado a a la venta ilegal de armas mencionada anteriormente también ya hay un video al respecto en el canal"
+    }
+   },
+   {
+    "subject": "Accidente del helicóptero en Campo de Polo (1996)",
+    "relation": "Muerte de oficiales del ejército que eran testigos en la causa por el contrabando de armas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:56",
+     "quote": "el 8 de octubre de 1996 cae un helicóptero en el campo de Polo y mueren coroneles testigos del caso de la venta ilegal de armas"
+    }
+   },
+   {
+    "subject": "Asesinato de José Luis Cabezas (1997)",
+    "relation": "Crimen político y periodístico ocurrido durante el mismo período en el entorno de poder menemista.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:56",
+     "quote": "y el 25 de enero de 1997 el trágico caso cabezas"
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe erróneamente los nombres propios: 'lukau' y 'lcov' por Miguel Lukow, 'korach' por Carlos Corach y 'Aguilar risy' por Mario Aguilar Rizzi.",
+  "status": "en_curso",
+  "status_note": "La causa judicial fue reabierta en 2010 y permanece formalmente abierta sin una determinación concluyente sobre si fue un accidente o un atentado.",
+  "mentioned_people": [
+   {
+    "name": "Muamar el Gadafi",
+    "context": "Líder libio que financió la campaña presidencial de Menem."
+   },
+   {
+    "name": "Aldo Rico",
+    "context": "Candidato a presidente en las elecciones de 1995."
+   },
+   {
+    "name": "Horacio Massaccesi",
+    "context": "Candidato presidencial de la UCR en 1995."
+   },
+   {
+    "name": "José Octavio Bordón",
+    "context": "Candidato presidencial del Frepaso en 1995."
+   },
+   {
+    "name": "Domingo Cavallo",
+    "context": "Exministro de Economía que brinda testimonio en el documental."
+   },
+   {
+    "name": "Facundo Pastor",
+    "context": "Periodista consultado en el documental."
+   },
+   {
+    "name": "Chiche Gelblung",
+    "context": "Periodista que ofrece testimonio en el documental."
+   },
+   {
+    "name": "Fernando de la Rúa",
+    "context": "Presidente que sucedió a Menem en 1999."
+   },
+   {
+    "name": "Pablo Escobar",
+    "context": "Narcotraficante colombiano mencionado como parte de una de las hipótesis del hecho."
+   }
+  ]
+ }
+}

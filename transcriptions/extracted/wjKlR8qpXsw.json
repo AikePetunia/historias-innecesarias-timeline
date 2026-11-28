@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "video_id": "wjKlR8qpXsw",
+  "video_title": "Historias Innecesarias: Cristina Vazquez - PRESA siendo INOCENTE",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "08e8ef6b799258d3",
+  "transcript_words": 2819,
+  "seconds": 22.7,
+  "cost_usd_list": null,
+  "input_tokens": 6431,
+  "output_tokens": 3113,
+  "extracted_at": "2026-11-26T20:37:31"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso de Cristina Vázquez",
+  "category": "crimen",
+  "summary": "Una joven misionera y dos conocidos son acusados sin pruebas científicas ni testimoniales válidas por el asesinato y robo a una vecina anciana en Posadas. Tras pasar más de una década en prisión bajo una condena a perpetua construida sobre prejuicios morales, la Corte Suprema de Justicia interviene para dictar su inocencia.",
+  "start": {
+   "value": "2001-07-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "La historia de hoy comienza el 27 de julio de 2001 cuando Ersélida Dávalos de Insaurralde de 79 años fue asesinada a golpes en la cabeza."
+   }
+  },
+  "end": {
+   "value": "2020-08-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "14:00",
+    "quote": "Cristina intentó continuar con su vida, pero el 28 de agosto de 2020, tan sólo ocho meses después de salir en libertad... la encontraron muerta... Cristina se quitó la vida."
+   }
+  },
+  "end_label": "suicidio de Cristina Vázquez",
+  "places": [
+   {
+    "name": "Posadas",
+    "region": "Misiones",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Garupá",
+    "region": "Misiones",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Cristina Vázquez",
+    "role": "acusada y condenada injustamente a prisión perpetua",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Los policías dieron con el nombre de tres sospechosos: ese muchacho Omar Colino Jara, su pareja Cecilia Rojas y Cristina Vázquez de 19 años."
+    }
+   },
+   {
+    "name": "Ersélida Dávalos de Insaurralde",
+    "role": "víctima del homicidio",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Ersélida Dávalos de Insaurralde de 79 años fue asesinada a golpes en la cabeza presuntamente con un martillo en su casa en Posadas."
+    }
+   },
+   {
+    "name": "Lucía Cecilia Rojas",
+    "role": "amiga de Cristina, acusada y condenada injustamente",
+    "evidence": {
+     "t": "04:38",
+     "quote": "Ricardo Omar Jara, Lucía Cecilia Rojas y Cristina Liliana Vázquez escucharon casi en soledad los fundamentos de la sentencia de reclusión perpetua."
+    }
+   },
+   {
+    "name": "Ricardo Omar Jara",
+    "role": "acusado y condenado injustamente a prisión perpetua",
+    "evidence": {
+     "t": "04:38",
+     "quote": "Ricardo Omar Jara, Lucía Cecilia Rojas y Cristina Liliana Vázquez escucharon casi en soledad los fundamentos de la sentencia de reclusión perpetua."
+    }
+   },
+   {
+    "name": "Liliana Picazo",
+    "role": "fiscal de la causa",
+    "evidence": {
+     "t": "06:09",
+     "quote": "La fiscal del caso, Liliana Picazo, decía que quienes decían haberla visto en Garupá mentían mientras que quienes decían haberla visto en Posadas decían la verdad."
+    }
+   },
+   {
+    "name": "Celeste García",
+    "role": "amiga y testigo que alojó a Cristina en Garupá durante la noche del crimen",
+    "evidence": {
+     "t": "05:39",
+     "quote": "Una amiga de ella, Celeste García, declaró que Cristina durmió en la misma cama que ella la noche del crimen."
+    }
+   },
+   {
+    "name": "Horacio Gallardo",
+    "role": "primer juez de instrucción de la causa",
+    "evidence": {
+     "t": "03:36",
+     "quote": "El primer juez, Horacio Gallardo, resolvió que ese testigo era prueba suficiente para volver a encerrarla."
+    }
+   },
+   {
+    "name": "José Reyes",
+    "role": "juez subrogante que le otorgó la libertad provisional por falta de pruebas",
+    "evidence": {
+     "t": "03:36",
+     "quote": "El segundo juez subrogante, José Reyes, creyó que no era prueba suficiente y le dio la libertad."
+    }
+   },
+   {
+    "name": "Juan Carlos Trinidad",
+    "role": "electricista que trabajó en la casa de la víctima la noche del crimen",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Esa persona era un electricista llamado Juan Carlos Trinidad que ya había ido a hacer reparaciones en otras ocasiones."
+    }
+   },
+   {
+    "name": "Marcela Leiva",
+    "role": "jueza del Tribunal Penal 1 que condenó a Cristina",
+    "evidence": {
+     "t": "12:55",
+     "quote": "El tribunal es Leiva, Marcela, Sussman y Verón, Luis Verón."
+    }
+   },
+   {
+    "name": "Luis Verón",
+    "role": "juez del Tribunal Penal 1 que condenó a Cristina",
+    "evidence": {
+     "t": "12:55",
+     "quote": "El tribunal es Leiva, Marcela, Sussman y Verón, Luis Verón."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Fragmentos de una amiga desconocida (2019)",
+    "evidence": {
+     "t": "10:49",
+     "quote": "En 2019 se estrenó el documental Fragmentos de una amiga desconocida de Magda Hernández Morales donde se narra la cronología de los hechos."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtítulo transcribe el nombre de la víctima como 'Él Célida' o 'Arce Lida', pero el nombre real es Ersélida Dávalos. El apellido del juez del tribunal oral suena en el audio como Sussman / Szostak. El documental de Magda Hernández Morales aparece subtitulado con 'Hernández Moral'.",
+  "status": "impune",
+  "status_note": "Cristina Vázquez y Cecilia Rojas fueron absueltas por la Corte Suprema de Justicia en 2019 tras probarse que no había pruebas contra ellas, mientras que el homicidio de Ersélida Dávalos quedó impune.",
+  "mentioned_people": []
+ }
+}

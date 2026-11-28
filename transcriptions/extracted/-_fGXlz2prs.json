@@ -1,0 +1,206 @@
+{
+ "meta": {
+  "video_id": "-_fGXlz2prs",
+  "video_title": "Historias Innecesarias: El Chapo Guzmán",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3d9a7efb9635e193",
+  "transcript_words": 3458,
+  "seconds": 26.4,
+  "cost_usd_list": null,
+  "input_tokens": 7734,
+  "output_tokens": 3552,
+  "extracted_at": "2026-11-26T20:32:56"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El Chapo Guzmán: ascenso, fugas y caída",
+  "category": "crimen",
+  "summary": "Crónica de la trayectoria criminal de Joaquín «El Chapo» Guzmán, desde sus comienzos en el narcotráfico y la creación del Cártel de Sinaloa hasta sus cinematográficas fugas a través de túneles. Su captura definitiva se precipitó tras los contactos clandestinos con la actriz Kate del Castillo y el actor Sean Penn para realizar una película autobiográfica.",
+  "start": {
+   "value": "1989-04-08",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:03",
+    "quote": "El 8 de abril de 1989, Miguel Ángel Félix Gallardo fue detenido por agentes federales [...] A raíz de su detención, el cartel de Guadalajara se dividió [...] y funda el cartel de Sinaloa."
+   }
+  },
+  "end": {
+   "value": "2019",
+   "precision": "año",
+   "evidence": {
+    "t": "19:07",
+    "quote": "Finalmente, en 2019, fue declarado culpable de 10 cargos de la acusación y condenado a cadena perpetua."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Culiacán",
+    "region": "Sinaloa",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Penal del Altiplano, Almoloya de Juárez",
+    "region": "Estado de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Guadalajara",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Joaquín Guzmán Loera",
+    "role": "Líder del Cártel de Sinaloa",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Joaquín Archivaldo Guzmán Loera nació en 1957 en una pequeña y humilde población rural llamada La Tuna."
+    }
+   },
+   {
+    "name": "Miguel Ángel Félix Gallardo",
+    "role": "Fundador del Cártel de Guadalajara y jefe criminal inicial de Guzmán",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Miguel Ángel Félix Gallardo [...] fundó el cartel de Guadalajara [...] En ese mismo año 1980, Joaquín el Chapo Guzmán comenzó a trabajar para el cartel de Guadalajara."
+    }
+   },
+   {
+    "name": "Rafael Caro Quintero",
+    "role": "Cofundador del Cártel de Guadalajara",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Lo hizo junto a Rafael Caro Quintero, conocido como el narco de narcos, y Ernesto Fonseca Carrillo, apodado Don Neto."
+    }
+   },
+   {
+    "name": "Ernesto Fonseca Carrillo",
+    "role": "Cofundador del Cártel de Guadalajara",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Lo hizo junto a Rafael Caro Quintero, conocido como el narco de narcos, y Ernesto Fonseca Carrillo, apodado Don Neto."
+    }
+   },
+   {
+    "name": "Enrique Camarena",
+    "role": "Agente de la DEA asesinado",
+    "evidence": {
+     "t": "02:34",
+     "quote": "luego de ser acusado del asesinato de un ex agente de la DEA, Enrique Kiki Camarena."
+    }
+   },
+   {
+    "name": "Juan Jesús Posadas Ocampo",
+    "role": "Cardenal asesinado durante un tiroteo entre cárteles en el aeropuerto de Guadalajara",
+    "evidence": {
+     "t": "05:10",
+     "quote": "En total hubo siete víctimas fatales, entre ellas el cardenal Juan Jesús Posadas Ocampo. Se cree que sicarios del cartel de Tijuana lo confundieron con el Chapo."
+    }
+   },
+   {
+    "name": "Édgar Guzmán López",
+    "role": "Hijo de Joaquín Guzmán Loera asesinado en 2008",
+    "evidence": {
+     "t": "08:14",
+     "quote": "En 2008, el hijo del Chapo, Edgar Guzmán López, fue asesinado brutalmente. Un grupo de pistoleros de, se cree, el cartel de los Beltrán Leyva, le disparó."
+    }
+   },
+   {
+    "name": "Kate del Castillo",
+    "role": "Actriz que intermedió para una película biográfica y organizó la reunión secreta",
+    "evidence": {
+     "t": "14:32",
+     "quote": "En 2014, el Chapo, aún preso, ordenó a sus abogados buscar a Kate del Castillo para que lo asesorara en la producción de su película autobiográfica."
+    }
+   },
+   {
+    "name": "Sean Penn",
+    "role": "Actor y periodista que entrevistó a Guzmán para la revista Rolling Stone",
+    "evidence": {
+     "t": "15:02",
+     "quote": "Kate del Castillo se reunió con los abogados del Chapo y les comentó que Sean Penn también iría, ya que le haría una entrevista para la revista Rolling Stone."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "La reina del sur",
+    "evidence": {
+     "t": "14:01",
+     "quote": "Todo comienza algunos años antes cuando Kate del Castillo personificaba una traficante de drogas llamada Teresa Mendoza en la serie La Reina del Sur."
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "50 mil rosas (Lupillo Rivera)",
+    "evidence": {
+     "t": "08:44",
+     "quote": "De esta historia se desprende el corrido «50.000 rosas» de Lupillo Rivera."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Cuando conocí al Chapo (The Day I Met El Chapo)",
+    "evidence": {
+     "t": "15:32",
+     "quote": "Y un documental donde Kate del Castillo cuenta cómo fue conocer al Chapo."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Asesinato de Enrique «Kiki» Camarena (1985)",
+    "relation": "El homicidio del agente de la DEA llevó a la captura de Félix Gallardo en 1989 y la fragmentación del Cártel de Guadalajara, permitiendo la creación del Cártel de Sinaloa.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:34",
+     "quote": "El 8 de abril de 1989, Miguel Ángel Félix Gallardo fue detenido por agentes federales luego de ser acusado del asesinato de un ex agente de la DEA, Enrique Kiki Camarena."
+    }
+   },
+   {
+    "subject": "Pablo Escobar y el Cártel de Medellín",
+    "relation": "Fue socio inicial del Cártel de Guadalajara para canalizar los cargamentos de cocaína colombiana hacia Estados Unidos a través de México.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:32",
+     "quote": "y a través del narcotraficante hondureño Juan Ramón Matta Ballesteros, logró relacionarse con Pablo Emilio Escobar Gaviria."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "Guzmán Loera fue recapturado en 2016 tras fugarse dos veces, extraditado a Estados Unidos en 2017 y condenado a cadena perpetua en 2019.",
+  "mentioned_people": [
+   {
+    "name": "Juan Ramón Matta Ballesteros",
+    "context": "narcotraficante hondureño que facilitó los vínculos con los cárteles colombianos"
+   },
+   {
+    "name": "Sandra Ávila Beltrán",
+    "context": "amiga de Guzmán apodada «La Reina del Pacífico», inspiración del personaje de ficción"
+   },
+   {
+    "name": "Sergio Berni",
+    "context": "secretario de Seguridad argentino que desmintió rumores sobre la presencia de Guzmán en Argentina"
+   },
+   {
+    "name": "Enrique Peña Nieto",
+    "context": "presidente de México durante la última fuga y recaptura de Guzmán"
+   }
+  ]
+ }
+}

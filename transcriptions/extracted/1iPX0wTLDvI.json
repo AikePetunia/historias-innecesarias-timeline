@@ -1,0 +1,191 @@
+{
+ "meta": {
+  "video_id": "1iPX0wTLDvI",
+  "video_title": "Historias Innecesarias: Pity Alvarez - Historia COMPLETA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "372b4aad952ed016",
+  "transcript_words": 6551,
+  "seconds": 33.4,
+  "cost_usd_list": null,
+  "input_tokens": 11253,
+  "output_tokens": 4281,
+  "extracted_at": "2026-11-26T20:28:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso Pity Álvarez y el crimen de Samoré",
+  "category": "crimen",
+  "summary": "Repaso de la trayectoria del músico Cristian «Pity» Álvarez al frente de Viejas Locas e Intoxicados, atravesada por un progresivo deterioro derivado de su adicción a las drogas y reiterados incidentes violentos. La historia concluye con el homicidio de Cristian Díaz en el barrio porteño de Samoré en 2018 y la posterior suspensión de su juicio por razones de salud mental.",
+  "start": {
+   "value": "2018-07-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "12 de julio de 2018. El músico Cristian Pity Álvarez camina por Samoré, su barrio, cuando de repente escucha: 'Eh, Pity, vos me faltaste el respeto'."
+   }
+  },
+  "end": {
+   "value": "2023-03",
+   "precision": "mes",
+   "evidence": {
+    "t": "37:55",
+    "quote": "Pero en marzo de ese año, los jueces Juan Martín Ramos Padilla, Gustavo Goerner y Hugo Navarro... hicieron lugar a la suspensión del debate oral."
+   }
+  },
+  "end_label": "suspensión del juicio oral",
+  "places": [
+   {
+    "name": "Barrio Cardenal Samoré, Villa Lugano",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Club Argentinos del Norte, San Miguel de Tucumán",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Complejo Penitenciario Federal I de Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Castelar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Cristian Gabriel Álvarez Congiu",
+    "role": "músico, líder de Viejas Locas e Intoxicados e imputado por homicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "El músico Cristian Pity Álvarez camina por Samoré, su barrio... saca un arma de su cintura y le dispara en la cara al hombre, luego lo remata con tres tiros más."
+    }
+   },
+   {
+    "name": "Cristian Díaz",
+    "role": "víctima de homicidio en el barrio Samoré",
+    "evidence": {
+     "t": "29:13",
+     "quote": "Tenemos que conocer a otro Cristian, a Cristian 'el Gringo' Díaz. El Gringo nació en Samoré y tras la muerte de su padre fue criado por una de sus hermanas."
+    }
+   },
+   {
+    "name": "Lucas Salinas",
+    "role": "productor musical del frustrado show de Viejas Locas en Tucumán",
+    "evidence": {
+     "t": "22:48",
+     "quote": "Llamó a Lucas Salinas, un productor, y organizó un show para abril de 2018 en el club Argentinos del Norte en San Miguel de Tucumán."
+    }
+   },
+   {
+    "name": "Alejandro Novara",
+    "role": "amigo y mánager herido de un disparo en la pierna por Álvarez en 2010",
+    "evidence": {
+     "t": "15:35",
+     "quote": "A los dos meses, en un hotel, hirió a Alejandro Novara, un amigo suyo y supuesto mánager, disparándole en la pierna."
+    }
+   },
+   {
+    "name": "Sebastián Queijeiro",
+    "role": "abogado defensor que acompañó a Álvarez a entregarse a la comisaría",
+    "evidence": {
+     "t": "33:49",
+     "quote": "Por la mañana del viernes 13 de julio, el abogado Sebastián Queijeiro lo llevó a la comisaría 52 de Lugano donde queda detenido."
+    }
+   },
+   {
+    "name": "Mariano Castex",
+    "role": "perito forense contratado por la defensa de Álvarez",
+    "evidence": {
+     "t": "35:53",
+     "quote": "Su familia contrata a Mariano Castex y él determina que el músico no comprendía la criminalidad de sus actos."
+    }
+   },
+   {
+    "name": "Javier Marino",
+    "role": "abogado defensor de Álvarez que solicitó su sobreseimiento en 2021",
+    "evidence": {
+     "t": "36:54",
+     "quote": "Pero el tribunal rechazó el pedido de sobreseimiento que había hecho el nuevo abogado del músico, Javier Marino."
+    }
+   },
+   {
+    "name": "Juan Martín Ramos Padilla",
+    "role": "juez del Tribunal Oral en lo Criminal 29 que suspendió el juicio oral",
+    "evidence": {
+     "t": "37:55",
+     "quote": "Los jueces Juan Martín Ramos Padilla, Gustavo Goerner y Hugo Navarro que conformaban el tribunal oral en lo criminal 29 porteño... hicieron lugar a la suspensión del debate oral."
+    }
+   },
+   {
+    "name": "Cristina Congiu",
+    "role": "madre de Pity Álvarez",
+    "evidence": {
+     "t": "38:26",
+     "quote": "En agosto de 2023, su madre declaró que el músico estaba sumergido en una profunda depresión."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Intoxicado: el caso de Pity Álvarez (podcast documental de Spotify y Revista Anfibia)",
+    "evidence": {
+     "t": "40:00",
+     "quote": "Este video está basado principalmente en el podcast 'Intoxicado: el caso de Pity Álvarez', un podcast documental de Spotify producido por Anfibia."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "En la transcripción oral el juez Gustavo Goerner figura como 'Gustavo werner', y el actor Ivo Cutzarida aparece transcripto como 'ivo cuchara'.",
+  "status": "en_curso",
+  "status_note": "El proceso penal por homicidio se encuentra suspendido formalmente desde marzo de 2023 debido al estado de salud mental y físico del imputado.",
+  "mentioned_people": [
+   {
+    "name": "Bebe Contepomi",
+    "context": "periodista que entrevistó a Álvarez antes y después del show fallido en Tucumán"
+   },
+   {
+    "name": "Jorge Lanata",
+    "context": "periodista que le realizó una entrevista televisiva en 2012"
+   },
+   {
+    "name": "Ulises Bueno",
+    "context": "cantante de cuarteto a cuyo recital se dirigía Álvarez la noche del homicidio"
+   },
+   {
+    "name": "Roberto Gómez Bolaños",
+    "context": "comediante mexicano a quien Álvarez menciona como referente de la sencillez"
+   },
+   {
+    "name": "Claudio «Turco» García",
+    "context": "exfutbolista que visitó a Álvarez en el centro de rehabilitación terapéutico"
+   },
+   {
+    "name": "Ivo Cutzarida",
+    "context": "actor que visitó junto al Turco García el centro terapéutico donde residía Álvarez"
+   },
+   {
+    "name": "Gustavo Cordera",
+    "context": "músico que participó de una charla en la clínica de rehabilitación de Álvarez"
+   },
+   {
+    "name": "Daniel Melingo",
+    "context": "músico que grabó canciones junto a Álvarez para el documental de Tangos Bajos"
+   },
+   {
+    "name": "Julieta Laso",
+    "context": "cantante que grabó junto a Álvarez para el proyecto de Tangos Bajos"
+   }
+  ]
+ }
+}

@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "video_id": "9ROuLgFQWpY",
+  "video_title": "Historias Innecesarias: Un DINGO, un BEBE y la MUJER mas ODIADA de Australia (Lindy Chamberlain)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "896ddc7c41ded7a0",
+  "transcript_words": 2690,
+  "seconds": 20.5,
+  "cost_usd_list": null,
+  "input_tokens": 6254,
+  "output_tokens": 2724,
+  "extracted_at": "2026-11-26T20:52:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso de Lindy Chamberlain y la desaparición de Azaria",
+  "category": "crimen",
+  "summary": "Durante unas vacaciones familiares en el Parque Nacional Uluru, un dingo se llevó a una beba de dos meses de su carpa. La falta de empatía percibida por los medios y fallas periciales desataron una cacería mediática que llevó a la madre a prisión perpetua, hasta que nuevas evidencias forzaron su liberación e inocencia.",
+  "start": {
+   "value": "1970-08-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "17 de agosto de 1970, Lindy y Michael Chamberlain fueron al Parque Nacional de Uluru en Australia a pasar unos días junto a sus tres hijos."
+   }
+  },
+  "end": {
+   "value": "2012-06-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:20",
+    "quote": "Finalmente el 13 de junio de 2012, 32 años después de la noche del ataque, un nuevo juicio los exoneró por completo de toda culpa."
+   }
+  },
+  "end_label": "exoneración judicial",
+  "places": [
+   {
+    "name": "Parque Nacional Uluru",
+    "region": "Territorio del Norte",
+    "country": "Australia",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Lindy Chamberlain",
+    "role": "madre de la víctima, erróneamente condenada por homicidio",
+    "evidence": {
+     "t": "06:43",
+     "quote": "El jurado consideró que Lindy era culpable y que su esposo fue cómplice. A ella, que en ese momento estaba embarazada de su cuarto hijo, la condenaron a cadena perpetua."
+    }
+   },
+   {
+    "name": "Michael Chamberlain",
+    "role": "padre de la víctima y pastor adventista, condenado como cómplice",
+    "evidence": {
+     "t": "06:43",
+     "quote": "A su esposo le dieron una condena de 18 años de prisión, pero luego fue suspendida."
+    }
+   },
+   {
+    "name": "Azaria Chamberlain",
+    "role": "bebé de dos meses víctima del ataque del dingo",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Lindy tenía en sus brazos a Azaria, su hija más chica que tenía poco más de dos meses y pesaba unos cinco kilos."
+    }
+   },
+   {
+    "name": "Reagan Chamberlain",
+    "role": "hijo de cuatro años de la pareja, testigo presencial del ataque",
+    "evidence": {
+     "t": "11:38",
+     "quote": "Después le confesó a su madre que él vio cuando el perro se llevó a su hermana y que cuando su mamá entró a la carpa se hizo el dormido."
+    }
+   },
+   {
+    "name": "Aidan Chamberlain",
+    "role": "hijo mayor de la familia presente en el viaje",
+    "evidence": {
+     "t": "00:30",
+     "quote": "A pasar unos días junto a sus tres hijos: Aidan, Reagan y Azaria."
+    }
+   },
+   {
+    "name": "Kahlia Chamberlain",
+    "role": "hija nacida en cautiverio durante la detención de Lindy",
+    "evidence": {
+     "t": "07:14",
+     "quote": "Lindy fue llevada al hospital donde nació su cuarta hija, Kahlia."
+    }
+   },
+   {
+    "name": "David Bret",
+    "role": "montañista fallecido en la zona cuya búsqueda permitió hallar la ropa de Azaria",
+    "evidence": {
+     "t": "07:45",
+     "quote": "Un montañista inglés llamado David Bret intentó escalar la roca sagrada del parque... pero se resbaló y cayó al vacío muriendo al instante."
+    }
+   },
+   {
+    "name": "Elizabeth Morris",
+    "role": "jueza que reabrió la causa y dictaminó la exoneración definitiva",
+    "evidence": {
+     "t": "10:20",
+     "quote": "La jueza Elizabeth Morris anunció que el caso se iba a reabrir... La jueza dictaminó que el certificado de muerte de Azaria debía decir atacada y llevada por un dingo."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Un grito en la oscuridad (1988)",
+    "evidence": {
+     "t": "08:46",
+     "quote": "En ese mismo año se estrenó la película Un grito en la oscuridad, interpretada por Meryl Streep y Sam Neill."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso de la familia Pomar (2009)",
+    "relation": "Caso de linchamiento y especulación mediática errónea antes de confirmarse un desenlace accidental.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Es muy probable que a medida que avance esta historia te vayas acordando de casos como el de los Pomar o el de Fernando Carrera."
+    }
+   },
+   {
+    "subject": "Caso Fernando Carrera (2005)",
+    "relation": "Caso de causa judicial armada y condena injusta con base en peritajes deficientes.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Casos como el de los Pomar o el de Fernando Carrera, y si no lo viste no te preocupes porque al finalizar este video te voy a dejar enlazado esos dos."
+    }
+   },
+   {
+    "subject": "Desaparición de Madeleine McCann (2007)",
+    "relation": "Caso análogo de sospecha pública y mediática hacia los padres por mostrar una actitud distante y poco emotiva ante la pérdida de una hija.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:36",
+     "quote": "Si te acordás del caso de Madeleine McCann seguro estás encontrando semejanzas, y si no no te preocupes, pronto habrá un video sobre eso."
+    }
+   }
+  ],
+  "doubts": "La narración dice textualmente que el hecho ocurrió el 17 de agosto de 1970, pero más adelante afirma que el fallo de junio de 2012 ocurrió '32 años después', lo que ubicaría el hecho en 1980 (año real del suceso histórico). Se preserva la fecha textual dicha por el narrador (1970-08-17) conforme a las instrucciones.",
+  "status": "resuelto",
+  "status_note": "La justicia australiana exoneró formalmente a los padres en 2012 al certificar que Azaria murió atacada por un dingo.",
+  "mentioned_people": [
+   {
+    "name": "Meryl Streep",
+    "context": "Actriz protagonista de la película que recreó el caso"
+   },
+   {
+    "name": "Sam Neill",
+    "context": "Actor coprotagonista en la película sobre la historia de los Chamberlain"
+   }
+  ]
+ }
+}

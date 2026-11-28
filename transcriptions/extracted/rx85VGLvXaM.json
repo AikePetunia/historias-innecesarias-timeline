@@ -1,0 +1,404 @@
+{
+ "meta": {
+  "video_id": "rx85VGLvXaM",
+  "video_title": "Historias Innecesarias: Atentados Madrid 2004 - 11M",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "df4714128563d273",
+  "transcript_words": 5411,
+  "seconds": 51.3,
+  "cost_usd_list": 0.2763884,
+  "input_tokens": 65658,
+  "output_tokens": 6683,
+  "extracted_at": "2026-11-26T19:24:44"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Atentados del 11 de marzo de 2004 en Madrid (11-M)",
+  "category": "crimen",
+  "summary": "Una célula yihadista inspirada en Al-Qaeda hizo estallar diez mochilas bomba en cuatro trenes de cercanías de Madrid y mató a 192 personas, tres días antes de las elecciones generales. El gobierno de José María Aznar sostuvo que había sido ETA aunque las pistas apuntaban al yihadismo. Eso provocó protestas convocadas por SMS y un vuelco electoral que llevó al PSOE de Zapatero al poder. El video sigue el caso hasta el asedio de Leganés, el juicio en la Audiencia Nacional y las teorías conspirativas que vinieron después.",
+  "start": {
+   "value": "2004-03-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Madrid, jueves 11 de marzo de 2004. Son las 7:30 de la mañana"
+   }
+  },
+  "end": {
+   "value": "2008-07",
+   "precision": "mes",
+   "evidence": {
+    "t": "25:49",
+    "quote": "El Tribunal Supremo revisó la sentencia en julio de 2008 y confirmó la mayoría de las condenas"
+   }
+  },
+  "end_label": "fallo del Tribunal Supremo que confirma la sentencia",
+  "places": [
+   {
+    "name": "Madrid",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "Estación de Atocha",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Estación de El Pozo del Tío Raimundo",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Estación de Santa Eugenia",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Alcalá de Henares",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Lavapiés",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Chinchón",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Calle Carmen Martín Gaite 40, Leganés",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Mina Conchita",
+    "region": "Asturias",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "San Fernando de Henares (sede del juicio de la Audiencia Nacional)",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Plaza de Colón",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Parque del Retiro (Bosque del Recuerdo)",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José María Aznar",
+    "role": "presidente del Gobierno español; atribuyó el atentado a ETA",
+    "evidence": {
+     "t": "08:46",
+     "quote": "Varios de esos directores declararon que Aznar les había transmitido un mensaje claro. Tengo la certeza de que ha sido"
+    }
+   },
+   {
+    "name": "Ángel Acebes",
+    "role": "ministro del Interior; sostuvo públicamente la autoría de ETA",
+    "evidence": {
+     "t": "10:18",
+     "quote": "el ministro del Interior Ángel Acebes se presentó ante los medios para ofrecer la versión oficial del gobierno"
+    }
+   },
+   {
+    "name": "Mariano Rajoy",
+    "role": "candidato del Partido Popular, perdió las elecciones del 14 de marzo de 2004",
+    "evidence": {
+     "t": "03:39",
+     "quote": "Su sucesor designado era Mariano Rajoy, un político gallego de perfil mucho más bajo"
+    }
+   },
+   {
+    "name": "José Luis Rodríguez Zapatero",
+    "role": "candidato del PSOE, ganó las elecciones y retiró las tropas de Irak",
+    "evidence": {
+     "t": "26:20",
+     "quote": "el nuevo presidente José Luis Rodríguez Zapatero anunció la retirada de las tropas españolas de Irak"
+    }
+   },
+   {
+    "name": "Alfredo Urdaci",
+    "role": "director de informativos de TVE, criticado por repetir la versión oficial",
+    "evidence": {
+     "t": "17:00",
+     "quote": "Alfredo Urdaci era el director de informativos de TVE, la televisión pública"
+    }
+   },
+   {
+    "name": "Jamal Zougam",
+    "role": "dueño de la tienda de telefonía de donde salieron las SIM; condenado a 42.922 años",
+    "evidence": {
+     "t": "12:22",
+     "quote": "regentada por un joven marroquí llamado Jamal Zougam"
+    }
+   },
+   {
+    "name": "Serhane Ben Abdelmajid Fakhet",
+    "role": "líder operativo de la célula, apodado «el Tunecino»; murió en Leganés",
+    "evidence": {
+     "t": "19:36",
+     "quote": "El líder operativo del grupo era Serhane Ben Abdelmajid Fakhet, conocido como el Tunecino"
+    }
+   },
+   {
+    "name": "Jamal Ahmidan",
+    "role": "financista de la célula, apodado «el Chino»; cambió hachís por explosivos",
+    "evidence": {
+     "t": "20:36",
+     "quote": "la operación fue Jamal Ahmidan, un marroquí apodado el Chino"
+    }
+   },
+   {
+    "name": "José Emilio Suárez Trashorras",
+    "role": "exminero asturiano que proveyó la dinamita; condenado como cooperador necesario",
+    "evidence": {
+     "t": "20:36",
+     "quote": "José Emilio Suárez Trashorras, un exminero asturiano"
+    }
+   },
+   {
+    "name": "Allekema Lamari",
+    "role": "miembro argelino de la célula, posible líder espiritual o emir",
+    "evidence": {
+     "t": "21:07",
+     "quote": "Otro miembro fundamental de la célula era Alechema Lamari, un argelino"
+    }
+   },
+   {
+    "name": "Imad Eddin Barakat Yarkas (Abu Dahdah)",
+    "role": "líder de una red de captación yihadista en España que influyó en la radicalización de Fakhet",
+    "evidence": {
+     "t": "20:06",
+     "quote": "Imad Eddin Barakat Yarkas, conocido como Abu Dahdah, un sirio que lideraba una red de captación yihadista"
+    }
+   },
+   {
+    "name": "Othman El Gnaoui",
+    "role": "condenado a 42.922 años de prisión",
+    "evidence": {
+     "t": "25:19",
+     "quote": "Las condenas más duras recayeron sobre dos nombres, Jamal Zougam y Othman El Gnaui"
+    }
+   },
+   {
+    "name": "Rabei Osman El Sayed Ahmed",
+    "role": "señalado por la fiscalía como cerebro; absuelto y deportado a Egipto",
+    "evidence": {
+     "t": "25:49",
+     "quote": "Rabei Osman El Sayed Ahmed, señalado por la fiscalía como el cerebro intelectual de los atentados, fue absuelto"
+    }
+   },
+   {
+    "name": "Francisco Javier Torronteras",
+    "role": "subinspector del GEO muerto en la explosión de Leganés",
+    "evidence": {
+     "t": "23:41",
+     "quote": "mató al subinspector del GEO Francisco Javier Torronteras"
+    }
+   },
+   {
+    "name": "Pedro J. Ramírez",
+    "role": "director del diario El Mundo, impulsor de la teoría conspirativa sobre el 11-M",
+    "evidence": {
+     "t": "27:21",
+     "quote": "especialmente el diario El Mundo bajo la dirección de Pedro Ramírez"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "192 víctimas mortales de 17 nacionalidades y casi 2.000 heridos: el peor atentado terrorista de la historia de España",
+    "evidence": {
+     "t": "01:02",
+     "quote": "192 personas de 17 nacionalidades distintas mueren y casi 2.000 resultan heridas en el peor atentado terrorista en la historia de España"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Sentencia del 31 de octubre de 2007: 19 condenados y 10 absueltos",
+    "evidence": {
+     "t": "25:19",
+     "quote": "De los 29, 19 fueron condenados y 10 fueron absueltos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El Parlamento Europeo declaró el 11 de marzo Día Europeo de las Víctimas del Terrorismo (desde 2005)",
+    "evidence": {
+     "t": "27:21",
+     "quote": "el Parlamento Europeo declaró el 11 de marzo como el Día Europeo de las víctimas del terrorismo"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Bosque del Recuerdo en el Retiro: 192 árboles",
+    "evidence": {
+     "t": "28:55",
+     "quote": "hay un espacio que se llama el Bosque del Recuerdo. Son 192 árboles plantados en su memoria"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Monumento a las víctimas junto a Atocha (2007), reemplazado en 2024",
+    "evidence": {
+     "t": "28:55",
+     "quote": "en 2007 se inauguró un monumento junto a la estación de Atocha, un enorme cilindro de cristal de 11 m"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Atentados del 11 de septiembre de 2001 (Torres Gemelas)",
+    "relation": "Llevaron a la guerra de Irak que motivó el 11-M; además, Abu Dahdah fue detenido en la investigación del 11S",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:36",
+     "quote": "Como ya contamos en detalle en el video de las Torres Gemelas, esas armas nunca existieron"
+    }
+   },
+   {
+    "subject": "Invasión de Irak (2003)",
+    "relation": "España participó y la célula atacó como represalia; Zapatero retiró las tropas después del atentado",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:55",
+     "quote": "España había sido atacada como consecuencia directa de su participación en la guerra"
+    }
+   },
+   {
+    "subject": "Hundimiento del petrolero Prestige (2002)",
+    "relation": "Primer gran desgaste del gobierno de Aznar antes de las elecciones de 2004",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:06",
+     "quote": "el petrolero Prestige se partió en dos frente a las costas de Galicia"
+    }
+   },
+   {
+    "subject": "Manifestación contra la guerra de Irak del 15 de febrero de 2003",
+    "relation": "Mostró la oposición popular a la guerra que pesó en la reacción al 11-M",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:07",
+     "quote": "El 15 de febrero de 2003, España vivió la mayor manifestación de su historia democrática"
+    }
+   },
+   {
+    "subject": "Atentado de Hipercor en Barcelona (1987)",
+    "relation": "Antecedente de ETA que explica por qué se atribuyó el atentado a ETA casi por reflejo",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:39",
+     "quote": "un coche bomba explotó en el estacionamiento del Centro Comercial Hipercor en Barcelona"
+    }
+   },
+   {
+    "subject": "Secuestro y asesinato de Miguel Ángel Blanco (1997)",
+    "relation": "Antecedente de ETA que explica por qué la sociedad pensó primero en ETA",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:10",
+     "quote": "ETA secuestró a Miguel Ángel Blanco, un concejal del Partido Popular"
+    }
+   },
+   {
+    "subject": "Detención de etarras con una furgoneta de explosivos rumbo a Madrid (29 de febrero de 2004)",
+    "relation": "Antecedente inmediato que reforzó la hipótesis de ETA",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:41",
+     "quote": "detuvieron a dos etarras que transportaban una furgoneta con 536 kg de explosivos rumbo a Madrid"
+    }
+   },
+   {
+    "subject": "Atentados de Londres del 7 de julio de 2005",
+    "relation": "Siguiente gran atentado yihadista en Europa después del 11-M",
+    "self_reference": false,
+    "evidence": {
+     "t": "28:22",
+     "quote": "Después de Madrid vinieron Londres, el 7 de julio de 2005"
+    }
+   },
+   {
+    "subject": "Atentados de París del 13 de noviembre de 2015",
+    "relation": "Parte de la serie de atentados yihadistas en Europa que siguió al 11-M",
+    "self_reference": true,
+    "evidence": {
+     "t": "28:22",
+     "quote": "París, el 13 de noviembre de 2015 con los ataques coordinados que contamos en detalle en otro vídeo"
+    }
+   }
+  ],
+  "doubts": "En [21:07] el subtitulado dice «goma 12»; se refiere a Goma 2 Eco. En [14:26] dice «costo de 192 días»; seguramente es «192 vidas». En [22:39] falta una palabra en «El 2 de de la policía»; por el contexto sería el 2 de abril de 2004. «Alechema Lamari» se corrigió a Allekema Lamari y «Othman El Gnaui» a Othman El Gnaoui. «Pedro Ramírez» es Pedro J. Ramírez. Hay cifras de muertos que no cierran: en [01:02] y [29:57] dice 192, en [29:26] habla de 193 puntos de luz (contando a Torronteras), y la suma por tren (34+65+17+más de 60) es aproximada. En [24:11] se menciona sin contexto una amenaza de bomba en el Bernabéu el 12 de diciembre de 2004. Como fecha de cierre se tomó el fallo del Tribunal Supremo de julio de 2008; la sentencia de la Audiencia Nacional fue el 31 de octubre de 2007.",
+  "status": "resuelto",
+  "status_note": "La Audiencia Nacional condenó a 19 acusados en 2007 y el Tribunal Supremo confirmó en 2008 que el atentado fue obra de una célula yihadista, descartando a ETA; siete miembros del núcleo murieron en Leganés.",
+  "mentioned_people": [
+   {
+    "name": "George W. Bush",
+    "context": "presidente de EE.UU. que impulsó la guerra de Irak y criticó la retirada española"
+   },
+   {
+    "name": "Tony Blair",
+    "context": "primer ministro británico, aliado en la cumbre de las Azores"
+   },
+   {
+    "name": "José Manuel Durão Barroso",
+    "context": "primer ministro portugués en la cumbre de las Azores"
+   },
+   {
+    "name": "Saddam Hussein",
+    "context": "líder iraquí acusado de tener armas de destrucción masiva"
+   },
+   {
+    "name": "Felipe de Borbón",
+    "context": "entonces príncipe, marchó en la manifestación del 12 de marzo"
+   },
+   {
+    "name": "Romano Prodi",
+    "context": "líder europeo que asistió a la manifestación"
+   },
+   {
+    "name": "Silvio Berlusconi",
+    "context": "líder europeo que asistió a la manifestación"
+   },
+   {
+    "name": "Jean-Pierre Raffarin",
+    "context": "primer ministro francés que asistió a la manifestación"
+   },
+   {
+    "name": "Osama bin Laden",
+    "context": "líder de Al-Qaeda, que no ordenó directamente el 11-M"
+   },
+   {
+    "name": "Ayman al-Zawahiri",
+    "context": "dirigente de Al-Qaeda, que no ordenó directamente el 11-M"
+   }
+  ]
+ }
+}

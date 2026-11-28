@@ -1,0 +1,344 @@
+{
+ "meta": {
+  "video_id": "mqLrTbXf3yA",
+  "video_title": "Historias Innecesarias: Colapsos de sociedades",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0ad8da9f07f4e52d",
+  "transcript_words": 5539,
+  "seconds": 47.8,
+  "cost_usd_list": 0.6325559999999999,
+  "input_tokens": 66478,
+  "output_tokens": 5037,
+  "extracted_at": "2026-11-26T11:42:53"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Colapsos de sociedades: de Acad a la Unión Soviética",
+  "category": "historia",
+  "summary": "El video define qué es el colapso de una sociedad y recorre los casos más grandes de los últimos 4.000 años: el Imperio Acadio, el Valle del Indo, la Edad del Bronce en el Mediterráneo, Roma, los mayas clásicos, los nórdicos de Groenlandia, Rapa Nui y la Unión Soviética. Explica las causas que se proponen para cada uno, como sequías, crisis económicas, dependencia comercial, desigualdad y negarse a adaptarse. Cierra buscando patrones en común y preguntándose cuán frágil es la civilización global de hoy.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:00",
+    "quote": "El primer colapso del que tenemos registro ocurrió en Mesopotamia hace más de 4300 años."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Acad (Mesopotamia)",
+    "region": "",
+    "country": "Irak",
+    "main": false
+   },
+   {
+    "name": "Tell Leilan",
+    "region": "",
+    "country": "Siria",
+    "main": false
+   },
+   {
+    "name": "Valle del Indo",
+    "region": "",
+    "country": "Pakistán",
+    "main": false
+   },
+   {
+    "name": "Ugarit",
+    "region": "",
+    "country": "Siria",
+    "main": false
+   },
+   {
+    "name": "Uluburun",
+    "region": "",
+    "country": "Turquía",
+    "main": false
+   },
+   {
+    "name": "Roma",
+    "region": "Lacio",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Tikal",
+    "region": "Petén",
+    "country": "Guatemala",
+    "main": false
+   },
+   {
+    "name": "Calakmul",
+    "region": "Campeche",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Groenlandia",
+    "region": "",
+    "country": "Dinamarca",
+    "main": false
+   },
+   {
+    "name": "Isla de Pascua (Rapa Nui)",
+    "region": "Valparaíso",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Islas Chincha",
+    "region": "Ica",
+    "country": "Perú",
+    "main": false
+   },
+   {
+    "name": "Moscú",
+    "region": "",
+    "country": "Rusia",
+    "main": false
+   },
+   {
+    "name": "Central nuclear de Chernóbil",
+    "region": "",
+    "country": "Ucrania",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sargón de Acad",
+    "role": "fundador del Imperio Acadio",
+    "evidence": {
+     "t": "01:00",
+     "quote": "El Imperio Acadio, fundado por Sargón de Acad, fue el primer imperio multinacional de la historia."
+    }
+   },
+   {
+    "name": "Naram-Sin",
+    "role": "rey acadio, nieto de Sargón",
+    "evidence": {
+     "t": "01:30",
+     "quote": "su nieto Naram-Sin se autoproclamó rey de las cuatro esquinas del mundo"
+    }
+   },
+   {
+    "name": "Harvey Weiss",
+    "role": "arqueólogo que excavó Tell Leilan y encontró evidencias de la megasequía",
+    "evidence": {
+     "t": "02:33",
+     "quote": "el arqueólogo Harvey Weiss excavó el sitio de Tell Leilan en el noreste de Siria"
+    }
+   },
+   {
+    "name": "Eric H. Cline",
+    "role": "historiador, autor del libro sobre el colapso de la Edad del Bronce",
+    "evidence": {
+     "t": "08:13",
+     "quote": "el trabajo del historiador Eric Cline y su libro 1177 antes de Cristo"
+    }
+   },
+   {
+    "name": "Odoacro",
+    "role": "jefe germano que depuso al último emperador romano de Occidente",
+    "evidence": {
+     "t": "10:18",
+     "quote": "cuando el germano Odoacro depuso al último emperador romano de Occidente"
+    }
+   },
+   {
+    "name": "Rómulo Augústulo",
+    "role": "último emperador romano de Occidente, depuesto a los 16 años",
+    "evidence": {
+     "t": "10:18",
+     "quote": "El emperador se llamaba irónicamente Rómulo Augústulo"
+    }
+   },
+   {
+    "name": "San Jerónimo",
+    "role": "escribió sobre el saqueo visigodo de Roma en el 410",
+    "evidence": {
+     "t": "12:53",
+     "quote": "San Jerónimo escribió, \"La ciudad que conquistó el mundo entero ha sido conquistada.\""
+    }
+   },
+   {
+    "name": "Erik el Rojo",
+    "role": "vikingo islandés que fundó la colonia nórdica de Groenlandia",
+    "evidence": {
+     "t": "17:59",
+     "quote": "un vikingo islandés llamado Eric el Rojo llegó a una isla enorme y helada"
+    }
+   },
+   {
+    "name": "Terry Hunt",
+    "role": "arqueólogo que mostró que los moai se movían 'caminando'",
+    "evidence": {
+     "t": "20:33",
+     "quote": "Los arqueólogos Terry Hunt y Carl Lipo demostraron que las estatuas podían transportarse en posición vertical"
+    }
+   },
+   {
+    "name": "Carl Lipo",
+    "role": "arqueólogo que mostró que los moai se movían 'caminando'",
+    "evidence": {
+     "t": "20:33",
+     "quote": "Los arqueólogos Terry Hunt y Carl Lipo demostraron que las estatuas podían transportarse en posición vertical"
+    }
+   },
+   {
+    "name": "Mijaíl Gorbachov",
+    "role": "líder soviético que lanzó la perestroika y la glásnost; último presidente de la URSS",
+    "evidence": {
+     "t": "23:36",
+     "quote": "En 1985, Mijaíl Gorbachov había llegado al poder"
+    }
+   },
+   {
+    "name": "Borís Yeltsin",
+    "role": "presidente de la República de Rusia, encabezó la resistencia al golpe de agosto de 1991",
+    "evidence": {
+     "t": "25:39",
+     "quote": "liderados por Boris Yeltsin, el presidente de la República de Rusia"
+    }
+   },
+   {
+    "name": "Alexei Yurchak",
+    "role": "antropólogo que acuñó el término 'hipernormalización'",
+    "evidence": {
+     "t": "26:40",
+     "quote": "el antropólogo Alexei Yurchak usó el término hipernormalización"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "1177 a.C.: El año en que la civilización colapsó, de Eric H. Cline",
+    "evidence": {
+     "t": "08:13",
+     "quote": "su libro 1177 antes de Cristo, El año en que la civilización colapsó"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La maldición de Acad, texto mesopotámico sobre la caída del imperio",
+    "evidence": {
+     "t": "02:33",
+     "quote": "dejaron un texto llamado La maldición de Akkad"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Naufragio de Uluburun, encontrado en 1982 frente a Turquía, con carga de unos 10 orígenes distintos",
+    "evidence": {
+     "t": "07:10",
+     "quote": "en 1982, buzos encontraron frente a la costa de Turquía el naufragio del Uluburun"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Un millón de dólares de premio para quien descifre la escritura del Indo (vigente al menos hasta 2025)",
+    "evidence": {
+     "t": "04:05",
+     "quote": "al menos hasta 2025, ofrecían un millón de dólares para quien pudiera"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Informe de Oxfam presentado en Davos 2026: los 12 multimillonarios más ricos tienen más que la mitad más pobre de la humanidad",
+    "evidence": {
+     "t": "29:15",
+     "quote": "Según el último informe de Oxfam presentado en Davos 2026, los 12 multimillonarios más ricos"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Desastre de Chernóbil (1986)",
+    "relation": "El video lo cuenta como uno de los golpes a la legitimidad soviética que aceleraron el colapso de la URSS",
+    "self_reference": true,
+    "evidence": {
+     "t": "25:08",
+     "quote": "Pronto habrá un vídeo específicamente sobre la central nuclear."
+    }
+   },
+   {
+    "subject": "Intento de golpe de Estado en la Unión Soviética (agosto de 1991)",
+    "relation": "Fue el intento de los comunistas de línea dura de frenar la disolución, y su fracaso dejó a Gorbachov sin poder real",
+    "self_reference": false,
+    "evidence": {
+     "t": "25:39",
+     "quote": "En agosto de 1991, un grupo de comunistas de línea dura intentó un golpe de Estado"
+    }
+   },
+   {
+    "subject": "Caída del precio del petróleo de 1986",
+    "relation": "El video la señala como el detonante económico del colapso soviético",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:05",
+     "quote": "Pero en 1986, Arabia Saudita inundó el mercado."
+    }
+   },
+   {
+    "subject": "Saqueo de Roma por los visigodos (410)",
+    "relation": "Shock que marcó el avance de la caída del Imperio Romano de Occidente",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:53",
+     "quote": "Cuando los visigodos saquearon Roma en el 410, fue un shock psicológico enorme."
+    }
+   },
+   {
+    "subject": "Bloqueo del Canal de Suez (2021)",
+    "relation": "Se usa como ejemplo de la fragilidad de la civilización actual por estar tan interconectada",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:46",
+     "quote": "Un barco se atasca en el Canal de Suez, como pasó en 2021, y cientos de fábricas paran."
+    }
+   },
+   {
+    "subject": "Pandemia de COVID-19 (2020)",
+    "relation": "Se usa como ejemplo de cómo un solo golpe frena las cadenas globales de suministro",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:46",
+     "quote": "Un virus se esparce, como en 2020, y se detienen las fábricas de chips"
+    }
+   },
+   {
+    "subject": "Tráfico de esclavos peruano en Rapa Nui (década de 1860)",
+    "relation": "Según el video fue la causa real del derrumbe de la población rapanui, más que la tala de árboles",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:34",
+     "quote": "a principios de la década de 1860, traficantes de esclavos peruanos llegaron a la isla y capturaron a más de 1,000 personas"
+    }
+   }
+  ],
+  "doubts": "El video repasa varios colapsos y no tiene un hecho central, por eso las fechas quedan sin precisión. Las fechas internas las da el video: megasequía hacia el 2200 a.C., fin del Indo hacia el 1700 a.C., Ugarit hacia el 1185 a.C., deposición de Rómulo Augústulo el 4 de septiembre de 476, colapso maya del 800 al 950, Erik el Rojo hacia el 985, fin de la URSS en la Navidad de 1991. El 'rey de la silla en Chipre' casi seguro es el rey de Alasiya, y es una corrección del subtitulado. En '[14:55] Hay entre 6 millones' falta una cifra. 'Llegaron a ver 5,000 colonos' se entiende como 'llegaron a haber'. El 'ariki' es el rey rapanui. Muchas fechas y cifras de deposición se basan en el relato del video y no se verificaron.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Alejandro Magno",
+    "context": "comparación con el primer imperio multinacional"
+   },
+   {
+    "name": "César Augusto",
+    "context": "emperador bajo el que el denario tenía 95% de plata"
+   }
+  ]
+ }
+}

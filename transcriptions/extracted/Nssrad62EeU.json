@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "video_id": "Nssrad62EeU",
+  "video_title": "Historias Innecesarias: Caso Lucas Gonzalez",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0f6f3c29434db589",
+  "transcript_words": 3894,
+  "seconds": 29.6,
+  "cost_usd_list": 0.1814284,
+  "input_tokens": 62053,
+  "output_tokens": 3377,
+  "extracted_at": "2026-11-26T19:34:00"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Lucas González",
+  "category": "crimen",
+  "summary": "En noviembre de 2021, Lucas González, un juvenil de 17 años de Barracas Central, volvía de entrenar en auto con tres amigos. Tres policías de civil de la Ciudad les cerraron el paso sin identificarse y abrieron fuego. Lucas recibió un disparo en la cabeza y murió. La fuerza intentó encubrir el hecho: plantó un arma de juguete y falseó actas. El testimonio de un policía destapó el encubrimiento y el caso terminó en un juicio contra 14 agentes.",
+  "start": {
+   "value": "2021-11-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 17 de noviembre de 2021 en Buenos Aires, cuatro chicos salieron del entrenamiento del club Barraca Central"
+   }
+  },
+  "end": {
+   "value": "2025-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "20:30",
+    "quote": "En abril de 2025, la cámara confirmó las penas."
+   }
+  },
+  "end_label": "confirmación de las condenas en segunda instancia",
+  "places": [
+   {
+    "name": "Esquina de Vieytes e Iriarte, Barracas",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Predio del Club Barracas Central",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Barrio San Eduardo, Florencio Varela",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hospital Penna",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hospital El Cruce, Florencio Varela",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Tribunales de Comodoro Py",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Lucas González",
+    "role": "víctima, juvenil de 17 años de Barracas Central asesinado por policías",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Lucas González tenía 17 años, vivía en el barrio San Eduardo en Florencio Varela"
+    }
+   },
+   {
+    "name": "Gabriel Isassi",
+    "role": "inspector de la brigada de la Comuna 4 de la Policía de la Ciudad, uno de los tiradores, condenado a perpetua",
+    "evidence": {
+     "t": "03:07",
+     "quote": "Los tres tiradores, el inspector Gabriel Isasi, el oficial mayor Fabián López y el oficial Juan José Nieva"
+    }
+   },
+   {
+    "name": "Fabián López",
+    "role": "oficial mayor de la Policía de la Ciudad, uno de los tiradores, condenado a perpetua",
+    "evidence": {
+     "t": "03:07",
+     "quote": "el oficial mayor Fabián López"
+    }
+   },
+   {
+    "name": "Juan José Nieva",
+    "role": "oficial de la Policía de la Ciudad, uno de los tiradores, condenado a perpetua",
+    "evidence": {
+     "t": "03:07",
+     "quote": "el oficial Juan José Nieva"
+    }
+   },
+   {
+    "name": "Julián",
+    "role": "amigo de Lucas que manejaba el auto, sobreviviente",
+    "evidence": {
+     "t": "02:05",
+     "quote": "Julián, quien manejaba, siguió conduciendo algunas cuadras más, tocando bocina"
+    }
+   },
+   {
+    "name": "Joaquín",
+    "role": "amigo de Lucas que iba en el auto, sobreviviente",
+    "evidence": {
+     "t": "01:03",
+     "quote": "junto a tres amigos, Joaquín, Julián y Niven"
+    }
+   },
+   {
+    "name": "Niven",
+    "role": "amigo de Lucas que iba en el auto, sobreviviente",
+    "evidence": {
+     "t": "01:03",
+     "quote": "junto a tres amigos, Joaquín, Julián y Niven"
+    }
+   },
+   {
+    "name": "Héctor Cuevas",
+    "role": "policía (principal) que declaró contra sus compañeros y reveló el encubrimiento; condenado a 4 años",
+    "evidence": {
+     "t": "09:15",
+     "quote": "El quiebre final llegó cuando uno de esos policías, Héctor Cuevas, decidió declarar."
+    }
+   },
+   {
+    "name": "Roberto Inca",
+    "role": "subcomisario condenado a 6 años por encubrimiento agravado; señalado por ordenar plantar el arma",
+    "evidence": {
+     "t": "19:29",
+     "quote": "el subcomisario Roberto Inca, que recibieron 6 años de prisión por"
+    }
+   },
+   {
+    "name": "Rodolfo Ozán",
+    "role": "comisario inspector condenado a 6 años por encubrimiento agravado",
+    "evidence": {
+     "t": "19:29",
+     "quote": "entre ellos el comisario inspector Rodolfo San"
+    }
+   },
+   {
+    "name": "Fabián Du Santos",
+    "role": "comisario condenado a 6 años por encubrimiento agravado",
+    "evidence": {
+     "t": "19:29",
+     "quote": "el comisario Fabián Dantos"
+    }
+   },
+   {
+    "name": "Facundo \"Cachorro\" Torres",
+    "role": "policía que aportó la pistola de juguete plantada; condenado a 5 años en un segundo juicio",
+    "evidence": {
+     "t": "20:30",
+     "quote": "Estaba dirigido a Facundo Cachorro Torres, otro policía que no había llegado a tiempo al juicio principal."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Primera condena con el agravante de odio racial contra policías: perpetua para los tres tiradores (Tribunal Oral N° 25, 11/07/2023)",
+    "evidence": {
+     "t": "18:58",
+     "quote": "el 11 de julio de 2023, después de más de 4 meses de audiencias, el tribunal oral número 25 leyó el veredicto"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "Los subtítulos dicen «Véarfia, el de Iriarte»; corregí a la esquina de Vieytes e Iriarte, pero no es seguro. También interpreté «Rodolfo San» como Rodolfo Ozán y «Fabián Dantos» como Fabián Du Santos. El apellido Isasi se escribe más a menudo Isassi. El video solo da los nombres de pila de los amigos (Joaquín, Julián y Niven). Dice que en abril de 2025 «la cámara» confirmó las penas, sin precisar cuál (probablemente la Casación). No da la fecha de la condena de Facundo Torres. El juicio empezó el 16 de marzo de 2023.",
+  "status": "resuelto",
+  "status_note": "Los tres tiradores recibieron perpetua y otros policías fueron condenados por encubrimiento. Las penas quedaron confirmadas en abril de 2025.",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,99 @@
+---
+import Brand from "../components/Brand.astro";
+import ThemeToggle from "../components/ThemeToggle.astro";
+import Base from "../layouts/Base.astro";
+import "../styles/page.css";
+import Redes from "../components/Redes.astro";
+import { counts, openCases, openTotal } from "../lib/data";
+import { CANAL, REDES, REPO } from "../lib/marca";
+
+const jsonld = {
+  "@context": "https://schema.org", "@type": "AboutPage", name: "Más información", inLanguage: "es-AR",
+  about: { "@type": "CreativeWorkSeries", name: "Historias Innecesarias", url: CANAL, creator: { "@type": "Person", name: "Damián Kuc", sameAs: REDES.filter((r) => r.id !== "youtube").map((r) => r.url) } },
+};
+---
+<Base title="Más información · Cronología de Historias Innecesarias" description="El canal Historias Innecesarias y sus redes, qué es esta línea del tiempo, de dónde salen los datos y dónde está el código." jsonld={jsonld}>
+  <main class="page">
+    <nav class="topbar" aria-label="Navegación">
+      <a class="site" href="/">Historias Innecesarias, en el tiempo</a>
+      <span class="top-end"><a href="/">← Línea del tiempo</a><ThemeToggle /></span>
+    </nav>
+    <header class="story-head hero">
+      <h1><img src="/marca/logo.avif" alt="Historias Innecesarias" width="890" height="298" /></h1>
+    </header>
+
+    <section>
+      <h2>Pero, ¿por qué la página?</h2>
+      <p class="lead">En los videos de Historias Innecesarias hay muchas citas entre videos y casos en los que la conexión no se ve muy clara. A veces hay algo más para ver, o un dato que no se aclara para no desviarse del tema.</p>
+    </section>
+
+    <section>
+      <div class="creator">
+        <figure>
+          <img src="/marca/damian-kuc.avif" alt="Retrato en blanco y negro de Damián Kuc" width="480" height="480" loading="lazy" />
+          <figcaption>Damián Kuc</figcaption>
+        </figure>
+        <div class="info">
+          <p class="lead">Historias Innecesarias es el canal de YouTube de Damián Kuc. Todas las historias de este sitio salen de sus videos: si una te interesa, miralo en el canal.</p>
+          <Redes />
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>¿Cómo se visualizan los datos?</h2>
+      <ul class="ways">
+        <li><a href="/">Línea</a>: una línea del tiempo con zoom, búsqueda y filtros. Acá apreciás las conexiones, con saltos en el tiempo y su causa.</li>
+        <li><a href="/historias/">Índice</a>: listado histórico, ordenado por la fecha de los hechos.</li>
+        <li><a href="/mapa/">Mapa</a>: las historias en los lugares de los hechos. Las ubicaciones son aproximadas.</li>
+        <li><a href="/subte/">Subte</a>: cada tema es una línea, cada década una zona y las conexiones son combinaciones.</li>
+        <li><a href="/grafo/">Grafo</a>: las historias unidas por sus conexiones y las personas que aparecen en varias.</li>
+        <li><a href="/hoy/">Hoy</a>: “Un día como hoy, en el año…”</li>
+        <li><a href="/personas/">Personas</a>: ¿quién es el más mencionado en los videos?</li>
+        <li><a href="/datos/">Datos</a>: las historias más conectadas, las cadenas más largas y los saltos en el tiempo.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>¿Qué se muestra en la página?</h2>
+      <p class="lead">Se muestran {counts.included} de los {counts.channel} videos. Están descartados los que:</p>
+      <ul class="ways">
+        <li>duran menos de 4 minutos ({counts.short});</li>
+        <li>son exclusivos para miembros ({counts.membersOnly});</li>
+        <li>son actualizaciones del canal o videos fuera de tema ({counts.excluded}).</li>
+      </ul>
+      <p class="lead">Las historias con restricción de edad están incluidas. Están tapadas, con una advertencia de los temas que pueden incluir, y se muestran si aceptás verlas.</p>
+    </section>
+
+    <section>
+      <h2>Pero, ¿cómo sacaste la información?</h2>
+      <p class="lead">YouTube permite descargar los subtítulos de los videos. Con modelos de IA se sacan las fechas, los lugares, las personas y demás datos. Después se arman las conexiones y se revisan.</p>
+      <p class="lead">Todavía no está todo revisado, porque <b>es demasiado contenido</b>. Si encontrás un error en una conexión, un nombre, una fecha o un lugar, por favor <a href={`${REPO}/issues`} target="_blank" rel="noopener">hacelo saber en GitHub</a>.</p>
+    </section>
+
+    <section id="conexiones">
+      <h2>¿Cómo se conectan las historias?</h2>
+      <p class="lead">Dos historias están conectadas cuando un hecho concreto las une: la misma persona con un papel en las dos (el mismo juez), una que llevó a la otra (Ramallo cambió el protocolo de toma de rehenes que después aprovechó el Robo del siglo) o el mismo momento (dos rodajes de Hollywood en la Argentina de 1996). Compartir una provincia no es una conexión, y que una figura pública aparezca en dos videos tampoco. Cuando la misma persona une tres o más historias, se encadenan en orden en vez de conectar todas con todas.</p>
+      <p class="lead">Las conexiones pueden contener errores, y lo mejor es <a href={`${REPO}/issues`} target="_blank" rel="noopener">avisarlo en GitHub</a>.</p>
+    </section>
+
+    <section id="justicia" class="remember">
+      <h2>Recordar los casos sin justicia</h2>
+      <p class="lead">Hay {openTotal} historias que, según sus videos, siguen sin cerrar: {openCases.impune} impunes, {openCases.sinResolver} sin resolver y {openCases.enCurso} en curso. Recordarlas y compartirlas ayuda a que no se olviden.</p>
+      <p class="note">Es el estado que cuenta cada video cuando se publicó. Puede haber novedades.</p>
+      <a class="cta" href="/historias/?sinjusticia=1">Ver los casos sin cerrar</a>
+    </section>
+
+    <section id="codigo">
+      <h2>¿Querés ayudar?</h2>
+      <p class="lead">Es un proyecto para fans, y la historia tiene que ser mostrada y compartida para poder debatirla. El que no conoce su historia está condenado a repetirla.</p>
+      <p class="lead">Podés revisar cómo se hizo desde <a href={REPO} target="_blank" rel="noopener">acá</a>.</p>
+      <p class="made">Realizado por <a href="https://aike.tech" target="_blank" rel="noopener">aike</a></p>
+    </section>
+
+    <footer class="page-foot">
+      <p>Proyecto hecho por fans, no oficial. Los videos, las miniaturas y el contenido pertenecen a su creador.</p>
+    </footer>
+  </main>
+  <Brand info={false} />
+</Base>

@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "video_id": "PSKoMqRiSGs",
+  "video_title": "Historias Innecesarias: La CASA EMBRUJADA de GRAL MADARIAGA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "17538c97f2acfba9",
+  "transcript_words": 3026,
+  "seconds": 20.5,
+  "cost_usd_list": null,
+  "input_tokens": 6982,
+  "output_tokens": 2555,
+  "extracted_at": "2026-11-26T20:43:08"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La casa embrujada de General Madariaga",
+  "category": "curiosidad",
+  "summary": "En 1993, una familia de General Madariaga denunció violentos sucesos supuestamente paranormales dentro de su vivienda, lo que desató una multitudinaria vigilia vecinal y un intenso frenesí en la televisión nacional. Con el paso de las semanas, los testimonios cruzados de vecinos e investigadores comenzaron a señalar posibles fraudes o sugestión colectiva.",
+  "start": {
+   "value": "1993-02",
+   "precision": "mes",
+   "evidence": {
+    "t": "01:01",
+    "quote": "Febrero de 1993. En una humilde casa de General Madariaga en Buenos Aires ubicada en Urrutia el 500, toda esta historia estaba por iniciar."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "11:47",
+    "quote": "Y así después de 5 meses, la historia llegó a su fin. La gente quedó con un sabor extraño. ¿De verdad habían sucedido los hechos?"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "General Madariaga",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "María Ferreira",
+    "role": "Dueña de la casa y abuela de la familia",
+    "evidence": {
+     "t": "01:32",
+     "quote": "En esa casa que mencioné vivían María Ferreira, de 68 años, su hija Julia Ramona y su nieto, hijo de Julia, Julio Nazareno Nahuel."
+    }
+   },
+   {
+    "name": "Julia Ramona Ferreira",
+    "role": "Hija de María y madre de Nazareno",
+    "evidence": {
+     "t": "01:32",
+     "quote": "En esa casa que mencioné vivían María Ferreira, de 68 años, su hija Julia Ramona y su nieto, hijo de Julia, Julio Nazareno Nahuel."
+    }
+   },
+   {
+    "name": "Julio Nazareno Nahuel Ferreira",
+    "role": "Niño señalado públicamente por los supuestos fenómenos paranormales",
+    "evidence": {
+     "t": "01:01",
+     "quote": "supuestos espíritus, supuestos poderes sobrenaturales de un nene de 10 años al cual el periodismo y la gente estigmatizó por completo."
+    }
+   },
+   {
+    "name": "Claudio Mejías",
+    "role": "Comisario de General Madariaga que dispuso custodia en la casa",
+    "evidence": {
+     "t": "03:37",
+     "quote": "Uno de ellos fue el comisario Claudio Mejías. que efectivamente y como él mismo relata en un archivo que vamos a ver en unos segundos, presenció cosas extrañas."
+    }
+   },
+   {
+    "name": "José Luis Macchi",
+    "role": "Juez de Dolores que fue a inspeccionar la vivienda",
+    "evidence": {
+     "t": "03:37",
+     "quote": "Luego tuvo que venir el juez de Dolores José Luis Machi, a revisar esa casa."
+    }
+   },
+   {
+    "name": "Susy López",
+    "role": "Quiromántica y tarotista local que sostuvo la hipótesis de un poltergeist",
+    "evidence": {
+     "t": "06:08",
+     "quote": "La primera en aparecer mediáticamente fue Susy López, una quiromántica, psicografóloga y tarotista, oriunda también de General Madariaga."
+    }
+   },
+   {
+    "name": "Pedro Estillarte",
+    "role": "Pastor evangelista pentecostal vinculado a la familia y detractor de las apariciones",
+    "evidence": {
+     "t": "06:08",
+     "quote": "Luego apareció un pastor evangelista pentecostal. Pedro Estillarte, que aseguraba que todo lo que pasaba era obra del demonio."
+    }
+   },
+   {
+    "name": "Enrique Márquez",
+    "role": "Presidente del Centro Argentino de Investigación y Refutación de la Pseudociencia",
+    "evidence": {
+     "t": "06:39",
+     "quote": "También fue al lugar Enrique Márquez, el presidente del Centro Argentino de Investigación y Refutación de la Pseudociencia"
+    }
+   },
+   {
+    "name": "Mario Carolio",
+    "role": "Vecino que denunció haber visto al menor arrojar objetos al techo",
+    "evidence": {
+     "t": "09:45",
+     "quote": "Pero todo comenzó a dar un giro cuando en abril un vecino de Lo Ferreira llamado Mario Carolio relató a la prensa que una noche cuando se acercó a la casa de Lo Ferreira para saber cómo estaban, comenzó a ver que diferentes objetos caían sobre el techo"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Secta de Valentina de Andrade y caso de Guaratuba / Lineamiento Universal Superior",
+    "relation": "Mencionada en el archivo televisivo de Hora Clave como antecedente reciente de histeria colectiva o debates que involucraban a menores y creencias místicas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:15",
+     "quote": "porque ya cuando estuvimos en otra oportunidad hablando del caso de Valentina de Andrade también estaba el tema de los niños en juego."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'José Luis Machi' en lugar de Macchi (juez que luego cobraría notoriedad por el caso Cabezas) y el apellido del pastor oscila fonéticamente entre 'Estillarte' e 'Istillarte'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Mariano Grondona",
+    "context": "Conductor del programa televisivo 'Hora clave' donde debatieron los protagonistas del caso."
+   }
+  ]
+ }
+}

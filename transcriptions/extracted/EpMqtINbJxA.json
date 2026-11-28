@@ -1,0 +1,193 @@
+{
+ "meta": {
+  "video_id": "EpMqtINbJxA",
+  "video_title": "Historias Innecesarias: Eutanasia",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "475d37f98de4d0af",
+  "transcript_words": 3837,
+  "seconds": 29.9,
+  "cost_usd_list": null,
+  "input_tokens": 7694,
+  "output_tokens": 3727,
+  "extracted_at": "2026-11-26T20:38:11"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Eutanasia y muerte digna",
+  "category": "politica",
+  "summary": "Recorrido histórico y legal sobre la eutanasia, el suicidio asistido y la muerte digna a partir de casos emblemáticos en la Argentina y el mundo. Analiza el impacto de pacientes como Camila Sánchez, Marcelo Díez y Alfonso Oliva en la ampliación de derechos y en los proyectos legislativos para garantizar el fin del sufrimiento humano.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:31",
+    "quote": "Hoy vamos a hablar sobre eutanasia, muerte digna y suicidio asistido, y vamos a ver por qué es tan importante que tengamos esta conversación."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "24:45",
+    "quote": "La eutanasia y el suicidio asistido son conversaciones que tenemos que tener y todo indica que así será. El proyecto de ley ya fue presentado y espera ser tratado."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Neuquén",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "España",
+    "region": "",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Chile",
+    "region": "",
+    "country": "Chile",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ángel Parodi",
+    "role": "Paciente que en 1995 sentó precedente judicial al rechazar la amputación de su pierna gangrenada",
+    "evidence": {
+     "t": "02:34",
+     "quote": "En nuestro país, Argentina, hubo un caso que inició el debate sobre poder decidir cuándo morir: el caso de Ángel Parodi en 1995."
+    }
+   },
+   {
+    "name": "Camila Sánchez",
+    "role": "Niña en estado vegetativo irreversible cuyo caso motivó la sanción de la Ley de Muerte Digna en Argentina",
+    "evidence": {
+     "t": "03:04",
+     "quote": "Recién en 2009 la sociedad argentina empezaría a hablar sobre muerte digna. En ese año, después de un complicado parto, nació Camila Sánchez."
+    }
+   },
+   {
+    "name": "Selva Herbón",
+    "role": "Madre de Camila Sánchez que reclamó judicial y públicamente el derecho a una muerte digna para su hija",
+    "evidence": {
+     "t": "04:36",
+     "quote": "Su madre, Selva Herbón, se comunicó con jueces y legisladores para contarles la eterna agonía de su hija y para pedir que pusieran punto final a su dolor."
+    }
+   },
+   {
+    "name": "Melina González",
+    "role": "Joven con enfermedad degenerativa que pidió públicamente sedación terminal y aceleró el tratamiento legislativo de la muerte digna",
+    "evidence": {
+     "t": "05:06",
+     "quote": "Sin embargo, en 2011 otro caso se uniría al de Camila Sánchez: el de Melina González. Ambos casos terminarían de impulsar lo que un año después se convirtió en la Ley de Muerte Digna."
+    }
+   },
+   {
+    "name": "Susana Bustamante",
+    "role": "Madre de Melina González que continuó impulsando la ley de muerte digna tras el fallecimiento de su hija",
+    "evidence": {
+     "t": "07:11",
+     "quote": "La adolescente murió días después de que su caso se hiciera público, pero Susana continuó con la tarea que su hija le había delegado: luchar por una ley de muerte digna."
+    }
+   },
+   {
+    "name": "Marcelo Díez",
+    "role": "Hombre en estado vegetativo durante más de veinte años cuyo caso motivó un fallo de la Corte Suprema en 2015",
+    "evidence": {
+     "t": "09:46",
+     "quote": "Otro caso que dejó más marcada aún la polarización de opiniones fue el de Marcelo Díez, un hombre que en octubre de 1994 tuvo un accidente de moto."
+    }
+   },
+   {
+    "name": "Virginio Bressanelli",
+    "role": "Obispo de Neuquén que se opuso públicamente al retiro de soporte vital de Marcelo Díez",
+    "evidence": {
+     "t": "12:22",
+     "quote": "Quien habla es el obispo de Neuquén, Virginio Bressanelli, quien pidió ocuparse de Marcelo Díez."
+    }
+   },
+   {
+    "name": "Beatriz Giménez",
+    "role": "Jueza neuquina que en 2011 rechazó la solicitud familiar para retirar las medidas de soporte vital a Marcelo Díez",
+    "evidence": {
+     "t": "13:57",
+     "quote": "En febrero de 2011 la jueza neuquina Beatriz Giménez denegó el pedido de la familia de sacarle el soporte vital."
+    }
+   },
+   {
+    "name": "Alfonso Oliva",
+    "role": "Paciente de ELA fallecido en 2019 que inspiró el proyecto de Ley Alfonso sobre eutanasia en Argentina",
+    "evidence": {
+     "t": "16:01",
+     "quote": "Ese es el caso de Alfonso Oliva, quien dio nombre a una ley que dentro de muy poco se comenzará a debatir en nuestro país."
+    }
+   },
+   {
+    "name": "Ramón Sampedro",
+    "role": "Activista español con tetraplejía que luchó por la despenalización de la eutanasia y recurrió al suicidio asistido clandestino",
+    "evidence": {
+     "t": "20:40",
+     "quote": "España tiene casos muy relevantes que llevaron a cambiar las leyes, como por ejemplo el de Ramón Sampedro, que pasó 30 años tetrapléjico pidiendo la eutanasia o el suicidio asistido."
+    }
+   },
+   {
+    "name": "José Antonio Arrabal",
+    "role": "Paciente español de ELA que grabó su suicidio asistido en 2017 para denunciar la falta de marco legal",
+    "evidence": {
+     "t": "21:11",
+     "quote": "Otro caso fue el de Antonio Arrabal, enfermo de ELA que grabó su suicidio asistido en 2017."
+    }
+   },
+   {
+    "name": "Jorge Valdés Romo",
+    "role": "Paciente chileno con fibrosis pulmonar idiopática que reclamó la despenalización del suicidio asistido",
+    "evidence": {
+     "t": "22:41",
+     "quote": "Justamente ellos fueron quienes dieron a conocer el caso de Jorge Valdés Romo: 'Tengo 85 años, padezco de fibrosis pulmonar idiopática'."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Programa televisivo Qué piensan los que no piensan como yo",
+    "evidence": {
+     "t": "25:15",
+     "quote": "Las siguientes preguntas fueron extraídas del programa Qué piensan los que no piensan como yo y me parecen claves para iniciar la necesaria conversación sobre eutanasia."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Causa de los enfermeros de terapia intensiva en Uruguay (2012)",
+    "relation": "Caso judicial en Uruguay sobre enfermeros acusados de causar la muerte a pacientes de terapia intensiva que reavivó la discusión rioplatense sobre la eutanasia.",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:15",
+     "quote": "Mientras tanto, en el país vecino Uruguay también se debatía el tema (...) por el caso de dos enfermeros acusados de practicar la eutanasia en varios pacientes en terapia intensiva. No voy a profundizar en ese tema ya que ya tengo un video publicado."
+    }
+   }
+  ],
+  "doubts": "La transcripción transcribe 'Alfonso Olivas' por Alfonso Oliva, 'Virginia brezanelli' por monseñor Virginio Bressanelli, 'Beatriz Jiménez' por la jueza Beatriz Giménez y 'Antonio arrabal' por José Antonio Arrabal.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Karen Ann Quinlan",
+    "context": "Joven estadounidense en estado vegetativo cuya historia inspiró a Marcelo Díez en su juventud a pedir que no lo mantuvieran con vida artificialmente."
+   }
+  ]
+ }
+}

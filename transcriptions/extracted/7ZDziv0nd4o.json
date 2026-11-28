@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "video_id": "7ZDziv0nd4o",
+  "video_title": "Historias Innecesarias: El Pelado Roldan y el caníbal uruguayo",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2a95ac3bf110d40f",
+  "transcript_words": 3202,
+  "seconds": 15.3,
+  "cost_usd_list": null,
+  "input_tokens": 6887,
+  "output_tokens": 1865,
+  "extracted_at": "2026-11-26T20:20:32"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El asesinato del Pelado Roldán en el Penal de Libertad",
+  "category": "crimen",
+  "summary": "Richard Marcelo Roldán, un conocido delincuente uruguayo famoso desde su adolescencia por sus crímenes y motines, compartió celda de máxima seguridad con Víctor Hugo Pereira da Silva. Tras una discusión en prisión, Pereira lo asesinó, decapitó y canibalizó partes de su cuerpo, desencadenando años después una condena civil contra el Estado uruguayo por negligencia penitenciaria.",
+  "start": {
+   "value": "2018-11-09",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:14",
+    "quote": "y el 9 de noviembre de 2018 tras una discusión en la que según Pereira roldan insultó repetidamente a su madre se produjo un fatal desenlace"
+   }
+  },
+  "end": {
+   "value": "2023-05-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "14:51",
+    "quote": "Y así fue como el 31 de mayo de 2023 la familia de Marcelo el pelado Roldán ganó el juicio por alrededor de 0000,000 por la muerte del delincuente"
+   }
+  },
+  "end_label": "fallo",
+  "places": [
+   {
+    "name": "Penal de Libertad",
+    "region": "San José",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Richard Marcelo Roldán Requeijo",
+    "role": "delincuente uruguayo y víctima de homicidio en prisión",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Richard Marcelo Roldán requeijo más conocido como el pelado Roldán hoy no solo Vamos a repasar su carrera delictiva e mediática sino que también veremos su inesperado y final"
+    }
+   },
+   {
+    "name": "Víctor Hugo Pereira da Silva",
+    "role": "recluso homicida y autor del asesinato y canibalización de Roldán",
+    "evidence": {
+     "t": "09:42",
+     "quote": "compartiendo Zelda en La Roca el sector de máxima seguridad con Víctor Hugo Pereira ilv"
+    }
+   },
+   {
+    "name": "Enrique Navas",
+    "role": "director nacional de cárceles destituido tras denuncias de Roldán",
+    "evidence": {
+     "t": "04:06",
+     "quote": "En 2006 se vio involucrado en un escándalo que llevó a la destitución del entonces director nacional de cárceles Enrique Navas"
+    }
+   },
+   {
+    "name": "Gabriel Pereira",
+    "role": "periodista y coautor del libro biográfico sobre Roldán",
+    "evidence": {
+     "t": "04:36",
+     "quote": "se publica un libro sobre él el pelado de Gabriel Pereira y Patricia gamio"
+    }
+   },
+   {
+    "name": "Patricia Gamio",
+    "role": "coautora del libro biográfico sobre Roldán",
+    "evidence": {
+     "t": "04:36",
+     "quote": "se publica un libro sobre él el pelado de Gabriel Pereira y Patricia gamio"
+    }
+   },
+   {
+    "name": "Javier Gandini",
+    "role": "juez de lo contencioso administrativo que condenó al Estado uruguayo",
+    "evidence": {
+     "t": "14:51",
+     "quote": "El juez de lo contencioso administrativo de Tercer turno Javier gandini Consideró que el Ministerio del interior cometió falta grave"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "El pelado (2008)",
+    "evidence": {
+     "t": "04:36",
+     "quote": "En 2008 con Roldán cerca de salir en libertad se publica un libro sobre él el pelado de Gabriel Pereira y Patricia gamio"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Botija rapado (1993)",
+    "evidence": {
+     "t": "03:03",
+     "quote": "en 1993 sale la canción Botija rapado de Patricio Rey y sus redonditos de ricota canción que para algunos Está inspirada en el pelado Roldán"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "En el minuto 11:17 el relato menciona 'a las 7 horas del jueves 8' cuando el guardia descubre el cuerpo, pero previamente en 10:14 se fechó el ataque el 9 de noviembre de 2018.",
+  "status": "resuelto",
+  "status_note": "El autor confesó el homicidio de forma inmediata ante la guardia y la fiscalía y fue formalizado.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Robledo Puch",
+    "context": "mencionado como parámetro de asesino mediático juvenil en Argentina"
+   },
+   {
+    "name": "Luis Valor",
+    "context": "mencionado al inicio como ejemplo de delincuente argentino conocido"
+   }
+  ]
+ }
+}

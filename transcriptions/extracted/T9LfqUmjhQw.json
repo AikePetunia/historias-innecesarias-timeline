@@ -1,0 +1,244 @@
+{
+ "meta": {
+  "video_id": "T9LfqUmjhQw",
+  "video_title": "Historias Innecesarias: El accidente del Monte Erebus",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9b7836dd57ca4997",
+  "transcript_words": 3288,
+  "seconds": 44.2,
+  "cost_usd_list": 0.573496,
+  "input_tokens": 60588,
+  "output_tokens": 4440,
+  "extracted_at": "2026-11-26T11:42:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El accidente del Monte Erebus (vuelo TE901 de Air New Zealand)",
+  "category": "catastrofe",
+  "summary": "Un DC-10 de Air New Zealand que hacía un vuelo turístico sobre la Antártida chocó contra la ladera del volcán Erebus y murieron las 257 personas a bordo. Unas horas antes del despegue se habían cambiado las coordenadas de la ruta sin avisar a la tripulación, y en la zona había un whiteout. El informe oficial culpó a los pilotos. Después, una comisión real denunció que la aerolínea estatal había encubierto su responsabilidad, y la lucha por limpiar el nombre de los pilotos siguió durante décadas.",
+  "start": {
+   "value": "1979-11-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Antártida, 28 de noviembre de 1979. Un avión con 257 personas a bordo"
+   }
+  },
+  "end": {
+   "value": "2019-11-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "16:55",
+    "quote": "El 28 de noviembre de 2019, exactamente cuatro décadas después del desastre"
+   }
+  },
+  "end_label": "disculpa oficial",
+  "places": [
+   {
+    "name": "Monte Erebus, isla de Ross",
+    "region": "Dependencia Ross",
+    "country": "Antártida",
+    "main": true
+   },
+   {
+    "name": "Aeropuerto Internacional de Auckland",
+    "region": "Auckland",
+    "country": "Nueva Zelanda",
+    "main": false
+   },
+   {
+    "name": "Estrecho de McMurdo (McMurdo Sound)",
+    "region": "Dependencia Ross",
+    "country": "Antártida",
+    "main": false
+   },
+   {
+    "name": "Williams Field",
+    "region": "Isla de Ross",
+    "country": "Antártida",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Thomas James \"Jim\" Collins",
+    "role": "capitán del vuelo TE901, culpado por el informe oficial y exonerado después",
+    "evidence": {
+     "t": "04:35",
+     "quote": "Thomas James Collins tenía 45 años y era un piloto con una carrera impecable"
+    }
+   },
+   {
+    "name": "Greg Cassin",
+    "role": "primer oficial del vuelo TE901",
+    "evidence": {
+     "t": "05:07",
+     "quote": "Su primer oficial, Greg Casim, tenía 37 años y casi 8,000 horas de vuelo"
+    }
+   },
+   {
+    "name": "Peter Mulgrew",
+    "role": "montañista que iba como guía a bordo en reemplazo de Hillary; murió en el accidente",
+    "evidence": {
+     "t": "05:38",
+     "quote": "entre todos ellos estaba Peter Malgr. Él era un importante montañista y navegante neozelandés"
+    }
+   },
+   {
+    "name": "Edmund Hillary",
+    "role": "guía habitual de los vuelos antárticos; canceló a último momento su lugar en el TE901",
+    "evidence": {
+     "t": "06:08",
+     "quote": "reemplazaba justamente a Edmund Hillary, quien tuvo que cancelar a último momento"
+    }
+   },
+   {
+    "name": "Brian Hewitt",
+    "role": "navegante jefe de Air New Zealand que cometió el error de tipeo en las coordenadas",
+    "evidence": {
+     "t": "03:31",
+     "quote": "El navegante jefe Hewit cometió un error de tipeo"
+    }
+   },
+   {
+    "name": "Les Simpson",
+    "role": "piloto que detectó la diferencia en las coordenadas antes del vuelo",
+    "evidence": {
+     "t": "04:02",
+     "quote": "el piloto Les Simpson revisó las coordenadas y detectó la pequeña discrepancia"
+    }
+   },
+   {
+    "name": "Ross Johnson",
+    "role": "director de Vuelos Antárticos de Air New Zealand; ordenó corregir las coordenadas",
+    "evidence": {
+     "t": "04:02",
+     "quote": "se lo comentó a Ross Johnson, el director de Vuelos Antárticos"
+    }
+   },
+   {
+    "name": "Ron Chippindale",
+    "role": "jefe de inspectores de accidentes aéreos de Nueva Zelanda; su informe oficial culpó a los pilotos",
+    "evidence": {
+     "t": "10:46",
+     "quote": "El encargado fue Ron Chippindale, el jefe de inspector de accidentes aéreos de Nueva Zelanda"
+    }
+   },
+   {
+    "name": "Peter Mahon",
+    "role": "juez que presidió la Comisión Real; exoneró a los pilotos y acusó a la aerolínea de encubrimiento",
+    "evidence": {
+     "t": "12:18",
+     "quote": "Se designó al juez Peter Mahchon, un magistrado de altísimo nivel, para presidir"
+    }
+   },
+   {
+    "name": "Gordon Vette",
+    "role": "capitán de Air New Zealand y amigo de Collins; investigó por su cuenta y fue asesor de la Comisión Real",
+    "evidence": {
+     "t": "12:48",
+     "quote": "fue Gordon Bet, capitán de Air New Zealand, colega y amigo de Jim Collins"
+    }
+   },
+   {
+    "name": "Keith Amies",
+    "role": "especialista en sistemas de navegación de Air New Zealand; declaró ante la comisión que el cambio fue menor",
+    "evidence": {
+     "t": "13:19",
+     "quote": "la declaración de Kate Amis, el especialista en sistemas de navegación de la aerolínea"
+    }
+   },
+   {
+    "name": "Morrie Davis",
+    "role": "CEO de Air New Zealand, acusado por Mahon de encubrimiento; renunció sin consecuencias",
+    "evidence": {
+     "t": "17:26",
+     "quote": "empezando por su CO Morry Davis, de haber destruido documentación, coordinado testimonios"
+    }
+   },
+   {
+    "name": "Maurice Williamson",
+    "role": "ministro de Transporte que presentó el informe Mahon ante el Parlamento en 1999",
+    "evidence": {
+     "t": "15:52",
+     "quote": "en 1999 el ministro de transporte, Mauris Williamson"
+    }
+   },
+   {
+    "name": "Jacinda Ardern",
+    "role": "primera ministra de Nueva Zelanda que pidió disculpas oficiales en 2019",
+    "evidence": {
+     "t": "16:55",
+     "quote": "la primera ministra de Nueva Zelanda, Jacinda Arden, pidió disculpas formales en nombre del gobierno"
+    }
+   },
+   {
+    "name": "Therese Walsh",
+    "role": "presidenta de Air New Zealand que pidió disculpas en nombre de la aerolínea en 2019",
+    "evidence": {
+     "t": "17:26",
+     "quote": "Su presidenta, interest Walsh reconoció que la aerolínea había fallado en su deber de cuidado"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Peor desastre aéreo de la historia de Nueva Zelanda (257 muertos)",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Fue el peor desastre aéreo en la historia de Nueva Zelanda"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Medalla de servicio especial creada en 2006 para los rescatistas de la Operación Overdue",
+    "evidence": {
+     "t": "10:46",
+     "quote": "en 2006, 27 años después del desastre, Nueva Zelanda creó una medalla especial"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Frase del informe Mahon: \"una letanía orquestada de mentiras\"",
+    "evidence": {
+     "t": "14:51",
+     "quote": "Una letanía orquestada de mentiras"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La cinta original del grabador de voz de cabina tiene acceso restringido hasta 2049",
+    "evidence": {
+     "t": "16:55",
+     "quote": "tiene acceso restringido hasta el año 2049"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Expedición Transantártica de la Commonwealth (1955-1958)",
+    "relation": "Peter Mulgrew fue operador de radio de Hillary en esa expedición, y por eso iba como guía experto a bordo del TE901",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:38",
+     "quote": "Había sido compañero de sir Edmund Hillary en la expedición transantártica sirviendo como operador de radio"
+    }
+   },
+   {
+    "subject": "Primer ascenso al Everest de Edmund Hillary (1953)",
+    "relation": "Por esa fama Hillary era la figura que la aerolínea usaba como guía de los vuelos antárticos",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:00",
+     "quote": "en 1953 se había convertido en el primer ser humano en llegar a la cima del Everest"
+    }
+   }
+  ],
+  "doubts": "Los subtítulos deforman varios nombres. Corregí con conocimiento propio: \"Greg Keing/Casim/Casing/Keasing\" es Greg Cassin, \"Peter Malgr\" es Peter Mulgrew, \"Mahchon\" es Peter Mahon, \"Gordon Bet\" es Gordon Vette, \"Hewit\" es Brian Hewitt (el nombre de pila no está en el video), \"Kate Amis\" sería Keith Amies, \"interest Walsh\" es Therese Walsh, \"Morry Davis\" es Morrie Davis, \"Mauris Williamson\" es Maurice Williamson, \"montebus/Monte Rebus\" es Monte Erebus, \"Rose Iceland\" es la isla de Ross y \"operación Overd\" es Operation Overdue. El video da 450 m como \"aproximadamente 100 pies\"; en realidad son unos 1500 pies. Dice \"más de 13 en DC10\", seguramente horas de vuelo y con algún número faltante. Habla de 16 años entre 1983 y 1999, lo que concuerda con el fallo del Consejo Privado. El informe de Chippindale se fecha el 31 de mayo de 1980.",
+  "status": "impune",
+  "status_note": "La Comisión Mahon atribuyó la culpa a la aerolínea y a un encubrimiento de sus ejecutivos. La policía decidió no presentar cargos por perjurio ni conspiración, y nadie fue procesado ni condenado.",
+  "mentioned_people": []
+ }
+}

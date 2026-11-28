@@ -1,0 +1,63 @@
+{
+ "meta": {
+  "video_id": "Ab5y2uQM_9c",
+  "video_title": "Historias Innecesarias: Marcel Petiot",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4e5fa02633589c77",
+  "transcript_words": 974,
+  "seconds": 14.9,
+  "cost_usd_list": null,
+  "input_tokens": 3767,
+  "output_tokens": 756,
+  "extracted_at": "2026-11-26T21:54:40"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Marcel Petiot",
+  "category": "crimen",
+  "summary": "Durante la ocupación alemana de Francia, el médico Marcel Petiot atraía a judíos que buscaban escapar de París, los asesinaba y les robaba sus pertenencias. La policía descubrió restos humanos en su casa y, tras una investigación y un juicio en el que se probaron 27 asesinatos, fue condenado a muerte.",
+  "start": {
+   "value": "1940",
+   "precision": "aproximada",
+   "evidence": {
+    "t": "01:01",
+    "quote": "Durante la Segunda Guerra Mundial metió de contrato a cuatro hombres"
+   }
+  },
+  "end": {
+   "value": "1946-05",
+   "precision": "mes",
+   "evidence": {
+    "t": "04:06",
+    "quote": "Finalmente, en mayo de 1946, Petiot es condenado a la guillotina."
+   }
+  },
+  "end_label": "condena a muerte y ejecución",
+  "places": [
+   {
+    "name": "París",
+    "region": "Isla de Francia",
+    "country": "Francia",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Marcel Petiot",
+    "role": "médico y asesino en serie; acusado y condenado por los asesinatos",
+    "evidence": {
+     "t": "03:36",
+     "quote": "Se comprobaron 27 asesinatos, pero él decía que sus víctimas fueron exactamente 63."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El comienzo de los crímenes no tiene una fecha exacta en la transcripción; se ubica de manera general durante la Segunda Guerra Mundial. La transcripción menciona la condena en mayo de 1946, pero no precisa el día ni fecha explícita de la ejecución.",
+  "status": "resuelto",
+  "status_note": "El video dice que se comprobaron 27 asesinatos y que Petiot fue condenado a la guillotina en mayo de 1946.",
+  "mentioned_people": []
+ }
+}

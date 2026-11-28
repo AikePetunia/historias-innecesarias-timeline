@@ -1,0 +1,482 @@
+{
+ "meta": {
+  "video_id": "ntzcCkMei-s",
+  "video_title": "Historias Innecesarias: Dinosaurios",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c0a6c4833e72d2ca",
+  "transcript_words": 4972,
+  "seconds": 61.3,
+  "cost_usd_list": 0.2587284,
+  "input_tokens": 20362,
+  "output_tokens": 7125,
+  "extracted_at": "2026-11-26T11:56:03"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "La historia de cómo entendimos a los dinosaurios",
+  "category": "ciencia",
+  "summary": "El video arranca con una cena de fin de año celebrada dentro del molde de un Iguanodon en Londres. Desde ahí repasa cómo la paleontología pasó de interpretar fósiles como gigantes o dragones a reconstruir dinosaurios con plumas, colores y conductas. En el camino aparecen Mary Anning, Owen y Mantell, la guerra de los huesos entre Cope y Marsh, los grandes hallazgos de la Patagonia, el renacimiento de los dinosaurios con Ostrom y las discusiones sobre tejido blando y ADN.",
+  "start": {
+   "value": "1853-12-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Londres, 31 de diciembre de Palace, 21 hombres de trajes se sientan a cenar y 11 de ellos lo hacen dentro de un dinosaurio."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Crystal Palace Park, Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": true
+   },
+   {
+    "name": "Mina de carbón (Bernissart)",
+    "region": "",
+    "country": "Bélgica",
+    "main": false
+   },
+   {
+    "name": "Sicilia",
+    "region": "Sicilia",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Creta",
+    "region": "Creta",
+    "country": "Grecia",
+    "main": false
+   },
+   {
+    "name": "Provincia de Henan",
+    "region": "Henan",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Oxford",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Sussex",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Academia de Ciencias Naturales de Filadelfia",
+    "region": "Pensilvania",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Museo Peabody, Universidad de Yale",
+    "region": "Connecticut",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Denver",
+    "region": "Colorado",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Field Museum, Chicago",
+    "region": "Illinois",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Mercedes",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Plaza Huincul",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Estancia La Flecha",
+    "region": "Chubut",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Museo Paleontológico Egidio Feruglio, Trelew",
+    "region": "Chubut",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Villa El Chocón",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Juan",
+    "region": "San Juan",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Montana",
+    "region": "Montana",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Museo Americano de Historia Natural, Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Museo Carnegie, Pittsburgh",
+    "region": "Pensilvania",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Mina de arenas bituminosas",
+    "region": "Alberta",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Desierto de Gobi",
+    "region": "",
+    "country": "Mongolia",
+    "main": false
+   },
+   {
+    "name": "Universidad de Liverpool",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Mercado de Myanmar",
+    "region": "",
+    "country": "Myanmar",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Benjamin Waterhouse Hawkins",
+    "role": "escultor de las réplicas del Crystal Palace y organizador de la cena dentro del Iguanodon",
+    "evidence": {
+     "t": "00:00",
+     "quote": "El escultor Benjamin Waterhouse Hawkins llevaba meses construyendo las primeras réplicas a tamaño real"
+    }
+   },
+   {
+    "name": "Richard Owen",
+    "role": "naturalista que acuñó el término dinosauria en 1842 y supervisó las esculturas",
+    "evidence": {
+     "t": "05:04",
+     "quote": "En 1842, Richard Owen agarró tres de estos hallazgos sueltos"
+    }
+   },
+   {
+    "name": "Robert Plot",
+    "role": "naturalista que en 1677 publicó el primer dibujo de un fémur de dinosaurio y lo atribuyó a un gigante",
+    "evidence": {
+     "t": "02:02",
+     "quote": "En 1677, el naturalista Robert Plot publicó el dibujo del extremo de un fémur gigantesco"
+    }
+   },
+   {
+    "name": "Richard Brookes",
+    "role": "autor que reprodujo el grabado de Plot con el epígrafe 'scrotum humanum'",
+    "evidence": {
+     "t": "02:32",
+     "quote": "un tal Richard Brooks reprodujo el grabado en un libro suyo con un epígrafe que decía scrotum humanum"
+    }
+   },
+   {
+    "name": "Mary Anning",
+    "role": "recolectora de fósiles que halló ictiosaurios, plesiosaurios y pterosaurios sin reconocimiento",
+    "evidence": {
+     "t": "02:32",
+     "quote": "una chica pobre de un pueblo costero, Mary Anning, nacida en"
+    }
+   },
+   {
+    "name": "William Buckland",
+    "role": "geólogo de Oxford que describió el Megalosaurus en 1824",
+    "evidence": {
+     "t": "03:33",
+     "quote": "William Buckland, geólogo de Oxford, que en 1824 publicó la primera descripción científica de un dinosaurio"
+    }
+   },
+   {
+    "name": "Gideon Mantell",
+    "role": "médico rural de Sussex que nombró al Iguanodon",
+    "evidence": {
+     "t": "04:04",
+     "quote": "un médico rural llamado Gideon Mantell tenía unos dientes fósiles enormes"
+    }
+   },
+   {
+    "name": "Georges Cuvier",
+    "role": "naturalista que identificó erróneamente los dientes del Iguanodon como de rinoceronte",
+    "evidence": {
+     "t": "04:34",
+     "quote": "George Cuvier, que los miró y dictaminó rinoceronte"
+    }
+   },
+   {
+    "name": "Edward Drinker Cope",
+    "role": "paleontólogo protagonista de la guerra de los huesos",
+    "evidence": {
+     "t": "06:34",
+     "quote": "Edward Drinker Cope y Othniel Charles Marsh empezaron siendo amigos"
+    }
+   },
+   {
+    "name": "Othniel Charles Marsh",
+    "role": "paleontólogo de Yale rival de Cope en la guerra de los huesos; nombró Apatosaurus y Brontosaurus",
+    "evidence": {
+     "t": "06:34",
+     "quote": "Marsh era lento, metódico, mucho mejor"
+    }
+   },
+   {
+    "name": "José Bonaparte",
+    "role": "paleontólogo argentino, fundador de un museo en Mercedes y descriptor del Carnotaurus, Amargasaurus y Argentinosaurus",
+    "evidence": {
+     "t": "10:19",
+     "quote": "José Bonaparte, quien tenía 19 años en 1947 cuando fundó con unos amigos"
+    }
+   },
+   {
+    "name": "Guillermo Heredia",
+    "role": "puestero que descubrió los restos del Argentinosaurus cerca de Plaza Huincul",
+    "evidence": {
+     "t": "10:50",
+     "quote": "Guillermo Heredia, puestero de una estancia cerca de Plaza Huincul, vio unos huesos gigantescos"
+    }
+   },
+   {
+    "name": "Rubén Carolini",
+    "role": "mecánico y paleontólogo aficionado que descubrió el Giganotosaurus carolinii en Villa El Chocón",
+    "evidence": {
+     "t": "11:22",
+     "quote": "Pero la mejor de todas es la de Rubén Carolini. El 25 de julio de 1993"
+    }
+   },
+   {
+    "name": "Graciela",
+    "role": "esposa de Rubén Carolini",
+    "evidence": {
+     "t": "11:22",
+     "quote": "se olvidó de darle el beso a Graciela, su mujer"
+    }
+   },
+   {
+    "name": "Barnum Brown",
+    "role": "cazador de fósiles que encontró los primeros restos del Tyrannosaurus rex en Montana",
+    "evidence": {
+     "t": "12:53",
+     "quote": "En 1902, Barnum Brown, un cazador de fósiles que excavaba con tapado de piel"
+    }
+   },
+   {
+    "name": "William Jacob Holland",
+    "role": "director del museo de Pittsburgh que dejó al Apatosaurus sin cabeza por 17 años",
+    "evidence": {
+     "t": "13:23",
+     "quote": "El director, William Holland, estaba convencido de que el cráneo correcto era uno alargado"
+    }
+   },
+   {
+    "name": "John Ostrom",
+    "role": "paleontólogo de Yale que descubrió el Deinonychus y propuso el vínculo entre dinosaurios y aves",
+    "evidence": {
+     "t": "14:56",
+     "quote": "en agosto de 1964 encontró en Montana un paleontólogo de Yale llamado John Ostrom"
+    }
+   },
+   {
+    "name": "Robert Bakker",
+    "role": "alumno de Ostrom que impulsó la idea de sangre caliente y el 'renacimiento de los dinosaurios'",
+    "evidence": {
+     "t": "15:26",
+     "quote": "Su alumno, Robert Bakker, agarró la idea, le sumó lo de la sangre caliente"
+    }
+   },
+   {
+    "name": "Xu Xing",
+    "role": "paleontólogo chino que desenmascaró el fraude del Archaeoraptor y describió el Microraptor",
+    "evidence": {
+     "t": "17:00",
+     "quote": "el paleontólogo chino Xu Xing demostró que era un rompecabezas"
+    }
+   },
+   {
+    "name": "Mark Mitchell",
+    "role": "preparador que pasó casi 6 años extrayendo el nodosaurio de Alberta (Borealopelta markmitchelli)",
+    "evidence": {
+     "t": "19:01",
+     "quote": "preparador llamado Mark Mitchell, que estuvo sentado frente a un bloque de piedra"
+    }
+   },
+   {
+    "name": "Roy Chapman Andrews",
+    "role": "explorador que dirigió la expedición de 1923 al Gobi que halló los primeros huevos de dinosaurio",
+    "evidence": {
+     "t": "21:34",
+     "quote": "dirigida por Roy Chapman Andrews, un explorador de sombrero y revólver"
+    }
+   },
+   {
+    "name": "Mary Schweitzer",
+    "role": "paleontóloga que halló posibles tejidos blandos en un fémur de Tyrannosaurus rex",
+    "evidence": {
+     "t": "23:04",
+     "quote": "Los pedazos llegaron al laboratorio de Mary Schweitzer"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Jurassic World (el Giganotosaurus como villano)",
+    "evidence": {
+     "t": "11:52",
+     "quote": "su dinosaurio hacía de villano principal en Jurassic World"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Jurassic Park (1993)",
+    "evidence": {
+     "t": "24:36",
+     "quote": "El velociraptor de Jurassic Park es el tamaño de una persona, no tiene plumas"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Jurassic Park, novela de Michael Crichton",
+    "evidence": {
+     "t": "25:07",
+     "quote": "Michael Crichton, que en la novela usó el que sonaba mejor"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Esculturas de dinosaurios del Crystal Palace (1854), monumento protegido de máxima categoría",
+    "evidence": {
+     "t": "06:04",
+     "quote": "Se inauguraron en 1854, costaron casi 14,000 libras y fueron un éxito absoluto"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "T. rex Sue rematado por 8.300.000 dólares (1997)",
+    "evidence": {
+     "t": "09:07",
+     "quote": "En 1997 un tiranosaurio rex llamado Sue se remató por 8,300,000 dólares"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "T. rex Stan vendido por 31.800.000 dólares (2020)",
+    "evidence": {
+     "t": "09:07",
+     "quote": "En 2020, otro"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Estegosaurio Apex vendido por 44.600.000 dólares (2024), el fósil más caro de la historia",
+    "evidence": {
+     "t": "09:38",
+     "quote": "un estegosaurio llamado Apex se fue por 44,600,000 dólares, el fósil más caro de la historia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Argentinosaurus: unos 35 m y más de 70 toneladas, durante años el animal terrestre más grande conocido",
+    "evidence": {
+     "t": "10:50",
+     "quote": "Era el Argentinosaurus, unos 35 metros de largo, más de 70 toneladas"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Patagotitan, de casi 40 metros (hallado en 2012 en Chubut)",
+    "evidence": {
+     "t": "10:50",
+     "quote": "de ahí salió el Patagotitan, de casi 40 metros"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Guerra de los huesos entre Cope y Marsh (1870-1890)",
+    "relation": "Rivalidad entre paleontólogos estadounidenses que produjo unas 130 especies y arruinó a ambos; es uno de los capítulos centrales del repaso",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:36",
+     "quote": "Y lo que sigue a esto se conoce como la guerra de los huesos."
+    }
+   },
+   {
+    "subject": "Charles Darwin, El origen de las especies (1859)",
+    "relation": "Owen acuñó 'dinosaurio' en parte como argumento contra la idea de evolución que Darwin publicaría 17 años después",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:34",
+     "quote": "17 años después, Darwin publicó El origen de las especies"
+    }
+   },
+   {
+    "subject": "Fraude del Archaeoraptor (National Geographic, 1999)",
+    "relation": "Fósil falso armado por un vendedor que se presentó como eslabón perdido entre dinosaurios y aves y llevó al descubrimiento del Microraptor",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:29",
+     "quote": "National Geographic presentó con un enorme despliegue el eslabón perdido"
+    }
+   }
+  ],
+  "doubts": "La fecha de la cena aparece deformada en el subtitulado (\"31 de diciembre de Palace\"); el año 1853 surge del cierre del video (\"La diferencia con 1853\"). Como es un video temático, tomé la cena como momento de arranque. \"Nan\" se interpretó como la provincia de Henan. En San Juan, la transcripción repite \"el Eoraptor\" dos veces; probablemente la primera se refiere al Herrerasaurus (que lleva el apellido del baquiano Victorino Herrera, dato que el video no da). El video dice que la foto que hizo llorar a Ostrom era del Sinornithosaurus, pero antes había dicho que era del Sinosauropteryx; puede ser una confusión del video o del subtitulado. El video ubica el hallazgo del Sinosauropteryx en el \"noroeste de China\" (en realidad fue en Liaoning, en el noreste). El mes del hallazgo del nodosaurio de Alberta en 2011 no se entiende (\"En En de 2011\"). \"Nazio\" se interpretó como National Geographic. Corregí \"Brooks\" a Richard Brookes. Los museos de Pittsburgh (Carnegie) y Chicago (Field), la mina belga (Bernissart) y Liaoning se identificaron con conocimiento propio.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Charles Darwin",
+    "context": "autor de El origen de las especies"
+   },
+   {
+    "name": "George Peabody",
+    "context": "tío millonario de Marsh que le fundó un museo en Yale"
+   },
+   {
+    "name": "Michael Crichton",
+    "context": "autor de la novela Jurassic Park que cambió el nombre del Deinonychus por Velociraptor"
+   }
+  ]
+ }
+}

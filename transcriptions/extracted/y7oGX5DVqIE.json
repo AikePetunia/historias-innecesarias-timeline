@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "video_id": "y7oGX5DVqIE",
+  "video_title": "Historias Innecesarias: Anibal Gordon",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c37e63b3dbe3aaf2",
+  "transcript_words": 2705,
+  "seconds": 42.3,
+  "cost_usd_list": null,
+  "input_tokens": 6409,
+  "output_tokens": 5761,
+  "extracted_at": "2026-11-26T20:39:20"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Aníbal Gordon y el robo al Museo de Bellas Artes",
+  "category": "crimen",
+  "summary": "Durante la última dictadura y los inicios de la democracia argentina, el agente de inteligencia y represor Aníbal Gordon encabezó una banda criminal vinculada a secuestros extorsivos y robos millonarios. Entre sus hechos más resonantes se destacan el asalto al Museo Nacional de Bellas Artes en la Navidad de 1980 y el secuestro del periodista Guillermo Patricio Kelly en 1983.",
+  "start": {
+   "value": "1980-12-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:37",
+    "quote": "El 25 de diciembre de 1980, minutos después de pasada la medianoche cuando la Navidad ya había comenzado, Gordon y su equipo llevarían a cabo un robo enorme."
+   }
+  },
+  "end": {
+   "value": "1986-10",
+   "precision": "mes",
+   "evidence": {
+    "t": "11:48",
+    "quote": "En octubre de 1986, Aníbal Gordon fue condenado a 16 años de prisión; su hijo Marcelo, también acusado del secuestro de Kelly, fue condenado a 8."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Museo Nacional de Bellas Artes",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Automotores Orletti",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Museo Municipal de Arte Decorativo Firma y Odilo Estévez, Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Serranita",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Aníbal Gordon",
+    "role": "agente de la SIDE, represor y jefe de la banda delictiva",
+    "evidence": {
+     "t": "01:01",
+     "quote": "En 1968 se incorporó como agente en la Secretaría de Inteligencia de Estado, más conocida como la SIDE, sin embargo, mientras ocupaba ese cargo continuó con algunos negocios clandestinos."
+    }
+   },
+   {
+    "name": "Guillermo Patricio Kelly",
+    "role": "periodista y político secuestrado por la banda de Gordon en 1983",
+    "evidence": {
+     "t": "07:11",
+     "quote": "En agosto de 1983, el periodista y político Guillermo Kelly fue interceptado cuando andaba en su auto."
+    }
+   },
+   {
+    "name": "Laura Damianovich de Cerredo",
+    "role": "jueza a cargo de la investigación del robo al Museo Nacional de Bellas Artes",
+    "evidence": {
+     "t": "06:41",
+     "quote": "La jueza que tenía a su cargo la causa, Laura Damianovich de Cerredo, desestimó las denuncias, no siguió esas hipótesis y jamás los llamó a declarar."
+    }
+   },
+   {
+    "name": "Marcelo Gordon",
+    "role": "hijo y cómplice de Aníbal Gordon, condenado por el secuestro de Kelly",
+    "evidence": {
+     "t": "11:48",
+     "quote": "Su hijo Marcelo, también acusado del secuestro de Kelly, fue condenado a 8."
+    }
+   },
+   {
+    "name": "Ernesto Lorenzo",
+    "role": "chofer y mano derecha de Gordon en Orletti, hallado con cuadros robados",
+    "evidence": {
+     "t": "13:20",
+     "quote": "Fue encontrado en poder de Ernesto Lorenzo, apodado el Mayor Guzmán, una mano derecha y chofer de Gordon que seguía sus órdenes cuando operaba en el centro de detención clandestino Automotores Orletti."
+    }
+   },
+   {
+    "name": "Norberto Oyarbide",
+    "role": "juez federal a cargo de la restitución de obras robadas en 2005",
+    "evidence": {
+     "t": "12:50",
+     "quote": "En noviembre de 2005 las tres obras volvieron al Museo Nacional de Bellas Artes. El excéntrico y poco denunciado juez Oyarbide las trajo en su regazo."
+    }
+   },
+   {
+    "name": "Antonio Tróccoli",
+    "role": "ministro del Interior que denunció penalmente a Gordon en 1984",
+    "evidence": {
+     "t": "09:46",
+     "quote": "En febrero de 1984, el ministro del Interior Antonio Tróccoli acusa a Aníbal Gordon y al agente de inteligencia y custodio presidencial Raúl Guglielminetti de ser parte de esa mano de obra desocupada."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "El clan (2015)",
+    "evidence": {
+     "t": "11:18",
+     "quote": "La imagen de Gordon preso se puede ver en la película El clan, de Pablo Trapero, en una escena donde Arquímedes Puccio va a visitarlo a la cárcel."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Clan Puccio",
+    "relation": "Banda contemporánea de secuestros extorsivos vinculada por métodos, contactos con los servicios de inteligencia y el secuestro previo de un familiar de su primera víctima.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Si no viste el video sobre el clan Puccio que está publicado en este canal te invito a verlo porque tiene mucho que ver con este caso."
+    }
+   },
+   {
+    "subject": "Guillermo Suárez Mason",
+    "relation": "Militar a cargo del Primer Cuerpo de Ejército que operaba centros clandestinos y con quien Gordon coordinaba crímenes en Automotores Orletti.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:05",
+     "quote": "Operaba Automotores Orletti junto a Guillermo Suárez Mason, un nefasto personaje que merece un video aparte."
+    }
+   }
+  ],
+  "doubts": "La transcripción deforma algunos apellidos de víctimas y represores: 'coll dowski' corresponde a Carlos Koldobsky y 'koval civac' a Fernando Koval. Se tomó como inicio de la historia el robo al Bellas Artes en 1980 por ser el caso delictivo central desarrollado detalladamente en el video, situando sus antecedentes de los años 70 en el contexto previo.",
+  "status": "resuelto",
+  "status_note": "Aníbal Gordon fue condenado en 1986 a 16 años de prisión por el secuestro de Guillermo Patricio Kelly y murió en la cárcel en 1987, mientras que la causa judicial por el robo al Museo Nacional de Bellas Artes prescribió.",
+  "mentioned_people": [
+   {
+    "name": "Arquímedes Puccio",
+    "context": "Líder del clan Puccio mencionado por sus métodos compartidos y posible vínculo delictivo con Gordon."
+   },
+   {
+    "name": "Héctor José Cámpora",
+    "context": "Presidente argentino que en 1973 liberó a los presos políticos mediante una amnistía que Gordon aprovechó para salir de prisión."
+   },
+   {
+    "name": "José López Rega",
+    "context": "Ministro y secretario de Juan Domingo Perón, líder de la organización parapolicial Triple A."
+   },
+   {
+    "name": "Otto Paladino",
+    "context": "General del Ejército y jefe de la SIDE que ordenó a Gordon operar el centro clandestino Automotores Orletti."
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "context": "Presidente electo en octubre de 1983 cuyo mandato marcó el retorno de la democracia y la persecución a la 'mano de obra desocupada'."
+   },
+   {
+    "name": "Raúl Guglielminetti",
+    "context": "Agente de inteligencia y custodio denunciado en 1984 junto a Gordon por secuestros extorsivos."
+   },
+   {
+    "name": "Pablo Trapero",
+    "context": "Director de cine de la película 'El clan', donde se retrata una visita carcelaria entre Puccio y Gordon."
+   }
+  ]
+ }
+}

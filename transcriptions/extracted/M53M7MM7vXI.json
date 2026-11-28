@@ -1,0 +1,334 @@
+{
+ "meta": {
+  "video_id": "M53M7MM7vXI",
+  "video_title": "Historias Innecesarias: Chernobyl",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "25b03b7e077455b3",
+  "transcript_words": 9132,
+  "seconds": 49.3,
+  "cost_usd_list": 0.3312044,
+  "input_tokens": 74435,
+  "output_tokens": 5913,
+  "extracted_at": "2026-11-26T19:22:41"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El desastre nuclear de Chernóbil",
+  "category": "catastrofe",
+  "summary": "En la madrugada del 26 de abril de 1986, durante una prueba de seguridad mal ejecutada, explotó el reactor 4 de la central Lenin, cerca de Prípiat. Dos defectos de diseño del RBMK que el Estado soviético mantenía en secreto fueron decisivos. El video recorre el encubrimiento oficial, la evacuación tardía, el sacrificio de bomberos, mineros y liquidadores y el juicio a los operadores. También cuenta lo que pasó después en la zona: la vida salvaje que volvió, los samosiolí, la ocupación rusa de 2022 y el ataque con dron al nuevo sarcófago en 2025.",
+  "start": {
+   "value": "1986-04-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "11:48",
+    "quote": "Eran la 1 de la mañana con 23 minutos y 4 segundos del 26 de abril de 1986"
+   }
+  },
+  "end": {
+   "value": "1987-07",
+   "precision": "mes",
+   "evidence": {
+    "t": "35:45",
+    "quote": "para julio de 1987, la Unión Soviética necesitaba un culpable"
+   }
+  },
+  "end_label": "juicio",
+  "places": [
+   {
+    "name": "Prípiat",
+    "region": "Óblast de Kiev",
+    "country": "Ucrania",
+    "main": true
+   },
+   {
+    "name": "Central nuclear Vladímir Lenin (Chernóbil)",
+    "region": "Óblast de Kiev",
+    "country": "Ucrania",
+    "main": false
+   },
+   {
+    "name": "Chernóbil (ciudad), Casa de la Cultura",
+    "region": "Óblast de Kiev",
+    "country": "Ucrania",
+    "main": false
+   },
+   {
+    "name": "Kiev",
+    "region": "Kiev",
+    "country": "Ucrania",
+    "main": false
+   },
+   {
+    "name": "Hospital de Moscú",
+    "region": "Moscú",
+    "country": "Rusia",
+    "main": false
+   },
+   {
+    "name": "Central nuclear de Forsmark",
+    "region": "Uppsala",
+    "country": "Suecia",
+    "main": false
+   },
+   {
+    "name": "Central nuclear de Ignalina",
+    "region": "",
+    "country": "Lituania",
+    "main": false
+   },
+   {
+    "name": "Viena",
+    "region": "Viena",
+    "country": "Austria",
+    "main": false
+   },
+   {
+    "name": "Bosque Rojo",
+    "region": "Óblast de Kiev",
+    "country": "Ucrania",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Anatoli Diátlov",
+    "role": "subjefe de ingeniería que dirigió la prueba; condenado a 10 años",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Quien se los niega es Anatoli Diatlop, el subjefe de ingeniería de la central"
+    }
+   },
+   {
+    "name": "Leonid Toptunov",
+    "role": "ingeniero de control del reactor que apretó el botón AZ-5; murió por radiación",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Leonid Toptunov tiene 25 años, hace apenas 3 meses que es ingeniero titular de control del reactor"
+    }
+   },
+   {
+    "name": "Alexander Akímov",
+    "role": "jefe del turno de la madrugada que ordenó apretar el AZ-5; murió por radiación",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Alexander Akimov, de 33 años y jefe del turno de la madrugada"
+    }
+   },
+   {
+    "name": "Valeri Jodemchuk",
+    "role": "operador muerto en la explosión, primera víctima; su cuerpo nunca se recuperó",
+    "evidence": {
+     "t": "01:33",
+     "quote": "un operador de 35 años llamado Valery Homemchuk, que estaba haciendo una ronda rutinaria"
+    }
+   },
+   {
+    "name": "Volodímir Právik",
+    "role": "teniente jefe de guardia de los bomberos de Prípiat; murió el 11 de mayo",
+    "evidence": {
+     "t": "09:16",
+     "quote": "Uno de ellos se llamaba Volodimir Pravik, de 23 años. era el jefe de guardia esa noche"
+    }
+   },
+   {
+    "name": "Vasili Ignatenko",
+    "role": "bombero muerto por radiación en Moscú",
+    "evidence": {
+     "t": "09:16",
+     "quote": "Otro se llamaba Vasili Ignatenko, también de 23 años y recién casado con Ludmila"
+    }
+   },
+   {
+    "name": "Liudmila Ignatenko",
+    "role": "esposa embarazada del bombero Ignatenko, lo acompañó en su agonía",
+    "evidence": {
+     "t": "17:22",
+     "quote": "Ludmila vio a Basili morir de la peor manera"
+    }
+   },
+   {
+    "name": "Angelina Guskova",
+    "role": "directora del hospital de Moscú que atendió a los irradiados",
+    "evidence": {
+     "t": "17:22",
+     "quote": "La directora del lugar era Angelina Guscova, la máxima experta soviética en accidentes nucleares"
+    }
+   },
+   {
+    "name": "Víktor Briujánov",
+    "role": "director de la central; informó 3,6 roentgen; condenado a 10 años",
+    "evidence": {
+     "t": "18:52",
+     "quote": "El director de la central, Víctor Buhanov, fue despertado en su casa de Pripiat"
+    }
+   },
+   {
+    "name": "Nikolái Fomín",
+    "role": "ingeniero jefe de la central; condenado a 10 años",
+    "evidence": {
+     "t": "35:45",
+     "quote": "Nikolay Fomin, el ingeniero jefe"
+    }
+   },
+   {
+    "name": "Borís Shcherbina",
+    "role": "vicepresidente del Consejo de Ministros, jefe de la comisión gubernamental",
+    "evidence": {
+     "t": "20:55",
+     "quote": "la encabezaba Boris Schervina, vicepresidente del Consejo de Ministros de la Unión Soviética"
+    }
+   },
+   {
+    "name": "Valeri Legásov",
+    "role": "químico jefe del equipo científico de la comisión, presentó el informe en Viena; se suicidó en 1988",
+    "evidence": {
+     "t": "21:26",
+     "quote": "Al frente del equipo científico viajaba Valeri Alexevich Legasov"
+    }
+   },
+   {
+    "name": "Anatoli Alexándrov",
+    "role": "jefe del Instituto Kurchátov y codiseñador del RBMK, calló los defectos",
+    "evidence": {
+     "t": "21:26",
+     "quote": "Anatoli Alexandrov, uno de los dos hombres que había diseñado el RBMK"
+    }
+   },
+   {
+    "name": "Vladímir Pikálov",
+    "role": "general jefe de las tropas químicas, midió la radiación real en un blindado",
+    "evidence": {
+     "t": "21:56",
+     "quote": "Vladimir Picalo, general del ejército soviético y jefe de las tropas químicas"
+    }
+   },
+   {
+    "name": "Alexéi Ananenko",
+    "role": "ingeniero mecánico que bajó a vaciar la piscina de supresión",
+    "evidence": {
+     "t": "28:06",
+     "quote": "Esos hombres se llamaban Alexei Ananenko, ingeniero mecánico"
+    }
+   },
+   {
+    "name": "Valeri Bespálov",
+    "role": "ingeniero de la planta que bajó a vaciar la piscina de supresión",
+    "evidence": {
+     "t": "28:37",
+     "quote": "Bespalov, ingeniero de la planta"
+    }
+   },
+   {
+    "name": "Borís Baranov",
+    "role": "supervisor de turno que bajó a vaciar la piscina de supresión",
+    "evidence": {
+     "t": "28:37",
+     "quote": "Boris Varanov, supervisor de turno"
+    }
+   },
+   {
+    "name": "Artur Kórneyev",
+    "role": "subdirector del proyecto de confinamiento, autor de la foto junto a la pata de elefante",
+    "evidence": {
+     "t": "34:45",
+     "quote": "un inspector llamado Arthur Cornejev, subdirector del proyecto del nuevo confinamiento"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Nuevo Confinamiento Seguro (2016): estructura móvil más grande construida en tierra firme, 36.000 toneladas",
+    "evidence": {
+     "t": "48:01",
+     "quote": "Fue hasta el día de su colocación la estructura móvil más grande jamás construida en tierra firme"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Foto de Artur Kórneyev junto a la pata de elefante (1996)",
+    "evidence": {
+     "t": "34:45",
+     "quote": "Puso la cámara en modo temporizador y se paró al lado de la pata de elefante"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Hongo Cladosporium sphaerospermum llevado a la Estación Espacial Internacional (2019)",
+    "evidence": {
+     "t": "45:29",
+     "quote": "En 2019, la estación espacial Internacional llevó una pequeña muestra de este hongo a órbita"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Entrevista de Mariano Grondona a Mijaíl Gorbachov",
+    "evidence": {
+     "t": "26:00",
+     "quote": "Dato de color, unos años después fue entrevistado por Mariano Grondona"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Incidente en la central nuclear de Ignalina (1983)",
+    "relation": "Un reactor RBMK tuvo un incidente casi idéntico; el informe se archivó y no se corrigieron los defectos que causaron Chernóbil.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:10",
+     "quote": "En 1983, en la central nuclear de Ignalina, un reactor del mismo modelo había tenido un incidente casi idéntico"
+    }
+   },
+   {
+    "subject": "Accidente de reactor naval soviético (1971)",
+    "relation": "Diátlov recibió allí una dosis fuerte de radiación y atribuyó a eso la muerte de su hijo por leucemia.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:42",
+     "quote": "En 1971, trabajando en un astillero de la Armada, recibió una dosis fuerte de radiación"
+    }
+   },
+   {
+    "subject": "Disolución de la Unión Soviética (1991)",
+    "relation": "Gorbachov escribió en sus memorias que Chernóbil fue quizás la verdadera causa del colapso de la URSS.",
+    "self_reference": false,
+    "evidence": {
+     "t": "26:00",
+     "quote": "Chernóy fue quizás la verdadera causa del colapso de la Unión Soviética"
+    }
+   },
+   {
+    "subject": "Invasión rusa de Ucrania (2022)",
+    "relation": "Las tropas rusas entraron por la zona de exclusión, ocuparon la central y tomaron como rehenes a los trabajadores.",
+    "self_reference": false,
+    "evidence": {
+     "t": "48:32",
+     "quote": "El 24 de febrero de 2022 a las 5 de la mañana tanques del ejército ruso cruzaron la frontera bielorrusa"
+    }
+   },
+   {
+    "subject": "Ataque con dron al Nuevo Confinamiento Seguro de Chernóbil (2025)",
+    "relation": "Un dron de fabricación iraní usado por Rusia perforó las dos capas del arco que cubre el reactor 4.",
+    "self_reference": false,
+    "evidence": {
+     "t": "50:36",
+     "quote": "el 14 de febrero de 2025 a las 2 de la madrugada, un dron de fabricación iraní"
+    }
+   }
+  ],
+  "doubts": "Nombres corregidos desde el subtitulado: «Homemchuk» = Valeri Jodemchuk (Khodemchuk); «Form»/«Forsmark» = central de Forsmark; «Seolski» = caballo de Przewalski; «cadosporium sphyosperm» = Cladosporium sphaerospermum; «samelios/amoselios» = samosiolí; «Picalo/Picalop» = Pikálov; «Buhanov/Briujano/Virujanov» = Briujánov; «Cornejev/Cornelleb» = Kórneyev. Las horas aparecen deformadas («1:230», «1:2340»): son 1:23:04 y 1:23:40. Al principio el video dice que el experimento dura 50 segundos y después dice 54. El costo del arco aparece como 1.500 millones de euros y después como 15.500 millones; el primer valor parece el correcto. Akímov muere, según el video, «esa misma noche» que Právik (11 de mayo), y Toptunov cuatro días después. Varias cifras del video quedan sin verificar: la dosis de Ignatenko («más de 100 rems»), la cantidad de ómnibus (1.125) y que Pikálov haya muerto de cáncer. El párrafo [08:44] omite quién amenazó a Toptunov; se entiende que fue Diátlov.",
+  "status": "resuelto",
+  "status_note": "Briujánov, Fomín y Diátlov fueron condenados a 10 años en 1987. El video sostiene que eran chivos expiatorios: ningún diseñador del RBMK fue juzgado.",
+  "mentioned_people": [
+   {
+    "name": "Mijaíl Gorbachov",
+    "context": "secretario general del PCUS; habló del accidente 18 días después"
+   },
+   {
+    "name": "Mariano Grondona",
+    "context": "periodista argentino que entrevistó a Gorbachov"
+   }
+  ]
+ }
+}

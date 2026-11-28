@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "video_id": "kpUqL4AKqb8",
+  "video_title": "Historias Innecesarias: ¿Quien carajo es D.B Cooper?",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f83ebd544550a7e0",
+  "transcript_words": 1378,
+  "seconds": 16.1,
+  "cost_usd_list": null,
+  "input_tokens": 4297,
+  "output_tokens": 816,
+  "extracted_at": "2026-11-26T21:53:38"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro aéreo de D. B. Cooper",
+  "category": "crimen",
+  "summary": "En 1971, un hombre que se hizo llamar Dan Cooper secuestró un avión, exigió dinero y paracaídas, y luego saltó desde la aeronave. El FBI investigó durante décadas, pero no logró determinar su identidad ni si sobrevivió.",
+  "start": {
+   "value": "1971-11-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "24 de noviembre de 1971, el Boeing 727-100 salía de Portland a Seattle."
+   }
+  },
+  "end": {
+   "value": "2016-07-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "07:06",
+    "quote": "El 12 de julio de 2016 el FBI anunciaba que daban por cerrado el caso."
+   }
+  },
+  "end_label": "cierre de la investigación del FBI",
+  "places": [
+   {
+    "name": "Aeropuerto Internacional de Portland",
+    "region": "Oregón",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Aeropuerto Internacional de Seattle-Tacoma",
+    "region": "Washington",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Río Columbia",
+    "region": "Washington",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Reno",
+    "region": "Nevada",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "D. B. Cooper",
+    "role": "secuestrador del avión, conocido durante el secuestro como Dan Cooper",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Le dice que su nombre es Dan Cooper."
+    }
+   },
+   {
+    "name": "Florence Schaffner",
+    "role": "azafata que recibió la nota y comunicó las exigencias del secuestrador",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Florence Schaffner, una azafata de 23 años."
+    }
+   },
+   {
+    "name": "William Scott",
+    "role": "capitán del avión secuestrado",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Le pidió a Florence que le comunique los requisitos al piloto William Scott."
+    }
+   },
+   {
+    "name": "Brian Ingram",
+    "role": "niño que encontró parte del dinero del rescate junto al río Columbia",
+    "evidence": {
+     "t": "06:05",
+     "quote": "Un chico de 8 años llamado Brian Ingram encontró seis mil dólares."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción parece confundir la ruta inicial: se escucha «Portland a Seattle» y luego «a las 17:45 aterriza en Seattle», pero el nombre del aeropuerto está deformado como «sitel». El apellido de Florence se reconoce como Schaffner, aunque la transcripción solo conserva «captar».",
+  "status": "sin_resolver",
+  "status_note": "El FBI cerró la investigación en 2016, pero la identidad de Cooper y su destino siguen sin esclarecerse.",
+  "mentioned_people": []
+ }
+}

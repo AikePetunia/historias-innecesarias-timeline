@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "video_id": "pMJwhjtclbM",
+  "video_title": "Historias Innecesarias: Cary Stayner",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f9467471d1f042a6",
+  "transcript_words": 1964,
+  "seconds": 19.9,
+  "cost_usd_list": null,
+  "input_tokens": 5344,
+  "output_tokens": 2606,
+  "extracted_at": "2026-11-26T20:17:22"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los asesinatos de Yosemite cometidos por Cary Stayner",
+  "category": "crimen",
+  "summary": "A principios de 1999, varias turistas y una trabajadora fueron brutalmente asesinadas en las inmediaciones del Parque Nacional Yosemite. La investigación reveló que el culpable era el empleado de mantenimiento de un motel local, hermano de un niño secuestrado que había sido un héroe nacional años atrás.",
+  "start": {
+   "value": "1999-02-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:03",
+    "quote": "el 15 de febrero de 1999 cuando carry steiner cometió su primer crimen conocido en el Cedar lodge"
+   }
+  },
+  "end": {
+   "value": "2001-12-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "11:49",
+    "quote": "finalmente el 12 de diciembre de 2001 carry steiner fue sentenciado a muerte por ese caso"
+   }
+  },
+  "end_label": "sentencia a muerte",
+  "places": [
+   {
+    "name": "Cedar Lodge, Parque Nacional Yosemite",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Merced",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Cary Stayner",
+    "role": "asesino en serie",
+    "evidence": {
+     "t": "05:03",
+     "quote": "el 15 de febrero de 1999 cuando carry steiner cometió su primer crimen conocido en el Cedar lodge su lugar de trabajo"
+    }
+   },
+   {
+    "name": "Steven Stayner",
+    "role": "hermano de Cary, secuestrado en 1972 y rescatista de otro niño",
+    "evidence": {
+     "t": "00:00",
+     "quote": "llegó al mundo su hermano menor Steven gregory steiner"
+    }
+   },
+   {
+    "name": "Kenneth Parnell",
+    "role": "secuestrador y abusador de Steven Stayner",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Murphy quien había sido influenciado por Kenneth parnell un hombre con antecedentes problemáticos"
+    }
+   },
+   {
+    "name": "Timothy White",
+    "role": "niño secuestrado por Parnell y rescatado por Steven Stayner",
+    "evidence": {
+     "t": "02:01",
+     "quote": "el 14 de febrero de 1980 parnel secuestró a otro niño Timothy White de 5 años"
+    }
+   },
+   {
+    "name": "Carol Sund",
+    "role": "turista asesinada en el Cedar Lodge",
+    "evidence": {
+     "t": "05:35",
+     "quote": "Se acercó a la habitación de tres turistas Carol Sun su hija Julie de 15 años y Silvina peloso"
+    }
+   },
+   {
+    "name": "Juli Sund",
+    "role": "víctima asesinada, hija de Carol Sund",
+    "evidence": {
+     "t": "05:35",
+     "quote": "Carol Sun su hija Julie de 15 años y Silvina peloso una joven Argentina de 16 años"
+    }
+   },
+   {
+    "name": "Silvina Peloso",
+    "role": "turista argentina asesinada en el Cedar Lodge",
+    "evidence": {
+     "t": "05:35",
+     "quote": "Silvina peloso una joven Argentina de 16 años amiga de Julie que estaba de visita"
+    }
+   },
+   {
+    "name": "Joie Ruth Armstrong",
+    "role": "naturalista del Parque Yosemite asesinada por Cary Stayner",
+    "evidence": {
+     "t": "07:40",
+     "quote": "el 21 de julio de 1999 carry volvió a actuar esta vez su víctima fue Joey ru Armstrong una joven naturalista de 26 años"
+    }
+   },
+   {
+    "name": "José Peloso",
+    "role": "padre de Silvina Peloso",
+    "evidence": {
+     "t": "10:48",
+     "quote": "estaba José peloso el padre de Silvina quien no pudo contener su ira y trató de agredir a steiner"
+    }
+   },
+   {
+    "name": "Irving Edward Murphy",
+    "role": "cómplice de Kenneth Parnell en el secuestro de Steven Stayner",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Steven regresaba de la escuela cuando un hombre llamado Irving Edward Murphy lo abordó en la calle"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Secuestro y escape de Steven Stayner (1972-1980)",
+    "relation": "El secuestro infantil del hermano menor de Cary y su posterior impacto mediático y familiar condicionaron la infancia y salud mental del asesino.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "el 4 de diciembre de 1972 cuando carry tenía 11 años y Steven Solo siete ocurrió el evento que cambiaría para siempre el destino de los steiner"
+    }
+   }
+  ],
+  "doubts": "Nombres fonéticamente deformados por los subtítulos automáticos: 'carry steiner' es Cary Stayner, 'kinet/kenneth parnel' es Kenneth Parnell, 'jost me/jm/J smite' es Yosemite, 'Carol Sun / Julie Sun / Julie Sound' son Carol y Juli Sund, 'Joey ru' es Joie Ruth Armstrong.",
+  "status": "resuelto",
+  "status_note": "Cary Stayner confesó los cuatro homicidios y fue condenado a muerte en diciembre de 2001, pena suspendida de ejecución por una moratoria decretada en California en 2019.",
+  "mentioned_people": [
+   {
+    "name": "Gavin Newsom",
+    "context": "gobernador de California que decretó en 2019 una moratoria sobre la pena de muerte"
+   },
+   {
+    "name": "Jerry Stayner",
+    "context": "tío de Cary con quien vivió en 1990 y que fue hallado muerto de un disparo"
+   }
+  ]
+ }
+}

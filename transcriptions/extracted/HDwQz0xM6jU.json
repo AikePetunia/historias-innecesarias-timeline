@@ -1,0 +1,222 @@
+{
+ "meta": {
+  "video_id": "HDwQz0xM6jU",
+  "video_title": "Historias Innecesarias: Masacre de Utoya - Anders Behring Breivik",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d81e1ecaac7d7f55",
+  "transcript_words": 3751,
+  "seconds": 33.8,
+  "cost_usd_list": 0.1916444,
+  "input_tokens": 61850,
+  "output_tokens": 3969,
+  "extracted_at": "2026-11-26T19:33:04"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Atentados de Oslo y masacre de Utøya (Anders Behring Breivik)",
+  "category": "crimen",
+  "summary": "Un ultranacionalista noruego pasó años radicalizándose en foros de extrema derecha y escribiendo un extenso manifiesto. Detonó un coche bomba en el complejo de gobierno de Oslo para distraer a la policía. Después, disfrazado de policía, atacó el campamento de las juventudes laboristas en la isla de Utøya. El video repasa su infancia, cómo preparó el ataque, las fallas del operativo policial, el juicio y lo que pasó con él en prisión.",
+  "start": {
+   "value": "2011-07-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "08:41",
+    "quote": "A las 15:17 del viernes 22 de julio de 2011, Anders estacionó su furgoneta frente al complejo gubernamental de Oslo."
+   }
+  },
+  "end": {
+   "value": "2012-08-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "19:45",
+    "quote": "el 24 de agosto de 2012, el tribunal lo declaró culpable de terrorismo y homicidio premeditado y fue condenado a 21 años de prisión."
+   }
+  },
+  "end_label": "fallo",
+  "places": [
+   {
+    "name": "Isla de Utøya",
+    "region": "Buskerud",
+    "country": "Noruega",
+    "main": true
+   },
+   {
+    "name": "Complejo gubernamental (Regjeringskvartalet), Oslo",
+    "region": "Oslo",
+    "country": "Noruega",
+    "main": false
+   },
+   {
+    "name": "Rena",
+    "region": "Hedmark",
+    "country": "Noruega",
+    "main": false
+   },
+   {
+    "name": "Praga",
+    "region": "Bohemia",
+    "country": "República Checa",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Anders Behring Breivik",
+    "role": "autor de la bomba en Oslo y de la masacre de Utøya",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Anders Bering Bravik nació en Oslo el 13 de febrero de 1979."
+    }
+   },
+   {
+    "name": "Wenche Behring Breivik",
+    "role": "madre del atacante, enfermera, con quien convivía",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Su madre Wen Chevering era enfermera"
+    }
+   },
+   {
+    "name": "Jens Breivik",
+    "role": "padre del atacante, diplomático, sin contacto con él desde 2005",
+    "evidence": {
+     "t": "01:02",
+     "quote": "su padre Jens era diplomático."
+    }
+   },
+   {
+    "name": "Monica Bøsei",
+    "role": "organizadora del campamento, primera víctima en la isla",
+    "evidence": {
+     "t": "10:12",
+     "quote": "disparó contra Mónica Bosei, una de las organizadoras del campamento"
+    }
+   },
+   {
+    "name": "Trond Berntsen",
+    "role": "guardia de seguridad asesinado en Utøya",
+    "evidence": {
+     "t": "10:42",
+     "quote": "Luego mató a Trond Bernstein, un guardia de seguridad que intentó acercarse."
+    }
+   },
+   {
+    "name": "Adrian Pracon",
+    "role": "sobreviviente al que Breivik decidió no matar; testigo en el juicio",
+    "evidence": {
+     "t": "18:14",
+     "quote": "fortelle hvorfor han sparte Adrian Prakon."
+    }
+   },
+   {
+    "name": "Gro Harlem Brundtland",
+    "role": "ex primera ministra que Breivik quería decapitar; se había ido de Utøya horas antes",
+    "evidence": {
+     "t": "18:14",
+     "quote": "esperaba decapitar a la ex primera ministra Gro Harlem Bruntland si hubiera estado allí"
+    }
+   },
+   {
+    "name": "Jens Stoltenberg",
+    "role": "primer ministro laborista; respondió al atentado pidiendo más democracia",
+    "evidence": {
+     "t": "15:40",
+     "quote": "James Toltenberg, primer ministro y miembro del partido laborista"
+    }
+   },
+   {
+    "name": "Ina Rangønes Libak",
+    "role": "sobreviviente que después lideró las juventudes laboristas",
+    "evidence": {
+     "t": "21:48",
+     "quote": "In Alibach, por ejemplo, que sobrevivió escondiéndose, llegó a liderar las juventudes laboristas años después."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Manifiesto «2083: Una declaración de independencia europea», 1518 páginas, enviado a más de 1000 direcciones",
+    "evidence": {
+     "t": "06:39",
+     "quote": "El texto tenía 1518 páginas y era una mezcla de manifiesto ideológico, manual militar y diario personal."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Video de 12 minutos subido a YouTube antes del ataque",
+    "evidence": {
+     "t": "08:41",
+     "quote": "subió un video de 12 minutos a YouTube donde aparecía armado"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "77 muertos: 8 por la bomba en Oslo y 69 en Utøya; el peor atentado de la historia moderna de Noruega",
+    "evidence": {
+     "t": "13:24",
+     "quote": "El saldo total fue de 77 muertos. ocho por la bomba Oslo y 69 en la isla."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Condena a 21 años de prisión (pena máxima en Noruega), prorrogable indefinidamente",
+    "evidence": {
+     "t": "19:45",
+     "quote": "condenado a 21 años de prisión. La pena máxima en Noruega"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Récord de participación en el campamento laborista de Utøya tras el atentado, más de 1000 jóvenes",
+    "evidence": {
+     "t": "22:19",
+     "quote": "más de 1000 jóvenes han vuelto a la isla noruega de Utoya"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Explosión en el puerto de Beirut (2020)",
+    "relation": "La causó el mismo compuesto, nitrato de amonio, que Breivik compró en cantidad para fabricar la bomba de Oslo.",
+    "self_reference": true,
+    "evidence": {
+     "t": "05:08",
+     "quote": "Es el mismo compuesto que años más tarde causaría la devastadora explosión en el puerto de Beirut"
+    }
+   },
+   {
+    "subject": "Atentado de Oklahoma City (1995)",
+    "relation": "Breivik usó esa bomba como modelo para armar el coche bomba de Oslo.",
+    "self_reference": true,
+    "evidence": {
+     "t": "05:38",
+     "quote": "tomando como modelo la utilizada en el atentado de Oklahoma en 1995"
+    }
+   },
+   {
+    "subject": "Atentados de Christchurch (2019) - Brenton Tarrant",
+    "relation": "Tarrant citó a Breivik como su gran inspiración y llegó a comunicarse con sus seguidores.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:17",
+     "quote": "al australiano Brenton Tarrant, autor de una masacre en 2019, quien citó a Bravy como su gran inspiración"
+    }
+   },
+   {
+    "subject": "Atentado de Hanau (2020)",
+    "relation": "El atacante de Hanau, en Alemania, veneraba a Breivik.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:48",
+     "quote": "Lo mismo con el atacante de Anau en Alemania en 2020, quien lo veneraba."
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma el apellido del atacante de varias formas: «Veting Bravy», «Bering Bravik», «Brevik», «Bravy». Lo normalicé como Anders Behring Breivik. Otras correcciones: «Wen Chevering» = Wenche Behring; «Mónica Bosei» = Monica Bøsei; «Trond Bernstein» = Trond Berntsen; «James Toltenberg» = Jens Stoltenberg; «Bravic Geofarm» = Breivik Geofarm; «Anau» = Hanau; «In Alibach» = Ina Rangønes Libak (deducido, no seguro). La región de Utøya (Buskerud) y la de Rena (Hedmark) salen de conocimiento propio. Hay una posible contradicción: el video dice que en 2009 vendió una empresa y que «en 2011» alquiló la granja. Además dice que compró 6 toneladas de fertilizante, pero que la bomba tenía cerca de una tonelada.",
+  "status": "resuelto",
+  "status_note": "Lo condenaron en 2012 a 21 años prorrogables. En 2022 le negaron la libertad condicional y sigue preso en aislamiento.",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "meta": {
+  "video_id": "ITeFy6M6vuU",
+  "video_title": "Historias Innecesarias: Children of God - David Berg",
+  "model": "qwen3.8-max",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ca6b6c0371a477e6",
+  "transcript_words": 1722,
+  "seconds": 9.0,
+  "cost_usd_list": null,
+  "input_tokens": 5303,
+  "output_tokens": 1410,
+  "extracted_at": "2026-11-26T21:45:05"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La secta Niños de Dios, de David Berg, y los allanamientos en Argentina",
+  "category": "crimen",
+  "summary": "David Berg fundó en 1969 en California el culto Niños de Dios, una secta que predicaba el sexo libre como mandato divino y reclutaba seguidores con métodos de prostitución religiosa. La familia Phoenix, con el pequeño Joaquin entre sus hijos, vivió varios años en la comunidad en Venezuela antes de abandonarla. En 1993 el juez Roberto Marquevich ordenó siete allanamientos en Argentina que rescataron a 268 menores, pero la causa se desvaneció y los acusados quedaron en libertad.",
+  "start": {
+   "value": "1969",
+   "precision": "año",
+   "evidence": {
+    "t": "00:32",
+    "quote": "en el 1969 enojado con su credo por haberlo expulsado crea su propio culto los niños de dios"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "California",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Pilar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Barcelona",
+    "region": "Cataluña",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Portugal",
+    "region": "",
+    "country": "Portugal",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "David Berg",
+    "role": "fundador y líder máximo de la secta Niños de Dios",
+    "evidence": {
+     "t": "00:00",
+     "quote": "david vert era un pastor protestante que en el 1960 en eeuu había sido expulsado de su propia iglesia"
+    }
+   },
+   {
+    "name": "Roberto Marquevich",
+    "role": "juez federal que ordenó los allanamientos en Argentina y la captura internacional de Berg",
+    "evidence": {
+     "t": "05:11",
+     "quote": "el juez roberto marquevich ordenó siete allanamientos en distintos puntos del país"
+    }
+   },
+   {
+    "name": "Joaquin Phoenix",
+    "role": "actor que de niño fue integrante de la secta junto a su familia en Venezuela",
+    "evidence": {
+     "t": "04:10",
+     "quote": "uno de esos hijos era el ahora actor joaquin phoenix"
+    }
+   },
+   {
+    "name": "Abigail Barry",
+    "role": "exmiembro de la secta que denunció el maltrato y la negación de atención médica",
+    "evidence": {
+     "t": "08:14",
+     "quote": "una chica que fue miembro de esta secta abigail barry contó que por una infección tuvieron que extirparle las trompas de falopio"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Más de 3.300 cartas de David Berg que funcionaban como biblia de la secta",
+    "evidence": {
+     "t": "01:36",
+     "quote": "con las cartas de modo que fueron casi unas 3.300 escribió la biblia de su iglesia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Siete allanamientos en 1993 y 268 menores rescatados en Argentina",
+    "evidence": {
+     "t": "05:43",
+     "quote": "en total en todos los ordenamientos la justicia argentina rescató a 268 menores"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Familia Manson (1969)",
+    "relation": "El video compara el nombre que eligió Berg para su secta con el de la secta de Charles Manson.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:32",
+     "quote": "el mismo nombre que la secta de manson y el mismo nombre que la secta de ann hamilton"
+    }
+   },
+   {
+    "subject": "Caso de la secta en España, Francia y Australia (años 90)",
+    "relation": "Allanamientos simultáneos en otros países que rescataron a menores víctimas de la misma secta.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:14",
+     "quote": "la justicia española había rescatado a 22 chicos víctimas de la secta en barcelona"
+    }
+   }
+  ],
+  "doubts": "La transcripción deforma varios nombres: 'david vert'/'david berg'/'deivid berg' (David Berg), 'la hb' parece referirse al VIH/sida, 'flaherty fishing'/'free art y phising' probablemente sea 'flirty fishing'. No queda claro el año exacto en que la familia Phoenix llegó a Venezuela ni cuándo se fue; el video dice 'en el 77' pero luego 'para la década del 90'. Tampoco se precisa el año de las denuncias de las hijas y la nieta de Berg. El nombre 'abigail barry' podría estar mal transcripto.",
+  "status": "impune",
+  "status_note": "La causa en Argentina no pudo probar la prostitución de menores y los acusados quedaron en libertad a los tres meses; Berg murió en 1994 sin ser detenido.",
+  "mentioned_people": [
+   {
+    "name": "Ann Hamilton",
+    "context": "actriz mencionada por el nombre de la secta de la película en la que actuó"
+   }
+  ]
+ }
+}

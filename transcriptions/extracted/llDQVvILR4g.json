@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "video_id": "llDQVvILR4g",
+  "video_title": "La HUELGA en DISNEY",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b365b7f388883de4",
+  "transcript_words": 869,
+  "seconds": 24.3,
+  "cost_usd_list": null,
+  "input_tokens": 3906,
+  "output_tokens": 3243,
+  "extracted_at": "2026-11-26T20:49:03"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La huelga de animadores de Disney de 1941",
+  "category": "historia",
+  "summary": "En 1941, los dibujantes de Walt Disney iniciaron una huelga histórica tras el despido de decenas de empleados que buscaban afiliarse a un sindicato. El conflicto paralizó la producción del largometraje Dumbo y sumó protestas públicas creativas junto con presiones de otros gremios. Finalmente, la empresa cedió y firmó un acuerdo que duplicó salarios y reconoció la representación gremial.",
+  "start": {
+   "value": "1941",
+   "precision": "año",
+   "evidence": {
+    "t": "01:00",
+    "quote": "Para 1941 la mayoría de los trabajadores de otros estudios de animación [...] ya se habían sindicalizados [...] y despidió a 30 personas [...] entraron en una huelga."
+   }
+  },
+  "end": {
+   "value": "1941-07-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:34",
+    "quote": "Recién el 28 de julio de 1941, cinco semanas después de que haya empezado la huelga, se llegó a un acuerdo y se les aumentó el sueldo a todos los trabajadores."
+   }
+  },
+  "end_label": "acuerdo laboral",
+  "places": [
+   {
+    "name": "Estudios Disney",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Walt Disney",
+    "role": "dueño del estudio de animación",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Walt Disney dijo: '¿quieren un sindicato? Ok', y despidió a 30 personas que se habían unido a este sindicato."
+    }
+   },
+   {
+    "name": "Art Babbitt",
+    "role": "animador despedido y referente de la huelga",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Uno de esos despedidos era Art Babbitt, que había hecho personajes incluso para Blancanieves, y eso desató la furia."
+    }
+   },
+   {
+    "name": "Gunther Lessing",
+    "role": "abogado de Disney",
+    "evidence": {
+     "t": "02:34",
+     "quote": "Llevaron una réplica enorme de una guillotina en donde había un muñeco que imitaba al abogado de Disney, Gunther Lessing."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Blancanieves y los siete enanitos (1937)",
+    "evidence": {
+     "t": "00:00",
+     "quote": "En 1937 se estrenó Blancanieves, que fue la película más taquillera de ese año y además era el primer largometraje animado."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Dumbo (1941)",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Y todo este quilombo mientras Dumbo estaba a mitad de su producción, y Dumbo en ese entonces era la película que los iba a rescatar de los fracasos anteriores."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Historia del elefante Jumbo",
+    "relation": "Es la historia real que inspiró la película Dumbo, cuya producción se vio interrumpida por la huelga.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:04",
+     "quote": "Dumbo es una película que no solo está basada en una historia tristísima que ya conté en otro video, sino que además tuvo un trasfondo bastante heavy mientras se hacía."
+    }
+   }
+  ],
+  "doubts": "El subtitulado transcribe 'gangster lessing' por Gunther Lessing, y 'flyers estudios' por Fleischer Studios. La provincia/estado de California no se explicita en el relato pero corresponde a la sede de los estudios.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

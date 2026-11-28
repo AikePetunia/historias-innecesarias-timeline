@@ -1,0 +1,235 @@
+{
+ "meta": {
+  "video_id": "ZlQq8cTOhnI",
+  "video_title": "Historias Innecesarias: Julius y Ethel Rosenberg - Los espías del átomo",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d75253e9333fd779",
+  "transcript_words": 1732,
+  "seconds": 34.6,
+  "cost_usd_list": 0.1556324,
+  "input_tokens": 56961,
+  "output_tokens": 4124,
+  "extracted_at": "2026-11-26T19:34:18"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Julius y Ethel Rosenberg, los espías del átomo",
+  "category": "historia",
+  "summary": "En plena Guerra Fría, una cadena de confesiones que arrancó con el físico Klaus Fuchs terminó señalando al matrimonio neoyorquino Rosenberg como parte de una red que habría pasado secretos de la bomba atómica a la Unión Soviética. La acusación se apoyó sobre todo en el testimonio de David Greenglass, hermano de Ethel. Los dos fueron juzgados y condenados a muerte. Décadas después, documentos desclasificados y confesiones posteriores cambiaron la forma de ver el caso, sobre todo el de ella.",
+  "start": {
+   "value": "1950-07-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:35",
+    "quote": "Julius Rosenberg fue detenido el 17 de julio de 1950 y Ettel el 11 de agosto."
+   }
+  },
+  "end": {
+   "value": "1953-06-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 19 de junio de 1953, en la prisión de Sining Sing, un matrimonio estadounidense fue ejecutado en la silla eléctrica."
+   }
+  },
+  "end_label": "ejecución",
+  "places": [
+   {
+    "name": "Prisión de Sing Sing",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Laboratorio de Los Álamos",
+    "region": "Nuevo México",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Cementerio Wellwood",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Julius Rosenberg",
+    "role": "acusado de espionaje atómico para la URSS, condenado y ejecutado",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Julius Rosenberg murió primero."
+    }
+   },
+   {
+    "name": "Ethel Rosenberg",
+    "role": "esposa de Julius, acusada de tipear los documentos, condenada y ejecutada",
+    "evidence": {
+     "t": "03:03",
+     "quote": "También acusó a su propia hermana, Etel, esposa de Julius, de haber tipeado esos documentos."
+    }
+   },
+   {
+    "name": "David Greenglass",
+    "role": "técnico del ejército en Los Álamos, hermano de Ethel y testigo clave de la acusación",
+    "evidence": {
+     "t": "04:35",
+     "quote": "La clave de la acusación fue el testimonio de David Gringlass"
+    }
+   },
+   {
+    "name": "Ruth Greenglass",
+    "role": "esposa de David Greenglass, participó pero no fue acusada",
+    "evidence": {
+     "t": "05:07",
+     "quote": "para salvar a su esposa, Ru, que también había participado, pero que no fue acusada."
+    }
+   },
+   {
+    "name": "Klaus Fuchs",
+    "role": "físico del Proyecto Manhattan arrestado en el Reino Unido cuya confesión inició la cadena de delaciones",
+    "evidence": {
+     "t": "02:03",
+     "quote": "un físico alemán llamado Klaus Futs fue arrestado en el Reino Unido."
+    }
+   },
+   {
+    "name": "Harry Gold",
+    "role": "mensajero de la red de espionaje que delató a David Greenglass",
+    "evidence": {
+     "t": "02:33",
+     "quote": "él mencionó a otro científico, Harry Gold. Y Gold, en busca de una pena menor, empezó a hablar."
+    }
+   },
+   {
+    "name": "Roy Cohn",
+    "role": "fiscal del juicio contra los Rosenberg",
+    "evidence": {
+     "t": "04:05",
+     "quote": "El fiscal Roy Kong, que años después se volvería famoso como mentor de Donald Trump"
+    }
+   },
+   {
+    "name": "Irving Kaufman",
+    "role": "juez del juicio contra los Rosenberg",
+    "evidence": {
+     "t": "04:35",
+     "quote": "el juez Irvin Kaufman, convencido de que tenía entre manos algo más grande"
+    }
+   },
+   {
+    "name": "Michael Meeropol",
+    "role": "hijo de los Rosenberg, impulsor de la campaña para exonerar a su madre",
+    "evidence": {
+     "t": "10:00",
+     "quote": "Michael y Robert Mirpool, comenzaron una campaña pública para limpiar el nombre de su madre."
+    }
+   },
+   {
+    "name": "Robert Meeropol",
+    "role": "hijo de los Rosenberg, impulsor de la campaña para exonerar a su madre",
+    "evidence": {
+     "t": "10:00",
+     "quote": "Michael y Robert Mirpool, comenzaron una campaña pública para limpiar el nombre de su madre."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Arresto y confesión de Klaus Fuchs (1950)",
+    "relation": "Su confesión llevó a Harry Gold, después a David Greenglass y por último a los Rosenberg.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:03",
+     "quote": "El 3 de febrero de 1950, un físico alemán llamado Klaus Futs fue arrestado en el Reino Unido."
+    }
+   },
+   {
+    "subject": "Primera prueba de la bomba atómica soviética (1949)",
+    "relation": "Disparó la búsqueda de los espías que habrían filtrado el secreto atómico.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:33",
+     "quote": "en 1949 los soviéticos lograron probar su primera bomba nuclear"
+    }
+   },
+   {
+    "subject": "Proyecto Venona",
+    "relation": "Sus archivos, desclasificados en los años 90, mostraron que Julius colaboró con la inteligencia soviética con el alias Liberal y no mencionan a Ethel.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:14",
+     "quote": "Estados Unidos desclasificó parte del proyecto Benona y entre esos archivos aparecieron"
+    }
+   },
+   {
+    "subject": "Proyecto Manhattan",
+    "relation": "Fuchs y Greenglass trabajaron en él, y de ahí salió la información nuclear que se filtró.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:03",
+     "quote": "Había trabajado en el proyecto Manhattan, el"
+    }
+   },
+   {
+    "subject": "Comité de Actividades Antiestadounidenses y macartismo",
+    "relation": "La persecución anticomunista creó el clima que condicionó el juicio.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:02",
+     "quote": "el Congreso creó el Comité de Actividades Antiestadounidenses"
+    }
+   }
+  ],
+  "doubts": "La fecha de la ejecución se contradice: al principio dice 19 de junio de 1953 y más adelante 19 de julio de 1953. Tomé el 19 de junio, que coincide con el registro histórico. El video dice que los hijos tenían 16 años al quedar huérfanos; según el registro histórico tenían unos 10 y 6, así que puede ser un error del video o del subtitulado. También dice que Harry Gold era científico, cuando en realidad era químico y correo de la red. Nombres corregidos del subtitulado: «Sining Sing» = Sing Sing, «Futs/Futch» = Fuchs, «Gringlass/Greas» = Greenglass, «Roy Kong» = Roy Cohn, «Huber» = Hoover, «Mirpool» = Meeropol, «Wilwood» = Wellwood, «J. Paul Sartre» = Jean-Paul Sartre. La frase de 2001 de Greenglass está cortada en la transcripción («había mentor»). Elegí como inicio el arresto de Julius en 1950; el juicio empezó en marzo de 1951 y el veredicto fue el 29 de marzo de 1951. El pedido de 2015 a Obama nunca fue aceptado.",
+  "status": "resuelto",
+  "status_note": "Los dos fueron condenados y ejecutados en 1953. Documentos posteriores confirman que Julius participó, pero Greenglass admitió en 2001 que había mentido sobre Ethel, y el pedido de exoneración de sus hijos nunca fue aceptado.",
+  "mentioned_people": [
+   {
+    "name": "J. Edgar Hoover",
+    "context": "director del FBI durante la cacería anticomunista"
+   },
+   {
+    "name": "J. Robert Oppenheimer",
+    "context": "director del Proyecto Manhattan"
+   },
+   {
+    "name": "Donald Trump",
+    "context": "Roy Cohn fue después su mentor"
+   },
+   {
+    "name": "Jean-Paul Sartre",
+    "context": "criticó el caso"
+   },
+   {
+    "name": "Pablo Picasso",
+    "context": "firmó una carta de repudio"
+   },
+   {
+    "name": "Albert Einstein",
+    "context": "le escribió a Truman pidiendo clemencia"
+   },
+   {
+    "name": "Harry S. Truman",
+    "context": "presidente de EE.UU. al que le escribió Einstein"
+   },
+   {
+    "name": "Dwight D. Eisenhower",
+    "context": "presidente de EE.UU. que no frenó la ejecución"
+   },
+   {
+    "name": "Barack Obama",
+    "context": "presidente al que en 2015 le pidieron exonerar a Ethel"
+   }
+  ]
+ }
+}

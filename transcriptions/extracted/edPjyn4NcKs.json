@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "video_id": "edPjyn4NcKs",
+  "video_title": "Historias Innecesarias: Los hermanos Leguina y Marcelo Torrico",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fb16417d7318b820",
+  "transcript_words": 3832,
+  "seconds": 20.8,
+  "cost_usd_list": null,
+  "input_tokens": 8162,
+  "output_tokens": 2679,
+  "extracted_at": "2026-11-26T20:15:02"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El crimen de los hermanos Leguina",
+  "category": "crimen",
+  "summary": "En mayo de 1998, dos hermanos de 9 y 7 años fueron interceptados y secuestrados en Salta camino a la escuela. Tras una semana de búsqueda, sus cuerpos fueron hallados con signos de violencia, abuso y consumo forzado de cocaína, desatando una investigación que culminó con la captura y condena de Marcelo Torrico y su cómplice.",
+  "start": {
+   "value": "1998-05-04",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 4 de mayo de 1998 no parecía ser un día atípico en la vida de Melanie y Octavio Leguina, dos hermanos de 9 y 7 años, respectivamente."
+   }
+  },
+  "end": {
+   "value": "1999-12-10",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:48",
+    "quote": "En el juicio a Torrico y Brandán que terminó el 10 de diciembre de 1999, la justicia estableció que los dos secuestradores torturaron a los chicos"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Salta",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "La Silleta",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Avellaneda",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Melanie Leguina",
+    "role": "víctima, niña de 9 años secuestrada, abusada y asesinada",
+    "evidence": {
+     "t": "00:00",
+     "quote": "El 4 de mayo de 1998 no parecía ser un día atípico en la vida de Melanie y Octavio Leguina, dos hermanos de 9 y 7 años"
+    }
+   },
+   {
+    "name": "Octavio Leguina",
+    "role": "víctima, niño de 7 años secuestrado y asesinado",
+    "evidence": {
+     "t": "00:00",
+     "quote": "El 4 de mayo de 1998 no parecía ser un día atípico en la vida de Melanie y Octavio Leguina, dos hermanos de 9 y 7 años"
+    }
+   },
+   {
+    "name": "Marcelo Torrico",
+    "role": "coautor material del doble secuestro, abuso y homicidio, condenado a prisión perpetua",
+    "evidence": {
+     "t": "07:11",
+     "quote": "Finalmente, una testigo de identidad reservada fue la primera en ponerle nombre propio al horror de los leguina, Marcelo Torrico."
+    }
+   },
+   {
+    "name": "Ariel Esteban Brandán",
+    "role": "cómplice de Marcelo Torrico en el crimen, condenado a prisión perpetua",
+    "evidence": {
+     "t": "07:11",
+     "quote": "apenas tres quedaron seriamente comprometidas con el crimen. Eran Ariel Esteban Brandán y dos hombres de apellido Rivero y Bayón."
+    }
+   },
+   {
+    "name": "Miguel Ángel Leguina",
+    "role": "padre de las víctimas",
+    "evidence": {
+     "t": "01:02",
+     "quote": "La familia leuina estaba compuesta en 1998 por Miguel Ángel y María Rosa, que en aquel entonces tenían 36 y 37 años y sus nueve hijos."
+    }
+   },
+   {
+    "name": "María Rosa Leguina",
+    "role": "madre de las víctimas",
+    "evidence": {
+     "t": "01:02",
+     "quote": "La familia leuina estaba compuesta en 1998 por Miguel Ángel y María Rosa, que en aquel entonces tenían 36 y 37 años y sus nueve hijos."
+    }
+   },
+   {
+    "name": "Aldo Sarabia",
+    "role": "juez de instrucción que ordenó la captura de Marcelo Torrico",
+    "evidence": {
+     "t": "08:13",
+     "quote": "Y aunque el juez Aldo Sarabia había pedido su captura a comienzos del 99, Torrico hizo vida normal hasta marzo."
+    }
+   },
+   {
+    "name": "Alberto Fleming",
+    "role": "juez que presidió el tribunal que condenó a Torrico y Brandán",
+    "evidence": {
+     "t": "13:19",
+     "quote": "El tribunal, presidido por Alberto Fleming, Susana Salico de Martínez, Antonio Morosini y la Secretaría de Ana Gloria Moya"
+    }
+   },
+   {
+    "name": "Ada Zunino",
+    "role": "jueza de garantías interviniente en los pedidos de libertad condicional de Torrico",
+    "evidence": {
+     "t": "19:57",
+     "quote": "La jueza de garantías Ada Unino, afirmó que la evaluación para una eventual liberación de Torrico demorará su posible liberación al menos un año más"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La jueza de garantías mencionada en 19:57 aparece en el subtitulado como 'Ada Unino', pero su nombre correcto es Ada Zunino. En 15:22 el narrador dice 'mayo de 2025' al hablar del presente del video, probablemente un error de dicción por mayo de 2024.",
+  "status": "resuelto",
+  "status_note": "Marcelo Torrico y Esteban Brandán fueron condenados a prisión perpetua el 10 de diciembre de 1999 por el doble crimen de los hermanos Leguina.",
+  "mentioned_people": [
+   {
+    "name": "Evelia de Puentes",
+    "context": "maestra voluntaria que acompañaba a los hermanos a la escuela"
+   },
+   {
+    "name": "David Flores",
+    "context": "psiquiatra que examinó a Marcelo Torrico"
+   },
+   {
+    "name": "Susana Salicio de Martínez",
+    "context": "jueza integrante del tribunal de juicio"
+   },
+   {
+    "name": "Antonio Morosini",
+    "context": "juez integrante del tribunal de juicio"
+   },
+   {
+    "name": "Ana Gloria Moya",
+    "context": "secretaria del tribunal de juicio"
+   },
+   {
+    "name": "Diego Enríquez",
+    "context": "compañero de celda con quien Torrico se fugó del penal de Villa Las Rosas en 2006"
+   },
+   {
+    "name": "Vicente Cordeyro",
+    "context": "exjefe de investigaciones de la policía de Salta que opinó sobre el perfil de Torrico"
+   }
+  ]
+ }
+}

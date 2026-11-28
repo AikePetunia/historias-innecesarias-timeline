@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "video_id": "ZqTvcqQf6A8",
+  "video_title": "Historias Innecesarias: ¿El futuro es vegetariano?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9e6d5a0e120e8aa3",
+  "transcript_words": 3760,
+  "seconds": 18.6,
+  "cost_usd_list": null,
+  "input_tokens": 7588,
+  "output_tokens": 1827,
+  "extracted_at": "2026-11-26T20:30:51"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "¿El futuro es vegetariano?",
+  "category": "ciencia",
+  "summary": "Análisis sobre el impacto ambiental, ético y de salud que genera el consumo masivo de carne a nivel global. Plantea los problemas de la ganadería industrial intensiva y explora alternativas de alimentación para el futuro como las dietas vegetarianas, la entomofagia y el desarrollo de carne cultivada en laboratorio.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "en la edición de hoy vamos a hablar sobre nuestra manera de comer Vamos a hablar de los carnívoros de los vegetarianos de los veganos"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "en la edición de hoy vamos a hablar sobre nuestra manera de comer"
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "video_id": "AfgRp3TWMu0",
+  "video_title": "Historias Innecesarias: Norma Penjerek - Caso sin resolver",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5620eec6db46b235",
+  "transcript_words": 2721,
+  "seconds": 23.1,
+  "cost_usd_list": null,
+  "input_tokens": 6361,
+  "output_tokens": 2869,
+  "extracted_at": "2026-11-26T20:32:20"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Norma Penjerek",
+  "category": "crimen",
+  "summary": "En 1962, una adolescente de 16 años desapareció en Buenos Aires durante una jornada de paro de transporte. El posterior hallazgo de un cuerpo mutilado desató un gigantesco escándalo policial, mediático y político alimentado por testimonios falsos, sin que el caso llegara a esclarecerse.",
+  "start": {
+   "value": "1962-05-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:31",
+    "quote": "Todo estuvo tranquilo hasta el 29 de mayo de 1962 ese frío día había paro de la CGT contra las políticas económicas del ministro Álvaro Alsogaray."
+   }
+  },
+  "end": {
+   "value": "1965",
+   "precision": "año",
+   "evidence": {
+    "t": "14:29",
+    "quote": "Todos los involucrados quedaron libres y fueron sobreseídos en 1963 y 1965."
+   }
+  },
+  "end_label": "sobreseimiento de los acusados",
+  "places": [
+   {
+    "name": "Flores",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Llavallol",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Florencio Varela",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Norma Mirtha Penjerek",
+    "role": "víctima desaparecida",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Norma Mirtha Penjerek nació en 1946, era la única hija de Clara Breitman... y Enrique Penjerek."
+    }
+   },
+   {
+    "name": "Enrique Penjerek",
+    "role": "padre de la víctima",
+    "evidence": {
+     "t": "02:02",
+     "quote": "A la medianoche totalmente desesperado Enrique Penjerek se dirigió a la comisaría y denunció que su hija había desaparecido."
+    }
+   },
+   {
+    "name": "Pedro Vecchio",
+    "role": "comerciante y concejal falsamente incriminado",
+    "evidence": {
+     "t": "07:45",
+     "quote": "Pedro Vecchio tenía 47 años era viudo y tenía dos hijas, era conocido en Florencio Varela por ser el dueño de La Preferida, una zapatería local."
+    }
+   },
+   {
+    "name": "María Mabel Sixti",
+    "role": "testigo que realizó falsas imputaciones",
+    "evidence": {
+     "t": "07:14",
+     "quote": "Apareció nueva información incriminatoria: había declarado María Mabel Sixti, una prostituta de 23 años de edad."
+    }
+   },
+   {
+    "name": "Alberto Garganta",
+    "role": "juez de la causa",
+    "evidence": {
+     "t": "06:44",
+     "quote": "La causa por homicidio recayó en el juzgado doctor Alberto Garganta en los tribunales de La Plata."
+    }
+   },
+   {
+    "name": "Carlos Garay",
+    "role": "médico forense de la primera autopsia",
+    "evidence": {
+     "t": "04:39",
+     "quote": "El descubrimiento dio paso a la investigación del forense Carlos Garay... La primera autopsia determinó que se trataba de una joven de unos 20 años de edad."
+    }
+   },
+   {
+    "name": "Antonio Lara",
+    "role": "médico forense de la segunda autopsia",
+    "evidence": {
+     "t": "05:42",
+     "quote": "Se llevó a cabo una segunda autopsia, esta vez el encargado fue el doctor Antonio Lara, de ese análisis se pudo rescatar una huella dactilar."
+    }
+   },
+   {
+    "name": "Laura Muzzio de Villano",
+    "role": "comerciante falsamente acusada de regentear una red de trata",
+    "evidence": {
+     "t": "08:17",
+     "quote": "De esa supuesta banda también formaba parte la dueña de una boutique de la misma localidad, Laura Muzzio de Villano."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Captura y ejecución de Adolf Eichmann (1960-1962)",
+    "relation": "La prensa difundió la hipótesis infundada de que la desaparición de Norma era una represalia nazi contra su padre por haber colaborado con el secuestro de Eichmann.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:51",
+     "quote": "Una nueva teoría que indicaba que el secuestro de Norma era una venganza contra su padre ya que él era un agente de inteligencia israelí... que había participado en los preparativos previos al secuestro del criminal de guerra nazi Adolf Eichmann."
+    }
+   }
+  ],
+  "doubts": "El reconocimiento de voz transcribió varios nombres fonéticamente: 'la vajol' por Llavallol, 'sixty' por Sixti (o Sixto), 'museo' por Muzzio, 'acho' por Atilio Penjerek.",
+  "status": "sin_resolver",
+  "status_note": "Los imputados fueron sobreseídos a mediados de los años sesenta y el destino de Norma Penjerek nunca se determinó.",
+  "mentioned_people": [
+   {
+    "name": "Álvaro Alsogaray",
+    "context": "ministro de Economía contra cuyas medidas se realizaba el paro general del día de la desaparición"
+   },
+   {
+    "name": "Bernardo Neustadt",
+    "context": "periodista que difundió la teoría que vinculaba el caso con el secuestro de Adolf Eichmann"
+   },
+   {
+    "name": "Adolf Eichmann",
+    "context": "jerarca nazi ejecutado en Israel días después de la desaparición de Penjerek"
+   }
+  ]
+ }
+}

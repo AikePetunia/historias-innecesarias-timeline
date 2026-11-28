@@ -1,0 +1,160 @@
+{
+ "meta": {
+  "video_id": "Y8wHqaORbXY",
+  "video_title": "Historias Innecesarias: El espía Eli Cohen / Kamel Amin Tsabet",
+  "model": "qwen3.8-max",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7d5cb5d07fdf16f4",
+  "transcript_words": 1611,
+  "seconds": 8.6,
+  "cost_usd_list": null,
+  "input_tokens": 5177,
+  "output_tokens": 1598,
+  "extracted_at": "2026-11-26T21:45:04"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El espía Eli Cohen en Damasco",
+  "category": "historia",
+  "summary": "Eli Cohen, un judío egipcio rechazado dos veces por el Mossad, fue reclutado en 1960 para infiltrarse en Siria. Se hizo pasar en Buenos Aires y luego en Damasco por el empresario sirio Kamel Amin Thaabet, ganó amistades en las altas esferas del poder y transmitió durante años información militar clave. Fue descubierto en 1965 con equipos soviéticos de detección de radio, juzgado y ahorcado públicamente; su cuerpo nunca fue devuelto.",
+  "start": {
+   "value": "1960",
+   "precision": "año",
+   "evidence": {
+    "t": "01:31",
+    "quote": "pero en 1960 todo cambio en la frontera la situación con siria era cada vez más tensa"
+   }
+  },
+  "end": {
+   "value": "1965",
+   "precision": "mes",
+   "evidence": {
+    "t": "06:38",
+    "quote": "llevarlo a juicio y colgarlo en la plaza central de damasco"
+   }
+  },
+  "end_label": "ejecución y ahorcamiento público en Damasco",
+  "places": [
+   {
+    "name": "Damasco",
+    "region": "",
+    "country": "Siria",
+    "main": true
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Alejandría",
+    "region": "",
+    "country": "Egipto",
+    "main": false
+   },
+   {
+    "name": "Altos del Golán",
+    "region": "",
+    "country": "Siria",
+    "main": false
+   },
+   {
+    "name": "Jerusalén",
+    "region": "",
+    "country": "Israel",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Eli Cohen",
+    "role": "espía israelí infiltrado en Siria bajo la identidad de Kamel Amin Thaabet",
+    "evidence": {
+     "t": "00:00",
+     "quote": "vamos a conocer la historia de un espía israelí que ha hecho cosas realmente significativas"
+    }
+   },
+   {
+    "name": "Nadia Majald",
+    "role": "esposa de Eli Cohen, judía iraquí",
+    "evidence": {
+     "t": "01:31",
+     "quote": "se casó con nadie más a lado una judía iraquí"
+    }
+   },
+   {
+    "name": "Amin al-Hafiz",
+    "role": "coronel y agregado militar sirio en Buenos Aires, luego presidente de Siria y amigo íntimo de Cohen",
+    "evidence": {
+     "t": "05:05",
+     "quote": "en 1963 el amigo que se había hecho en buenos aires amin al afis terminó siendo clave después de un golpe militar"
+    }
+   },
+   {
+    "name": "Maurice Cohen",
+    "role": "hermano de Eli Cohen, fuente sobre su lugar en la sucesión presidencial siria",
+    "evidence": {
+     "t": "06:38",
+     "quote": "según el hermano de él y mauritz joven al momento de ser descubierto el nombre de camela minsa bet era el tercero en la línea de sucesión"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "El espía (Netflix)",
+    "evidence": {
+     "t": "00:00",
+     "quote": "si ya viste la serie de netflix el espía es probable que conozcas parte de la historia de hoy"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "reloj Omega de Eli Cohen recuperado por el Mossad en 2016 tras una operación de 18 meses en Damasco",
+    "evidence": {
+     "t": "08:10",
+     "quote": "durante 18 meses llevaron a cabo una operación compleja en damasco para recuperar el reloj de él"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "monumento en honor a Eli Cohen en Jerusalén",
+    "evidence": {
+     "t": "08:40",
+     "quote": "el y tiene un monumento en su honor en jerusalén"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Guerra de los Seis Días (1967)",
+    "relation": "La información transmitida por Cohen, y según la leyenda los eucaliptos plantados como guía, habrían sido decisivos para los bombardeos israelíes de 1967.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:09",
+     "quote": "israel- usando esos árboles como guía pudo bombardear y destruir fácilmente la mayoría de las bases sirias durante la guerra de los seis días"
+    }
+   },
+   {
+    "subject": "Red de espionaje israelí en Egipto desmantelada en 1954",
+    "relation": "Cohen trabajó en esa red en Alejandría y fue expulsado de Egipto cuando las autoridades la desmantelaron.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:31",
+     "quote": "comenzó a trabajar en la red de espionaje israelí en ese país hasta que en 1954 las autoridades egipcias la desmantelaron"
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma varios nombres: 'carmela min sabes' / 'camela minsa bet' / 'kamel' por Kamel Amin Thaabet; 'amin el have is' / 'amin al afis' / 'a minar a fish' por Amin al-Hafiz; 'nadie más a lado' por Nadia Majald; 'mauritz joven' por Maurice Cohen (el nombre no está claro). 'el isr a israel' en 00:31 parece ser 'el 8 de febrero de 1957 llegó a Israel'. No se precisa el mes de la detención (enero de 1965) ni la fecha exacta de la ejecución, que el video no da; por eso end queda en precisión 'mes'.",
+  "status": "resuelto",
+  "status_note": "Cohen fue juzgado y ejecutado en 1965; Siria sigue negándose a devolver sus restos.",
+  "mentioned_people": [
+   {
+    "name": "Papa Pablo VI",
+    "context": "figura internacional que pidió la liberación de Cohen"
+   }
+  ]
+ }
+}

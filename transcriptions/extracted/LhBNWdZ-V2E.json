@@ -1,0 +1,341 @@
+{
+ "meta": {
+  "video_id": "LhBNWdZ-V2E",
+  "video_title": "Historias Innecesarias: Cuando Guadalajara explotó",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1f59d3f8a4940a22",
+  "transcript_words": 4794,
+  "seconds": 52.5,
+  "cost_usd_list": 0.2349364,
+  "input_tokens": 20308,
+  "output_tokens": 5957,
+  "extracted_at": "2026-11-26T11:59:51"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Las explosiones de Guadalajara del 22 de abril de 1992",
+  "category": "catastrofe",
+  "summary": "Durante días, los vecinos del sector Reforma de Guadalajara denunciaron olor a gasolina en el drenaje y en el agua de las canillas. Las autoridades y Pemex hicieron mediciones y aun así decidieron no evacuar. Una fuga del poliducto de Pemex, causada por la corrosión de una tubería de agua mal instalada, llenó de vapores un colector que estaba taponado por las obras de la línea 2 del tren ligero. El video reconstruye la cadena de negligencias, la serie de explosiones que destruyó kilómetros de calles, el número de víctimas que nunca se aclaró y cómo el proceso judicial terminó sin ningún responsable.",
+  "start": {
+   "value": "1992-04-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Guadalajara, México, miércoles 22 de abril de 1992."
+   }
+  },
+  "end": {
+   "value": "1994-01-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "21:57",
+    "quote": "el 28 de enero de 1994 un juez federal sobreseyó la causa entera."
+   }
+  },
+  "end_label": "sobreseimiento de la causa penal",
+  "places": [
+   {
+    "name": "Sector Reforma, Guadalajara",
+    "region": "Jalisco",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Cruce de Calzada Independencia y Calzada Aldama",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Calle Gante y 20 de Noviembre",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Planta de almacenamiento de Pemex La Nogalera",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Fraccionamiento Álamo Industrial",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Calle Sierra Morena, colonia Independencia",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Palacio de Gobierno de Jalisco",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Hospital Civil de Guadalajara",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José Trinidad López Rivas",
+    "role": "director de bomberos de Guadalajara; aseguró en conferencia de prensa que no hacía falta evacuar",
+    "evidence": {
+     "t": "21:26",
+     "quote": "el mayor José Trinidad López Rivas, jefe de bomberos de Guadalajara"
+    }
+   },
+   {
+    "name": "Alejandra Xanic von Bertrab",
+    "role": "reportera del diario Siglo XXI que publicó la nota de advertencia esa mañana; luego Premio Nacional de Periodismo",
+    "evidence": {
+     "t": "09:43",
+     "quote": "una reportera llamada Alejandra Xanic, cerraba su nota sobre la alarma de los vecinos"
+    }
+   },
+   {
+    "name": "Diego Petersen Farah",
+    "role": "reportero del diario Siglo XXI que presenció las mediciones del día anterior",
+    "evidence": {
+     "t": "08:41",
+     "quote": "Diego Peterson, reportero del diario Siglo XXI"
+    }
+   },
+   {
+    "name": "Lilia Ruiz Chávez",
+    "role": "sobreviviente, pasajera de la ruta 333 a la que le amputaron una pierna; fundadora y presidenta de la Asociación 22 de Abril",
+    "evidence": {
+     "t": "11:16",
+     "quote": "viaja Liliana Ruiz Chávez, de 39 años"
+    }
+   },
+   {
+    "name": "Sonia del Carmen Solórzano",
+    "role": "sobreviviente de un camión donde murió la mayoría de los pasajeros",
+    "evidence": {
+     "t": "11:16",
+     "quote": "viaja Sonia del Carmen Solórzano, de 19 años, secretaria"
+    }
+   },
+   {
+    "name": "Micaela Morales",
+    "role": "sobreviviente que quedó sepultada con la columna fracturada",
+    "evidence": {
+     "t": "12:17",
+     "quote": "Micaela Morales estaba visitando a su madre con su hija en brazos"
+    }
+   },
+   {
+    "name": "Humberto Romano",
+    "role": "niño sobreviviente de 11 años cuya madre murió",
+    "evidence": {
+     "t": "12:17",
+     "quote": "Humberto Romano, de 11 años, estaba en su casa cuando el techo se derrumbó"
+    }
+   },
+   {
+    "name": "Ricardo González Jaramillo",
+    "role": "bombero muerto durante el rescate",
+    "evidence": {
+     "t": "12:48",
+     "quote": "Ricardo González Jaramillo, Rubén Mercado Gómez"
+    }
+   },
+   {
+    "name": "Rubén Mercado Gómez",
+    "role": "bombero muerto durante el rescate",
+    "evidence": {
+     "t": "12:48",
+     "quote": "Ricardo González Jaramillo, Rubén Mercado Gómez"
+    }
+   },
+   {
+    "name": "Guillermo Cosío Vidaurri",
+    "role": "gobernador de Jalisco; acusado de apurar la remoción de escombros y forzado a pedir licencia",
+    "evidence": {
+     "t": "14:19",
+     "quote": "al gobernador de Jalisco, Guillermo Cosío Vidaurri"
+    }
+   },
+   {
+    "name": "Carlos Salinas de Gortari",
+    "role": "presidente de México; visitó la zona y le exigió a la PGR un dictamen en 72 horas",
+    "evidence": {
+     "t": "15:20",
+     "quote": "le exigió a la Procuraduría General de la República un dictamen en 72 horas"
+    }
+   },
+   {
+    "name": "Ignacio Morales Lechuga",
+    "role": "procurador general de la República; presentó el dictamen y luego declaró que no había responsabilidad penal de Pemex",
+    "evidence": {
+     "t": "17:51",
+     "quote": "el procurador Ignacio Morales Lechuga cumplió el plazo de las 72 horas"
+    }
+   },
+   {
+    "name": "Enrique Dau Flores",
+    "role": "alcalde de Guadalajara, detenido por la tragedia y después exonerado",
+    "evidence": {
+     "t": "20:24",
+     "quote": "el alcalde Enrique Dau Flores, que llevaba apenas semanas en el cargo"
+    }
+   },
+   {
+    "name": "Mario Rivas Souza",
+    "role": "médico forense de Jalisco que supervisó las autopsias de 208 cuerpos",
+    "evidence": {
+     "t": "16:20",
+     "quote": "el Dr. Mario Rivas Souza, decano de la medicina forense de Jalisco"
+    }
+   },
+   {
+    "name": "José Morales Doria",
+    "role": "ingeniero de la aceitera La Central, a la que Pemex culpó primero",
+    "evidence": {
+     "t": "19:23",
+     "quote": "el ingeniero José Morales Doria, de la aceitera La Central"
+    }
+   },
+   {
+    "name": "Modesto Barros",
+    "role": "periodista de Radio Metrópoli que informó sobre la fuga el día anterior",
+    "evidence": {
+     "t": "20:55",
+     "quote": "Como Modesto Barros"
+    }
+   },
+   {
+    "name": "Santoyo Ornelas",
+    "role": "ingeniero de Pemex entrevistado en la calle Gante el día anterior",
+    "evidence": {
+     "t": "21:26",
+     "quote": "al ingeniero Santoyo Ornela le dije"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Premio Nacional de Periodismo 1992 a Alejandra Xanic por la cobertura de las explosiones",
+    "evidence": {
+     "t": "25:00",
+     "quote": "ganó el Premio Nacional de Periodismo en 1992 por esa cobertura"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Premio Pulitzer 2013 a Alejandra Xanic por la investigación sobre los sobornos de Walmart en México",
+    "evidence": {
+     "t": "25:00",
+     "quote": "en 2013, ganó el Premio Pulitzer por destapar los sobornos de Walmart en México"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Expediente de más de 32.000 fojas en 71 tomos sin ningún responsable",
+    "evidence": {
+     "t": "22:28",
+     "quote": "más de 32,000 fojas repartidas en 71 tomos y ni un solo responsable"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Monumento Estela contra el Olvido y misa anual en la capilla 22 de Abril",
+    "evidence": {
+     "t": "26:00",
+     "quote": "hay un monumento que se llama Estela contra el Olvido"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Explosión en el drenaje de la calle Sierra Morena, Guadalajara (1983)",
+    "relation": "Antecedente de una explosión de combustible en el drenaje de la ciudad, citada por los técnicos que en 1991 advirtieron el riesgo de tocar los colectores",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:07",
+     "quote": "El 25 de marzo de 1983, una explosión de combustible en el drenaje reventó la calle Sierra Morena"
+    }
+   },
+   {
+    "subject": "Explosiones de San Juanico (1984)",
+    "relation": "Tragedia anterior con Pemex en la que también hubo vecinos que olieron gas y autoridades que no evacuaron, el mismo patrón que en Guadalajara",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:39",
+     "quote": "llegaron las explosiones de San Juanico, tema que ya tiene su propio video en este canal"
+    }
+   },
+   {
+    "subject": "Terremoto de Ciudad de México (1985)",
+    "relation": "Dio origen a los Topos, el grupo de voluntarios que participó en el rescate en Guadalajara",
+    "self_reference": true,
+    "evidence": {
+     "t": "12:48",
+     "quote": "el terremoto que azotó Ciudad de México en 1985, tema ya tratado en otro video de este canal"
+    }
+   },
+   {
+    "subject": "Asesinato del cardenal Juan Jesús Posadas Ocampo (1993)",
+    "relation": "El cardenal había apoyado a las familias damnificadas; su asesinato fue uno de los golpes que llevaron a la caída del PRI en Jalisco",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:28",
+     "quote": "el asesinato del Cardenal Posadas Ocampo en el 93, quien había apoyado mucho a las familias"
+    }
+   },
+   {
+    "subject": "Negociación del Tratado de Libre Comercio de América del Norte (1992)",
+    "relation": "El video plantea que la negociación del tratado y el valor simbólico de Pemex explican por qué se exculpó a la petrolera",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:57",
+     "quote": "Con el Tratado de Libre Comercio a meses de firmarse y Pemex como símbolo de la soberanía nacional"
+    }
+   },
+   {
+    "subject": "Elección de Alberto Cárdenas como gobernador de Jalisco (1995)",
+    "relation": "Primera alternancia en Jalisco, que el video atribuye en parte a la indignación por la tragedia",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:58",
+     "quote": "en febrero de 1995, Alberto Cárdenas ganó la gubernatura con más del 52% de los votos"
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice \"Diego Peterson\" y se corrigió a Diego Petersen. A la reportera la nombra como \"Alejandra Xanic\" y \"Alexandra Xanic\"; el apellido von Bertrab no aparece en el video y se agregó por conocimiento propio. A la sobreviviente la llama \"Liliana Ruiz Chávez\" en un momento y \"Lilia Ruiz Chávez\" en otro. \"Baidurri\" es Cosío Vidaurri. \"Santoyo Ornela\" probablemente sea Ornelas. El nombre del tercer bombero muerto está cortado (\"Raibel\"). El horario no coincide: primero dice que las tapas saltaron a las 9:50 y después que fue a las 10:00. Las cifras de muertos varían: oficialmente entre 206 y 212, unos 252 según fuentes internacionales y hasta un millar según organizaciones de damnificados. En el fragmento de archivo se escucha \"Sierra Madre\" en lugar de Sierra Morena.",
+  "status": "impune",
+  "status_note": "La PGR concluyó que la tragedia pudo evitarse, pero los nueve detenidos salieron bajo fianza, en 1994 un juez sobreseyó la causa y Pemex nunca admitió culpa ni pidió disculpas.",
+  "mentioned_people": [
+   {
+    "name": "Luis Donaldo Colosio",
+    "context": "acompañó a Salinas en la visita a Guadalajara"
+   },
+   {
+    "name": "Fidel Castro",
+    "context": "asistió a la Cumbre Iberoamericana de Guadalajara en 1991"
+   },
+   {
+    "name": "Juan Carlos I",
+    "context": "rey de España, asistió a la Cumbre Iberoamericana de 1991"
+   },
+   {
+    "name": "Alberto Cárdenas Jiménez",
+    "context": "ganó la gobernación de Jalisco en 1995, primera alternancia"
+   },
+   {
+    "name": "Aristóteles Sandoval",
+    "context": "gobernador de Jalisco de quien Dau Flores fue mano derecha"
+   }
+  ]
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "meta": {
+  "video_id": "R3efXy4zEEo",
+  "video_title": "Historias Innecesarias: TITA y RHODESIA - La Verdad",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e3ee16ee9bdf5e50",
+  "transcript_words": 2853,
+  "seconds": 13.5,
+  "cost_usd_list": null,
+  "input_tokens": 6352,
+  "output_tokens": 1518,
+  "extracted_at": "2026-11-26T20:18:07"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El origen falso del mito de Tita y Rhodesia",
+  "category": "curiosidad",
+  "summary": "Durante años circuló como real una historia de amor trágica que explicaba la creación de las galletitas Tita y Rhodesia y el supuesto asesinato de su fundador. Sin embargo, todo se trató de un invento ideado por dos amigos entrerrianos en 2007 como un chiste literario y político que los medios terminaron dando por verídico.",
+  "start": {
+   "value": "2007",
+   "precision": "año",
+   "evidence": {
+    "t": "04:08",
+    "quote": "La inventamos creo una noche de algún verano del 2007 en un auto perdido en la profundidad de la provincia de Entre Ríos junto a algunos amigos."
+   }
+  },
+  "end": {
+   "value": "2024-12",
+   "precision": "mes",
+   "evidence": {
+    "t": "15:26",
+    "quote": "Que tengan una muy feliz Navidad y un espectacular 2025. Este fue un año caótico y terriblemente agotador."
+   }
+  },
+  "end_label": "desmentida pública del mito",
+  "places": [
+   {
+    "name": "Gualeguay",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Paraná",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ricardo Bordato",
+    "role": "coautor del mito e imagen involuntaria de Edelmiro Rhodesia",
+    "evidence": {
+     "t": "03:36",
+     "quote": "Soy Ricardo Bordato, soy abogado especialista en derecho laboral, soy nacido y criado en Gualeguay, Entre Ríos."
+    }
+   },
+   {
+    "name": "Indalecio Carboni",
+    "role": "coautor del mito y redactor de la biografía apócrifa en Fotolog y Taringa",
+    "evidence": {
+     "t": "04:08",
+     "quote": "Soy Indalecio Carboni, soy médico. Bueno, con mi gran amigo Riri formamos parte de esta historia."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Tita y Rhodesia (primer video de Historias Innecesarias, 2018)",
+    "relation": "Fue el video fundacional del canal que dio notoriedad masiva a la historia falsa creada por Ricardo e Indalecio.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:34",
+     "quote": "Al poco tiempo migré el contenido a YouTube por consejo de Paulina Cocina, empezó a funcionar muy bien [...] y acá estamos 6 años después festejando los 2 millones de suscriptores."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Paulina Cocina",
+    "context": "Aconseja a Damián Kuc llevar sus historias de Instagram a YouTube"
+   },
+   {
+    "name": "Julio Cobos",
+    "context": "Vicepresidente que votó en contra de la resolución 125 durante el contexto político de 2008"
+   },
+   {
+    "name": "Cristina Fernández de Kirchner",
+    "context": "Mencionada por la fórmula presidencial que integraba con Cobos"
+   },
+   {
+    "name": "Juan Domingo Perón",
+    "context": "Figura histórica cuya biografía inspiró satíricamente la vida inventada de Edelmiro Rhodesia"
+   },
+   {
+    "name": "Jorge Luis Borges",
+    "context": "Escritor citado por su cuento sobre la biografía de Tadeo Isidoro Cruz que inspiró el juego ficcional"
+   },
+   {
+    "name": "Santiago Maratea",
+    "context": "Influencer a quien el presentador vio contando la historia en redes sociales"
+   }
+  ]
+ }
+}

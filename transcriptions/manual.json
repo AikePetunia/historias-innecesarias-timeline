@@ -1,0 +1,27 @@
+{
+ "SvoIFswooKA": {
+  "title": "El ¿accidente? de Carlos Menem Jr",
+  "cat": "crimen",
+  "start": "1995-03-15",
+  "precision": "dia",
+  "place": "San Nicolás",
+  "region": "Provincia de Buenos Aires",
+  "people": [
+   {
+    "name": "Carlos Menem Jr",
+    "role": "víctima"
+   },
+   {
+    "name": "Carlos Menem",
+    "role": "presidente de la Nación, padre de la víctima"
+   },
+   {
+    "name": "Carlos Villafuerte Ruso",
+    "role": "juez de la causa"
+   }
+  ],
+  "summary": "La caída del helicóptero en el que murió el hijo del presidente. ¿Accidente o atentado?",
+  "verify": true,
+  "verifyNote": "El video tiene restricción de edad y no se pudo bajar su transcripción. La fecha viene de fuera del canal."
+ }
+}

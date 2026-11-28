@@ -1,0 +1,18 @@
+---
+// Caja de búsqueda y filtros dentro de la página. La maneja scripts/search.js.
+import "../styles/searchbar.css";
+---
+<div class="msearch isearch">
+  <div class="searchbox" role="search">
+    <svg class="lupa" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <div class="sb-chips" id="sb-chips"></div>
+    <input id="search" type="search" placeholder="Buscar por título o año" autocomplete="off" enterkeyhint="search" aria-label="Buscar por título o año" />
+    <span class="sb-n" id="search-n" hidden></span>
+  <button type="button" class="sb-clear" id="search-clear" aria-label="Borrar búsqueda y filtros" title="Borrar búsqueda y filtros" hidden>✕</button>
+    <button type="button" class="sb-filters" id="filters-btn" aria-expanded="false" aria-controls="filters" title="Agregar filtros">
+      <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="lbl">Filtros</span> <span class="count" id="filters-count" hidden>0</span>
+    </button>
+  </div>
+  <div class="filters" id="filters" hidden role="dialog" aria-label="Filtros"><div id="filters-body"></div></div>
+</div>

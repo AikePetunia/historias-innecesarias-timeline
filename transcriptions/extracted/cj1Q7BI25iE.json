@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "video_id": "cj1Q7BI25iE",
+  "video_title": "Historias Innecesarias: Las hamacas de Firmat",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b649421d278bb3e0",
+  "transcript_words": 6704,
+  "seconds": 20.3,
+  "cost_usd_list": null,
+  "input_tokens": 11351,
+  "output_tokens": 2376,
+  "extracted_at": "2026-11-26T20:18:28"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Las hamacas de Firmat",
+  "category": "curiosidad",
+  "summary": "En junio de 2007, una hamaca de una plaza en la localidad santafesina de Firmat comenzó a oscilar sola, desatando una ola de misterio y teorías paranormales. La viralización atrajo a miles de curiosos, medios de alcance nacional e incluso investigadores internacionales que intentaron desentrañar el origen del fenómeno.",
+  "start": {
+   "value": "2007-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:30",
+    "quote": "Este misterio se origina en junio de 2007 cuando un adolescente, Fabián, quien vivía frente a la plaza Manuel Belgrano en Firmat, Santa Fe, notó que una de las hamacas del lugar se movía sola."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "44:13",
+    "quote": "Si el culpable era el viento, un fantasma o simplemente el deseo humano de creer en algo extraordinario o paranormal, eso ya casi no importa."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Plaza Manuel Belgrano, Firmat",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Fabián",
+    "role": "Adolescente que grabó el primer video de la hamaca en movimiento",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Un adolescente, Fabián, quien vivía frente a la plaza Manuel Belgrano en Firmat, Santa Fe, notó que una de las hamacas del lugar se movía sola. El joven documentó el hecho con la filmadora familiar."
+    }
+   },
+   {
+    "name": "José Norberto Pellegrini",
+    "role": "Fundador del Diario Firmat y divulgador del fenómeno apodado 'el hamacólogo'",
+    "evidence": {
+     "t": "01:00",
+     "quote": "José Norberto Pellegrini, fundador de Diario Firmat, fue uno de los primeros en prestar especial atención al hecho y es un nombre que repetiremos mucho a lo largo del video."
+    }
+   },
+   {
+    "name": "Antonio Laseras",
+    "role": "Parapsicólogo consultado por la televisión para analizar el fenómeno con péndulos y brújulas",
+    "evidence": {
+     "t": "16:31",
+     "quote": "El especialista consultado, Antonio Laseras, quien analizó el desgaste de las hamacas... luego un péndulo radiestésico se encargó de demostrar lo que para Antonio serían las energías de una muerte violenta."
+    }
+   },
+   {
+    "name": "Mario Barreiro",
+    "role": "Realizador aficionado que grabó un informe presencial en la plaza durante los primeros meses del fenómeno",
+    "evidence": {
+     "t": "03:32",
+     "quote": "Uno de los primeros en documentarlo por su cuenta fue el usuario Mario Barreiro, que el 8 de agosto de 2007 junto a Nico, Franquito y la vaca Lola fueron a Firmat para grabar un informe."
+    }
+   },
+   {
+    "name": "Ivana Romero",
+    "role": "Periodista y escritora oriunda de Firmat que documentó el caso",
+    "evidence": {
+     "t": "37:27",
+     "quote": "En 2014 la periodista y escritora oriunda de Firmat Ivana Romero publicó el libro Las hamacas de Firmat."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Las hamacas de Firmat (2014)",
+    "evidence": {
+     "t": "37:27",
+     "quote": "En 2014 la periodista y escritora oriunda de Firmat Ivana Romero publicó el libro Las hamacas de Firmat."
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Canción sobre las hamacas de Firmat de Torcasa (2014)",
+    "evidence": {
+     "t": "37:57",
+     "quote": "Finalizando ese año Torcasa sacó una canción respecto a la hamaca, hablando de inmortalidad, de un chico que quiere jugar."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Mirtha Legrand",
+    "context": "Conductora de televisión que comentó el fenómeno durante sus emisiones de verano desde Mar del Plata"
+   },
+   {
+    "name": "Samuel Chiche Gelblung",
+    "context": "Periodista y conductor de Impacto Chiche, programa que envió cronistas e hizo réplicas para explicar el caso"
+   }
+  ]
+ }
+}

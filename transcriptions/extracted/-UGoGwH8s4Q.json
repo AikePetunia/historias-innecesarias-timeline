@@ -1,0 +1,309 @@
+{
+ "meta": {
+  "video_id": "-UGoGwH8s4Q",
+  "video_title": "Historias Innecesarias: Islas Malvinas",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d4737c55b8fc46c9",
+  "transcript_words": 8927,
+  "seconds": 50.5,
+  "cost_usd_list": null,
+  "input_tokens": 15716,
+  "output_tokens": 7268,
+  "extracted_at": "2026-11-26T20:16:49"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Guerra de Malvinas",
+  "category": "historia",
+  "summary": "Recorrido histórico sobre la disputa de soberanía por las Islas Malvinas centrado en el conflicto bélico de 1982 impulsado por la última dictadura militar argentina. Analiza el desarrollo de las operaciones navales y terrestres frente a Gran Bretaña, el contraste entre la propaganda oficial y la realidad en el frente, y el posterior proceso de desmalvinización y desamparo hacia los excombatientes.",
+  "start": {
+   "value": "1982-04-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "18:19",
+    "quote": "La Operación Rosario, ejecutada el 2 de abril de 1982, fue la puesta en marcha del plan de recuperación de las Malvinas, impulsado por la junta militar..."
+   }
+  },
+  "end": {
+   "value": "1982-06-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "44:46",
+    "quote": "Finalmente, el 14 de junio de 1982, el general Mario Benjamín Menéndez, gobernador militar de las islas, firmó la rendición ante el comandante británico Jeremy Moore..."
+   }
+  },
+  "end_label": "rendición",
+  "places": [
+   {
+    "name": "Islas Malvinas",
+    "region": "Islas del Atlántico Sur",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Puerto Argentino",
+    "region": "Islas del Atlántico Sur",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Islas Georgias del Sur",
+    "region": "Islas del Atlántico Sur",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Leopoldo Fortunato Galtieri",
+    "role": "dictador y presidente de facto de Argentina durante la guerra",
+    "evidence": {
+     "t": "16:47",
+     "quote": "En Argentina gobernaba Leopoldo Fortunato Galtieri."
+    }
+   },
+   {
+    "name": "Margaret Thatcher",
+    "role": "primera ministra del Reino Unido durante el conflicto",
+    "evidence": {
+     "t": "16:47",
+     "quote": "En las islas británicas, la primera ministra Margaret Tcher, se consolidaba como una líder dura y conservadora..."
+    }
+   },
+   {
+    "name": "Mario Benjamín Menéndez",
+    "role": "gobernador militar argentino de las Islas Malvinas",
+    "evidence": {
+     "t": "21:56",
+     "quote": "...Galtieri nombraba Mario Benjamín Menéndez como titular del comando conjunto Malvinas, confiándole la defensa de las islas."
+    }
+   },
+   {
+    "name": "Jeremy Moore",
+    "role": "comandante de las fuerzas terrestres británicas que aceptó la rendición argentina",
+    "evidence": {
+     "t": "44:46",
+     "quote": "...el general Mario Benjamín Menéndez, gobernador militar de las islas, firmó la rendición ante el comandante británico Jeremy Moore..."
+    }
+   },
+   {
+    "name": "Alexander Haig",
+    "role": "secretario de Estado de Estados Unidos que intentó mediar diplomáticamente",
+    "evidence": {
+     "t": "17:48",
+     "quote": "Para intentar mediar en los primeros días de tensión, envió al secretario de Estado, Alexander Heike, en un intento de frenar la escalada..."
+    }
+   },
+   {
+    "name": "Constantino Davidoff",
+    "role": "empresario argentino cuyo desembarco comercial en Georgias del Sur detonó la escalada previa al conflicto",
+    "evidence": {
+     "t": "14:44",
+     "quote": "Todo comenzó cuando el empresario argentino Constantino Davidov desembarcó en las georgias junto a 41 trabajadores bajo su mando."
+    }
+   },
+   {
+    "name": "Miguel Fitzgerald",
+    "role": "piloto civil argentino que voló y aterrizó en Malvinas en 1964 para izar la bandera argentina",
+    "evidence": {
+     "t": "00:00",
+     "quote": "El 8 de septiembre de 1964, un avioneta irrumpió en el nublado horizonte de las Islas Malvinas... y de su interior descendió Miguel Fitgerald, un piloto argentino."
+    }
+   },
+   {
+    "name": "Luis Vernet",
+    "role": "primer comandante político y militar argentino en las Islas Malvinas designado en 1829",
+    "evidence": {
+     "t": "05:36",
+     "quote": "Para afianzar su soberanía, Argentina estableció una comandancia militar en 1829, nombrando a Luis Bernet como gobernador."
+    }
+   },
+   {
+    "name": "Antonio Rivero",
+    "role": "gaucho argentino que encabezó una sublevación contra la ocupación británica en 1833",
+    "evidence": {
+     "t": "08:10",
+     "quote": "Uno de esos intentos de resistencia ocurrió el 26 de agosto de 1833, cuando un grupo de gauchos y expescadores liderados por Antonio Rivero se sublevó contra las autoridades británicas..."
+    }
+   },
+   {
+    "name": "Edgardo Esteban",
+    "role": "excombatiente y autor del libro testimonial «Iluminados por el fuego»",
+    "evidence": {
+     "t": "54:29",
+     "quote": "La película basada en el libro homónimo de Edgardo Esteban, un excbatiente que relató en primera persona su experiencia en la guerra..."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Iluminados por el fuego (2005)",
+    "evidence": {
+     "t": "54:29",
+     "quote": "En términos sociales, el debate en torno a Malvinas tuvo un importante impulso en 2005 con el estreno de la película Iluminados por el fuego."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Iluminados por el fuego (Edgardo Esteban)",
+    "evidence": {
+     "t": "54:29",
+     "quote": "...basada en el libro homónimo de Edgardo Esteban, un excbatiente que relató en primera persona su experiencia en la guerra..."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Fuckland (2000)",
+    "evidence": {
+     "t": "55:32",
+     "quote": "Una referencia cinematográfica anterior, aunque con un enfoque completamente distinto, fue la película Facland, estrenada en el año 2000, filmada de manera clandestina en las Islas Malvinas."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Hundimiento del crucero ARA General Belgrano",
+    "relation": "Ataque con torpedos de un submarino nuclear británico fuera de la zona de exclusión que causó 323 bajas argentinas y clausuró las negociaciones de paz.",
+    "self_reference": false,
+    "evidence": {
+     "t": "33:49",
+     "quote": "El ataque ocurrió el 2 de mayo y murieron 323 tripulantes argentinos, convirtiéndolo en la mayor tragedia humana de toda guerra."
+    }
+   },
+   {
+    "subject": "Fondo Patriótico y programa especial «Las 24 horas de las Malvinas»",
+    "relation": "Teletón televisivo de mayo de 1982 conducido por Pinky y Cacho Fontana para recaudar donaciones destinadas a los soldados que nunca llegaron a su destino.",
+    "self_reference": true,
+    "evidence": {
+     "t": "38:05",
+     "quote": "El destino real de esas donaciones sigue siendo un tema oscuro de la historia argentina y un capítulo que será tratado en un próximo video."
+    }
+   },
+   {
+    "subject": "Juicio a las Juntas Militares (1985)",
+    "relation": "Juicio posterior a la recuperación democrática en el cual los jerarcas militares responsables de la dictadura y de la conducción de la guerra fueron juzgados y condenados.",
+    "self_reference": false,
+    "evidence": {
+     "t": "52:27",
+     "quote": "Con el triunfo de Raúl Alfonsín en 1983, el juicio a las juntas llevó a la condena de los principales responsables de la dictadura."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma varios nombres y términos: 'Fitgerald' y 'Fitgal' por Miguel Fitzgerald, 'Bernet' por Luis Vernet, 'Toucher' y 'Tcher' por Margaret Thatcher, 'Heike' y 'Heig' por Alexander Haig, 'Viñones' por Reynaldo Bignone, 'Lamidoso' por Basilio Lami Dozo, 'Tracno' por Satragno, y 'Facland' por la película Fuckland. Asimismo, en [01:01] y [02:03] transcribe '150' en lugar del año 1501/1502 respecto a Américo Vespucio.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Américo Vespucio",
+    "context": "Navegante al que se atribuye uno de los primeros avistamientos del archipiélago a inicios del siglo XVI."
+   },
+   {
+    "name": "Fernando de Magallanes",
+    "context": "Explorador portugués al servicio de la corona española cuya expedición cartografió las islas."
+   },
+   {
+    "name": "Carlos I de España",
+    "context": "Monarca español que financió la expedición de Magallanes."
+   },
+   {
+    "name": "John Davis",
+    "context": "Capitán naval inglés en cuyo viaje de 1592 Gran Bretaña funda su reclamo de descubrimiento."
+   },
+   {
+    "name": "Richard Hawkins",
+    "context": "Corsario y explorador inglés que pretendió bautizar las islas con su apellido hacia fines del siglo XVI."
+   },
+   {
+    "name": "Louis Antoine de Bougainville",
+    "context": "Navegante francés que en 1764 fundó Port Saint Louis en la isla Soledad."
+   },
+   {
+    "name": "Juan Manuel de Rosas",
+    "context": "Gobernador de Buenos Aires que propuso en el siglo XIX ceder reclamos insulares a cambio de saldar deuda externa."
+   },
+   {
+    "name": "Juan Carlos Onganía",
+    "context": "Dictador argentino que tomó el poder en 1966 y endureció la vía diplomática con Gran Bretaña."
+   },
+   {
+    "name": "Héctor José Cámpora",
+    "context": "Presidente argentino en 1973 que renunció para dar paso al retorno de Juan Domingo Perón."
+   },
+   {
+    "name": "Juan Domingo Perón",
+    "context": "Presidente argentino que gobernó hasta su fallecimiento en 1974."
+   },
+   {
+    "name": "María Estela Martínez de Perón",
+    "context": "Presidenta argentina derrocada por el golpe militar de 1976."
+   },
+   {
+    "name": "Ronald Reagan",
+    "context": "Presidente de los Estados Unidos durante la guerra de Malvinas."
+   },
+   {
+    "name": "Rex Hunt",
+    "context": "Gobernador colonial británico desalojado el 2 de abril de 1982."
+   },
+   {
+    "name": "Lidia «Pinky» Satragno",
+    "context": "Conductora de televisión al frente del programa benéfico «Las 24 horas de las Malvinas»."
+   },
+   {
+    "name": "Jorge «Cacho» Fontana",
+    "context": "Locutor y presentador del teletón benéfico de 1982."
+   },
+   {
+    "name": "Diego Armando Maradona",
+    "context": "Futbolista que realizó una donación económica millonaria para el fondo patriótico."
+   },
+   {
+    "name": "Augusto Pinochet",
+    "context": "Dictador de Chile que colaboró con las fuerzas británicas mediante espionaje y radares."
+   },
+   {
+    "name": "Juan Pablo II",
+    "context": "Sumo Pontífice católico que abogó por la paz y visitó Argentina en junio de 1982."
+   },
+   {
+    "name": "Reynaldo Bignone",
+    "context": "Último presidente de facto de la dictadura tras la renuncia de Galtieri."
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "context": "Presidente constitucional argentino electo en 1983."
+   },
+   {
+    "name": "Carlos Saúl Menem",
+    "context": "Presidente de la Nación que indultó a los comandantes de la junta militar en la década de 1990."
+   },
+   {
+    "name": "Jorge Isaac Anaya",
+    "context": "Almirante e integrante de la junta militar juzgado y condenado por la conducción de la guerra."
+   },
+   {
+    "name": "Basilio Lami Dozo",
+    "context": "Brigadier general de la Fuerza Aérea e integrante de la junta militar condenado por negligencia en el conflicto."
+   },
+   {
+    "name": "Fabián Stratas",
+    "context": "Actor y protagonista de la película argentina Fuckland."
+   }
+  ]
+ }
+}

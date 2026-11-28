@@ -1,0 +1,69 @@
+{
+ "meta": {
+  "video_id": "9qccV-ESrvg",
+  "video_title": "La ÉPOCA en la que te SOPLABAN HUMO...en el ANO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fa31bd8c2c9887c0",
+  "transcript_words": 558,
+  "seconds": 16.0,
+  "cost_usd_list": null,
+  "input_tokens": 3477,
+  "output_tokens": 1787,
+  "extracted_at": "2026-11-26T20:45:44"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Enemas de humo de tabaco en la medicina",
+  "category": "curiosidad",
+  "summary": "Repaso histórico sobre la creencia médica que atribuía propiedades protectoras y curativas al humo del tabaco frente a la teoría miasmática. Se describe cómo durante el siglo XVIII se popularizó en Europa la aplicación de enemas de humo con fuelles, utilizados principalmente en intentos de reanimación a víctimas de ahogamiento.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En la época del año 1600 aproximadamente estaba muy instalada una teoría de que todas las enfermedades se transmitían de persona a persona a través de la teoría miasmática."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "02:30",
+    "quote": "Al menos es una hermosa, concreta, concisa y directa historia para aprender que la medicina siempre está avanzando, puede llegar a tener errores, pero al menos hoy en día ya no nos soplan humo."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Europa",
+    "region": "",
+    "country": "Europa",
+    "main": true
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [
+   {
+    "subject": "John Snow y el brote de cólera de Broad Street (1854)",
+    "relation": "Investigación epidemiológica que permitió desmentir la teoría miasmática mencionada en el video.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:30",
+     "quote": "De eso hablé en el video sobre el verdadero John Snow allá bastante bastante tiempo."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "John Snow",
+    "context": "Médico inglés citado en relación con un video anterior del canal sobre la teoría miasmática."
+   }
+  ]
+ }
+}

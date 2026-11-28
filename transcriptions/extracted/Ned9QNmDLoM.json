@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "video_id": "Ned9QNmDLoM",
+  "video_title": "El COPYRIGHT del FELIZ CUMPLEAÑOS (Y del PAYASO PLIN PLIN)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "62dbfab82f406bbd",
+  "transcript_words": 1329,
+  "seconds": 18.1,
+  "cost_usd_list": null,
+  "input_tokens": 4445,
+  "output_tokens": 2299,
+  "extracted_at": "2026-11-26T20:46:03"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El copyright de Feliz Cumpleaños y El Payaso Plin Plin",
+  "category": "cultura",
+  "summary": "La historia detrás de los derechos de autor de la célebre melodía de 'Feliz cumpleaños', desde su origen escolar en Estados Unidos hasta su multimillonaria disputa con Warner y el posterior fallo judicial. En paralelo, se explora cómo en Argentina se adaptó como 'El payaso Plin Plin' y las dificultades que tuvo su creadora para registrarla.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:05",
+    "quote": "kentucky eeuu años mil 893 dos hermanas para ti y micro el gil eran maestras jardineras y crearon un libro con canciones para justamente sus alumnos"
+   }
+  },
+  "end": {
+   "value": "2015",
+   "precision": "año",
+   "evidence": {
+    "t": "04:06",
+    "quote": "un juez determinó en 2015 que la canción ya era de dominio público porque se habían pasado como 80 o no sé cuántos años de su creación"
+   }
+  },
+  "end_label": "fallo judicial",
+  "places": [
+   {
+    "name": "Kentucky",
+    "region": "Kentucky",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Patty Hill",
+    "role": "coautora de la melodía original",
+    "evidence": {
+     "t": "01:05",
+     "quote": "dos hermanas para ti y micro el gil eran maestras jardineras y crearon un libro con canciones para justamente sus alumnos"
+    }
+   },
+   {
+    "name": "Mildred Hill",
+    "role": "coautora de la melodía original",
+    "evidence": {
+     "t": "01:05",
+     "quote": "dos hermanas para ti y micro el gil eran maestras jardineras y crearon un libro con canciones para justamente sus alumnos"
+    }
+   },
+   {
+    "name": "Robert Coleman",
+    "role": "editor que publicó la canción con la letra modificada",
+    "evidence": {
+     "t": "01:35",
+     "quote": "así llegamos a 1924 cuando un tipo llamado robert coleman publicó la canción good morning chaval pero incluyendo esa pequeña variación de letras"
+    }
+   },
+   {
+    "name": "Jessica Hill",
+    "role": "hermana de las autoras que registró los derechos de autor",
+    "evidence": {
+     "t": "02:05",
+     "quote": "la tercera de las hermanas hill jessica decide registrar los derechos de autor de la canción"
+    }
+   },
+   {
+    "name": "Diana Edith Mónaco",
+    "role": "autora de la letra infantil de El payaso Plin Plin",
+    "evidence": {
+     "t": "04:36",
+     "quote": "toda esa tramos a legal le pasaba muy de cerca a una argentina esa es diana edith mónaco y cuando tenía 18 años mientras estudiaba para ser maestra jardinera tuvo que hacer un trabajo práctico"
+    }
+   },
+   {
+    "name": "Francis Ruggieri",
+    "role": "actor rosarino que interpretó al payaso Plin Plin",
+    "evidence": {
+     "t": "05:38",
+     "quote": "después aparece francés roger y a un actor rosarino que era quien encarnó al payaso plin plin y popularizó aún más la canción"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Récord Guinness a la canción más popular de la historia",
+    "evidence": {
+     "t": "07:10",
+     "quote": "incluso está en el record guinness por ser la canción más popular de la historia"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Dominio público y derechos de autor",
+    "relation": "Video previo del canal donde explica el concepto legal de dominio público, clave para entender el litigio por la canción.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:32",
+     "quote": "te recomiendo que si aún no viste el vídeo sobre el dominio público que hice hace unas semanitas lo veas porque acá pasa si llegas a entender un poco más todo esto"
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma los nombres: 'para ti y micro el gil' por Patty y Mildred Hill, 'francés roger y a' por Francis Ruggieri, y 'jaime lozano' por Jaime Altozano.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Jaime Altozano",
+    "context": "mencionado como autor de un video de YouTube sobre cómo reversionar el Feliz Cumpleaños para no infringir derechos"
+   },
+   {
+    "name": "Andrés Ciro Martínez",
+    "context": "hijo de la mujer que aconsejó a Diana Mónaco registrar El payaso Plin Plin ante SADAIC"
+   }
+  ]
+ }
+}

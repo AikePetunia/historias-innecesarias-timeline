@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "video_id": "-Zd3aiNWVo4",
+  "video_title": "Historias Innecesarias: Harold Holt, ministro perdido en el mar",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8e2bd7a16a1f945c",
+  "transcript_words": 1611,
+  "seconds": 20.7,
+  "cost_usd_list": null,
+  "input_tokens": 4912,
+  "output_tokens": 2514,
+  "extracted_at": "2026-11-26T20:20:17"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición de Harold Holt",
+  "category": "politica",
+  "summary": "En diciembre de 1967, el primer ministro australiano Harold Holt desapareció mientras nadaba en aguas peligrosas de Cheviot Beach. El hecho desató numerosas teorías conspirativas hasta que investigaciones forenses posteriores determinaron las causas de su muerte.",
+  "start": {
+   "value": "1967-12-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "17 de diciembre de 1967 playa de cheviot Victoria Australia una mañana Aparentemente normal se convertiría en uno de los días más enigmáticos"
+   }
+  },
+  "end": {
+   "value": "2017",
+   "precision": "año",
+   "evidence": {
+    "t": "08:47",
+    "quote": "Ya que en 2017 casi 50 años después de su desaparición el Departamento forense del Estado de Victoria concluyó oficialmente esta vez que ht pereció ahogado"
+   }
+  },
+  "end_label": "conclusión forense oficial",
+  "places": [
+   {
+    "name": "Playa de Cheviot, Portsea",
+    "region": "Victoria",
+    "country": "Australia",
+    "main": true
+   },
+   {
+    "name": "Melbourne",
+    "region": "Victoria",
+    "country": "Australia",
+    "main": false
+   },
+   {
+    "name": "Canberra",
+    "region": "Territorio de la Capital Australiana",
+    "country": "Australia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Harold Holt",
+    "role": "Primer ministro de Australia desaparecido en el mar",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Harold Holt el Primer Ministro del país desaparecería sin dejar rastro mientras nadaban las turbulentas aguas del estrecho de bas"
+    }
+   },
+   {
+    "name": "Alan Stewart",
+    "role": "Amigo de Holt y testigo presencial de su desaparición",
+    "evidence": {
+     "t": "04:10",
+     "quote": "incluso había convencido a un amigo para ir Alan Stewart y este se quedó en la orilla debido al intenso oaj él fue quien vio a Hold avanzar"
+    }
+   },
+   {
+    "name": "Marjorie Gillespie",
+    "role": "Vecina y acompañante de Holt en la playa el día del hecho",
+    "evidence": {
+     "t": "03:39",
+     "quote": "lo acompañaban otras cuatro personas entre ellas su vecina marjor y gespi a pesar de que el mar estaba inquieto"
+    }
+   },
+   {
+    "name": "John McEwen",
+    "role": "Viceprimer ministro que asumió de forma interina tras la desaparición",
+    "evidence": {
+     "t": "06:15",
+     "quote": "El viceprimer ministro John mckewin se convirtió en Primer Ministro interino y tres días después del anuncio se celebró el funeral"
+    }
+   },
+   {
+    "name": "Graeme Johnstone",
+    "role": "Forense estatal que revisó el caso en 2005",
+    "evidence": {
+     "t": "08:17",
+     "quote": "cuando el forense Estatal gre johnston tras estudiar toda la documentación sobre el caso concluyó en que lo más probable era que H se ahogara"
+    }
+   },
+   {
+    "name": "Sam Holt",
+    "role": "Hijo de Harold Holt",
+    "evidence": {
+     "t": "08:47",
+     "quote": "Sam Holt hijo de la víctima declaró a los medios locales que la conclusión del forense no había sorprendido a su familia"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Desastre aéreo de Canberra de 1940",
+    "relation": "Tragedia en la que murieron varios ministros, lo que forzó a Holt a dejar el frente de combate y volver a la política.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "tras un trágico accidente aéreo en canberra que cobró la vida de varios ministros el gobierno de Australia le reclamó para que volviese a centrarse en el servicio político"
+    }
+   }
+  ],
+  "doubts": "Varios nombres propios fueron deformados por los subtítulos automáticos: 'marjor y gespi' (Marjorie Gillespie), 'John mckewin' (John McEwen), 'gre johnston' (Graeme Johnstone), 'Arthur caldwell' (Arthur Calwell) y 'Lawrence kwell' (Lawrence Cartmill/Cartwell).",
+  "status": "resuelto",
+  "status_note": "La justicia forense dictaminó oficialmente que Harold Holt murió ahogado de forma accidental arrastrado por la corriente.",
+  "mentioned_people": [
+   {
+    "name": "Lyndon B. Johnson",
+    "context": "Presidente estadounidense que solicitó tropas australianas para la Guerra de Vietnam"
+   },
+   {
+    "name": "Arthur Calwell",
+    "context": "Rival político del Partido Laborista a quien Holt venció en 1966"
+   }
+  ]
+ }
+}

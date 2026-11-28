@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "video_id": "9XBWL1H3y_M",
+  "video_title": "Historias Innecesarias: Neonatal Cordoba - Brenda Aguero",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0248307c25138ead",
+  "transcript_words": 4131,
+  "seconds": 31.5,
+  "cost_usd_list": null,
+  "input_tokens": 8705,
+  "output_tokens": 4425,
+  "extracted_at": "2026-11-26T20:13:00"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Muertes de bebés en el Hospital Neonatal de Córdoba",
+  "category": "crimen",
+  "summary": "Entre marzo y junio de 2022, cinco recién nacidos fallecieron y otros ocho sufrieron descompensaciones críticas en el Hospital Materno Neonatal de Córdoba tras ser inoculados con potasio o insulina. Las sospechas recayeron sobre la enfermera Brenda Agüero y las autoridades sanitarias que demoraron la denuncia judicial. La causa derivó en un juicio masivo que condenó a la enfermera y a exfuncionarios del hospital y del ministerio.",
+  "start": {
+   "value": "2022-03-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:37",
+    "quote": "Todo empezó el 18 de marzo de 2022 con un caso que recién sería considerado sospechoso mucho tiempo después."
+   }
+  },
+  "end": {
+   "value": "2025-06-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "20:36",
+    "quote": "Finalmente, el 18 de junio de 2025, después de 57 días de audiencias, se conoció el veredicto."
+   }
+  },
+  "end_label": "fallo",
+  "places": [
+   {
+    "name": "Hospital Materno Neonatal Ministro Dr. Ramón Carrillo",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cárcel de Bouwer",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Brenda Agüero",
+    "role": "enfermera del hospital acusada de los ataques y condenada a prisión perpetua",
+    "evidence": {
+     "t": "21:36",
+     "quote": "Por mayoría de votos se condenó a Brenda Agüero a la pena de prisión perpetua."
+    }
+   },
+   {
+    "name": "Liliana Asís",
+    "role": "directora del Hospital Neonatal, condenada a 5 años de prisión por omisión e incumplimiento",
+    "evidence": {
+     "t": "02:39",
+     "quote": "La directora del hospital, Liliana Sis, quien llevaba en ese cargo 12 años, fue personalmente a ver al secretario de salud"
+    }
+   },
+   {
+    "name": "Alejandro Escudero Salama",
+    "role": "vicedirector administrativo del hospital e instructor sumariante interno, condenado a 5 años de prisión",
+    "evidence": {
+     "t": "04:11",
+     "quote": "le enviaron una nota formal a la directora SIS y al vicedirector administrativo, Alejandro Escudero Salama, pidiendo una reunión urgente."
+    }
+   },
+   {
+    "name": "Pablo Carvajal",
+    "role": "secretario de Salud de la provincia de Córdoba, condenado a 4 años de prisión",
+    "evidence": {
+     "t": "02:39",
+     "quote": "fue personalmente a ver al secretario de salud, Pablo Carvajal, y le pidió que cambiaran la marca de la vitamina K"
+    }
+   },
+   {
+    "name": "Diego Cardoso",
+    "role": "ministro de Salud de la provincia de Córdoba al momento de los hechos, absuelto en el juicio",
+    "evidence": {
+     "t": "07:15",
+     "quote": "Carvajal, por su parte, fue a hablar con el ministro Diego Cardoso, quien convocó a los abogados del ministerio."
+    }
+   },
+   {
+    "name": "Marta Gómez Flores",
+    "role": "jefa de Neonatología del hospital, condenada a 5 años de prisión",
+    "evidence": {
+     "t": "04:11",
+     "quote": "El 6 de mayo, la jefa de neonatología, Marta Gómez Flores, y la referente de seguridad del paciente, Adriana Morales, le enviaron una nota formal"
+    }
+   },
+   {
+    "name": "Adriana Luisa Morales",
+    "role": "coordinadora de Seguridad del Paciente del hospital, condenada a 5 años de prisión",
+    "evidence": {
+     "t": "04:11",
+     "quote": "y la referente de seguridad del paciente, Adriana Morales, le enviaron una nota formal a la directora SIS"
+    }
+   },
+   {
+    "name": "Francisco Luperi",
+    "role": "denunciante inicial ante la justicia y esposo de una anestesióloga del hospital",
+    "evidence": {
+     "t": "08:16",
+     "quote": "Ese día el ingeniero Francisco Luperi se presentó ante la justicia y radicó una denuncia formal."
+    }
+   },
+   {
+    "name": "Raúl Garzón",
+    "role": "fiscal de instrucción a cargo de la investigación penal inicial",
+    "evidence": {
+     "t": "08:47",
+     "quote": "La causa recayó en la Fiscalía de Raúl Garzón, que ordenó allanar el hospital en busca de historias clínicas"
+    }
+   },
+   {
+    "name": "Mercedes Balestrini",
+    "role": "fiscal del juicio oral que acusó a Brenda Agüero",
+    "evidence": {
+     "t": "18:34",
+     "quote": "Ahí la fiscal Mercedes Balestrini dijo, 'La autora material y asesina serial fue Brenda Agüero y eso se va a acreditar con pruebas feacientes.'"
+    }
+   },
+   {
+    "name": "Gustavo Nievas",
+    "role": "abogado defensor de Brenda Agüero",
+    "evidence": {
+     "t": "14:53",
+     "quote": "El abogado defensor de Brenda, Gustavo Nievas, sostenía que era inocente al igual que muchas otras personas."
+    }
+   },
+   {
+    "name": "Carlos Nayi",
+    "role": "abogado querellante en representación de las familias de las víctimas",
+    "evidence": {
+     "t": "21:06",
+     "quote": "Antes de entrar a tribunales, el abogado querellante Carlos Nayi, fue categórico."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado transcribe erróneamente varios nombres y apellidos: 'Liliana Sis' en lugar de Liliana Asís; 'Diego Cardoo' por Diego Cardoso; 'Brendao' y 'Brenda Gerüero' por Brenda Agüero; 'Juan Esquaretti' por Juan Schiaretti; 'David Div' por David Dib. El juicio oral y la sentencia son fechados en el relato en 2025.",
+  "status": "resuelto",
+  "status_note": "Brenda Agüero fue condenada a prisión perpetua por cinco homicidios y ocho tentativas, mientras que varios directivos y funcionarios recibieron condenas de entre 4 y 5 años de prisión y otros resultaron absueltos.",
+  "mentioned_people": [
+   {
+    "name": "Juan Schiaretti",
+    "context": "gobernador de Córdoba en ese momento, mencionado por el impacto político que representaba el caso en su campaña electoral"
+   },
+   {
+    "name": "David Dib",
+    "context": "titular de medicina forense que mantuvo una reunión inicial no formal con Escudero Salama"
+   },
+   {
+    "name": "Guillermo González",
+    "context": "fiscal que participó de la reunión inicial con medicina forense y autoridades del hospital en mayo de 2022"
+   }
+  ]
+ }
+}

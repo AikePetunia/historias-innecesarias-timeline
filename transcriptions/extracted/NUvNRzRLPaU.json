@@ -1,0 +1,403 @@
+{
+ "meta": {
+  "video_id": "NUvNRzRLPaU",
+  "video_title": "Historias Innecesarias: Benjamin Solari Parravicini - \"El Nostradamus argentino\"",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "916048d4b55f5c6e",
+  "transcript_words": 8159,
+  "seconds": 63.5,
+  "cost_usd_list": 0.3508044,
+  "input_tokens": 72215,
+  "output_tokens": 7781,
+  "extracted_at": "2026-11-26T19:26:45"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Benjamín Solari Parravicini, «el Nostradamus argentino»",
+  "category": "curiosidad",
+  "summary": "Benjamín Solari Parravicini era un pintor de la aristocracia porteña. Hacia 1930 empezó a hacer «psicografías», dibujos con textos que según él le dictaba un guía espiritual. Después de su muerte, un pequeño grupo de amigos y esoteristas editó y difundió esos dibujos. El video repasa sus supuestas profecías, las compara con la cultura y la ciencia ficción de cada época, y muestra cómo hoy se usan tanto para respaldar como para criticar al gobierno de Javier Milei, y también para alimentar teorías conspirativas como el Plan Andinia.",
+  "start": {
+   "value": "1930",
+   "precision": "aproximada",
+   "evidence": {
+    "t": "06:07",
+    "quote": "hacia 1930, Benjamín Solari Parravicini era un hombre de 32 años"
+   }
+  },
+  "end": {
+   "value": "1974-12-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "21:56",
+    "quote": "Benjamín Solari Parravicini murió pocos años después de la publicación de este libro, el 13 de diciembre de 1974"
+   }
+  },
+  "end_label": "muerte de Parravicini",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "La Casona, Vicente López",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Monserrat",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Museo de Bellas Artes Dr. Juan Ramón Vidal",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Museo Benito Quinquela Martín, La Boca",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Instituto Cosmobiofísico de Investigaciones, Virrey del Pino",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Casa Rosada",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Benjamín Solari Parravicini",
+    "role": "artista y autor de las psicografías, apodado «Pelón»",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Benjamín Solari Parravicini o Pelón para sus allegados era un artista que afirmaba recibir mensajes de un ángel guardián"
+    }
+   },
+   {
+    "name": "Benjamín Tomás Solari",
+    "role": "padre de Parravicini, psiquiatra y diputado nacional, que lo hizo examinar de niño",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Su padre Benjamín Tomás Olari y Romero era psiquiatra de profesión"
+    }
+   },
+   {
+    "name": "Dolores Tomasa Parravicini Noriega",
+    "role": "madre de Parravicini",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Su madre, Dolores Tomása Parravicini, Noriega pertenecía a una familia con ramificaciones aún más ilustres"
+    }
+   },
+   {
+    "name": "Francisco Brualla",
+    "role": "teósofo, editor de la revista Conocimiento de la Nueva Era, primero en publicar las psicografías",
+    "evidence": {
+     "t": "09:12",
+     "quote": "de no haber sido por la intervención de Francisco Broalá"
+    }
+   },
+   {
+    "name": "Fabio Zerpa",
+    "role": "ufólogo que lo llamó «el Nostradamus argentino» y lo hizo conocido en los medios",
+    "evidence": {
+     "t": "19:25",
+     "quote": "fue justamente Serpa quien bautizó a Parravicini como el Nostradamus de América o el Nostradamus argentino"
+    }
+   },
+   {
+    "name": "Sigurd von Wurmb",
+    "role": "amigo y heredero de buena parte de su obra; editor del libro Dibujos proféticos (1972)",
+    "evidence": {
+     "t": "20:25",
+     "quote": "el libro Dibujos Proféticos, publicado en 1972 por Swon Burp"
+    }
+   },
+   {
+    "name": "Norberto Pacula",
+    "role": "astrólogo vinculado a la editorial Kier, compilador de El testamento profético (1988) y prologuista de Dibujos proféticos",
+    "evidence": {
+     "t": "22:27",
+     "quote": "fue Norberto Pacula justamente el encargado de sintetizar en 1988 varias icrafías más en un libro"
+    }
+   },
+   {
+    "name": "Pedro Romaniuk",
+    "role": "ufólogo y parapsicólogo que se decía su único discípulo vivo e intérprete del «hombre gris»",
+    "evidence": {
+     "t": "36:07",
+     "quote": "lo que más me llamó la atención de todo esto fue la descripción que hace del hombre gris Pedro Romaniuk"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Dibujos proféticos, de Sigurd von Wurmb (1972)",
+    "evidence": {
+     "t": "20:25",
+     "quote": "el libro Dibujos Proféticos, publicado en 1972"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "El testamento profético de Benjamín Solari Parravicini, de Norberto Pacula (1988)",
+    "evidence": {
+     "t": "22:27",
+     "quote": "El testamento profético de Benjamín Solari Parraichini"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Edición especial doble de la revista Conocimiento de la Nueva Era, números 378 y 379 (1969), dedicada a las psicografías premonitorias",
+    "evidence": {
+     "t": "16:19",
+     "quote": "lanzó una edición especial doble, los números 378"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental de Fabio Zerpa sobre Parravicini",
+    "evidence": {
+     "t": "19:55",
+     "quote": "produjo un documental con el que según él recorrió 18 países"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Libro de Fabio Zerpa sobre Parravicini (2003)",
+    "evidence": {
+     "t": "19:55",
+     "quote": "en 2003 publicó un libro al respecto"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Libros de Pedro Romaniuk: Nueva Era y Hombre Nuevo; Conosur, faro de luz en el mundo; Nueva civilización año 2002",
+    "evidence": {
+     "t": "39:14",
+     "quote": "mis libros Nueva Era y Hombre Nuevo, Conosur Faro de Luz en el mundo y Nueva Civilización año 2002"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Pintura «El circo se va», en el Museo de Bellas Artes Dr. Juan Ramón Vidal (Corrientes)",
+    "evidence": {
+     "t": "05:36",
+     "quote": "su pintura El circo se va"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Atentados del 11 de septiembre de 2001",
+    "relation": "Una psicografía de 1939 sobre la Estatua de la Libertad se reinterpretó después como predicción del ataque a las Torres Gemelas.",
+    "self_reference": true,
+    "evidence": {
+     "t": "14:16",
+     "quote": "luego del 11 de septiembre de 2001, la psicografía o mejor dicho la lectura de la psicografía se adaptó a las Torres Gemelas"
+    }
+   },
+   {
+    "subject": "Plan Andinia (teoría conspirativa antisemita)",
+    "relation": "Se unieron psicografías sobre la Patagonia como refugio con otras de 1939 que nombran a Sion para respaldar esta teoría.",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:34",
+     "quote": "para intentar respaldar la teoría del plan Andinia, una teoría conspirativa antisemita"
+    }
+   },
+   {
+    "subject": "Incendios forestales en la Patagonia argentina (2026)",
+    "relation": "Durante los incendios circularon combinaciones de psicografías para culpar a un supuesto plan judío.",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:03",
+     "quote": "con los incendios que se estuvieron y están"
+    }
+   },
+   {
+    "subject": "Secuestro de Adolf Eichmann por el Mossad en Argentina (1960)",
+    "relation": "Como respuesta al secuestro, los hijos de Eichmann crearon el grupo que difundió primero el Plan Andinia.",
+    "self_reference": false,
+    "evidence": {
+     "t": "30:04",
+     "quote": "creada por los hijos del"
+    }
+   },
+   {
+    "subject": "Walter Beveraggi Allende",
+    "relation": "En 1971 popularizó el Plan Andinia mezclándolo con los Protocolos de los Sabios de Sion.",
+    "self_reference": false,
+    "evidence": {
+     "t": "30:34",
+     "quote": "En 1971, el profesor Walter Beverage Lende la popularizó"
+    }
+   },
+   {
+    "subject": "Dictadura militar argentina (1976-1983)",
+    "relation": "Los militares creían que el Plan Andinia era real y les pedían detalles a detenidos judíos durante las torturas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "30:34",
+     "quote": "los militares que tomaron el poder en 1976 también creyeron que era real"
+    }
+   },
+   {
+    "subject": "Pandemia de COVID-19 (2020)",
+    "relation": "En 2020 se viralizaron psicografías sobre una «gran peste» como supuesta predicción de la pandemia.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:23",
+     "quote": "También se le atribuye la predicción del COVID-19"
+    }
+   },
+   {
+    "subject": "Asesinato de John F. Kennedy (1963)",
+    "relation": "Una psicografía de 1938 sobre un «golfer americano» asesinado joven se lee como predicción de este crimen.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:22",
+     "quote": "la que para muchos predijo el asesinato de Kennedy"
+    }
+   },
+   {
+    "subject": "Las Fuerzas del Cielo (agrupación libertaria)",
+    "relation": "Esta agrupación cercana a Milei adoptó como insignia la Cruz Orlada diseñada por Parravicini.",
+    "self_reference": false,
+    "evidence": {
+     "t": "35:05",
+     "quote": "la agrupación Las fuerzas del cielo adoptó la Cruz Orlada como insignia, símbolo diseñado por Barravichini"
+    }
+   },
+   {
+    "subject": "Pedro Romaniuk y la ufología argentina",
+    "relation": "El canal ya habló en otro video de algo que promovió Romaniuk en el país, el mismo personaje que acá interpreta las profecías.",
+    "self_reference": true,
+    "evidence": {
+     "t": "36:38",
+     "quote": "Roman Newuk promovió lo mismo en el país, algo ya hablado en otro video del canal"
+    }
+   }
+  ],
+  "doubts": "Nombres corregidos desde el subtitulado automático: «Broalá» sería Francisco Brualla; «Swon Burp»/«Sigurt» sería Sigurd von Wurmb; «Serpa»/«Erpa» es Fabio Zerpa; «Pacula» se mantiene como aparece, pero no está confirmado. El padre aparece como «Benjamín Tomás Olari y Romero»: sería Benjamín Tomás Solari. «Carlos Busquet» sería el escritor Carlos Busqued. El video no aclara bien la fecha de las primeras publicaciones en la revista (1967 o 1945). Tampoco queda claro el inicio de las psicografías: hacia 1930 según un relato, o en la infancia según otro. No se entiende qué «promovió» Romaniuk según el otro video del canal, porque la frase está cortada. No se sabe a qué historiador francés «Hippolit» se refiere el video.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Marcelo Torcuato de Alvear",
+    "context": "presidente que visitó una exposición de Parravicini"
+   },
+   {
+    "name": "Mariquita Sánchez de Thompson",
+    "context": "antepasada de la familia materna"
+   },
+   {
+    "name": "Florencio Parravicini",
+    "context": "actor, primo hermano de la madre"
+   },
+   {
+    "name": "Javier Milei",
+    "context": "presidente identificado con el «hombre gris»"
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "context": "presidente identificado con el «hombre gris» en 1983"
+   },
+   {
+    "name": "Carlos Menem",
+    "context": "presidente identificado con el «hombre gris» en 1989"
+   },
+   {
+    "name": "Fernando de la Rúa",
+    "context": "presidente identificado con el «hombre gris» en 1999"
+   },
+   {
+    "name": "Néstor Kirchner",
+    "context": "presidente identificado con el «hombre gris» en 2003"
+   },
+   {
+    "name": "Mauricio Macri",
+    "context": "presidente identificado con el «hombre gris» en 2015"
+   },
+   {
+    "name": "Juan Domingo Perón",
+    "context": "otro candidato a «hombre gris»"
+   },
+   {
+    "name": "Papa Francisco",
+    "context": "su saludo con Milei se comparó con una psicografía"
+   },
+   {
+    "name": "John F. Kennedy",
+    "context": "presidente cuyo asesinato se atribuyó a una predicción"
+   },
+   {
+    "name": "Allan Kardec",
+    "context": "fundador del espiritismo influyente en la élite porteña"
+   },
+   {
+    "name": "Helena Blavatsky",
+    "context": "teósofa influyente en la élite porteña"
+   },
+   {
+    "name": "Chico Xavier",
+    "context": "médium brasileño, pionero de la psicografía"
+   },
+   {
+    "name": "H. G. Wells",
+    "context": "anticipó la bomba atómica en la ficción"
+   },
+   {
+    "name": "Aldous Huxley",
+    "context": "anticipó la reproducción artificial en Un mundo feliz"
+   },
+   {
+    "name": "E. M. Forster",
+    "context": "autor de La máquina se detiene"
+   },
+   {
+    "name": "Karel Čapek",
+    "context": "inventó la palabra robot"
+   },
+   {
+    "name": "Pierre Teilhard de Chardin",
+    "context": "jesuita del «punto omega» que influyó en Parravicini"
+   },
+   {
+    "name": "Theodor Herzl",
+    "context": "mencionó la Argentina como refugio judío"
+   },
+   {
+    "name": "Adolf Eichmann",
+    "context": "sus hijos difundieron el Plan Andinia"
+   },
+   {
+    "name": "San Juan Bosco",
+    "context": "profecía sobre la Patagonia como tierra de refugio"
+   },
+   {
+    "name": "Carlos Busqued",
+    "context": "escritor citado como comparación por sus tuits"
+   },
+   {
+    "name": "Jorge Suárez",
+    "context": "escritor que habló de las curaciones de Romaniuk"
+   }
+  ]
+ }
+}

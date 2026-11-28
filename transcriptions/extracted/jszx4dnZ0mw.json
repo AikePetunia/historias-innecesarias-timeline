@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "video_id": "jszx4dnZ0mw",
+  "video_title": "Historias Innecesarias: Los Lobos Solitarios",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "86b42a8c56477e9e",
+  "transcript_words": 2474,
+  "seconds": 28.0,
+  "cost_usd_list": null,
+  "input_tokens": 6060,
+  "output_tokens": 3442,
+  "extracted_at": "2026-11-26T20:17:39"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Los Lobos Solitarios y la doctrina de Louis Beam",
+  "category": "crimen",
+  "summary": "El veterano de Vietnam y militante supremacista Louis Beam revolucionó el extremismo de derecha al promover la utilización de las primeras redes informáticas y concebir la doctrina de la 'resistencia sin líder'. Este modelo descentralizado de células autónomas e individuos radicalizados sentó las bases operativas del terrorismo moderno y la radicalización en internet.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "en la década de 1980 mientras el mundo aún intentaba comprender las cicatrices de la Guerra Fría un veterano de Vietnam con una computadora personal y una ideología radical diseñaba una nueva forma de terrorismo"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "15:04",
+    "quote": "hoy Estas ideas no solo persisten sino que se han transformado en un virus digital capaz de infiltrarse en cualquier Rincón del mundo"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Texas",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Lufkin",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Oklahoma City",
+    "region": "Oklahoma",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Louis Beam",
+    "role": "veterano de Vietnam, líder supremacista y creador de la doctrina de la resistencia sin líder",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Lewis beam no solo lideró grupos supremacistas blancos sino que sentó las bases de un modelo que décadas después se transformaría en una amenaza global"
+    }
+   },
+   {
+    "name": "Jim Ellison",
+    "role": "líder supremacista de CSA que declaró como testigo de la fiscalía contra Louis Beam",
+    "evidence": {
+     "t": "07:55",
+     "quote": "entre ellos estaba Jim ellison el líder del pacto la espada y el brazo del señor quien describió en detalle los planes para asesinar a un juez federal"
+    }
+   },
+   {
+    "name": "Timothy McVeigh",
+    "role": "terrorista doméstico autor del atentado de Oklahoma City",
+    "evidence": {
+     "t": "10:29",
+     "quote": "este ataque perpetrado por Timothy mcb y Terry Nichols fue uno de los actos de terrorismo doméstico más mortíferos en la historia de los Estados Unidos"
+    }
+   },
+   {
+    "name": "Terry Nichols",
+    "role": "coautor del atentado de Oklahoma City",
+    "evidence": {
+     "t": "10:29",
+     "quote": "este ataque perpetrado por Timothy mcb y Terry Nichols fue uno de los actos de terrorismo doméstico más mortíferos en la historia de los Estados Unidos"
+    }
+   },
+   {
+    "name": "Randy Weaver",
+    "role": "supremacista blanco involucrado en el sitio de Ruby Ridge",
+    "evidence": {
+     "t": "10:29",
+     "quote": "el sitio de Ruby Rich en 1992 cuando Randy Weber un supremacista blanco se atrincheró en su casa con su familia"
+    }
+   },
+   {
+    "name": "David Koresh",
+    "role": "líder de la secta de los Davidianos en el asedio de Waco",
+    "evidence": {
+     "t": "11:00",
+     "quote": "la tragedia de Waco en 1993 cuando los davidianos una secta liderada por David cores se enfrentó durante 51 días contra los agentes"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Resistencia sin líder (Leaderless Resistance, 1992)",
+    "evidence": {
+     "t": "08:56",
+     "quote": "en 1992 dio a conocer un ensayo titulado resistencia sin líder publicado inicialmente en formato impreso y distribuido a través de internet"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "The Turner Diaries (1978)",
+    "evidence": {
+     "t": "11:31",
+     "quote": "junto con textos como the Turner Diaries una novela de ficción apocalíptica popular entre los supremacistas que describía un ataque similar al que él luego llevaría a cabo"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Atentado de Oklahoma City (1995)",
+    "relation": "Atentado con bomba ejecutado por Timothy McVeigh influenciado por los métodos de resistencia sin líder ideados por Beam.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:29",
+     "quote": "el 19 de abril de 1995 un edificio Federal Enoc homa City fue devastado por una bomba que mató a 168 personas incluidos niños"
+    }
+   },
+   {
+    "subject": "Incidente de Ruby Ridge (1992)",
+    "relation": "Enfrentamiento armado entre agentes federales y Randy Weaver que radicalizó la desconfianza antigubernamental de los extremistas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:29",
+     "quote": "eventos como el sitio de Ruby Rich en 1992 cuando Randy Weber un supremacista blanco se atrincheró en su casa con su familia y se enfrentó durante 11 días contra la policía"
+    }
+   },
+   {
+    "subject": "Asedio de Waco (1993)",
+    "relation": "Operativo federal contra la secta davidiana que culminó en decenas de muertos y motivó la venganza de McVeigh en Oklahoma.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:00",
+     "quote": "la tragedia de Waco en 1993 cuando los davidianos una secta liderada por David cores se enfrentó durante 51 días contra los agentes"
+    }
+   },
+   {
+    "subject": "Asalto al Capitolio de los Estados Unidos (2021)",
+    "relation": "Acción masiva coordinada a través de plataformas digitales sin una estructura de mando visible, ejemplificando la evolución moderna del modelo de Beam.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:33",
+     "quote": "el 6 de enero de 2021 la toma del Capitolio de los Estados Unidos que dejó cinco muertos y más de 140 agentes heridos reveló como las narrativas compartidas amplificadas en redes sociales pueden movilizar individuos"
+    }
+   }
+  ],
+  "doubts": "Nombres fonéticamente deformados por los subtítulos corregidos a su forma estándar en inglés: 'Lewis beam' / 'Luis bim' / 'Luis Bean' corregido a Louis Beam; 'Timothy mcb' / 'mbig' a Timothy McVeigh; 'Randy Weber' a Randy Weaver; 'David cores' a David Koresh; 'Jim ellison' a Jim Ellison; 'hako' a Waco; 'Enoc homa City' a Oklahoma City; 'Ruby Rich' a Ruby Ridge.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Elon Musk",
+    "context": "Propietario de la red social X (Twitter), mencionado en relación a la moderación y proliferación de discursos extremistas en la plataforma."
+   }
+  ]
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "video_id": "7b57-bj5cAQ",
+  "video_title": "Historias Innecesarias: La DESAPARICIÓN de SOFIA HERRERA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2b54abf39f2f08f4",
+  "transcript_words": 3733,
+  "seconds": 24.3,
+  "cost_usd_list": null,
+  "input_tokens": 7595,
+  "output_tokens": 3186,
+  "extracted_at": "2026-11-26T20:40:27"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición de Sofía Herrera",
+  "category": "crimen",
+  "summary": "En septiembre de 2008, Sofía Herrera, de tres años, desapareció en cuestión de minutos durante un día de campo junto a su familia en un camping cerca de Río Grande. A pesar de extensos rastrillajes policiales, pistas erróneas y la intervención de organismos internacionales, el caso continúa sin resolverse.",
+  "start": {
+   "value": "2008-09-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:32",
+    "quote": "domingo 28 de septiembre de 2008 tierra del fuego maría elena delgado que estaba embarazada y fabián a herrera decidieron ir a pasar un día un camping junto a su hija"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "18:00",
+    "quote": "y al día de hoy nada se sabe de ella se ofrece un millón y medio de pesos por cualquier información que pueda dar con su paradero."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Camping John Goodall",
+    "region": "Tierra del Fuego",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Río Grande",
+    "region": "Tierra del Fuego",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sofía Herrera",
+    "role": "víctima, niña desaparecida",
+    "evidence": {
+     "t": "00:32",
+     "quote": "decidieron ir a pasar un día un camping junto a su hija de tres años y ocho meses sofía"
+    }
+   },
+   {
+    "name": "María Elena Delgado",
+    "role": "madre de Sofía Herrera",
+    "evidence": {
+     "t": "00:32",
+     "quote": "maría elena delgado que estaba embarazada y fabián a herrera decidieron ir a pasar un día un camping"
+    }
+   },
+   {
+    "name": "Fabián Herrera",
+    "role": "padre de Sofía Herrera",
+    "evidence": {
+     "t": "02:33",
+     "quote": "fabián el padre de sofía se quedó siete días enteros en el camping buscándola"
+    }
+   },
+   {
+    "name": "Alberto Urrutia",
+    "role": "cuidador del camping John Goodall, detenido e investigado y luego sobreseído",
+    "evidence": {
+     "t": "01:02",
+     "quote": "pagaron 15 pesos al cuidador del lugar alberto urrutia y estacionaron cerca de un alambrado pegado a la ruta 3"
+    }
+   },
+   {
+    "name": "Silvio Giménez",
+    "role": "amigo de la familia que los acompañó al camping",
+    "evidence": {
+     "t": "01:02",
+     "quote": "en esa estación se encontraron con dos amigos que los acompañarían noemí ramírez y silvio giménez"
+    }
+   },
+   {
+    "name": "Noemí Ramírez",
+    "role": "amiga de la familia que los acompañó al camping",
+    "evidence": {
+     "t": "01:02",
+     "quote": "en esa estación se encontraron con dos amigos que los acompañarían noemí ramírez y silvio giménez"
+    }
+   },
+   {
+    "name": "Néstor Ramírez",
+    "role": "hermano menor de Noemí Ramírez y testigo clave que declaró ver a un hombre llevarse a Sofía",
+    "evidence": {
+     "t": "07:15",
+     "quote": "néstor el hermano menor de noemí la amiga de los herreras que estuvo con ellos en el camping dijo haber visto a un hombre llevarse a sofía"
+    }
+   },
+   {
+    "name": "Verónica Contreras",
+    "role": "vidente que hostigó a los padres de Sofía y fue declarada penalmente inimputable",
+    "evidence": {
+     "t": "09:19",
+     "quote": "en esa fecha aparece en escena en la vidente verónica contreras una justamente evidente conocida de la zona que comenzó a decir que a los padres de sofía se les había ido la mano"
+    }
+   },
+   {
+    "name": "José Dagoberto Díaz Águila",
+    "role": "sospechoso con pedido de captura internacional por la desaparición de Sofía",
+    "evidence": {
+     "t": "16:30",
+     "quote": "ese sospechoso de jose y dagoberto díaz aguilar apodado espanta la virgen un nómade de nacionalidad chilena de 51 años de edad"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Desaparición de María Cash (2011)",
+    "relation": "Caso emblemático de desaparición no resuelta en Argentina citado como punto de comparación.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "una de las historias nacionales que más intriga me genera junto por ejemplo al caso de maría cash"
+    }
+   },
+   {
+    "subject": "Desaparición de María Luján Olguín (2005)",
+    "relation": "Caso de una niña de 8 años desaparecida en Argentina mencionado como ejemplo de las fallas del Estado en búsquedas infantiles.",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:32",
+     "quote": "casos que lamentablemente van quedando para la justicia y para la opinión pública en el olvido como es el de maría luján o holguín de 8 años que en octubre de 2005 cruzó la calle"
+    }
+   },
+   {
+    "subject": "Desaparición de Milagros de los Ángeles Córdova (2006)",
+    "relation": "Caso de una menor desaparecida en Argentina citado para visibilizar la falta de protocolos de búsqueda estatales.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:04",
+     "quote": "o el caso de milagros de los ángeles corderos que en diciembre de 2006 fue tragada por la quedó solo unos minutos sin nadie más la vio"
+    }
+   }
+  ],
+  "doubts": "El niño testigo es mencionado solo como 'Néstor el hermano menor de Noemí', por lo que se asume el apellido Ramírez. El apellido de Milagros Córdova aparece transcripto erróneamente como 'corderos'.",
+  "status": "sin_resolver",
+  "status_note": "A más de una década del hecho, Sofía Herrera continúa desaparecida y el principal sospechoso cuenta con pedido de captura internacional sin haber sido localizado.",
+  "mentioned_people": [
+   {
+    "name": "Aníbal Fernández",
+    "context": "ministro de Justicia de la Nación a quien la familia acudió en busca de ayuda"
+   }
+  ]
+ }
+}

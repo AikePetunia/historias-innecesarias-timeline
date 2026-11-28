@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "video_id": "Tp-GiTbKy5k",
+  "video_title": "Historias Innecesarias: Terremoto San Juan 1944",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1850e55c90f70738",
+  "transcript_words": 1992,
+  "seconds": 18.3,
+  "cost_usd_list": null,
+  "input_tokens": 5495,
+  "output_tokens": 2198,
+  "extracted_at": "2026-11-26T20:21:03"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El terremoto de San Juan de 1944",
+  "category": "catastrofe",
+  "summary": "En enero de 1944, un violento terremoto destruyó casi por completo la ciudad de San Juan y dejó miles de muertos. La catástrofe obligó a replantear desde cero la planificación urbana argentina y sentó las bases de las normativas de construcción antisísmica en el país.",
+  "start": {
+   "value": "1944-01-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:01",
+    "quote": "pero ninguno de estos eventos sísmicos se compara con lo que ocurriría el 15 de enero de 1944 también en San Juan"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:31",
+    "quote": "De repente la tierra comenzó a temblar. En solo unos 25 segundos San Juan quedó prácticamente borrada del mapa."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "San Juan",
+    "region": "San Juan",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "La Laja, Albardón",
+    "region": "San Juan",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Mendoza",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José Lauriano Rocha",
+    "role": "radioaficionado que alertó al país sobre la catástrofe",
+    "evidence": {
+     "t": "03:05",
+     "quote": "fue un radioaficionado José Lauriano Rocha quien alertó al resto del país sobre la tragedia por su acción más tarde sería distinguido con una medalla"
+    }
+   },
+   {
+    "name": "Aldo Bruschi",
+    "role": "ingeniero fundador del Instituto de Investigaciones Antisísmicas (IDIA)",
+    "evidence": {
+     "t": "09:13",
+     "quote": "En 1957 se creó el IDIA, Instituto de Investigaciones Antisísmicas, que en 1969 pasaría a llamarse Instituto Aldo Bruschi en honor a su fundador."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Terremoto de Mendoza de 1861",
+    "relation": "Antecedente histórico de terremoto devastador en la región de Cuyo citado para dimensionar la sismicidad argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Uno de los más destructivos ocurrió el 20 de marzo de 1861 en Mendoza, con una intensidad de 9 grados en la escala Mercalli."
+    }
+   },
+   {
+    "subject": "Terremoto de San Juan de 1894",
+    "relation": "Sismo de mayor magnitud registrado en Argentina antes de 1944 en la misma provincia.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "En 1894 San Juan experimentó el terremoto de mayor magnitud registrado hasta ese momento en la historia argentina."
+    }
+   },
+   {
+    "subject": "Encuentro de Juan Domingo Perón y Eva Duarte en el Luna Park",
+    "relation": "Se produjo durante la colecta de fondos organizada para ayudar a los damnificados por el terremoto.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:40",
+     "quote": "Fue en el contexto de la ayuda a las víctimas que Juan Domingo Perón y Eva Duarte se conocieron en un acto a beneficio hecho en el Luna Park."
+    }
+   },
+   {
+    "subject": "Terremoto de Caucete de 1977",
+    "relation": "Siguiente gran sismo sanjuanino que puso a prueba las construcciones sismorresistentes levantadas tras 1944.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:44",
+     "quote": "El 23 de noviembre de 1977 un terremoto sacudió Caucete con una magnitud de 7,5 en la escala de Richter."
+    }
+   },
+   {
+    "subject": "Terremoto de San Juan de 2021",
+    "relation": "Sismo moderno mencionado para contrastar cómo las normativas antisísmicas evitaron una catástrofe como la de 1944.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:16",
+     "quote": "Esto quedó demostrado el 19 de enero de 2021 cuando un sismo de 6,4 en la escala de Richter sacudió nuevamente la provincia."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática escribe 'Richard' en lugar de Richter, 'Aldo brusi' por Aldo Bruschi, 'ran' por Orán y 'Talavera del esto' por Talavera del Esteco.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Juan Domingo Perón",
+    "context": "Participó en el acto solidario a beneficio de San Juan en el Luna Park donde conoció a Eva Duarte."
+   },
+   {
+    "name": "Eva Duarte",
+    "context": "Actriz presente en el festival benéfico del Luna Park para asistir a las víctimas del terremoto."
+   }
+  ]
+ }
+}

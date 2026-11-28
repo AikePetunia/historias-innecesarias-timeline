@@ -1,0 +1,225 @@
+{
+ "meta": {
+  "video_id": "A0lPXbbEaQc",
+  "video_title": "Historias Innecesarias: Caso Angeles Rawson - Mangeri",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "08754e7b0f3bd5e6",
+  "transcript_words": 5110,
+  "seconds": 32.4,
+  "cost_usd_list": null,
+  "input_tokens": 9279,
+  "output_tokens": 4599,
+  "extracted_at": "2026-11-26T20:31:57"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Ángeles Rawson",
+  "category": "crimen",
+  "summary": "Una adolescente de 16 años desaparece tras volver de su clase de educación física en Colegiales y su cadáver aparece al día siguiente en una planta procesadora de basura. En medio de un frenesí mediático que apuntaba hacia el padrastro de la joven, el portero del edificio termina confesando el crimen tras contradecirse en su declaración testimonial.",
+  "start": {
+   "value": "2013-06-10",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:30",
+    "quote": "así fue como el día lunes 10 de junio del año 2013 Ángeles comenzó la semana como siempre."
+   }
+  },
+  "end": {
+   "value": "2015-07",
+   "precision": "mes",
+   "evidence": {
+    "t": "23:36",
+    "quote": "Jorge mangieri fue condenado en julio de 2015 a la pena de prisión perpetua por el femicidio de Ángeles."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Palermo",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Colegiales",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "José León Suárez",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ángeles Rawson",
+    "role": "víctima de femicidio",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Ángeles rouson vivía en el barrio de Palermo en Buenos Aires sus padres eran Franklin rouson y Jimena duris."
+    }
+   },
+   {
+    "name": "Jorge Néstor Mangeri",
+    "role": "portero del edificio y autor condenado del femicidio",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Pero antes se encontró en el palier del edificio con el portero Jorge Néstor mangieri."
+    }
+   },
+   {
+    "name": "Sergio Opatowski",
+    "role": "padrastro de Ángeles Rawson, sospechado inicialmente por los medios",
+    "evidence": {
+     "t": "00:30",
+     "quote": "entre ellos se destaca la pareja de la madre quien tuvo un rol particular en el caso de ángeles su nombre es Sergio opatowski."
+    }
+   },
+   {
+    "name": "Jimena Adúriz",
+    "role": "madre de Ángeles Rawson",
+    "evidence": {
+     "t": "00:30",
+     "quote": "sus padres eran Franklin rouson y Jimena duris quienes tuvieron tres hijos juntos."
+    }
+   },
+   {
+    "name": "Franklin Rawson",
+    "role": "padre de Ángeles Rawson",
+    "evidence": {
+     "t": "00:30",
+     "quote": "sus padres eran Franklin rouson y Jimena duris quienes tuvieron tres hijos juntos."
+    }
+   },
+   {
+    "name": "Héctor Félix Konopka",
+    "role": "médico forense que realizó la primera y defectuosa autopsia",
+    "evidence": {
+     "t": "07:07",
+     "quote": "El encargado de dicha autopsia fue Héctor Félix kopca del cuerpo médico forense de la Corte Suprema de Justicia de la nación."
+    }
+   },
+   {
+    "name": "María Paula Asaro",
+    "role": "fiscal de instrucción a cargo de la investigación",
+    "evidence": {
+     "t": "08:08",
+     "quote": "El operativo fue ordenado por la fiscal de instrucción María Paula Saro ante la sospecha de que la menor hubiera sido asesinada."
+    }
+   },
+   {
+    "name": "Héctor Seba",
+    "role": "primer fiscal que actuó tras el hallazgo del cuerpo",
+    "evidence": {
+     "t": "05:35",
+     "quote": "El fiscal Héctor seba fue el primer funcionario judicial en actuar al ser encontrado el cuerpo de ángeles."
+    }
+   },
+   {
+    "name": "Jorge Quiroga",
+    "role": "perito médico forense que integró la junta médica",
+    "evidence": {
+     "t": "22:03",
+     "quote": "Pero según el perito Jorge Quiroga que integró la junta médica de la autopsia la muerte había sido por asfixia manual."
+    }
+   },
+   {
+    "name": "Miguel Ángel Pierry",
+    "role": "abogado defensor inicial de Jorge Mangeri",
+    "evidence": {
+     "t": "20:31",
+     "quote": "apareció en el medio y en los medios un abogado mediático llamado Miguel Ángel pierry."
+    }
+   },
+   {
+    "name": "Adrián Tenca",
+    "role": "abogado defensor que asumió la representación de Mangeri en el juicio",
+    "evidence": {
+     "t": "21:32",
+     "quote": "El nuevo defensor pasó a ser Adrián tenka y todo se comenzó a complejizar aún más para el portero."
+    }
+   },
+   {
+    "name": "Adolfo Méndez",
+    "role": "perito médico de parte de la defensa, condenado por falso testimonio",
+    "evidence": {
+     "t": "25:07",
+     "quote": "El médico Adolfo Oscar Méndez quien actuó como perito de la defensa de mangieri dijo que quizás Ángeles mantuvo relaciones sexuales sadomasoquistas."
+    }
+   },
+   {
+    "name": "Cecilio Saettone",
+    "role": "expolicía y primo político de Mangeri, condenado por falso testimonio y encubrimiento",
+    "evidence": {
+     "t": "27:09",
+     "quote": "Cecilio saone expolicía y primo de la esposa de maneri fue condenado a 4 años de prisión por falso testimonio."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Giselle Rímolo",
+    "relation": "Miguel Ángel Pierry actuó como abogado defensor de Silvio Soldán antes de intervenir en la defensa de Mangeri.",
+    "self_reference": true,
+    "evidence": {
+     "t": "20:31",
+     "quote": "si vieron el video del caso rímolo que está en el canal sabrán que este hombre fue el encargado de defender y despegar del caso a Silvio soldán."
+    }
+   },
+   {
+    "subject": "Crimen de Nora Dalmasso",
+    "relation": "Ambos casos compartieron un tratamiento mediático sensacionalista enfocado en teorías conspirativas y en juzgar la conducta privada de la víctima y su familia.",
+    "self_reference": true,
+    "evidence": {
+     "t": "14:51",
+     "quote": "todas eran invenciones para generar mayores puntos de rating de la manera más escabrosa posible algo muy similar a lo que vimos en el caso de nora dalmazo."
+    }
+   }
+  ],
+  "doubts": "Se normalizaron varios nombres y términos afectados por errores de subtitulado automático: 'Jimena duris' a Jimena Adúriz, 'María Paula Saro' a María Paula Asaro, 'Héctor Félix kopca / canopa' a Héctor Félix Konopka, 'Cecilio saone' a Cecilio Saettone, 'seance' a CEAMSE y 'seisa' a Ezeiza.",
+  "status": "resuelto",
+  "status_note": "Jorge Mangeri fue condenado a prisión perpetua en julio de 2015 por femicidio, abuso sexual y homicidio criminis causae.",
+  "mentioned_people": [
+   {
+    "name": "Silvio Soldán",
+    "context": "Locutor y expareja de Giselle Rímolo, defendido por Miguel Ángel Pierry."
+   },
+   {
+    "name": "Javier De la Fuente",
+    "context": "Juez que condenó al perito Adolfo Méndez por falso testimonio."
+   },
+   {
+    "name": "Eduardo Vázquez",
+    "context": "Exbaterista de Callejeros condenado por el femicidio de Wanda Taddei, compañero de penal de Mangeri."
+   },
+   {
+    "name": "Wanda Taddei",
+    "context": "Víctima de femicidio a manos de Eduardo Vázquez."
+   },
+   {
+    "name": "José Pedraza",
+    "context": "Extitular de la Unión Ferroviaria preso en Ezeiza por el crimen de Mariano Ferreyra."
+   },
+   {
+    "name": "Mariano Ferreyra",
+    "context": "Militante asesinado en 2010 por una patota ferroviaria vinculada a José Pedraza."
+   },
+   {
+    "name": "Leonardo Fariña",
+    "context": "Financista detenido en el penal de Ezeiza en el mismo módulo que Mangeri."
+   }
+  ]
+ }
+}

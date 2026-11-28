@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "video_id": "7baUGImDBJE",
+  "video_title": "Historias Innecesarias: Historia de la Marihuana",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "950451aac1021e0a",
+  "transcript_words": 3577,
+  "seconds": 23.0,
+  "cost_usd_list": null,
+  "input_tokens": 7030,
+  "output_tokens": 1093,
+  "extracted_at": "2026-11-26T21:52:37"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Historia de la marihuana",
+  "category": "historia",
+  "summary": "Recorre el uso del cannabis como planta medicinal, industrial y recreativa, y explica cómo se extendieron las prohibiciones y la guerra contra las drogas. También repasa la legalización y regulación en distintos países y la situación legal y sanitaria en Argentina.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy vamos a conocer su historia que la llevó a estar prohibida"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "20:14",
+    "quote": "¿seguirá Argentina ese camino o seguiremos beneficiando el narcotráfico?"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "México",
+    "region": "",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Uruguay",
+    "region": "",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Canadá",
+    "region": "",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Portugal",
+    "region": "",
+    "country": "Portugal",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Manuel Belgrano",
+    "role": "promotor del cultivo de cáñamo en Argentina",
+    "evidence": {
+     "t": "04:07",
+     "quote": "Belgrano regresó de España [...] e intentó [...] cultivar cañamón"
+    }
+   },
+   {
+    "name": "Richard Nixon",
+    "role": "presidente estadounidense que impulsó la guerra contra las drogas",
+    "evidence": {
+     "t": "08:54",
+     "quote": "el presidente de los Estados Unidos Richard Nixon declara la guerra contra las drogas"
+    }
+   },
+   {
+    "name": "Ronald Reagan",
+    "role": "presidente estadounidense durante la intensificación de la vigilancia contra cultivos de marihuana",
+    "evidence": {
+     "t": "12:06",
+     "quote": "el presidente [...] Ronald Reagan comenzó a usar aviones espía para buscar plantaciones de marihuana"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Reefer Madness (1936)",
+    "evidence": {
+     "t": "06:12",
+     "quote": "en el 1936 se estrena la película Reefer Madness"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Fallo Arriola",
+    "relation": "El video lo cita como uno de los fallos judiciales que habilitaron en ciertos casos la despenalización de la tenencia para consumo personal en Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:10",
+     "quote": "distintos fallos de la justicia habilitaron en algunos casos la despenalización de la tenencia"
+    }
+   }
+  ],
+  "doubts": "La transcripción presenta errores en varios nombres botánicos y fechas antiguas. No se asigna una fecha de inicio porque el video trata una historia amplia, sin un hecho central único.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Carlos Linneo",
+    "context": "Botánico sueco que nombró Cannabis sativa según el relato."
+   },
+   {
+    "name": "Cristóbal Colón",
+    "context": "Se menciona al hablar de las velas de cáñamo de sus barcos."
+   },
+   {
+    "name": "Shen Nong",
+    "context": "Emperador chino asociado a un escrito antiguo sobre usos medicinales del cannabis."
+   }
+  ]
+ }
+}

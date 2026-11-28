@@ -1,0 +1,191 @@
+{
+ "meta": {
+  "video_id": "mTTa_nf1NcE",
+  "video_title": "Historias Innecesarias: El secuestro de Axel Blumberg",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "443abb0daf99733e",
+  "transcript_words": 2679,
+  "seconds": 26.2,
+  "cost_usd_list": null,
+  "input_tokens": 6335,
+  "output_tokens": 3305,
+  "extracted_at": "2026-11-26T20:42:38"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro de Axel Blumberg",
+  "category": "crimen",
+  "summary": "En marzo de 2004, una banda improvisada secuestró al joven estudiante Axel Blumberg en el Gran Buenos Aires. El frustrado cobro del rescate derivó en su asesinato, desatando masivas movilizaciones contra la inseguridad y reformas en la legislación penal argentina.",
+  "start": {
+   "value": "2004-03-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:02",
+    "quote": "El miércoles 17 de marzo de 2004 a Axel Blumberg de 23 años se dirigía a la casa de su novia."
+   }
+  },
+  "end": {
+   "value": "2006-10-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:52",
+    "quote": "Y el 25 de octubre de ese mismo año finalmente se condena a prisión perpetua tanto a Peralta como Díaz."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Moreno",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Los Polvorines",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Axel Blumberg",
+    "role": "víctima de secuestro y asesinato",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Axel Blumberg se convertía de esa manera en la víctima de un secuestro al voleo."
+    }
+   },
+   {
+    "name": "Juan Carlos Blumberg",
+    "role": "padre de Axel e impulsor de reclamos y marchas de seguridad",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Stephanie, a su novia, llamó a Juan Carlos Blumberg, el padre de Axel."
+    }
+   },
+   {
+    "name": "Martín Diego Peralta",
+    "role": "líder de la banda de secuestradores condenado a prisión perpetua",
+    "evidence": {
+     "t": "03:05",
+     "quote": "La banda estaba conformada por Martín 'el Oso' Peralta, José 'el Negro' Díaz..."
+    }
+   },
+   {
+    "name": "José Díaz",
+    "role": "secuestrador que ejecutó a Axel Blumberg",
+    "evidence": {
+     "t": "10:46",
+     "quote": "El Oso Peralta declaró que quien le disparó a Axel fue Díaz."
+    }
+   },
+   {
+    "name": "Carlos Díaz",
+    "role": "secuestrador de 17 años condenado a 21 años de prisión",
+    "evidence": {
+     "t": "03:05",
+     "quote": "Carlos Díaz, el hermano de José, y otro hombre más, ambos de 17 años."
+    }
+   },
+   {
+    "name": "Jorge Sica",
+    "role": "fiscal antisecuestros a cargo del caso, luego apartado",
+    "evidence": {
+     "t": "04:06",
+     "quote": "La madre de Axel hablaba con Jorge Sica, el jefe de la fiscalía antisecuestros."
+    }
+   },
+   {
+    "name": "Víctor Mondino",
+    "role": "comerciante secuestrado brevemente por la misma banda para cobrar rescate",
+    "evidence": {
+     "t": "03:36",
+     "quote": "Y con ese vehículo robado secuestraron a Víctor Mondino y le robaron su camioneta."
+    }
+   },
+   {
+    "name": "Guillermo Ortiz de Rozas",
+    "role": "empresario secuestrado por la banda en el mismo lugar de cautiverio",
+    "evidence": {
+     "t": "05:07",
+     "quote": "Localizaron a un empresario de la empresa Arcor, Guillermo Ortiz de Rozas, lo secuestraron y le robaron su auto..."
+    }
+   },
+   {
+    "name": "María Elena Usonis",
+    "role": "madre de Axel Blumberg",
+    "evidence": {
+     "t": "09:13",
+     "quote": "Mientras tanto Juan Carlos Blumberg y María Elena Usonis, los padres de Axel, se enteraron del asesinato de su hijo por la televisión."
+    }
+   },
+   {
+    "name": "Mauro Maidana",
+    "role": "integrante de la banda encargado de custodiar a Axel",
+    "evidence": {
+     "t": "10:46",
+     "quote": "A las pocas horas detuvieron a Mauro Maidana y Sergio Miño, dos miembros más de la banda dedicados a cuidar a Axel..."
+    }
+   },
+   {
+    "name": "Sergio Miño",
+    "role": "integrante de la banda encargado de custodiar a Axel",
+    "evidence": {
+     "t": "10:46",
+     "quote": "A las pocas horas detuvieron a Mauro Maidana y Sergio Miño, dos miembros más de la banda..."
+    }
+   },
+   {
+    "name": "Raúl Rivara",
+    "role": "ministro de Seguridad bonaerense que renunció tras el asesinato",
+    "evidence": {
+     "t": "09:44",
+     "quote": "A raíz de eso, el 31 de marzo renunció Raúl Rivara, quien era el ministro de Seguridad bonaerense."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Ley Blumberg (reforma penal aprobada en el Congreso argentino)",
+    "evidence": {
+     "t": "11:18",
+     "quote": "El 14 de abril, en medio de una fuerte presión social, el Congreso aprobaba la ley Blumberg, ley que modificaba el Código Penal..."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Secuestro de Christian Schaerer (2003)",
+    "relation": "Se cita como antecedente de la ola de secuestros extorsivos de la época y se menciona la marcha simultánea que pedía por su aparición.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Como ya mencionamos en el video sobre el secuestro de Christian Schaerer, los tres años que le siguieron al 2001 en nuestro país fueron bastante complejos..."
+    }
+   }
+  ],
+  "doubts": "En [03:05] se nombra al cabecilla como 'Martín el Oso Peralta' y en [10:46] como 'Diego el Oso Peralta' (su nombre completo es Martín Diego Peralta). En [07:42] dice 'martes 22 de marzo', pero el día anterior se había fijado como 'lunes 22' y en [09:13] sitúa el hallazgo el 'martes 23 de marzo'.",
+  "status": "resuelto",
+  "status_note": "Los cabecillas de la banda fueron condenados a prisión perpetua en octubre de 2006 y el resto de los implicados recibió penas de hasta 21 años de prisión.",
+  "mentioned_people": [
+   {
+    "name": "Gustavo Béliz",
+    "context": "ministro de Justicia que responsabilizó al fiscal Sica por irregularidades"
+   },
+   {
+    "name": "Enrique Santos Discépolo",
+    "context": "autor de tango citado indirectamente en un archivo televisivo ('las palabras de Discepolín')"
+   }
+  ]
+ }
+}

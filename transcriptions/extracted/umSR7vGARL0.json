@@ -1,0 +1,167 @@
+{
+ "meta": {
+  "video_id": "umSR7vGARL0",
+  "video_title": "Historias Innecesarias: Victor Saldaño - Argentino en el Corredor de la Muerte",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "34df79028833570d",
+  "transcript_words": 5339,
+  "seconds": 34.0,
+  "cost_usd_list": null,
+  "input_tokens": 9684,
+  "output_tokens": 4508,
+  "extracted_at": "2026-11-26T20:21:35"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Víctor Saldaño en el corredor de la muerte",
+  "category": "crimen",
+  "summary": "En 1995, el argentino Víctor Saldaño asesinó junto a un cómplice a un comerciante en Texas durante un asalto. Condenado a muerte tras un juicio marcado por testimonios racistas que luego fue anulado, recibió una segunda pena capital en 2004 y pasa décadas aislado sufriendo un severo deterioro psiquiátrico.",
+  "start": {
+   "value": "1995-11-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:34",
+    "quote": "El 25 de noviembre de 1995 en la víspera del Día de Acción de Gracias saldaño y Chávez cometieron el crimen que cambiaría sus vidas para siempre."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "29:05",
+    "quote": "Al momento de la publicación de este video Víctor saldaño sigue en el corredor de la muerte en Texas con 53 años."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Plano",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Unidad Allan B. Polunsky",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Víctor Hugo Saldaño",
+    "role": "Ciudadano argentino condenado a muerte por el secuestro y homicidio de Paul Ray King",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Víctor Hugo saldaño es el único ciudadano argentino condenado a muerte luego de una sentencia con tintes racistas que espera su ejecución en el corredor de la muerte en Texas."
+    }
+   },
+   {
+    "name": "Jorge Chávez",
+    "role": "Cómplice mexicano de Saldaño que pactó una pena de 25 años tras señalarlo como autor material",
+    "evidence": {
+     "t": "08:08",
+     "quote": "Jorge Chávez el cómplice de saldaño hizo un rápido acuerdo con la fiscalía declaró haber sido copartícipe en el homicidio pero señaló a saldaño como el verdadero responsable."
+    }
+   },
+   {
+    "name": "Paul Ray King",
+    "role": "Vendedor de computadoras secuestrado y asesinado en Plano, Texas",
+    "evidence": {
+     "t": "02:34",
+     "quote": "secuestraron a Paul Rey King un vendedor de computadoras de 46 años lo llevaron a una zona boscosa cercana y le robaron unos 20000 y un reloj."
+    }
+   },
+   {
+    "name": "Lidia Guerrero",
+    "role": "Madre de Víctor Saldaño que impulsó reclamos diplomáticos, judiciales y humanitarios",
+    "evidence": {
+     "t": "28:02",
+     "quote": "La madre de saldaño Lidia Guerrero ha sido incansable en sus esfuerzos por salvar a su hijo ha viajado numerosas veces a Estados Unidos."
+    }
+   },
+   {
+    "name": "Walter Quijano",
+    "role": "Perito psicólogo filipino cuyo testimonio racista motivó la anulación de la primera condena a muerte",
+    "evidence": {
+     "t": "09:10",
+     "quote": "otro factor crucial fue el testimonio del perito Walter Quijano un psicólogo filipino kijano declaró que los latinos eran más propensos a cometer delitos."
+    }
+   },
+   {
+    "name": "Jonathan Miller",
+    "role": "Abogado defensor de Saldaño y representante del Estado argentino ante los tribunales estadounidenses",
+    "evidence": {
+     "t": "28:02",
+     "quote": "El abogado Jonathan Miller ha estado trabajando ad honorem en el caso durante más de 20 años él representa al Estado argentino ante todos los recursos."
+    }
+   },
+   {
+    "name": "Juan Carlos Vega",
+    "role": "Abogado patrocinante de Saldaño ante la Comisión Interamericana de Derechos Humanos",
+    "evidence": {
+     "t": "23:27",
+     "quote": "En palabras de su abogado Juan Carlos Vega qué le ordena la Comisión Interamericana a Estados Unidos liberarlo conmutar la sentencia."
+    }
+   },
+   {
+    "name": "Juan Carlos Carranza",
+    "role": "Periodista del diario La Voz que entrevistó a Saldaño en prisión y a Walter Quijano",
+    "evidence": {
+     "t": "11:43",
+     "quote": "Víctor le dijo al periodista Juan Carlos Carranza en esta cárcel la vida se me acabó hace rato."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Saldaño, un sueño dorado (2015)",
+    "evidence": {
+     "t": "22:27",
+     "quote": "en ese mismo año se estrenó el documental saldaño un sueño dorado de Raúl Vi arruel."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Pena de muerte e inyección letal en Estados Unidos",
+    "relation": "El canal trató en un video previo la crueldad, estadísticas y métodos de ejecución por inyección letal en el sistema penal estadounidense.",
+    "self_reference": true,
+    "evidence": {
+     "t": "10:11",
+     "quote": "la ejecución se llevaría a cabo mediante inyección letal el método de ejecución que bien ya conocemos ya que lo traté en otro video."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'Raúl Vi arruel' en lugar de Raúl Viarruel. En el minuto 03:05 dice erróneamente 'unos 20000 y un reloj' cuando luego aclara que eran 50 dólares.",
+  "status": "resuelto",
+  "status_note": "Saldaño fue hallado culpable y condenado por homicidio, aunque la ejecución de la pena de muerte continúa en suspenso y postergada.",
+  "mentioned_people": [
+   {
+    "name": "Papa Francisco",
+    "context": "Recibió a la madre de Saldaño en el Vaticano para intervenir diplomáticamente por razones humanitarias."
+   },
+   {
+    "name": "Barack Obama",
+    "context": "Presidente de Estados Unidos con quien el Papa Francisco prometió abordar el caso."
+   },
+   {
+    "name": "Arthur Burton",
+    "context": "Condenado a muerte en Texas cuya ejecución se concretó poco antes de la publicación del video."
+   },
+   {
+    "name": "Leonardo Méndez",
+    "context": "Periodista que entrevistó a Saldaño en prisión en 2007."
+   }
+  ]
+ }
+}

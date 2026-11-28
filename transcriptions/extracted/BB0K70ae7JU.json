@@ -1,0 +1,56 @@
+{
+ "meta": {
+  "video_id": "BB0K70ae7JU",
+  "video_title": "Historias Innecesarias - Paradoja de Fermi",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1f86f8522248326c",
+  "transcript_words": 1183,
+  "seconds": 11.1,
+  "cost_usd_list": null,
+  "input_tokens": 3957,
+  "output_tokens": 530,
+  "extracted_at": "2026-11-26T21:56:13"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "La paradoja de Fermi",
+  "category": "ciencia",
+  "summary": "El video presenta la aparente contradicción entre la posibilidad de que exista vida extraterrestre y la falta de contacto con otras civilizaciones. Repasa explicaciones hipotéticas, desde el gran filtro hasta la posibilidad de que las señales sean difíciles de detectar, y reflexiona sobre la posición de la humanidad en el universo.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:32",
+    "quote": "existe algo llamado paradoja de Fermi"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "05:05",
+    "quote": "nos reencontramos el domingo que viene en otra historia"
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Cristóbal Colón",
+    "context": "Su llegada a América se usa como analogía de un posible encuentro entre civilizaciones."
+   },
+   {
+    "name": "Stephen Hawking",
+    "context": "Se menciona su advertencia sobre revelar la ubicación de la humanidad a posibles extraterrestres."
+   }
+  ]
+ }
+}

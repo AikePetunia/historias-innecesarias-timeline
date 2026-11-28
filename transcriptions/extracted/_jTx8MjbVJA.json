@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "video_id": "_jTx8MjbVJA",
+  "video_title": "MICKEY, ANNA FRANK y el DOMINIO PÚBLICO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8dfba9dd0decd66c",
+  "transcript_words": 1015,
+  "seconds": 13.9,
+  "cost_usd_list": null,
+  "input_tokens": 4047,
+  "output_tokens": 1657,
+  "extracted_at": "2026-11-26T20:46:16"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Mickey Mouse, Ana Frank y el dominio público",
+  "category": "cultura",
+  "summary": "Un análisis sobre las leyes de derechos de autor y cómo se fueron extendiendo a lo largo de las décadas para postergar el pase de obras al dominio público. Se detallan las presiones de The Walt Disney Company para no perder los derechos de Mickey Mouse y la maniobra legal para retener las regalías del diario de Ana Frank.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "cuando arranco el temita del copyright o también llamado derechos de autor en eeuu era de 28 años"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "05:05",
+    "quote": "pero bueno por lo pronto no podrán hacerlo nos encontramos en la próxima edición de historias innecesarias express"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Ámsterdam",
+    "region": "Holanda Septentrional",
+    "country": "Países Bajos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Walt Disney",
+    "role": "fundador de The Walt Disney Company",
+    "evidence": {
+     "t": "03:04",
+     "quote": "lo más irónico de todo esto es que walt disney fue uno de los primeros en usar el dominio público"
+    }
+   },
+   {
+    "name": "Ana Frank",
+    "role": "autora de El diario de Ana Frank",
+    "evidence": {
+     "t": "04:05",
+     "quote": "ese libro debería haber pasado a dominio público en 2016 porque ana frank la autora murió en 1945"
+    }
+   },
+   {
+    "name": "Otto Frank",
+    "role": "padre y editor de los escritos de Ana Frank, registrado luego como coautor",
+    "evidence": {
+     "t": "04:35",
+     "quote": "pusieron a otto frank el padre de ana frank como coautor del libro y como auto murió en 1980 los derechos del libro están retenidos hasta el 2050"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "El diario de Ana Frank",
+    "evidence": {
+     "t": "04:05",
+     "quote": "y el ejemplo más claro y directo es con el diario de anna frank"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Bill Clinton",
+    "context": "presidente de Estados Unidos cuya campaña recibió fondos de Disney en 1998"
+   }
+  ]
+ }
+}

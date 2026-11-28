@@ -1,0 +1,223 @@
+{
+ "meta": {
+  "video_id": "21yg_s6_0qE",
+  "video_title": "Historias Innecesarias: Caso Ignacio Susaeta",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c1a57778ce3544ac",
+  "transcript_words": 2702,
+  "seconds": 36.2,
+  "cost_usd_list": 0.1475684,
+  "input_tokens": 14857,
+  "output_tokens": 3769,
+  "extracted_at": "2026-11-26T11:55:59"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición de Ignacio Susaeta",
+  "category": "crimen",
+  "summary": "En enero de 2015, durante el cumpleaños número 50 de su padre en Montevideo, un estudiante de ingeniería de 23 años salió en su auto y no volvió. Dos días después encontraron el auto cerrado en Lagomar, Canelones, con unas hojas manuscritas adentro. El video repasa los errores de la investigación policial, la búsqueda que la familia hizo por su cuenta llena de pistas falsas y estafas, las hipótesis sobre qué pasó y cómo el caso terminó impulsando la ley de Alerta Amber en Uruguay.",
+  "start": {
+   "value": "2015-01-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Montevideo, viernes 23 de enero de 2015. En una casa del barrio Brazo Oriental, Juan Susaeta cumple 50 años."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "13:16",
+    "quote": "la ficha de José Ignacio Susata Rodríguez sigue activa en la página del Ministerio del Interior."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Brazo Oriental, Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Lagomar, Ciudad de la Costa",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Artigas",
+    "region": "Artigas",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Paysandú",
+    "region": "Paysandú",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Caballito",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Pan de Azúcar",
+    "region": "Maldonado",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Arroyo en Rocha",
+    "region": "Rocha",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Salto",
+    "region": "Salto",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Barra del Chuy",
+    "region": "Rocha",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José Ignacio Susaeta Rodríguez",
+    "role": "estudiante de ingeniería desaparecido (ausente)",
+    "evidence": {
+     "t": "01:00",
+     "quote": "José Ignacio Susaeta Rodríguez nació el 1º de octubre de 1991."
+    }
+   },
+   {
+    "name": "Juan Susaeta",
+    "role": "padre de Ignacio, encabezó la búsqueda",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Juan Susaeta cumple 50 años."
+    }
+   },
+   {
+    "name": "Alejandra",
+    "role": "madre de Ignacio, empleada de Antel, impulsora de la Alerta Amber",
+    "evidence": {
+     "t": "06:07",
+     "quote": "Alejandra, la madre, supo enseguida que no era él"
+    }
+   },
+   {
+    "name": "Martín Susaeta",
+    "role": "hermano menor, último familiar que habló con Ignacio",
+    "evidence": {
+     "t": "00:30",
+     "quote": "La madre le da el celular a Martín, el hermano menor de 11 años"
+    }
+   },
+   {
+    "name": "Natalia Susaeta",
+    "role": "hermana, compró el auto con Ignacio",
+    "evidence": {
+     "t": "01:31",
+     "quote": "el Spark que había comprado junto con su hermana Natalia"
+    }
+   },
+   {
+    "name": "Robert Parrado",
+    "role": "excomisario impulsor de la Oficina Uruguaya de Personas Ausentes, asesor de la familia",
+    "evidence": {
+     "t": "03:34",
+     "quote": "Robert Parrado, el excomisario que impulsó la Oficina Uruguaya de Personas Ausentes y que asesoró a la familia"
+    }
+   },
+   {
+    "name": "Padre Ignacio Peries",
+    "role": "cura sanador de Rosario consultado por los padres",
+    "evidence": {
+     "t": "08:39",
+     "quote": "En Rosario fueron a ver al Padre Ignacio, el cura sanador"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Ley 20381 de Uruguay, Alerta Amber (promulgada el 25/09/2024), impulsada por la familia Susaeta",
+    "evidence": {
+     "t": "11:43",
+     "quote": "Uruguay promulgó la ley 20381, que crea la alerta Amber"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Ausentes, programa web de Montevideo Portal que trató el caso",
+    "evidence": {
+     "t": "08:39",
+     "quote": "En Ausentes, un programa web de Montevideo Portal"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Mónica Rivero (hallada en Barra del Chuy, 2019)",
+    "relation": "Primera ausente tratada por el programa Ausentes; apareció viva con otra identidad, lo que le devolvió la esperanza a la familia Susaeta sobre la hipótesis de que Ignacio se fue por su cuenta.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:11",
+     "quote": "fue el de Mónica Rivero. En febrero de 2019 la encontraron en la Barra del Chuy"
+    }
+   },
+   {
+    "subject": "Desaparición de Yanina Cuello",
+    "relation": "El mismo supuesto estafador de una ONG mexicana que pidió dinero a los Susaeta contactó después a la familia de esta ausente.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:37",
+     "quote": "el mismo hombre contactó a la familia de otra ausente, Yanina Cuello."
+    }
+   },
+   {
+    "subject": "Alerta Sofía (Argentina)",
+    "relation": "El video la presenta como el equivalente argentino de la Alerta Amber uruguaya que nació a partir de este caso.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:43",
+     "quote": "el equivalente en nuestro país a la alerta Sofía."
+    }
+   },
+   {
+    "subject": "Desaparecidos de la dictadura uruguaya (1973-1985)",
+    "relation": "Por ellos en Uruguay se usa la palabra 'ausentes' y no 'desaparecidos' para casos como el de Ignacio.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:05",
+     "quote": "la segunda palabra quedó reservada para las víctimas de la dictadura."
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma el apellido (\"Usaítas\", \"Usaeta\", \"Susata\"); el correcto es Susaeta. \"Punta del\" sería Punta del Este. \"Giro por habitad\" sería probablemente un giro por Abitab. Del cura de Rosario solo se dice \"Padre Ignacio\"; que sea Ignacio Peries es una deducción mía. El apellido de la madre (Alejandra) no se dice. En 09:40 el video dice que el celular apareció \"en la plaza\", pero antes dice que lo encontró una señora que limpiaba la playa. También en 09:40 una cita de la madre \"al año\" incluye \"Pasaron 11 años\", lo que no cuadra; puede ser una mezcla de citas o un error de transcripción. El diputado que presentó la ley no se nombra.",
+  "status": "sin_resolver",
+  "status_note": "Ignacio nunca apareció ni hubo sospechosos; su ficha sigue activa en el Ministerio del Interior.",
+  "mentioned_people": [
+   {
+    "name": "Julio César Lestido",
+    "context": "empresario que denunció a Mónica Rivero por 2,5 millones de dólares"
+   }
+  ]
+ }
+}

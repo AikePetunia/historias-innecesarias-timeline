@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "video_id": "-xxNZJVFL2M",
+  "video_title": "Historias Innecesarias: La masacre de Floresta",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4f98b4b0c8a143ad",
+  "transcript_words": 3378,
+  "seconds": 22.6,
+  "cost_usd_list": null,
+  "input_tokens": 7653,
+  "output_tokens": 2739,
+  "extracted_at": "2026-11-26T20:29:10"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La masacre de Floresta",
+  "category": "crimen",
+  "summary": "En plena crisis sociopolítica de diciembre de 2001, un policía retirado abrió fuego contra un grupo de jóvenes que conversaban en el bar de una estación de servicio en Floresta tras oír un comentario sobre la represión policial. Tres de ellos fueron asesinados y uno logró escapar, lo que desató una inmediata pueblada vecinal y un histórico reclamo de justicia.",
+  "start": {
+   "value": "2001-12-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:50",
+    "quote": "Eran las 4:10 de la madrugada del 29 de diciembre de 2001. Lo último que vieron los chicos en la televisión fue como la gente le pegaba un policía."
+   }
+  },
+  "end": {
+   "value": "2003-03",
+   "precision": "mes",
+   "evidence": {
+    "t": "18:41",
+    "quote": "Finalmente, en marzo de 2003, Velasqui fue condenado a prisión perpetua por el Tribunal Oral Federal número 13 por triple homicidio calificado por alevosía."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Floresta",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Berazategui",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Juan de Dios Velaztiqui",
+    "role": "autor de los disparos y suboficial retirado de la Policía Federal",
+    "evidence": {
+     "t": "06:20",
+     "quote": "El suboficial de la Policía Federal que custodiaba la estación de servicio, Juan de Dios Velasqui, de 61 años, no pudo contener su ira al escuchar la frase de Maxi."
+    }
+   },
+   {
+    "name": "Maximiliano Tasca",
+    "role": "víctima asesinada",
+    "evidence": {
+     "t": "04:16",
+     "quote": "Y por último, Maximiliano Tasca, también de 25 años, un chico estudioso, fanático de Boca que recientemente se había recibido de licenciado en Relaciones Internacionales."
+    }
+   },
+   {
+    "name": "Cristian Gómez",
+    "role": "víctima asesinada",
+    "evidence": {
+     "t": "04:16",
+     "quote": "Otra de las víctimas fue Cristian Gómez de 25, quien tocaba el bajo y tenía una banda de rock con algunos compañeros."
+    }
+   },
+   {
+    "name": "Adrián Matassa",
+    "role": "víctima asesinada",
+    "evidence": {
+     "t": "03:14",
+     "quote": "Primero, conozcamos a Adrián Mataza, estudiante de medicina de 23 años."
+    }
+   },
+   {
+    "name": "Enrique Díaz",
+    "role": "sobreviviente y testigo presencial",
+    "evidence": {
+     "t": "06:52",
+     "quote": "El cuarto joven Enrique Díaz, quien de casualidad se había sentado cerca de la puerta, se fue corriendo."
+    }
+   },
+   {
+    "name": "Sandra Bravo",
+    "role": "empleada del maxikiosco y testigo presencial",
+    "evidence": {
+     "t": "05:18",
+     "quote": "Entraron, se sentaron y le pidieron una cerveza a Sandra Bravo, la señora que atendía el lugar."
+    }
+   },
+   {
+    "name": "Silvia Irigaray",
+    "role": "madre de Maximiliano Tasca y fundadora de Madres del Dolor",
+    "evidence": {
+     "t": "20:14",
+     "quote": "Silvia Irigaray, la mamá de Maximiliano Tasca, se volvió referente de la Asociación Civil Madres del Dolor."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Crisis y estallido social de diciembre de 2001",
+    "relation": "Marco institucional y social en el que ocurrían los cacerolazos y la represión policial que los jóvenes comentaban en televisión instantes antes de ser atacados",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:18",
+     "quote": "Luego se pusieron a ver la televisión. En la pantalla había incidentes y represión en Plaza de Mayo."
+    }
+   }
+  ],
+  "doubts": "El apellido del policía aparece en la transcripción como 'Velasqui', 'Velaski' o 'Velatiki', pero su grafía correcta es Velaztiqui. De igual modo, 'Adrián Mataza' corresponde a Adrián Matassa y el tribunal sentenciador oral ordinario se transcribe como 'Tribunal Oral Federal número 13' cuando se trataba del Tribunal Oral en lo Criminal N° 13 porteño.",
+  "status": "resuelto",
+  "status_note": "Juan de Dios Velaztiqui fue condenado a prisión perpetua en marzo de 2003 por triple homicidio calificado con alevosía.",
+  "mentioned_people": [
+   {
+    "name": "Fernando de la Rúa",
+    "context": "presidente argentino que renunció en medio de la crisis de diciembre de 2001"
+   },
+   {
+    "name": "Domingo Cavallo",
+    "context": "ministro de Economía durante el corralito que renunció ante las protestas populares"
+   },
+   {
+    "name": "Adolfo Rodríguez Saá",
+    "context": "presidente interino en funciones al momento del hecho"
+   },
+   {
+    "name": "Eduardo Duhalde",
+    "context": "presidente que asumió en enero de 2002 mientras continuaban las movilizaciones"
+   },
+   {
+    "name": "Jorge Rafael Videla",
+    "context": "dictador de quien Velaztiqui afirmaba haber sido custodio y chofer"
+   },
+   {
+    "name": "Ricardo Giúdice Bravo",
+    "context": "juez que en 1985 absolvió a Velaztiqui de una causa por vejaciones a hinchas de fútbol"
+   }
+  ]
+ }
+}

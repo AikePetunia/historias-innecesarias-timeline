@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "video_id": "JjjyvKAzNKg",
+  "video_title": "Historias Innecesarias: La Masacre de Budge",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9b21e388394d9d1a",
+  "transcript_words": 3704,
+  "seconds": 23.2,
+  "cost_usd_list": null,
+  "input_tokens": 7975,
+  "output_tokens": 2894,
+  "extracted_at": "2026-11-26T20:15:25"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La Masacre de Budge",
+  "category": "crimen",
+  "summary": "Tres jóvenes desarmados que conversaban en una esquina de Ingeniero Budge fueron acribillados por efectivos de la Policía Bonaerense, quienes montaron una escena falsa de tiroteo. La masiva movilización vecinal y barrial desafió el encubrimiento judicial y policial, instalando por primera vez en el debate público argentino el concepto de gatillo fácil.",
+  "start": {
+   "value": "1987-05-08",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 8 de mayo de 1987 en la esquina de Huamini Figuero en Ingeniero Butge, tres amigos se juntaron a hacer lo que hacían siempre"
+   }
+  },
+  "end": {
+   "value": "2006",
+   "precision": "año",
+   "evidence": {
+    "t": "18:53",
+    "quote": "mientras que Balmaceda y Minho no fueron detenidos hasta el 2006. Recién ahí, casi dos décadas después de la masacre, empezaron a cumplir sus condenas."
+   }
+  },
+  "end_label": "captura de los condenados",
+  "places": [
+   {
+    "name": "Ingeniero Budge",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Puente La Noria",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Agustín Olivera",
+    "role": "víctima asesinada por la policía",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Eran Agustín Olivera, de 26 años, más conocido como el negro, Ócaredes, de 19 y Roberto Argañarás de 24"
+    }
+   },
+   {
+    "name": "Oscar Aredes",
+    "role": "víctima asesinada por la policía",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Eran Agustín Olivera, de 26 años, más conocido como el negro, Ócaredes, de 19 y Roberto Argañarás de 24"
+    }
+   },
+   {
+    "name": "Roberto Argañaraz",
+    "role": "víctima herida y luego ejecutada en custodia policial",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Argañarás, por su parte, recibió uno en una pierna, por lo que no murió en ese momento. Lo subieron a una camioneta policial y más tarde apareció con un disparo en la cabeza."
+    }
+   },
+   {
+    "name": "Juan Ramón Balmaceda",
+    "role": "suboficial de la policía bonaerense condenado por los homicidios",
+    "evidence": {
+     "t": "12:15",
+     "quote": "Eran el suboficial Juan Ramón Bmaceda, el cabo primero Juan Alberto Miño y el cabo Isidro Rito Romero."
+    }
+   },
+   {
+    "name": "Juan Alberto Miño",
+    "role": "cabo primero de la policía bonaerense condenado por los homicidios",
+    "evidence": {
+     "t": "12:15",
+     "quote": "Eran el suboficial Juan Ramón Bmaceda, el cabo primero Juan Alberto Miño y el cabo Isidro Rito Romero."
+    }
+   },
+   {
+    "name": "Isidro Rito Romero",
+    "role": "cabo de la policía bonaerense condenado por los homicidios",
+    "evidence": {
+     "t": "12:15",
+     "quote": "Eran el suboficial Juan Ramón Bmaceda, el cabo primero Juan Alberto Miño y el cabo Isidro Rito Romero."
+    }
+   },
+   {
+    "name": "León Zimerman",
+    "role": "abogado de derechos humanos representante de las familias de las víctimas",
+    "evidence": {
+     "t": "13:46",
+     "quote": "Entre ellos, uno de los nombres más importantes fue el de León Toto Simman."
+    }
+   },
+   {
+    "name": "Ciro Annicchiarico",
+    "role": "abogado querellante representante de las familias de las víctimas",
+    "evidence": {
+     "t": "16:50",
+     "quote": "el abogado Ciro Anichao también jugó un papel clave en la causa y ambos fueron fundamentales para llevar a juicio a los policías"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Ley 26.811 (Día Nacional de la Lucha contra la Violencia Institucional)",
+    "evidence": {
+     "t": "19:25",
+     "quote": "Ese día que en 2013 y gracias a la ley 26811 se convirtió en el día nacional contra la violencia institucional"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Levantamiento carapintada de 1987",
+    "relation": "Contexto político inmediato de debilidad estatal y concesiones militares previas al hecho",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:03",
+     "quote": "los levantamientos carapintadas de 1987, liderados por sectores del ejército que rechazaban los juicios por crímenes de lesa humanidad"
+    }
+   },
+   {
+    "subject": "Ley de Punto Final (1986)",
+    "relation": "Antecedente legal que consolidó la impunidad y la continuidad de las prácticas represivas de las fuerzas de seguridad",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "En ese último año, la situación se agravó aún más con la aprobación de la ley de punto final"
+    }
+   }
+  ],
+  "doubts": "La transcripción deforma nombres propios: 'Huamini Figuero' corresponde a la esquina de Guaminí y Figueredo; 'Ócaredes' corresponde a Oscar Aredes; 'Simman / Cimberman' a León 'Toto' Zimerman; 'Ciro Anichao / Anicharico' a Ciro Annicchiarico; y 'Bmaceda' a Juan Ramón Balmaceda.",
+  "status": "resuelto",
+  "status_note": "Los tres policías fueron condenados a 11 años de prisión por homicidio simple en un segundo juicio oral y, tras mantenerse prófugos, fueron detenidos en 1999 y 2006 para cumplir sus penas.",
+  "mentioned_people": [
+   {
+    "name": "Raúl Alfonsín",
+    "context": "presidente de Argentina durante el hecho y las negociaciones carapintadas"
+   },
+   {
+    "name": "Rodolfo Walsh",
+    "context": "escritor citado por la frase 'la secta del gatillo alegre', que inspiró la expresión 'gatillo fácil'"
+   },
+   {
+    "name": "José Luis Franco",
+    "context": "joven secuestrado y asesinado por la policía en Santa Fe en 1983 mencionado como antecedente"
+   },
+   {
+    "name": "Juan Portesi",
+    "context": "ministro de Gobierno bonaerense aludido en un testimonio de prensa de la época"
+   }
+  ]
+ }
+}

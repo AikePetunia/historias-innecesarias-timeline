@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "video_id": "hN6Fb5Okt3A",
+  "video_title": "Pablo Escobear: El oso merquero",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fcd8dde893301acf",
+  "transcript_words": 987,
+  "seconds": 19.6,
+  "cost_usd_list": null,
+  "input_tokens": 4061,
+  "output_tokens": 2244,
+  "extracted_at": "2026-11-26T20:52:07"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Pablo Escobear: El oso merquero",
+  "category": "curiosidad",
+  "summary": "En 1985, un expolicía devenido en narcotraficante arrojó cargamentos de cocaína desde su avioneta antes de lanzarse en paracaídas y morir en la caída. En el bosque, un oso negro encontró los paquetes y falleció por sobredosis tras consumir decenas de kilos, convirtiéndose años más tarde en una atracción taxidérmica conocida como Pablo Escobear.",
+  "start": {
+   "value": "1985-09",
+   "precision": "mes",
+   "evidence": {
+    "t": "01:31",
+    "quote": "hasta que llegó el 1985 septiembre para ser más exactos andrew estaba volando en un 6 no a 404 desde colombia a eeuu"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Kentucky",
+    "region": "Kentucky",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "China Lake",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Andrew Thornton",
+    "role": "ex policía, paracaidista y narcotraficante que arrojó la cocaína desde su avioneta",
+    "evidence": {
+     "t": "01:31",
+     "quote": "andrew estaba volando en un 6 no a 404 desde colombia a eeuu"
+    }
+   },
+   {
+    "name": "Waylon Jennings",
+    "role": "músico que adquirió el oso embalsamado",
+    "evidence": {
+     "t": "04:07",
+     "quote": "lo embalsamaron y se lo vendieron el músico waylon jennings que no tenía ni idea de toda esta historia"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "Al inicio de la transcripción el nombre del protagonista es deformado como 'new yorker' en lugar de Andrew Thornton. Además, el modelo de aeronave transcripto como '6 no a 404' es un Cessna 404 Titan.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Pablo Escobar",
+    "context": "líder del Cartel de Medellín cuyo nombre inspiró el apodo del oso"
+   }
+  ]
+ }
+}

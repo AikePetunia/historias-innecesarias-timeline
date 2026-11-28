@@ -1,0 +1,81 @@
+{
+ "meta": {
+  "video_id": "Iouj7jkfSIw",
+  "video_title": "Historias Innecesarias: Efecto Mandela",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1b53cd20bf329920",
+  "transcript_words": 827,
+  "seconds": 18.0,
+  "cost_usd_list": null,
+  "input_tokens": 3520,
+  "output_tokens": 933,
+  "extracted_at": "2026-11-26T21:56:20"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Efecto Mandela",
+  "category": "curiosidad",
+  "summary": "El video explica el efecto Mandela: cuando muchas personas comparten un recuerdo equivocado sobre un detalle o un hecho. Repasa posibles causas y varios ejemplos de cultura popular y argentina.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:30",
+    "quote": "El efecto Mandela surge en el 2005."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "04:04",
+    "quote": "Pueden comentar aquí abajo algún efecto Mandela que ustedes conozcan."
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "Nelson Mandela",
+    "role": "figura cuyo supuesto fallecimiento inspira el nombre del efecto",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Estuvo convencida durante años de que Nelson Mandela murió en la cárcel."
+    }
+   },
+   {
+    "name": "Fiona Broome",
+    "role": "persona que difundió el recuerdo equivocado sobre la muerte de Mandela",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Lo publicó en internet y muchísimos coincidían con ella."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado de 00:30 deforma el nombre de Fiona Broome. En varios ejemplos hay errores de reconocimiento; se interpretan como referencias a Chespirito y C-3PO.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "John F. Kennedy",
+    "context": "Se menciona un recuerdo erróneo sobre la cantidad de personas en el auto el día de su asesinato."
+   },
+   {
+    "name": "Roberto Gómez Bolaños",
+    "context": "Se alude a una escena de baile de Chespirito como ejemplo."
+   },
+   {
+    "name": "Coca Sarli",
+    "context": "Se menciona una frase que suele atribuírsele erróneamente."
+   },
+   {
+    "name": "Luca Prodan",
+    "context": "Se lo menciona al explicar que el relator de un audio era su hermano."
+   }
+  ]
+ }
+}

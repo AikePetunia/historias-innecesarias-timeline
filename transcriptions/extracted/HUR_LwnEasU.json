@@ -1,0 +1,158 @@
+{
+ "meta": {
+  "video_id": "HUR_LwnEasU",
+  "video_title": "Historias Innecesarias: Marcos Schenone y los hermanos Conzi",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9022ac5cdb6281b4",
+  "transcript_words": 3767,
+  "seconds": 28.4,
+  "cost_usd_list": null,
+  "input_tokens": 7636,
+  "output_tokens": 3603,
+  "extracted_at": "2026-11-26T20:28:02"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El crimen de Marcos Schenone y los hermanos Conzi",
+  "category": "crimen",
+  "summary": "Tras un episodio de celos a la salida del restaurante Dallas en San Isidro, el empresario Horacio Conzi persiguió y acribilló un remís, asesinando al joven Marcos Schenone e hiriendo a sus acompañantes. Tras permanecer casi dos meses prófugo en medio de una insólita campaña mediática orquestada por su hermano Hugo, fue capturado en Mar del Plata y condenado a prisión.",
+  "start": {
+   "value": "2003-01-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:01",
+    "quote": "a quien asesinó de 14 balazos el 16 de enero de 2003 Marcos de 23 años decidió salir a recorrer la noche porteña"
+   }
+  },
+  "end": {
+   "value": "2005-11-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "18:04",
+    "quote": "El 25 de noviembre de se dio a conocer el fallo de la justicia: 24 años y 9 meses de prisión."
+   }
+  },
+  "end_label": "fallo",
+  "places": [
+   {
+    "name": "Béccar, San Isidro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Marcos Schenone",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "01:01",
+     "quote": "el de Marcos esquen y de su víctima Marcos esone a quien asesinó de 14 balazos"
+    }
+   },
+   {
+    "name": "Horacio Conzi",
+    "role": "empresario gastronómico y autor del asesinato",
+    "evidence": {
+     "t": "02:04",
+     "quote": "Paula había intercambiado algunas palabras con Horacio coni el dueño del lugar él estaba bastante decidido a conquistarla"
+    }
+   },
+   {
+    "name": "Hugo Conzi",
+    "role": "hermano de Horacio, quien encubrió su fuga y actuó como vocero mediático",
+    "evidence": {
+     "t": "02:04",
+     "quote": "su hermano mayor Hugo coni no era menos violento pero normalmente era quien se hacía cargo de las consecuencias de los actos de Horacio"
+    }
+   },
+   {
+    "name": "Elsa Schenone",
+    "role": "madre de Marcos Schenone que encabezó el pedido de justicia",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Al cumplirse un mes del asesinato de Marcos esquen su mamá Elsa pide justicia y dijo que a su hijo no lo mató un enfermo lo mató un asesino"
+    }
+   },
+   {
+    "name": "Gustavo Posse",
+    "role": "intendente de San Isidro señalado por los hermanos Conzi en una supuesta conspiración",
+    "evidence": {
+     "t": "08:14",
+     "quote": "Hugo intentó instalar una teoría conspirativa decía que todo era un complot del intendente de San Isidro Gustavo con quien no tenían una buena relación"
+    }
+   },
+   {
+    "name": "Mariano Castex",
+    "role": "perito de parte de la defensa que intentó declarar inimputable a Horacio Conzi",
+    "evidence": {
+     "t": "18:36",
+     "quote": "su perito de parte Mariano castex ya mencionado en el video del Pity Álvarez declaró que el empresario era un sujeto que delira"
+    }
+   },
+   {
+    "name": "Abel Díaz",
+    "role": "juez de garantías de la causa",
+    "evidence": {
+     "t": "11:20",
+     "quote": "Desde allí envió un mensaje con formato de carta al juez de garantías Abel Díaz"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso María Marta García Belsunce (2002)",
+    "relation": "Era el caso policial que acaparaba la atención mediática y pública en Argentina hasta que ocurrió el crimen de Schenone.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "para esta fecha los ojos de todos estaban puestos en el caso María Marta García belsunce ocurrido en octubre del año anterior"
+    }
+   },
+   {
+    "subject": "Caso Pity Álvarez (2018)",
+    "relation": "El perito psiquiátrico Mariano Castex intervino en ambos juicios evaluando o sosteniendo la inimputabilidad del acusado.",
+    "self_reference": true,
+    "evidence": {
+     "t": "18:36",
+     "quote": "su perito de parte Mariano castex ya mencionado en el video del Pity Álvarez declaró que el empresario era un sujeto que delire"
+    }
+   },
+   {
+    "subject": "Homicidio de José Nazareno Riquelme (1995)",
+    "relation": "Antecedente en el que Horacio Conzi acribilló a balazos desde su automóvil a un joven acusado de robar en su estación de servicio.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:08",
+     "quote": "en octubre de 95 Horacio asesinó a José Nazareno riquelme de 23 años un hombre que supuestamente le había robado en su estación de servicio"
+    }
+   }
+  ],
+  "doubts": "La transcripción omite el año en la frase 'El 25 de noviembre de se dio a conocer el fallo', pero más adelante ubica el juicio oral en 2005. Los subtítulos automáticos deforman el apellido Schenone como 'esquen', 'esone' y 'esquenoni', y Conzi como 'coni' o 'cons'.",
+  "status": "resuelto",
+  "status_note": "Horacio Conzi fue condenado a 24 años y 9 meses de prisión por el crimen de Marcos Schenone y las tentativas de homicidio.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Carrascosa",
+    "context": "Esposo de María Marta García Belsunce, cuya declaración indagatoria mantenía en vilo a los medios en enero de 2003."
+   },
+   {
+    "name": "Fernando Burlando",
+    "context": "Abogado penalista a quien Conzi solicitó designar como defensor en una carta enviada mientras estaba prófugo."
+   },
+   {
+    "name": "Ricardo Montemurro",
+    "context": "Abogado propuesto por Conzi junto a Burlando desde la clandestinidad."
+   }
+  ]
+ }
+}

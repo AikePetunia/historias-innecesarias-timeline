@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "video_id": "wmczCd_3xUU",
+  "video_title": "Historias Innecesarias: El CRIMEN de POLI ARMENTANO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4f4ce52ffd33136a",
+  "transcript_words": 2808,
+  "seconds": 21.9,
+  "cost_usd_list": null,
+  "input_tokens": 6320,
+  "output_tokens": 2798,
+  "extracted_at": "2026-11-26T20:48:14"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El crimen de Poli Armentano",
+  "category": "crimen",
+  "summary": "Leopoldo «Poli» Armentano, conocido empresario y dueño de la exclusiva discoteca porteña El Cielo, fue atacado a tiros por un presunto sicario al llegar a su casa. El caso estuvo plagado de irregularidades judiciales, pistas falsas y teorías que involucraban a figuras del poder político y el narcotráfico de los años noventa.",
+  "start": {
+   "value": "1994-04-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:04",
+    "quote": "El 19 de abril Poli estaba cenando [...] pasada la medianoche se despidieron y cada uno fue a su casa. Alrededor de las 4:30 de la mañana Armentano estacionó su auto [...] le disparó en la cabeza."
+   }
+  },
+  "end": {
+   "value": "2013",
+   "precision": "año",
+   "evidence": {
+    "t": "12:50",
+    "quote": "Guillermo Cóppola fue el único imputado como autor intelectual del crimen, pero tampoco pasó nada y la causa terminó prescribiendo en 2013."
+   }
+  },
+  "end_label": "prescripción de la causa",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Leopoldo Armentano",
+    "role": "víctima, empresario nocturno y dueño de la discoteca El Cielo",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Leopoldo Poli Armentano, conocido como el rey de la noche, era el dueño de uno de los boliches más famosos, conocidos y exclusivos de la ciudad de Buenos Aires: El Cielo."
+    }
+   },
+   {
+    "name": "Guillermo Cóppola",
+    "role": "amigo de la víctima y único imputado como presunto autor intelectual",
+    "evidence": {
+     "t": "12:50",
+     "quote": "Guillermo Cóppola fue el único imputado como autor intelectual del crimen, pero tampoco pasó nada y la causa terminó prescribiendo en 2013."
+    }
+   },
+   {
+    "name": "Ramón Hernández",
+    "role": "secretario privado presidencial, acompañante en la última cena de la víctima",
+    "evidence": {
+     "t": "02:04",
+     "quote": "Poli estaba cenando con Ramón Hernández, que era el secretario del presidente Carlos Menem, y con Guillermo Cóppola."
+    }
+   },
+   {
+    "name": "Francisco Trovato",
+    "role": "primer juez a cargo de la causa",
+    "evidence": {
+     "t": "03:06",
+     "quote": "El juez Francisco Trovato se enteró del ataque recién siete horas después de que el primer patrullero haya llegado a la escena del crimen."
+    }
+   },
+   {
+    "name": "Daniel Bellini",
+    "role": "dueño de Pinar de Rocha, sospechoso por una presunta deuda económica",
+    "evidence": {
+     "t": "09:15",
+     "quote": "Otra hipótesis que surgió fue que Armentano le debía plata a Daniel Bellini, el dueño de otro exclusivo llamado Pinar de Rocha."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Muerte de Carlos Menem Jr. (1995)",
+    "relation": "El autor vincula la hipótesis del narcotráfico y la venta de armas con la trama que abordó en el caso de la muerte de Menem Jr.",
+    "self_reference": true,
+    "evidence": {
+     "t": "10:16",
+     "quote": "según esta hipótesis ingresaron al país como parte de pago por el contrabando de armas a Ecuador y Croacia, tema que ya mencioné en el video sobre el accidente o atentado de Carlos Menem Jr."
+    }
+   },
+   {
+    "subject": "Femicidio de Morena Pearson (2008)",
+    "relation": "Daniel Bellini, sospechoso en la causa de Armentano por presuntas deudas, fue condenado años después por asesinar a su pareja.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:15",
+     "quote": "Dato no menor: catorce años después Bellini fue detenido por matar a Morena Pearson, la madre de su hija."
+    }
+   },
+   {
+    "subject": "Destitución y condena de Francisco Trovato (1997)",
+    "relation": "El primer juez que investigó el homicidio de Armentano fue destituido y condenado por cohecho en otra causa judicial.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:48",
+     "quote": "fue condenado en el 97 por recibir un vestidor valorado en 19 mil pesos como parte de una coima para cerrar un caso [...] En 1997 fue destituido y se fue a Brasil."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "impune",
+  "status_note": "La causa judicial prescribió en 2013 tras pasar por más de veinte jueces sin lograr condenas ni identificar al autor material.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "presidente de la Nación durante el período en que ocurrió el asesinato"
+   },
+   {
+    "name": "Mauricio Macri",
+    "context": "asistente recurrente a la discoteca El Cielo"
+   },
+   {
+    "name": "Diego Armando Maradona",
+    "context": "cliente de la discoteca El Cielo y cliente representado por Guillermo Cóppola"
+   },
+   {
+    "name": "Carlos Menem Jr.",
+    "context": "hijo del presidente, mencionado en una hipótesis de conflicto por celos familiares"
+   },
+   {
+    "name": "Zulemita Menem",
+    "context": "hija del presidente, mencionada en la hipótesis de una relación con la víctima"
+   },
+   {
+    "name": "Armando Gostanián",
+    "context": "presidente de la Casa de Moneda cuya hija trabajaba en el juzgado a cargo de la causa"
+   },
+   {
+    "name": "Morena Pearson",
+    "context": "pareja de Daniel Bellini asesinada por este en 2008"
+   }
+  ]
+ }
+}

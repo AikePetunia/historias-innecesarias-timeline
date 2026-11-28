@@ -1,0 +1,311 @@
+{
+ "meta": {
+  "video_id": "j8KHEjrR7aQ",
+  "video_title": "Historias Innecesarias: Toma del Palacio de Justicia en Colombia",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f1817fb2b564f309",
+  "transcript_words": 3762,
+  "seconds": 47.6,
+  "cost_usd_list": 0.23057640000000001,
+  "input_tokens": 61969,
+  "output_tokens": 5868,
+  "extracted_at": "2026-11-26T19:29:19"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Toma y retoma del Palacio de Justicia de Bogotá",
+  "category": "politica",
+  "summary": "En noviembre de 1985 un comando del M-19 ocupó el Palacio de Justicia de Bogotá para hacerle un «juicio político» al presidente Belisario Betancur por romper los acuerdos de paz. El Ejército respondió con tanques y un asalto que duró dos días: el edificio se incendió, murieron más de cien personas y unas once salieron con vida pero desaparecieron bajo custodia militar. Durante décadas siguieron las exhumaciones, la condena de la Corte Interamericana contra el Estado colombiano y las condenas a militares.",
+  "start": {
+   "value": "1985-11-06",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:38",
+    "quote": "el 6 de noviembre de 1985, poco antes del mediodía, la rutina dentro del lugar cambió de golpe"
+   }
+  },
+  "end": {
+   "value": "2024",
+   "precision": "año",
+   "evidence": {
+    "t": "20:46",
+    "quote": "Para el 2024, las condenas continuaban. A 31 años de prisión fueron condenados el general retirado Iván Ramírez Quintero"
+   }
+  },
+  "end_label": "condena de Iván Ramírez Quintero y Fernando Blanco por la desaparición de Irma Franco",
+  "places": [
+   {
+    "name": "Palacio de Justicia, Plaza de Bolívar, Bogotá",
+    "region": "Bogotá D.C.",
+    "country": "Colombia",
+    "main": true
+   },
+   {
+    "name": "Casa del Florero (Museo del 20 de Julio), Bogotá",
+    "region": "Bogotá D.C.",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Cantón Norte, Bogotá",
+    "region": "Bogotá D.C.",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Instituto de Medicina Legal, Bogotá",
+    "region": "Bogotá D.C.",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Cementerio del Sur, Bogotá",
+    "region": "Bogotá D.C.",
+    "country": "Colombia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Belisario Betancur",
+    "role": "presidente de Colombia; el M-19 quería juzgarlo y su gobierno dejó la retoma en manos del Ejército",
+    "evidence": {
+     "t": "05:09",
+     "quote": "juzgar políticamente al presidente Belisario Betancur por incumplir los acuerdos de paz"
+    }
+   },
+   {
+    "name": "Alfonso Reyes Echandía",
+    "role": "presidente de la Corte Suprema, rehén que pidió el cese del fuego por teléfono y murió en la toma",
+    "evidence": {
+     "t": "06:11",
+     "quote": "Desde el interior, el presidente de la Corte Suprema, Alfonso"
+    }
+   },
+   {
+    "name": "Andrés Almarales",
+    "role": "jefe del comando del M-19 que tomó el Palacio",
+    "evidence": {
+     "t": "05:09",
+     "quote": "fue dirigido por Andrés Almarales, Luis Otero Cifuentes y Alfonso Hackin"
+    }
+   },
+   {
+    "name": "Luis Otero Cifuentes",
+    "role": "jefe del comando del M-19 que tomó el Palacio",
+    "evidence": {
+     "t": "05:09",
+     "quote": "fue dirigido por Andrés Almarales, Luis Otero Cifuentes y Alfonso Hackin"
+    }
+   },
+   {
+    "name": "Alfonso Jacquin",
+    "role": "segundo al mando del comando del M-19",
+    "evidence": {
+     "t": "07:12",
+     "quote": "Habla Alfonso Yaquin, el segundo al mando de su operativo"
+    }
+   },
+   {
+    "name": "Jesús Armando Arias Cabrales",
+    "role": "general a cargo de la brigada en la retoma, condenado en 2011 por desapariciones",
+    "evidence": {
+     "t": "16:41",
+     "quote": "el General Jesús Armando Arias Cabrales, comandante de la brigada durante la retoma, fue condenado"
+    }
+   },
+   {
+    "name": "Iván Ramírez Quintero",
+    "role": "general retirado condenado a 31 años por la desaparición forzada de Irma Franco",
+    "evidence": {
+     "t": "20:46",
+     "quote": "fueron condenados el general retirado Iván Ramírez Quintero y el teniente coronel Fernando Blanco"
+    }
+   },
+   {
+    "name": "Fernando Blanco Gómez",
+    "role": "teniente coronel condenado a 31 años por la desaparición forzada de Irma Franco",
+    "evidence": {
+     "t": "20:46",
+     "quote": "el teniente coronel Fernando Blanco por la desaparición forzada de Irma Franco"
+    }
+   },
+   {
+    "name": "Irma Franco",
+    "role": "guerrillera del M-19 que desapareció bajo custodia militar",
+    "evidence": {
+     "t": "20:46",
+     "quote": "por la desaparición forzada de Irma Franco perteneciente al M19"
+    }
+   },
+   {
+    "name": "Carlos Augusto Rodríguez Vera",
+    "role": "administrador de la cafetería, filmado saliendo con vida, desaparecido",
+    "evidence": {
+     "t": "17:42",
+     "quote": "sale con vida el administrador de la cafetería, Carlos Augusto Rodríguez Vera. Él fue uno de los desaparecidos"
+    }
+   },
+   {
+    "name": "Orlando Arrechea Ocoró",
+    "role": "oficial mayor de la Sala Penal, subido a una camioneta del Ejército y torturado",
+    "evidence": {
+     "t": "18:13",
+     "quote": "el oficial mayor de la sala penal de la Corte Suprema de Justicia, Orlando Arrechea Ocoró"
+    }
+   },
+   {
+    "name": "Luz Mary Portela",
+    "role": "empleada de la cafetería, vista saliendo con vida en un video y desaparecida",
+    "evidence": {
+     "t": "18:44",
+     "quote": "se trataba de Luzmari y Portela, la compañera de su hermana Cristina"
+    }
+   },
+   {
+    "name": "René Guarín",
+    "role": "hermano de la desaparecida Cristina Guarín; reconoció a Luz Mary Portela en el video",
+    "evidence": {
+     "t": "18:44",
+     "quote": "Ren Guarín afirmó sobre las imágenes que se trataba de Luzmari y Portela"
+    }
+   },
+   {
+    "name": "Cristina Guarín",
+    "role": "cajera de la cafetería del Palacio, desaparecida",
+    "evidence": {
+     "t": "18:44",
+     "quote": "su hermana Cristina que trabajó como cajera en la cafetería del palacio"
+    }
+   },
+   {
+    "name": "Carlos Horacio Urán",
+    "role": "magistrado auxiliar filmado saliendo con vida, cuyo cuerpo apareció después dentro del Palacio",
+    "evidence": {
+     "t": "19:15",
+     "quote": "se ve salir con vida del Palacio de Justicia el exmistrado Carlos Horacio Urán"
+    }
+   },
+   {
+    "name": "Julio César Andrade",
+    "role": "magistrado dado por muerto; un video sugiere que salió vivo",
+    "evidence": {
+     "t": "19:45",
+     "quote": "hijo del magistrado Julio César Andrade, dado por muerto durante los hechos"
+    }
+   },
+   {
+    "name": "Gabriel Andrade",
+    "role": "hijo del magistrado Julio César Andrade; reconoció a su padre en un video",
+    "evidence": {
+     "t": "19:45",
+     "quote": "Él es Gabriel Andrade, hijo del magistrado Julio César Andrade"
+    }
+   },
+   {
+    "name": "Pablo Escobar",
+    "role": "jefe del Cartel de Medellín, sospechado de financiar la toma para destruir expedientes sobre extradición (sin pruebas concluyentes)",
+    "evidence": {
+     "t": "21:47",
+     "quote": "Escobar habría ofrecido apoyo financiero y logístico al comando del M19"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Huellas de desaparición: Palacio de Justicia (Comisión de la Verdad y Forensic Architecture)",
+    "evidence": {
+     "t": "21:17",
+     "quote": "se puede encontrar en YouTube bajo el nombre de huellas de desaparición Palacio de Justicia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El edificio reconstruido pasó a llamarse Palacio de Justicia Alfonso Reyes Echandía",
+    "evidence": {
+     "t": "20:46",
+     "quote": "nombrado Palacio de Justicia Alfonso Reyes Echandía en homenaje al magistrado asesinado"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La Corte Interamericana de Derechos Humanos condenó al Estado colombiano por las desapariciones",
+    "evidence": {
+     "t": "17:11",
+     "quote": "la Corte Interamericana de Derechos Humanos declaró al Estado colombiano responsable de las desapariciones"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Acuerdos de Corinto entre el gobierno y el M-19 (1984)",
+    "relation": "El M-19 tomó el Palacio para juzgar a Betancur por no cumplir esa tregua.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:33",
+     "quote": "En 1984, el gobierno y el M19 firmaron los acuerdos de Corinto"
+    }
+   },
+   {
+    "subject": "Robo de la espada de Bolívar por el M-19 (1974)",
+    "relation": "Golpe de propaganda anterior del mismo grupo guerrillero.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:33",
+     "quote": "como el robo de la espada de Bolívar"
+    }
+   },
+   {
+    "subject": "Toma de la embajada de República Dominicana en Bogotá (1980)",
+    "relation": "Toma de rehenes anterior del M-19 con la misma búsqueda de visibilidad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:33",
+     "quote": "o la toma de la embajada de República Dominicana"
+    }
+   },
+   {
+    "subject": "Campaña del Cartel de Medellín contra la extradición",
+    "relation": "La Corte estudiaba el tratado de extradición, y se sospecha que Escobar financió la toma para destruir esos expedientes.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:35",
+     "quote": "el cartel de Medellín, liderado por Pablo Escobar, inició una campaña violenta contra jueces"
+    }
+   },
+   {
+    "subject": "Constitución de Colombia de 1991",
+    "relation": "Exintegrantes del M-19 desmovilizados ayudaron a redactarla.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:16",
+     "quote": "participaron en la redacción de la Constitución de 1991"
+    }
+   },
+   {
+    "subject": "Caso Ayotzinapa (2014)",
+    "relation": "Forensic Architecture hizo para ese caso una reconstrucción parecida a la del Palacio.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:17",
+     "quote": "muy similar a la realizada para llegar a la verdad. En el caso Ayotsinap"
+    }
+   },
+   {
+    "subject": "Fosas comunes de desaparecidos de la última dictadura argentina",
+    "relation": "Los restos de la fosa del Cementerio del Sur estaban dispuestos como en esas fosas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:11",
+     "quote": "muy similar a los encontrados en fosas comunes con desaparecidos de la dictadura argentina"
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma varios nombres: «Alfonso Redesía» y «Reyeschandía» son Alfonso Reyes Echandía; «Alfonso Hackin/Yaquin» es Alfonso Jacquin; «Luzmari y Portela» es Luz Mary Portela; «Ren Guarín» es René Guarín; «contra Cariño» probablemente sea «contra Colombia». El nombre completo de Fernando Blanco (Blanco Gómez) y el apellido de Cristina (Guarín) los completé yo. El video dice que la fosa con 93 cuerpos se descubrió en 2014 y que la Corte IDH falló «a los pocos meses», sin dar el año del fallo. Llama «exmagistrado» a Carlos Horacio Urán, que era magistrado auxiliar. Dice que la operación terminó oficialmente a las 4 de la tarde del segundo día, o sea el 7 de noviembre, pero esa fecha no aparece explícita.",
+  "status": "en_curso",
+  "status_note": "Hubo condenas a militares en 2011 y 2024, pero según el video siguen las investigaciones y la búsqueda de desaparecidos, y la lista sigue abierta.",
+  "mentioned_people": []
+ }
+}

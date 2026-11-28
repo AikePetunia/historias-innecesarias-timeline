@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "video_id": "duVhTsDaKHo",
+  "video_title": "El dia que la REINA decida MATAR a alguien (Y su funeral)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d6be231f26a24167",
+  "transcript_words": 1436,
+  "seconds": 15.3,
+  "cost_usd_list": null,
+  "input_tokens": 4531,
+  "output_tokens": 1826,
+  "extracted_at": "2026-11-26T20:52:28"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El protocolo London Bridge y la inmunidad de la reina Isabel II",
+  "category": "curiosidad",
+  "summary": "Explicación detallada del exhaustivo plan funerario y sucesorio previsto para la muerte de la monarca británica Isabel II, conocido como Operación London Bridge. Además, se analizan de manera hipotética los alcances de la inmunidad soberana de la Corona y los privilegios legales que la sitúan por encima de la ley.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Hace muy poco en otro vídeo hablamos sobre planear nuestro propio funeral aún estando en vida, algo que muy poca gente hace salvo por Isabel II."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "06:40",
+    "quote": "Por supuesto que si bien todo esto es verídico es todo pura fantasía, no creo que la reina un día se despierte con ganas de matar a todo el mundo."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": true
+   },
+   {
+    "name": "Escocia",
+    "region": "Escocia",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Isabel II",
+    "role": "reina del Reino Unido y jefa de la Mancomunidad de Naciones",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Isabel II por la gracia de Dios reina del Reino Unido de la Gran Bretaña e Irlanda del Norte y de sus otros reinos y territorios."
+    }
+   },
+   {
+    "name": "Carlos III",
+    "role": "heredero de la Corona británica y sucesor inmediato al trono",
+    "evidence": {
+     "t": "03:36",
+     "quote": "Al día siguiente de su muerte ya empezarían los preparativos para la sucesión y por lo tanto Carlos se convertiría en el rey Carlos III."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Planificación y preparación de funerales en vida",
+    "relation": "Tema introductorio abordado previamente en el canal sobre personas que planifican su propio entierro, como hace la monarquía británica.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Hace muy poco en otro vídeo hablamos sobre planear nuestro propio funeral aún estando en vida, algo que muy poca gente hace salvo por Isabel II."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe erróneamente términos en inglés como 'land and bridges down' por Operation London Bridge is Down y 'royal adsense' por Royal Assent (consentimiento real).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Mirtha Legrand",
+    "context": "presentadora de televisión argentina, mencionada de forma humorística por su longevidad en comparación con la reina."
+   }
+  ]
+ }
+}

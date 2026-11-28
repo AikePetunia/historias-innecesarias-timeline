@@ -1,0 +1,225 @@
+{
+ "meta": {
+  "video_id": "y9xwMcoZyoM",
+  "video_title": "Historias Innecesarias: Maximiliano Kosteki y Dario Santillan - Masacre de Avellaneda",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2a1a1297a7b55d60",
+  "transcript_words": 3322,
+  "seconds": 27.4,
+  "cost_usd_list": null,
+  "input_tokens": 7385,
+  "output_tokens": 3635,
+  "extracted_at": "2026-11-26T20:23:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Masacre de Avellaneda",
+  "category": "crimen",
+  "summary": "Durante una masiva protesta piquetera que intentaba cruzar el Puente Pueyrredón en junio de 2002, efectivos de la Policía Bonaerense reprimieron ferozmente con balas de plomo. Los jóvenes militantes Maximiliano Kosteki y Darío Santillán fueron asesinados en inmediaciones y dentro del hall de la estación ferroviaria de Avellaneda, hechos que quedaron registrados por reporteros gráficos y forzaron el adelantamiento de las elecciones presidenciales.",
+  "start": {
+   "value": "2002-06-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:21",
+    "quote": "A media mañana del 26 de junio piqueteros de diversas organizaciones se congregaron en la avenida Pavón en Avellaneda con el objetivo de subir al puente Pueyrredón."
+   }
+  },
+  "end": {
+   "value": "2006-01-09",
+   "precision": "dia",
+   "evidence": {
+    "t": "21:25",
+    "quote": "El 9 de enero de 2006 los jueces López Moyano, Lugones y Roldán condenaron a Fanchiotti y Acosta a prisión perpetua."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Estación Avellaneda",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Puente Pueyrredón",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Avellaneda",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Maximiliano Kosteki",
+    "role": "militante piquetero asesinado por la policía",
+    "evidence": {
+     "t": "08:37",
+     "quote": "Sobre la avenida Pavón Maximiliano Kosteki de 22 años cayó herido de un balazo en la espalda y sus compañeros lo arrastraron dentro de la estación."
+    }
+   },
+   {
+    "name": "Darío Santillán",
+    "role": "militante piquetero asesinado por la policía al socorrer a Kosteki",
+    "evidence": {
+     "t": "08:37",
+     "quote": "Darío Santillán de 21 años se agachó al lado de él para practicarle primeros auxilios [...] en ese momento le dispararon por la espalda a matar."
+    }
+   },
+   {
+    "name": "Alfredo Fanchiotti",
+    "role": "comisario inspector de la Policía Bonaerense a cargo del operativo represivo",
+    "evidence": {
+     "t": "05:51",
+     "quote": "Se encontraron con un operativo policial a cargo del comisario inspector Alfredo Fanchiotti."
+    }
+   },
+   {
+    "name": "Alejandro Acosta",
+    "role": "cabo de la Policía Bonaerense y chofer de Fanchiotti",
+    "evidence": {
+     "t": "08:37",
+     "quote": "En ese momento entró un grupo de policías encabezados por Fanchiotti y el cabo Alejandro Acosta quien era su chofer."
+    }
+   },
+   {
+    "name": "Eduardo Duhalde",
+    "role": "presidente de la Nación",
+    "evidence": {
+     "t": "04:19",
+     "quote": "El 17 de junio de 2002 Duhalde convocó al gobernador de Buenos Aires Felipe Solá junto con miembros de las fuerzas armadas y policiales."
+    }
+   },
+   {
+    "name": "Felipe Solá",
+    "role": "gobernador de la provincia de Buenos Aires",
+    "evidence": {
+     "t": "04:19",
+     "quote": "Duhalde convocó al gobernador de Buenos Aires Felipe Solá junto con miembros de las fuerzas armadas y policiales para delinear un operativo conjunto."
+    }
+   },
+   {
+    "name": "Aníbal Fernández",
+    "role": "secretario general de la Presidencia",
+    "evidence": {
+     "t": "11:36",
+     "quote": "El secretario general de la presidencia Aníbal Fernández y el gobernador Felipe Solá respaldaron esta versión."
+    }
+   },
+   {
+    "name": "Sergio Kovalevski",
+    "role": "fotógrafo de prensa testigo de los hechos",
+    "evidence": {
+     "t": "13:08",
+     "quote": "Gracias al increíble trabajo de los fotógrafos Sergio Kovalevski y Pepe Mateos quienes capturaron imágenes que demostraban la participación directa de la policía."
+    }
+   },
+   {
+    "name": "Pepe Mateos",
+    "role": "fotógrafo de prensa del diario Clarín que retrató los fusilamientos",
+    "evidence": {
+     "t": "13:08",
+     "quote": "Gracias al increíble trabajo de los fotógrafos Sergio Kovalevski y Pepe Mateos quienes capturaron imágenes que demostraban la participación directa de la policía."
+    }
+   },
+   {
+    "name": "Marisa Salvo",
+    "role": "jueza de garantías de Lomas de Zamora",
+    "evidence": {
+     "t": "17:17",
+     "quote": "La jueza de garantías de Lomas de Zamora Marisa Salvo dictó la prisión preventiva del comisario Fanchiotti y de su chofer Acosta."
+    }
+   },
+   {
+    "name": "Juan José González",
+    "role": "fiscal de Lomas de Zamora a cargo de la instrucción",
+    "evidence": {
+     "t": "18:19",
+     "quote": "El fiscal de Lomas de Zamora Juan José González solicitó que los principales acusados por la masacre de Avellaneda sean sometidos a juicio oral."
+    }
+   },
+   {
+    "name": "Alejandro Vidaurre",
+    "role": "fiscal de juicio",
+    "evidence": {
+     "t": "20:55",
+     "quote": "Para diciembre de 2005 el fiscal Alejandro Vidaurre consideró probado que los policías dispararon con la finalidad de dar muerte a las víctimas."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "La crisis causó 2 nuevas muertes (2006)",
+    "evidence": {
+     "t": "12:37",
+     "quote": "El Diario Clarín titulaba el hecho diciendo que la crisis había causado dos nuevas muertes, respecto a esto hay un gran documental llamado de la misma manera."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Crisis de diciembre de 2001 en Argentina",
+    "relation": "Antecedente inmediato de estallido social y represión que desembocó en la renuncia de De la Rúa y la posterior asunción de Duhalde.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:00",
+     "quote": "El 19 y 20 de diciembre de 2001 la gente salió a las calles [...] recibieron una fuerte represión que dejó un saldo de 39 muertos horas más tarde de la Rúa renunciaba."
+    }
+   },
+   {
+    "subject": "La «Maldita Policía» bonaerense durante la gobernación de Eduardo Duhalde",
+    "relation": "Estructura policial forjada en los años 90 bajo el mandato provincial de Duhalde que protagonizó la represión de Avellaneda.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:48",
+     "quote": "De hecho recordarán de otros videos que bajo su gestión nació la llamada [maldita] policía."
+    }
+   },
+   {
+    "subject": "Tragedia de Cromañón (2004)",
+    "relation": "Acontecimiento que concentraba la atención pública y mediática durante el desarrollo del juicio por la Masacre de Avellaneda en 2005.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:24",
+     "quote": "Más allá de eso mediáticamente no se hablaba mucho del juicio ya que todo el foco estaba puesto en Cromañón ocurrido tan solo 5 meses atrás."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "Los policías Alfredo Fanchiotti y Alejandro Acosta fueron condenados a prisión perpetua como autores materiales de los homicidios, aunque los familiares denuncian impunidad respecto de las responsabilidades políticas.",
+  "mentioned_people": [
+   {
+    "name": "Fernando de la Rúa",
+    "context": "Presidente de la Nación derrocado por la crisis de diciembre de 2001."
+   },
+   {
+    "name": "Domingo Cavallo",
+    "context": "Ministro de Economía de Fernando de la Rúa que impuso el corralito."
+   },
+   {
+    "name": "Ricardo López Murphy",
+    "context": "Ministro de Economía efímero de De la Rúa en 2001."
+   },
+   {
+    "name": "Carlos Menem",
+    "context": "Expresidente y candidato presidencial que renunció al balotaje en 2003."
+   },
+   {
+    "name": "Néstor Kirchner",
+    "context": "Presidente electo tras la renuncia de Menem al balotaje en 2003."
+   },
+   {
+    "name": "Ricardo Casal",
+    "context": "Ministro de Justicia bonaerense que intervino el penal de Olmos en 2008 tras salidas ilegales de Fanchiotti."
+   }
+  ]
+ }
+}

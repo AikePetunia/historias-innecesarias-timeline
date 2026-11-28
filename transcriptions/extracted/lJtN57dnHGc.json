@@ -1,0 +1,143 @@
+{
+ "meta": {
+  "video_id": "lJtN57dnHGc",
+  "video_title": "Historias Innecesarias: Ricardo Fort",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5d47586225fbc8b6",
+  "transcript_words": 2912,
+  "seconds": 31.8,
+  "cost_usd_list": null,
+  "input_tokens": 6440,
+  "output_tokens": 3804,
+  "extracted_at": "2026-11-26T20:38:03"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Ricardo Fort",
+  "category": "cultura",
+  "summary": "Recorrido por la vida del mediático y empresario Ricardo Fort, heredero de la fábrica Felfort, desde sus tempranos intentos artísticos en el exterior hasta su explosiva irrupción en la televisión abierta argentina. El relato aborda también los padecimientos físicos derivados de múltiples cirugías y el fenómeno cultural y digital que persiste alrededor de su figura tras su muerte.",
+  "start": {
+   "value": "1968-11-05",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:02",
+    "quote": "ricardo fort nació el 5 de noviembre de 1968 era de marta fort y de carlos ford quien era hijo de felipe fort"
+   }
+  },
+  "end": {
+   "value": "2013-11-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "08:20",
+    "quote": "y de repente el 25 de noviembre de 2013 la mente informal la mente informa de fases link fallecimiento de ricardo fort de 45 años de edad"
+   }
+  },
+  "end_label": "fallecimiento de Ricardo Fort",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Miami",
+    "region": "Florida",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ricardo Fort",
+    "role": "empresario, cantante y personalidad televisiva cuya vida y trayectoria mediática se relatan",
+    "evidence": {
+     "t": "01:02",
+     "quote": "ricardo fort nació el 5 de noviembre de 1968 era de marta fort y de carlos ford quien era hijo de felipe fort"
+    }
+   },
+   {
+    "name": "Carlos Fort",
+    "role": "padre de Ricardo Fort y directivo de la empresa Felfort",
+    "evidence": {
+     "t": "01:02",
+     "quote": "era de marta fort y de carlos ford quien era hijo de felipe fort el creador de la empresa felfort"
+    }
+   },
+   {
+    "name": "Felipe Fort",
+    "role": "hijo de Ricardo Fort, entrevistado en su domicilio para el podcast",
+    "evidence": {
+     "t": "13:27",
+     "quote": "lo que más me vuelve la cabeza fue que fui al departamento de ricardo fort a hablar con su hijo felipe"
+    }
+   },
+   {
+    "name": "Guido Süller",
+    "role": "figura mediática y allegado de Fort entrevistado sobre su vínculo con él",
+    "evidence": {
+     "t": "12:25",
+     "quote": "los productores de fort willy juanjo y desde mayo completamente desnudo con una mano produciendo las luces guido süller"
+    }
+   },
+   {
+    "name": "Violeta Lo Re",
+    "role": "actriz y expareja televisiva de Fort entrevistada para el documental",
+    "evidence": {
+     "t": "12:56",
+     "quote": "a mí me gusta el chocolate banquet upper pica o sea en francés bueno violeta lo ré porque el tipo iba por todo"
+    }
+   },
+   {
+    "name": "Luis Ventura",
+    "role": "periodista de espectáculos consultado sobre los problemas físicos y dolores de Fort",
+    "evidence": {
+     "t": "12:56",
+     "quote": "luis ventura de al camarín del estaba boca abajo le iba a hacer un masaje de veo la columna"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "No volverás (videoclip de Ricardo Fort)",
+    "evidence": {
+     "t": "02:03",
+     "quote": "ahí también intentó comenzar su carrera como artista grabó un disco y hasta publicó un videoclip no volverás pero pasó completamente desapercibido"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Fortuna (obra teatral de Ricardo Fort)",
+    "evidence": {
+     "t": "11:23",
+     "quote": "mis amigos llegaban a mi departamento y yo estaba tirado en el sillón viendo la obra fortuna completa"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Basta chicos: La vida de Ricardo Fort (podcast documental de Revista Anfibia conducido por Damián Kuc)",
+    "evidence": {
+     "t": "17:46",
+     "quote": "basta chicos la vida de ricardo fort es el resultado de meses de laburo e investigación un laburo increíble de un equipo también increíble"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Marcelo Tinelli",
+    "context": "conductor de televisión que lo integró al certamen Bailando por un sueño, impulsando su popularidad masiva"
+   },
+   {
+    "name": "Marito Baracus",
+    "context": "creador de contenido de YouTube mencionado para ejemplificar los niveles de audiencia en Argentina alrededor de 2008"
+   }
+  ]
+ }
+}

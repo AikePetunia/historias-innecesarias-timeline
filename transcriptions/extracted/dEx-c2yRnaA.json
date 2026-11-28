@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "video_id": "dEx-c2yRnaA",
+  "video_title": "Historias Innecesarias: Consumo...¿IRÓNICO?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d50083c778e03b09",
+  "transcript_words": 2971,
+  "seconds": 26.1,
+  "cost_usd_list": null,
+  "input_tokens": 6414,
+  "output_tokens": 2659,
+  "extracted_at": "2026-11-26T20:47:27"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Consumo irónico",
+  "category": "cultura",
+  "summary": "Damián Kuc reflexiona sobre el fenómeno del consumo irónico en internet y los medios de comunicación masiva. A través de varios casos mediáticos, analiza cómo la difusión sarcástica o burlona termina otorgando visibilidad, poder e impacto real a discursos y personajes que se pretendía ridiculizar.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:00",
+    "quote": "vamos a hablar sobre el consumo irónico que por cierto entre posición secreto no existe no deja de ser consumo."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:00",
+    "quote": "vamos a hablar sobre el consumo irónico que por cierto entre posición secreto no existe no deja de ser consumo."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Ien Ang",
+    "role": "teórica cultural que analizó la audiencia y el consumo irónico de la serie Dallas",
+    "evidence": {
+     "t": "01:30",
+     "quote": "surge aproximadamente en los años 80 cuando jane analizó a la audiencia de la serie dallas una serie que pretendía ser dramática pero que la gente veía como si fuese una comedia."
+    }
+   },
+   {
+    "name": "Rodrigo Eguillor",
+    "role": "hombre denunciado por abuso y acoso viralizado en redes y transformado en personaje mediático",
+    "evidence": {
+     "t": "04:33",
+     "quote": "a fines de 2018 apareció en escena rodrigo eguillor un hombre que tenía denuncias por violación y por acoso."
+    }
+   },
+   {
+    "name": "Amalia Granata",
+    "role": "figura mediática opositora al aborto legal que luego fue electa diputada provincial por Santa Fe",
+    "evidence": {
+     "t": "06:07",
+     "quote": "vamos con otro ejemplo uno que casi siempre ponen como referencia cuando se habla del consumo irónico amalia granata."
+    }
+   },
+   {
+    "name": "Anabela Ascar",
+    "role": "conductora de televisión en Crónica TV cuyos invitados bizarros eran consumidos de forma irónica",
+    "evidence": {
+     "t": "11:48",
+     "quote": "y creo que el principal ejemplo de eso es el programa de anabela ascar en crónica tv un programa que se caracterizó por llevar invitados de los más variados y extraños."
+    }
+   },
+   {
+    "name": "Sebastián Estevanez",
+    "role": "actor citado como ejemplo de consumo irónico en ficciones dramáticas",
+    "evidence": {
+     "t": "02:30",
+     "quote": "ejemplo la novela dulce amor novela donde el actor sebastián estevanez se destacó por sus interpretaciones."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Dallas (1978)",
+    "evidence": {
+     "t": "01:30",
+     "quote": "surge aproximadamente en los años 80 cuando jane analizó a la audiencia de la serie dallas una serie que pretendía ser dramática pero que la gente veía como si fuese una comedia."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Dulce amor (2012)",
+    "evidence": {
+     "t": "02:30",
+     "quote": "ejemplo la novela dulce amor novela donde el actor sebastián estevanez se destacó por sus interpretaciones."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Pensar con otros: Una guía de supervivencia en tiempos de posverdad (Guadalupe Nogués)",
+    "evidence": {
+     "t": "15:56",
+     "quote": "y por último también les recomiendo el libro pensar con otros que casualidades de la vida llego a mi radar mientras estaba haciendo este vídeo."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Tiroteo en Comet Ping Pong (Pizzagate, 2016)",
+    "relation": "Citado como consecuencia peligrosa de validar y viralizar teorías conspirativas en internet",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:48",
+     "quote": "puede con una persona haciendo con un arma dispuesto a abrir fuego en una pizzería."
+    }
+   }
+  ],
+  "doubts": "La investigadora cultural Ien Ang aparece transcripta fonéticamente como 'jane' y 'han'. Rodrigo Eguillor aparece luego transcripto por error como 'visor' y 'rodrigo y son'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Ricardo Arjona",
+    "context": "mencionado al inicio respecto a las novedades de la época del video"
+   },
+   {
+    "name": "Donald Trump",
+    "context": "mencionado como protagonista habitual de titulares y teorías conspirativas absurdas"
+   }
+  ]
+ }
+}

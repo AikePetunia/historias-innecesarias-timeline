@@ -1,0 +1,195 @@
+{
+ "meta": {
+  "video_id": "3WGB2e9xm6A",
+  "video_title": "Historias Innecesarias: Caso Carbon Blanco - Carlos Salvatore",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "286681897c6cc53f",
+  "transcript_words": 2687,
+  "seconds": 40.5,
+  "cost_usd_list": null,
+  "input_tokens": 6415,
+  "output_tokens": 4594,
+  "extracted_at": "2026-11-26T20:38:08"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Carbón Blanco",
+  "category": "crimen",
+  "summary": "Una bolsa de carbón olvidada en un depósito de Portugal con cocaína en su interior destapó una red internacional de narcotráfico que enviaba toneladas de droga desde Chaco oculta en cargamentos legales. Las investigaciones apuntaron al abogado Carlos Salvatore como el cabecilla de una compleja estructura criminal y de lavado de activos.",
+  "start": {
+   "value": "2011-12-06",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "sin embargo la historia de hoy comienza a finales de ese año más específicamente el 6 de diciembre de 2011 ese día comenzaría"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "16:28",
+    "quote": "por otro lado me parece importante aclarar que el juicio por lavado de activos aún está en curso y hay muchos más implicados entre ellos testaferros"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Quitilipi",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Torres Vedras",
+    "region": "Lisboa",
+    "country": "Portugal",
+    "main": false
+   },
+   {
+    "name": "Presidencia Roque Sáenz Peña",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Puerto de Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Alberto Salvatore",
+    "role": "abogado y líder de la organización de narcotráfico y lavado de dinero",
+    "evidence": {
+     "t": "06:43",
+     "quote": "quien parecía ser el cabecilla de la banda quien controlaba financiaba y manejaba cada operación el abogado carlos alberto salvatore"
+    }
+   },
+   {
+    "name": "Patricio Daniel Gorosito",
+    "role": "empresario y coordinador de las operaciones de tráfico en Europa",
+    "evidence": {
+     "t": "06:12",
+     "quote": "se descubrió que patricio daniel gorosito un empresario y fundador del club arroyo seco era quien dirigía las operaciones desde europa"
+    }
+   },
+   {
+    "name": "Sunilda Niremperger",
+    "role": "jueza federal de Chaco a cargo de la investigación",
+    "evidence": {
+     "t": "04:08",
+     "quote": "en argentina tomó el caso de la jueza federal de chaco sunilda niremperger"
+    }
+   },
+   {
+    "name": "Federico Carniel",
+    "role": "fiscal federal de la causa",
+    "evidence": {
+     "t": "12:19",
+     "quote": "a uno de los fiscales de la causa federico carniel le dejaron una nota en su auto en resistencia chaco"
+    }
+   },
+   {
+    "name": "Carlos Amad",
+    "role": "fiscal federal de la causa amenazado por la banda",
+    "evidence": {
+     "t": "12:49",
+     "quote": "al otro fiscal amada una que decía puta te mandaron lejos pero igual a pasar mal en salta tenemos amigos"
+    }
+   },
+   {
+    "name": "Rubén Félix Esquivel",
+    "role": "encargado de la planta de acopio y selección de bolsas de carbón",
+    "evidence": {
+     "t": "05:40",
+     "quote": "esquivel era el encargado de seleccionar las bolsas de carbón que serían inspeccionadas por el personal aduanero en el escáner"
+    }
+   },
+   {
+    "name": "Juan Carlos Pérez Parga",
+    "role": "socio gerente de Carbón Vegetal del Litoral SRL",
+    "evidence": {
+     "t": "05:40",
+     "quote": "los nombres jorge carlos rodríguez juan carlos pérez praga héctor roberto y rubén félix esquivel aparecen pero ellos eran respectivamente adores aduaneros un socio gerente"
+    }
+   },
+   {
+    "name": "Héctor Roberto",
+    "role": "miembro de la organización y enlace operativo",
+    "evidence": {
+     "t": "13:19",
+     "quote": "héctor roberto quien era el enlace entre los miembros de la organización fue condenado a 17 años de prisión"
+    }
+   },
+   {
+    "name": "Silvia Susana Valles Ferrer",
+    "role": "esposa de Salvatore, condenada por lavado de activos",
+    "evidence": {
+     "t": "14:22",
+     "quote": "en marzo de 2019 su esposa silvia susana vallès fue condenada a siete años y medio de prisión"
+    }
+   },
+   {
+    "name": "Leopoldo Daniel Polo Carena",
+    "role": "encargado de administrar finanzas y lavar dinero de Salvatore en el exterior",
+    "evidence": {
+     "t": "15:57",
+     "quote": "leopoldo daniel polo karrena acusado de manejar las finanzas de salvatore fue detenido cuando viajó de miami amardelplata a visitar a su novia"
+    }
+   },
+   {
+    "name": "Adrián Vasile Dragos",
+    "role": "empresario rumano que compraba los cargamentos en Portugal y delató la operación",
+    "evidence": {
+     "t": "02:05",
+     "quote": "el carbono había sido encargado por una empresa a cargo de un hombre de nacionalidad rumana adrián basile dragos cuando la policía lo interrogó adrián mencionó los nombres"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Plumíferos (2010)",
+    "evidence": {
+     "t": "07:13",
+     "quote": "la productora de salvatore fue la principal productora de la película plumíferos lo curioso es que esa productora era una empresa fantasma"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El nombre del fiscal 'amada' en 12:49 corresponde a Carlos Amad. El apellido 'vallès' / 'bases ferrer' corresponde a Valles Ferrer. El testaferro 'polo karrena' o 'acà reina' en 15:57 y 16:28 suele figurar judicialmente como Leopoldo Daniel Carena.",
+  "status": "en_curso",
+  "status_note": "La causa principal de contrabando concluyó con condenas en 2015, pero el tramo por lavado de dinero continuaba abierto al momento de la publicación.",
+  "mentioned_people": [
+   {
+    "name": "Julio Humberto Grondona",
+    "context": "nombrado por Gorosito, quien declaró haber sido su testaferro"
+   },
+   {
+    "name": "Mariano Martínez",
+    "context": "actor de voz en la película Plumíferos, financiada por la productora de Salvatore"
+   },
+   {
+    "name": "Luisana Lopilato",
+    "context": "actriz de voz en la película Plumíferos, financiada por la productora de Salvatore"
+   },
+   {
+    "name": "Pablo Escobar",
+    "context": "mencionado en la introducción como arquetipo de capo narco"
+   },
+   {
+    "name": "Joaquín «El Chapo» Guzmán",
+    "context": "mencionado en la introducción como arquetipo de capo narco"
+   },
+   {
+    "name": "Osama bin Laden",
+    "context": "mencionado como referencia temporal de eventos ocurridos en 2011"
+   }
+  ]
+ }
+}

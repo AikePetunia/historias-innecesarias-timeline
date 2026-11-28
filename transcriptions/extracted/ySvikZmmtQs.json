@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "video_id": "ySvikZmmtQs",
+  "video_title": "Historias Innecesarias: Los DOCE APOSTOLES (Motin de Sierra Chica)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "21ed503f1f8035b3",
+  "transcript_words": 3446,
+  "seconds": 23.6,
+  "cost_usd_list": null,
+  "input_tokens": 7400,
+  "output_tokens": 2736,
+  "extracted_at": "2026-11-26T20:53:25"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El motín de Sierra Chica",
+  "category": "crimen",
+  "summary": "Un intento de fuga frustrado en el penal de Sierra Chica dio inicio a una toma de la penitenciaría liderada por un grupo de reclusos conocidos como los Doce Apóstoles. Durante más de una semana mantuvieron cautivos a guardias y a una jueza, mientras asesinaban a miembros de una facción rival e incineraban sus cuerpos.",
+  "start": {
+   "value": "1996-03-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "30 de marzo de 1996 todo transcurría normalmente en el penal de máxima seguridad de Sierra Chica en Olavarría Buenos Aires."
+   }
+  },
+  "end": {
+   "value": "2000-04-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "16:25",
+    "quote": "cuatro años después el 14 de abril del 2000 comenzó el juicio fue hecho dentro de una cárcel por la peligrosidad de los acusados"
+   }
+  },
+  "end_label": "juicio",
+  "places": [
+   {
+    "name": "Unidad Penitenciaria N° 2 de Sierra Chica",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Marcelo Brandán Juárez",
+    "role": "Líder del motín",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Marcelo Popó Brandán Juárez, uno de los líderes de este grupo de 12 para esa fecha tenía 28 años y más de una década preso."
+    }
+   },
+   {
+    "name": "Jorge Pedraza",
+    "role": "Líder del motín",
+    "evidence": {
+     "t": "02:32",
+     "quote": "Jorge Pedraza era otro de los líderes, había llegado al penal tan sólo unos días antes del intento de fuga."
+    }
+   },
+   {
+    "name": "María Mercedes Malere",
+    "role": "Jueza tomada como rehén al ingresar a negociar",
+    "evidence": {
+     "t": "04:04",
+     "quote": "y la jueza María Mercedes Malere. Pasadas 7 horas desde el inicio del motín, la jueza y su secretario ingresaron para hablar con los presos"
+    }
+   },
+   {
+    "name": "Agapito Lencina",
+    "role": "Líder de la banda rival de presos asesinado y decapitado durante el motín",
+    "evidence": {
+     "t": "05:04",
+     "quote": "había dos bandos entre los presos el grupo encabezado por Brandán Juárez el líder de este motín y otro encabezado por Pito Lencina también condenado a perpetua"
+    }
+   },
+   {
+    "name": "Walter Vivas",
+    "role": "Guardiacárcel que frustró el intento inicial de fuga a disparos",
+    "evidence": {
+     "t": "03:34",
+     "quote": "pero lo sorprendió el guardia Walter Vivas que los hizo retroceder con varios tiros"
+    }
+   },
+   {
+    "name": "José Cepeda Pérez",
+    "role": "Preso asesinado por negarse a descuartizar a un recluso",
+    "evidence": {
+     "t": "07:40",
+     "quote": "José Cepeda Pérez era otro preso que se negó a descuartizar un cadáver, lo terminaron destrozando a cuchillazos"
+    }
+   },
+   {
+    "name": "Jorge Scrolling",
+    "role": "Guardia penitenciario tomado como rehén y testigo",
+    "evidence": {
+     "t": "08:10",
+     "quote": "según el relato de uno de los guardias que fue rehén ese día, Jorge Scrolling, vio cómo le cortaban la lengua a algunos presos"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Motín de Sierra Chica (2014)",
+    "evidence": {
+     "t": "20:34",
+     "quote": "en 2014 se estrenó la película Motín de Sierra Chica de Jaime Lozano"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "El marginal 2",
+    "evidence": {
+     "t": "20:34",
+     "quote": "e incluso hay muchas referencias a este motín en El Marginal 2"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Carlos Eduardo Robledo Puch",
+    "relation": "Estaba alojado en Sierra Chica durante el motín y se refugió en la capilla del penal con una biblia para no involucrarse en la revuelta.",
+    "self_reference": true,
+    "evidence": {
+     "t": "11:17",
+     "quote": "quien también estaba dentro de la cárcel era Carlos Eduardo Robledo Puch... ya debería estar afuera de la cárcel porque ya cumplió su condena pero eso nos adentraremos en eso en otro video"
+    }
+   }
+  ],
+  "doubts": "El subtitulado presenta variaciones fonéticas en los nombres: 'Pito Lencina'/'Agapito el Encina'/'Gato Lencinas' por Agapito Lencina; 'Muria Canteiro'/'Murcia Canteros' por Juan José Murgia Canteros.",
+  "status": "resuelto",
+  "status_note": "En el juicio del año 2000, los cabecillas del motín fueron condenados a reclusión perpetua por los homicidios y privaciones ilegítimas de la libertad.",
+  "mentioned_people": [
+   {
+    "name": "Julio Argentino Roca",
+    "context": "Presidente argentino bajo cuyo mandato se ordenó erigir la cárcel de Sierra Chica en 1881."
+   },
+   {
+    "name": "Jeremy Bentham",
+    "context": "Filósofo que diseñó el modelo arquitectónico carcelario del panóptico en 1791."
+   },
+   {
+    "name": "Eduardo Duhalde",
+    "context": "Gobernador de la provincia de Buenos Aires durante el motín de 1996."
+   }
+  ]
+ }
+}

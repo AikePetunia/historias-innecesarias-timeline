@@ -1,0 +1,85 @@
+{
+ "meta": {
+  "video_id": "hNCKAqk46eU",
+  "video_title": "Historias Innecesarias: ¿CHAU a la BANANA como la CONOCEMOS?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "640bd16531bca30f",
+  "transcript_words": 1559,
+  "seconds": 20.6,
+  "cost_usd_list": null,
+  "input_tokens": 4689,
+  "output_tokens": 2372,
+  "extracted_at": "2026-11-26T20:42:36"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "¿Chau a la banana como la conocemos?",
+  "category": "ciencia",
+  "summary": "Un recorrido por el origen y la evolución comercial de la banana moderna, cuya reproducción por clones la vuelve sumamente vulnerable a las plagas. Tras la casi extinción de la variedad Gros Michel a mediados del siglo XX por el mal de Panamá, la variedad Cavendish adoptada como reemplazo enfrenta hoy una amenaza similar por una nueva cepa de hongos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy vamos a conocer la historia de la banana esta fruta tan rica noble sana tan poco natural y tan cercana a dejar de existir como la conocemos hoy en día"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "08:11",
+    "quote": "será este acaso el fin de la banana como la conocemos o será el nuevo mundo y dará paso a una nueva variedad"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Chatsworth",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Joseph Paxton",
+    "role": "jardinero inglés que cultivó por primera vez la variedad de banana Cavendish",
+    "evidence": {
+     "t": "03:04",
+     "quote": "en chad word inglaterra jones paxton había plantado en 1830 una raíz de banana que le había llegado desde las islas mauricio"
+    }
+   },
+   {
+    "name": "John Williams",
+    "role": "misionero que distribuyó esquejes de la banana Cavendish por las islas del Pacífico",
+    "evidence": {
+     "t": "03:34",
+     "quote": "unos años después el duque le dio a un misionero llamado john williams unos esquejes de esta planta y ese misionero las empezó a trasladar de isla en isla"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Premios en competencia de horticultura (1835)",
+    "evidence": {
+     "t": "03:34",
+     "quote": "en 1835 incluso esa planta floreció y sus frutos ganaron un montón de premios en una competencia de horticultura"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "La transcripción automática deforma el nombre de la finca británica Chatsworth House como 'chad word' y el del botánico Joseph Paxton como 'jones paxton'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Luciano Mellera",
+    "context": "comediante argentino que le sugirió el tema del video al presentador"
+   }
+  ]
+ }
+}

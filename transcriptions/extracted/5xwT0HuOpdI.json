@@ -1,0 +1,152 @@
+{
+ "meta": {
+  "video_id": "5xwT0HuOpdI",
+  "video_title": "Historias Innecesarias: Caso Marita Veron",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4f1b03b4a2795018",
+  "transcript_words": 5919,
+  "seconds": 20.5,
+  "cost_usd_list": null,
+  "input_tokens": 11134,
+  "output_tokens": 2670,
+  "extracted_at": "2026-11-26T20:15:59"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Marita Verón",
+  "category": "crimen",
+  "summary": "En abril de 2002, Marita Verón desapareció en Tucumán tras salir de su casa hacia un centro de salud. Su madre, Susana Trimarco, emprendió una solitaria y peligrosa investigación que expuso complejas redes de trata de personas con complicidad policial y política. Pese a que una década más tarde varios integrantes del clan proxeneta fueron condenados, el paradero de la joven sigue siendo una incógnita.",
+  "start": {
+   "value": "2002-04-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Desde el 3 de abril de 2002, día en que Marita desapareció, su madre Susana Trimarco ha llevado adelante una búsqueda solitaria."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:30",
+    "quote": "Sin embargo, a pesar de los avances, la desaparición de Marita Verón sigue sin resolverse. Nunca apareció y hasta hoy no se sabe si sigue con vida."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "San Miguel de Tucumán",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "La Rioja",
+    "region": "La Rioja",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "María de los Ángeles Verón",
+    "role": "víctima de secuestro y desaparición",
+    "evidence": {
+     "t": "02:32",
+     "quote": "Todo había comenzado el 3 de abril cuando María de los Ángeles Verón, más conocida en su familia como Marita, salió de su casa para un turno médico."
+    }
+   },
+   {
+    "name": "Susana Trimarco",
+    "role": "madre de la víctima e investigadora",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Desde el 3 de abril de 2002, día en que Marita desapareció, su madre Susana Trimarco ha llevado adelante una búsqueda solitaria, incansable y sostenida."
+    }
+   },
+   {
+    "name": "Daniel Verón",
+    "role": "padre de la víctima",
+    "evidence": {
+     "t": "03:33",
+     "quote": "Sin embargo, cuando su esposo, Daniel Verón, llegó a la casa, el clima cambió de repente."
+    }
+   },
+   {
+    "name": "Jorge Tobar",
+    "role": "comisario que colaboró con la investigación familiar",
+    "evidence": {
+     "t": "04:34",
+     "quote": "Como un favor a un amigo, Jorge Tobar le dijo que los ayudaría a buscar a Marita."
+    }
+   },
+   {
+    "name": "Lidia Irma Medina",
+    "role": "regente de prostíbulos imputada en la causa",
+    "evidence": {
+     "t": "11:12",
+     "quote": "En una whisquería regenteada por Lidia Irma Medina, más conocida como Liliana, Marita había permanecido un tiempo."
+    }
+   },
+   {
+    "name": "José Fernando Gómez",
+    "role": "condenado por retener y explotar sexualmente a la víctima",
+    "evidence": {
+     "t": "27:36",
+     "quote": "José Fernando Chenga Gómez fue condenado a 22 años de prisión por haber pagado para comprar a Marita y obligarla a ejercer la prostitución."
+    }
+   },
+   {
+    "name": "Gonzalo José Gómez",
+    "role": "condenado por regentear el prostíbulo donde estuvo cautiva la víctima",
+    "evidence": {
+     "t": "27:36",
+     "quote": "Su hermano Gonzalo José Gómez también fue condenado a 22 años por regentear el prostíbulo donde habría estado cautiva."
+    }
+   },
+   {
+    "name": "Rubén Ale",
+    "role": "dirigente sospechado como cabecilla de redes delictivas en Tucumán",
+    "evidence": {
+     "t": "20:56",
+     "quote": "Para la familia Verón, el nexo clave entre el poder político y las redes de trata estaba personificado en Rubén Ale, alias La Chancha."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Masacre de Avellaneda (2002)",
+    "relation": "contexto sociopolítico y de represión policial violenta durante el año en que desapareció Marita",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:31",
+     "quote": "alcanzando su pico máximo el 26 de junio con los asesinatos de los piqueteros Maximiliano Kosteki y Darío Santillán por parte de la policía bonaerense. Algo ya hablado en otro video del canal."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "sin_resolver",
+  "status_note": "A pesar de haber condenas por la red de trata, nunca se halló a Marita Verón ni se determinó fehacientemente qué ocurrió con ella.",
+  "mentioned_people": [
+   {
+    "name": "Eduardo Duhalde",
+    "context": "presidente argentino durante el año de la desaparición"
+   },
+   {
+    "name": "Maximiliano Kosteki",
+    "context": "piquetero asesinado en 2002 durante la represión policial"
+   },
+   {
+    "name": "Darío Santillán",
+    "context": "piquetero asesinado en 2002 durante la represión policial"
+   },
+   {
+    "name": "Julio Miranda",
+    "context": "gobernador de Tucumán al momento del hecho"
+   }
+  ]
+ }
+}

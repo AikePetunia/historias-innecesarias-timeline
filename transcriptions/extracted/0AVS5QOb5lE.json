@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "video_id": "0AVS5QOb5lE",
+  "video_title": "Historias Innecesarias: Las \"huellas Digitales\" y Juan Vucetich",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4409ba21af0f0905",
+  "transcript_words": 1830,
+  "seconds": 65.4,
+  "cost_usd_list": null,
+  "input_tokens": 5248,
+  "output_tokens": 7846,
+  "extracted_at": "2026-11-26T20:17:54"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Las huellas digitales y Juan Vucetich",
+  "category": "ciencia",
+  "summary": "A fines del siglo XIX, las investigaciones policiales dependían de mediciones corporales imprecisas y prejuicios fisonómicos. El video repasa cómo el croata nacionalizado argentino Juan Vucetich desarrolló el sistema de dactiloscopía y lo utilizó por primera vez en 1892 para resolver un doble infanticidio en Necochea, transformando para siempre la identificación criminal y la biometría moderna.",
+  "start": {
+   "value": "1892",
+   "precision": "año",
+   "evidence": {
+    "t": "00:00",
+    "quote": "todo cambió en 1892 cuando una simple huella ensangrentada en una puerta marcó un antes y un después en la historia de la criminalística"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Necochea",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Dolores",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Juan Vucetich",
+    "role": "antropometrista e inventor del sistema dactiloscópico de identificación policial",
+    "evidence": {
+     "t": "03:32",
+     "quote": "este método estaba siendo desarrollado por Juan busetich un inmigrante croata y antropometrista en la policía de Buenos Aires"
+    }
+   },
+   {
+    "name": "Francisca Rojas",
+    "role": "acusada del homicidio de sus dos hijos, primer caso criminal esclarecido mediante huellas dactilares",
+    "evidence": {
+     "t": "02:31",
+     "quote": "Francisca rojas una joven madre denunció que sus dos hijos habían sido brutalmente asesinados en su casa"
+    }
+   },
+   {
+    "name": "Alphonse Bertillon",
+    "role": "creador de la antropometría criminal, método de identificación predecesor a la dactiloscopía",
+    "evidence": {
+     "t": "04:33",
+     "quote": "dependía de métodos como la antropometría de alfon tilon que medía partes del cuerpo bajo la creencia de que eran únicas"
+    }
+   },
+   {
+    "name": "Francis Galton",
+    "role": "científico pionero en el estudio de las huellas digitales que inspiró las investigaciones de Vucetich",
+    "evidence": {
+     "t": "05:37",
+     "quote": "se interesó en las investigaciones de científicos como Francis galton quien había planteado que las huellas digitales podían servir para identificar personas"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Dactiloscopía comparada (1904)",
+    "evidence": {
+     "t": "06:38",
+     "quote": "en 1904 publicó su obra principal donde explicaba su Método en detalle dactiloscopía comparada"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso de Will West y William West (1903)",
+    "relation": "Se cita para ejemplificar el fracaso y las limitaciones del sistema antropométrico de Bertillon al confundir a dos reclusos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:05",
+     "quote": "como en el famoso caso de 1903 cuando dos hombres Will West y William West con medidas y nombres casi idénticos fueron encarcelados en la misma prisión"
+    }
+   },
+   {
+    "subject": "Atentados del 11 de marzo de 2004 en Madrid",
+    "relation": "Se menciona para ilustrar los errores del peritaje dactiloscópico a partir de la falsa imputación de un abogado estadounidense.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:14",
+     "quote": "uno de los casos más notorios ocurrió en 2004 cuando un abogado de Oregon fue acusado injustamente de participar en los atentados de Madrid debido a una identificación errónea"
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma varios nombres propios: 'Juan busetich' o 'butic' por Juan Vucetich, 'alfon tilon' por Alphonse Bertillon, 'Cesar lombroso' por Cesare Lombroso y 'roblo puch' por Carlos Robledo Puch.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Cesare Lombroso",
+    "context": "criminólogo italiano cuyas teorías fisonomistas sobre el criminal nato son mencionadas como antecedente pseudocientífico"
+   },
+   {
+    "name": "Carlos Robledo Puch",
+    "context": "asesino en serie argentino citado como contraejemplo del concepto de fealdad criminal de Lombroso"
+   },
+   {
+    "name": "Edward Henry",
+    "context": "creador del sistema dactiloscópico adoptado en el mundo anglosajón"
+   }
+  ]
+ }
+}

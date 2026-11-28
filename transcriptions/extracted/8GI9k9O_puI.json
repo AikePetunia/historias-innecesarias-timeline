@@ -1,0 +1,70 @@
+{
+ "meta": {
+  "video_id": "8GI9k9O_puI",
+  "video_title": "Las TORRES del SILENCIO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "45dc41e2ea2a5802",
+  "transcript_words": 904,
+  "seconds": 16.7,
+  "cost_usd_list": null,
+  "input_tokens": 3899,
+  "output_tokens": 1823,
+  "extracted_at": "2026-11-26T20:47:55"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Las torres del silencio",
+  "category": "cultura",
+  "summary": "Explicación sobre el rito funerario zoroástrico en el que se depositan los cadáveres en torres para que sean consumidos por buitres y elementos naturales. Analiza cómo la costumbre fue perdiéndose en Irán y las dificultades ecológicas y urbanas que enfrentan los parsis para mantenerla en la India moderna.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hable sobre los diferentes ritos fúnebres alrededor del mundo pero hay uno que me faltó y es el ritual zoroástricos del enterramiento."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:35",
+    "quote": "por lo tanto en los próximos años se verá como continúa porque sin dudas es una práctica que chocando con la vida de la gente está."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Bombay",
+    "region": "Maharashtra",
+    "country": "India",
+    "main": true
+   },
+   {
+    "name": "Irán",
+    "region": "",
+    "country": "Irán",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Ritos fúnebres alrededor del mundo",
+    "relation": "Video previo publicado en Instagram en el que el autor repasó diferentes rituales mortuorios globales pero omitió el rito zoroástrico.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "ya en una de las primeras historias innecesarias que dice que creo que la subí a instagram y no a youtube hable sobre los diferentes ritos fúnebres alrededor del mundo."
+    }
+   }
+  ],
+  "doubts": "El subtítulo automático deforma términos religiosos: transcribe 'zoroástrica' como 'solo áfrica' y el término 'dokhma' o 'dakhma' como '2do' o 'dagma'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "video_id": "nmXuqRXloPk",
+  "video_title": "Historias Innecesarias: El atentado a HIPERCOR",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "32272358ae063c3a",
+  "transcript_words": 1909,
+  "seconds": 22.2,
+  "cost_usd_list": null,
+  "input_tokens": 5332,
+  "output_tokens": 2797,
+  "extracted_at": "2026-11-26T20:22:20"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El atentado a Hipercor",
+  "category": "crimen",
+  "summary": "En junio de 1987, la organización separatista vasca ETA perpetró el ataque más letal de su historia al hacer estallar un coche bomba en el estacionamiento subterráneo del centro comercial Hipercor en Barcelona. A pesar de que hubo avisos telefónicos previos, el edificio no fue evacuado a tiempo y la posterior explosión provocó decenas de muertes e intoxicaciones graves.",
+  "start": {
+   "value": "1987-06-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "19 de junio de 1987 Barcelona España el día comenzó como cualquier otro para los clientes del centro comercial hipercor"
+   }
+  },
+  "end": {
+   "value": "2003",
+   "precision": "año",
+   "evidence": {
+    "t": "07:37",
+    "quote": "Kid de Simón considerado el jefe del Comando fue detenido en 1992 y condenado en 2003 a 790 años de prisión."
+   }
+  },
+  "end_label": "condena judicial",
+  "places": [
+   {
+    "name": "Hipercor (Avenida Meridiana, Barcelona)",
+    "region": "Barcelona",
+    "country": "España",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Domingo Troitiño",
+    "role": "miembro del comando Barcelona de ETA y autor material del atentado",
+    "evidence": {
+     "t": "07:06",
+     "quote": "Las investigaciones policiales... llevaron a la detención en los meses y años siguientes de varios miembros del Comando Barcelona de eta responsables del atentado entre ellos José Far arnaga domingo troitiño"
+    }
+   },
+   {
+    "name": "Josefa Ernaga",
+    "role": "miembro del comando Barcelona de ETA y autora material del atentado",
+    "evidence": {
+     "t": "07:06",
+     "quote": "responsables del atentado entre ellos José Far arnaga domingo troitiño y Rafael carid de Simón"
+    }
+   },
+   {
+    "name": "Rafael Caride Simón",
+    "role": "jefe del comando Barcelona de ETA y autor del atentado",
+    "evidence": {
+     "t": "07:37",
+     "quote": "Kid de Simón considerado el jefe del Comando fue detenido en 1992 y condenado en 2003 a 790 años de prisión"
+    }
+   },
+   {
+    "name": "Robert Manrique",
+    "role": "sobreviviente del atentado y posterior portavoz de la Asociación Catalana de Víctimas de Organizaciones Terroristas",
+    "evidence": {
+     "t": "09:08",
+     "quote": "Robert manrique superviviente del atentado y posteriormente portavoz de la asociación catalana de víctimas de organizaciones terroristas declaró en 2012"
+    }
+   },
+   {
+    "name": "María Gracia Roca",
+    "role": "familiar de víctima fallecida en el atentado",
+    "evidence": {
+     "t": "10:39",
+     "quote": "María gracia roca quien perdió a su madre en el atentado dijo en una entrevista en 2017 el tiempo no cura todo"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Asesinato de Luis Carrero Blanco (1973)",
+    "relation": "Atentado histórico previo de ETA que marcó la escalada de violencia de la organización contra el régimen franquista.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:00",
+     "quote": "en 1973 asesinaron al presidente Luis carrero blanco quien había sido elegido por Franco para continuar con la dictadura cuando una potente explosión lanzó su coche por encima de un edificio"
+    }
+   },
+   {
+    "subject": "Atentado de la cafetería Rolando (1974)",
+    "relation": "Ataque previo de ETA en Madrid contra civiles que ilustra los antecedentes de atentados masivos de la banda.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:00",
+     "quote": "un año después produjeron un atentado en la cafetería Rolando en Madrid dejando un saldo de 13 civiles muertos y 80 heridos"
+    }
+   },
+   {
+    "subject": "Atentado de la plaza República Dominicana (1986)",
+    "relation": "Atentado de ETA con coche bomba en Madrid previo al de Hipercor como parte de su ofensiva fuera del País Vasco.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:30",
+     "quote": "en 1986 llevaron adelante un atentado con un coche bomba en la plaza República Dominicana de Madrid donde murieron 12 guardias civiles y otras 50 personas resultaron heridas"
+    }
+   },
+   {
+    "subject": "Atentado del Campo de las Naciones (2009)",
+    "relation": "Ataque posterior de ETA con coche bomba y aviso previo que, a diferencia de Hipercor, sí derivó en una evacuación exitosa.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:39",
+     "quote": "En 2009 realizaron otro ataque terrorista haciendo explotar un coche bomba... en el campo de las naciones de Madrid aproximadamente hora y media después de que se recibiera un aviso... se logró evacuar a la población"
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe erróneamente 'José Far arnaga' por Josefa Ernaga y 'Kid de Simón' por Rafael Caride Simón.",
+  "status": "resuelto",
+  "status_note": "Los autores materiales y el jefe del comando de ETA fueron juzgados y condenados a penas de prisión por la Audiencia Nacional.",
+  "mentioned_people": [
+   {
+    "name": "José Pardines Arcay",
+    "context": "guardia civil asesinado por ETA en 1968, considerado su primera víctima mortal"
+   },
+   {
+    "name": "Francisco Franco",
+    "context": "dictador español bajo cuyo régimen operaron los inicios de ETA"
+   },
+   {
+    "name": "Ángel Pascual Múgica",
+    "context": "ingeniero jefe de la central nuclear de Lemóniz asesinado por ETA en 1982"
+   },
+   {
+    "name": "Alberto Martín Barrios",
+    "context": "capitán del Ejército español secuestrado y asesinado por ETA en 1983"
+   },
+   {
+    "name": "Juan Carlos I",
+    "context": "rey de España que visitó a los heridos del atentado en el hospital"
+   },
+   {
+    "name": "Felipe González",
+    "context": "presidente del gobierno español al momento del atentado"
+   }
+  ]
+ }
+}

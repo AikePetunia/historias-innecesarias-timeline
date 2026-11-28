@@ -1,0 +1,457 @@
+{
+ "meta": {
+  "video_id": "FOKGukx4TnY",
+  "video_title": "Historias Innecesarias: La masacre de Nankin",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e32a8ca091399bcb",
+  "transcript_words": 6119,
+  "seconds": 66.0,
+  "cost_usd_list": 0.3229364,
+  "input_tokens": 67524,
+  "output_tokens": 8264,
+  "extracted_at": "2026-11-26T19:22:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La masacre de Nankín",
+  "category": "historia",
+  "summary": "En diciembre de 1937, después de la batalla de Shanghái, el ejército imperial japonés tomó Nankín, que entonces era la capital china. Durante unas seis semanas hubo ejecuciones masivas, violaciones, saqueos e incendios contra civiles y prisioneros. Un pequeño grupo de extranjeros armó una zona de seguridad para proteger a los refugiados. El video sigue las consecuencias: los juicios de posguerra, los responsables imperiales que nunca fueron juzgados, los decenios de silencio y la disputa por la memoria que todavía sigue entre China y Japón.",
+  "start": {
+   "value": "1937-12-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "13:08",
+    "quote": "Era la noche del 13 de diciembre de 1937 y empezaban las seis semanas más oscuras de la historia china"
+   }
+  },
+  "end": {
+   "value": "1948-12-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "24:22",
+    "quote": "Lo ahorcaron el 23 de diciembre de 1948"
+   }
+  },
+  "end_label": "ejecución de Iwane Matsui tras el Tribunal Militar de Tokio",
+  "places": [
+   {
+    "name": "Nankín (Nanjing)",
+    "region": "Jiangsu",
+    "country": "China",
+    "main": true
+   },
+   {
+    "name": "Zona de seguridad de Nankín",
+    "region": "Jiangsu",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Colegio Ginling",
+    "region": "Jiangsu",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Río Yangtsé",
+    "region": "Jiangsu",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Shanghái",
+    "region": "Shanghái",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Puente de Marco Polo, Pekín",
+    "region": "Pekín",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Wuhan",
+    "region": "Hubei",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Manchuria",
+    "region": "Manchuria",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "Santuario Yasukuni, Tokio",
+    "region": "Tokio",
+    "country": "Japón",
+    "main": false
+   },
+   {
+    "name": "Berlín",
+    "region": "Berlín",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Condado de Santa Clara",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "John Rabe",
+    "role": "Empresario alemán de Siemens y miembro del partido nazi, presidente del Comité Internacional de la zona de seguridad de Nankín",
+    "evidence": {
+     "t": "11:37",
+     "quote": "un alemán de 55 años, vendedor de equipos eléctricos de Siemens y miembro del partido nazi. Se llamaba John Rabe"
+    }
+   },
+   {
+    "name": "Minnie Vautrin",
+    "role": "Misionera estadounidense, directora del Colegio Ginling; dio refugio a unas 10.000 mujeres y niñas",
+    "evidence": {
+     "t": "19:17",
+     "quote": "Se llamaba Minnie Vautrin, era de Illinois"
+    }
+   },
+   {
+    "name": "John Magee",
+    "role": "Pastor episcopal estadounidense; filmó en secreto la masacre con una cámara de 16 mm",
+    "evidence": {
+     "t": "20:18",
+     "quote": "se llamaba John Magee, era pastor episcopal estadounidense"
+    }
+   },
+   {
+    "name": "George Fitch",
+    "role": "Miembro del Comité Internacional; sacó de China las películas de Magee y las mostró en Estados Unidos",
+    "evidence": {
+     "t": "20:48",
+     "quote": "Ese hombre, George Fitch, viajó a Estados Unidos con las películas pegadas al cuerpo"
+    }
+   },
+   {
+    "name": "Iwane Matsui",
+    "role": "General en jefe japonés durante la toma de Nankín; condenado a muerte por el Tribunal de Tokio y ahorcado",
+    "evidence": {
+     "t": "16:14",
+     "quote": "un sinófilo enfermo de tuberculosis llamado Iwane Matsui"
+    }
+   },
+   {
+    "name": "Yasuhiko Asaka",
+    "role": "Príncipe y tío político de Hirohito, comandante temporal de la operación durante la masacre; nunca fue juzgado",
+    "evidence": {
+     "t": "24:22",
+     "quote": "el príncipe Yasuhiko Asaka, tío político del emperador Hirohito y comandante temporal de la operación"
+    }
+   },
+   {
+    "name": "Tang Shengzhi",
+    "role": "General chino a cargo de la defensa de Nankín; huyó la noche del 12 de diciembre sin avisar a sus tropas",
+    "evidence": {
+     "t": "10:36",
+     "quote": "le pasó la defensa de la ciudad a un general llamado Tang Shengzhi"
+    }
+   },
+   {
+    "name": "Chiang Kai-shek",
+    "role": "Jefe del gobierno nacionalista chino; dejó Nankín el 7 de diciembre y ordenó la retirada desde Wuhan",
+    "evidence": {
+     "t": "10:36",
+     "quote": "el propio Chiang Kai-shek se subió a un avión privado con su esposa y se fue"
+    }
+   },
+   {
+    "name": "Toshiaki Mukai",
+    "role": "Subteniente japonés de la competencia por decapitar a 100 personas; fusilado tras el juicio en Nankín",
+    "evidence": {
+     "t": "15:11",
+     "quote": "dos subtenientes, Toshiaki Mukai y Tsuyoshi Noda"
+    }
+   },
+   {
+    "name": "Tsuyoshi Noda",
+    "role": "Subteniente japonés de la competencia por decapitar a 100 personas; fusilado tras el juicio en Nankín",
+    "evidence": {
+     "t": "15:11",
+     "quote": "dos subtenientes, Toshiaki Mukai y Tsuyoshi Noda"
+    }
+   },
+   {
+    "name": "Hisao Tani",
+    "role": "General japonés juzgado y fusilado por el tribunal chino de Nankín",
+    "evidence": {
+     "t": "24:22",
+     "quote": "El general Isao Tani, los dos subtenientes de la competencia de 100, Mukai y Noda, y todos fueron fusilados"
+    }
+   },
+   {
+    "name": "Hirohito",
+    "role": "Emperador de Japón; según el video aprobó la operación Sanko Sakusen y nunca fue juzgado",
+    "evidence": {
+     "t": "22:21",
+     "quote": "el propio emperador Hirohito firmó personalmente la aprobación de una operación militar en el norte de China"
+    }
+   },
+   {
+    "name": "Douglas MacArthur",
+    "role": "Jefe del comando aliado en el Pacífico; dejó a la familia imperial afuera de los juicios",
+    "evidence": {
+     "t": "24:52",
+     "quote": "el general Douglas MacArthur, jefe del comando aliado en el Pacífico, había decidido que toda la familia imperial"
+    }
+   },
+   {
+    "name": "Xia Shuqin",
+    "role": "Sobreviviente de la masacre; le ganó un juicio por difamación a un historiador negacionista japonés",
+    "evidence": {
+     "t": "28:25",
+     "quote": "una mujer china llamada Xia Shuqin, que tenía 80 años en ese momento"
+    }
+   },
+   {
+    "name": "Iris Chang",
+    "role": "Periodista chino-estadounidense, autora de The Rape of Nanking",
+    "evidence": {
+     "t": "29:25",
+     "quote": "una periodista chino-estadounidense de 27 años llamada Iris Chang empezó a investigar"
+    }
+   },
+   {
+    "name": "H. S. Wong",
+    "role": "Fotógrafo chino autor de la foto del bebé en la estación de Shanghái bombardeada",
+    "evidence": {
+     "t": "34:59",
+     "quote": "fotógrafo chino llamado H.S. Wong el 28 de agosto de 1937"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "The Rape of Nanking, de Iris Chang (1997)",
+    "evidence": {
+     "t": "29:55",
+     "quote": "En 1997, publicó The Rape of Nanking. Fue un best-seller mundial"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Filmación de John Magee: 105 minutos, la única filmación de la masacre hecha en el momento, restaurada por Yale",
+    "evidence": {
+     "t": "20:48",
+     "quote": "es la única filmación contemporánea de la masacre de Nankín que existe en el"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Diarios de John Rabe, recuperados por Iris Chang de manos de la nieta de Rabe",
+    "evidence": {
+     "t": "29:55",
+     "quote": "recuperó los diarios olvidados de John Rabe, que estaban en manos de la nieta del nazi alemán"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Memorial de las víctimas de la masacre de Nankín (inaugurado en 1985, ampliado en 2007)",
+    "evidence": {
+     "t": "30:25",
+     "quote": "en 1985, China inauguró en la propia ciudad de Nankín un memorial a las víctimas de la masacre"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Día Nacional de Conmemoración por las Víctimas, cada 13 de diciembre (decretado en 2014)",
+    "evidence": {
+     "t": "30:25",
+     "quote": "en 2014, el gobierno estableció por decreto que cada 13 de diciembre pasaría a ser oficialmente el Día Nacional"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Foto del bebé en la estación de Shanghái (H. S. Wong, 28 de agosto de 1937), publicada en la revista Life",
+    "evidence": {
+     "t": "34:59",
+     "quote": "La foto se publicó en la revista Life y en cientos de diarios alrededor del mundo"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Fallo de la Corte Suprema de Japón a favor de Xia Shuqin (5 de febrero de 2009): indemnización de 4 millones de yenes",
+    "evidence": {
+     "t": "28:55",
+     "quote": "el 5 de febrero de 2009, la Corte Suprema de Japón falló a favor de ella"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Bombardeo atómico de Hiroshima (1945)",
+    "relation": "El video lo usa para comparar la cifra de muertos y para preguntarse por qué Hiroshima tiene memoria mundial y Nankín no",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "fueron asesinadas más personas que en Hiroshima al momento del impacto de la bomba atómica"
+    }
+   },
+   {
+    "subject": "Incidente de Mukden e invasión de Manchuria (1931)",
+    "relation": "Primer paso de la expansión japonesa en China, decidido por oficiales del ejército sin permiso del gobierno civil",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:42",
+     "quote": "voló un tramo del ferrocarril, le echó la culpa a unos guerrilleros chinos imaginarios"
+    }
+   },
+   {
+    "subject": "Intento de golpe del 26 de febrero en Tokio (1936)",
+    "relation": "Desde ese golpe ningún gobierno civil se animó a contradecir al ejército, que terminó llevando la guerra a China",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:12",
+     "quote": "En febrero de 1936, oficiales jóvenes intentaron un golpe de Estado en Tokio"
+    }
+   },
+   {
+    "subject": "Larga Marcha de los comunistas chinos (1934)",
+    "relation": "Muestra que Chiang estaba ocupado en la guerra civil contra los comunistas y no preparó a China contra Japón",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:42",
+     "quote": "la famosa larga marcha, que si bien mató al 80% de los que la empezaron"
+    }
+   },
+   {
+    "subject": "Incidente de Xi'an (1936)",
+    "relation": "El secuestro de Chiang obligó a nacionalistas y comunistas a aliarse contra Japón poco antes de la invasión",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:42",
+     "quote": "uno de los propios generales secuestró a Chiang durante dos semanas para obligarlo a firmar una alianza con los comunistas"
+    }
+   },
+   {
+    "subject": "Incidente del Puente de Marco Polo (1937)",
+    "relation": "La chispa que empezó la guerra total entre Japón y China",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:43",
+     "quote": "La noche del 7 de julio de 1937, una compañía del ejército japonés que estaba haciendo maniobras nocturnas"
+    }
+   },
+   {
+    "subject": "Batalla de Shanghái (1937)",
+    "relation": "Su largo desgaste llenó de rabia a las tropas japonesas, que después marcharon sobre Nankín",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:14",
+     "quote": "La batalla empezó el 13 de agosto y duró 3 meses y medio"
+    }
+   },
+   {
+    "subject": "Hundimiento del USS Panay (1937)",
+    "relation": "El ataque al buque estadounidense en plena masacre fue lo único que provocó una protesta formal de Estados Unidos",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:50",
+     "quote": "un buque de guerra norteamericano fue bombardeado por aviones japoneses en plena masacre"
+    }
+   },
+   {
+    "subject": "Operación Sanko Sakusen (desde 1938)",
+    "relation": "Según el video, la falta de castigo internacional por Nankín llevó a extender la misma lógica de castigo colectivo al norte de China",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:21",
+     "quote": "conocida como Sanko Sakusen, una directiva de tres palabras"
+    }
+   },
+   {
+    "subject": "Unidad 731",
+    "relation": "Otro crimen de guerra japonés de los mismos años; sus jefes recibieron inmunidad de Estados Unidos a cambio de sus datos",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:51",
+     "quote": "se instalaba la llamada unidad 731, un programa de experimentación biológica con seres humanos"
+    }
+   },
+   {
+    "subject": "Mujeres de consuelo del ejército japonés",
+    "relation": "La primera estación de consuelo se abrió en las afueras de Nankín después de la masacre y el modelo se copió en toda Asia",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:15",
+     "quote": "abrió en las afueras de Nankín una primera estación de consuelo"
+    }
+   },
+   {
+    "subject": "Tribunal Militar Internacional para el Lejano Oriente (Juicios de Tokio, 1946-1948)",
+    "relation": "Juzgó a los altos responsables, condenó a muerte a Matsui y fijó las cifras oficiales de muertos y violaciones",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:22",
+     "quote": "los aliados organizaron un tribunal militar en Tokio para juzgar a los responsables de los crímenes de guerra"
+    }
+   },
+   {
+    "subject": "Consagración de criminales de guerra en el santuario Yasukuni (1978)",
+    "relation": "Las almas de Matsui y Tojo fueron consagradas como héroes, lo que reabrió la disputa por la memoria de Nankín",
+    "self_reference": false,
+    "evidence": {
+     "t": "26:54",
+     "quote": "Consagraron las almas de 14 criminales de guerra clase A, entre ellos el general Iwane Matsui"
+    }
+   },
+   {
+    "subject": "Polémica por los libros de texto japoneses (1982)",
+    "relation": "El cambio de 'agresión' por 'avance' en un manual escolar empezó la batalla por cómo se enseña Nankín en Japón",
+    "self_reference": false,
+    "evidence": {
+     "t": "27:24",
+     "quote": "En 1982, el Ministerio de Educación japonés rechazó la palabra agresión en un manual escolar"
+    }
+   },
+   {
+    "subject": "Holocausto y Alemania nazi",
+    "relation": "El video dice que las potencias miraban a Berlín y por eso ignoraron Nankín",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:50",
+     "quote": "Las potencias democráticas estaban concentradas en Berlín"
+    }
+   },
+   {
+    "subject": "Llegada de la flota del comodoro Perry a la bahía de Tokio (1853)",
+    "relation": "Antecedente: obligó a Japón a abrirse al mundo y a modernizarse militarmente",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:09",
+     "quote": "en 1853, cuando una flota de buques de guerra estadounidenses entró en la bahía de Tokio"
+    }
+   }
+  ],
+  "doubts": "En 24:22 el video dice que Matsui fue ahorcado 'junto con el exprimer ministro Iwane Matsui'. Seguramente quiso decir Hideki Tojo, al que nombra más adelante. Al general fusilado en Nankín lo llama 'Isao Tani'; el nombre correcto es Hisao Tani. Al general chino el subtitulado lo transcribe de varias maneras (Tang Shengzhi / Tang Sheng-Chih / Tang Shen Chi). Hay inconsistencias de edades en el video: Vautrin tenía 51 años en 1937 y 54 al morir en 1941; Xia Shuqin tenía 8 años en 1937, 80 en 2006 y 95 al morir en 2024. El memorial de 1985 aparece contado como 'tiempo después' del libro de 1997, así que el orden no cierra. El video no da la fecha de muerte de Iris Chang (por conocimiento propio: noviembre de 2004). Que la tumba de Rabe se trasladara a Nankín en 1997 y que Hirohito firmara personalmente la Sanko Sakusen son afirmaciones del video que no verifiqué. Elegí como cierre la ejecución de Matsui en 1948, pero el video también cuenta el fallo de 2009 a favor de Xia Shuqin y sostiene que la historia 'sigue abierta'.",
+  "status": "resuelto",
+  "status_note": "El Tribunal de Tokio condenó y ahorcó a Matsui, y un tribunal chino fusiló a Tani, Mukai y Noda. El príncipe Asaka y el emperador Hirohito nunca fueron juzgados, y el video lo presenta como una impunidad selectiva.",
+  "mentioned_people": [
+   {
+    "name": "Adolf Hitler",
+    "context": "líder nazi en ese momento; Rabe le escribió una carta que nunca llegó"
+   },
+   {
+    "name": "Mao Zedong",
+    "context": "líder comunista chino durante la Larga Marcha"
+   },
+   {
+    "name": "Hideki Tojo",
+    "context": "ex primer ministro japonés consagrado en Yasukuni"
+   }
+  ]
+ }
+}

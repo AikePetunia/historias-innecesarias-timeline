@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "video_id": "OhYMxbxFeYg",
+  "video_title": "Historias Innecesarias: Adidas VS Puma",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6ef8e90162be6882",
+  "transcript_words": 1277,
+  "seconds": 20.1,
+  "cost_usd_list": null,
+  "input_tokens": 4108,
+  "output_tokens": 1044,
+  "extracted_at": "2026-11-26T21:54:09"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La rivalidad entre Adidas y Puma",
+  "category": "historia",
+  "summary": "Los hermanos Adolf y Rudolf Dassler transformaron su fábrica familiar de calzado deportivo en dos empresas rivales: Adidas y Puma. La disputa entre ellos dividió también a su ciudad y se prolongó en la competencia entre sus descendientes y las marcas.",
+  "start": {
+   "value": "1946",
+   "precision": "año",
+   "evidence": {
+    "t": "03:02",
+    "quote": "Rudolf es liberado y un año después decidió vengarse."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "06:07",
+    "quote": "Los hermanos no hablaron durante años."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Herzogenaurach",
+    "region": "Baviera",
+    "country": "Alemania",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Adolf Dassler",
+    "role": "cofundador de la fábrica familiar y fundador de Adidas",
+    "evidence": {
+     "t": "03:32",
+     "quote": "Adolf nombra su empresa con su nombre, combinó su apodo con las tres primeras letras de su apellido y formó Adidas."
+    }
+   },
+   {
+    "name": "Rudolf Dassler",
+    "role": "cofundador de la fábrica familiar y fundador de Puma",
+    "evidence": {
+     "t": "04:04",
+     "quote": "Rudolf, por su parte, tomó dos letras de su nombre y apellido para obtener Ruda."
+    }
+   },
+   {
+    "name": "Jesse Owens",
+    "role": "atleta que compitió con calzado de la empresa de los Dassler en los Juegos Olímpicos de Berlín",
+    "evidence": {
+     "t": "01:30",
+     "quote": "El atleta afroamericano Jesse Owens usó calzado Dassler y se llevó cuatro medallas de oro."
+    }
+   },
+   {
+    "name": "Horst Dassler",
+    "role": "hijo de Adolf que intervino en la competencia comercial entre las marcas",
+    "evidence": {
+     "t": "05:06",
+     "quote": "El hijo de Adi se las ingenió para bloquear cargamentos de Puma."
+    }
+   },
+   {
+    "name": "Armin Dassler",
+    "role": "hijo de Rudolf que impulsó a Puma mediante un acuerdo con Pelé",
+    "evidence": {
+     "t": "05:06",
+     "quote": "Armin, hijo de Rudolf, tuvo un gran impulso cuando pagó a Pelé para que use sus zapatillas Puma."
+    }
+   },
+   {
+    "name": "Pelé",
+    "role": "futbolista que usó zapatillas Puma en el Mundial de México 1970",
+    "evidence": {
+     "t": "05:36",
+     "quote": "Pelé se agachó lentamente a atarse los cordones de sus Puma."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Nike",
+    "relation": "La rivalidad entre Adidas y Puma precedió la aparición de Nike, inspirada en la idea de fabricar zapatillas más livianas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:07",
+     "quote": "De esa idea surgiría una compañía que se iba a comer toda la historia de los hermanos Dassler."
+    }
+   }
+  ],
+  "doubts": "La transcripción parece deformar varios nombres: «dazzler» corresponde a Dassler, «Adi» a Adolf y «ej erzo» a Herzogenaurach. Se toma 1946 como inicio del quiebre definitivo porque el párrafo sitúa en ese año la denuncia de Rudolf, aunque la rivalidad tenía antecedentes anteriores.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Adolf Hitler",
+    "context": "Líder alemán que llegó al poder a comienzos de la década de 1930."
+   },
+   {
+    "name": "Bill Bowerman",
+    "context": "Entrenador de atletismo cuya crítica al peso del calzado se vincula con el origen de Nike."
+   },
+   {
+    "name": "Phil Knight",
+    "context": "Exatleta y cofundador de Nike, mencionada al cierre."
+   }
+  ]
+ }
+}

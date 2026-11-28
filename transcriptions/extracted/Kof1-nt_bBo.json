@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "video_id": "Kof1-nt_bBo",
+  "video_title": "Historias Innecesarias: Gente de Mierda",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "adcddec657413685",
+  "transcript_words": 1079,
+  "seconds": 24.0,
+  "cost_usd_list": null,
+  "input_tokens": 3898,
+  "output_tokens": 1253,
+  "extracted_at": "2026-11-26T21:55:04"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Gente de mierda",
+  "category": "otro",
+  "summary": "Recopilación de tres casos de conducta irresponsable o abusiva: el naufragio del Costa Concordia, el ataque contra la patinadora Nancy Kerrigan y el gobierno de Zine El Abidine Ben Ali en Túnez. El video repasa las consecuencias para las víctimas y los desenlaces mencionados en cada caso.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "vamos a conocer a tres personas"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "vamos a conocer a tres personas"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Isla del Giglio",
+    "region": "Toscana",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Túnez",
+    "region": "",
+    "country": "Túnez",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Francesco Schettino",
+    "role": "capitán del Costa Concordia, responsable de la maniobra que terminó en el naufragio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "francesco schettino que era el capitán del crucero costa concordia"
+    }
+   },
+   {
+    "name": "Tonya Harding",
+    "role": "patinadora implicada en la planificación del ataque contra Nancy Kerrigan",
+    "evidence": {
+     "t": "03:04",
+     "quote": "historia jardín fue encontrada culpable"
+    }
+   },
+   {
+    "name": "Nancy Kerrigan",
+    "role": "patinadora atacada y rival deportiva de Tonya Harding",
+    "evidence": {
+     "t": "02:34",
+     "quote": "entra en escena nancy carrión la rivalidad entre ambas era legendaria"
+    }
+   },
+   {
+    "name": "Zine El Abidine Ben Ali",
+    "role": "presidente de Túnez cuyo gobierno terminó tras las protestas de 2010-2011",
+    "evidence": {
+     "t": "04:04",
+     "quote": "zine el abidine benalí que llegó al poder en túnez en el 87"
+    }
+   },
+   {
+    "name": "Habib Bourguiba",
+    "role": "presidente tunecino derrocado por Ben Ali",
+    "evidence": {
+     "t": "04:04",
+     "quote": "derrocando al habib burguiba"
+    }
+   },
+   {
+    "name": "Mohamed Bouazizi",
+    "role": "vendedor ambulante cuya inmolación desencadenó protestas contra el gobierno tunecino",
+    "evidence": {
+     "t": "04:34",
+     "quote": "un joven de 26 años llamado mohamed bouazizi se inmoló"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Revolución tunecina (2010-2011)",
+    "relation": "Las protestas que acabaron con el gobierno de Ben Ali se intensificaron tras la inmolación de Mohamed Bouazizi.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:34",
+     "quote": "un joven de 26 años llamado mohamed bouazizi se inmoló"
+    }
+   }
+  ],
+  "doubts": "La transcripción de la parte sobre el ataque a Nancy Kerrigan contiene nombres muy deformados: se entiende que Tonya Harding fue condenada y que participaron su exmarido y su guardaespaldas, pero el subtítulo transcribe el nombre del supuesto ejecutor como «james ant». No se completa con conocimiento externo.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

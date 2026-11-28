@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "video_id": "Xgni3JBPRDU",
+  "video_title": "Historias Innecesarias: Especial Navideño",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "80d4c68c682a42d1",
+  "transcript_words": 981,
+  "seconds": 17.7,
+  "cost_usd_list": null,
+  "input_tokens": 3760,
+  "output_tokens": 926,
+  "extracted_at": "2026-11-26T21:56:02"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Especial navideño",
+  "category": "curiosidad",
+  "summary": "El video reúne mitos sobre la Navidad y describe costumbres navideñas de distintos países. También presenta figuras asociadas a la tradición, como Papá Noel y Krampus.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Hoy por supuesto especial navideño."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "No se especifica ni día ni hora exacta del nacimiento de Jesús."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Cuba",
+    "region": "",
+    "country": "Cuba",
+    "main": false
+   },
+   {
+    "name": "Arabia Saudita",
+    "region": "",
+    "country": "Arabia Saudita",
+    "main": false
+   },
+   {
+    "name": "Irán",
+    "region": "",
+    "country": "Irán",
+    "main": false
+   },
+   {
+    "name": "Yugoslavia",
+    "region": "",
+    "country": "",
+    "main": false
+   },
+   {
+    "name": "República Checa",
+    "region": "",
+    "country": "República Checa",
+    "main": false
+   },
+   {
+    "name": "Islandia",
+    "region": "",
+    "country": "Islandia",
+    "main": false
+   },
+   {
+    "name": "Noruega",
+    "region": "",
+    "country": "Noruega",
+    "main": false
+   },
+   {
+    "name": "Suecia",
+    "region": "",
+    "country": "Suecia",
+    "main": false
+   },
+   {
+    "name": "Ucrania",
+    "region": "",
+    "country": "Ucrania",
+    "main": false
+   },
+   {
+    "name": "Perú",
+    "region": "",
+    "country": "Perú",
+    "main": false
+   },
+   {
+    "name": "Francia",
+    "region": "",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "República Dominicana",
+    "region": "",
+    "country": "República Dominicana",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "El especial televisivo navideño de Donald y sus amigos se emite en Suecia desde 1959.",
+    "evidence": {
+     "t": "02:31",
+     "quote": "Esto lo hacen desde 1959."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtitulado menciona «Yugoslavia», pero no permite precisar a qué país actual corresponde esa referencia. La transcripción de la costumbre peruana parece decir «takaná»; el nombre podría estar mal reconocido.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

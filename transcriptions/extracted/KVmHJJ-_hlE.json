@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "video_id": "KVmHJJ-_hlE",
+  "video_title": "Historias Innecesarias: Cesar Pierry y la escena mortal",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "963010a52ffb3fa7",
+  "transcript_words": 1387,
+  "seconds": 23.0,
+  "cost_usd_list": null,
+  "input_tokens": 4585,
+  "output_tokens": 2951,
+  "extracted_at": "2026-11-26T20:27:49"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La trágica muerte de César Pierry",
+  "category": "crimen",
+  "summary": "Durante la grabación de una serie televisiva en 1992, al actor César Pierry le estalló en la mano una granada de humo de utilería. Aunque sobrevivió al estallido inicial y fue intervenido para reconstruirle la extremidad, falleció semanas después en el quirófano en medio de sospechas de negligencia médica.",
+  "start": {
+   "value": "1992-07-10",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:04",
+    "quote": "sin embargo la serie que prometía ser un nuevo hito en la carrera de pierry quedó en un limbo tras un grave incidente ocurrido el 10 de julio de 1992"
+   }
+  },
+  "end": {
+   "value": "1992-07-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:04",
+    "quote": "sin embargo el 29 de julio de 1992 tras la cuarta operación que se extendió por casi 7 horas pierry sufrió un paro cardiorespiratorio y falleció"
+   }
+  },
+  "end_label": "fallecimiento del actor",
+  "places": [
+   {
+    "name": "Estudios Sonotex",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Hospital Británico",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cementerio de la Chacarita",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "César Pierry",
+    "role": "actor víctima del estallido de la granada de utilería y posterior fallecimiento",
+    "evidence": {
+     "t": "01:32",
+     "quote": "César pierry nacido el 13 de mayo de 1955 en Buenos Aires Argentina emergió en la escena artística finales de los años 80"
+    }
+   },
+   {
+    "name": "Fernando Lúpiz",
+    "role": "actor coprotagonista y testigo presente durante el accidente en el set",
+    "evidence": {
+     "t": "07:37",
+     "quote": "Fernando lupis compañero y amigo cercano de César compartió una entrevista su vivencia del trágico accidente en el set"
+    }
+   },
+   {
+    "name": "Eduardo Cúndom",
+    "role": "especialista en efectos especiales procesado por lesiones culposas",
+    "evidence": {
+     "t": "07:37",
+     "quote": "El especialista en efectos especiales involucrado en el accidente fue Eduardo cundom en su momento fue citado a declarar y reconoció que la granada no debía explotar"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Mi socio imposible (1992)",
+    "evidence": {
+     "t": "03:34",
+     "quote": "la serie en cuestión sería mi socio imposible era algo así como una continuación de detective de señoras"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Detective de señoras (1991)",
+    "evidence": {
+     "t": "02:34",
+     "quote": "sin embargo el gran reconocimiento para César llegó durante 1991 cuando protagonizó la comedia televisiva detective de señoras junto a Fernando lupis"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Incidente en el set de Rust (2021)",
+    "relation": "Disparo accidental mortal con arma de utilería que motivó el debate sobre seguridad en rodajes.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "recientemente alec balwin fue acusado nuevamente de homicidio involuntario por un disparo mortal en el set de rodaje de la película rust"
+    }
+   },
+   {
+    "subject": "Muerte de Brandon Lee en El Cuervo (1993)",
+    "relation": "Caso emblemático de un actor fallecido en un set por un proyectil alojado en un arma de fogueo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "el hecho más conocido Quizás es el de randon Lee en El Cuervo en 1993 quien fue fatalmente herido durante la filmación"
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "impune",
+  "status_note": "La justicia eximió de responsabilidad al Hospital Británico ante la denuncia por presunta mala praxis médica, y el encargado de utilería solo fue procesado por lesiones culposas.",
+  "mentioned_people": [
+   {
+    "name": "Alec Baldwin",
+    "context": "actor involucrado en el disparo accidental de la película Rust"
+   },
+   {
+    "name": "Halyna Hutchins",
+    "context": "directora de fotografía fallecida en el rodaje de Rust"
+   },
+   {
+    "name": "Brandon Lee",
+    "context": "actor fallecido por un accidente con arma de fuego en el rodaje de El Cuervo"
+   },
+   {
+    "name": "Uma Thurman",
+    "context": "actriz que sufrió un choque automovilístico durante la filmación de Kill Bill"
+   },
+   {
+    "name": "Conway Wickliffe",
+    "context": "técnico de efectos especiales muerto durante la filmación de The Dark Knight"
+   },
+   {
+    "name": "David Holmes",
+    "context": "doble de riesgo de Daniel Radcliffe que quedó paralítico en Harry Potter"
+   },
+   {
+    "name": "Joi Harris",
+    "context": "doble de riesgo fallecida en el rodaje de Deadpool 2"
+   },
+   {
+    "name": "Pepe Cibrián",
+    "context": "director y figura teatral con quien Pierry trabajó en sus inicios"
+   },
+   {
+    "name": "Antonio Gasalla",
+    "context": "actor y capocómico teatral que compartió elenco con Pierry"
+   },
+   {
+    "name": "Susana Giménez",
+    "context": "conductora televisiva mencionada por el estreno de su programa en 1987"
+   }
+  ]
+ }
+}

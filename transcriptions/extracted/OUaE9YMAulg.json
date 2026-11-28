@@ -1,0 +1,179 @@
+{
+ "meta": {
+  "video_id": "OUaE9YMAulg",
+  "video_title": "Historias Innecesarias: El TERRAPLANISMO y el \"FALSO\" alunizaje",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "85f5ae7342461143",
+  "transcript_words": 2453,
+  "seconds": 25.3,
+  "cost_usd_list": null,
+  "input_tokens": 6137,
+  "output_tokens": 3300,
+  "extracted_at": "2026-11-26T20:54:22"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El terraplanismo y la teoría del falso alunizaje",
+  "category": "curiosidad",
+  "summary": "Un repaso histórico y psicológico sobre los orígenes de dos populares teorías conspirativas: la supuesta farsa de la llegada del hombre a la Luna y el movimiento terraplanista. A través del análisis de sus impulsores, publicaciones y difusión, se explica cómo la desconfianza institucional y la búsqueda de pertenencia alimentan estas creencias.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Toda teoría conspirativa se origina con el pensamiento de que hay una verdad que no puede ser revelada"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "12:44",
+    "quote": "Son teorías conspirativas inofensivas, pero hay que tener cuidado, no todas las teorías conspirativas lo son."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Colón",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Carolina del Norte",
+    "region": "Carolina del Norte",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Julian Scheer",
+    "role": "jefe de asuntos públicos de la NASA cuyo comentario irónico en 1969 originó suspicacias sobre el alunizaje",
+    "evidence": {
+     "t": "02:01",
+     "quote": "El jefe de asuntos públicos de la NASA, Julian Sher, estaba reunido con un grupo de expertos en aviación en Carolina del Norte"
+    }
+   },
+   {
+    "name": "Bill Kaysing",
+    "role": "escritor y exempleado vinculado al programa espacial que popularizó la teoría del alunizaje falso con su libro de 1976",
+    "evidence": {
+     "t": "03:32",
+     "quote": "apareció un hombre que cambió todo, el escritor Bill Casing, un hombre que se movía dentro de círculos que apoyaban y que creyeron la broma de Julian"
+    }
+   },
+   {
+    "name": "John Grant",
+    "role": "veterano de Vietnam que impulsó a Bill Kaysing a escribir un libro contra la versión oficial del alunizaje",
+    "evidence": {
+     "t": "04:03",
+     "quote": "Un día Bill conoció a John Grant, un adicto a la heroína sin casa y veterano de Vietnam. Juntos comenzaron a tener un odio compartido por el sistema"
+    }
+   },
+   {
+    "name": "Samuel Rowbotham",
+    "role": "escritor e inventor británico del siglo XIX pionero del terraplanismo moderno y fundador de la Zetetic Society",
+    "evidence": {
+     "t": "08:06",
+     "quote": "Este hombre llamado Samuel Robotham era un inventor y escritor que afirmó que la Tierra era plana"
+    }
+   },
+   {
+    "name": "Samuel Shenton",
+    "role": "fundador de la International Flat Earth Research Society en 1956",
+    "evidence": {
+     "t": "09:07",
+     "quote": "un hombre llamado Samuel Shenton se encontró con los trabajos de la Cthetic Society y quedó maravillado. Shenton fundó la International Flat Earth Research Society"
+    }
+   },
+   {
+    "name": "Charles K. Johnson",
+    "role": "sucesor de Shenton y líder de la International Flat Earth Research Society of America",
+    "evidence": {
+     "t": "10:10",
+     "quote": "Shenton finalmente murió en el 1972, pero tomó la posta Charles Johnson, que creó la International Flat Earth Research Society of America."
+    }
+   },
+   {
+    "name": "Daniel Shenton",
+    "role": "reimpulsor del terraplanismo en internet con la reapertura de foros y la web oficial en la década de 2000",
+    "evidence": {
+     "t": "10:41",
+     "quote": "En el 2004, un hombre llamado Daniel Shenton creó un foro de discusión sobre la tierra plana y para el 2009 ya había abierto una wiki y una página oficial."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Nunca fuimos a la Luna (We Never Went to the Moon) (1976)",
+    "evidence": {
+     "t": "04:03",
+     "quote": "Y así, en el 1976 publicó el libro Jamás llegamos a la Luna, un libro donde con algunas ridículas teorías intentaba demostrar la falsedad"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Operación Luna (Opération Lune / Dark Side of the Moon) (2002)",
+    "evidence": {
+     "t": "04:33",
+     "quote": "En el 2002 se estrenó un documental llamado Operación Luna y en ese documental hay supuestas pruebas de que todo fue mentira y de que elaje fue filmado por Stanley Kurick"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Earth Not a Globe (Zetetic Astronomy: Earth Not a Globe) (1865)",
+    "evidence": {
+     "t": "08:37",
+     "quote": "Ganó bastante plata dando charlas y escribiendo algunos libros. El más famoso fue Earth Not a Globe. La Tierra no es un globo."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Experimento Tuskegee",
+    "relation": "Se menciona como ejemplo de conspiración gubernamental que terminó resultando verídica.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:13",
+     "quote": "Incluso hay algunas que resultaron ser ciertas, como el uso de psicodélicos por la CIA, los experimentos con sífilis en Tuskqui"
+    }
+   },
+   {
+    "subject": "Proyecto MKUltra",
+    "relation": "Se cita como antecedente real de experimentación encubierta de la CIA para comparar con teorías infundadas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:13",
+     "quote": "Incluso hay algunas que resultaron ser ciertas, como el uso de psicodélicos por la CIA"
+    }
+   },
+   {
+    "subject": "Envenenamiento de alcohol durante la ley seca",
+    "relation": "Se menciona como otra conspiración real del gobierno estadounidense.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:13",
+     "quote": "o el alcohol envenenado durante la ley seca."
+    }
+   }
+  ],
+  "doubts": "La transcripción contiene varias deformaciones fonéticas por subtitulado automático: 'Julian Sher' por Julian Scheer, 'Bill Casing' por Bill Kaysing, 'Robotham' por Rowbotham, 'Stanley Kubick / Kurick' por Stanley Kubrick, 'Apolo X' por Apolo 11, y 'Tuskqui' por Tuskegee.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Stanley Kubrick",
+    "context": "Director de cine a quien las teorías conspirativas atribuyen la filmación del alunizaje en estudio."
+   },
+   {
+    "name": "Amalia Granata",
+    "context": "Figura pública mencionada irónicamente como ejemplo de opiniones absurdas expresadas en medios e internet."
+   }
+  ]
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "video_id": "mhSsaTbJgV8",
+  "video_title": "Historias Innecesarias: Mesa Redonda 2001 - La peor tragedia de pirotecnia en la historia de Perú",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "15ad3da457024a70",
+  "transcript_words": 3629,
+  "seconds": 17.8,
+  "cost_usd_list": null,
+  "input_tokens": 7640,
+  "output_tokens": 2348,
+  "extracted_at": "2026-11-26T20:20:44"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Incendio de Mesa Redonda",
+  "category": "catastrofe",
+  "summary": "En vísperas del Año Nuevo de 2001, una demostración con fuegos artificiales en una concurrida zona comercial de Lima provocó una cadena de explosiones masivas. El fuego consumió varias galerías atestadas de pirotecnia ilegal y mercadería, dejando cientos de víctimas fatales y heridos ante la falta de medidas de seguridad y agua para combatir las llamas.",
+  "start": {
+   "value": "2001-12-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:32",
+    "quote": "El sábado 29 de diciembre de 2001 la sociedad peruana se alistaba para celebrar el año nuevo y las de mesa redonda estaban inundadas de gente."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "12:20",
+    "quote": "Hasta el momento de la publicación de este video no se ha logrado una resolución definitiva que responsabilice a alguien por el incendio de mesa redonda."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Mesa Redonda, Centro Histórico de Lima",
+    "region": "Lima",
+    "country": "Perú",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Alejandro Toledo",
+    "role": "presidente de Perú",
+    "evidence": {
+     "t": "07:09",
+     "quote": "El presidente Alejandro Toledo quien por la festividades de fin de año se encontraba en punta sal tumbes llegó al lugar de los hechos a las 3 de la madrugada."
+    }
+   },
+   {
+    "name": "Alberto Andrade",
+    "role": "alcalde de Lima",
+    "evidence": {
+     "t": "09:48",
+     "quote": "Finalizando la primera semana de ese año el alcalde de Lima Alberto Andrade declaró después de la emergencia nos toca ver cómo recuperamos esta zona lo más rápido posible."
+    }
+   },
+   {
+    "name": "Gabriela Adrianzén",
+    "role": "gerente de fiscalización de la Municipalidad de Lima",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Gabriel Adrián zen la gerente de fiscalización de la municipalidad de Li por ese año dijo qué podemos hacer decomisando 5 toneladas de artefactos pirotécnicos."
+    }
+   },
+   {
+    "name": "Luis Alberto Sánchez Arias",
+    "role": "exjefe de la VII Región de la Policía Nacional del Perú procesado por retirar la custodia policial",
+    "evidence": {
+     "t": "10:48",
+     "quote": "En 2007 el ex jefe de la séptima región de la Policía Nacional del Perú Luis Alberto Sánchez Arias fue detenido acusado de homicidio culposo y lesiones graves."
+    }
+   },
+   {
+    "name": "Félix Horna",
+    "role": "abogado de las familias afectadas",
+    "evidence": {
+     "t": "12:20",
+     "quote": "El abogado de las familias afectadas Félix horna mencionó repetidamente que la justicia no ha logrado responsabilizar adecuadamente a Ricardo wong."
+    }
+   },
+   {
+    "name": "Ricardo Wong",
+    "role": "empresario importador de pirotecnia acusado",
+    "evidence": {
+     "t": "12:20",
+     "quote": "Ricardo wong empresario acusado de ordenar el almacenamiento de más de 100 toneladas de pirotécnicos en los locales de mesa redonda."
+    }
+   },
+   {
+    "name": "Jorge Muñoz",
+    "role": "alcalde de Lima durante incendios posteriores en la zona",
+    "evidence": {
+     "t": "15:25",
+     "quote": "3 horas después de iniciado el incendio el alcalde de Lima Jorge Muñoz anunció la clausura del local debido a las construcciones ilegales."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Incendio del supermercado Ycuá Bolaños (2004)",
+    "relation": "Tragedia latinoamericana contemporánea caracterizada por negligencia y encierro de víctimas que el autor compara con Mesa Redonda.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:54",
+     "quote": "En 2004 otros dos incendios afectaron gravemente a latinoamérica en agosto el icab Bolaños en Paraguay y en diciembre cromañón en Argentina me parece importante incluirlos."
+    }
+   },
+   {
+    "subject": "Tragedia de República Cromañón (2004)",
+    "relation": "Incendio en Argentina desatado por uso negligente de pirotecnia en un recinto cerrado que el narrador toma como paralelismo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:54",
+     "quote": "Y en diciembre cromañón en Argentina me parece importante incluirlos Ya que hay un claro paralelismo con el caso de mesa redonda negligencia imprudencia y falta de prevención."
+    }
+   }
+  ],
+  "doubts": "En el subtitulado 'Gabriel Adrián zen' corresponde a Gabriela Adrianzén, y 'dix camc' / 'disamec' se refiere a la entidad estatal DICSCAMEC (Dirección General de Control de Servicios de Seguridad, Control de Armas, Municiones y Explosivos de Uso Civil).",
+  "status": "impune",
+  "status_note": "A pesar de las decenas de investigados y acusados, las autoridades y grandes importadores fueron exculpados y los tribunales peruanos no determinaron condenas definitivas para los principales responsables.",
+  "mentioned_people": []
+ }
+}

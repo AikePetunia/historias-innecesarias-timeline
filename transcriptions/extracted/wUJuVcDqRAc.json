@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "video_id": "wUJuVcDqRAc",
+  "video_title": "Historias Innecesarias: Triple Crimen en Cipolletti",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6fe3a6db89bce1ec",
+  "transcript_words": 3472,
+  "seconds": 34.0,
+  "cost_usd_list": null,
+  "input_tokens": 7328,
+  "output_tokens": 4445,
+  "extracted_at": "2026-11-26T20:25:05"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Triple Crimen de Cipolletti",
+  "category": "crimen",
+  "summary": "En noviembre de 1997, tres jóvenes salieron a caminar un domingo por la tarde por la periferia de Cipolletti y fueron secuestradas y asesinadas. Las falencias iniciales de la policía y la justicia contaminaron las pruebas y derivaron en pistas falsas, mientras testigos clave resultaron muertos. El caso concluyó con un único condenado a prisión perpetua, sin que se pudiera identificar al resto de los involucrados.",
+  "start": {
+   "value": "1997-11-09",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "domingo 9 de noviembre de 1997 mientras la sociedad se preguntaba quién había matado a cabezas [...] ese soleado domingo Verónica Villar de 22 años María Emilia González de 24 y su hermana Paula"
+   }
+  },
+  "end": {
+   "value": "2001-07-05",
+   "precision": "dia",
+   "evidence": {
+    "t": "13:44",
+    "quote": "finalmente el 5 de julio de 2001 Claudio kelmas fue condenado a prisión perpetua por el delito de coautor del secuestro agravado"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Cipolletti",
+    "region": "Río Negro",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Verónica Villar",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Verónica Villar de 22 años María Emilia González de 24 y su hermana Paula González de 17 fueron en auto hasta lo de una amiga"
+    }
+   },
+   {
+    "name": "María Emilia González",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Verónica Villar de 22 años María Emilia González de 24 y su hermana Paula González de 17 fueron en auto hasta lo de una amiga"
+    }
+   },
+   {
+    "name": "Paula González",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Verónica Villar de 22 años María Emilia González de 24 y su hermana Paula González de 17 fueron en auto hasta lo de una amiga"
+    }
+   },
+   {
+    "name": "Dante Caballero",
+    "role": "vecino que encontró los cuerpos de las tres víctimas en la zona de los olivillos",
+    "evidence": {
+     "t": "02:34",
+     "quote": "Dante caballero un vecino decidió seguir buscando le dijo a su esposa que iría una zona que aún no habían recorrido salió con su perra una pastora alemán llamada ámbar"
+    }
+   },
+   {
+    "name": "Luis Seguel",
+    "role": "subcomisario de la comisaría 69 a cargo de las primeras actuaciones",
+    "evidence": {
+     "t": "03:04",
+     "quote": "El subcomisario de la unidad Luis seguel no estaba presente había solo un oficial de policía a cargo de toda la comisaría"
+    }
+   },
+   {
+    "name": "Pablo Iribarren",
+    "role": "juez de instrucción a cargo de la investigación",
+    "evidence": {
+     "t": "04:05",
+     "quote": "minutos después llegaron los familiares y el juez de instrucción Pablo iribarren del lugar los peritos solo pudieron extraer los cuerpos"
+    }
+   },
+   {
+    "name": "Carlos Aravena",
+    "role": "testigo que desbarató el armado policial contra dos sospechosos y luego apareció asesinado",
+    "evidence": {
+     "t": "06:38",
+     "quote": "Carlos El viejo Aravena un hombre de 60 años con problemas de alcoholismo que se la pasaba rebuscando comida en un basural presenció La ilegal detención policial"
+    }
+   },
+   {
+    "name": "Claudio Kielmas",
+    "role": "condenado a prisión perpetua como coautor del crimen",
+    "evidence": {
+     "t": "13:44",
+     "quote": "finalmente el 5 de julio de 2001 Claudio kelmas fue condenado a prisión perpetua por el delito de coautor del secuestro agravado"
+    }
+   },
+   {
+    "name": "Guillermo González Pino",
+    "role": "acusado condenado en primera instancia y luego absuelto en 2002",
+    "evidence": {
+     "t": "13:44",
+     "quote": "Guillermo González pino también fue condenado a 18 años de cárcel pero en 2002 el supremo tribunal de justicia de nuken decidió absolver"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Asesinato de José Luis Cabezas (1997)",
+    "relation": "Crimen que conmocionaba al país a principios de 1997, marcando el contexto de sospecha pública hacia las fuerzas policiales e investigaciones judiciales.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "domingo 9 de noviembre de 1997 mientras la sociedad se preguntaba quién había matado a cabezas a principio de año"
+    }
+   }
+  ],
+  "doubts": "El subtitulado presenta deformaciones en varios nombres propios: 'kelmas' por Kielmas, 'chipoleti' por Cipolletti, 'neuken' por Neuquén, 'henchir' por Huenchumil/Huenchir y 'hman jocón' por Hielmar Hokón/Jocón.",
+  "status": "resuelto",
+  "status_note": "Claudio Kielmas fue condenado a prisión perpetua en julio de 2001 como coautor, aunque los demás responsables directos y encubridores nunca fueron condenados.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "Presidente de la Nación en 1997 al momento del hecho."
+   }
+  ]
+ }
+}

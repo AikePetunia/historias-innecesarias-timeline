@@ -1,0 +1,86 @@
+{
+ "meta": {
+  "video_id": "Wg1zU3leTM4",
+  "video_title": "Historias Innecesarias: Querétaro y el AGUA MÁGICA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "cbc29c1339deca02",
+  "transcript_words": 1624,
+  "seconds": 14.8,
+  "cost_usd_list": null,
+  "input_tokens": 4838,
+  "output_tokens": 1811,
+  "extracted_at": "2026-11-26T20:26:23"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El agua milagrosa de Tlacote",
+  "category": "curiosidad",
+  "summary": "A principios de los años noventa, el dueño de un rancho en México afirmó haber hallado en su pozo un agua con capacidades curativas milagrosas. El rumor atrajo a miles de peregrinos de todo el mundo y desató polémicas sanitarias, incluyendo un tenso conflicto de pasajeros atrincherados en la aduana argentina.",
+  "start": {
+   "value": "1991",
+   "precision": "año",
+   "evidence": {
+    "t": "00:00",
+    "quote": "año 1991 en tlacote un pequeño pueblo de unos 4,000 habitantes ubicado en Querétaro Jesús Chaín Simón hacía un pozo"
+   }
+  },
+  "end": {
+   "value": "2004",
+   "precision": "año",
+   "evidence": {
+    "t": "08:46",
+    "quote": "Jesús Chaín murió en 2004 justamente a raíz de un cáncer el rancho fue vendido"
+   }
+  },
+  "end_label": "muerte de Jesús Chaín",
+  "places": [
+   {
+    "name": "Tlacote",
+    "region": "Querétaro",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Aeropuerto de Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jesús Chaín Simón",
+    "role": "dueño del rancho de Tlacote y promotor del agua milagrosa",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Jesús Chaín Simón hacía un pozo para extraer agua para hidratar a sus toros"
+    }
+   },
+   {
+    "name": "Jesús Kumate",
+    "role": "secretario de Salud de México",
+    "evidence": {
+     "t": "03:33",
+     "quote": "el secretario de salud mexicano de aquel entonces Jesús kumate decía públicamente que el agua era simplemente agua"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Magic Johnson",
+    "context": "exjugador de básquetbol que según Chaín viajó al rancho tras contraer VIH"
+   },
+   {
+    "name": "René Favaloro",
+    "context": "médico argentino que integró la declaración científica contra las supuestas propiedades curativas del agua"
+   }
+  ]
+ }
+}

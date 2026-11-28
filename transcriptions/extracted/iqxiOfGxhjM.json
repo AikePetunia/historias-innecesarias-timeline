@@ -1,0 +1,59 @@
+{
+ "meta": {
+  "video_id": "iqxiOfGxhjM",
+  "video_title": "La PEOR forma de TORTURA: el ESCAFISMO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "51c5e0192495c8e1",
+  "transcript_words": 828,
+  "seconds": 13.4,
+  "cost_usd_list": null,
+  "input_tokens": 3819,
+  "output_tokens": 1416,
+  "extracted_at": "2026-11-26T20:51:48"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El escafismo y métodos históricos de tortura",
+  "category": "historia",
+  "summary": "El video repasa distintos métodos de tortura empleados a lo largo de la historia, como la cuna de Judas o el toro de Fálaris. Hace foco en el escafismo, una práctica persa ideada para prolongar la agonía mediante el encierro y la acción de insectos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:05",
+    "quote": "vamos a hablar de un tema tranquilo y lindo: formas de tortura."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:36",
+    "quote": "en fin no tengo ningún cierre para esta historia era simplemente contarles en qué consistía el escapismo."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Imperio persa",
+    "region": "",
+    "country": "Irán",
+    "main": true
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción automática transcribe «escapismo» en lugar del término histórico «escafismo».",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Fálaris",
+    "context": "Tirano mencionado por ordenar la muerte del creador del toro de Fálaris en su propia máquina de tortura."
+   }
+  ]
+ }
+}

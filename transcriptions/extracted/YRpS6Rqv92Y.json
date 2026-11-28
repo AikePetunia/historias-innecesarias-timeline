@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "video_id": "YRpS6Rqv92Y",
+  "video_title": "INFIERNO en las ALTURAS (Vuelo 705 de FedEx)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3ba490218c19222a",
+  "transcript_words": 1578,
+  "seconds": 18.1,
+  "cost_usd_list": null,
+  "input_tokens": 4793,
+  "output_tokens": 2221,
+  "extracted_at": "2026-11-26T20:43:43"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro del vuelo 705 de FedEx",
+  "category": "crimen",
+  "summary": "En abril de 1994, un empleado de FedEx a punto de ser despedido intentó asesinar a martillazos a la tripulación del vuelo 705 para estrellar el avión y cobrar un millonario seguro de vida. Pese a sufrir heridas gravísimas, los tres tripulantes lograron resistir, someter al agresor y aterrizar de emergencia.",
+  "start": {
+   "value": "1994-04-07",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "nos remontamos al 7 de abril de 1994 cuando la compañía fedex... se preparaba para sacar su siguiente vuelo el 705"
+   }
+  },
+  "end": {
+   "value": "1995-08",
+   "precision": "mes",
+   "evidence": {
+    "t": "06:40",
+    "quote": "finalmente en agosto de 1995 fue condenado a dos cadenas perpetuas sin posibilidad de libertad condicional"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Memphis",
+    "region": "Tennessee",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Silicon Valley",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Auburn Calloway",
+    "role": "ingeniero de vuelo de FedEx y atacante",
+    "evidence": {
+     "t": "01:02",
+     "quote": "los ingenieros de vuelo andrew pederson y árbol calloway y acá empieza los raros"
+    }
+   },
+   {
+    "name": "David Sanders",
+    "role": "capitán del vuelo 705 de FedEx",
+    "evidence": {
+     "t": "01:02",
+     "quote": "esos cuatro tripulantes eran el capitán david sanders el primer oficial james packer"
+    }
+   },
+   {
+    "name": "James Tucker",
+    "role": "primer oficial y copiloto del vuelo 705",
+    "evidence": {
+     "t": "01:02",
+     "quote": "el capitán david sanders el primer oficial james packer y los ingenieros de vuelo"
+    }
+   },
+   {
+    "name": "Andrew Peterson",
+    "role": "ingeniero de vuelo del vuelo 705 y víctima",
+    "evidence": {
+     "t": "01:02",
+     "quote": "los ingenieros de vuelo andrew pederson y árbol calloway"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Medalla de oro al heroísmo (ALPA)",
+    "evidence": {
+     "t": "07:11",
+     "quote": "los tres fueron condecorados con la medalla de oro al heroísmo que es algo así como el mayor galardón"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Atentados del 11 de septiembre de 2001",
+    "relation": "Se menciona para contrastar las laxas medidas de seguridad aeroportuaria vigentes en 1994 con las adoptadas tras los atentados a las Torres Gemelas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "el simple hecho de que puedas pararse y sacar dos martillos que tenías en tu equipaje de mano demuestra los flojos que eran los controles en ese entonces mucho tiempo antes del atentado a las torres gemelas"
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma los nombres propios: Auburn Calloway aparece como 'árbol calloway', 'autumn calloway' o 'algún callware'; James Tucker aparece como 'james packer', 'atacar' y 'thacker'; Andrew Peterson figura como 'andrew pederson'. En 06:08 el narrador confunde por lapsus el apellido del atacante y dice 'atacar' (Tucker) en lugar de Calloway.",
+  "status": "resuelto",
+  "status_note": "Auburn Calloway fue condenado en agosto de 1995 a dos cadenas perpetuas consecutivas sin posibilidad de libertad condicional.",
+  "mentioned_people": [
+   {
+    "name": "Steve Jobs",
+    "context": "mencionado en referencia a Silicon Valley como meca de la informática"
+   },
+   {
+    "name": "Quentin Tarantino",
+    "context": "mencionado de forma ilustrativa para describir la sangrienta escena dentro de la cabina"
+   }
+  ]
+ }
+}

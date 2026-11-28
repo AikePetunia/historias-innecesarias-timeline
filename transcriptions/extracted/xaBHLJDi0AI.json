@@ -1,0 +1,170 @@
+{
+ "meta": {
+  "video_id": "xaBHLJDi0AI",
+  "video_title": "Historias Innecesarias: Paris bajo ataque",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a7a3ce5f910683c5",
+  "transcript_words": 2089,
+  "seconds": 24.1,
+  "cost_usd_list": 0.13877640000000002,
+  "input_tokens": 57894,
+  "output_tokens": 2908,
+  "extracted_at": "2026-11-26T19:28:32"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Atentados del 13 de noviembre de 2015 en París",
+  "category": "crimen",
+  "summary": "Una célula franco-belga vinculada al Estado Islámico atacó seis lugares de París la misma noche: los alrededores del Stade de France, varios bares y restaurantes y la sala Bataclan, con 130 muertos y más de 400 heridos. El video repasa cómo se planificó el ataque desde Siria, la persecución de los responsables, el estado de emergencia y las leyes antiterroristas que vinieron después, el juicio a los acusados y las secuelas en los sobrevivientes y en la política francesa.",
+  "start": {
+   "value": "2015-11-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "París, viernes 13 de noviembre de 2015."
+   }
+  },
+  "end": {
+   "value": "2022-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "10:51",
+    "quote": "En junio de 2022 fue condenado a cadena perpetua sin posibilidad de libertad condicional"
+   }
+  },
+  "end_label": "fallo",
+  "places": [
+   {
+    "name": "París",
+    "region": "Île-de-France",
+    "country": "Francia",
+    "main": true
+   },
+   {
+    "name": "Sala Bataclan",
+    "region": "Île-de-France",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Stade de France, Saint-Denis",
+    "region": "Île-de-France",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Departamento en Saint-Denis",
+    "region": "Île-de-France",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Molenbeek, Bruselas",
+    "region": "Región de Bruselas-Capital",
+    "country": "Bélgica",
+    "main": false
+   },
+   {
+    "name": "Palacio de Justicia de París",
+    "region": "Île-de-France",
+    "country": "Francia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Abdelhamid Abaaoud",
+    "role": "líder de la célula y planificador de los atentados, muerto en el operativo de Saint-Denis",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Su líder, Abel Hjamid Abud, un ciudadano belga que había viajado a Siria en 2013, fue quien planificó la operación."
+    }
+   },
+   {
+    "name": "Salah Abdeslam",
+    "role": "único integrante sobreviviente de los comandos, capturado en Bruselas y condenado a perpetua",
+    "evidence": {
+     "t": "10:21",
+     "quote": "El acusado más importante era Salab de Slam, el único miembro con vida de los comandos del 13 de noviembre."
+    }
+   },
+   {
+    "name": "François Hollande",
+    "role": "presidente de Francia, estaba en el estadio y declaró el estado de emergencia",
+    "evidence": {
+     "t": "03:02",
+     "quote": "Entre los asistentes estaba el presidente Francois Oland, sentado en las tribunas oficiales."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Mayor atentado terrorista en la historia moderna de Francia: 130 muertos y más de 400 heridos",
+    "evidence": {
+     "t": "05:38",
+     "quote": "Era el mayor atentado terrorista en la historia moderna de Francia."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Juicio de 2021-2022: el proceso judicial más grande de la historia francesa moderna (20 acusados, más de 300 abogados)",
+    "evidence": {
+     "t": "09:51",
+     "quote": "Fue el proceso judicial más"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Ley de seguridad interior y lucha contra el terrorismo (2017)",
+    "evidence": {
+     "t": "08:49",
+     "quote": "2017 se aprobó la llamada ley"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Atentado contra Charlie Hebdo y el supermercado Hyper Cacher (enero de 2015)",
+    "relation": "Ataque yihadista de diez meses antes que había dejado a Francia en alerta máxima y mostrado que había células dentro del país.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "En enero, el ataque a la redacción de Charlie Hebdoy a un supermercado Kerj muertos"
+    }
+   },
+   {
+    "subject": "Louis Beam",
+    "relation": "Se lo pone como contraste: la idea del atacante solitario frente a la operación coordinada de París.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:32",
+     "quote": "como ya hablamos en el video de Luis Beam en el de Anders Bravic."
+    }
+   },
+   {
+    "subject": "Anders Breivik y los atentados de Noruega (2011)",
+    "relation": "Ejemplo de atacante solitario que se opone a los comandos múltiples del 13 de noviembre.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:32",
+     "quote": "como ya hablamos en el video de Luis Beam en el de Anders Bravic."
+    }
+   },
+   {
+    "subject": "Bombardeo francés sobre Raqqa (noviembre de 2015)",
+    "relation": "Represalia de Francia al día siguiente de los atentados, su mayor ataque aéreo hasta ese momento.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:21",
+     "quote": "al día siguiente de los ataques terroristas, bombardearon Raca en su mayor ataque aéreo hasta entonces."
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice que en el Bataclan había 'más de 15 personas' (dos veces); probablemente sea 1500. Nombres corregidos: 'Abel Hjamid Abud' por Abdelhamid Abaaoud, 'Salab de Slam' por Salah Abdeslam, 'Eagles of Metal' por Eagles of Death Metal, 'Seinen Tenís'/'Sandy' por Saint-Denis, 'Lón' por Lyon, 'Raca' por Raqqa. Según el video, el operativo de Saint-Denis fue el 18 de noviembre de 2015, el juicio empezó en septiembre de 2021 y el Bataclan reabrió en 2016. El fragmento 'supermercado Kerj muertos' está cortado (debería ser Hyper Cacher). La fecha en que se dictaron las condenas de 2022 aparece solo con mes.",
+  "status": "resuelto",
+  "status_note": "En junio de 2022 Salah Abdeslam fue condenado a perpetua sin libertad condicional y los otros 19 acusados recibieron penas de entre 2 años y perpetua.",
+  "mentioned_people": []
+ }
+}

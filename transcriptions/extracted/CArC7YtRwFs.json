@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "video_id": "CArC7YtRwFs",
+  "video_title": "Historias Innecesarias: Julio Lopez - Miguel Etchecolatz",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9da5bc0e0ed92f86",
+  "transcript_words": 2162,
+  "seconds": 23.1,
+  "cost_usd_list": null,
+  "input_tokens": 5968,
+  "output_tokens": 2779,
+  "extracted_at": "2026-11-26T20:43:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición de Jorge Julio López",
+  "category": "crimen",
+  "summary": "Jorge Julio López, albañil y militante peronista sobreviviente de la última dictadura militar, aportó un testimonio clave en el juicio contra el represor Miguel Etchecolatz. El día de los alegatos finales desapareció sin dejar rastro y la investigación judicial quedó completamente estancada.",
+  "start": {
+   "value": "2006-09-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:07",
+    "quote": "El 18 de septiembre de 2006, López iba a presenciar los alegatos contra quien lo torturó durante meses, pero sin embargo, nunca llegó."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "12:34",
+    "quote": "Al día de hoy, la investigación no tuvo ni un solo avance... La investigación de su caso fue escasa y para colmo muy obstaculizada."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Miguel del Monte",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Marcos Paz",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jorge Julio López",
+    "role": "sobreviviente de la dictadura, testigo clave en el juicio contra Etchecolatz y víctima de desaparición forzada",
+    "evidence": {
+     "t": "03:03",
+     "quote": "El 28 de junio de 2006, Julio López declaró como testigo en el juicio oral contra Checolá. Su duro testimonio fue clave en la sentencia."
+    }
+   },
+   {
+    "name": "Miguel Etchecolatz",
+    "role": "exdirector de investigaciones de la Policía Bonaerense y represor condenado por delitos de lesa humanidad",
+    "evidence": {
+     "t": "02:33",
+     "quote": "Uno de esos juicios era contra Miguel Checolá, uno de los principales represores de la dictadura. Fue director de investigaciones de la policía de la provincia de Buenos Aires."
+    }
+   },
+   {
+    "name": "Gustavo López",
+    "role": "hijo de Jorge Julio López, denunciante de su desaparición",
+    "evidence": {
+     "t": "06:07",
+     "quote": "Rápidamente, su hijo, Gustavo López, denunció su desaparición y se abrió una causa por averiguación de paradero."
+    }
+   },
+   {
+    "name": "Marcela Garmendia",
+    "role": "jueza a cargo de la primera causa por averiguación de paradero",
+    "evidence": {
+     "t": "06:07",
+     "quote": "Se abrió una causa por averiguación de paradero a cargo de la jueza Marcela Garmendia."
+    }
+   },
+   {
+    "name": "Arnaldo Corazza",
+    "role": "juez federal a cargo de la investigación tras el pase al fuero federal",
+    "evidence": {
+     "t": "09:30",
+     "quote": "La Corte Suprema dictamina que la investigación en torno a la desaparición de Julio López iba a pasar a manos del juez federal Corraza."
+    }
+   },
+   {
+    "name": "Susana Gopar",
+    "role": "policía bonaerense cerca de cuyo domicilio fue visto López y cuyo nombre figuraba en contactos de Etchecolatz",
+    "evidence": {
+     "t": "07:56",
+     "quote": "La última información que se tenía era que se lo vio cerca de la casa de Susana Gopar, una policía bonaense que figuraba en la lista de contactos de Miguel Echecolás."
+    }
+   },
+   {
+    "name": "Jorge Scanio",
+    "role": "testigo que declaró haber visto a Julio López custodiado por hombres armados en una estancia",
+    "evidence": {
+     "t": "07:56",
+     "quote": "Apareció fugazmente un hombre llamado Jorge Scanio, que aseguraba haber visto a Julio López en la estancia San Genaro en San Miguel del Monte."
+    }
+   },
+   {
+    "name": "Carlos Falcone",
+    "role": "exmédico policial vinculado al secuestro de López por un testigo protegido",
+    "evidence": {
+     "t": "11:02",
+     "quote": "Un testigo protegido declaró que un ex médico de la policía bonense llamado Carlos Falcone estuvo estrechamente vinculado al secuestro de López."
+    }
+   },
+   {
+    "name": "Patricia Dell'Orto",
+    "role": "militante peronista torturada y asesinada durante la dictadura militar frente a López",
+    "evidence": {
+     "t": "03:03",
+     "quote": "Aparece Patricia del [ __ ] con el marido, toda torturada. La torturan un día, dos, junto con nosotros."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso del Clan Puccio",
+    "relation": "Señala la participación de exagentes de la represión militar como grupos parapoliciales o mano de obra desocupada en democracia",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:30",
+     "quote": "Lo relaciona a grupos para policiales, también llamados manos de obra desocupada. Seguramente esos términos te suenen conocidos de la historia del clan Pucho."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcripto mutila o deforma varios nombres: 'Checolá/Echecolas' es Miguel Etchecolatz, 'Corraza' es el juez federal Arnaldo Corazza, y 'Patricia del [ __ ]' corresponde a Patricia Dell'Orto.",
+  "status": "sin_resolver",
+  "status_note": "A pesar de diversas pistas e hipótesis, la causa judicial quedó estancada sin saberse el paradero de López ni quiénes ejecutaron su desaparición.",
+  "mentioned_people": [
+   {
+    "name": "Néstor Kirchner",
+    "context": "presidente de la Nación que se pronunció en cadena nacional sobre la desaparición de López vinculándola a grupos parapoliciales"
+   }
+  ]
+ }
+}

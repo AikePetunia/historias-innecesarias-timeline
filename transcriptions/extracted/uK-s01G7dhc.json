@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "video_id": "uK-s01G7dhc",
+  "video_title": "Historias Innecesarias: Gil Pereg - El Hombre GATO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2aa4054c982b5959",
+  "transcript_words": 2478,
+  "seconds": 20.9,
+  "cost_usd_list": null,
+  "input_tokens": 6086,
+  "output_tokens": 2402,
+  "extracted_at": "2026-11-26T20:34:42"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Gil Pereg: El Hombre Gato",
+  "category": "crimen",
+  "summary": "En enero de 2019, dos ciudadanas israelíes viajaron a Mendoza para visitar a Gilad Pereg, hijo y sobrino de las mujeres. Tras fingir su desaparición, la policía descubrió los cuerpos de ambas enterrados en su predio, en un caso marcado por el comportamiento del acusado, quien aseguraba ser un felino.",
+  "start": {
+   "value": "2019-01-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:38",
+    "quote": "El 11 de enero las turistas fueron a conocer la casa de Gil en Guaymallén y a las 14 y 30 de ese día fue el último contacto que tuvieron."
+   }
+  },
+  "end": {
+   "value": "2021-11-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "14:58",
+    "quote": "Al día siguiente... el jurado por unanimidad lo declaró culpable y la jueza técnica Laura Guajardo lo condenó a prisión perpetua."
+   }
+  },
+  "end_label": "condena a prisión perpetua",
+  "places": [
+   {
+    "name": "Guaymallén",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Mendoza",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Martín",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Gilad Pereg",
+    "role": "autor del doble homicidio de su madre y su tía",
+    "evidence": {
+     "t": "09:49",
+     "quote": "Automáticamente la fiscal Claudia Ríos imputó a Gil Pereg por el delito de homicidio agravado por el vínculo en relación a su madre y homicidio simple en relación a su tía."
+    }
+   },
+   {
+    "name": "Pyrhia Saroussy",
+    "role": "víctima, madre de Gil Pereg",
+    "evidence": {
+     "t": "10:19",
+     "quote": "La autopsia determinó que Pyrhia Saroussy, la madre de Gil, había sido asesinada de tres disparos."
+    }
+   },
+   {
+    "name": "Lily Pereg",
+    "role": "víctima, tía de Gil Pereg",
+    "evidence": {
+     "t": "10:19",
+     "quote": "Lily Pereg, su tía, había sido estrangulada con un lazo."
+    }
+   },
+   {
+    "name": "Claudia Ríos",
+    "role": "fiscal de la causa",
+    "evidence": {
+     "t": "09:49",
+     "quote": "La fiscal Claudia Ríos imputó a Gil Pereg por el delito de homicidio agravado por el vínculo."
+    }
+   },
+   {
+    "name": "Laura Guajardo",
+    "role": "jueza técnica que dictó la condena a prisión perpetua",
+    "evidence": {
+     "t": "14:58",
+     "quote": "El jurado por unanimidad lo declaró culpable y la jueza técnica Laura Guajardo lo condenó a prisión perpetua."
+    }
+   },
+   {
+    "name": "Fabio Rocha",
+    "role": "periodista de Télam que lo entrevistó antes de su detención",
+    "evidence": {
+     "t": "06:43",
+     "quote": "Pereg le dio una entrevista de dos horas a Fabio Rocha de la agencia Télam."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado escribe erróneamente los nombres de Pyrhia Saroussy ('pilla sarus' o 'pidiã salud si') y del periodista Fabio Rocha ('fabio roba').",
+  "status": "resuelto",
+  "status_note": "Gilad Pereg fue hallado culpable en juicio por jurados y condenado a prisión perpetua en noviembre de 2021.",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,157 @@
+{
+ "meta": {
+  "video_id": "-oGHg04dQkU",
+  "video_title": "Historias Innecesarias: Caso Maria Marta Garcia Belsunce",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "900271910b5629a8",
+  "transcript_words": 3252,
+  "seconds": 29.6,
+  "cost_usd_list": null,
+  "input_tokens": 7254,
+  "output_tokens": 3746,
+  "extracted_at": "2026-11-26T20:49:03"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso María Marta García Belsunce",
+  "category": "crimen",
+  "summary": "En octubre de 2002, la socióloga María Marta García Belsunce apareció muerta en la bañera de su casa en un barrio cerrado de Pilar, caratulado en un inicio como un accidente doméstico. Semanas más tarde, una autopsia descubrió cinco impactos de bala en su cráneo, dando inicio a una compleja y mediática trama judicial marcada por sospechas de encubrimiento familiar, errores periciales e impunidad.",
+  "start": {
+   "value": "2002-10-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "El 27 de octubre de 2002, María Marta y su esposo Carlos Carrascosa almorzaron en la casa de sus amigos"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "13:24",
+    "quote": "Lo cierto es que aún estamos a unos meses de saber la verdad, si es que se va a saber la verdad."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Carmel Country Club",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Pilar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "María Marta García Belsunce",
+    "role": "víctima de asesinato",
+    "evidence": {
+     "t": "00:31",
+     "quote": "María Marta García Belzunce, de 50 años, era socióloga e hija del reconocido jurista Horacio Adolfo García Belzunce."
+    }
+   },
+   {
+    "name": "Carlos Carrascosa",
+    "role": "esposo de la víctima, inicialmente condenado por encubrimiento y homicidio, y luego absuelto",
+    "evidence": {
+     "t": "01:02",
+     "quote": "María Marta y su esposo Carlos Carrascosa almorzaron en la casa de sus amigos"
+    }
+   },
+   {
+    "name": "Diego Molina Pico",
+    "role": "fiscal instructor de la causa",
+    "evidence": {
+     "t": "02:38",
+     "quote": "el fiscal Diego Molina Pico ordenó exhumar el cuerpo para practicarle una autopsia."
+    }
+   },
+   {
+    "name": "Nicolás Pachelo",
+    "role": "vecino del country sospechoso de homicidio y robo",
+    "evidence": {
+     "t": "03:08",
+     "quote": "La familia apuntaba a Nicolás Pachelo, el vecino del country. Cabe aclarar que Nicolás tenía cierta fama en el barrio."
+    }
+   },
+   {
+    "name": "John Hurtig",
+    "role": "medio hermano de la víctima, quien descartó el proyectil apodado 'pituto'",
+    "evidence": {
+     "t": "03:38",
+     "quote": "Recordemos que John Urti, quien también lo ve y quien dice, 'No, esto hay que tirarlo, no, no sirve.'"
+    }
+   },
+   {
+    "name": "Horacio García Belsunce",
+    "role": "hermano de la víctima, abogado y periodista imputado y condenado por encubrimiento",
+    "evidence": {
+     "t": "10:52",
+     "quote": "Además, en 2011, el hermano de María Marta, Horacio, dijo que él jamás le pidió a la policía que no vaya a la escena"
+    }
+   },
+   {
+    "name": "Diego Martínez",
+    "role": "juez de garantías de la causa",
+    "evidence": {
+     "t": "06:43",
+     "quote": "el fiscal Molina Pico le pidió al juez de garantías, Diego Martínez, la inmediata detención del viudo."
+    }
+   },
+   {
+    "name": "Inés Dávalos",
+    "role": "exesposa de Nicolás Pachelo, citada a indagatoria",
+    "evidence": {
+     "t": "09:49",
+     "quote": "llaman indagatoria a Nicolás Pachelo, el vecino del cual hablamos al principio de toda esta historia y a su exmujer, Inés Dávalos."
+    }
+   },
+   {
+    "name": "Viviana Binello",
+    "role": "amiga y vecina con quien la víctima jugó al tenis antes del hecho",
+    "evidence": {
+     "t": "01:02",
+     "quote": "María Marta cruzó las canchas de tenis con su amiga Viviana Vinelo, pero una hora después comenzó a llovisnar"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Cartel de Juárez",
+    "relation": "Una de las hipótesis planteaba que el crimen respondía al encubrimiento de lavado de dinero de la familia con el cartel mexicano.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:12",
+     "quote": "que María Marta fue asesinada para ocultar operaciones de lavado de dinero que realizaba su esposo y sus familiares con el cartel de Juárez."
+    }
+   },
+   {
+    "subject": "Tráfico de menores en Buenos Aires",
+    "relation": "La víctima investigaba redes de tráfico infantil en la provincia desde su rol en la organización Missing Children.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Dentro de esa organización se encargó de investigar el tráfico de menores en la provincia de Buenos Aires."
+    }
+   }
+  ],
+  "doubts": "La transcripción deforma nombres propios: 'John Urti' por John Hurtig, 'Vinelo' por Binello y 'Belzunce' con 'z' en lugar de 's'.",
+  "status": "en_curso",
+  "status_note": "Al momento de realización del video, Carlos Carrascosa había sido absuelto y el vecino Nicolás Pachelo junto a dos vigiladores aguardaban juicio oral fijado para fines de 2020.",
+  "mentioned_people": [
+   {
+    "name": "Horacio Adolfo García Belsunce",
+    "context": "reconocido jurista argentino y padre de la víctima"
+   }
+  ]
+ }
+}

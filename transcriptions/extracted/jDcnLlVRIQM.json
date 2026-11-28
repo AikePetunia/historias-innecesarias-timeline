@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "video_id": "jDcnLlVRIQM",
+  "video_title": "Historias Innecesarias: Milvana Salomone - Vivió 30 DÍAS en un POZO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fce2a3638a9d4a6b",
+  "transcript_words": 5058,
+  "seconds": 26.9,
+  "cost_usd_list": null,
+  "input_tokens": 9308,
+  "output_tokens": 3236,
+  "extracted_at": "2026-11-26T20:21:43"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro de Milvana Salomone",
+  "category": "crimen",
+  "summary": "La médica uruguaya Milvana Salomone fue secuestrada al azar al regresar a su casa en Montevideo y retenida durante casi un mes dentro de un pozo subterráneo. Tras el pago de un rescate negociado por su familia, fue liberada ilesa y la policía desarticuló a la banda responsable.",
+  "start": {
+   "value": "2015-05-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "domingo 17 de mayo de 2015 Montevideo Uruguay lo que parecía ser un domingo normal se convertiría en el inicio de uno de los casos más mediáticos"
+   }
+  },
+  "end": {
+   "value": "2023-08-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "28:06",
+    "quote": "El 31 de agosto de 2023 Pedro leone cumplió su sentencia pero no llegó ni a salir de la cárcel ya que fue extraditado a Italia"
+   }
+  },
+  "end_label": "cumplimiento de condena y extradición",
+  "places": [
+   {
+    "name": "Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Progreso",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Florida",
+    "region": "Florida",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Milvana Salomone",
+    "role": "médica ginecóloga y obstetra, víctima del secuestro",
+    "evidence": {
+     "t": "00:00",
+     "quote": "ese día la médica ginecóloga y obstetra milvana salomone de 47 años fue secuestrada cuando estaba a punto de Ingresar a su casa"
+    }
+   },
+   {
+    "name": "Germán Álvarez",
+    "role": "esposo de Milvana Salomone que denunció la desaparición y negoció el rescate",
+    "evidence": {
+     "t": "06:41",
+     "quote": "ese 30 de mayo los captores se comunicaron con un vecino de la familia de milvana para que avisara a su esposo Germán Álvarez"
+    }
+   },
+   {
+    "name": "Gustavo Lepere",
+    "role": "secuestrador, ideólogo del pozo y encargado de negociar el cobro del rescate",
+    "evidence": {
+     "t": "11:16",
+     "quote": "descubrieron que el coche había sido alquilado por Gustavo lepere hacía un par de días ese simple error marcaría el inicio del fin"
+    }
+   },
+   {
+    "name": "Pedro Leone",
+    "role": "cabecilla de la banda de secuestradores que custodió a la víctima en el cautiverio",
+    "evidence": {
+     "t": "16:21",
+     "quote": "Pedro leone el cabecilla de la banda logró fugarse mientras Mientras tanto en los medios se comenzaban a saber Recién ahora los detalles"
+    }
+   },
+   {
+    "name": "Jorge Barrera",
+    "role": "abogado de la familia de Milvana Salomone",
+    "evidence": {
+     "t": "02:35",
+     "quote": "En paralelo Jorge Barrera el abogado de la familia habló con la prensa y pidió que no se divulgara información para no perturbar la investigación"
+    }
+   },
+   {
+    "name": "Dolores Sánchez",
+    "role": "jueza penal a cargo de la causa",
+    "evidence": {
+     "t": "21:59",
+     "quote": "Al día siguiente declaró Gustavo lepere le dijo a la jueza Dolores Sánchez que habían elegido a milbana por vivir en Parque Valle"
+    }
+   },
+   {
+    "name": "Eduardo Bonomi",
+    "role": "ministro del Interior de Uruguay",
+    "evidence": {
+     "t": "01:02",
+     "quote": "El miércoles 20 de mayo de 2015 el ministro Eduardo bonomi aseguró a los medios que que había un equipo investigando la desaparición"
+    }
+   },
+   {
+    "name": "Jorge Vázquez",
+    "role": "subsecretario y ministro interino del Interior de Uruguay",
+    "evidence": {
+     "t": "04:39",
+     "quote": "El viernes 29 de mayo de 2015 habló con la prensa al subsecretario del interior Jorge Vázquez quien aseguró que la desaparición de la médica era un caso sumamente complejo"
+    }
+   },
+   {
+    "name": "Pablo Salomone",
+    "role": "hermano de Milvana Salomone que colaboró en su auxilio tras la liberación",
+    "evidence": {
+     "t": "14:49",
+     "quote": "Pablo salomone pasó a buscar a su hermana y tras un emotivo reencuentro la llevó al aras de su propiedad ubicado mismo en progreso"
+    }
+   },
+   {
+    "name": "Marcelo Aquistapace",
+    "role": "vidente convocado para colaborar en la búsqueda policial",
+    "evidence": {
+     "t": "24:32",
+     "quote": "otro dato interesante es que para la investigación también fue citado el Vidente Marcelo aquistapace decía tener una visión muy recurrente sobre el lugar"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Clan Puccio",
+    "relation": "La jueza y los investigadores compararon el modus operandi de acondicionar un sótano en la vivienda familiar para sucesivos secuestros extorsivos con el método delictivo del Clan Puccio.",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:02",
+     "quote": "esto reforzó la hipótesis de que la banda estaba al mejor estilo Pucho montando toda una estructura para cometer más secuestros"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'Pucho' en referencia al 'Clan Puccio', y 'Mauricio rosenkopf' por 'Mauricio Rosencof'.",
+  "status": "resuelto",
+  "status_note": "Los secuestradores fueron detenidos y condenados a prisión, y casi la totalidad del dinero del rescate fue recuperada.",
+  "mentioned_people": [
+   {
+    "name": "Mauricio Rosencof",
+    "context": "Escritor y ex dirigente tupamaro uruguayo; su libro 'Memorias del calabozo' fue ofrecido por los captores a Milvana durante el cautiverio."
+   }
+  ]
+ }
+}

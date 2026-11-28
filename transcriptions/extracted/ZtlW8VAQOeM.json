@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "video_id": "ZtlW8VAQOeM",
+  "video_title": "Historias Innecesarias: Drogas 2 - Psicodélicas",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "36334209c1f04c96",
+  "transcript_words": 5708,
+  "seconds": 15.4,
+  "cost_usd_list": null,
+  "input_tokens": 10248,
+  "output_tokens": 1988,
+  "extracted_at": "2026-11-26T20:33:21"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Drogas psicodélicas",
+  "category": "ciencia",
+  "summary": "Un repaso divulgativo sobre las principales sustancias psicodélicas, sus mecanismos de acción en el cerebro y sus diferencias con los alucinógenos puros. Además, aborda la historia de su descubrimiento, el impacto de su prohibición en los años setenta y el renacimiento de la investigación científica sobre su potencial terapéutico.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy vamos a seguir hablando de drogas específicamente de drogas un poquito más psicodélicas"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "35:57",
+    "quote": "aún tenemos un largo camino por recorrer si el vídeo te gustó no solo te invito a compartirlo"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Basilea",
+    "region": "Basilea",
+    "country": "Suiza",
+    "main": false
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Albert Hofmann",
+    "role": "Químico de los laboratorios Sandoz que sintetizó el LSD y aisló la psilocibina",
+    "evidence": {
+     "t": "08:41",
+     "quote": "esta droga sintética fue obtenida por primera vez por albert hofmann en 1938 pero recién descubrió sus efectos psicodélicos cinco años después"
+    }
+   },
+   {
+    "name": "Arthur Hefter",
+    "role": "Químico alemán que sintetizó por primera vez la mescalina en laboratorio",
+    "evidence": {
+     "t": "22:43",
+     "quote": "la primera en ser sintetizada artificialmente en un laboratorio en 1897 por el químico alemán artur hefter"
+    }
+   },
+   {
+    "name": "Louis Lewin",
+    "role": "Farmacólogo alemán que reportó por primera vez los alcaloides psicoactivos del peyote",
+    "evidence": {
+     "t": "22:43",
+     "quote": "el farmacólogo alemán louis lewin recibió de parte de brix algunas muestras de peyote y él fue el primero en reportar los alcaloides psicoactivos"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Un libro sobre drogas (El Gato y la Caja)",
+    "evidence": {
+     "t": "00:31",
+     "quote": "la fuente principal de este vídeo fue la que es para mí la biblia de las drogas que es un libro sobre drogas del gato y la caja"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Drogas y prohibicionismo",
+    "relation": "Video previo del canal del cual este funciona como continuación y donde se profundiza la declaración de la guerra contra las drogas",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "hace más de un año publique un video llamado drogas y prohibicionismo donde hablaba como el título indica de drogas y de prohibicionismo"
+    }
+   },
+   {
+    "subject": "Tragedia de la fiesta Time Warp (2016)",
+    "relation": "Video previo del canal donde abordó sustancias empatógenas como el MDMA, excluidas de este análisis",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:31",
+     "quote": "el vídeo sobre la time work psoe que hablamos de algunas sustancias como el mdm"
+    }
+   },
+   {
+    "subject": "Epidemia de baile de 1518",
+    "relation": "Video previo del canal sobre el caso de histeria colectiva o ergotismo provocado por el hongo del centeno (cornezuelo)",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:11",
+     "quote": "ejemplo de eso fue la epidemia del baile que este yo del 2019 que me da muchísima vergüenza cuenta muy bien"
+    }
+   }
+  ],
+  "doubts": "La transcripción menciona al médico que consumió peyote en 1887 como 'joseph weeks' y luego 'brix' (podría referirse a Joseph Briggs).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Richard Nixon",
+    "context": "Presidente estadounidense que declaró formalmente la guerra contra las drogas en 1970"
+   },
+   {
+    "name": "James Watson",
+    "context": "Científico codescubridor de la estructura del ADN, vinculado históricamente a la inspiración bajo LSD"
+   },
+   {
+    "name": "Francis Crick",
+    "context": "Científico codescubridor de la estructura del ADN, citado como usuario de LSD"
+   },
+   {
+    "name": "Frau Troffea",
+    "context": "Mujer que inició la epidemia de baile en Estrasburgo en 1518"
+   }
+  ]
+ }
+}

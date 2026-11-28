@@ -1,0 +1,686 @@
+{
+ "meta": {
+  "video_id": "SagIuvaJKio",
+  "video_title": "Historias Innecesarias: Las Torres Gemelas",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f9378d2c565dcaf5",
+  "transcript_words": 11727,
+  "seconds": 87.6,
+  "cost_usd_list": 0.49248840000000005,
+  "input_tokens": 80963,
+  "output_tokens": 11366,
+  "extracted_at": "2026-11-26T19:32:30"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los atentados del 11 de septiembre y las Torres Gemelas",
+  "category": "crimen",
+  "summary": "Repaso de la historia del World Trade Center desde su construcción en los años 60 y 70, y de cómo Osama bin Laden y Al Qaeda llegaron a planear el ataque con aviones comerciales secuestrados contra Estados Unidos. Reconstruye minuto a minuto lo que pasó el 11 de septiembre de 2001 con los cuatro vuelos. Después cuenta la investigación, la caza de bin Laden hasta Abbottabad, la reconstrucción de la zona cero y las teorías conspirativas.",
+  "start": {
+   "value": "2001-09-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "27:53",
+    "quote": "El martes 11 de septiembre de 2001 todo estaba listo."
+   }
+  },
+  "end": {
+   "value": "2011-05-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "1:01:29",
+    "quote": "La noche del primero de mayo, dos helicópteros cruzaron la frontera Pakistaní sin ser detectados."
+   }
+  },
+  "end_label": "muerte de Osama bin Laden en Abbottabad",
+  "places": [
+   {
+    "name": "World Trade Center, Manhattan",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Pentágono",
+    "region": "Virginia",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Campo rural donde cayó el vuelo 93",
+    "region": "Pensilvania",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto Logan, Boston",
+    "region": "Massachusetts",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto Washington Dulles",
+    "region": "Virginia",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto de Newark",
+    "region": "Nueva Jersey",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto internacional de Portland",
+    "region": "Maine",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Escuela primaria visitada por Bush",
+    "region": "Florida",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Tora Bora",
+    "region": "",
+    "country": "Afganistán",
+    "main": false
+   },
+   {
+    "name": "Abbottabad",
+    "region": "",
+    "country": "Pakistán",
+    "main": false
+   },
+   {
+    "name": "Prisión de Guantánamo",
+    "region": "",
+    "country": "Cuba",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Osama bin Laden",
+    "role": "líder de Al Qaeda, aprobó, financió y supervisó los atentados",
+    "evidence": {
+     "t": "25:50",
+     "quote": "Vin Laden no solo aprobó el proyecto, sino que lo financió y supervisó directamente."
+    }
+   },
+   {
+    "name": "Khalid Sheikh Mohammed",
+    "role": "cerebro operativo que propuso usar aviones comerciales como armas; preso en Guantánamo sin condena",
+    "evidence": {
+     "t": "25:50",
+     "quote": "Khalid Sheikh Mohamed, un militante islamista con experiencia en conspiraciones previas, propuso utilizar aviones comerciales como armas."
+    }
+   },
+   {
+    "name": "Mohamed Atta",
+    "role": "secuestrador y piloto del vuelo 11 que impactó la torre norte",
+    "evidence": {
+     "t": "34:42",
+     "quote": "Mohamed Ata y los suyos estrellan el vuelo 11 a unos 790 km/h contra la torre norte"
+    }
+   },
+   {
+    "name": "Abdulaziz al-Omari",
+    "role": "secuestrador del vuelo 11",
+    "evidence": {
+     "t": "28:26",
+     "quote": "Mohamed Ata y Abdulasiz Alomari pasan por el control de seguridad en el aeropuerto internacional de Portland"
+    }
+   },
+   {
+    "name": "Satam al-Suqami",
+    "role": "secuestrador del vuelo 11 cuyo pasaporte se encontró en la calle",
+    "evidence": {
+     "t": "51:41",
+     "quote": "Pertenecía a Satam al Sukami, uno de los secuestradores del vuelo 11."
+    }
+   },
+   {
+    "name": "Wail al-Shehri",
+    "role": "secuestrador del vuelo 11",
+    "evidence": {
+     "t": "28:57",
+     "quote": "Walid al shehri, Wild Al Shehri y Satam al Sukami."
+    }
+   },
+   {
+    "name": "Waleed al-Shehri",
+    "role": "secuestrador del vuelo 11",
+    "evidence": {
+     "t": "28:57",
+     "quote": "Walid al shehri, Wild Al Shehri y Satam al Sukami."
+    }
+   },
+   {
+    "name": "Marwan al-Shehhi",
+    "role": "secuestrador del vuelo 175 que impactó la torre sur",
+    "evidence": {
+     "t": "29:27",
+     "quote": "los cinco secuestradores del vuelo 175, Maruan Al Shejihi"
+    }
+   },
+   {
+    "name": "Fayez Banihammad",
+    "role": "secuestrador del vuelo 175",
+    "evidence": {
+     "t": "29:58",
+     "quote": "Beni Hamad, Mohand Al Sheehri, Hamza Al Gamdi y Ahmed Al Gamdi"
+    }
+   },
+   {
+    "name": "Mohand al-Shehri",
+    "role": "secuestrador del vuelo 175",
+    "evidence": {
+     "t": "29:58",
+     "quote": "Beni Hamad, Mohand Al Sheehri, Hamza Al Gamdi y Ahmed Al Gamdi"
+    }
+   },
+   {
+    "name": "Hamza al-Ghamdi",
+    "role": "secuestrador del vuelo 175",
+    "evidence": {
+     "t": "29:58",
+     "quote": "Beni Hamad, Mohand Al Sheehri, Hamza Al Gamdi y Ahmed Al Gamdi"
+    }
+   },
+   {
+    "name": "Ahmed al-Ghamdi",
+    "role": "secuestrador del vuelo 175",
+    "evidence": {
+     "t": "29:58",
+     "quote": "Beni Hamad, Mohand Al Sheehri, Hamza Al Gamdi y Ahmed Al Gamdi"
+    }
+   },
+   {
+    "name": "Hani Hanjour",
+    "role": "secuestrador del vuelo 77 que impactó el Pentágono",
+    "evidence": {
+     "t": "29:58",
+     "quote": "Han J Hanur, Khalid Almikdar, Mayet Mocket, Nawaf Alhasmi y Salem Alhasmi"
+    }
+   },
+   {
+    "name": "Khalid al-Mihdhar",
+    "role": "secuestrador del vuelo 77",
+    "evidence": {
+     "t": "29:58",
+     "quote": "Han J Hanur, Khalid Almikdar, Mayet Mocket, Nawaf Alhasmi y Salem Alhasmi"
+    }
+   },
+   {
+    "name": "Majed Moqed",
+    "role": "secuestrador del vuelo 77",
+    "evidence": {
+     "t": "29:58",
+     "quote": "Han J Hanur, Khalid Almikdar, Mayet Mocket, Nawaf Alhasmi y Salem Alhasmi"
+    }
+   },
+   {
+    "name": "Nawaf al-Hazmi",
+    "role": "secuestrador del vuelo 77",
+    "evidence": {
+     "t": "29:58",
+     "quote": "Han J Hanur, Khalid Almikdar, Mayet Mocket, Nawaf Alhasmi y Salem Alhasmi"
+    }
+   },
+   {
+    "name": "Salem al-Hazmi",
+    "role": "secuestrador del vuelo 77",
+    "evidence": {
+     "t": "29:58",
+     "quote": "Han J Hanur, Khalid Almikdar, Mayet Mocket, Nawaf Alhasmi y Salem Alhasmi"
+    }
+   },
+   {
+    "name": "Ziad Jarrah",
+    "role": "secuestrador y piloto del vuelo 93, lo estrelló en Pensilvania",
+    "evidence": {
+     "t": "46:10",
+     "quote": "Jarra decide estrellar el avión antes de ser capturado."
+    }
+   },
+   {
+    "name": "Ahmed al-Haznawi",
+    "role": "secuestrador del vuelo 93",
+    "evidence": {
+     "t": "30:29",
+     "quote": "Siad Jarraj, Ahmed Alasnawi, Ahmed Al Namí y Said Algamdí."
+    }
+   },
+   {
+    "name": "Ahmed al-Nami",
+    "role": "secuestrador del vuelo 93",
+    "evidence": {
+     "t": "30:29",
+     "quote": "Siad Jarraj, Ahmed Alasnawi, Ahmed Al Namí y Said Algamdí."
+    }
+   },
+   {
+    "name": "Saeed al-Ghamdi",
+    "role": "secuestrador del vuelo 93",
+    "evidence": {
+     "t": "30:29",
+     "quote": "Siad Jarraj, Ahmed Alasnawi, Ahmed Al Namí y Said Algamdí."
+    }
+   },
+   {
+    "name": "Betty Ann Ong",
+    "role": "azafata del vuelo 11 que llamó a American Airlines para avisar del secuestro",
+    "evidence": {
+     "t": "32:02",
+     "quote": "Betty Ann Onong, una de las azafatas, logra hacer una llamada telefónica en secreto"
+    }
+   },
+   {
+    "name": "Madeline Amy Sweeney",
+    "role": "azafata del vuelo 11 que describió a los secuestradores",
+    "evidence": {
+     "t": "32:39",
+     "quote": "otra auxiliar de vuelo, Amy Swinnie, también se comunicaba con la aerolínea."
+    }
+   },
+   {
+    "name": "Peter Hanson",
+    "role": "pasajero del vuelo 175 que llamó a su padre antes del impacto",
+    "evidence": {
+     "t": "39:42",
+     "quote": "Uno de ellos fue Peter Hanson, que llamó a su padre"
+    }
+   },
+   {
+    "name": "Jules Naudet",
+    "role": "documentalista francés que filmó el primer impacto",
+    "evidence": {
+     "t": "35:15",
+     "quote": "el video que captó un documentalista francés, Jules Naudet,"
+    }
+   },
+   {
+    "name": "George W. Bush",
+    "role": "presidente de EE.UU. durante los atentados; declaró la guerra contra el terrorismo",
+    "evidence": {
+     "t": "40:14",
+     "quote": "un ayudante le susurra a Bush. Un segundo avión impactó la segunda torre."
+    }
+   },
+   {
+    "name": "Dick Cheney",
+    "role": "vicepresidente que recibió autorización para derribar aviones secuestrados",
+    "evidence": {
+     "t": "47:13",
+     "quote": "el vicepresidente Dick Chini desde el búnker de la Casa Blanca recibe autorización del presidente para derribar aviones"
+    }
+   },
+   {
+    "name": "Barack Obama",
+    "role": "presidente que ordenó la operación Neptune Spear y anunció la muerte de bin Laden",
+    "evidence": {
+     "t": "1:01:29",
+     "quote": "La orden final fue firmada por Obama el 29 de abril de 2011."
+    }
+   },
+   {
+    "name": "Abu Ahmed al-Kuwaiti (Ibrahim Saeed Ahmed)",
+    "role": "mensajero personal de bin Laden cuyo rastreo llevó a Abbottabad",
+    "evidence": {
+     "t": "56:49",
+     "quote": "un misterioso mensajero conocido por el alias Abu Ahmed Alguaiti"
+    }
+   },
+   {
+    "name": "Hassan Ghul",
+    "role": "detenido que identificó al mensajero de bin Laden en 2004",
+    "evidence": {
+     "t": "58:52",
+     "quote": "de un detenido llamado Hassan Gul,"
+    }
+   },
+   {
+    "name": "Ramzi Yousef",
+    "role": "uno de los autores intelectuales del atentado de 1993 al WTC",
+    "evidence": {
+     "t": "07:55",
+     "quote": "Uno de los principales autores intelectuales fue Ramsy Yusf, quien más tarde fue capturado en Pakistán."
+    }
+   },
+   {
+    "name": "Ayman al-Zawahiri",
+    "role": "colaborador de bin Laden en la fundación de Al Qaeda",
+    "evidence": {
+     "t": "19:06",
+     "quote": "Abdul Azam y más tarde Aiman Al Sairi, dio forma una red"
+    }
+   },
+   {
+    "name": "Abdullah Azzam",
+    "role": "colaborador de bin Laden en la fundación de Al Qaeda",
+    "evidence": {
+     "t": "19:06",
+     "quote": "entre los que estaban Abdul Azam y más tarde Aiman Al Sairi"
+    }
+   },
+   {
+    "name": "David Rockefeller",
+    "role": "impulsor de la idea del World Trade Center",
+    "evidence": {
+     "t": "01:00",
+     "quote": "La idea de este complejo surgió de David Rockefeller"
+    }
+   },
+   {
+    "name": "Minoru Yamasaki",
+    "role": "arquitecto de las Torres Gemelas",
+    "evidence": {
+     "t": "02:01",
+     "quote": "se eligió el arquitecto Minoru Yamasaki."
+    }
+   },
+   {
+    "name": "Philippe Petit",
+    "role": "funambulista que cruzó entre las torres en 1974",
+    "evidence": {
+     "t": "05:05",
+     "quote": "el funambulista Philip Petit subió disfrazado de obrero hasta la terraza"
+    }
+   },
+   {
+    "name": "Owen J. Quinn",
+    "role": "paracaidista que saltó desde la torre norte en 1975",
+    "evidence": {
+     "t": "05:35",
+     "quote": "Owen Queen también quiso demostrar sus habilidades"
+    }
+   },
+   {
+    "name": "George Willig",
+    "role": "escalador que trepó una torre en 1977",
+    "evidence": {
+     "t": "05:35",
+     "quote": "George Wilig, un aficionado a la escalada, estudió las Torres Gemelas"
+    }
+   },
+   {
+    "name": "Larry Silverstein",
+    "role": "arrendatario del WTC seis semanas antes del atentado, impulsor de la reconstrucción",
+    "evidence": {
+     "t": "1:05:44",
+     "quote": "Larry Silverstein, quien apenas 6 semanas antes del atentado había firmado un contrato de alquiler"
+    }
+   },
+   {
+    "name": "Daniel Libeskind",
+    "role": "arquitecto del plan maestro de reconstrucción de la zona cero",
+    "evidence": {
+     "t": "1:06:15",
+     "quote": "fue el arquitecto Daniel Livesk quien propuso un complejo"
+    }
+   },
+   {
+    "name": "Michael Arad",
+    "role": "arquitecto del memorial del 11 de septiembre",
+    "evidence": {
+     "t": "1:06:46",
+     "quote": "reflejo de la ausencia del arquitecto Michael Arad"
+    }
+   },
+   {
+    "name": "Peter Walker",
+    "role": "paisajista del memorial del 11 de septiembre",
+    "evidence": {
+     "t": "1:06:46",
+     "quote": "en colaboración con el paisajista Peter Walker."
+    }
+   },
+   {
+    "name": "David Childs",
+    "role": "arquitecto del One World Trade Center",
+    "evidence": {
+     "t": "1:08:18",
+     "quote": "El nuevo Onee World Trade Center fue diseñado por David Childes"
+    }
+   },
+   {
+    "name": "Peter Arnett",
+    "role": "periodista de CNN que entrevistó a bin Laden en 1997",
+    "evidence": {
+     "t": "21:40",
+     "quote": "esta entrevista que le brinda Peter Arnet de la CNN en 1997."
+    }
+   },
+   {
+    "name": "John Miller",
+    "role": "periodista de ABC que entrevistó a bin Laden en 1998",
+    "evidence": {
+     "t": "22:45",
+     "quote": "lo recalcó en una entrevista que le dio a John Miller de ABC."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "La torre norte fue el edificio más alto del mundo al completarse en 1970",
+    "evidence": {
+     "t": "03:33",
+     "quote": "La primera torre, la torre norte, se completó en diciembre de 1970 y fue la más alta del mundo por un tiempo."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "PENTTBOM: la investigación criminal más grande en la historia del FBI",
+    "evidence": {
+     "t": "51:41",
+     "quote": "se convirtió en la investigación criminal más grande en la historia del FBI."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Primera paralización total del tráfico aéreo civil en la historia de EE.UU.",
+    "evidence": {
+     "t": "42:21",
+     "quote": "se ordena por primera vez en la historia la paralización total de todo el tráfico aéreo civil en Estados Unidos"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental de Jules Naudet sobre una estación de bomberos, que registró el primer impacto",
+    "evidence": {
+     "t": "35:45",
+     "quote": "quien estaba grabando un documental sobre una estación de bomberos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Museo y Memorial del 11 de septiembre, inaugurado en mayo de 2014",
+    "evidence": {
+     "t": "1:07:16",
+     "quote": "El museo fue inaugurado en mayo de 2014"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Los Simpson: «La ciudad de Nueva York contra Homero Simpson» (1997), episodio citado como supuesta predicción",
+    "evidence": {
+     "t": "1:14:31",
+     "quote": "La ciudad de Nueva York contra Homero Simpson, emitido en 1997."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "King Kong (1976), una de las primeras grandes producciones con las torres",
+    "evidence": {
+     "t": "06:47",
+     "quote": "En la remake de 1976 de King Kong fue el enorme gorila el encargado de escalarlas"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Atentado al World Trade Center (1993)",
+    "relation": "Primer ataque islamista contra las torres; buscaba derribar una sobre la otra y anticipó el objetivo de 2001.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:19",
+     "quote": "se quebró por primera vez el 26 de febrero de 1993, cuando una furgoneta cargada con más de una tonelada de explosivos estalló"
+    }
+   },
+   {
+    "subject": "Atentados a las embajadas de EE.UU. en Kenia y Tanzania (1998)",
+    "relation": "Ataques de Al Qaeda previos que mostraron su capacidad y llevaron a EE.UU. a buscar a bin Laden.",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:16",
+     "quote": "dos atentados casi simultáneos contra las embajadas de Estados Estados Unidos en Kenia y Tanzania"
+    }
+   },
+   {
+    "subject": "Ataque al destructor USS Cole (2000)",
+    "relation": "Atentado de Al Qaeda en Yemen que encendió alarmas sin cambiar la política de seguridad antes del 11-S.",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:47",
+     "quote": "atacaron al destructor Coal mientras estaba reabasteciendo combustible en el puerto de Adén."
+    }
+   },
+   {
+    "subject": "Invasión soviética de Afganistán (1979)",
+    "relation": "Guerra en la que bin Laden se radicalizó y armó la red que dio origen a Al Qaeda.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:03",
+     "quote": "la invasión soviética Afganistán en 1979."
+    }
+   },
+   {
+    "subject": "Guerra del Golfo (1991)",
+    "relation": "La presencia de tropas de EE.UU. en Arabia Saudita después de esa guerra llevó a bin Laden a romper con la monarquía saudí y a declararle la guerra a EE.UU.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:01",
+     "quote": "Desde el final de la guerra del Golfo, en 1991, tropas estadounidenses permanecían desplegadas en Arabia Saudita."
+    }
+   },
+   {
+    "subject": "Elecciones presidenciales de EE.UU. de 2000 (Bush vs. Gore)",
+    "relation": "Llevaron al poder a un gobierno recién instalado y poco enfocado en amenazas externas cuando ocurrió el ataque.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:26",
+     "quote": "terminó definiéndose en la Corte Suprema después de semanas de recuentos y disputas legales en el estado de Florida."
+    }
+   },
+   {
+    "subject": "Secuestros de aviones hacia Cuba (décadas de 1960 y 1970)",
+    "relation": "Antecedente de secuestros aéreos, incluso en Argentina, que no buscaban usar el avión como arma.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:31",
+     "quote": "incluidos algunos ocurridos en Argentina, el destino era la Cuba de Fidel Castro"
+    }
+   },
+   {
+    "subject": "Origen de los ataques suicidas: dar la vida por un ideal",
+    "relation": "Explica de dónde viene la idea del ataque suicida que usaron los secuestradores del 11-S.",
+    "self_reference": true,
+    "evidence": {
+     "t": "14:01",
+     "quote": "Sobre cómo se fue forjando la idea de dar la vida por un ideal, ya hay otro video en el canal."
+    }
+   },
+   {
+    "subject": "Guerra de Afganistán (2001)",
+    "relation": "Invasión lanzada como respuesta directa a los atentados para derribar a los talibanes y eliminar a Al Qaeda.",
+    "self_reference": false,
+    "evidence": {
+     "t": "55:18",
+     "quote": "el 7 de octubre, apenas un mes después del ataque, comenzaba la invasión Afganistán."
+    }
+   },
+   {
+    "subject": "Invasión de Irak (2003)",
+    "relation": "Guerra justificada en parte con el 11-S; las armas de destrucción masiva nunca aparecieron y eso alimentó las teorías conspirativas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "1:13:30",
+     "quote": "el 20 de marzo de 2003, Estados Unidos lanzó la invasión a Irak con el apoyo del Reino Unido"
+    }
+   },
+   {
+    "subject": "Operación Neptune Spear: muerte de Osama bin Laden en Abbottabad (2011)",
+    "relation": "Final de la cacería del organizador de los atentados.",
+    "self_reference": false,
+    "evidence": {
+     "t": "1:00:58",
+     "quote": "El operativo recibió el nombre de Neptun Spear."
+    }
+   },
+   {
+    "subject": "Philippe Petit cruza entre las Torres Gemelas (1974)",
+    "relation": "Hazaña en las torres que muestra su valor como ícono antes del atentado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:05",
+     "quote": "tendió un cable de acero entre los dos edificios y caminó sobre él durante casi una hora"
+    }
+   },
+   {
+    "subject": "Asesinato del periodista Daniel Pearl (2002)",
+    "relation": "Crimen que Khalid Sheikh Mohammed se atribuyó junto con el 11-S.",
+    "self_reference": false,
+    "evidence": {
+     "t": "57:51",
+     "quote": "el asesinato del periodista Daniel Pearl y hasta un intento de matar al Papa Juan Pablo II."
+    }
+   }
+  ],
+  "doubts": "El video dice que Khalid Sheikh Mohammed fue capturado en 2013, pero eso no cuadra con que lo trasladaran a Guantánamo en 2006. Lo más probable es que haya sido en 2003, por error del video o del subtitulado. Según el video, el saldo total fue de \"297\" víctimas, pero sumando 2753 + 184 + 40 da 2977. El subtitulado también parece haber perdido cifras en otros lugares: \"más de 4 aeronaves\" (eran miles), \"aproximadamente 100 personas\" en la torre norte, \"más de 11 restos\" sin identificar, \"Boeing 75\" (757). Nombres corregidos del subtitulado: Ramzi Yousef, Abdullah Azzam, Ayman al-Zawahiri, Owen J. Quinn, George Willig, Philippe Petit, Betty Ann Ong, Madeline Amy Sweeney, Ziad Jarrah, Hani Hanjour, Majed Moqed, Fayez Banihammad, Wail y Waleed al-Shehri, Daniel Libeskind, David Childs, Hassan Ghul. El vuelo 93 cayó cerca de Shanksville, pero el video solo dice \"Pensilvania\". La incursión en Abbottabad fue la noche del 1 de mayo de 2011 según el video. En hora de Pakistán ya era 2 de mayo, pero eso no lo dice el video.",
+  "status": "en_curso",
+  "status_note": "Bin Laden murió en 2011. Al publicarse el video, Khalid Sheikh Mohammed sigue preso en Guantánamo sin condena, con el juicio militar postergado una y otra vez.",
+  "mentioned_people": [
+   {
+    "name": "Al Gore",
+    "context": "rival de Bush en las elecciones de 2000"
+   },
+   {
+    "name": "Bill Clinton",
+    "context": "presidente anterior a Bush"
+   },
+   {
+    "name": "Fidel Castro",
+    "context": "Cuba como destino de los secuestros aéreos de los años 60"
+   },
+   {
+    "name": "Saddam Hussein",
+    "context": "líder iraquí, blanco de sanciones y de la invasión de 2003"
+   },
+   {
+    "name": "Mohamed bin Laden",
+    "context": "padre de Osama, magnate de la construcción"
+   },
+   {
+    "name": "David Letterman",
+    "context": "mostraba las torres en la intro de su programa"
+   },
+   {
+    "name": "Michael Bloomberg",
+    "context": "alcalde de Nueva York cuando murió bin Laden"
+   },
+   {
+    "name": "Juan Pablo II",
+    "context": "Khalid Sheikh Mohammed se atribuyó un intento de matarlo"
+   },
+   {
+    "name": "Daniel Pearl",
+    "context": "periodista asesinado cuyo crimen se atribuyó Khalid Sheikh Mohammed"
+   }
+  ]
+ }
+}

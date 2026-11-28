@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "video_id": "cbGKnrcH3EE",
+  "video_title": "Historias Innecesarias: El secuestro de Matias Berardi",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "dc3bd92e1195a6e7",
+  "transcript_words": 2175,
+  "seconds": 21.6,
+  "cost_usd_list": null,
+  "input_tokens": 5734,
+  "output_tokens": 2929,
+  "extracted_at": "2026-11-26T20:36:49"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro y asesinato de Matías Berardi",
+  "category": "crimen",
+  "summary": "En septiembre de 2010, un adolescente de 16 años fue interceptado y secuestrado por una banda delictiva familiar tras bajarse de una combi que lo traía de una fiesta de egresados. Aunque logró escapar de su cautiverio en Benavídez, los secuestradores convencieron a los vecinos de que era un ladrón, recapturándolo y asesinándolo en un descampado de Campana.",
+  "start": {
+   "value": "2010-09-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "28 de septiembre de 2010, Matías Berardi de 16 años se divertía en una fiesta de egresados en el boliche Pachá en Buenos Aires."
+   }
+  },
+  "end": {
+   "value": "2013-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "07:45",
+    "quote": "La sentencia por el crimen de Berardi se conoció en abril de 2013 y las condenas fueron ejemplares."
+   }
+  },
+  "end_label": "sentencia",
+  "places": [
+   {
+    "name": "Benavídez",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Campana",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Costanera Norte (Pachá)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Matías Berardi",
+    "role": "víctima de secuestro y homicidio",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Matías Berardi de 16 años se divertía en una fiesta de egresados en el boliche Pachá en Buenos Aires."
+    }
+   },
+   {
+    "name": "María Inés Davern",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "02:34",
+     "quote": "La madre de Matías, María Inés, había reconocido el llanto y la voz de su hijo de fondo en el primero de los llamados."
+    }
+   },
+   {
+    "name": "Richard Fabián Souto",
+    "role": "herrero, líder de la banda secuestradora condenado a prisión perpetua",
+    "evidence": {
+     "t": "08:15",
+     "quote": "Richard Fabián Souto fue condenado a prisión perpetua... El herrero era el jefe de la banda y dueño del galpón donde Matías estuvo secuestrado."
+    }
+   },
+   {
+    "name": "Néstor Facundo Maidana",
+    "role": "secuestrador, autor de los llamados extorsivos condenado a prisión perpetua",
+    "evidence": {
+     "t": "08:46",
+     "quote": "Néstor Facundo Maidana, también condenado a prisión perpetua... es concuñado de Souto y fue el autor de todos los llamados extorsivos."
+    }
+   },
+   {
+    "name": "Gabriel Raúl Figueroa",
+    "role": "secuestrador condenado a prisión perpetua que se fugó en 2015 y fue recapturado",
+    "evidence": {
+     "t": "09:16",
+     "quote": "Gabriel 'Larry' Raúl Figueroa fue el tercer condenado a cadena perpetua... en el penal de máxima seguridad de Marcos Paz se fugó."
+    }
+   },
+   {
+    "name": "Gonzalo Hernán Álvarez",
+    "role": "secuestrador condenado a prisión perpetua",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Gonzalo Hernán Álvarez también fue condenado a perpetua, fue quien capturó a Matías y lo llevó hasta el lugar donde fue ejecutado."
+    }
+   },
+   {
+    "name": "Damián Maximiliano Sack",
+    "role": "secuestrador condenado a prisión perpetua",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Damián Maximiliano Sack es el quinto y último de los condenados a cadena perpetua, acusado de participar en su secuestro y traslado."
+    }
+   },
+   {
+    "name": "Ana Cristina Moyano",
+    "role": "esposa de Souto, condenada a 24 años de prisión",
+    "evidence": {
+     "t": "10:48",
+     "quote": "Ana Cristina Moyano fue condenada a 24 años de prisión... era esposa de Souto, el líder de la banda, y colaboró con el ocultamiento de la víctima."
+    }
+   },
+   {
+    "name": "Federico Esteban Maidana",
+    "role": "integrante de la banda condenado a 21 años de prisión",
+    "evidence": {
+     "t": "11:21",
+     "quote": "Federico Esteban Maidana fue condenado a 21 años de prisión, es el hermano de otro de los imputados, Néstor Maidana."
+    }
+   },
+   {
+    "name": "Celeste Verónica Moyano",
+    "role": "cuñada de Souto, condenada a 19 años de prisión",
+    "evidence": {
+     "t": "11:21",
+     "quote": "Celeste Verónica Moyano fue condenada a 19 años de prisión... era la cuñada de Souto y novia de Néstor Maidana."
+    }
+   },
+   {
+    "name": "Elías Emanuel Vivas",
+    "role": "integrante de la banda condenado a 18 años de prisión",
+    "evidence": {
+     "t": "11:21",
+     "quote": "Elías Emanuel Vivas fue condenado a 18 años de prisión y también cumple su condena en Chaco."
+    }
+   },
+   {
+    "name": "Jennifer Stefanía Souto Moyano",
+    "role": "hija de Souto y Moyano, condenada a 17 años de prisión",
+    "evidence": {
+     "t": "11:53",
+     "quote": "Jennifer Stefanía Souto Moyano fue condenada a 17 años de prisión... es hija de Souto, líder de la banda, y de Ana Cristina."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Clan Puccio",
+    "relation": "El autor compara la dinámica familiar de secuestros de la banda de Souto con la del clan liderado por Arquímedes Puccio en los años 80.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:02",
+     "quote": "Sin embargo, su destino se iba a cruzar con el de un clan familiar que automáticamente nos remonta a la historia de los Puccio: el clan del herrero Richard Fabián Souto."
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma el apellido de Damián Maximiliano Sack transcribiéndolo como 'sa' y el nombre de Jennifer Stefanía como 'renifer stefanía'. El apellido de la madre de Matías (Davern) no se menciona de forma completa en el audio, donde solo se la nombra como 'María Inés'.",
+  "status": "resuelto",
+  "status_note": "En abril de 2013 se condenó a diez integrantes de la banda (cinco a prisión perpetua y cinco a penas de entre 17 y 24 años), y se ordenó un nuevo debate para una menor absuelta.",
+  "mentioned_people": []
+ }
+}

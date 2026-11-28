@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "video_id": "02km55tQOas",
+  "video_title": "Historias Innecesarias: Milagros Cordero, la niña que nadie buscó",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "bc59c3b5df9bfd5f",
+  "transcript_words": 1100,
+  "seconds": 23.0,
+  "cost_usd_list": null,
+  "input_tokens": 4200,
+  "output_tokens": 3014,
+  "extracted_at": "2026-11-26T20:23:05"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición de Milagros Cordero",
+  "category": "crimen",
+  "summary": "En diciembre de 2006, Milagros Cordero, de cinco años, desapareció mientras jugaba frente a su casa en Tortuguitas. A pesar de que varios testigos señalaron a un cartonero del barrio como la última persona vista junto a ella, la justicia lo liberó y la causa fue archivada.",
+  "start": {
+   "value": "2006-12-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "2 de diciembre de 2006, Tortuguitas. Mientras Patricia Quiroga estaba trabajando, su hija Milagros de los Ángeles Cordero y sus cinco hermanos estaban en casa bajo el cuidado de su padre."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:00",
+    "quote": "los allanamientos en la zona no arrojaron resultados positivos y la causa quedó archivada hasta hoy, su paradero es un misterio."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Tortuguitas",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Villa Devoto",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Martín",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Milagros de los Ángeles Cordero",
+    "role": "niña de 5 años víctima de desaparición",
+    "evidence": {
+     "t": "00:00",
+     "quote": "su hija Milagros de los Ángeles Cordero y sus cinco hermanos estaban en casa bajo el cuidado de su padre Sergio Cordero. Milagros, de 5 años, jugaba sola en la vereda de su casa."
+    }
+   },
+   {
+    "name": "Patricia Quiroga",
+    "role": "madre de Milagros",
+    "evidence": {
+     "t": "00:00",
+     "quote": "mientras Patricia Quiroga estaba trabajando su hija Milagros de los Ángeles Cordero y sus cinco hermanos estaban en casa"
+    }
+   },
+   {
+    "name": "Sergio Cordero",
+    "role": "padre de Milagros",
+    "evidence": {
+     "t": "00:00",
+     "quote": "estaban en casa bajo el cuidado de su padre Sergio Cordero."
+    }
+   },
+   {
+    "name": "Ariel Armando Alonso",
+    "role": "cartonero y único imputado por la desaparición, liberado por falta de pruebas",
+    "evidence": {
+     "t": "01:30",
+     "quote": "Se trata del único imputado en la causa, su nombre es Ariel Armando Alonso que está libre, pese a que al menos dos testigos declararon haberlo visto alejarse del barrio con la niña."
+    }
+   },
+   {
+    "name": "Graciela López Pereyra",
+    "role": "fiscal de la Unidad Funcional de Instrucción N° 2 de San Martín",
+    "evidence": {
+     "t": "03:00",
+     "quote": "su paradero es un misterio para la Unidad Fiscal de Instrucción número dos de San Martín, conducido en aquel entonces por Graciela López Pereyra."
+    }
+   },
+   {
+    "name": "Nicolás Fernández Gannon",
+    "role": "juez de garantías que denegó la prisión preventiva de Alonso",
+    "evidence": {
+     "t": "02:30",
+     "quote": "esquivó la prisión preventiva que le impuso la fiscal Pereyra, ya que para el juez Fernández Gannon que haya sido la última persona que estuvo con la niña no implica que él la haya sustraído."
+    }
+   },
+   {
+    "name": "Martín Gerardo Moreno",
+    "role": "juez de la Sala II de la Cámara de Apelación y Garantías de San Martín",
+    "evidence": {
+     "t": "02:30",
+     "quote": "los titulares de la sala dos Martín Gerardo Moreno, Juan Alberto Iarussi y María Susana Petris consideraron que el secuestro de Milagros Cordero no era un tema urgente en la feria judicial."
+    }
+   },
+   {
+    "name": "Juan Alberto Iarussi",
+    "role": "juez de la Sala II de la Cámara de Apelación y Garantías de San Martín",
+    "evidence": {
+     "t": "02:30",
+     "quote": "los titulares de la sala dos Martín Gerardo Moreno, Juan Alberto Iarussi y María Susana Petris consideraron que el secuestro de Milagros Cordero no era un tema urgente en la feria judicial."
+    }
+   },
+   {
+    "name": "María Susana Petris",
+    "role": "jueza de la Sala II de la Cámara de Apelación y Garantías de San Martín",
+    "evidence": {
+     "t": "02:30",
+     "quote": "los titulares de la sala dos Martín Gerardo Moreno, Juan Alberto Iarussi y María Susana Petris consideraron que el secuestro de Milagros Cordero no era un tema urgente en la feria judicial."
+    }
+   },
+   {
+    "name": "Edith Cordero",
+    "role": "tía de Milagros",
+    "evidence": {
+     "t": "05:14",
+     "quote": "relató Edith, la tía de Milagros, acerca de un rumor que sonó fuerte en los oídos de la familia por aquellos años."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Campaña televisiva de Missing Children",
+    "evidence": {
+     "t": "04:00",
+     "quote": "durante mucho tiempo un spot de Missing Children se transmitía noche a noche en los canales de televisión. Ahí se veía a Patricia cantándole el arrorró a su hija."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Crimen de Nora Dalmasso (2006)",
+    "relation": "Ocurrió una semana antes y concentró la atención de los medios nacionales, restándole visibilidad a la búsqueda de Milagros.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:00",
+     "quote": "Por su parte, los medios de comunicación solo hablaban del crimen de Nora Dalmasso, ocurrido el 25 de noviembre, pocos días antes de la desaparición de Milagros, tema ya hablado en el canal."
+    }
+   }
+  ],
+  "doubts": "En los subtítulos automáticos aparecen deformados los nombres: 'Patricia quiro' por Patricia Quiroga, 'fernandes ganon' por Nicolás Fernández Gannon, 'y aruso' por Juan Alberto Iarussi, y 'petris' por María Susana Petris.",
+  "status": "sin_resolver",
+  "status_note": "Milagros Cordero sigue desaparecida; la causa judicial fue archivada sin condenas y el único sospechoso permanece libre.",
+  "mentioned_people": [
+   {
+    "name": "Nora Dalmasso",
+    "context": "Víctima de homicidio cuya repercusión mediática opacó la cobertura de la desaparición de Milagros."
+   }
+  ]
+ }
+}

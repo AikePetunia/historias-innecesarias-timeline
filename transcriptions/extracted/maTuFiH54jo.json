@@ -1,0 +1,223 @@
+{
+ "meta": {
+  "video_id": "maTuFiH54jo",
+  "video_title": "Historias Innecesarias: Rodrigo \"El Potro\" Bueno",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "456de4af66c8cf21",
+  "transcript_words": 7274,
+  "seconds": 34.3,
+  "cost_usd_list": null,
+  "input_tokens": 12971,
+  "output_tokens": 4373,
+  "extracted_at": "2026-11-26T20:13:03"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La trágica muerte de Rodrigo Bueno y el juicio por el accidente",
+  "category": "crimen",
+  "summary": "En la cima de su masivo éxito como ídolo popular del cuarteto, Rodrigo Bueno murió en un violento choque sobre la autopista Buenos Aires - La Plata tras rozar a otra camioneta. El hecho conmovió a todo el país y derivó en un mediático juicio penal que absolvió al conductor señalado, abriendo paso a teorías conspirativas sobre su fallecimiento.",
+  "start": {
+   "value": "2000-06-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:10",
+    "quote": "Rodrigo murió a toda velocidad un 24 de junio del año 2000."
+   }
+  },
+  "end": {
+   "value": "2001-12-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "36:46",
+    "quote": "La crisis económica llegó a su punto de quiebre el 19 de diciembre de 2001, exactamente el mismo día en que se definía si Pesquera era culpable o no de la muerte de Rodrigo."
+   }
+  },
+  "end_label": "fallo",
+  "places": [
+   {
+    "name": "Autopista Buenos Aires - La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Quilmes",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Lanús",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Rodrigo Bueno",
+    "role": "cantante de cuarteto y víctima fatal del accidente",
+    "evidence": {
+     "t": "01:10",
+     "quote": "Rodrigo murió a toda velocidad un 24 de junio del año 2000."
+    }
+   },
+   {
+    "name": "Fernando Olmedo",
+    "role": "hijo de Alberto Olmedo y acompañante de Rodrigo que falleció tras el accidente",
+    "evidence": {
+     "t": "30:38",
+     "quote": "También falleció, aunque unas horas más tarde, Fernando Olmedo, que llegó al hospital Evita Pueblo con fuertes traumatismos de tórax y abdomen."
+    }
+   },
+   {
+    "name": "Alfredo Pesquera",
+    "role": "conductor de la camioneta blanca involucrada en el choque, juzgado y absuelto",
+    "evidence": {
+     "t": "35:12",
+     "quote": "surgió un nombre que salía nacionalmente famoso a partir de ese momento, el de Alfredo Pesquera. Se trataba de un empresario [...] y esa madrugada del choque conducía la camioneta blanca"
+    }
+   },
+   {
+    "name": "Patricia Pacheco",
+    "role": "expareja de Rodrigo y testigo sobreviviente del choque junto a su hijo",
+    "evidence": {
+     "t": "30:06",
+     "quote": "según el relato de Pacheco, Rodrigo apretó el acelerador con el objetivo de alcanzar a la camioneta blanca. Ella viajaba en el asiento de copiloto"
+    }
+   },
+   {
+    "name": "Beatriz Olave",
+    "role": "madre de Rodrigo Bueno y querellante mediática contra Pesquera",
+    "evidence": {
+     "t": "36:13",
+     "quote": "Una de las más convencidas de que Pesquera había sido el responsable fue Beatriz Olave, la madre de Rodrigo"
+    }
+   },
+   {
+    "name": "José Luis Gozalo",
+    "role": "mánager y representante artístico de Rodrigo Bueno",
+    "evidence": {
+     "t": "05:16",
+     "quote": "su futuro manager, José Gonzalo lo vio bajar de un auto con un atuendo poco habitual en un músico de cuarteto."
+    }
+   },
+   {
+    "name": "Fernando Burlando",
+    "role": "abogado defensor de Alfredo Pesquera",
+    "evidence": {
+     "t": "37:16",
+     "quote": "También fue un triunfo para el abogado del acusado, Fernando Burlando, que ya forjaba una carrera en casos de alto impacto mediático."
+    }
+   },
+   {
+    "name": "María Cristina Díaz",
+    "role": "fiscal de juicio que acusó a Alfredo Pesquera",
+    "evidence": {
+     "t": "36:46",
+     "quote": "La fiscal María Cristina Díaz había pedido que fuera condenado a 13 años de prisión porque consideró que había cometido homicidio con dolo eventual"
+    }
+   },
+   {
+    "name": "Pablo Ceccarelli",
+    "role": "ex-CEO de Magenta Discos que denunció un presunto plan mafioso de asesinato",
+    "evidence": {
+     "t": "38:18",
+     "quote": "En 2022, el ex seo de magenta discos, Pablo Secarelli, puso en palabras la retorcida posibilidad de que no hubiese sido un accidente. sostuvo que Rodrigo fue asesinado"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Récord de 13 recitales consecutivos colmados en el estadio Luna Park (2000)",
+    "evidence": {
+     "t": "20:21",
+     "quote": "En una sucesión de Luna Parks, que originalmente iban a ser tres y que terminaron siendo 13, rompió su récord final."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Walter Olmos",
+    "relation": "Cantante catamarqueño apadrinado por Rodrigo y representado por su mismo mánager tras su consagración musical.",
+    "self_reference": true,
+    "evidence": {
+     "t": "11:29",
+     "quote": "Rodrigo invita a cantar a quien se perfilaría como su sucesor, Walter Olmos. Sobre él, vale destacar, ya hay un video en el canal."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática transcribe fonéticamente varios nombres: 'José Gonzalo' por José Luis Gozalo, 'Fernando Almedo' por Fernando Olmedo, 'Pablo Secarelli' por Pablo Ceccarelli, y 'Kirovski' por Kirovsky.",
+  "status": "resuelto",
+  "status_note": "El Tribunal Oral en lo Criminal N° 2 de Quilmes absolvió a Alfredo Pesquera al determinar que el choque fatal fue consecuencia de la imprudencia y velocidad del propio Rodrigo Bueno.",
+  "mentioned_people": [
+   {
+    "name": "Fernando de la Rúa",
+    "context": "Presidente argentino en funciones contrastado con la figura enérgica de Rodrigo."
+   },
+   {
+    "name": "Diego Armando Maradona",
+    "context": "Futbolista y amigo íntimo de Rodrigo a quien le dedicó 'La mano de Dios' y quien viajó a despedirlo en su velorio."
+   },
+   {
+    "name": "Carlos \"La Mona\" Jiménez",
+    "context": "Máximo exponente del cuarteto cordobés, amigo de la familia y mentor temprano de Rodrigo."
+   },
+   {
+    "name": "Marixa Balli",
+    "context": "Bailarina, actriz y expareja de Rodrigo en los años noventa."
+   },
+   {
+    "name": "Charly García",
+    "context": "Músico de rock a quien Rodrigo admiraba y visitó poco antes de morir."
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "Conductora de televisión en cuyos almuerzos Rodrigo se presentó repetidas veces."
+   },
+   {
+    "name": "Susana Giménez",
+    "context": "Conductora de televisión en cuyo programa Rodrigo fue entrevistado días antes de su muerte y que asistió a su velorio."
+   },
+   {
+    "name": "Jorge Guinzburg",
+    "context": "Conductor de La Biblia y el calefón, ciclo televisivo donde Rodrigo grabó su última entrevista antes del recital."
+   },
+   {
+    "name": "Manolo Quindimil",
+    "context": "Intendente de Lanús que cedió el edificio municipal para el velorio público de Rodrigo."
+   },
+   {
+    "name": "Daniel \"La Tota\" Santillán",
+    "context": "Presentador de la movida tropical que asistió a despedir a Rodrigo a su velatorio."
+   },
+   {
+    "name": "Carlos Gardel",
+    "context": "Cantor de tango fallecido trágicamente también un 24 de junio."
+   },
+   {
+    "name": "Miguel Ángel Graffigna",
+    "context": "Financista por cuyo homicidio en 2013 la justicia ordenó la detención de Alfredo Pesquera antes de suicidarse."
+   },
+   {
+    "name": "Ulises Bueno",
+    "context": "Hermano menor de Rodrigo que desarrolló una carrera solista en el cuarteto."
+   }
+  ]
+ }
+}

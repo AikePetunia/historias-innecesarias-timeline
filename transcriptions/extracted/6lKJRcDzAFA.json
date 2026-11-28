@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "video_id": "6lKJRcDzAFA",
+  "video_title": "Thomas Quick: El ASESINO que NUNCA asesinó",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4e1fb6ced9833459",
+  "transcript_words": 1306,
+  "seconds": 23.5,
+  "cost_usd_list": null,
+  "input_tokens": 4450,
+  "output_tokens": 2786,
+  "extracted_at": "2026-11-26T20:45:28"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso de Thomas Quick",
+  "category": "crimen",
+  "summary": "Internado en una institución psiquiátrica tras cometer un robo en 1991, Sture Bergwall comenzó a adjudicarse falsamente homicidios no resueltos para recibir atención y calmantes. La justicia sueca dio por válidas sus declaraciones y lo condenó por múltiples asesinatos sin pruebas materiales, hasta que una investigación periodística desmoronó el caso y expuso la negligencia judicial.",
+  "start": {
+   "value": "1991",
+   "precision": "año",
+   "evidence": {
+    "t": "01:00",
+    "quote": "En 1991 tomás intentó asaltar un banco disfrazado de papá noel y con un cuchillo en la mano pero lo detuvieron y lo enviaron a la cárcel."
+   }
+  },
+  "end": {
+   "value": "2013",
+   "precision": "año",
+   "evidence": {
+    "t": "06:05",
+    "quote": "Y si bien tomás salió en libertad en 2013 no recibió ningún tipo de indemnización porque básicamente se metió él solo en todo este quilombo."
+   }
+  },
+  "end_label": "liberación de Thomas Quick",
+  "places": [
+   {
+    "name": "Suecia",
+    "region": "",
+    "country": "Suecia",
+    "main": true
+   },
+   {
+    "name": "Noruega",
+    "region": "",
+    "country": "Noruega",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sture Ragnar Bergwall",
+    "role": "paciente psiquiátrico falsamente autoinculpado de decenas de asesinatos bajo el alias de Thomas Quick",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Tomás en realidad se da más tours ragnar ber walt y forma parte de una familia bastante disfuncional."
+    }
+   },
+   {
+    "name": "Johan Asplund",
+    "role": "niño desaparecido en Suecia cuya muerte se atribuyó falsamente Thomas Quick en su primera confesión",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Dijo que le había matado a johan apuntó un nene de 11 años que había desaparecido hace ya muchos muchos años."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso de Henry Lee Lucas",
+    "relation": "Asesino serial estadounidense que confesó falsamente cientos de crímenes no resueltos para obtener privilegios carcelarios.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:34",
+     "quote": "Aprovecho para recomendarles el documental de netflix de confesión killer si no me equivoco es el caso sobre henry li lu casi nada no quiero apoyarlo pero va más o menos por este lado."
+    }
+   }
+  ],
+  "doubts": "En el subtitulado automático, el nombre real de Thomas Quick figura deformado como 'tours ragnar ber walt' (Sture Ragnar Bergwall), y la víctima infantil Johan Asplund figura erróneamente como 'johan apuntó'.",
+  "status": "sin_resolver",
+  "status_note": "Thomas Quick fue absuelto y liberado en 2013, por lo que los asesinatos que había confesado quedaron sin esclarecer y ningún funcionario judicial o policial fue sancionado.",
+  "mentioned_people": [
+   {
+    "name": "Henry Lee Lucas",
+    "context": "criminal estadounidense mencionado al recomendar un documental sobre confesiones falsas"
+   }
+  ]
+ }
+}

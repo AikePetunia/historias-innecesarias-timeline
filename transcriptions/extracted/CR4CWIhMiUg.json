@@ -1,0 +1,358 @@
+{
+ "meta": {
+  "video_id": "CR4CWIhMiUg",
+  "video_title": "Historias Innecesarias: Nazis, el Retrato de una Dama y un aviso inmobiliario",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6e51fcc2a3b379c4",
+  "transcript_words": 3612,
+  "seconds": 52.2,
+  "cost_usd_list": 0.23613240000000002,
+  "input_tokens": 61471,
+  "output_tokens": 6345,
+  "extracted_at": "2026-11-26T19:26:25"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El cuadro robado por los nazis que apareció en un aviso inmobiliario de Mar del Plata",
+  "category": "crimen",
+  "summary": "En 2025, unos periodistas holandeses reconocieron en las fotos de una casa en venta en Mar del Plata el «Retrato de una dama», una obra de la colección del marchante judío Jacques Goudstikker que fue saqueada en Ámsterdam durante la ocupación nazi. El video sigue el recorrido del cuadro: la venta forzada impulsada por Göring, el banquero Alois Miedl y el financista de las SS Friedrich Kadgien, que lo trajo a la Argentina. Después cuenta los allanamientos, la entrega de la obra, el peritaje que resolvió quién la pintó y el reclamo de la heredera.",
+  "start": {
+   "value": "2025-08-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "13:51",
+    "quote": "El 25 de agosto de 2025, cuando el medio holandés publicó la investigación, la foto exacta donde se veía el cuadro había desaparecido del aviso"
+   }
+  },
+  "end": {
+   "value": "2026-01",
+   "precision": "mes",
+   "evidence": {
+    "t": "16:55",
+    "quote": "El veredicto llegó recién en enero de 2026 y fue contundente. El cuadro no era de Giuseppe Ghislandi."
+   }
+  },
+  "end_label": "peritaje de autoría",
+  "places": [
+   {
+    "name": "Barrio Parque Luro, Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Barrio La Florida, Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Vicente López",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Corte Suprema de Justicia de la Nación",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ámsterdam",
+    "region": "Holanda Septentrional",
+    "country": "Países Bajos",
+    "main": false
+   },
+   {
+    "name": "Castillo de Nyenrode",
+    "region": "Utrecht",
+    "country": "Países Bajos",
+    "main": false
+   },
+   {
+    "name": "Rotterdam",
+    "region": "Holanda Meridional",
+    "country": "Países Bajos",
+    "main": false
+   },
+   {
+    "name": "Falmouth",
+    "region": "Cornualles",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Carinhall",
+    "region": "Brandeburgo",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Museo Jeu de Paume, París",
+    "region": "Île-de-France",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Irún",
+    "region": "País Vasco",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Puerto de Bilbao",
+    "region": "País Vasco",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Copacabana, Río de Janeiro",
+    "region": "Río de Janeiro",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Mato Grosso",
+    "region": "Mato Grosso",
+    "country": "Brasil",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jacques Goudstikker",
+    "role": "marchante de arte judío holandés, dueño original de la colección saqueada; murió al huir de los nazis",
+    "evidence": {
+     "t": "01:02",
+     "quote": "el hombre que lo compró, lo amó y lo exhibió"
+    }
+   },
+   {
+    "name": "Dési von Halban",
+    "role": "esposa de Goudstikker, cantante de ópera austríaca, huyó con su hijo",
+    "evidence": {
+     "t": "02:03",
+     "quote": "se casó con Desi Bonalvan, una cantante de ópera austríaca"
+    }
+   },
+   {
+    "name": "Edo Goudstikker",
+    "role": "hijo de Jacques Goudstikker, sobrevivió a la huida",
+    "evidence": {
+     "t": "02:33",
+     "quote": "tuvieron un hijo, Edo"
+    }
+   },
+   {
+    "name": "Hermann Göring",
+    "role": "jerarca nazi que forzó la venta de la colección Goudstikker y se llevó unas 800 obras",
+    "evidence": {
+     "t": "05:37",
+     "quote": "Goring se llevó aproximadamente 800 obras a Alemania"
+    }
+   },
+   {
+    "name": "Alois Miedl",
+    "role": "banquero alemán que compró el resto de la colección y vendió el cuadro a Kadgien",
+    "evidence": {
+     "t": "05:37",
+     "quote": "el banquero alemán, Aloy Middle"
+    }
+   },
+   {
+    "name": "Friedrich Kadgien",
+    "role": "asesor financiero nazi y hombre de confianza de Göring que compró el cuadro y lo trajo a la Argentina",
+    "evidence": {
+     "t": "07:41",
+     "quote": "una serpiente de la peor calaña, Friedrich Katkin"
+    }
+   },
+   {
+    "name": "Patricia Kadgien",
+    "role": "hija de Kadgien, puso en venta la casa e imputada por encubrimiento agravado",
+    "evidence": {
+     "t": "13:20",
+     "quote": "Una de las hijas de Catgen, Patricia, había puesto en venta la casa familiar"
+    }
+   },
+   {
+    "name": "Juan Carlos Cortegoso",
+    "role": "esposo de Patricia Kadgien, imputado por encubrimiento agravado",
+    "evidence": {
+     "t": "14:54",
+     "quote": "Patricia Cgen y su esposo Juan Carlos Cortegoso quedaron bajo arresto domiciliario"
+    }
+   },
+   {
+    "name": "Peter Schouten",
+    "role": "corresponsal en Buenos Aires del Algemeen Dagblad, encontró el cartel de venta y el aviso",
+    "evidence": {
+     "t": "13:20",
+     "quote": "quien llegó a la publicación de la inmobiliaria fue Peter, que pasó por afuera de la casa"
+    }
+   },
+   {
+    "name": "Cyril Rosman",
+    "role": "periodista del Algemeen Dagblad que investigó el arte robado",
+    "evidence": {
+     "t": "12:50",
+     "quote": "Cyril Rossman, John Van Dutelar y Paters Hausten"
+    }
+   },
+   {
+    "name": "Carlos Martínez",
+    "role": "fiscal federal de Mar del Plata que abrió la investigación",
+    "evidence": {
+     "t": "13:51",
+     "quote": "alertaron al fiscal federal de Mar del Plata, Carlos Martínez, quien abrió una investigación"
+    }
+   },
+   {
+    "name": "Santiago Inchausti",
+    "role": "juez federal que puso la obra bajo custodia de la Corte Suprema",
+    "evidence": {
+     "t": "15:24",
+     "quote": "el juez federal Santiago Enchausti decidió que la obra quedara bajo custodia de la Corte Suprema"
+    }
+   },
+   {
+    "name": "Ángel Miguel Navarro",
+    "role": "perito de la Academia Nacional de Bellas Artes que determinó la autoría",
+    "evidence": {
+     "t": "16:25",
+     "quote": "dos peritos de la Academia Nacional de Bellas Artes, Ángel Miguel Navarro y Alejo Gabriel Loruso"
+    }
+   },
+   {
+    "name": "Alejo Gabriel Lo Russo",
+    "role": "perito de la Academia Nacional de Bellas Artes que determinó la autoría",
+    "evidence": {
+     "t": "16:25",
+     "quote": "Ángel Miguel Navarro y Alejo Gabriel Loruso"
+    }
+   },
+   {
+    "name": "Marei von Saher",
+    "role": "nuera de Goudstikker y única heredera, querellante que reclama la restitución",
+    "evidence": {
+     "t": "17:26",
+     "quote": "esa heredera se llama Maray Fonsaganger. Tiene 81 años y es la nuera de Jack Scutsticker"
+    }
+   },
+   {
+    "name": "Giacomo Ceruti",
+    "role": "pintor milanés «il Pitocchetto», autor real del cuadro según el peritaje",
+    "evidence": {
+     "t": "16:55",
+     "quote": "El verdadero autor era Giomo Antonio Melchior Cheruti y Pitocheto"
+    }
+   },
+   {
+    "name": "Giuseppe Ghislandi (Fra' Galgario)",
+    "role": "pintor de Bérgamo al que se atribuyó el cuadro durante décadas",
+    "evidence": {
+     "t": "10:13",
+     "quote": "Durante décadas el cuadro fue atribuido a Yuspe Guislandi, un pintor italiano nacido en Bérgamo"
+    }
+   },
+   {
+    "name": "Roberto Longhi",
+    "role": "historiador del arte que en 1927 atribuyó la obra a Ceruti",
+    "evidence": {
+     "t": "11:45",
+     "quote": "En 1927, el historiador del arte, Roberto Longy, lo atribuyó a Cheruti"
+    }
+   },
+   {
+    "name": "Mina Gregori",
+    "role": "especialista que en 1982 volvió a atribuir la obra a Ceruti",
+    "evidence": {
+     "t": "12:18",
+     "quote": "en 1982, la especialista Mina Gregory volvió a incorporarla al catálogo de Cheruti"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Valor estimado del cuadro: 250.000 euros (unos 425 millones de pesos argentinos)",
+    "evidence": {
+     "t": "17:26",
+     "quote": "estimó su valor de mercado, 250,000 € aproximadamente unos 425 millones de pesos argentinos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Restitución por los Países Bajos de 202 pinturas de la colección Goudstikker a Marei von Saher (2006)",
+    "evidence": {
+     "t": "18:26",
+     "quote": "El listado neerlandés aceptó restituirle 202 pinturas de la colección Hood Sticker"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Restitución de un retrato de Anthony van Dyck por una empresa alemana (2017)",
+    "evidence": {
+     "t": "18:26",
+     "quote": "En 2017 también logró que una empresa alemana le restituyera un retrato de Anthony Van Dick"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Nazis refugiados en la Argentina de posguerra",
+    "relation": "Kadgien llegó en 1951 a una Argentina que recibía a criminales nazis, se nacionalizó enseguida y nunca cambió de nombre",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:43",
+     "quote": "la Argentina de 1951 era un lugar hospitalario para hombres como Katgen, como ya vimos en otro video de este canal"
+    }
+   },
+   {
+    "subject": "Juicios de Núremberg (1945-1946)",
+    "relation": "a Göring lo juzgaron en Núremberg, mientras que Kadgien, que manejaba el botín, nunca fue señalado como criminal de guerra",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:42",
+     "quote": "mientras otros jerarcas nazis serán juzgados en Nuremberberg, incluido Goring, Caden fundó una empresa"
+    }
+   },
+   {
+    "subject": "Invasión alemana de los Países Bajos (mayo de 1940)",
+    "relation": "obligó a Goudstikker a huir, murió en el barco y su colección quedó a merced del saqueo nazi",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "El 10 de mayo de 1940, las tropas nazis invadieron los Países Bajos"
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice que Goudstikker nació en «1987». Como el video afirma que murió en 1940 a los 42 años, el año sería 1897. Dice que el inventario reunía «más de 14 obras» y después habla de «más de 100 piezas», pero también de que «más de 900 siguen desaparecidas», así que lo más probable es que haya unas 1.400 en total. Llama «Theodor Fisher» a la esposa de Miedl: el nombre no es seguro, pero no lo corrijo. El segundo periodista («John Van Dutelar») no se reconoce con seguridad. El tercero («Paters Hausten») sería Peter Schouten, corresponsal en Buenos Aires. Al barrio lo nombra como «Parque Lun» y «Parque Lubro»: debe ser Parque Luro. La empresa «Imauka AG» y los socios «Inffeld, Hupt» salen tal como los da el subtitulado. Dice que el cuadro es «del siglo XVIII» y también lo llama «barroco». En 1948 falta una palabra: Miedl habría pedido o logrado que le devolvieran 22 pinturas, aunque antes se hablaba de 13. La fecha de inicio es el día en que se publicó la investigación. El aviso y su hallazgo son de agosto de 2025, sin día exacto. Los nombres con tilde y la grafía de Goudstikker, Kadgien, Nyenrode, Bodegraven, Inchausti y von Saher están corregidos con conocimiento propio.",
+  "status": "en_curso",
+  "status_note": "Patricia Kadgien y su esposo están imputados por encubrimiento agravado. La obra está custodiada por la Corte Suprema y todavía no se resolvió si se restituye a la heredera, que ya fue aceptada como querellante.",
+  "mentioned_people": [
+   {
+    "name": "Adolf Hitler",
+    "context": "líder nazi, Miedl y Kadgien tenían vínculos con él"
+   },
+   {
+    "name": "Francisco Franco",
+    "context": "su régimen en España bloqueó la restitución de las obras llegadas a Bilbao"
+   },
+   {
+    "name": "Eugenio de Saboya",
+    "context": "coleccionista que buscaba obras de Ghislandi"
+   },
+   {
+    "name": "Sebastiano Bombelli",
+    "context": "retratista en cuyo taller de Venecia trabajó Ghislandi"
+   },
+   {
+    "name": "Anthony van Dyck",
+    "context": "autor de un retrato restituido a la heredera en 2017"
+   }
+  ]
+ }
+}

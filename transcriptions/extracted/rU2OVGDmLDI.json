@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "video_id": "rU2OVGDmLDI",
+  "video_title": "Historias Innecesarias: Perros...DEMASIADOS perros",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "62378c368787c129",
+  "transcript_words": 2976,
+  "seconds": 14.3,
+  "cost_usd_list": null,
+  "input_tokens": 6614,
+  "output_tokens": 1743,
+  "extracted_at": "2026-11-26T20:33:10"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Perros asilvestrados y sobrepoblación canina en Tierra del Fuego",
+  "category": "ciencia",
+  "summary": "El video repasa la historia evolutiva y domesticación del perro a partir del lobo, y cómo la intervención humana derivó en problemas de cría. A partir de allí, aborda la crisis ecológica y productiva en Tierra del Fuego provocada por el abandono y la proliferación de jaurías de perros asilvestrados.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En la edición de hoy vamos a hablar de algo que le gusta prácticamente a todo el mundo: los perritos. Vamos a ver de dónde vinieron estos simpáticos compañeros."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "18:00",
+    "quote": "Ahora es momento no solo de concientizar, sino de consensuar posibles soluciones, ya que mientras más tiempo pase, más grande y complicado será el problema."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Tierra del Fuego",
+    "region": "Tierra del Fuego",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Ushuaia",
+    "region": "Tierra del Fuego",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Río Grande",
+    "region": "Tierra del Fuego",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Tolhuin",
+    "region": "Tierra del Fuego",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Perros del fin del mundo",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Y el otro es un documental llamado Perros del fin del mundo, disponible gratuitamente en Cine.ar."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Animal (episodio Cánidos)",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Uno es el capítulo Cánidos de la serie Animal, que está disponible en Netflix."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Especies exóticas invasoras",
+    "relation": "Compara la problemática de los perros cimarrones con la invasión de castores en Tierra del Fuego tratada en una entrega previa del canal.",
+    "self_reference": true,
+    "evidence": {
+     "t": "08:18",
+     "quote": "Al igual que con el caso del castor mencionado en el video de especies exóticas invasoras, es un ejemplo perfecto de cómo una serie de malas decisiones humanas puede desencadenar un problema."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

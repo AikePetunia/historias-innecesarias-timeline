@@ -1,0 +1,38 @@
+/* Grafo y Subte: el dibujo ocupa lo que queda de la pantalla, así no hace falta scrollear la página para centrarlo
+   (la rueda sobre el dibujo mueve el dibujo, no la página). */
+body:has(.gwrap) .vshell { height: 100vh; height: 100dvh; min-height: 540px; grid-template-rows: auto minmax(0, 1fr); }
+body:has(.gwrap) .vmain { display: flex; flex-direction: column; min-height: 0; padding: 8px 10px 74px; }
+.vmain > .vcompact { flex: none; width: 100%; max-width: 1200px; margin: 0 auto 8px; }
+.vrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.vhead .vrow h1 { margin: 0; font-size: 1.5rem; }
+.vrow .dimsearch { flex: 1 1 280px; min-width: 0; position: relative; z-index: 4; }
+/* en Grafo y Subte el único recuento es la línea de estado: dos números distintos confundían */
+.dimsearch .msearch.isearch .sb-n { display: none; }
+.vsay { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 12px; margin-top: 6px; font-size: 13px; line-height: 1.45; color: var(--muted); }
+.vsay[hidden] { display: none; }
+.vhead .vsay p { margin: 0; max-width: 100ch; }
+.vsay summary { cursor: pointer; color: var(--link); font-weight: 700; }
+.vsay details[open] { flex-basis: 100%; }
+.vcompact #search-status { margin: 4px 2px 0; font-size: 13px; }
+.gwrap { position: relative; flex: 1; min-height: 320px; display: flex; flex-direction: column; }
+.gwrap > .vscroll { flex: 1 1 0; height: auto; min-height: 0; }
+
+.focus-btn { font: 700 13px/1 var(--f-body); color: var(--ink); background: var(--island); border: 1px solid var(--island-line); border-radius: 8px; padding: 9px 12px; display: inline-flex; align-items: center; gap: 7px; cursor: pointer; white-space: nowrap; }
+.focus-btn:hover { border-color: var(--accent); }
+.focus-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.focus-btn .out, .focus-btn[aria-pressed="true"] .in { display: none; }
+.focus-btn[aria-pressed="true"] .out { display: inline; }
+.gwrap > .focus-btn { position: absolute; z-index: 3; top: 10px; right: 10px; box-shadow: 0 4px 16px rgba(0,0,0,.18); }
+.tools .focus-btn, .map-tools .focus-btn { border-color: transparent; background: transparent; }
+@media (max-width: 900px) { .tools .focus-label { display: none; } }
+
+/* --- vista completa --- */
+html.focus-view :is(.vbar, .brand) { display: none; }
+html.focus-view body { overflow: hidden; }
+html.focus-view body:has(.gwrap) .vshell { min-height: 0; grid-template-rows: minmax(0, 1fr); }
+html.focus-view body:has(.gwrap) .vmain { padding: 8px; }
+html.focus-view .vcompact :is(h1, .vsay) { display: none; }
+/* mapa */
+html.focus-view .map-root { position: fixed; inset: 0; z-index: 22; margin: 0; border: 0; border-radius: 0; height: 100vh !important; height: 100dvh !important; }
+/* línea del tiempo: quedan el dibujo, los botones de zoom y el panel de la historia elegida */
+html.focus-view body:has(#board) :is(.searchbox, .viewnav, .filters, .legend, .hint) { display: none; }

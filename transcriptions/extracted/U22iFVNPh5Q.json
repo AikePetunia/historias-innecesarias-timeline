@@ -1,0 +1,145 @@
+{
+ "meta": {
+  "video_id": "U22iFVNPh5Q",
+  "video_title": "Historias Innecesarias: Prohibicionismo y drogas",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1d2ffccb954612dd",
+  "transcript_words": 10179,
+  "seconds": 20.2,
+  "cost_usd_list": null,
+  "input_tokens": 15685,
+  "output_tokens": 2526,
+  "extracted_at": "2026-11-26T20:39:43"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Prohibicionismo y drogas",
+  "category": "politica",
+  "summary": "Análisis sobre los efectos biológicos de diversas sustancias psicoactivas, tanto legales como ilegales, y la evolución histórica de las políticas prohibicionistas. Se examinan las consecuencias sanitarias y sociales de la guerra contra las drogas y los modelos alternativos basados en la reducción de daños.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "vamos a ver cómo funcionan algunas drogas en nuestro organismo y en segundo lugar vamos a conocer nuestra relación con las drogas y qué tal está funcionando eso del prohibicionismo."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "54:49",
+    "quote": "muchos países apostaron al enfoque de salud por sobre el de seguridad y tuvieron efectos positivos."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jean Nicot",
+    "role": "Embajador francés que popularizó comercialmente el tabaco en Europa en el siglo XVI",
+    "evidence": {
+     "t": "07:09",
+     "quote": "el embajador francés en lisboa joan nicot de ahí la palabra nicotina propuso que el tabaco tenía poderes sanadores de todo tipo."
+    }
+   },
+   {
+    "name": "John Rolfe",
+    "role": "Pionero del primer cultivo comercial de tabaco en Virginia",
+    "evidence": {
+     "t": "07:09",
+     "quote": "en 1612 se hizo el primer cultivo comercial en virginia en eeuu a cargo de john rawls que llevó a inglaterra una producción de 18.000 kilos de tabaco."
+    }
+   },
+   {
+    "name": "Leo Sternbach",
+    "role": "Químico que sintetizó las primeras benzodiacepinas",
+    "evidence": {
+     "t": "13:22",
+     "quote": "en 1930 el químico le oster march sintetizó unas pinturas entre las que se encontraban las primeras benzodiacepinas."
+    }
+   },
+   {
+    "name": "Carl Koller",
+    "role": "Médico oftalmólogo que experimentó con las propiedades anestésicas de la cocaína",
+    "evidence": {
+     "t": "23:08",
+     "quote": "card köhler y esto es un poco fuerte experimento aplicándose una solución de cocaína en el ojo y procedió a pincharse lo con alfileres."
+    }
+   },
+   {
+    "name": "Sigmund Freud",
+    "role": "Médico que investigó y promovió los efectos terapéuticos de la cocaína a fines del siglo XIX",
+    "evidence": {
+     "t": "23:08",
+     "quote": "en 1884 freud publicó un documento en el que describía los efectos de la cocaína que él había experimentado hablaba de euforia y que le permitía trabajar durante largas horas."
+    }
+   },
+   {
+    "name": "Francisco Pizarro",
+    "role": "Conquistador español que documentó el uso de la hoja de coca en el Imperio inca",
+    "evidence": {
+     "t": "22:37",
+     "quote": "cuando el conquistador español francisco pizarro se encontró con el imperio inca en 1530 descubrió que las hojas de coca eran un componente crucial de la estructura social."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Un libro sobre drogas (El Gato y La Caja)",
+    "evidence": {
+     "t": "00:30",
+     "quote": "esto está todo basado en evidencia más específicamente en el libro un libro sobre drogas del gato y la caja."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Historia del cannabis",
+    "relation": "Video previo del canal donde se aborda la cronología y efectos de los componentes del cannabis.",
+    "self_reference": true,
+    "evidence": {
+     "t": "16:27",
+     "quote": "el cannabis su historia ya le conté en otro vídeo así que no vamos a profundizar en esa cronología te invito a ver ese vídeo si no lo viste."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe erróneamente varios nombres propios: 'joan nicot' por Jean Nicot, 'john rawls' por John Rolfe, 'le oster march' por Leo Sternbach y 'card köhler' por Carl Koller.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "René Favaloro",
+    "context": "Mencionado por apoyar la creencia errónea de que una copa de vino diaria es cardiosaludable"
+   },
+   {
+    "name": "Theodore Roosevelt",
+    "context": "Presidente estadounidense a quien un obispo persuadió para no regular el opio en Filipinas"
+   },
+   {
+    "name": "Al Capone",
+    "context": "Líder mafioso mencionado como símbolo del crimen organizado nacido de la ley seca"
+   },
+   {
+    "name": "Richard Nixon",
+    "context": "Presidente estadounidense que declaró formalmente la guerra contra las drogas en 1971"
+   }
+  ]
+ }
+}

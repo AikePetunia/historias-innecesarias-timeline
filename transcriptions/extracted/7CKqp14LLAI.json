@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "7CKqp14LLAI",
+  "video_title": "Harold McCluskey, el hombre ATÓMICO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f17b43743cd7947e",
+  "transcript_words": 1043,
+  "seconds": 18.7,
+  "cost_usd_list": null,
+  "input_tokens": 4169,
+  "output_tokens": 2118,
+  "extracted_at": "2026-11-26T20:51:29"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Harold McCluskey, el hombre atómico",
+  "category": "catastrofe",
+  "summary": "En 1976, un operario del complejo nuclear Hanford sufrió una explosión química y absorbió una dosis extrema de radiación por americio. Aislado bajo un estricto protocolo médico experimental, logró sobrevivir contra todo pronóstico y continuó con su vida con el apodo de «el hombre atómico» hasta fallecer años después por una afección cardíaca preexistente.",
+  "start": {
+   "value": "1976",
+   "precision": "año",
+   "evidence": {
+    "t": "00:30",
+    "quote": "En 1976 los empleados de este complejo nuclear habían entrado en una huelga que duró unos cinco meses aproximadamente."
+   }
+  },
+  "end": {
+   "value": "1987",
+   "precision": "año",
+   "evidence": {
+    "t": "04:04",
+    "quote": "Harold murió en 1987 a raíz de una insuficiencia cardíaca, un problema de la arteria coronaria que ya tenía desde antes del accidente."
+   }
+  },
+  "end_label": "fallecimiento de Harold McCluskey",
+  "places": [
+   {
+    "name": "Complejo nuclear Hanford",
+    "region": "Washington",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Harold McCluskey",
+    "role": "técnico nuclear afectado por la explosión y la dosis masiva de radiación",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Entre ellos estaba Harold McCluskey, que era el encargado de bombear ese ácido nítrico a través de la capa de resina."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Proyecto Manhattan y bombardeo atómico de Nagasaki (1945)",
+    "relation": "El complejo Hanford se creó en 1943 dentro del Proyecto Manhattan para producir el plutonio utilizado en la bomba arrojada sobre Nagasaki.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Fue parte del proyecto Manhattan y fue creado en 1943 para producir el plutonio que necesitan las bombas atómicas... y de la bomba que cayó en Nagasaki."
+    }
+   }
+  ],
+  "doubts": "El estado de Washington no se menciona en la transcripción (solo se indica que el complejo nuclear Hanford se ubica a orillas del río Columbia en Estados Unidos). Hacia el final del video hay varias tomas falsas y comentarios sobre la cuarentena por COVID-19.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

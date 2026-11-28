@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "video_id": "KjZydBxlHMk",
+  "video_title": "Historias Innecesarias: Trillizos sin saberlo",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c92f6925738948dd",
+  "transcript_words": 865,
+  "seconds": 22.1,
+  "cost_usd_list": null,
+  "input_tokens": 3602,
+  "output_tokens": 1116,
+  "extracted_at": "2026-11-26T21:54:56"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los trillizos separados al nacer sin saberlo",
+  "category": "ciencia",
+  "summary": "Robert Shafran, Edward Galland y David Kellman descubrieron que eran trillizos después de que dos de ellos se reencontraran en la universidad. Su separación al nacer había sido parte de un estudio sobre naturaleza y crianza, realizado sin informar a las familias adoptivas; los registros permanecen en gran medida restringidos.",
+  "start": {
+   "value": "1980",
+   "precision": "año",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Robert Bobby ya Frank nació en 1961 [...] y se fue al Sullivan County Community a cursar su primer año"
+   }
+  },
+  "end": {
+   "value": "2018",
+   "precision": "año",
+   "evidence": {
+    "t": "03:34",
+    "quote": "En el 2018 se estrenó una película que cuenta este caso"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Sullivan County Community College",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Universidad de Yale",
+    "region": "Connecticut",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Robert Shafran",
+    "role": "uno de los trillizos, quien encontró a su hermano Edward en la universidad",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Robert Bobby [...] nació en 1961"
+    }
+   },
+   {
+    "name": "Edward Galland",
+    "role": "uno de los trillizos; se reencontró con Robert y luego murió por suicidio",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Bobby y Eddie se volvieron inseparables"
+    }
+   },
+   {
+    "name": "David Kellman",
+    "role": "tercer trillizo, que se comunicó con Robert y Edward tras verlos en los medios",
+    "evidence": {
+     "t": "00:30",
+     "quote": "un chico llamado David Kelman que decía ser hermano de ellos"
+    }
+   },
+   {
+    "name": "Peter Neubauer",
+    "role": "psicoanalista que dirigió el estudio de separación de hermanos",
+    "evidence": {
+     "t": "01:00",
+     "quote": "un experimento dirigido por un psicoanalista llamado Peter Neubauer"
+    }
+   },
+   {
+    "name": "Natacha Josefa Weeks",
+    "role": "asistente de Peter Neubauer en el estudio",
+    "evidence": {
+     "t": "01:00",
+     "quote": "y su asistente Natacha Josefa Weeks"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Three Identical Strangers (2018)",
+    "evidence": {
+     "t": "03:34",
+     "quote": "En el 2018 se estrenó una película que cuenta este caso: Tres extraños idénticos"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Estudio de sífilis de Tuskegee",
+    "relation": "Se menciona como ejemplo de investigaciones científicas poco éticas de la misma época que contextualizan el estudio de los trillizos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:00",
+     "quote": "el experimento Tuskegee [...] mediante engaños no curaron a 600 infectados de sífilis"
+    }
+   },
+   {
+    "subject": "Experimento de la cárcel de Stanford",
+    "relation": "Se cita como otro estudio de los años sesenta cuyos daños y abusos ilustran el contexto de la investigación sobre los trillizos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:00",
+     "quote": "el experimento de la cárcel de Stanford"
+    }
+   }
+  ],
+  "doubts": "El apellido de Robert aparece deformado como «Frank» en la transcripción; se identifica como Robert Shafran. El video no da el año exacto del reencuentro: el comienzo se ubica en el primer año universitario, alrededor de 1980, tomando como referencia que nació en 1961 y que tenía 34 años en 1995. La fecha de cierre de 2018 corresponde al estreno de la película y no resuelve el acceso a los archivos, que sigue restringido.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

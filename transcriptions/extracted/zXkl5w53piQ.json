@@ -1,0 +1,176 @@
+{
+ "meta": {
+  "video_id": "zXkl5w53piQ",
+  "video_title": "Historias Innecesarias: La (NO)Cárcel de Caseros",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5e035178f61f04dd",
+  "transcript_words": 2661,
+  "seconds": 32.9,
+  "cost_usd_list": null,
+  "input_tokens": 6370,
+  "output_tokens": 4626,
+  "extracted_at": "2026-11-26T20:36:27"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "La cárcel de Caseros",
+  "category": "historia",
+  "summary": "Recorrido histórico por la cárcel de Caseros, desde sus inicios a fines del siglo XIX y su inauguración durante la última dictadura militar hasta su clausura definitiva en el año 2000. Describe las deplorables condiciones de detención, los violentos motines y el fenómeno de los «pitufos», presos que utilizaban las cañerías internas para desplazarse por el edificio.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "vamos a hablar de la cárcel de caseros un lugar que era todo lo contrario a lo que en teoría debería ser una cárcel."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "16:52",
+    "quote": "hace más de 15 años que la ex cárcel está en estado de total abandono pero aun de pie."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Cárcel de Caseros, Parque Patricios",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Marcos Paz",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Rubén Alberto de la Torre",
+    "role": "Recluso en Caseros que circulaba por las cañerías internas del penal",
+    "evidence": {
+     "t": "09:42",
+     "quote": "un preso que se desplazó por esas cañerías en alguna ocasión para ir a visitar a algún amigo a otro pabellón fue nada más y nada menos que rubén alberto beto de la torre."
+    }
+   },
+   {
+    "name": "Marcelo Brandán Juárez",
+    "role": "Líder de la banda de los Doce Apóstoles y cabecilla del motín en Caseros en 1996",
+    "evidence": {
+     "t": "12:16",
+     "quote": "exigían que regresaran a su pabellón a marcelo brandán juárez el líder de la banda que había sido separado del resto."
+    }
+   },
+   {
+    "name": "Guillermo Cóppola",
+    "role": "Recluso en Caseros durante 1996 en una causa por presunto narcotráfico",
+    "evidence": {
+     "t": "12:46",
+     "quote": "en ese mismo año 1996 guillermo cóppola estuvo preso en caseros fue encerrado por una causa que lo señalaba como el presunto líder de una banda narco."
+    }
+   },
+   {
+    "name": "Luis Valor",
+    "role": "Recluso alojado en la cárcel de Caseros",
+    "evidence": {
+     "t": "13:17",
+     "quote": "otro preso que pasó por caseros fue el gordo valor."
+    }
+   },
+   {
+    "name": "Carlos Luzi",
+    "role": "Último director de la cárcel de Caseros",
+    "evidence": {
+     "t": "14:17",
+     "quote": "el 9 de agosto del 2000 carlos luzi el último director de la cárcel de caseros le entregó las llaves de la cárcel a patricia bullrich."
+    }
+   },
+   {
+    "name": "Patricia Bullrich",
+    "role": "Secretaria de Política Criminal que encabezó el acto de clausura del penal",
+    "evidence": {
+     "t": "14:17",
+     "quote": "le entregó las llaves de la cárcel a patricia bullrich en ese entonces secretaria de política criminal del gobierno de fernando de la rúa para simbolizar el cierre definitivo."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Tumberos (2002)",
+    "evidence": {
+     "t": "14:49",
+     "quote": "al año siguiente aprovechando el reciente vaciado se grabó la serie tumberos."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Pabellón 86 (2007)",
+    "evidence": {
+     "t": "14:49",
+     "quote": "y no fue la única en 2007 se grabó pabellón 86."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "El marginal (2016)",
+    "evidence": {
+     "t": "14:49",
+     "quote": "y en 2016 el marginal."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Motín de Sierra Chica (1996)",
+    "relation": "Los integrantes de la banda de los Doce Apóstoles fueron trasladados a Caseros tras este motín y dos meses después realizaron una nueva toma de rehenes allí",
+    "self_reference": true,
+    "evidence": {
+     "t": "11:46",
+     "quote": "en marzo de 1996 se produjo el motín de sierra chica a manos de los conocidos como los doce apóstoles si no conoces esa historia te invito a ver el vídeo."
+    }
+   },
+   {
+    "subject": "Robo al Banco Río de Acassuso (2006)",
+    "relation": "Beto de la Torre, uno de los autores del asalto, había estado preso previamente en Caseros y utilizaba el conducto de cañerías",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:42",
+     "quote": "beto de la torre el miembro de la banda que asaltó el banco río en 2006."
+    }
+   }
+  ],
+  "doubts": "El subtítulo automático transcribe 'carlos saad health' en lugar del arquitecto Carlos Altgelt, y 'seisa' en lugar del penal de Ezeiza.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "José Evaristo Uriburu",
+    "context": "Presidente argentino durante la inauguración del correccional de menores en 1898"
+   },
+   {
+    "name": "Juan Carlos Onganía",
+    "context": "Presidente de facto que retomó las obras del nuevo complejo penitenciario en 1969"
+   },
+   {
+    "name": "Diego Maradona",
+    "context": "Intentó visitar a Guillermo Cóppola en la cárcel pero no le permitieron el ingreso"
+   },
+   {
+    "name": "Fernando de la Rúa",
+    "context": "Presidente argentino en funciones cuando se resolvió el cierre definitivo del penal en el 2000"
+   }
+  ]
+ }
+}

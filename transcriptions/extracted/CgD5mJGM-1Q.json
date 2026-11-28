@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "video_id": "CgD5mJGM-1Q",
+  "video_title": "Los VIDAL: ABDUCCIÓN extraterrestre o TELETRANSPORTACIÓN?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f1a622dfb709e9fa",
+  "transcript_words": 1366,
+  "seconds": 20.3,
+  "cost_usd_list": null,
+  "input_tokens": 4483,
+  "output_tokens": 2439,
+  "extracted_at": "2026-11-26T20:43:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso de la familia Vidal",
+  "category": "curiosidad",
+  "summary": "En 1968 se popularizó en Argentina la historia de un matrimonio que supuestamente se teletransportó en su auto desde una ruta bonaerense hasta México tras atravesar una extraña niebla. El misterio alimentó durante décadas la ufología local hasta que se descubrió el origen real del relato.",
+  "start": {
+   "value": "1968-05",
+   "precision": "mes",
+   "evidence": {
+    "t": "04:35",
+    "quote": "Pocos meses después de este supuesto hecho, que fue en mayo del 68."
+   }
+  },
+  "end": {
+   "value": "1996",
+   "precision": "año",
+   "evidence": {
+    "t": "04:35",
+    "quote": "Recién 28 años después... el periodista Alejandro Agostinelli sacó a la luz un dato bastante, bastante interesante que había descubierto: al parecer toda esta historia había sido inventada."
+   }
+  },
+  "end_label": "revelación de la farsa",
+  "places": [
+   {
+    "name": "Ruta entre Chascomús y Maipú",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Gerardo Vidal",
+    "role": "supuesto protagonista de la teletransportación",
+    "evidence": {
+     "t": "01:00",
+     "quote": "La familia Vidal, que estaba compuesta por Gerardo Vidal y su mujer Raffo de Vidal, habían decidido ir a una reunión en Chascomús."
+    }
+   },
+   {
+    "name": "Raffo de Vidal",
+    "role": "esposa de Gerardo Vidal en el relato del suceso",
+    "evidence": {
+     "t": "01:00",
+     "quote": "La familia Vidal, que estaba compuesta por Gerardo Vidal y su mujer Raffo de Vidal."
+    }
+   },
+   {
+    "name": "Alejandro Agostinelli",
+    "role": "periodista que investigó y desmintió el caso",
+    "evidence": {
+     "t": "04:35",
+     "quote": "El periodista Alejandro Agostinelli sacó a la luz un dato bastante, bastante interesante que había descubierto: al parecer toda esta historia había sido inventada."
+    }
+   },
+   {
+    "name": "Aníbal Uset",
+    "role": "director de cine e ideólogo de la historia falsa",
+    "evidence": {
+     "t": "05:37",
+     "quote": "El director de la película, Aníbal Uset, dijo que tardó tanto en desmentirlo... porque se hizo tan grande y tan conocido que no sabía cómo frenarlo."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Che, OVNI (1968)",
+    "evidence": {
+     "t": "06:07",
+     "quote": "Este vídeo surge de un hilo de Twitter que no mencionaba ni por asomo la película Che, OVNI; simplemente la historia de la familia Vidal."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Inocente, inocente",
+    "relation": "Programa televisivo de cámaras ocultas que recreó la premisa de la teletransportación en auto para hacerle una broma a famosos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:07",
+     "quote": "Incluso en esta historia se basaron algunos programas que hacían bromas a famosos como Inocente, inocente, donde una de las víctimas fue Catherine Fulop."
+    }
+   }
+  ],
+  "doubts": "El año de cierre (1996) surge de calcular los 28 años posteriores a 1968 que indica el narrador, ya que no se pronuncia la fecha exacta de la publicación de Agostinelli.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Catherine Fulop",
+    "context": "Actriz que fue víctima de una cámara oculta inspirada en esta leyenda urbana."
+   }
+  ]
+ }
+}

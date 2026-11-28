@@ -1,0 +1,43 @@
+/* Barra de búsqueda y filtros (search.js) del mapa y del índice. */
+.msearch[hidden] { display: none; }
+.msearch .searchbox { position: absolute; z-index: 4; top: 10px; left: 50%; transform: translateX(-50%); width: min(560px, calc(100% - 20px)); display: flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 6px 0 12px; background: var(--island); border: 1px solid var(--island-line); border-radius: 12px; }
+.msearch .searchbox:focus-within { border-color: var(--accent); }
+.msearch .lupa { color: var(--muted); flex: none; }
+.msearch input#search { flex: 1; min-width: 60px; border: 0; outline: 0; background: transparent; color: var(--ink); font: 500 15px var(--f-body); }
+.msearch .sb-chips { display: contents; }
+.msearch .sb-chip { all: unset; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; max-width: 130px; padding: 4px 8px; font-size: 12px; border: 1px solid var(--island-line); border-radius: 999px; background: var(--grid); color: var(--ink); }
+.msearch .sb-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.msearch .sb-chip:focus-visible, .msearch .sb-filters:focus-visible, .msearch .chip:focus-visible, .msearch .link-btn:focus-visible { outline: 2px solid var(--accent); }
+.msearch .sb-n { font-size: 12px; color: var(--muted); }
+.msearch .sb-filters { all: unset; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; padding: 8px 10px; border-radius: 8px; font: 700 13px var(--f-body); color: var(--ink); }
+.msearch .sb-filters:hover { background: var(--grid); }
+.msearch .count { background: var(--accent); color: var(--on-accent); border-radius: 999px; font-size: 11px; padding: 2px 6px; }
+.msearch .count[hidden] { display: none; }
+.msearch .filters { position: absolute; z-index: 5; top: 62px; left: 50%; transform: translateX(-50%); width: min(560px, calc(100% - 20px)); max-height: calc(100% - 74px); overflow: auto; padding: 14px; background: var(--island); color: var(--ink); border: 1px solid var(--island-line); border-radius: 12px; box-shadow: 0 10px 40px rgba(0,0,0,.35); }
+.msearch .filters[hidden] { display: none; }
+.msearch #filters-body { display: grid; gap: 14px; }
+.msearch fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; min-width: 0; }
+.msearch legend { font: 800 13px/1 var(--f-display); margin-bottom: 8px; padding: 0; }
+.msearch .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.msearch .chip { all: unset; cursor: pointer; display: inline-flex; gap: 6px; align-items: center; padding: 6px 10px; font: 600 13px var(--f-body); border: 1.5px solid var(--island-line); border-radius: 999px; }
+.msearch .chip[aria-pressed="true"] { border-color: var(--ink); background: var(--grid); }
+.msearch .chip:disabled { opacity: .4; cursor: default; }
+.msearch .chip .sw { width: 10px; height: 10px; border-radius: 50%; }
+.msearch .chip .n { color: var(--muted); font-weight: 400; }
+.msearch .chip .cine { font: 700 10px/1 var(--f-body); background: var(--sel); color: #1E1E24; padding: 3px 5px; border-radius: 3px; }
+.msearch .unsolved-sw { width: 10px; height: 10px; background: var(--c-crimen); border-radius: 2px; }
+.msearch .check { display: flex; gap: 8px; align-items: center; font-size: 13px; cursor: pointer; }
+.msearch .select { width: 100%; height: 34px; padding: 0 8px; font: 600 13px var(--f-body); color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 7px; }
+.msearch .filters-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--island-line); padding-top: 10px; font-size: 13px; color: var(--muted); }
+.msearch .link-btn { all: unset; cursor: pointer; color: var(--link); font-weight: 600; }
+@media (max-width: 640px) { .msearch .searchbox .lbl { display: none; } }
+.msearch.isearch .searchbox { position: static; transform: none; width: 100%; flex-wrap: wrap; }
+.msearch.isearch .filters { top: calc(100% + 6px); left: 0; transform: none; width: 100%; max-height: 65vh; }
+.msearch.isearch { position: relative; z-index: 4; }
+.msearch .sb-clear { flex: none; width: 28px; height: 28px; padding: 0; border: 0; border-radius: 50%; background: var(--grid); color: var(--ink); font-size: 13px; cursor: pointer; }
+.msearch .sb-clear:hover { background: var(--island-line); }
+.msearch .sb-clear:focus-visible { outline: 2px solid var(--accent); }
+.msearch .sb-clear[hidden] { display: none; }
+.msearch.isearch input::-webkit-search-cancel-button { display: none; }
+/* En celular, con los filtros abiertos, los botones fijos de abajo los taparían. */
+@media (max-width: 640px) { body:has(.isearch .filters:not([hidden])) :is(.brand, .vzoom) { display: none; } }

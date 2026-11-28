@@ -1,0 +1,128 @@
+{
+ "meta": {
+  "video_id": "Yf-7jgjgFYw",
+  "video_title": "Historias Innecesarias: Claudia Mijangos \"La Hiena de Queretaro\"",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8a8ea21a0740bb24",
+  "transcript_words": 1982,
+  "seconds": 17.4,
+  "cost_usd_list": null,
+  "input_tokens": 5617,
+  "output_tokens": 2310,
+  "extracted_at": "2026-11-26T20:14:27"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Claudia Mijangos, «La hiena de Querétaro»",
+  "category": "crimen",
+  "summary": "En la madrugada del 24 de abril de 1989, una mujer en Querétaro asesinó brutalmente a sus tres hijos en su casa tras sufrir un severo brote psicótico. Diagnosticada con problemas neurológicos y psiquiátricos, fue declarada penalmente inimputable y recluida en un pabellón psiquiátrico durante tres décadas.",
+  "start": {
+   "value": "1989-04-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:36",
+    "quote": "Eran alrededor de las 5 de la mañana cuando entró al cuarto de su hijo menor, Alfredo Antonio, de apenas 6 años. Lo atacó brutalmente mientras dormía."
+   }
+  },
+  "end": {
+   "value": "2019-04-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "09:45",
+    "quote": "El 24 de abril de 2019, Claudia Mijangos recuperó su libertad ya con 63 años."
+   }
+  },
+  "end_label": "liberación",
+  "places": [
+   {
+    "name": "Querétaro",
+    "region": "Querétaro",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Mazatlán",
+    "region": "Sinaloa",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Centro Femenil de Readaptación Social de Tepepan",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Claudia Mijangos",
+    "role": "autora del triple filicidio, declarada inimputable",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Esta es la historia de Claudia Mijangos, la mujer que Querétaro recordaría para siempre como la llena."
+    }
+   },
+   {
+    "name": "Alfredo Castaños Gutiérrez",
+    "role": "exesposo de Claudia Mijangos y padre de los niños asesinados",
+    "evidence": {
+     "t": "00:30",
+     "quote": "A los 19 años conoció a Alfredo Castaños Gutiérrez y 2 años después se casaron y se mudaron a Querétaro."
+    }
+   },
+   {
+    "name": "Alfredo Antonio Castaños Mijangos",
+    "role": "víctima, hijo menor de 6 años",
+    "evidence": {
+     "t": "04:36",
+     "quote": "Eran alrededor de las 5 de la mañana cuando entró al cuarto de su hijo menor, Alfredo Antonio, de apenas 6 años."
+    }
+   },
+   {
+    "name": "Claudia María Castaños Mijangos",
+    "role": "víctima, hija mayor de 11 años",
+    "evidence": {
+     "t": "05:07",
+     "quote": "esos gritos despertaron a su hermana mayor, Claudia María, de 11 años, que corrió rápidamente a la habitación."
+    }
+   },
+   {
+    "name": "Ana Belén Castaños Mijangos",
+    "role": "víctima, hija de 9 años",
+    "evidence": {
+     "t": "05:07",
+     "quote": "En medio de esa escena de horror, Claudia fue al cuarto de Ana Belén de 9 años. La atacó con un solo golpe certero en el pecho."
+    }
+   },
+   {
+    "name": "Padre Ramón",
+    "role": "sacerdote del colegio y expareja u obsesión sentimental de Claudia Mijangos",
+    "evidence": {
+     "t": "01:32",
+     "quote": "En ese contexto, Claudia conoció al padre Ramón, un joven sacerdote de la escuela. La conexión entre ambos se volvió evidente para quienes los rodeaban."
+    }
+   },
+   {
+    "name": "Verónica Vázquez",
+    "role": "amiga de Claudia Mijangos que descubrió los cuerpos y llamó a la policía",
+    "evidence": {
+     "t": "06:07",
+     "quote": "A las 8 de la mañana y tal como había prometido, Verónica Vázquez llegó a la casa... Al notar que la puerta estaba entreabierta, decidió entrar."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado automático transcribe recurrentemente 'la hiena' como 'la llena'.",
+  "status": "resuelto",
+  "status_note": "Claudia Mijangos fue declarada penalmente inimputable por un brote psicótico y cumplió la medida de seguridad de 30 años de internamiento psiquiátrico hasta 2019.",
+  "mentioned_people": [
+   {
+    "name": "Jorge Becerril",
+    "context": "cronista televisivo mexicano cuyo audio de archivo sobre la liberación de Mijangos se reproduce brevemente."
+   }
+  ]
+ }
+}

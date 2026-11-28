@@ -1,0 +1,212 @@
+{
+ "meta": {
+  "video_id": "UdR6h4IBJwY",
+  "video_title": "Historias Innecesarias: Cecilia Strzyzowski - Caso Completo",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5b6a3c27c8e1b3b1",
+  "transcript_words": 4904,
+  "seconds": 25.3,
+  "cost_usd_list": null,
+  "input_tokens": 9163,
+  "output_tokens": 3543,
+  "extracted_at": "2026-11-26T20:28:27"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Cecilia Strzyzowski",
+  "category": "crimen",
+  "summary": "En junio de 2023, la joven Cecilia Strzyzowski desapareció en Resistencia luego de ingresar a la casa de sus suegros, los influyentes dirigentes piqueteros oficialistas Emerenciano Sena y Marcela Acuña. La investigación reveló un plan para asesinarla y calcinar su cuerpo en un campo familiar, lo que provocó una crisis política provincial y la detención de su pareja y colaboradores.",
+  "start": {
+   "value": "2023-06-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:35",
+    "quote": "Por la mañana del 2 de junio de 2023 se dirigieron en la misma camioneta Toyota Hilux Blanca hasta lo de sus suegros para el otro día ir a Corrientes."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "26:13",
+    "quote": "Hasta el momento de la publicación de este video el Ministerio Público continúa reuniendo evidencias y unificando pruebas para elevar a juicio lo antes posible."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Resistencia",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Barranqueras",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Cecilia Strzyzowski",
+    "role": "víctima de femicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Cecilia Marlen Strzyzowski de 28 años desapareció a principios de junio de 2023 en Chaco, Argentina."
+    }
+   },
+   {
+    "name": "César Sena",
+    "role": "esposo de la víctima y principal acusado de femicidio",
+    "evidence": {
+     "t": "13:22",
+     "quote": "Se imputó a César Sena por homicidio triplemente agravado por el vínculo, por el concurso premeditado de dos o más personas y por haberse realizado en un contexto de violencia de género."
+    }
+   },
+   {
+    "name": "Emerenciano Sena",
+    "role": "líder piquetero chaqueño, padre de César e imputado por el crimen",
+    "evidence": {
+     "t": "08:45",
+     "quote": "Esa misma noche se detuvo a Emerenciano Sena, a Marcela Acuña y a una colaboradora de ellos acusada de borrar las evidencias."
+    }
+   },
+   {
+    "name": "Marcela Acuña",
+    "role": "dirigente política, madre de César e imputada por el crimen",
+    "evidence": {
+     "t": "13:22",
+     "quote": "A Marcela Acuña y a Emerenciano Sena por homicidio agravado en calidad de coautores."
+    }
+   },
+   {
+    "name": "Gloria Romero",
+    "role": "madre de Cecilia Strzyzowski",
+    "evidence": {
+     "t": "05:05",
+     "quote": "El 6 de junio Gloria fue hacia la comisaría quinta de Resistencia y realizó la denuncia."
+    }
+   },
+   {
+    "name": "Gustavo Obregón",
+    "role": "colaborador de los Sena, imputado por encubrimiento agravado",
+    "evidence": {
+     "t": "15:57",
+     "quote": "Obregón, uno de los detenidos, se quebró. Luego de declarar por algunas horas reveló el lugar donde según él César Sena había arrojado los restos calcinados de Cecilia."
+    }
+   },
+   {
+    "name": "Fabiana Cecilia González",
+    "role": "colaboradora de los Sena, imputada por encubrimiento agravado",
+    "evidence": {
+     "t": "08:45",
+     "quote": "Una colaboradora de ellos acusada de borrar las evidencias, Fabiana Cecilia González."
+    }
+   },
+   {
+    "name": "Gustavo Melgarejo",
+    "role": "casero del campo de los Sena, imputado por encubrimiento agravado",
+    "evidence": {
+     "t": "11:20",
+     "quote": "Declararon Gustavo Melgarejo, el casero de la chanchera de los Sena, y Griselda Reynoso, su esposa."
+    }
+   },
+   {
+    "name": "Griselda Reynoso",
+    "role": "esposa del casero del campo, imputada por encubrimiento agravado",
+    "evidence": {
+     "t": "18:01",
+     "quote": "Gustavo Melgarejo, el casero, junto a su esposa Reynoso se encargaron de mantener el fuego durante días y lograr la reducción de los restos de Cecilia."
+    }
+   },
+   {
+    "name": "Jorge Cáceres Olivera",
+    "role": "fiscal de temática de género e integrante del Equipo Fiscal Especial",
+    "evidence": {
+     "t": "09:15",
+     "quote": "El fiscal en temática de género en turno Jorge Cáceres Olivera dio a conocer la orden de captura nacional e internacional de César Sena."
+    }
+   },
+   {
+    "name": "Jorge Gómez",
+    "role": "fiscal integrante del Equipo Fiscal Especial",
+    "evidence": {
+     "t": "27:15",
+     "quote": "El equipo fiscal especial conformado inicialmente por Jorge Gómez, Nelia Velázquez y Jorge Cáceres Olivera."
+    }
+   },
+   {
+    "name": "Nelia Velázquez",
+    "role": "fiscal integrante del Equipo Fiscal Especial",
+    "evidence": {
+     "t": "27:15",
+     "quote": "El equipo fiscal especial conformado inicialmente por Jorge Gómez, Nelia Velázquez y Jorge Cáceres Olivera."
+    }
+   },
+   {
+    "name": "Juan Díaz",
+    "role": "primer abogado defensor de César Sena y allegados (renunció a la defensa)",
+    "evidence": {
+     "t": "11:20",
+     "quote": "Al día siguiente el abogado que defendía a César Sena, Fabiana González y Gustavo Obregón presentó su renuncia por elementos de pruebas que le impedían seguir ejerciendo eficazmente la defensa."
+    }
+   },
+   {
+    "name": "Fernando Burlando",
+    "role": "abogado de la querella en representación de la familia de Cecilia",
+    "evidence": {
+     "t": "14:25",
+     "quote": "Dos figuras penales importantes se sumaron al equipo de abogados de la familia de Cecilia: Fernando Burlando y Miguel Ángel Pierri."
+    }
+   },
+   {
+    "name": "Miguel Ángel Pierri",
+    "role": "abogado de la querella en representación de la familia de Cecilia",
+    "evidence": {
+     "t": "14:25",
+     "quote": "Dos figuras penales importantes se sumaron al equipo de abogados de la familia de Cecilia: Fernando Burlando y Miguel Ángel Pierri."
+    }
+   },
+   {
+    "name": "Ricardo Osuna",
+    "role": "abogado defensor de la familia Sena",
+    "evidence": {
+     "t": "26:13",
+     "quote": "Ricardo Osuna, quien coordina las defensas de los tres Sena, afirmó que en todo el expediente no hay una sola prueba que incrimine a Emerenciano ni a Marcela."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Sueños Compartidos",
+    "relation": "Emerenciano Sena se alió originalmente con el plan Sueños Compartidos de Sergio Schoklender para ocupar terrenos en Resistencia antes de disputar el control a tiros.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:00",
+     "quote": "Lo hizo uniendo sus fuerzas, la de la organización Emerenciano, junto a las de la cooperativa Sueños Compartidos de Sergio Schoklender, pero luego de un malentendido no tan aclarado terminaron discutiendo."
+    }
+   }
+  ],
+  "doubts": "En la transcripción, el apellido del abogado defensor Ricardo Osuna fue transcripto fonéticamente como 'Ricardo zna'. El primer abogado defensor es nombrado en la transcripción simplemente como 'Díaz', identificado públicamente como Juan Díaz.",
+  "status": "en_curso",
+  "status_note": "Al momento de publicación del video, los acusados estaban detenidos con prisión preventiva a la espera de la elevación a juicio por jurados.",
+  "mentioned_people": [
+   {
+    "name": "Jorge Capitanich",
+    "context": "gobernador de Chaco en funciones durante el hecho y vinculado políticamente a los Sena"
+   },
+   {
+    "name": "Roy Nikisch",
+    "context": "exgobernador radical de Chaco, mencionado por la cesión original de tierras al movimiento de Sena"
+   },
+   {
+    "name": "Sergio Schoklender",
+    "context": "apoderado de Sueños Compartidos, mencionado por su alianza inicial con Emerenciano Sena"
+   }
+  ]
+ }
+}

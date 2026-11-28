@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "video_id": "eJmZreYM-fE",
+  "video_title": "Historias Innecesarias: COCA-COLA y la NAVIDAD",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "632192307cd168a5",
+  "transcript_words": 1460,
+  "seconds": 18.2,
+  "cost_usd_list": null,
+  "input_tokens": 4692,
+  "output_tokens": 2167,
+  "extracted_at": "2026-11-26T20:54:41"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Coca-Cola y la Navidad",
+  "category": "curiosidad",
+  "summary": "El video repasa el surgimiento de Coca-Cola a partir de los intentos de su creador herido de guerra por calmar su adicción a la morfina. Además, desmiente el mito de que la compañía inventó la figura de Papá Noel, explicando cómo sus campañas publicitarias de la década de 1930 terminaron popularizando su imagen moderna.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:30",
+    "quote": "vamos a ver la historia de cocacola y cómo está unida con navidad."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "07:58",
+    "quote": "en resumen cocacola no inventó a papá noel pero claramente lo popularizó."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Georgia",
+    "region": "Georgia",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "John Stith Pemberton",
+    "role": "farmacéutico, veterano de guerra y creador de la fórmula original de Coca-Cola",
+    "evidence": {
+     "t": "00:30",
+     "quote": "este es jon state perberto nació en georgia en 1831 a los 19 obtuvo su título de médico y se convirtió en un reconocido químico."
+    }
+   },
+   {
+    "name": "Charles Pemberton",
+    "role": "hijo de John Pemberton que disputó los derechos de la marca tras la muerte de su padre",
+    "evidence": {
+     "t": "04:04",
+     "quote": "los socios y el hijo de pemberton comenzaron a luchar por el nombre de la marca [...] charles se terminó haciendo adicto al opio."
+    }
+   },
+   {
+    "name": "Frank Robinson",
+    "role": "contador de Pemberton que sugirió el nombre comercial Coca-Cola",
+    "evidence": {
+     "t": "03:34",
+     "quote": "este nombre lo inventó el contador de pemberton frank robinson basándose en los dos ingredientes principales de la bebida."
+    }
+   },
+   {
+    "name": "Asa Candler",
+    "role": "farmacéutico y socio que adquirió el control total de Coca-Cola e impulsó su expansión comercial",
+    "evidence": {
+     "t": "04:04",
+     "quote": "finalmente su socio y farmacéutico asa candler resolvió el conflicto comprando las participaciones de la marca hasta que tuvo el control total."
+    }
+   },
+   {
+    "name": "Haddon Sundblom",
+    "role": "ilustrador contratado por Coca-Cola en 1930 para diseñar las campañas navideñas de Papá Noel",
+    "evidence": {
+     "t": "06:56",
+     "quote": "recurrieron a un ilustrador llamado haddon sundblom que creó una serie de dibujos que unían a coca-cola con papá noel."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado transcribe erróneamente el nombre de John Stith Pemberton como 'jon state perberto'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "San Nicolás",
+    "context": "monje histórico cuya figura dio origen con el tiempo al personaje de Papá Noel"
+   }
+  ]
+ }
+}

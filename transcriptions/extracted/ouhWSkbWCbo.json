@@ -1,0 +1,196 @@
+{
+ "meta": {
+  "video_id": "ouhWSkbWCbo",
+  "video_title": "Historias Innecesarias: Caso Claudia Schaefer - Fernando Farre",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3a2bdc373a442c47",
+  "transcript_words": 4308,
+  "seconds": 33.7,
+  "cost_usd_list": null,
+  "input_tokens": 8455,
+  "output_tokens": 4250,
+  "extracted_at": "2026-11-26T20:31:25"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Femicidio de Claudia Schaefer por Fernando Farré",
+  "category": "crimen",
+  "summary": "Durante un encuentro para acordar la división de bienes tras su separación, el empresario Fernando Farré asesinó a su expareja Claudia Schaefer de 74 puñaladas en una casa de un barrio cerrado. A pesar de los intentos de su defensa por declararlo inimputable alegando emoción violenta, un jurado popular lo declaró culpable y recibió la pena de prisión perpetua.",
+  "start": {
+   "value": "2015-08-21",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:43",
+    "quote": "El 21 de agosto de 2015 Schaefer y Farré acordaron encontrarse en la casa del country Martindale que usaban los fines de semana en Pilar."
+   }
+  },
+  "end": {
+   "value": "2017",
+   "precision": "año",
+   "evidence": {
+    "t": "11:49",
+    "quote": "El proceso judicial contra Fernando comenzó el 29 de mayo de 2017 en los tribunales de San Isidro a cargo del juez coordinador Esteban Andrejin."
+   }
+  },
+  "end_label": "condena a prisión perpetua",
+  "places": [
+   {
+    "name": "Country Martindale, Pilar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Isidro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Claudia Schaefer",
+    "role": "víctima del femicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Estoy hablando del asesinato de Claudia Schaefer a manos de Fernando Farré."
+    }
+   },
+   {
+    "name": "Fernando Farré",
+    "role": "femicida condenado a prisión perpetua",
+    "evidence": {
+     "t": "16:30",
+     "quote": "Finalmente el Tribunal de Casación de la Provincia de Buenos Aires condenó a penas de prisión perpetua a Fernando Farré."
+    }
+   },
+   {
+    "name": "Nenina Castro",
+    "role": "madre de Fernando Farré, presente en la casa durante el crimen",
+    "evidence": {
+     "t": "06:43",
+     "quote": "Ese día Farré se presentó con su madre, Nenina Castro, y su abogada Mariana Gallego, quien lo asistió durante el divorcio."
+    }
+   },
+   {
+    "name": "Mariana Gallego",
+    "role": "abogada de divorcio de Farré presente durante el ataque",
+    "evidence": {
+     "t": "09:15",
+     "quote": "Esa nueva versión formó parte del testimonio de Mariana Gallego, la primera abogada de Farré, quien estaba a cargo de su divorcio."
+    }
+   },
+   {
+    "name": "Carolina Carballido",
+    "role": "fiscal especializada en violencia de género a cargo de la causa",
+    "evidence": {
+     "t": "09:45",
+     "quote": "La fiscal Carolina Carballido aseguró que Fernando Farré tenía planeado asesinar a su mujer e incluso había preparado de antemano qué iba a utilizar para hacerlo."
+    }
+   },
+   {
+    "name": "Gustavo Álvarez",
+    "role": "primer abogado defensor de Farré que renunció a los pocos días",
+    "evidence": {
+     "t": "10:16",
+     "quote": "El abogado Gustavo Álvarez, quien defendía a Farré, puso en duda su continuidad al decir 'no sé si lo voy a seguir defendiendo después de lo que vi'. A los días presentó su renuncia."
+    }
+   },
+   {
+    "name": "Adrián Tenca",
+    "role": "abogado defensor de Farré durante el juicio",
+    "evidence": {
+     "t": "10:48",
+     "quote": "El empresario contrató a Adrián Tenca, el mismo letrado que defendió a Jorge Mangeri en el caso de Ángeles Rawson."
+    }
+   },
+   {
+    "name": "Esteban Andrejin",
+    "role": "juez coordinador del juicio por jurados en San Isidro",
+    "evidence": {
+     "t": "11:49",
+     "quote": "El proceso judicial contra Fernando comenzó el 29 de mayo de 2017 en los tribunales de San Isidro a cargo del juez coordinador Esteban Andrejin."
+    }
+   },
+   {
+    "name": "Enrique De Rosa",
+    "role": "psiquiatra forense propuesto por la defensa de Farré",
+    "evidence": {
+     "t": "11:19",
+     "quote": "Así fue como Tenca citó como testigo al psiquiatra forense Enrique De Rosa, quien declaró que si bien corresponde al jurado determinarlo, para él Farré no comprendía lo que hacía."
+    }
+   },
+   {
+    "name": "Ana María Rothman",
+    "role": "psicóloga de la pareja que declaró en el juicio",
+    "evidence": {
+     "t": "12:51",
+     "quote": "Hizo su aporte en declaración la psicóloga de la pareja, Ana María Rothman, los había atendido entre marzo y julio de 2015."
+    }
+   },
+   {
+    "name": "Sandra Schaefer",
+    "role": "hermana de Claudia Schaefer que asumió la custodia de los hijos",
+    "evidence": {
+     "t": "18:32",
+     "quote": "Sandra es la hermana de Claudia y es quien se hizo cargo de los tres hijos de la pareja."
+    }
+   },
+   {
+    "name": "Ignacio Pardo",
+    "role": "compañero de prisión de Farré al que Farré denunció por extorsión y complot",
+    "evidence": {
+     "t": "22:38",
+     "quote": "Ahí fue cuando entró en escena Ignacio Pardo, más conocido como Naco Goldfinger, un preso detenido que muchos años atrás era el saxofonista de Los Fabulosos Cadillacs."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Ángeles Rawson (2013)",
+    "relation": "Adrián Tenca fue contratado por Farré tras haber sido el abogado defensor del femicida Jorge Mangeri en el juicio por el crimen de Ángeles Rawson.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:48",
+     "quote": "El empresario contrató a Adrián Tenca, el mismo letrado que defendió a Jorge Mangeri en el caso de Ángeles Rawson cuando Miguel Ángel Pierri renunció a la representación."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma el apellido del juez Esteban Andrejin como 'esteban andrew hill' [11:49] y 'esteban andrés gene' [17:02]. El apodo 'Naco' de Ignacio Pardo aparece censurado como '[ __ ]' [22:38]. El video no explicita el día exacto del veredicto del jurado ni de la confirmación de Casación, solo la fecha de inicio del juicio oral (29 de mayo de 2017).",
+  "status": "resuelto",
+  "status_note": "Fernando Farré fue condenado por veredicto unánime de un jurado popular a prisión perpetua por homicidio doblemente agravado por el vínculo y femicidio.",
+  "mentioned_people": [
+   {
+    "name": "Jorge Mangeri",
+    "context": "Femicida de Ángeles Rawson mencionado por haber sido defendido por el abogado Adrián Tenca."
+   },
+   {
+    "name": "Miguel Ángel Pierri",
+    "context": "Abogado mencionado como antecesor de Adrián Tenca en la defensa de Jorge Mangeri."
+   },
+   {
+    "name": "Julio César Grassi",
+    "context": "Sacerdote condenado que comparte pabellón con Farré en el penal de Campana."
+   },
+   {
+    "name": "Rodrigo 'La Hiena' Barrios",
+    "context": "Exboxeador condenado que comparte pabellón con Farré en el penal de Campana."
+   },
+   {
+    "name": "Lady Gaga",
+    "context": "Celebridad internacional con la que Farré solía mostrarse fotografiado."
+   },
+   {
+    "name": "David Bowie",
+    "context": "Músico internacional con el que Farré solía exhibir fotos en su época corporativa."
+   },
+   {
+    "name": "Paris Hilton",
+    "context": "Celebridad con quien Farré tenía fotos públicas en eventos del jet set."
+   }
+  ]
+ }
+}

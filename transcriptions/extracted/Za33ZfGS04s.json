@@ -1,0 +1,91 @@
+{
+ "meta": {
+  "video_id": "Za33ZfGS04s",
+  "video_title": "Historias Innecesarias: Victor Lustig",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "346aafb89277fe90",
+  "transcript_words": 1310,
+  "seconds": 17.9,
+  "cost_usd_list": null,
+  "input_tokens": 4149,
+  "output_tokens": 908,
+  "extracted_at": "2026-11-26T21:55:44"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Victor Lustig, el estafador que vendió la Torre Eiffel",
+  "category": "crimen",
+  "summary": "Victor Lustig fue un estafador internacional que engañó a víctimas con una supuesta máquina para copiar dinero, fraudes financieros y billetes falsos. En París logró vender la Torre Eiffel como chatarra y luego repitió la estafa, antes de ser detenido en Estados Unidos y enviado a prisión.",
+  "start": {
+   "value": "1925",
+   "precision": "año",
+   "evidence": {
+    "t": "02:31",
+    "quote": "En el 1925 Víctor lee en el diario que la Torre Eiffel se estaba deteriorando."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "París",
+    "region": "",
+    "country": "Francia",
+    "main": true
+   },
+   {
+    "name": "Times Square",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Alcatraz",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Victor Lustig",
+    "role": "estafador que organizó la venta fraudulenta de la Torre Eiffel y otros engaños",
+    "evidence": {
+     "t": "03:01",
+     "quote": "Víctor se presenta ante ellos como el director de algún ministerio."
+    }
+   },
+   {
+    "name": "André Poisson",
+    "role": "chatarrero engañado en la primera venta fraudulenta de la Torre Eiffel",
+    "evidence": {
+     "t": "03:31",
+     "quote": "El estafado iba a ser André Poisson, el más inseguro de todos."
+    }
+   },
+   {
+    "name": "Al Capone",
+    "role": "objetivo de un engaño de Lustig y luego benefactor involuntario",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Víctor Lustig le propone al Capone invertir 50 mil dólares en un pequeño negocio."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción contiene errores notorios en nombres y palabras: se interpreta «Víctor Lustig» y «André Poisson» por el contexto. El año de la estafa aparece como «1900 25», entendido como 1925.",
+  "status": "resuelto",
+  "status_note": "El video dice que Lustig se declaró culpable y fue enviado a Alcatraz.",
+  "mentioned_people": []
+ }
+}

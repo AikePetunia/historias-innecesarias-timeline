@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "video_id": "vnPJkbSIAnI",
+  "video_title": "Historias Innecesarias: La tamalera de la Portales",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d53ac8b3a4cd09a1",
+  "transcript_words": 1488,
+  "seconds": 17.7,
+  "cost_usd_list": null,
+  "input_tokens": 4791,
+  "output_tokens": 2435,
+  "extracted_at": "2026-11-26T20:19:34"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La tamalera de la Portales",
+  "category": "crimen",
+  "summary": "En julio de 1971, María Trinidad Ramírez asesinó y descuartizó a su esposo luego de constantes maltratos hacia sus hijos. El hallazgo de los restos en bolsas desató el pánico y dio origen a una famosa leyenda urbana mexicana.",
+  "start": {
+   "value": "1971-07-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "17 de julio de 1971 Ciudad de México María Trinidad Ramírez poblano conocida en su Colonia como la tamalera se prepara para otra jornada de venta de tamales."
+   }
+  },
+  "end": {
+   "value": "1971-07-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:44",
+    "quote": "El 30 de julio de 1971 María Trinidad fue sentenciada a 40 años de prisión acusada de homicidio, violación de la Ley General sobre inhumación y profanación de cadáver."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Colonia Portales, Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Colonia Justo Sierra, Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Penal de Santa Martha Acatitla",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "María Trinidad Ramírez Poblano",
+    "role": "autora del homicidio de su esposo",
+    "evidence": {
+     "t": "00:00",
+     "quote": "María Trinidad Ramírez poblano conocida en su Colonia como la tamalera se prepara para otra jornada de venta de tamales."
+    }
+   },
+   {
+    "name": "Pablo Díaz Ramírez",
+    "role": "víctima y esposo de María Trinidad",
+    "evidence": {
+     "t": "00:32",
+     "quote": "vivía en la calle pirineos 15 bis en la colonia Portales junto a su esposo Pablo Díaz Ramírez de 53 años y sus hijos."
+    }
+   },
+   {
+    "name": "Enrique Márquez Barajas",
+    "role": "médico legista a cargo de la autopsia",
+    "evidence": {
+     "t": "02:06",
+     "quote": "El doctor Enrique Márquez Barajas médico legista declararía más tarde solo así se explica la poca sangre en los restos mortales."
+    }
+   },
+   {
+    "name": "Oscar Lozano González",
+    "role": "médico legista",
+    "evidence": {
+     "t": "05:43",
+     "quote": "Los médicos legistas Enrique Márquez Barajas y Oscar losano González realizaron la autopsia en el servicio médico forense del Distrito Federal."
+    }
+   },
+   {
+    "name": "Gonzalo Balderas",
+    "role": "detective a cargo de la investigación",
+    "evidence": {
+     "t": "04:43",
+     "quote": "No sabía Quiénes éramos ni qué hacíamos diría más tarde el detective Gonzalo valderas."
+    }
+   },
+   {
+    "name": "Esperanza Hernández Mejía",
+    "role": "vecina que halló el costal con los restos",
+    "evidence": {
+     "t": "03:40",
+     "quote": "Esperanza Hernández Mejía dueña de la casa 508 de Sur 71a encontró el costal al principio creyó que contenía pollos muertos."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "La Tamalera (1993) de Víctimas del Doctor Cerebro",
+    "evidence": {
+     "t": "07:45",
+     "quote": "En 1993 la banda de escalas víctimas del doctor cerebro lanzó la canción La Tamalera inspirada en su caso."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "El alimento del miedo (1994)",
+    "evidence": {
+     "t": "08:20",
+     "quote": "Juan López Moctezuma llevó la historia a la gran pantalla con la película El alimento del miedo."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Mujeres asesinas (2008)",
+    "evidence": {
+     "t": "08:50",
+     "quote": "Años más tarde en 2008 también se representó este caso en un episodio de la serie de televisión Mujeres asesinas."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "En [08:20] el subtítulo transcribe 'ella A4' en lugar de 'En el año 1994' antes del nombre del director Juan López Moctezuma.",
+  "status": "resuelto",
+  "status_note": "María Trinidad Ramírez confesó el homicidio y fue condenada en julio de 1971 a 40 años de prisión; salió en libertad tras cumplir 20 años.",
+  "mentioned_people": [
+   {
+    "name": "Juan López Moctezuma",
+    "context": "director de la película de 1994 inspirada en el caso"
+   },
+   {
+    "name": "Mario Reséndiz Pacheco",
+    "context": "yerno de la acusada, investigado como posible cómplice"
+   },
+   {
+    "name": "Pedro Martínez Ramírez",
+    "context": "hijo de la acusada, investigado como posible cómplice"
+   }
+  ]
+ }
+}

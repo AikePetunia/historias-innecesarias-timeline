@@ -1,0 +1,79 @@
+---
+import Base from "../layouts/Base.astro";
+import "../styles/timeline.css";
+import data from "../data/stories.json";
+import ViewNav from "../components/ViewNav.astro";
+import Brand from "../components/Brand.astro";
+import ThemeToggle from "../components/ThemeToggle.astro";
+import FocusButton from "../components/FocusButton.astro";
+import "../styles/views.css";
+
+const { counts } = data;
+const home = new URL("/", Astro.site ?? Astro.url).toString();
+const jsonld = [
+  {
+    "@context": "https://schema.org", "@type": "WebSite", name: "Historias Innecesarias, en el tiempo", url: home, inLanguage: "es-AR",
+    description: "Línea del tiempo hecha por fans de las historias del canal de YouTube Historias Innecesarias, ordenadas por la fecha en que pasaron los hechos.",
+    potentialAction: { "@type": "SearchAction", target: { "@type": "EntryPoint", urlTemplate: `${home}?q={search_term_string}` }, "query-input": "required name=search_term_string" },
+  },
+  {
+    "@context": "https://schema.org", "@type": "Dataset", name: "Cronología de Historias Innecesarias", url: home, inLanguage: "es",
+    description: `Fechas, lugares, personas y conexiones de ${counts.included} historias narradas en el canal Historias Innecesarias, extraídas de los subtítulos de cada video.`,
+    isAccessibleForFree: true, creator: { "@type": "Organization", name: "Fans de Historias Innecesarias" },
+  },
+];
+---
+<Base
+  title="Cronología de Historias Innecesarias"
+  description={`Las historias del canal Historias Innecesarias ordenadas por la fecha en que pasaron, con sus conexiones. ${counts.included} de ${counts.channel} videos.`}
+  jsonld={jsonld}
+>
+  <canvas id="board" tabindex="0" aria-label="Línea del tiempo. Arrastrá para moverte, usá la rueda o pellizcá para hacer zoom. También podés usar el índice."></canvas>
+
+  <Brand title />
+
+  <ViewNav current="linea" floating />
+
+  <div class="island tools" role="toolbar" aria-label="Vista">
+    <button class="btn icon" id="zoom-out" aria-label="Alejar" title="Alejar"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21M7.5 10.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="btn icon" id="zoom-in" aria-label="Acercar" title="Acercar"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+    <button class="btn" id="fit" title="Ver todo"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Ver todo</span></button>
+    <span class="sep"></span>
+    <FocusButton />
+    <ThemeToggle class="btn icon" />
+  </div>
+
+  <div class="island searchbox" role="search">
+    <svg class="lupa" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <div class="sb-chips" id="sb-chips"></div>
+    <input id="search" type="search" placeholder="Buscar por título o año" autocomplete="off" enterkeyhint="search" aria-label="Buscar por título o año" />
+    <span class="sb-n" id="search-n" hidden></span>
+    <button class="sb-filters" id="filters-btn" aria-expanded="false" aria-controls="filters" title="Agregar filtros">
+      <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="lbl">Filtros</span> <span class="count" id="filters-count" hidden>0</span>
+    </button>
+  </div>
+  <div class="perf" id="perf" hidden></div>
+
+  <div class="island filters" id="filters" hidden role="dialog" aria-label="Filtros">
+    <div id="filters-body"></div>
+  </div>
+
+  <div class="hint" id="hint">arrastrá para moverte · rueda o pellizco para hacer zoom · tocá una miniatura</div>
+
+  <aside class="panel" id="panel" hidden aria-live="polite"></aside>
+
+  <div class="island legend" id="legend" aria-label="Tipos de conexión">
+  <div><svg width="34" height="10" aria-hidden="true"><line x1="1" y1="5" x2="29" y2="5" stroke="var(--accent)" stroke-width="3"></line><path d="M25 1 L32 5 L25 9" fill="none" stroke="var(--accent)" stroke-width="2"></path></svg>Una llevó a la otra</div>
+  <div><svg width="34" height="10" aria-hidden="true"><line x1="1" y1="5" x2="33" y2="5" stroke="var(--accent)" stroke-width="2.2" stroke-dasharray="9 5"></line></svg>Misma persona</div>
+  <div><svg width="34" height="10" aria-hidden="true"><line x1="1" y1="5" x2="33" y2="5" stroke="var(--accent)" stroke-width="2" stroke-dasharray="3 5"></line></svg>Mismo momento</div>
+  </div>
+
+  <noscript>
+    <p style="padding: 6rem 1rem">La línea del tiempo necesita JavaScript. Podés ver el <a href="/historias/">listado de historias</a>.</p>
+  </noscript>
+
+  <script>
+    import "../scripts/timeline.js";
+  </script>
+</Base>

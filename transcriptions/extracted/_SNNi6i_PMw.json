@@ -1,0 +1,169 @@
+{
+ "meta": {
+  "video_id": "_SNNi6i_PMw",
+  "video_title": "Historias Innecesarias: La Masacre de Flores",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e86a72b9078640bf",
+  "transcript_words": 4381,
+  "seconds": 17.6,
+  "cost_usd_list": null,
+  "input_tokens": 8337,
+  "output_tokens": 2174,
+  "extracted_at": "2026-11-26T20:17:56"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La Masacre de Flores",
+  "category": "crimen",
+  "summary": "Fructuoso Álvarez González incendió la vivienda de la familia Bagnato en el barrio porteño de Flores debido a un conflicto financiero, provocando la muerte de casi todos sus ocupantes. El único sobreviviente, Matías Bagnato, enfrentó durante casi tres décadas la inoperancia judicial y las constantes amenazas del asesino hasta su fallecimiento en prisión.",
+  "start": {
+   "value": "1994-02-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "desde aquel 17 de febrero de 1994 habló sin parar de la llamada masacre de flores"
+   }
+  },
+  "end": {
+   "value": "2023-04-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "21:27",
+    "quote": "Pero el 30 de abril de 2023, unos meses después de que fructuoso haya vuelto a pedir la libertad condicional, murió fructuoso Álvarez González."
+   }
+  },
+  "end_label": "muerte del condenado",
+  "places": [
+   {
+    "name": "Flores",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Tortuguitas",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "España",
+    "region": "",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Matías Bagnato",
+    "role": "Único sobreviviente de la masacre e impulsor del reclamo de justicia",
+    "evidence": {
+     "t": "00:00",
+     "quote": "hay un mes entero en la vida de Matías bañ que se borró por completo pasaron 30 años y sigue sin recordarlo"
+    }
+   },
+   {
+    "name": "Fructuoso Álvarez González",
+    "role": "Autor del quíntuple homicidio e incendio intencional",
+    "evidence": {
+     "t": "00:30",
+     "quote": "la policía detuvo al perpetrador del incendio un exso de su padre llamado fructuoso Álvarez González"
+    }
+   },
+   {
+    "name": "José Bagnato",
+    "role": "Víctima de la masacre, padre de Matías y exsocio de Álvarez González",
+    "evidence": {
+     "t": "01:01",
+     "quote": "la familia bañ estaba compuesta por José bañ y Alicia plaza y sus tres hijos Matías Fernando y Alejandro"
+    }
+   },
+   {
+    "name": "Alicia Plaza",
+    "role": "Víctima de la masacre y madre de Matías",
+    "evidence": {
+     "t": "01:01",
+     "quote": "la familia bañ estaba compuesta por José bañ y Alicia plaza y sus tres hijos Matías Fernando y Alejandro"
+    }
+   },
+   {
+    "name": "Fernando Bagnato",
+    "role": "Víctima de la masacre y hermano de Matías",
+    "evidence": {
+     "t": "01:01",
+     "quote": "la familia bañ estaba compuesta por José bañ y Alicia plaza y sus tres hijos Matías Fernando y Alejandro"
+    }
+   },
+   {
+    "name": "Alejandro Bagnato",
+    "role": "Víctima de la masacre y hermano menor de Matías",
+    "evidence": {
+     "t": "01:01",
+     "quote": "la familia bañ estaba compuesta por José bañ y Alicia plaza y sus tres hijos Matías Fernando y Alejandro"
+    }
+   },
+   {
+    "name": "Nicolás Borda",
+    "role": "Víctima de la masacre y amigo de 11 años de Alejandro",
+    "evidence": {
+     "t": "05:39",
+     "quote": "Alejandro el menor pidió invitar a un amigo a casa llamado Nicolás borda de 11 años"
+    }
+   },
+   {
+    "name": "Norma Calzaretta",
+    "role": "Abuela de Matías, víctima de abusos y amenazas previas del asesino",
+    "evidence": {
+     "t": "02:32",
+     "quote": "llamó a la suegra de su exsocio Norma calzaretta la mujer abuela materna de Matías"
+    }
+   },
+   {
+    "name": "Norberto Corda",
+    "role": "Vecino testigo que alertó a Matías durante el incendio",
+    "evidence": {
+     "t": "06:41",
+     "quote": "ahí vio un vecino Norberto corda que había sido testigo de todo tirate prendió fuego la casa le gritó el hombre"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Proyecto de ficción de Juan José Campanella",
+    "evidence": {
+     "t": "23:00",
+     "quote": "en 2024 se supo que Juan José campanela llevará este hecho a la ficción"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Gran Hermano (tercera edición, 2002)",
+    "relation": "Matías Bagnato participó en el certamen televisivo para visibilizar el reclamo de justicia por el asesinato de su familia",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:20",
+     "quote": "en 2002 participó en el famoso reality show gran hermano en su tercera edición en ese entonces tenía 24 años y quedó en cuarto lugar"
+    }
+   }
+  ],
+  "doubts": "La transcripción transcribe el apellido Bagnato erróneamente como «bañ», «bañasco» o «banato». Fue corregido a Bagnato según la ortografía del caso judicial real.",
+  "status": "resuelto",
+  "status_note": "Fructuoso Álvarez González fue condenado a prisión perpetua en 1995 y falleció encarcelado en abril de 2023.",
+  "mentioned_people": [
+   {
+    "name": "Juan José Campanella",
+    "context": "Cineasta que adaptará la historia en un proyecto audiovisual"
+   }
+  ]
+ }
+}

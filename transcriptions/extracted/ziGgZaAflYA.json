@@ -1,0 +1,218 @@
+{
+ "meta": {
+  "video_id": "ziGgZaAflYA",
+  "video_title": "Historias Innecesarias: Triple Fuga de General Alvear (Lanatta - Schillaci)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "039e28b9512d9a59",
+  "transcript_words": 4893,
+  "seconds": 37.9,
+  "cost_usd_list": null,
+  "input_tokens": 9251,
+  "output_tokens": 4857,
+  "extracted_at": "2026-11-26T20:30:33"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Triple fuga de General Alvear",
+  "category": "crimen",
+  "summary": "Condenados a prisión perpetua por el triple crimen de General Rodríguez escapan de un penal de máxima seguridad bonaerense utilizando un arma de juguete y complicidades penitenciarias. La evasión desata una frenética cacería humana por Buenos Aires y Santa Fe que mantuvo en vilo al país a través de los medios de comunicación.",
+  "start": {
+   "value": "2015-12-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:46",
+    "quote": "El 27 de diciembre de 2015 pasadas las 2 de la mañana en la cárcel de General Alvear, el único guardia que estaba destinado al sector de sanidad se acercó a los hermanos Martín y Cristian Lanatta y a Víctor Schillaci."
+   }
+  },
+  "end": {
+   "value": "2016-01-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "25:40",
+    "quote": "Hasta que el lunes 11 de enero finalmente la persecución terminó. Cristian Lanatta y Víctor Schillaci fueron recapturados cerca de la localidad de Cayastá por las Tropas de Operaciones Especiales."
+   }
+  },
+  "end_label": "recaptura",
+  "places": [
+   {
+    "name": "General Alvear",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cayastá",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "General Paz",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "General Rodríguez",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Martín Lanatta",
+    "role": "condenado por el triple crimen y líder de la fuga",
+    "evidence": {
+     "t": "05:37",
+     "quote": "Con su declaración le puso nombre y apellido a uno de los sospechosos: Martín Lanatta, quien fue detenido posteriormente por su presunta vinculación con los tres asesinatos."
+    }
+   },
+   {
+    "name": "Cristian Lanatta",
+    "role": "condenado por el triple crimen y prófugo",
+    "evidence": {
+     "t": "05:37",
+     "quote": "Junto con él fue detenido su hermano Cristian Lanatta y los hermanos Marcelo y Víctor Schillaci."
+    }
+   },
+   {
+    "name": "Víctor Schillaci",
+    "role": "condenado por el triple crimen y prófugo",
+    "evidence": {
+     "t": "12:46",
+     "quote": "Se acercó a los hermanos Martín y Cristian Lanatta y a Víctor Schillaci... El hombre llegó y fue amenazado con un arma de fuego por los tres detenidos."
+    }
+   },
+   {
+    "name": "Sebastián Forza",
+    "role": "empresario farmacéutico víctima del triple crimen de General Rodríguez",
+    "evidence": {
+     "t": "00:30",
+     "quote": "7 de agosto de 2008: los empresarios Sebastián Forza, Damián Ferrón y Leopoldo Bina fueron a una reunión en el hipermercado Walmart de Sarandí."
+    }
+   },
+   {
+    "name": "Damián Ferrón",
+    "role": "empresario víctima del triple crimen de General Rodríguez",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Los empresarios Sebastián Forza, Damián Ferrón y Leopoldo Bina fueron a una reunión... al parecer en ese lugar iban a participar de una venta ilegal de efedrina."
+    }
+   },
+   {
+    "name": "Leopoldo Bina",
+    "role": "empresario víctima del triple crimen de General Rodríguez",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Leopoldo Bina fueron a una reunión... pero lejos de hacer un negocio, los tres desaparecieron y desde ese día no volvieron a verlos con vida."
+    }
+   },
+   {
+    "name": "Ibar Esteban Pérez Corradi",
+    "role": "empresario investigado como presunto autor intelectual del triple crimen",
+    "evidence": {
+     "t": "06:39",
+     "quote": "Pérez Corradi era un empresario de la industria farmacéutica que fue acusado de narcotráfico... luego fue acusado de ser el autor intelectual de los homicidios."
+    }
+   },
+   {
+    "name": "Fernando Pengsawath",
+    "role": "oficial de policía herido de gravedad durante el tiroteo en Ranchos",
+    "evidence": {
+     "t": "17:55",
+     "quote": "Esa calurosa madrugada la sargento Lucrecia Yudati y el oficial Fernando Pensawatt estaban controlando los autos que toman la Ruta 20."
+    }
+   },
+   {
+    "name": "Lucrecia Yudati",
+    "role": "sargento de policía herida de gravedad durante el tiroteo en Ranchos",
+    "evidence": {
+     "t": "19:00",
+     "quote": "A Yudati le dispararon con un arma de guerra, le arrancaron el talón y el tobillo izquierdo, eso le demandó más de seis meses de internación."
+    }
+   },
+   {
+    "name": "Marcelo Melnyk",
+    "role": "comerciante apodado «El Faraón», acusado de brindar apoyo a los prófugos",
+    "evidence": {
+     "t": "17:23",
+     "quote": "Descubren que los prófugos estuvieron en la casa de Marcelo «El Faraón» Melnyk, quien era dueño de una pizzería de Quilmes y amigo de Schillaci."
+    }
+   },
+   {
+    "name": "María Eugenia Vidal",
+    "role": "gobernadora de la provincia de Buenos Aires que relevó a la cúpula del SPB",
+    "evidence": {
+     "t": "15:50",
+     "quote": "Tomé la decisión de cesantear a la jefa del Servicio Penitenciario y a toda la cúpula."
+    }
+   },
+   {
+    "name": "Cristian Ritondo",
+    "role": "ministro de Seguridad de la provincia de Buenos Aires",
+    "evidence": {
+     "t": "16:22",
+     "quote": "Cristian Ritondo, el ministro de Seguridad de la provincia de Buenos Aires de ese momento, ofreció 2 millones de pesos por información."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Crisis de los opioides en Estados Unidos",
+    "relation": "Pérez Corradi tenía pedido de extradición de la justicia estadounidense por traficar oxicodona hacia ese país.",
+    "self_reference": true,
+    "evidence": {
+     "t": "06:39",
+     "quote": "Si te interesa conocer más sobre la crisis de opioides en los Estados Unidos tengo un video al respecto."
+    }
+   },
+   {
+    "subject": "Robo del siglo al Banco Río de Acassuso (2006)",
+    "relation": "Uno de los autores del robo, Luis Mario Vitette Sellanes, había publicado tuits anticipando disturbios carcelarios poco antes de la fuga.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:31",
+     "quote": "Hasta le hicieron notas a Luis Vitette Sellanes, uno de los autores del robo del siglo, ya que el 23 de diciembre, cuatro días antes de la fuga, había tuiteado advirtiendo de que algo sucedería."
+    }
+   },
+   {
+    "subject": "Causa de la efedrina y la mafia de los medicamentos",
+    "relation": "El triple crimen de 2008 y los vínculos de los condenados surgieron en el marco de las redes ilegales de importación y tráfico de efedrina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:04",
+     "quote": "De esa manera la investigación del triple homicidio se cruzó con la investigación de la ruta de la efedrina y la mafia de los medicamentos."
+    }
+   }
+  ],
+  "doubts": "El subtitulado transcribe erróneamente varios apellidos y nombres propios: «pensawatt» por Pengsawath, «ayudati» por Yudati, «esquilazzi/esquilasi» por Schillaci, «vina» por Bina, «melnik» por Melnyk y «bidón/bidones» por el fiscal Bidone.",
+  "status": "resuelto",
+  "status_note": "Los tres prófugos fueron recapturados en enero de 2016 y posteriormente condenados a penas de entre 7 y 10 años de prisión por los delitos cometidos durante la fuga.",
+  "mentioned_people": [
+   {
+    "name": "Mauricio Macri",
+    "context": "presidente de la Nación recientemente electo que publicó erróneamente en Twitter la detención total antes de tiempo"
+   },
+   {
+    "name": "Aníbal Fernández",
+    "context": "jefe de Gabinete y candidato a gobernador bonaerense señalado mediáticamente por Martín Lanatta como autor intelectual"
+   },
+   {
+    "name": "Jorge Lanata",
+    "context": "conductor del programa televisivo Periodismo Para Todos que emitió la entrevista acusatoria contra Aníbal Fernández"
+   },
+   {
+    "name": "Mariano Martínez",
+    "context": "actor argentino cuyo padre fue condenado en una causa vinculada al tráfico de efedrina"
+   },
+   {
+    "name": "Miguel Ángel Pierri",
+    "context": "abogado defensor de las familias de las víctimas del triple crimen"
+   }
+  ]
+ }
+}

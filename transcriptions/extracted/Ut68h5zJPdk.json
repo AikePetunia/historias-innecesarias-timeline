@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "video_id": "Ut68h5zJPdk",
+  "video_title": "Historias Innecesarias: Caso Betty Argañaraz - El Crimen que Marcó a Tucumán",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "084ef80183d32e54",
+  "transcript_words": 3060,
+  "seconds": 31.2,
+  "cost_usd_list": null,
+  "input_tokens": 7107,
+  "output_tokens": 3817,
+  "extracted_at": "2026-11-26T20:14:10"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Betty Argañaraz",
+  "category": "crimen",
+  "summary": "Una docente tucumana desapareció la mañana en que debía asumir como directora de su colegio, tras recibir un mensaje engañoso de una colega. A pesar de que su cuerpo nunca fue hallado, las pericias en el departamento de dos exnovicias revelaron rastros de sangre y derivaron en un histórico juicio por homicidio.",
+  "start": {
+   "value": "2006-07-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 31 de julio de 2006 en Tucumán, una docente salió de su casa para asumir un nuevo cargo en el colegio donde trabajaba desde hacía años, pero nunca llegó."
+   }
+  },
+  "end": {
+   "value": "2009",
+   "precision": "año",
+   "evidence": {
+    "t": "09:38",
+    "quote": "Durante el debate oral que comenzó en 2009, ambas imputadas negaron los hechos por completo."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "San Miguel de Tucumán",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "El Manantial",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "El Cadillal",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ángela Beatriz Argañaraz",
+    "role": "víctima",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Ángela Beatriz Argañarás nació el 21 de noviembre de 1961 en Villamalia, al sur de la ciudad."
+    }
+   },
+   {
+    "name": "Susana Acosta",
+    "role": "docente y condenada por el homicidio",
+    "evidence": {
+     "t": "04:02",
+     "quote": "En ese edificio casualmente vivían Susana Acosta y quien en ese momento era conocida como Néida Fernández, dos exnovicias franciscanas."
+    }
+   },
+   {
+    "name": "Marcos Daniel Fernández",
+    "role": "condenado por el homicidio (previamente Nélida Fernández)",
+    "evidence": {
+     "t": "13:11",
+     "quote": "En noviembre de 2015, Enélida Fernández solicitó el cambio legal de identidad de género. A partir de entonces pasó a llamarse Marcos Daniel Fernández."
+    }
+   },
+   {
+    "name": "Liliana Argañaraz",
+    "role": "hermana de la víctima y querellante",
+    "evidence": {
+     "t": "02:31",
+     "quote": "Luego se contactaron con su hermana Liliana Argañaras, quien con el tiempo se convertiría en el principal rostro de esta búsqueda."
+    }
+   },
+   {
+    "name": "Julio Navarro",
+    "role": "expareja y conviviente de la víctima",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Durante 15 años estuvo en pareja con Julio Navarro y cuando optaron por finalizar la relación continuaron viviendo juntos."
+    }
+   },
+   {
+    "name": "Adriana Giannoni",
+    "role": "fiscal de instrucción",
+    "evidence": {
+     "t": "03:01",
+     "quote": "La causa de la desaparición de la docente cayó en manos de la Fiscalía octava a cargo de Adriana Yanoni."
+    }
+   },
+   {
+    "name": "Luis Fernández",
+    "role": "hermano de Nélida Fernández, imputado por encubrimiento y absuelto",
+    "evidence": {
+     "t": "11:08",
+     "quote": "El tercer acusado, Luis Fernández, hermano de Néida, imputado por encubrimiento agravado, fue absuelto por falta de mérito."
+    }
+   },
+   {
+    "name": "Alfonso Soto",
+    "role": "juez de la causa que elevó a juicio",
+    "evidence": {
+     "t": "09:38",
+     "quote": "El juez Alfonso Soto le aceptó el planteo un año después y lo mismo sucedió con Luis Fernández."
+    }
+   },
+   {
+    "name": "Ana María Yácono",
+    "role": "jueza de ejecución penal",
+    "evidence": {
+     "t": "14:42",
+     "quote": "En 2023, la jueza Ana María Yácono resolvió otorgarle la libertad condicional."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "En vos confío (2023)",
+    "evidence": {
+     "t": "17:43",
+     "quote": "En 2023, Agustín Toscano hizo un excelente documental llamado Enz confío, donde se explica la perfección la historia de amor entre Costa y Fernández."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Paulina Lebbos (2006)",
+    "relation": "La fiscalía aceleró la búsqueda de Betty Argañaraz omitiendo los plazos habituales para evitar un escándalo provincial como el desatado poco antes por el crimen de Paulina Lebbos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:01",
+     "quote": "La razón, hacia muy poco había estallado el caso Paulina Levos, que ya tendrá su respectivo video y nadie quería otro escándalo de esa magnitud en la provincia."
+    }
+   }
+  ],
+  "doubts": "La transcripción transcribe 'Yanoni' por la fiscal Adriana Giannoni, 'Néida/Enélida' por Nélida Fernández y 'Enz confío' por el documental 'En vos confío'. En [15:12] se menciona un hecho en 'abril de 2025', lo cual parece un furcio del narrador por tratarse de una fecha futura o reciente al video. El debate oral comenzó en 2009 y allí se dictó condena, aunque no se explicita si el veredicto ocurrió ese mismo año.",
+  "status": "resuelto",
+  "status_note": "Susana Acosta y Marcos Daniel (Nélida) Fernández fueron condenados a 20 años de prisión por homicidio, a pesar de que el cuerpo nunca apareció.",
+  "mentioned_people": [
+   {
+    "name": "Agustín Toscano",
+    "context": "director del documental sobre el caso"
+   }
+  ]
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "video_id": "qsP0nuPSYtc",
+  "video_title": "Los (NO) shows de KISS en Argentina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "784beb98827b55f1",
+  "transcript_words": 1891,
+  "seconds": 29.0,
+  "cost_usd_list": null,
+  "input_tokens": 5082,
+  "output_tokens": 3464,
+  "extracted_at": "2026-11-26T20:43:05"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los frustrados recitales de Kiss en Argentina",
+  "category": "cultura",
+  "summary": "A principios de los años ochenta, varios empresarios y productores intentaron organizar la primera visita de Kiss a la Argentina. Tras el fracaso económico del empresario Carlos Spadone, otra productora vendió entradas para recitales en la cancha de Boca en 1983 que debieron cancelarse por amenazas de bomba de grupos ultraderechistas, derivando en una estafa al público.",
+  "start": {
+   "value": "1981",
+   "precision": "año",
+   "evidence": {
+    "t": "02:03",
+    "quote": "pero de repente a inicios de 1981 aparecieron en varios medios de comunicación dos supuestos productores de apellido parada y arrays"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "08:40",
+    "quote": "más está decir que esa otra mitad jamás apareció y lo más loco de todo esto es que una vez que el show se canceló los medios de comunicación se alejaron por completo"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estadio Boca Juniors",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Spadone",
+    "role": "Empresario teatral que intentó organizar la gira de Kiss en 1981 y 1982",
+    "evidence": {
+     "t": "02:33",
+     "quote": "tiempo después aparece carlos spadone en escena y se decidió a organizar el próximo mega recital en nuestro país después del de queens que sería kicks"
+    }
+   },
+   {
+    "name": "Bill Aucoin",
+    "role": "Manager y representante comercial de Kiss durante las negociaciones de 1981",
+    "evidence": {
+     "t": "03:05",
+     "quote": "para eso se contacta con below con quien era el gerente comercial de keys en ese momento y él acepta su propuesta"
+    }
+   },
+   {
+    "name": "Daniel Muñoz",
+    "role": "Promotor de De Marx Producciones que vendió entradas para los shows de 1983 y huyó con el dinero",
+    "evidence": {
+     "t": "05:06",
+     "quote": "en 1983 aparece en escena daniel muñoz el promotor de una productora llamada de marks producciones y recibe en buenos aires al nuevo gerente comercial de equis"
+    }
+   },
+   {
+    "name": "Parada",
+    "role": "Supuesto productor que anunció falsamente la llegada de Kiss para septiembre de 1981",
+    "evidence": {
+     "t": "02:03",
+     "quote": "aparecieron en varios medios de comunicación dos supuestos productores de apellido parada y arrays que dijeron que se fueron a eeuu y se reunieron con kiss"
+    }
+   },
+   {
+    "name": "Arrays",
+    "role": "Supuesto productor que anunció falsamente la llegada de Kiss para septiembre de 1981",
+    "evidence": {
+     "t": "02:03",
+     "quote": "aparecieron en varios medios de comunicación dos supuestos productores de apellido parada y arrays que dijeron que se fueron a eeuu y se reunieron con kiss"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Visita de Guns N' Roses a Argentina (1992)",
+    "relation": "Sufrió amenazas similares por parte de grupos nacionalistas de extrema derecha antes de sus recitales.",
+    "self_reference": true,
+    "evidence": {
+     "t": "06:38",
+     "quote": "aparecieron los grupos de extrema derecha nacionalistas a amenazar con volar el estadio de boca juniors... es muy loco porque vimos que pasó exactamente lo mismo muchos años después cuando vinieron los guns"
+    }
+   },
+   {
+    "subject": "Recitales de Queen en Argentina (1981)",
+    "relation": "Fue el mega recital precedente que impulsó a los productores locales a intentar contratar a Kiss.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "y es más en 1981 vino queens a nuestro país en un recital que fue increíble pero insisto todo dentro del marco de una dictadura militar"
+    }
+   },
+   {
+    "subject": "Escándalo de la leche adulterada de Carlos Spadone (1991)",
+    "relation": "Involucró al mismo empresario que una década antes había intentado traer a Kiss a la Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "es espectacular que un tipo que después vendió leche podrida antes haga estafado a un montón de gente"
+    }
+   },
+   {
+    "subject": "Visita frustrada de Los Ramones con tapitas de Coca-Cola",
+    "relation": "Otro caso de problemas y cancelaciones en recitales de rock internacional en el país.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "en argentina detuvimos historias bastante peculiares en lo que respecta a recitales de bandas internacionales como el tema de los ramones y la frustrada promoción de las tapitas de coca-cola"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'below con' en referencia a Bill Aucoin, histórico manager de Kiss. No se precisan los nombres de pila de los productores 'Parada' y 'Arrays' ni de la firma 'De Marx Producciones'.",
+  "status": "impune",
+  "status_note": "Daniel Muñoz se fugó tras reintegrar solo el 50% de las entradas vendidas y nunca fue juzgado.",
+  "mentioned_people": [
+   {
+    "name": "Lynda Carter",
+    "context": "Conductora del especial de televisión de la CBS en 1980 donde se homenajeó a Kiss."
+   }
+  ]
+ }
+}

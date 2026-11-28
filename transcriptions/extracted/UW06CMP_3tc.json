@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "UW06CMP_3tc",
+  "video_title": "El FATAL resultado de declararle la GUERRA a los GORRIONES",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ed3dd05a2ada9d90",
+  "transcript_words": 772,
+  "seconds": 17.1,
+  "cost_usd_list": null,
+  "input_tokens": 3798,
+  "output_tokens": 2079,
+  "extracted_at": "2026-11-26T20:43:56"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La guerra contra los gorriones en China",
+  "category": "catastrofe",
+  "summary": "A fines de los años cincuenta, el régimen de Mao Zedong impulsó una campaña masiva para exterminar a los gorriones con la idea de preservar los granos para la población. Sin embargo, la eliminación de estas aves desató una plaga incontrolable de insectos que arrasó las cosechas y provocó una devastadora hambruna en todo el país.",
+  "start": {
+   "value": "1958-12",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:31",
+    "quote": "nos ubicamos en china más o menos en diciembre de 1958 cuando mao zhedong era el presidente justamente de ese país y decidió declararle la guerra"
+   }
+  },
+  "end": {
+   "value": "2001",
+   "precision": "año",
+   "evidence": {
+    "t": "03:34",
+    "quote": "recién en 2001 se declaró al gorrión como una especie protegida en china"
+   }
+  },
+  "end_label": "declaración de especie protegida",
+  "places": [
+   {
+    "name": "China",
+    "region": "",
+    "country": "China",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Mao Zedong",
+    "role": "presidente de China e impulsor de la campaña de exterminio",
+    "evidence": {
+     "t": "00:31",
+     "quote": "cuando mao zhedong era el presidente justamente de ese país y decidió declararle la guerra a los mosquitos y a las moscas"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "El odio hacia las palomas",
+    "relation": "Video previo del canal sobre el rechazo social a las palomas, comparado con el odio histórico hacia los gorriones en China.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "en este canal ya hablamos anteriormente sobre el desmedido odio que sentimos algunas personas entre las cuales me incluyo hacia las palomas"
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

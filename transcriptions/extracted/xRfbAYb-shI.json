@@ -1,0 +1,217 @@
+{
+ "meta": {
+  "video_id": "xRfbAYb-shI",
+  "video_title": "Historias Innecesarias: Atentado a la AMIA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fba735c4d34b0039",
+  "transcript_words": 3346,
+  "seconds": 25.7,
+  "cost_usd_list": null,
+  "input_tokens": 7309,
+  "output_tokens": 3624,
+  "extracted_at": "2026-11-26T20:38:37"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Atentado a la AMIA",
+  "category": "crimen",
+  "summary": "El 18 de julio de 1994, un coche bomba destruyó la sede mutual judía AMIA en Buenos Aires, dejando 85 muertos y más de 300 heridos. La posterior investigación judicial estuvo plagada de irregularidades, desvíos de pistas, pagos ilegales a testigos e interferencias políticas que derivaron en juicios anulados y la total impunidad de los autores del ataque.",
+  "start": {
+   "value": "1994-07-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:31",
+    "quote": "Buenos Aires Argentina 18 de julio de 1994 [...] a las 9:53 de la mañana todo cambiaría."
+   }
+  },
+  "end": {
+   "value": "2020-12",
+   "precision": "mes",
+   "evidence": {
+    "t": "18:54",
+    "quote": "en diciembre de 2020 [...] el tribunal oral Federal número 3 acaba de absolver por segunda vez Carlos telleldín."
+   }
+  },
+  "end_label": "segunda absolución de Carlos Telleldín",
+  "places": [
+   {
+    "name": "Sede de la AMIA (Pasteur 633)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Alberto Telleldín",
+    "role": "reducidor de autos y último poseedor de la camioneta usada como coche bomba",
+    "evidence": {
+     "t": "06:40",
+     "quote": "dar con el último que la había tenido Carlos Alberto telleldín un reducidor de autos."
+    }
+   },
+   {
+    "name": "Juan José Galeano",
+    "role": "primer juez federal a cargo de la causa",
+    "evidence": {
+     "t": "06:08",
+     "quote": "pasado el atentado intervino el juez Federal de turno Juan José Galeano."
+    }
+   },
+   {
+    "name": "Alberto Nisman",
+    "role": "fiscal general a cargo de la causa AMIA",
+    "evidence": {
+     "t": "13:16",
+     "quote": "el juez Rodolfo canicoba Corral del legaría la instrucción de la causa al fiscal Alberto nisman."
+    }
+   },
+   {
+    "name": "Carlos Saúl Menem",
+    "role": "presidente de la Nación al momento del atentado, posteriormente procesado y absuelto por encubrimiento",
+    "evidence": {
+     "t": "15:19",
+     "quote": "en octubre de 2009 se procesa en un juicio por encubrimiento al presidente de la nación al momento del atentado Carlos saul menem."
+    }
+   },
+   {
+    "name": "Rodolfo Canicoba Corral",
+    "role": "juez federal que reemplazó a Galeano en la instrucción de la causa",
+    "evidence": {
+     "t": "11:14",
+     "quote": "de esa manera la causa amia pasa al juzgado a cargo del juez Federal Rodolfo canicoba Corral."
+    }
+   },
+   {
+    "name": "Jorge Alberto Palacios",
+    "role": "jefe de la unidad antiterrorista de la Policía Federal",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Galeano ordenó a quien estaba a cargo de la unidad antiterrorista de la Policía Federal Jorge fino Palacios a lanar la casa."
+    }
+   },
+   {
+    "name": "Juan José Ribelli",
+    "role": "comisario de la Policía Bonaerense acusado falsamente tras el soborno a Telleldín",
+    "evidence": {
+     "t": "09:14",
+     "quote": "teld cambió su declaración dijo que había entregado al auto a un grupo de policías bonaerenses comandado por el comisario ribelli."
+    }
+   },
+   {
+    "name": "Carlos Antonio Castañeda",
+    "role": "comisario inspector a cargo del Departamento de Protección al Orden Constitucional de la Policía Federal",
+    "evidence": {
+     "t": "06:08",
+     "quote": "intervino el departamento de protección al orden constitucional a cargo del comisario Inspector Carlos Antonio Castañeda."
+    }
+   },
+   {
+    "name": "Augusto Daniel Jesús",
+    "role": "víctima mortal número 85, identificada en 2016",
+    "evidence": {
+     "t": "17:51",
+     "quote": "el equipo argentino de antropología forense [...] logró identificar a la última víctima la número 85 Augusto Daniel Jesús."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Atentado a la embajada de Israel en Buenos Aires (1992)",
+    "relation": "Antecedente directo de atentado terrorista contra la comunidad judía e intereses israelíes en Argentina citado como punto de comparación en la investigación.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:57",
+     "quote": "tampoco hay justicia al menos hasta el día de la publicación de este video por el atentado a la embajada de Israel ocurrido en marzo de 1992."
+    }
+   },
+   {
+    "subject": "Muerte de Alberto Nisman (2015)",
+    "relation": "El fiscal de la causa AMIA apareció muerto cuatro días después de denunciar al gobierno argentino por encubrimiento de los sospechosos iraníes.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:49",
+     "quote": "el 18 de enero de 2015 nisman Aparece muerto en su departamento de Puerto madela."
+    }
+   }
+  ],
+  "doubts": "En los subtítulos figuran deformados nombres y términos: 'Alberto canor dul' (Alberto Kanoore Edul), 'soleiman pur' (Hadi Soleimanpour), 'Puerto madela' (Puerto Madero) y 'ges bolá' (Hezbolá).",
+  "status": "impune",
+  "status_note": "A más de dos décadas del hecho, la causa por el atentado no tiene personas condenadas como autoras materiales o intelectuales tras múltiples absoluciones y causas anuladas.",
+  "mentioned_people": [
+   {
+    "name": "Néstor Kirchner",
+    "context": "Presidente argentino que reconoció formalmente la responsabilidad del Estado en 2005 por la falta de esclarecimiento del caso."
+   },
+   {
+    "name": "Hadi Soleimanpour",
+    "context": "Exembajador iraní en Argentina, detenido temporalmente en Londres en 2003 por pedido judicial argentino."
+   },
+   {
+    "name": "Alberto Kanoore Edul",
+    "context": "Sospechoso cuyo domicilio fue allanado tras una presunta alerta previa ligada a la Policía Federal."
+   },
+   {
+    "name": "Jorge Orlando Pacífico",
+    "context": "Exsargento del Ejército demorado e investigado por estar presente en el lugar al momento de la detonación."
+   },
+   {
+    "name": "Munir Menem",
+    "context": "Hermano del presidente Carlos Menem y jefe de la Unidad Presidencial, procesado en la causa por encubrimiento."
+   },
+   {
+    "name": "Patricio Miguel Finnen",
+    "context": "Exagente de la SIDE juzgado y absuelto en el juicio por encubrimiento de 2019."
+   },
+   {
+    "name": "Rubén Ezra Beraja",
+    "context": "Exdirigente de la DAIA juzgado y absuelto en el juicio de encubrimiento."
+   },
+   {
+    "name": "Víctor Stinfale",
+    "context": "Abogado defensor absuelto en el juicio por encubrimiento."
+   },
+   {
+    "name": "Daniel Rafecas",
+    "context": "Juez federal que desestimó la denuncia formulada por Nisman contra el gobierno nacional en 2015."
+   },
+   {
+    "name": "Marcelo Martínez Burgos",
+    "context": "Fiscal adjunto que acompañó a Nisman en el dictamen acusatorio contra Irán y Hezbolá en 2006."
+   },
+   {
+    "name": "Sabrina Namer",
+    "context": "Fiscal designada para integrar la unidad especial de investigación de la causa tras la muerte de Nisman."
+   },
+   {
+    "name": "Roberto Salum",
+    "context": "Fiscal designado para la causa AMIA tras el fallecimiento de Nisman."
+   },
+   {
+    "name": "Patricio Sabadini",
+    "context": "Fiscal nombrado en el equipo especial a cargo de la causa tras la muerte de Nisman."
+   },
+   {
+    "name": "Javier Ríos",
+    "context": "Juez integrante del Tribunal Oral Federal 3 que absolvió a Telleldín en 2020."
+   },
+   {
+    "name": "Andrés Basso",
+    "context": "Juez del Tribunal Oral Federal 3 que intervino en el veredicto de absolución de Telleldín en 2020."
+   },
+   {
+    "name": "Fernando Canero",
+    "context": "Juez del Tribunal Oral Federal 3 firmante de la absolución de Telleldín en 2020."
+   }
+  ]
+ }
+}

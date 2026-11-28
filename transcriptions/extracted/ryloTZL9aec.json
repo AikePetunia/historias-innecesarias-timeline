@@ -1,0 +1,287 @@
+{
+ "meta": {
+  "video_id": "ryloTZL9aec",
+  "video_title": "Historias Innecesarias: Aluvion de Antofagasta 1991",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "928a3ef0cba36e0f",
+  "transcript_words": 3320,
+  "seconds": 44.8,
+  "cost_usd_list": 0.1832044,
+  "input_tokens": 16669,
+  "output_tokens": 4826,
+  "extracted_at": "2026-11-26T11:56:48"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Aluvión de Antofagasta (1991)",
+  "category": "catastrofe",
+  "summary": "En la madrugada del 18 de junio de 1991, una lluvia excepcional sobre Antofagasta, una ciudad del desierto de Atacama donde casi nunca llueve, hizo bajar ríos de barro por las quebradas. Arrasaron los barrios levantados sobre los cauces, que no tenían obras de defensa ni sistema de alerta. El video repasa el contexto político de la transición chilena, el rescate, la visita de Aylwin y Pinochet, la ayuda solidaria y cómo avanzaron, despacio, las obras de mitigación hasta las lluvias de 2026.",
+  "start": {
+   "value": "1991-06-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Antofagasta, Chile, martes 18 de junio de 1991. A eso de las 4:00 de la mañana comienza a llover."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Antofagasta",
+    "region": "Región de Antofagasta",
+    "country": "Chile",
+    "main": true
+   },
+   {
+    "name": "Villa El Salto (quebrada La Cadena)",
+    "region": "Región de Antofagasta",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Población Salar del Carmen",
+    "region": "Región de Antofagasta",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Cuartel N.º 2 del Regimiento Esmeralda (quebrada El Toro)",
+    "region": "Región de Antofagasta",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Hospital Regional de Antofagasta",
+    "region": "Región de Antofagasta",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto Cerro Moreno",
+    "region": "Región de Antofagasta",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Gimnasio Sokol",
+    "region": "Región de Antofagasta",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Estadio Chile",
+    "region": "Región Metropolitana",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Tocopilla",
+    "region": "Región de Antofagasta",
+    "country": "Chile",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Aliro Ramírez",
+    "role": "cabo primero del Regimiento Esmeralda que hizo evacuar el cuartel antes de que lo sepultara el aluvión",
+    "evidence": {
+     "t": "06:13",
+     "quote": "un cabo primero llamado Aliro Ramírez tomó una decisión por su cuenta. Ordenó a la tropa levantarse"
+    }
+   },
+   {
+    "name": "Enrique Krauss",
+    "role": "ministro del Interior de Chile; viajó a Antofagasta y dio las primeras cifras de muertos",
+    "evidence": {
+     "t": "09:50",
+     "quote": "el ministro del Interior, Enrique Krauss, se comunicó con el intendente. Luego voló a Antofagasta"
+    }
+   },
+   {
+    "name": "Patricio Aylwin",
+    "role": "presidente de Chile; declaró zona de catástrofe y visitó la ciudad",
+    "evidence": {
+     "t": "11:22",
+     "quote": "Aylwin firmó el decreto que declaraba Antofagasta zona de catástrofe"
+    }
+   },
+   {
+    "name": "Augusto Pinochet",
+    "role": "comandante en jefe del Ejército; llegó a Antofagasta antes que el presidente",
+    "evidence": {
+     "t": "11:53",
+     "quote": "en el otro, un Citation del ejército, iba Augusto Pinochet. Pinochet aterrizó primero a las 9:30"
+    }
+   },
+   {
+    "name": "Ricardo Ravanal",
+    "role": "bombero que lavó en el hospital los cuerpos sacados del barro; reclama un memorial",
+    "evidence": {
+     "t": "10:20",
+     "quote": "Un bombero que estuvo ahí, Ricardo Ravanal, cuenta que los mandaron al hospital a llenar los estanques"
+    }
+   },
+   {
+    "name": "Vladimir Saavedra Hernández",
+    "role": "víctima; estudiante de ingeniería y scout que murió electrocutado mientras ayudaba a los damnificados",
+    "evidence": {
+     "t": "10:51",
+     "quote": "Uno era Vladimir Saavedra Hernández, de 20 años, estudiante de ingeniería y miembro del grupo scout Tamarugal."
+    }
+   },
+   {
+    "name": "Floreal Recabarren",
+    "role": "alcalde de Antofagasta durante el aluvión",
+    "evidence": {
+     "t": "17:01",
+     "quote": "Floreal Recabarren, el alcalde del aluvión, murió el 16 de junio de 2020 a los 93 años"
+    }
+   },
+   {
+    "name": "Rafael Green",
+    "role": "comandante de bomberos de Antofagasta que dirigió el rescate",
+    "evidence": {
+     "t": "17:01",
+     "quote": "El comandante de bomberos que dirigió el rescate, Rafael Green, murió en 2022."
+    }
+   },
+   {
+    "name": "Mario Kreutzberger (Don Francisco)",
+    "role": "conductor del Sábado Gigante especial solidario, que cerró en vivo desde Antofagasta",
+    "evidence": {
+     "t": "12:54",
+     "quote": "Don Francisco voló a la ciudad para cerrarlo en vivo desde el gimnasio Sokol"
+    }
+   },
+   {
+    "name": "Francisca Roldán",
+    "role": "geóloga de la Universidad Católica del Norte que detectó casas construidas dentro de las piscinas aluvionales",
+    "evidence": {
+     "t": "15:28",
+     "quote": "Una geóloga de la Universidad Católica del Norte, Francisca Roldán, detectó con drones algo aún peor"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Cayeron 42 mm en unas 3 horas, el equivalente a 10 años de lluvia",
+    "evidence": {
+     "t": "05:42",
+     "quote": "cayeron en el centro de la ciudad 42 mm, lo que equivale a 10 años de lluvia en una sola noche"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Balance oficial de la Onemi: 91 muertos, 16 desaparecidos, 715 heridos, 45.000 afectados",
+    "evidence": {
+     "t": "14:27",
+     "quote": "indica 91 muertos, 42 de ellos menores, 16 desaparecidos, 715 heridos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Sábado Gigante especial «Porque somos solidarios» (Canal 13, 1991), que juntó unos 343 millones de pesos",
+    "evidence": {
+     "t": "12:54",
+     "quote": "Canal 13 armó un Sábado Gigante especial, \"Porque somos solidarios.\""
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Recital solidario de TVN y la Federación de Estudiantes en el Estadio Chile, con La Ley",
+    "evidence": {
+     "t": "13:25",
+     "quote": "hicieron lo propio con un recital en el Estadio Chile, donde tocó La Ley"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Daños estimados en unos 70 millones de dólares de 1991 (informe de la Universidad Católica)",
+    "evidence": {
+     "t": "14:27",
+     "quote": "estimó los daños en unos 70 millones de dólares de 1991"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Informe Rettig (1991)",
+    "relation": "Poco antes del aluvión, Pinochet había respondido al informe que el Ejército no veía razón para pedir perdón, lo que marcó el tono de su encuentro con Aylwin en Antofagasta",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:38",
+     "quote": "el gobierno había presentado el informe Rettig sobre los desaparecidos de la"
+    }
+   },
+   {
+    "subject": "Asesinato del senador Jaime Guzmán (1991)",
+    "relation": "Ocurrió dos meses y medio antes y forma parte del clima político de la transición chilena en el que pasó el aluvión",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:08",
+     "quote": "un comando del Frente Patriótico había matado al senador Jaime Guzmán"
+    }
+   },
+   {
+    "subject": "Colo-Colo campeón de la Copa Libertadores (1991)",
+    "relation": "Fue 13 días antes del aluvión; el video lo usa para situar el momento que vivía Chile",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:08",
+     "quote": "hace exactamente 13 días el Colo-Colo había ganado la primera Copa Libertadores de la historia chilena"
+    }
+   },
+   {
+    "subject": "Aluvión de Antofagasta de 1987",
+    "relation": "Antecedente cuatro años anterior, con 7.000 damnificados en la quebrada Baquedano, que no llevó a construir defensas",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:04",
+     "quote": "el de julio de 1987, 4 años antes del de la historia de hoy, dejó 7,000 damnificados"
+    }
+   },
+   {
+    "subject": "Aluvión de Antofagasta de 1940",
+    "relation": "Antecedente con récord de lluvia (39 mm) y muertos, superado por el de 1991",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:04",
+     "quote": "El de junio de 1940 fue el récord. 39 mm e incluso dejó fallecidos."
+    }
+   },
+   {
+    "subject": "Lluvias y aluviones en la región de Antofagasta y Tocopilla (agosto de 2026)",
+    "relation": "Las quebradas que bajaron fueron las que no tenían obras de mitigación o las tenían a medio hacer, las obras que se empezaron a construir después de 1991",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:58",
+     "quote": "entre el 16 y el 18 de agosto de 2026 volvió a llover en la región"
+    }
+   }
+  ],
+  "doubts": "Las cifras de muertos cambian según la fuente y el momento: 61 (Krauss), 63 (UPI), 71 (balance policial) y 91 (balance oficial de la Onemi). El bombero aparece escrito «Ravanal» y «Rabanal». El nombre de la granja de aves («Cutulas») es incierto. «La Carboniza», «quebrada Bonilla» y «Boniza» podrían ser todos la quebrada/población Bonilla. «El Way» podría ser «El Huáy». «La negra» es probablemente la quebrada La Negra. «Andrea Tessa», conductora en el estudio de Santiago, no está verificada. En 1991 las cifras de casas dañadas fueron de 3.000 y en el balance oficial de 6.000.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Jaime Guzmán",
+    "context": "senador asesinado dos meses y medio antes del aluvión"
+   },
+   {
+    "name": "Andrea Tessa",
+    "context": "conducía desde el estudio de Santiago el Sábado Gigante especial"
+   }
+  ]
+ }
+}

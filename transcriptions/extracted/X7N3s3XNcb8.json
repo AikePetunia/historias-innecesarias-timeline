@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "video_id": "X7N3s3XNcb8",
+  "video_title": "Historias Innecesarias: SARAMPIÓN",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f8f89a9e4a91cb2d",
+  "transcript_words": 3581,
+  "seconds": 44.0,
+  "cost_usd_list": 0.21533239999999998,
+  "input_tokens": 61351,
+  "output_tokens": 5353,
+  "extracted_at": "2026-11-26T19:23:13"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Sarampión: historia de la enfermedad, la vacuna y su regreso",
+  "category": "ciencia",
+  "summary": "Arranca con las muertes de dos nenas no vacunadas durante el brote de Texas de 2025 y desde ahí explica por qué el sarampión es tan contagioso y tan dañino, incluido el efecto de borrar la memoria inmunológica. Repasa su origen junto con las primeras ciudades, su papel en el derrumbe de las poblaciones americanas, el desarrollo de la vacuna por Enders, Peebles y Maurice Hilleman, y su eliminación en las Américas. Cierra con el fraude de Wakefield, el movimiento antivacunas, la tragedia de Samoa en 2019 y el rebrote mundial después de la pandemia de COVID-19.",
+  "start": {
+   "value": "2025",
+   "precision": "año",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En 2025 en Texas, una niña de 6 años llegó al hospital con fiebre altísima y dificultad para respirar."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Oeste de Texas (comunidades menonitas)",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Samoa",
+    "region": "",
+    "country": "Samoa",
+    "main": false
+   },
+   {
+    "name": "Disneyland",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Bagdad",
+    "region": "",
+    "country": "Irak",
+    "main": false
+   },
+   {
+    "name": "Miles City",
+    "region": "Montana",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Fiyi",
+    "region": "",
+    "country": "Fiyi",
+    "main": false
+   },
+   {
+    "name": "Hawái",
+    "region": "Hawái",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "México",
+    "region": "",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Países Bajos",
+    "region": "",
+    "country": "Países Bajos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Abu Bakr Muhammad ibn Zakariya al-Razi (Rhazes)",
+    "role": "médico persa que primero distinguió clínicamente el sarampión de la viruela, hacia el año 900",
+    "evidence": {
+     "t": "03:33",
+     "quote": "Fue un médico persa llamado Abu Bakr al-Razi, conocido en Occidente como Rases, el primero en distinguir las clínicamente."
+    }
+   },
+   {
+    "name": "John Enders",
+    "role": "virólogo, premio Nobel, que aisló el virus del sarampión en 1954",
+    "evidence": {
+     "t": "06:37",
+     "quote": "En 1954, John Enders, un virólogo que ya había ganado el Nobel por su trabajo con el virus de la polio"
+    }
+   },
+   {
+    "name": "Thomas Peebles",
+    "role": "investigador que aisló el virus del sarampión junto con Enders",
+    "evidence": {
+     "t": "06:37",
+     "quote": "y Thomas Peebles lograron aislar el virus del sarampión."
+    }
+   },
+   {
+    "name": "David Edmonston",
+    "role": "chico infectado de cuya muestra salió la cepa Edmonston, base de las vacunas",
+    "evidence": {
+     "t": "06:37",
+     "quote": "La muestra vino de un chico de 11 años llamado David Edmonston, que estaba infectado."
+    }
+   },
+   {
+    "name": "Maurice Hilleman",
+    "role": "científico de Merck que creó la cepa Moraten (1968) y la vacuna triple viral",
+    "evidence": {
+     "t": "08:38",
+     "quote": "En 1968, Hilleman y su equipo licenciaron la cepa Moraten del virus del sarampión"
+    }
+   },
+   {
+    "name": "Jeryl Lynn Hilleman",
+    "role": "hija de Hilleman; de su muestra de paperas salió la vacuna contra las paperas",
+    "evidence": {
+     "t": "08:38",
+     "quote": "una vez que su hija, Jerri Lynn, se enfermó de paperas, él le tomó una muestra de la garganta"
+    }
+   },
+   {
+    "name": "Kirsten Hilleman",
+    "role": "hija de Hilleman que recibió la vacuna experimental contra las paperas",
+    "evidence": {
+     "t": "09:09",
+     "quote": "Su otra hija, Kirsten, recibió la vacuna experimental."
+    }
+   },
+   {
+    "name": "Andrew Wakefield",
+    "role": "gastroenterólogo británico autor del estudio fraudulento de 1998 que vinculaba la triple viral con el autismo",
+    "evidence": {
+     "t": "10:41",
+     "quote": "un gastroenterólogo británico llamado Andrew Wakefield publicó un estudio en The Lancet"
+    }
+   },
+   {
+    "name": "Brian Deer",
+    "role": "periodista que destapó los conflictos de interés y el fraude de Wakefield",
+    "evidence": {
+     "t": "11:12",
+     "quote": "lo que un periodista llamado Brian Deer iba a descubrir durante los años siguientes."
+    }
+   },
+   {
+    "name": "Jenny McCarthy",
+    "role": "actriz, cara más visible del movimiento antivacunas en Estados Unidos",
+    "evidence": {
+     "t": "12:45",
+     "quote": "la actriz Jenny McCarthy se convirtió en la cara más visible del movimiento antivacunas."
+    }
+   },
+   {
+    "name": "Robert F. Kennedy Jr.",
+    "role": "líder antivacunas que viajó a Samoa en junio de 2019 para reunirse con activistas locales; luego secretario de Salud de EE.UU.",
+    "evidence": {
+     "t": "15:17",
+     "quote": "En junio 2019, Robert Kennedy Jr., uno de los principales líderes del movimiento antivacunas"
+    }
+   },
+   {
+    "name": "Edwin Tamasese",
+    "role": "activista antivacunas samoano, arrestado durante la emergencia por sarampión de 2019",
+    "evidence": {
+     "t": "16:18",
+     "quote": "Edwin Tamasese fue arrestado por incitación contra una orden gubernamental"
+    }
+   },
+   {
+    "name": "Taylor Winterstein",
+    "role": "influencer antivacunas que se reunió con Kennedy en Samoa",
+    "evidence": {
+     "t": "15:47",
+     "quote": "Winterstein, una influencer antivacunas."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Tratado de al-Razi 'Sobre la viruela y el sarampión' (c. 900)",
+    "evidence": {
+     "t": "03:33",
+     "quote": "al-Razi escribió un tratado titulado Sobre la viruela y el sarampión"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Estudio de Wakefield en The Lancet (febrero de 1998), retractado en febrero de 2010",
+    "evidence": {
+     "t": "12:14",
+     "quote": "En febrero de 2010, The Lancet se retractó completamente el estudio"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Maurice Hilleman desarrolló 8 de las 14 vacunas del calendario de rutina de EE.UU.",
+    "evidence": {
+     "t": "08:08",
+     "quote": "De las 14 vacunas que hoy se administran de rutina en el calendario de vacunación de Estados Unidos, Maurice desarrolló ocho"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La OPS declaró a las Américas libres de sarampión en septiembre de 2016, primer continente en lograrlo",
+    "evidence": {
+     "t": "09:40",
+     "quote": "En septiembre de 2016, la Organización Panamericana de la Salud declaró que toda la región de las Américas había eliminado a esta enfermedad."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "En 2025 Estados Unidos registró más de 2.200 casos, la cifra más alta en más de 30 años",
+    "evidence": {
+     "t": "18:52",
+     "quote": "En 2025, Estados Unidos registró más de 2.200 casos confirmados, la cifra más alta en más de 30 años."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Brote de sarampión en Samoa (2019)",
+    "relation": "Tras la muerte de dos bebés por un error de enfermeras en 2018 se suspendió la vacunación, y el brote resultante mató a 83 personas, en su mayoría niños.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:47",
+     "quote": "Más de 5,700 personas se infectaron, casi el 3% de toda la población del país. 83 murieron"
+    }
+   },
+   {
+    "subject": "Muerte de dos bebés vacunados en Samoa (6 de julio de 2018)",
+    "relation": "Dos enfermeras mezclaron la vacuna con atracurio vencido; el caso llevó al gobierno a suspender la vacunación antes del brote de 2019.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:17",
+     "quote": "el 6 de julio de 2018, pasó algo que lo cambió todo. Ese día, dos bebés de 12 meses murieron"
+    }
+   },
+   {
+    "subject": "Brote de sarampión de Disneyland (2014-2015)",
+    "relation": "Brote anterior en EE.UU. con muchos casos no vacunados por creencias antivacunas, ejemplo de la 'paradoja del éxito'.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:49",
+     "quote": "En diciembre 2014, un brote de sarampión empezó en Disney, California"
+    }
+   },
+   {
+    "subject": "Pandemia de COVID-19",
+    "relation": "Interrumpió la vacunación de rutina de 67 millones de niños y provocó el rebrote mundial de sarampión desde 2022.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:49",
+     "quote": "67 millones de niños en todo el mundo no recibieron sus vacunas de rutina."
+    }
+   },
+   {
+    "subject": "Resistencia antimicrobiana",
+    "relation": "La OMS la incluyó junto con la resistencia a las vacunas en su lista de 2019 de las 10 principales amenazas para la salud global.",
+    "self_reference": true,
+    "evidence": {
+     "t": "13:46",
+     "quote": "a la resistencia antimicrobiana, de lo cual ya hay un vídeo en el canal"
+    }
+   },
+   {
+    "subject": "Conquista de México por Hernán Cortés (1519)",
+    "relation": "Los europeos trajeron el sarampión, que fue una de las principales causas del derrumbe de la población indígena de México.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:05",
+     "quote": "México tenía aproximadamente 25 millones de habitantes cuando Cortés llegó en 1519."
+    }
+   },
+   {
+    "subject": "Erradicación de la viruela (1980)",
+    "relation": "Era el modelo que el sarampión parecía ir a seguir antes del auge antivacunas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:10",
+     "quote": "El sarampión iba camino a seguir los pasos de la viruela, que fue radicada en 1980"
+    }
+   }
+  ],
+  "doubts": "Es un video temático: la fecha de inicio es el brote de Texas de 2025 con el que abre y cierra el video, aunque abarca desde la Antigüedad hasta 2026. El subtitulado dice «Rases» (es Rhazes, al-Razi) y «Jerri Lynn» (la hija de Hilleman se llama Jeryl Lynn, como la cepa de la vacuna contra las paperas). «Disney, California» se refiere a Disneyland (Anaheim). «Radicada» es «erradicada». El video dice que David Edmonston tenía 11 años; otras fuentes dicen 13 (esto último sale de conocimiento propio, no del video). El video no nombra el condado de Texas donde ocurrió el brote. La mención a «cada caso de sarampión en 2026» sugiere que el video se publicó en 2026.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Hernán Cortés",
+    "context": "conquistador cuya llegada a México en 1519 se usa como referencia"
+   }
+  ]
+ }
+}

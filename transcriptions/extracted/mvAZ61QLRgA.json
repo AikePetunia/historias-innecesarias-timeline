@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "video_id": "mvAZ61QLRgA",
+  "video_title": "Historias Innecesarias: Raul \"El Sadico\" Osiel Marroquin",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "609b0732cc9f3e78",
+  "transcript_words": 2485,
+  "seconds": 18.1,
+  "cost_usd_list": null,
+  "input_tokens": 6096,
+  "output_tokens": 2371,
+  "extracted_at": "2026-11-26T20:39:25"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Raúl Osiel Marroquín: El Sádico",
+  "category": "crimen",
+  "summary": "A fines de 2005, el exmilitar Raúl Osiel Marroquín llevó a cabo una serie de secuestros y brutales asesinatos en la Ciudad de México dirigidos a hombres homosexuales que conocía en clubes nocturnos. Junto a un cómplice, extorsionaba a las familias de las víctimas antes de asfixiarlas y abandonar sus cuerpos dentro de valijas. Tras una serie de descuidos materiales en el edificio donde operaba, fue identificado y capturado por la policía.",
+  "start": {
+   "value": "2005-10-21",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:00",
+    "quote": "El 21 de octubre de 2005 fueron a un conocido bar gay de la Zona Rosa llamado Cabaretito o Neón."
+   }
+  },
+  "end": {
+   "value": "2010-02",
+   "precision": "mes",
+   "evidence": {
+    "t": "13:31",
+    "quote": "pero una vez que se confirmaron todos sus crímenes en febrero de 2010 fue condenado a 288 años de prisión."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Tampico",
+    "region": "Tamaulipas",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Raúl Osiel Marroquín Reyes",
+    "role": "asesino serial y secuestrador",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Raúl Osiel Marroquín nació en Tampico, Tamaulipas, en septiembre de 1980."
+    }
+   },
+   {
+    "name": "Juan Enrique Madrid Manuel",
+    "role": "cómplice de los secuestros y homicidios",
+    "evidence": {
+     "t": "01:30",
+     "quote": "le contó su idea a Juan Enrique Madrid, un hombre que hasta el día de hoy no se sabe muy bien cómo conoció y decidieron ponerse manos a la obra."
+    }
+   },
+   {
+    "name": "Juan Carlos Alfaro Alba",
+    "role": "primera víctima secuestrada (sobreviviente)",
+    "evidence": {
+     "t": "02:00",
+     "quote": "Uno de esos hombres que se acercó a Marroquín fue Juan Carlos Alfaro Alba."
+    }
+   },
+   {
+    "name": "Jonathan Razo Ayala",
+    "role": "víctima secuestrada y asesinada",
+    "evidence": {
+     "t": "04:05",
+     "quote": "ahí conoció a quien sería su segunda víctima, Jonathan Razo Ayala."
+    }
+   },
+   {
+    "name": "Ricardo López Hernández",
+    "role": "víctima secuestrada y asesinada",
+    "evidence": {
+     "t": "05:36",
+     "quote": "Marroquín conoció en el baño del bar a Ricardo López Hernández, un empleado de una televisora mexicana."
+    }
+   },
+   {
+    "name": "José Ricardo Galindo Valdés",
+    "role": "víctima secuestrada (liberada sin pago)",
+    "evidence": {
+     "t": "07:40",
+     "quote": "El 13 de diciembre de 2005 pasó algo bastante curioso: Marroquín y su cómplice secuestraron a José Ricardo Galindo Valdés."
+    }
+   },
+   {
+    "name": "Armando Rivas Pérez",
+    "role": "víctima secuestrada y asesinada",
+    "evidence": {
+     "t": "08:12",
+     "quote": "Primero conoció a Armando Rivas Pérez, nuevamente en el mismo bar de siempre."
+    }
+   },
+   {
+    "name": "Víctor Ángel Iván Valderas",
+    "role": "víctima secuestrada y asesinada",
+    "evidence": {
+     "t": "08:12",
+     "quote": "Luego conoció a Víctor Ángel Iván Valderas, logró seducir a Iván y esa misma noche lo llevó hacia su departamento."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "El robo del siglo (Banco Río de Acassuso, 2006)",
+    "relation": "Sucedió en Argentina al mismo tiempo que Marroquín era detenido en México en enero de 2006.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:17",
+     "quote": "mientras que en Argentina nos enterábamos minuto a minuto sobre las novedades del robo del siglo, en México detenían a Raúl Osiel Marroquín Reyes."
+    }
+   }
+  ],
+  "doubts": "El nombre de la última víctima aparece en la transcripción como 'Víctor Ángel Iván Valderas', aunque suele registrarse en causas judiciales mexicanas como Víctor Ángel Iván Gutiérrez Balderas.",
+  "status": "resuelto",
+  "status_note": "Raúl Osiel Marroquín fue condenado a 288 años de prisión en 2010, aunque su cómplice Juan Enrique Madrid Manuel permanece prófugo.",
+  "mentioned_people": [
+   {
+    "name": "Gloria Reyes",
+    "context": "madre de Raúl Osiel Marroquín"
+   },
+   {
+    "name": "Ricardo Marroquín",
+    "context": "padre abusivo de Raúl Osiel Marroquín"
+   }
+  ]
+ }
+}

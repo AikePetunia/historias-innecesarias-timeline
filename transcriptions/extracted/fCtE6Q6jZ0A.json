@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "video_id": "fCtE6Q6jZ0A",
+  "video_title": "Historias Innecesarias: Eric Astorga Benitez - El niño de la silla",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6867ebe79a72785e",
+  "transcript_words": 3010,
+  "seconds": 19.1,
+  "cost_usd_list": null,
+  "input_tokens": 6613,
+  "output_tokens": 2525,
+  "extracted_at": "2026-11-26T20:22:42"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso de Eric Astorga Benítez",
+  "category": "crimen",
+  "summary": "Un niño de siete años desaparece repentinamente mientras jugaba a la pelota frente a su casa en Lambaré. Tras más de una semana de rumores sobre secuestros y ritos satánicos, su cuerpo es hallado de manera fortuita atado a una silla en lo alto de un árbol de mango a escasos metros de su vivienda.",
+  "start": {
+   "value": "1996-08-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "miércoles 28 de agosto de 1996 Eric Rubén astorga Benítez jugaba con sus amigos en la puerta de su casa cuando repentinamente y en plena tarde desapareció"
+   }
+  },
+  "end": {
+   "value": "2000-02-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "16:06",
+    "quote": "finalmente el 29 de febrero del 2000 el juez de la causa al s es corbeta dictó sentencia condenó a José Félix Quintana benites a la pena de 5 años"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Lambaré",
+    "region": "Central",
+    "country": "Paraguay",
+    "main": true
+   },
+   {
+    "name": "Asunción",
+    "region": "Asunción",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Ayolas",
+    "region": "Misiones",
+    "country": "Paraguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Eric Rubén Astorga Benítez",
+    "role": "víctima, niño de 7 años",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Eric Rubén astorga Benítez de 7 años vivía con sus padres y hermanos en un inquilinato"
+    }
+   },
+   {
+    "name": "Gustavo Astorga Benítez",
+    "role": "hermano de la víctima, detenido e investigado bajo sospecha de ritos satánicos",
+    "evidence": {
+     "t": "03:36",
+     "quote": "amigos de uno de sus hermanos Gustavo como esas dos personas no pudieron ser encontradas detuvieron a este último"
+    }
+   },
+   {
+    "name": "Graciela González",
+    "role": "vecina de 12 años que encontró el cuerpo en el árbol de mango",
+    "evidence": {
+     "t": "04:38",
+     "quote": "Graciela González una niña de 12 años y vecina de Eric había salido a dar unas vueltas"
+    }
+   },
+   {
+    "name": "Alcides Corbeta",
+    "role": "juez de la causa",
+    "evidence": {
+     "t": "06:11",
+     "quote": "el juez del caso fue al sí de corveta quien ordenó que el cadáver sea trasladado"
+    }
+   },
+   {
+    "name": "José Félix Quintana Benítez",
+    "role": "vecino y autor confeso del homicidio de Eric",
+    "evidence": {
+     "t": "11:27",
+     "quote": "José Félix de 20 años en ese entonces fue el primero en ser interrogado y solo pasaron algunos minutos hasta que se quebró y confesó"
+    }
+   },
+   {
+    "name": "María Bernardina Benítez de Quintana",
+    "role": "madre de José Félix, procesada por encubrimiento y complicidad",
+    "evidence": {
+     "t": "10:56",
+     "quote": "su madre María bernardina Benítez de Quintana"
+    }
+   },
+   {
+    "name": "Teresa Bienvenida Quintana Lezcano",
+    "role": "hermanastra de José Félix, procesada por encubrimiento y complicidad",
+    "evidence": {
+     "t": "10:56",
+     "quote": "su hermanastra Teresa bienvenida Quintana lecana"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Ramoncito (2006)",
+    "relation": "Citado como antecedente de investigaciones policiales desviadas por teorías de crímenes y sacrificios satánicos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:05",
+     "quote": "como ya vimos en otros videos como en el caso Ramoncito o el de Marito salto la policía comenzó a investigar esta teoría"
+    }
+   },
+   {
+    "subject": "Caso Marito Salto (2016)",
+    "relation": "Mencionado junto con el caso Ramoncito por la hipótesis mediática y policial de sacrificios en rituales oscuros.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:05",
+     "quote": "como ya vimos en otros videos como en el caso Ramoncito o el de Marito salto la policía comenzó a investigar esta teoría"
+    }
+   }
+  ],
+  "doubts": "El transcriptor de audio deforma el nombre del magistrado como 'al sí de corveta' / 'al s es corbeta' (juez paraguayo Alcides Corbeta) y el apellido de la hermanastra como 'lecana' (Quintana Lezcano).",
+  "status": "resuelto",
+  "status_note": "José Félix Quintana Benítez fue condenado a 5 años de prisión por homicidio culposo en el año 2000.",
+  "mentioned_people": []
+ }
+}

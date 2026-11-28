@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "video_id": "_KUMgrOu08Q",
+  "video_title": "Historias Innecesarias: Cecilia Giubileo – El asesinato en la Colonia Montes de Oca",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6f6c8c428c64ce4e",
+  "transcript_words": 4865,
+  "seconds": 40.4,
+  "cost_usd_list": null,
+  "input_tokens": 9559,
+  "output_tokens": 4098,
+  "extracted_at": "2026-11-26T20:13:41"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición de Cecilia Giubileo en la Colonia Montes de Oca",
+  "category": "crimen",
+  "summary": "En junio de 1985, la médica Cecilia Giubileo desapareció de forma misteriosa durante una guardia nocturna en la colonia psiquiátrica Montes de Oca. Su vehículo y sus pertenencias quedaron en el lugar mientras se sucedían sospechas de tráfico de órganos, negligencia institucional y encubrimiento oficial.",
+  "start": {
+   "value": "1985-06-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "A las 21:38 del 16 de junio de 1985, Cecilia Yubileo marcaba su entrada en la colonia Montes de Oca para enfermos psiquiátricos"
+   }
+  },
+  "end": {
+   "value": "2000",
+   "precision": "año",
+   "evidence": {
+    "t": "23:57",
+    "quote": "terminó por desaparecer de los medios y en el año 2000 prescribió y todo quedó archivado."
+   }
+  },
+  "end_label": "prescripción de la causa",
+  "places": [
+   {
+    "name": "Colonia Montes de Oca, Torres",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Luján",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Colonia Nacional Neuropsiquiátrica Domingo Cabred, Open Door",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Cecilia Giubileo",
+    "role": "médica psiquiatra desaparecida en la colonia Montes de Oca",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Cecilia Yubileo marcaba su entrada en la colonia Montes de Oca para enfermos psiquiátricos, donde trabajaba luego de haber sido trasladada desde Open Door."
+    }
+   },
+   {
+    "name": "Florencio Eliseo Sánchez",
+    "role": "director de la Colonia Montes de Oca",
+    "evidence": {
+     "t": "06:39",
+     "quote": "Quien presidía la institución en aquel momento era el Dr. Florencio Eliseo Sánchez y esa no sería su única acción sospechosa y cuestionable en todo el caso."
+    }
+   },
+   {
+    "name": "Miguel Cano",
+    "role": "interno de la colonia y última persona en ver a Cecilia con vida",
+    "evidence": {
+     "t": "04:36",
+     "quote": "El último testigo en verla fue un interno llamado Miguel Cano. Había ido a buscarla porque en el pabellón siete un hombre estaba sufriendo una violenta orticaria."
+    }
+   },
+   {
+    "name": "Orlando Novelo",
+    "role": "enfermero de guardia en la colonia",
+    "evidence": {
+     "t": "05:07",
+     "quote": "Saludó a otro enfermero llamado Orlando Novelo y tuvo una situación algo tensa con Nélida o juez."
+    }
+   },
+   {
+    "name": "Marcelo Parrilli",
+    "role": "abogado de la familia Giubileo",
+    "evidence": {
+     "t": "18:23",
+     "quote": "De hecho, el abogado de la familia Jubileo, Marcelo Parrili, afirmó en su momento que no había fichas de ingreso ni legajos actualizados"
+    }
+   },
+   {
+    "name": "Inés Lancetti",
+    "role": "tía de Cecilia Giubileo",
+    "evidence": {
+     "t": "16:49",
+     "quote": "La tía de Cecilia, Ineslancetti, fue una de las tantas voces que sostuvo esta posibilidad. afirmó que su sobrina quería descubrir qué ocultaban los encargados de la colonia"
+    }
+   },
+   {
+    "name": "José de Zer",
+    "role": "periodista que cubrió la investigación y la búsqueda en el lugar",
+    "evidence": {
+     "t": "10:42",
+     "quote": "El periodista José de Ser, antes de embarcarse en sus aventuras en el cerro Uritorco, que ya mencionamos en otro video, cubrió ampliamente este caso."
+    }
+   },
+   {
+    "name": "Francisco Merino",
+    "role": "expareja de Cecilia Giubileo",
+    "evidence": {
+     "t": "27:31",
+     "quote": "En algún momento de 2010, Francisco Merino, un hombre que salió con Cecilia durante casi 8 años, declaró que ella había mencionado en muchas ocasiones que todo en la colonia era desastroso"
+    }
+   },
+   {
+    "name": "Héctor Marcelo Heredia",
+    "role": "juez federal de Mercedes a cargo de la causa contra las autoridades del hospital",
+    "evidence": {
+     "t": "25:28",
+     "quote": "Debía declarar esta semana próxima ante el juez federal de Mercedes, Héctor Marcelo Heredia, ante las pruebas reunidas en su contra presunto abandono de personas"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "La verdad sobre la colonia Montes de Oca",
+    "evidence": {
+     "t": "23:57",
+     "quote": "Sánchez, el director de la colonia, escribió un libro que se publicó como obra póstuma. se llamó la verdad sobre la colonia Montes de Oca"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental sobre la Colonia Montes de Oca de Leonardo Di Cesare",
+    "evidence": {
+     "t": "26:29",
+     "quote": "Paralelo, Leonardo de Cesare realizó un documental que al menos hasta el momento de la publicación de este video me fue imposible encontrar."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Transmisiones de José de Zer sobre ovnis en el Cerro Uritorco (1986)",
+    "relation": "El periodista televisivo José de Zer cubrió la desaparición de Cecilia Giubileo poco antes de hacerse conocido por sus coberturas sobre fenómenos paranormales en Córdoba.",
+    "self_reference": true,
+    "evidence": {
+     "t": "10:42",
+     "quote": "El periodista José de Ser, antes de embarcarse en sus aventuras en el cerro Uritorco, que ya mencionamos en otro video, cubrió ampliamente este caso."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'Nélida o juez' (probablemente Nélida Ojuez) y 'Leonardo de Cesare' (probablemente Leonardo Di Cesare). La transcripción suele escribir 'Yubileo' o 'Jubileo' por Giubileo.",
+  "status": "sin_resolver",
+  "status_note": "La causa penal prescribió en el año 2000 sin haberse hallado el cuerpo de Cecilia Giubileo ni haberse condenado a responsables por su desaparición.",
+  "mentioned_people": [
+   {
+    "name": "Juan Carlos Onganía",
+    "context": "dictador gobernante de Argentina en 1969 durante el Cordobazo"
+   },
+   {
+    "name": "Domingo Cabred",
+    "context": "médico psiquiatra fundador a principios del siglo XX de las colonias Open Door y Montes de Oca"
+   },
+   {
+    "name": "Pablo Chabrol",
+    "context": "exmarido de Cecilia Giubileo durante su militancia universitaria en Córdoba"
+   },
+   {
+    "name": "Jorge Rafael Videla",
+    "context": "dictador argentino mencionado por rumores de que un hijo suyo estuvo internado en la colonia"
+   },
+   {
+    "name": "Carlos Menem",
+    "context": "presidente de Argentina que visitó e intervino la colonia a comienzos de los años 90"
+   }
+  ]
+ }
+}

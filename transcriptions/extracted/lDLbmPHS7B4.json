@@ -1,0 +1,463 @@
+{
+ "meta": {
+  "video_id": "lDLbmPHS7B4",
+  "video_title": "Historias Innecesarias: Leo Mattioli",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "36751380b3750f77",
+  "transcript_words": 7431,
+  "seconds": 60.5,
+  "cost_usd_list": 0.2959604,
+  "input_tokens": 25966,
+  "output_tokens": 6745,
+  "extracted_at": "2026-11-26T11:58:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Vida y muerte de Leo Mattioli, el León Santafesino",
+  "category": "cultura",
+  "summary": "Repaso de la vida del cantante de cumbia santafesino Leo Mattioli: su infancia en el barrio Centenario de Santa Fe, su paso como voz del Grupo Trinidad y su carrera solista en pleno auge de la movida tropical de los 90. Tras el choque de 2000 en el que murieron dos compañeros, cargó con dolores crónicos, consumo de calmantes, tabaquismo, un secuestro exprés y varias internaciones. El video cuenta la última gira de su vida en la costa bonaerense y el culto que creció alrededor de su figura después de su muerte.",
+  "start": {
+   "value": "2011-08-07",
+   "precision": "dia",
+   "evidence": {
+    "t": "35:24",
+    "quote": "Leo Mattioli falleció a las 12:07 del domingo 7 de agosto de 2011"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Hotel Gala, Necochea",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Club Rivadavia, Necochea",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Teatro Roxy, Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Balcarce",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Barrio Centenario, Santa Fe",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Barrio Luz y Fuerza, Santo Tomé",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Estadio La Bombonera",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Teatro Gran Rex",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Estadio Obras",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Autopista del Buen Ayre, San Martín",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "William Morris",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Pablo Podestá",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Bar La Esquina del Recuerdo",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Estación Belgrano, Santa Fe",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cementerio privado Lar de Paz",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Costanera de Santo Tomé",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Avenida Libertador, Pinamar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Leo Mattioli",
+    "role": "cantante de cumbia, protagonista; murió en Necochea",
+    "evidence": {
+     "t": "00:31",
+     "quote": "El cantante popular Leo Mattioli falleció ayer en la ciudad de Necochea"
+    }
+   },
+   {
+    "name": "María Isabel Aguilar",
+    "role": "madre de Leo Mattioli",
+    "evidence": {
+     "t": "01:14",
+     "quote": "hijo de María Isabel Aguilar y Albino Mattioli"
+    }
+   },
+   {
+    "name": "Albino Mattioli",
+    "role": "padre de Leo Mattioli, murió cuando él tenía 8 años",
+    "evidence": {
+     "t": "01:14",
+     "quote": "hijo de María Isabel Aguilar y Albino Mattioli"
+    }
+   },
+   {
+    "name": "Marina Rosas",
+    "role": "pareja de Leo Mattioli y madre de sus hijos",
+    "evidence": {
+     "t": "04:20",
+     "quote": "conoció en el barrio a una chica llamada Marina Rosas"
+    }
+   },
+   {
+    "name": "Nicolás Mattioli",
+    "role": "hijo mayor de Leo, lo acompañaba en la gira y lo encontró muerto; luego cantante y condenado por homicidio culposo",
+    "evidence": {
+     "t": "35:24",
+     "quote": "En el hotel Gala su hijo Nicolás lo notó raro"
+    }
+   },
+   {
+    "name": "Sergio Reyes",
+    "role": "tecladista del Grupo Trinidad, murió en el choque de 2000",
+    "evidence": {
+     "t": "11:30",
+     "quote": "El tecladista Sergio Reyes y el"
+    }
+   },
+   {
+    "name": "Darío Bevegni",
+    "role": "acordeonista del Grupo Trinidad, murió en el choque de 2000",
+    "evidence": {
+     "t": "10:28",
+     "quote": "el acordeonista Darío Bevegni"
+    }
+   },
+   {
+    "name": "Claudio Micuscaukas",
+    "role": "percusionista del Grupo Trinidad, con quien Leo planeaba su nueva banda",
+    "evidence": {
+     "t": "10:28",
+     "quote": "el percusionista Claudio Micuscaukas"
+    }
+   },
+   {
+    "name": "Uriel Lozano",
+    "role": "reemplazo de Leo como voz del Grupo Trinidad; después grabó un disco tributo",
+    "evidence": {
+     "t": "38:07",
+     "quote": "Uriel Lozano, el hombre que lo reemplazó en Trinidad, le grabó un disco tributo"
+    }
+   },
+   {
+    "name": "Carlos Furlano",
+    "role": "cantante del Grupo Trinidad anterior a Leo",
+    "evidence": {
+     "t": "05:22",
+     "quote": "Luis Romero y Carlos Furlano, su antecesor directo"
+    }
+   },
+   {
+    "name": "Luis Romero",
+    "role": "excantante del Grupo Trinidad",
+    "evidence": {
+     "t": "05:22",
+     "quote": "entre ellas las de Luis Romero y Carlos Furlano"
+    }
+   },
+   {
+    "name": "Karina Tejeda (Karina la Princesita)",
+    "role": "cantante que grabó con Leo «Llorarás más de 10 veces»; mandó una corona al velatorio",
+    "evidence": {
+     "t": "38:07",
+     "quote": "Karina la princesita, que había grabado con él Llorarás más de 10 veces"
+    }
+   },
+   {
+    "name": "Susana Giménez",
+    "role": "lo entrevistó en su programa y viajó a despedirlo al velatorio",
+    "evidence": {
+     "t": "37:05",
+     "quote": "las de Susana Giménez, que viajó a despedirlo"
+    }
+   },
+   {
+    "name": "Alejandro Marmo",
+    "role": "escultor de la estatua de Leo en la costanera de Santo Tomé (2023)",
+    "evidence": {
+     "t": "39:38",
+     "quote": "una escultura de hierro del artista Alejandro Marmo"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Disco solista debut «Un homenaje al cielo» (2000), unas 200.000 copias vendidas",
+    "evidence": {
+     "t": "13:02",
+     "quote": "lo presentó en muletas y vendió alrededor de 200.000 copias"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "«El secuestro», del disco «Esto es romántico» (2006)",
+    "evidence": {
+     "t": "19:44",
+     "quote": "En el disco Esto es romántico de 2006 incluyó una canción llamada justamente El secuestro"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "«Cuéntale», dedicada a su padre",
+    "evidence": {
+     "t": "01:45",
+     "quote": "le iba a dedicar una canción, Cuéntale"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Escultura de hierro de Leo Mattioli en la costanera de Santo Tomé (2023), de Alejandro Marmo",
+    "evidence": {
+     "t": "39:38",
+     "quote": "la costanera tiene desde 2023 una escultura de hierro"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Rumor de una serie biográfica de Netflix con Rodrigo de la Serna (sin confirmar)",
+    "evidence": {
+     "t": "40:09",
+     "quote": "Netflix desarrollaría una serie biográfica sobre su vida"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "254 semanas seguidas en el ranking de artistas más vistos de YouTube Argentina (2021)",
+    "evidence": {
+     "t": "39:08",
+     "quote": "Leo llevaba 254 semanas seguidas"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Más de 1000 millones de reproducciones en Spotify",
+    "evidence": {
+     "t": "38:37",
+     "quote": "en Spotify sus canciones superaron las 1000 millones de reproducciones"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Premio Gardel al mejor álbum de artista tropical para Nicolás Mattioli (2024)",
+    "evidence": {
+     "t": "40:40",
+     "quote": "ganó el premio Gardel al mejor álbum de artista tropical"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Accidente del Grupo Trinidad (15 de enero de 2000)",
+    "relation": "En el choque contra un camión murieron Reyes y Bevegni y Leo quedó con las secuelas físicas que lo llevaron a consumir calmantes y a la muerte",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:00",
+     "quote": "En la madrugada del 15 de enero del 2000, todo cambió"
+    }
+   },
+   {
+    "subject": "Secuestro del padre de Pablo Echarri",
+    "relation": "Parte de la misma ola de secuestros extorsivos de 2002-2003 en la que secuestraron a Mattioli",
+    "self_reference": true,
+    "evidence": {
+     "t": "18:43",
+     "quote": "Estos dos últimos casos ya tienen un respectivo video en este canal"
+    }
+   },
+   {
+    "subject": "Secuestro y asesinato de Axel Blumberg (2004)",
+    "relation": "El caso que convirtió en crisis política nacional la ola de secuestros en la que cayó Mattioli",
+    "self_reference": true,
+    "evidence": {
+     "t": "18:43",
+     "quote": "en 2004 el caso de Axel Blumberg convirtió la ola en una crisis política nacional"
+    }
+   },
+   {
+    "subject": "Secuestro del hermano de Juan Román Riquelme (2002)",
+    "relation": "Otro secuestro extorsivo de la misma ola en la que secuestraron a Mattioli",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:43",
+     "quote": "el hermano de Juan Román Riquelme, el padre de los hermanos Milito"
+    }
+   },
+   {
+    "subject": "Secuestro del padre de los hermanos Milito",
+    "relation": "Otro secuestro extorsivo de la misma ola en la que secuestraron a Mattioli",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:43",
+     "quote": "el padre de los hermanos Milito"
+    }
+   },
+   {
+    "subject": "Muerte de Gilda (1996)",
+    "relation": "Otra cantante tropical que murió joven y se volvió leyenda popular, igual que Mattioli",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:53",
+     "quote": "se convertirían en leyendas populares, como Gilda, El Potro Rodrigo o Walter Olmos"
+    }
+   },
+   {
+    "subject": "Muerte de Rodrigo Bueno (2000)",
+    "relation": "Otro cantante popular que murió joven y se volvió leyenda popular, igual que Mattioli",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:53",
+     "quote": "como Gilda, El Potro Rodrigo o Walter Olmos"
+    }
+   },
+   {
+    "subject": "Muerte de Walter Olmos (1999)",
+    "relation": "Otro cantante popular que murió joven y se volvió leyenda popular, igual que Mattioli",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:53",
+     "quote": "El Potro Rodrigo o Walter Olmos"
+    }
+   },
+   {
+    "subject": "Nicolás Mattioli condenado por atropellar y matar a una ciclista en Santo Tomé (2026)",
+    "relation": "El hijo de Leo fue condenado en juicio abreviado a 3 años en suspenso por homicidio culposo",
+    "self_reference": false,
+    "evidence": {
+     "t": "40:40",
+     "quote": "en 2026 fue condenado por atropellar y matar a una mujer que andaba en bicicleta"
+    }
+   },
+   {
+    "subject": "Crisis de diciembre de 2001",
+    "relation": "Una semana antes del estallido Mattioli llenó el Gran Rex y el Estadio Obras",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:05",
+     "quote": "el 13 y el 14 de diciembre de 2001, apenas una semana antes del estallido"
+    }
+   }
+  ],
+  "doubts": "El subtitulado nombra al acordeonista como «Darío Bevegni» y después como «Darío Bebo»; tomé «Bevegni». La grafía de «Claudio Micuscaukas» no es segura. «Matías anunció» en 30:10 se refiere a Mattioli. «Clozidol» es probablemente un error del subtitulado por el nombre de un calmante. «Trato Roxy» se interpretó como Teatro Roxy de Mar del Plata. El video no nombra al gobernador de Santa Fe que fue al velatorio (en agosto de 2011 era Hermes Binner, por conocimiento propio). Según el video, el secuestro fue a principios de enero de 2002. Las fechas de Gilda, Rodrigo y Walter Olmos en las referencias son conocimiento propio, no salen del video. El Premio Gardel de Nicolás fue «un mes después» del dúo virtual publicado en 2024.",
+  "status": "no_aplica",
+  "status_note": "Murió de un paro cardiorrespiratorio causado por una insuficiencia cardíaca que arrastraba desde hacía años; no hay responsables.",
+  "mentioned_people": [
+   {
+    "name": "Mirtha Legrand",
+    "context": "lo recibió en su programa de almuerzos"
+   },
+   {
+    "name": "Carlitos Bala",
+    "context": "aparece en un programa donde Leo cantó con su madre"
+   },
+   {
+    "name": "Sandro",
+    "context": "referente musical de Mattioli"
+   },
+   {
+    "name": "Cacho Castaña",
+    "context": "referente musical con quien cantó años después"
+   },
+   {
+    "name": "Juan Román Riquelme",
+    "context": "su hermano fue secuestrado en la misma época"
+   },
+   {
+    "name": "Pablo Echarri",
+    "context": "su padre fue secuestrado en la misma época"
+   },
+   {
+    "name": "Axel Blumberg",
+    "context": "víctima de secuestro en 2004, caso que se volvió crisis política"
+   },
+   {
+    "name": "Gilda",
+    "context": "cantante tropical que se volvió leyenda popular"
+   },
+   {
+    "name": "Rodrigo Bueno",
+    "context": "cantante popular, el Potro, leyenda"
+   },
+   {
+    "name": "Walter Olmos",
+    "context": "cantante popular, leyenda"
+   },
+   {
+    "name": "Rodrigo de la Serna",
+    "context": "actor que lo interpretaría en una supuesta serie de Netflix"
+   }
+  ]
+ }
+}

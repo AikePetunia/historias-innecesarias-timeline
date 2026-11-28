@@ -1,0 +1,133 @@
+{
+ "meta": {
+  "video_id": "BQHRVcT3660",
+  "video_title": "Historias Innecesarias: Puerta 12  - La mayor tragedia del futbol argentino",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ffce8628dada155a",
+  "transcript_words": 2489,
+  "seconds": 21.6,
+  "cost_usd_list": null,
+  "input_tokens": 5943,
+  "output_tokens": 2751,
+  "extracted_at": "2026-11-26T20:46:38"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Tragedia de la Puerta 12",
+  "category": "catastrofe",
+  "summary": "Al finalizar un superclásico entre River Plate y Boca Juniors en el estadio Monumental, una aglomeración masiva en la Puerta 12 desató una avalancha humana fatal. La tragedia provocó la muerte de 71 personas por asfixia y más de un centenar de heridos, en medio de versiones cruzadas sobre puertas cerradas, molinetes sin retirar y represión policial que nunca fueron debidamente esclarecidas.",
+  "start": {
+   "value": "1968-06-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "23 de junio de 1968 boca y river se enfrentaban en el estadio monumental la cancha de river"
+   }
+  },
+  "end": {
+   "value": "1969-08",
+   "precision": "mes",
+   "evidence": {
+    "t": "11:15",
+    "quote": "en agosto de 1969 los familiares de las víctimas sin ver ningún resultado resistieron y se rindieron"
+   }
+  },
+  "end_label": "archivo judicial y desistimiento de familiares",
+  "places": [
+   {
+    "name": "Estadio Monumental (Puerta 12)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estadio La Bombonera",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Comisaría 33",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Julián William Kent",
+    "role": "presidente de River Plate al momento de los hechos",
+    "evidence": {
+     "t": "03:32",
+     "quote": "aparecido en julio ante el presidente del club river plate y los señores secretarios y tesorero de esa institución"
+    }
+   },
+   {
+    "name": "Américo Di Vietro",
+    "role": "intendente del estadio Monumental de River Plate, procesado con prisión preventiva y luego sobreseído",
+    "evidence": {
+     "t": "10:14",
+     "quote": "primero se ordenó la prisión preventiva de américo de metro y de marcelino cabrera el intendente y el capataz de ríver bajo el cargo de negligencia"
+    }
+   },
+   {
+    "name": "Marcelino Cabrera",
+    "role": "capataz de River Plate, procesado con prisión preventiva y luego sobreseído",
+    "evidence": {
+     "t": "10:14",
+     "quote": "prisión preventiva de américo de metro y de marcelino cabrera el intendente y el capataz de ríver bajo el cargo de negligencia"
+    }
+   },
+   {
+    "name": "Aníbal Eugenio Vivo",
+    "role": "comisario a cargo de la seccional 33 que intervino en el hecho",
+    "evidence": {
+     "t": "12:47",
+     "quote": "despacho del comisario aníbal eugenio vivo titular de la sección 33 que intervienen en este luctuoso hecho"
+    }
+   },
+   {
+    "name": "Nélida Oneto de Gianolli",
+    "role": "familiar de una víctima fatal que demandó civilmente a los clubes",
+    "evidence": {
+     "t": "10:45",
+     "quote": "solamente dos familiares se presentaron ante la justicia para reclamar una indemnización nélida oneto decian oli y dio venes subaru"
+    }
+   },
+   {
+    "name": "Diógenes Zugarramurdi",
+    "role": "familiar de una víctima fatal que reclamó judicialmente una indemnización",
+    "evidence": {
+     "t": "10:45",
+     "quote": "solamente dos familiares se presentaron ante la justicia para reclamar una indemnización nélida oneto decian oli y dio venes subaru"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Puerta 12 (2008)",
+    "evidence": {
+     "t": "14:20",
+     "quote": "recomiendo ampliamente el documental puerta 12 de pablo tesoriere que está gratis en cine puntuar y tiene testimonios tremendos"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "Los subtítulos automáticos presentan deformaciones fonéticas en varios nombres propios: 'julio ante' corresponde al presidente de River Julián William Kent; 'américo de metro' a Américo Di Vietro; 'decian oli' a Gianolli; y 'dio venes subaru' a Diógenes Zugarramurdi.",
+  "status": "impune",
+  "status_note": "La Cámara de Apelaciones sobreseyó a los dos únicos empleados imputados de River Plate y la causa fue archivada sin condenados ni responsables identificados.",
+  "mentioned_people": [
+   {
+    "name": "Juan Carlos Onganía",
+    "context": "dictador gobernante de Argentina al momento del hecho"
+   },
+   {
+    "name": "Pablo Tesoriere",
+    "context": "director del documental sobre la tragedia"
+   }
+  ]
+ }
+}

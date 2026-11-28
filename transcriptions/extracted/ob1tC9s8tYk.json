@@ -1,0 +1,206 @@
+{
+ "meta": {
+  "video_id": "ob1tC9s8tYk",
+  "video_title": "Historias Innecesarias: Descomposición Humana",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1cece7864f6bbbb4",
+  "transcript_words": 4344,
+  "seconds": 38.5,
+  "cost_usd_list": 0.18168839999999997,
+  "input_tokens": 18887,
+  "output_tokens": 3863,
+  "extracted_at": "2026-11-26T11:59:11"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Qué le pasa a un cuerpo humano al morir: descomposición y granjas de cuerpos",
+  "category": "ciencia",
+  "summary": "El video arranca con un caso de 1977. El antropólogo forense William Bass examina un cadáver sin cabeza que encontraron en una tumba profanada y calcula mal hace cuánto había muerto. A partir de ahí recorre las etapas de la descomposición humana: livideces, enfriamiento, rigidez, autólisis, putrefacción bacteriana e insectos. Después explica cómo cambia el proceso al aire libre, en el agua o bajo tierra, y repasa casos de conservación excepcional como la adipocira, las momias naturales, los cuerpos de las turberas y los congelados. Cierra con la granja de cuerpos que fundó Bass y con el compostaje humano.",
+  "start": {
+   "value": "1977-12",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Diciembre de 1977. En una pequeña localidad al sur de los Estados Unidos, un hombre llama a la policía para denunciar que alguien ha profanado una tumba"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Cementerio de una pequeña localidad del sur de EE.UU. (tumba de William Shy)",
+    "region": "Tennessee",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Universidad de Tennessee (granja de cuerpos)",
+    "region": "Tennessee",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Nashville",
+    "region": "Tennessee",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Museo Mütter, Filadelfia",
+    "region": "Pensilvania",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Guanajuato",
+    "region": "Guanajuato",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Tollund",
+    "region": "Jutlandia Central",
+    "country": "Dinamarca",
+    "main": false
+   },
+   {
+    "name": "Alpes",
+    "region": "",
+    "country": "Italia/Austria",
+    "main": false
+   },
+   {
+    "name": "Volcán Llullaillaco",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "William M. Bass",
+    "role": "antropólogo forense que calculó mal la antigüedad del cadáver de Shy y después fundó la granja de cuerpos de la Universidad de Tennessee",
+    "evidence": {
+     "t": "00:00",
+     "quote": "llaman al mejor antropólogo forense disponible, William Bass, para que observe los restos humanos"
+    }
+   },
+   {
+    "name": "William Shy",
+    "role": "teniente coronel confederado muerto en 1864 cuyo cadáver embalsamado apareció en la tumba profanada en 1977",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Aquel cuerpo pertenecía al teniente coronel William Shhay, un oficial del ejército confederado"
+    }
+   },
+   {
+    "name": "Johann Ludwig Casper",
+    "role": "médico forense alemán que formuló la ley de Casper sobre la velocidad de descomposición según el medio",
+    "evidence": {
+     "t": "11:16",
+     "quote": "un médico forense alemán llamado Johan Ludwiig Casper publicó un manual de medicina legal"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Manual de medicina legal de Johann Ludwig Casper (1858), origen de la ley de Casper",
+    "evidence": {
+     "t": "11:16",
+     "quote": "En 1858, un médico forense alemán llamado Johan Ludwiig Casper publicó un manual de medicina legal"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Granja de cuerpos de la Universidad de Tennessee: unos 120 cuerpos a la vez y más de 5.000 donantes inscriptos",
+    "evidence": {
+     "t": "19:57",
+     "quote": "en 1987 en la Universidad de Tennessee Basundó exactamente eso, un terreno boscoso de poco más de una hectárea"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Batalla de Nashville (1864)",
+    "relation": "En esa batalla murió de un disparo en la cabeza William Shy, el hombre cuyo cadáver examinó Bass.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "había muerto de un disparo en la cabeza durante la batalla de Nashville en 1864"
+    }
+   },
+   {
+    "subject": "Muerte y funeral de Guillermo el Conquistador (1087)",
+    "relation": "Es el ejemplo histórico de un cadáver que revienta por los gases de la putrefacción.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:21",
+     "quote": "Guillermo el Conquistador en 1087, su cuerpo sufrió una herida que perforó sus intestinos"
+    }
+   },
+   {
+    "subject": "Dama de Jabón del Museo Mütter",
+    "relation": "Es el ejemplo de un cuerpo conservado por saponificación (adipocira).",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:55",
+     "quote": "en el Museo Mutter de Philadelphia se exible desde el siglo XIX la llamada dama de Jabón"
+    }
+   },
+   {
+    "subject": "Momias de Guanajuato",
+    "relation": "Es el ejemplo de momificación natural en un ambiente seco, ligado a una epidemia de cólera del siglo XIX.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:55",
+     "quote": "El caso más célebre de Latinoamérica son las momias de Guanajuato en México"
+    }
+   },
+   {
+    "subject": "Hombre de Tollund (hallado en 1950)",
+    "relation": "Es el ejemplo de un cuerpo de turbera tan bien conservado que al encontrarlo creyeron que era un asesinato reciente.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:56",
+     "quote": "El ejemplo más famoso es el llamado hombre de tol tallado en Dinamarca en 1950"
+    }
+   },
+   {
+    "subject": "Ötzi, el hombre de hielo (hallado en 1991)",
+    "relation": "Es el ejemplo de un cuerpo que el frío extremo de los Alpes liofilizó.",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:27",
+     "quote": "el hombre de hielo, hallado en los Alpes en 1991"
+    }
+   },
+   {
+    "subject": "Niños del Llullaillaco (hallados en 1999)",
+    "relation": "Son el ejemplo de cuerpos congelados al morir: tres niños sacrificados por los incas en la cumbre de un volcán argentino.",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:27",
+     "quote": "los niños del yuyaiako, tres menores sacrificados por los incas hace unos 500 años, hallados en 1999"
+    }
+   }
+  ],
+  "doubts": "El video dice que Bass fundó la granja de cuerpos en 1987. Por conocimiento propio, la instalación de la Universidad de Tennessee (Knoxville) data de alrededor de 1980-1981, así que el año podría estar mal. El video no nombra la localidad del cementerio. Por conocimiento propio, el caso de William Shy ocurrió en Franklin, Tennessee, y no se agregó a los lugares. El subtitulado deforma varios nombres: \"Shhay\"/\"Shai\" es William Shy, \"tol tallado\" es Tollund, \"yuyaiako\" es Llullaillaco y \"Mutter\" es Mütter. Los Alpes se ubican sin país preciso porque el video no lo dice (el hallazgo de Ötzi fue en la frontera entre Italia y Austria).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Guillermo el Conquistador",
+    "context": "rey cuyo cadáver reventó en su funeral en 1087"
+   }
+  ]
+ }
+}

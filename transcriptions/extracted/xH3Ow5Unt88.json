@@ -1,0 +1,114 @@
+{
+ "meta": {
+  "video_id": "xH3Ow5Unt88",
+  "video_title": "Historias Innecesarias: Jose Rabadán - El asesino de la katana",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "37bd079d7e48af89",
+  "transcript_words": 3422,
+  "seconds": 24.0,
+  "cost_usd_list": null,
+  "input_tokens": 7033,
+  "output_tokens": 2978,
+  "extracted_at": "2026-11-26T20:42:11"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "José Rabadán: el asesino de la katana",
+  "category": "crimen",
+  "summary": "En el año 2000 en Murcia, un adolescente de dieciséis años obsesionado con las artes marciales y el ocultismo asesinó brutalmente a sus padres y a su hermana menor utilizando una katana y un machete. Tras huir a Alicante y ser arrestado días después, el caso desató una intensa controversia mediática y judicial sobre la imputabilidad juvenil y la reinserción social de menores.",
+  "start": {
+   "value": "2000-04-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:09",
+    "quote": "A las 6 de la mañana, siendo primero de abril, José se levantó de la cama con la katana en sus manos."
+   }
+  },
+  "end": {
+   "value": "2001-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "14:26",
+    "quote": "en junio de 2001 josé ingresó al centro de menores donde estuvo cinco años de condena"
+   }
+  },
+  "end_label": "ingreso al centro de menores",
+  "places": [
+   {
+    "name": "Barrio Santiago el Mayor, Murcia",
+    "region": "Murcia",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "Alicante",
+    "region": "Alicante",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José Rabadán",
+    "role": "Autor confeso del triple asesinato de su familia",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Hoy la historia de José Rabadán, quien por mucho tiempo fue conocido como el loco de la katana."
+    }
+   },
+   {
+    "name": "Rafael Rabadán",
+    "role": "Padre de José y víctima del crimen",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Ellos eran Rafael Rabadán, Mercedes Pardo, José Rabadán el hijo mayor y María Rabadán la hija menor."
+    }
+   },
+   {
+    "name": "Mercedes Pardo",
+    "role": "Madre de José y víctima del crimen",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Ellos eran Rafael Rabadán, Mercedes Pardo, José Rabadán el hijo mayor y María Rabadán la hija menor."
+    }
+   },
+   {
+    "name": "María Rabadán",
+    "role": "Hermana menor de José y víctima del crimen",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Ellos eran Rafael Rabadán, Mercedes Pardo, José Rabadán el hijo mayor y María Rabadán la hija menor."
+    }
+   },
+   {
+    "name": "Sonia",
+    "role": "Adolescente de Barcelona con quien José chateaba y a quien le anticipó el crimen",
+    "evidence": {
+     "t": "04:08",
+     "quote": "Conoce a una chica de Barcelona llamada Sonia de 14 años. En internet encontró chats y foros donde podía hablar con gente que sí compartía sus intereses."
+    }
+   },
+   {
+    "name": "Oliver",
+    "role": "Joven que vivía en una carpa en Alicante con quien José pasó una noche antes de ser detenido",
+    "evidence": {
+     "t": "09:50",
+     "quote": "Donde le pidió a un chico que vivía en una carpa en la calle llamado Oliver si podía indicarle dónde quedaba la estación de tren."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El relato sitúa el acuerdo de condena en junio (presumiblemente del año 2000, poco después del hecho), pero más adelante menciona que ingresó al centro de menores en junio de 2001.",
+  "status": "resuelto",
+  "status_note": "José Rabadán admitió los crímenes y fue condenado bajo la Ley del Menor a seis años de internamiento y libertad vigilada, pena que cumplió en su totalidad.",
+  "mentioned_people": [
+   {
+    "name": "Marilyn Manson",
+    "context": "Músico mencionado por la prensa de la época como supuesta influencia satánica en el asesino"
+   }
+  ]
+ }
+}

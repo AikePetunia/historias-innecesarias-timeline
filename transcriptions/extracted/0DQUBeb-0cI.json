@@ -1,0 +1,171 @@
+{
+ "meta": {
+  "video_id": "0DQUBeb-0cI",
+  "video_title": "Historias Innecesarias: Caso Mago Alex (2019) | Doble Homicidio y Condena a Prisión Perpetua",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "db4c04b1bb4483fb",
+  "transcript_words": 2145,
+  "seconds": 19.0,
+  "cost_usd_list": null,
+  "input_tokens": 5679,
+  "output_tokens": 2594,
+  "extracted_at": "2026-11-26T20:18:15"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Doble crimen del Mago Alex y Jessica Cigola",
+  "category": "crimen",
+  "summary": "El ilusionista Leonardo Fernández y su pareja fueron convocados a un departamento en San Fernando, donde los asesinaron a golpes y puñaladas en el marco de disputas por drogas y dólares falsos. La detención fortuita de un cómplice mientras intentaban saquear la casa del mago en Parque Patricios destapó el doble crimen.",
+  "start": {
+   "value": "2019-10-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:30",
+    "quote": "A la 1:02 de la madrugada dos hombres llegaron en moto a un edificio de la calle 25 de Mayo 1147 de San Fernando... apenas tres minutos después llega una Ford EcoSport al volante Leonardo El Mago Alex Fernández."
+   }
+  },
+  "end": {
+   "value": "2023-12-07",
+   "precision": "dia",
+   "evidence": {
+    "t": "11:44",
+    "quote": "Finalmente el 7 de diciembre de 2023 llegó el veredicto: el Tribunal Oral en lo Criminal 4 de San Isidro... dictó sentencia."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "San Fernando",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Parque Patricios",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Quilmes",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Leonardo Fernández",
+    "role": "víctima, ilusionista conocido como El Mago Alex",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Leonardo Fernández era un mago e ilusionista argentino bastante conocido en el ámbito de los eventos y fiestas... se hacía llamar Alex Ilusionista."
+    }
+   },
+   {
+    "name": "Jessica Alberti Cigola",
+    "role": "víctima, novia de Leonardo Fernández",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Se descubrieron los cadáveres de Leonardo El Mago Alex Fernández y de su novia Jessica Alberti Cigola, ambos habían sido brutalmente asesinados."
+    }
+   },
+   {
+    "name": "Rubén Andrés Grasso",
+    "role": "coautor material del doble homicidio",
+    "evidence": {
+     "t": "11:44",
+     "quote": "Rubén Grasso y Roberto Juan Alegre fueron condenados a prisión perpetua."
+    }
+   },
+   {
+    "name": "Roberto Juan Alegre",
+    "role": "coautor material del doble homicidio, medio hermano de Grasso",
+    "evidence": {
+     "t": "11:44",
+     "quote": "Rubén Grasso y Roberto Juan Alegre fueron condenados a prisión perpetua."
+    }
+   },
+   {
+    "name": "Alexis Miguel Bonet",
+    "role": "remisero contratado para saquear la casa, condenado por robo y encubrimiento",
+    "evidence": {
+     "t": "11:44",
+     "quote": "Alexis Miguel Bonet por su parte fue considerado coautor penalmente responsable del delito de robo simple en concurso real con encubrimiento agravado, su sentencia 10 años y medio."
+    }
+   },
+   {
+    "name": "Gustavo Pieretti",
+    "role": "juez de instrucción que ordenó los allanamientos",
+    "evidence": {
+     "t": "04:05",
+     "quote": "El juez Gustavo Pieretti al enterarse de la situación y ante la imposibilidad de encontrar a Fernández ordenó una serie de allanamientos."
+    }
+   },
+   {
+    "name": "Alejandro Musso",
+    "role": "fiscal de la causa",
+    "evidence": {
+     "t": "07:38",
+     "quote": "A finales de noviembre de 2020 el fiscal Alejandro Musso dio por concluida la investigación y pidió la elevación a juicio."
+    }
+   },
+   {
+    "name": "Esteban Andrejin",
+    "role": "juez del Tribunal Oral en lo Criminal N° 4 de San Isidro",
+    "evidence": {
+     "t": "11:44",
+     "quote": "El Tribunal Oral en lo Criminal 4 de San Isidro integrado por los jueces Esteban Andrejin, Osvaldo Rossi y Federico Ecke dictó sentencia."
+    }
+   },
+   {
+    "name": "Osvaldo Rossi",
+    "role": "juez del Tribunal Oral en lo Criminal N° 4 de San Isidro",
+    "evidence": {
+     "t": "11:44",
+     "quote": "El Tribunal Oral en lo Criminal 4 de San Isidro integrado por los jueces Esteban Andrejin, Osvaldo Rossi y Federico Ecke dictó sentencia."
+    }
+   },
+   {
+    "name": "Federico Ecke",
+    "role": "juez del Tribunal Oral en lo Criminal N° 4 de San Isidro",
+    "evidence": {
+     "t": "11:44",
+     "quote": "El Tribunal Oral en lo Criminal 4 de San Isidro integrado por los jueces Esteban Andrejin, Osvaldo Rossi y Federico Ecke dictó sentencia."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Triple crimen de General Rodríguez (2008)",
+    "relation": "Grasso declaró haber conocido a la víctima en fiestas organizadas por personas vinculadas a esa causa.",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:42",
+     "quote": "Según Grasso los organizadores de la fiesta donde conoció al mago eran personas también vinculadas al triple crimen de General Rodríguez, tema que ya tiene su respectivo video en el canal."
+    }
+   },
+   {
+    "subject": "Caso María Marta García Belsunce",
+    "relation": "Los mismos jueces del TOC 4 de San Isidro habían juzgado y absuelto previamente a Nicolás Pachelo en ese caso.",
+    "self_reference": true,
+    "evidence": {
+     "t": "10:12",
+     "quote": "Los jueces que escucharon su declaración fueron los mismos que juzgaron y absolvieron a Nicolás Pachelo por el asesinato de María Marta García Belsunce, otro caso de alto perfil que también fue tratado en este canal."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "Rubén Grasso y Roberto Alegre fueron condenados a prisión perpetua, mientras que Alexis Bonet recibió diez años y medio de prisión.",
+  "mentioned_people": [
+   {
+    "name": "Nicolás Pachelo",
+    "context": "Mencionado al referir el juicio previo que llevaron adelante los jueces del tribunal."
+   }
+  ]
+ }
+}

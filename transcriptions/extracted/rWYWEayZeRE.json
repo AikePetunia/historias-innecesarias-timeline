@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "video_id": "rWYWEayZeRE",
+  "video_title": "Historias Innecesarias: El crimen en el zoológico (Doble Crimen La Dársena)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "48bc8a2b0ea59d77",
+  "transcript_words": 3470,
+  "seconds": 26.4,
+  "cost_usd_list": null,
+  "input_tokens": 7329,
+  "output_tokens": 3547,
+  "extracted_at": "2026-11-26T20:32:46"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Doble crimen de La Dársena",
+  "category": "crimen",
+  "summary": "En 2003, los cuerpos de Leila Bshier Nazar y Patricia Villalba fueron hallados con signos de tortura en un descampado de Santiago del Estero. La investigación expuso la complicidad del aparato de inteligencia provincial y precipitó el fin del feudo político del juarismo.",
+  "start": {
+   "value": "2003-01-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:38",
+    "quote": "El 16 de enero de 2003 fue al boliche Saravah para encontrarse con, según relatos de sus amigas, Patricio Judgar [...] fue la última vez que Leila Nazar fue vista."
+   }
+  },
+  "end": {
+   "value": "2008-06-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "17:02",
+    "quote": "Lo cierto es que recién en octubre de 2007 inició el juicio oral que concluiría meses después el 24 de junio de 2008."
+   }
+  },
+  "end_label": "sentencia",
+  "places": [
+   {
+    "name": "La Dársena",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Santiago del Estero",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Banda",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Leila Bshier Nazar",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "05:35",
+     "quote": "fueron encontrados los restos de Leila Bshier Nazar de 22 años y de Patricia Villalba de 26."
+    }
+   },
+   {
+    "name": "Patricia Villalba",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "05:35",
+     "quote": "fueron encontrados los restos de Leila Bshier Nazar de 22 años y de Patricia Villalba de 26."
+    }
+   },
+   {
+    "name": "Antonio Musa Azar",
+    "role": "jefe de inteligencia provincial y autor intelectual de los crímenes",
+    "evidence": {
+     "t": "19:06",
+     "quote": "Antonio Musa Azar, por otra parte, fue condenado en 2008 a prisión perpetua por violación y asesinato."
+    }
+   },
+   {
+    "name": "Patricio Judgar",
+    "role": "carnicero condenado por el asesinato de Leila Bshier Nazar",
+    "evidence": {
+     "t": "19:06",
+     "quote": "en el juicio se estableció que a Leila la mató Patricio Judgar el carnicero [...] Patricio Judgar, el carnicero, recibió una condena de 22 años."
+    }
+   },
+   {
+    "name": "Carlos Arturo Juárez",
+    "role": "caudillo político y exgobernador de Santiago del Estero",
+    "evidence": {
+     "t": "00:30",
+     "quote": "El doble crimen de La Dársena se ejecutó en pleno juarismo, un poder político conformado por Carlos Arturo Juárez y Mercedes Marina Aragonés de Juárez."
+    }
+   },
+   {
+    "name": "Mercedes Marina Aragonés de Juárez",
+    "role": "gobernadora de Santiago del Estero destituida tras el caso",
+    "evidence": {
+     "t": "19:06",
+     "quote": "a raíz de eso se ordenó la destitución y la detención de la gobernadora y con ello la caída del feudo juarista."
+    }
+   },
+   {
+    "name": "Antonio Musa Azar (hijo)",
+    "role": "hijo del jefe de inteligencia, acusado y absuelto por el beneficio de la duda",
+    "evidence": {
+     "t": "20:09",
+     "quote": "El hijo de Musa Azar, Musita, y otros 10 acusados fueron absueltos por el beneficio de la duda."
+    }
+   },
+   {
+    "name": "Enrique Prueger",
+    "role": "perito criminalístico contratado por la Justicia",
+    "evidence": {
+     "t": "10:13",
+     "quote": "Pero quien realmente ayudaría a direccionar este crimen de manera correcta sería Enrique Prueger, perito criminalístico contratado por el Superior Tribunal de Justicia."
+    }
+   },
+   {
+    "name": "Dardo Herrera",
+    "role": "juez de instrucción de la causa",
+    "evidence": {
+     "t": "12:15",
+     "quote": "ahora a cinco meses del hallazgo de los cuerpos de Leila y de Patricia, el juez Dardo Herrera quiere meterse de lleno en la hipótesis que involucra a los poderosos de Santiago."
+    }
+   },
+   {
+    "name": "Luis Santucho",
+    "role": "abogado de las familias de las víctimas",
+    "evidence": {
+     "t": "12:45",
+     "quote": "La pista que acercó hace aproximadamente un mes el abogado Luis Santucho también involucra a los hijos de los poderosos."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso María Soledad Morales (1990)",
+    "relation": "Crimen vinculado a 'hijos del poder' que motivó marchas del silencio y provocó la caída del régimen provincial dominante, al igual que en Santiago del Estero.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "una historia que seguramente te remonte a la de María Soledad Morales ocurrida en Catamarca. Hay muchas similitudes con ese caso y si no viste el video sobre esa historia te invito a verlo."
+    }
+   },
+   {
+    "subject": "Asesinato de José Luis Cabezas (1997)",
+    "relation": "Caso de repercusión nacional donde se había utilizado por primera vez el software Excalibur de análisis de cruces telefónicos, empleado luego en La Dársena.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:15",
+     "quote": "gracias al análisis de llamadas telefónicas con el sistema Excalibur, sistema que había sido usado por primera vez algunos años atrás en el crimen de José Luis Cabezas."
+    }
+   },
+   {
+    "subject": "Caso Carlos Menem Jr. (1995)",
+    "relation": "Causa penal de trascendencia pública en la que también había trabajado como perito el criminalista Enrique Prueger.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:13",
+     "quote": "quien ya había trabajado en casos de amplia relevancia como el caso de Carlos Menem Jr. o el caso del soldado Carrasco."
+    }
+   },
+   {
+    "subject": "Caso Omar Carrasco (1994)",
+    "relation": "Caso criminal de notoriedad federal investigado previamente por el perito Enrique Prueger.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:13",
+     "quote": "quien ya había trabajado en casos de amplia relevancia como el caso de Carlos Menem Jr. o el caso del soldado Carrasco."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente el apellido de Leila como 'Bay nzar' o 'Bayer nzar', cuando la grafía correcta en las causas judiciales es Bshier Nazar. Lo mismo ocurre con el boliche 'saraba' (Saravah).",
+  "status": "resuelto",
+  "status_note": "La justicia condenó en 2008 a prisión perpetua a Antonio Musa Azar y a tres policías como autores del hecho, y a 22 años a Patricio Judgar.",
+  "mentioned_people": [
+   {
+    "name": "Juan Schiaretti",
+    "context": "interventor federal enviado por el gobierno nacional a Santiago del Estero a mediados de los años noventa"
+   },
+   {
+    "name": "Carlos Menem",
+    "context": "presidente de la Nación durante una de las gobernaciones de Carlos Juárez"
+   },
+   {
+    "name": "Carlos Díaz",
+    "context": "vicegobernador y dirigente de confianza que asumió brevemente la gobernación en 2002 antes de Nina Juárez"
+   },
+   {
+    "name": "Néstor Ick",
+    "context": "empresario influyente y dueño de medios en Santiago del Estero, mencionado en una de las pistas de la fiesta privada"
+   },
+   {
+    "name": "Gustavo Ick",
+    "context": "hijo del empresario Néstor Ick, investigado en una de las hipótesis del caso"
+   }
+  ]
+ }
+}

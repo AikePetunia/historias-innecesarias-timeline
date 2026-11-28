@@ -1,0 +1,69 @@
+---
+// "Un día como hoy": historias que pasaron en esta fecha. La fecha se calcula en el navegador (el sitio es estático).
+import ViewShell from "../layouts/ViewShell.astro";
+import { stories, miniJSON } from "../lib/views";
+
+const exact = stories.filter((s) => s.precision === "dia" && /^-?\d{1,4}-\d{2}-\d{2}$/.test(String(s.start)));
+const days = JSON.stringify(exact.map((s) => {
+  const [y, m, d] = String(s.start).split("-");
+  return { id: s.id, slug: s.slug, t: s.ageRestricted ? "" : s.title, d: s.dateText, md: `${m}-${d}`, y: +y, c: s.cat, r: s.ageRestricted ? 1 : 0, p: [s.flag, s.place].filter(Boolean).join(" "), ar: s.ageRestricted ? (s.ageReasons ?? ["temas sensibles"]).join(", ") : "", real: s.title };
+})).replace(/</g, "\\u003c");
+---
+<ViewShell title="Un día como hoy · Historias Innecesarias, en el tiempo" description="Qué historias del canal Historias Innecesarias pasaron un día como hoy." current="hoy" miniData={miniJSON([])}>
+  <div class="vhead">
+    <h1 id="hoy-title">Un día como hoy</h1>
+    <p id="hoy-sub">Historias del canal que pasaron en esta fecha, en cualquier año. Solo cuentan las que tienen el día exacto ({exact.length} de {stories.length}).</p>
+    <div class="legend">
+      <label class="pick">Elegir otro día <input type="date" id="hoy-date" /></label>
+      <button type="button" class="link" id="hoy-today" hidden>Volver a hoy</button>
+    </div>
+  </div>
+  <ul class="cards" id="hoy-list" aria-live="polite"></ul>
+  <script type="application/json" id="hoy-data" set:html={days} />
+  <script>
+    type D = { id: string; slug: string; t: string; d: string; md: string; y: number; c: string; r: number; p: string; ar: string; real: string };
+    const all: D[] = JSON.parse(document.getElementById("hoy-data")!.textContent!);
+    const list = document.getElementById("hoy-list")!, title = document.getElementById("hoy-title")!, sub = document.getElementById("hoy-sub")!;
+    const input = document.getElementById("hoy-date") as HTMLInputElement;
+    const MONTHS = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+    const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+    let ageAll = false; try { ageAll = localStorage.getItem("hi-age-ok") === "1"; } catch { /* */ }
+    const pad = (n: number) => String(n).padStart(2, "0");
+    const dayNum = (md: string) => { const [m, d] = md.split("-").map(Number); return (m - 1) * 31 + d; };
+    function render(date: Date) {
+      const md = `${pad(date.getMonth() + 1)}-${pad(date.getDate())}`, now = new Date().getFullYear();
+      const isToday = date.toDateString() === new Date().toDateString();
+      const label = `${date.getDate()} de ${MONTHS[date.getMonth()]}`;
+      // el mismo día; si no hay, la misma semana (±3 días, también cruzando fin de año); si tampoco, el mismo mes
+      let hits = all.filter((s) => s.md === md), scope = "day";
+      if (!hits.length) { hits = all.filter((s) => { const d = Math.abs(dayNum(s.md) - dayNum(md)); return Math.min(d, 372 - d) <= 3; }); scope = "week"; }
+      if (!hits.length) { hits = all.filter((s) => s.md.slice(0, 2) === md.slice(0, 2)); scope = "month"; }
+      hits.sort((a, b) => a.y - b.y);
+      document.getElementById("hoy-today")!.hidden = isToday;
+      title.textContent = isToday ? `Un día como hoy, ${label}` : label;
+      sub.textContent = scope === "day" ? `${hits.length} ${hits.length === 1 ? "historia pasó" : "historias pasaron"} un ${label}.`
+        : scope === "week" ? `Ninguna historia pasó exactamente un ${label}. Estas pasaron esa misma semana.`
+        : `Ninguna historia pasó cerca del ${label}. Estas pasaron en ${MONTHS[date.getMonth()]}.`;
+      list.innerHTML = hits.map((s) => {
+        const hidden = s.r && !ageAll;
+        return `<li class="scard" style="--catc: var(--c-${s.c})" data-card="${s.id}" data-slug="${s.slug}" data-title="${esc(s.real)}" data-date="${esc(s.d)}" data-place="${esc(s.p)}" data-r="${s.r}" data-ar="${esc(s.ar)}"><a class="face" href="/historia/${s.slug}/">
+          ${hidden ? `<span class="ph">Restricción de edad</span>` : `<img src="https://i.ytimg.com/vi/${s.id}/mqdefault.jpg" alt="" loading="lazy" />`}
+          <span class="y">${esc(s.d)} · hace ${now - s.y} años</span>
+          <b>${hidden ? "Video con restricción de edad" : esc(s.t || "")}</b><small>${hidden ? "" : esc(s.p)}</small></a></li>`;
+      }).join("") || `<li class="muted">No hay historias con fecha exacta en ${MONTHS[date.getMonth()]}.</li>`;
+      input.value = `${date.getFullYear()}-${md}`;
+    }
+    input.onchange = () => { if (input.value) { const [y, m, d] = input.value.split("-").map(Number); render(new Date(y, m - 1, d)); } };
+    document.getElementById("hoy-today")!.onclick = () => render(new Date());
+    render(new Date());
+  </script>
+  <script>
+    import "../scripts/storycard.ts";
+  </script>
+</ViewShell>
+<style>
+  .pick { display: inline-flex; gap: 8px; align-items: center; font-weight: 600; color: var(--ink); }
+  .pick input { font: inherit; color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 8px; padding: 6px 8px; }
+  .link { all: unset; cursor: pointer; color: var(--link); font-weight: 700; }
+  .link:focus-visible { outline: 2px solid var(--accent); }
+</style>

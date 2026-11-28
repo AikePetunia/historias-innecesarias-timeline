@@ -1,0 +1,255 @@
+{
+ "meta": {
+  "video_id": "nppUION-Kag",
+  "video_title": "Historias Innecesarias: Dario Dubois",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "22e25a448c804e6c",
+  "transcript_words": 3158,
+  "seconds": 41.2,
+  "cost_usd_list": 0.1644044,
+  "input_tokens": 15929,
+  "output_tokens": 4182,
+  "extracted_at": "2026-11-26T11:57:51"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Darío Dubois, el defensor que jugaba maquillado",
+  "category": "deporte",
+  "summary": "Darío Dubois fue defensor en la Primera D y además músico metalero. En 1998, en Ferrocarril Midland, empezó a salir a la cancha con la cara pintada al estilo del black metal noruego, y la AFA de Grondona terminó sacando una disposición solo para prohibírselo. El video recorre su carrera rebelde en el ascenso, sus denuncias de coimas, la lesión que lo dejó sin jugar, su asesinato en 2008, que nunca se esclareció, y el mito que creció después.",
+  "start": {
+   "value": "1998",
+   "precision": "año",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Una tarde de 1998 en el vestuario de Ferrocarril Midland, un club de la última categoría del fútbol argentino"
+   }
+  },
+  "end": {
+   "value": "2008-03-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:52",
+    "quote": "Finalmente, Darío Dubois murió de hemorragias internas un 17 de marzo. Tenía 37 años"
+   }
+  },
+  "end_label": "asesinato de Dubois",
+  "places": [
+   {
+    "name": "Ferrocarril Midland, barrio Libertad, Merlo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Isidro Casanova, La Matanza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cancha de Victoriano Arenas, Valentín Alsina",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cancha de Excursionistas, Bajo Belgrano",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cementerio de San Justo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Barrio Villegas, La Matanza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Godoy Cruz",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Darío Enrique Dubois",
+    "role": "protagonista; defensor del ascenso que jugaba maquillado, asesinado en 2008",
+    "evidence": {
+     "t": "02:32",
+     "quote": "Darío Enrique Dubois, nacido en 1971 y se crió en el oeste del conurbano, en La Matanza"
+    }
+   },
+   {
+    "name": "Julio Grondona",
+    "role": "presidente de la AFA que dictó la prohibición de jugar maquillado",
+    "evidence": {
+     "t": "05:15",
+     "quote": "La AFA de Julio Grondona dictó una disposición que prohibía jugar maquillado."
+    }
+   },
+   {
+    "name": "Walter Marini",
+    "role": "periodista que le hizo a Dubois su primera entrevista en 1996",
+    "evidence": {
+     "t": "02:32",
+     "quote": "un periodista llamado Walter Marini le pidió una entrevista, la primera de su vida"
+    }
+   },
+   {
+    "name": "Juan Carlos Moreno",
+    "role": "árbitro al que, según la anécdota, se le cayó un fajo de billetes al expulsar a Dubois",
+    "evidence": {
+     "t": "06:17",
+     "quote": "El árbitro, Juan Carlos Moreno, le sacó una roja"
+    }
+   },
+   {
+    "name": "Gabi Pilo",
+    "role": "utilero de Victoriano Arenas que le prestó los anteojos negros",
+    "evidence": {
+     "t": "07:49",
+     "quote": "el utilero Gabi Pilo eh se los di para que me los tenga"
+    }
+   },
+   {
+    "name": "Adrián Sánchez",
+    "role": "sobrino de Dubois, entró a las inferiores de Boca y llegó a Primera con Atlético Tucumán",
+    "evidence": {
+     "t": "14:25",
+     "quote": "Aquel sobrino que entró a Boca mientras él agonizaba Adrián Sánchez"
+    }
+   },
+   {
+    "name": "Alejandra Dubois",
+    "role": "hermana de Dubois, madre de Adrián",
+    "evidence": {
+     "t": "12:22",
+     "quote": "Adrián, el hijo de su hermana Alejandra, había quedado en las inferiores de Boca"
+    }
+   },
+   {
+    "name": "Matías Dubois",
+    "role": "hijo de Darío Dubois",
+    "evidence": {
+     "t": "14:56",
+     "quote": "Y está Matías, el hijo de Darío, del que se sabe muy poco."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "La AFA dictó una regla que prohíbe jugar con la cara pintada, escrita para él",
+    "evidence": {
+     "t": "05:46",
+     "quote": "No existía ninguna regla así en el fútbol argentino. La escribieron específicamente por él."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Nota de The Guardian sobre su historia (2017)",
+    "evidence": {
+     "t": "14:25",
+     "quote": "The Guardian contó su historia en 2017 como la historia olvidada del fútbol argentino."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Nota de Copa 90 sobre él",
+    "evidence": {
+     "t": "14:25",
+     "quote": "Copa 90, un medio inglés de cultura futbolera, lo presentó a su audiencia"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Peter Capusotto y sus videos (muñequito de Dubois, según algunas notas)",
+    "evidence": {
+     "t": "14:25",
+     "quote": "hasta un muñequito suyo en Peter Capusotto y sus videos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Banda experimental Darío Dubois Dúo",
+    "evidence": {
+     "t": "13:54",
+     "quote": "apareció una banda experimental que se bautizó Darío Dubois Dúo"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Mural en su honor en Godoy Cruz, Mendoza",
+    "evidence": {
+     "t": "14:25",
+     "quote": "mural en Godoy Cruz, Mendoza, a 1000 km de cualquier cancha"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Carrera: 146 partidos registrados y 13 goles",
+    "evidence": {
+     "t": "11:20",
+     "quote": "Su carrera quedó en 146 partidos registrados y 13 goles."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Recital por justicia en barrio Villegas (mayo de 2008), siete bandas y unas 500 personas",
+    "evidence": {
+     "t": "13:54",
+     "quote": "En mayo de 2008, sus amigos y su hermano organizaron un recital en el barrio Villegas para pedir justicia."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Ataque 77",
+    "relation": "La banda contrató a Dubois como sonidista a principios de 2008, pero lo mataron antes de su primera fecha.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:50",
+     "quote": "Ataque 77, una de las bandas más populares del punk rock argentino, lo había contratado como sonidista."
+    }
+   },
+   {
+    "subject": "V8 y Hermética (metal del conurbano)",
+    "relation": "Son la escena metalera obrera del conurbano de la que salió la identidad de Dubois.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:31",
+     "quote": "En 1979 se había formado V8, la banda que fundó el metal argentino"
+    }
+   }
+  ],
+  "doubts": "El año de la muerte (2008) sale del contexto (\"principios de marzo de 2008\"); la fecha solo dice \"un 17 de marzo\". Dubois habla de 16 partidos pintado y después de 14. Lo de Grondona y el árbitro es \"leyenda del ambiente\", y la anécdota del fajo tiene varias versiones. \"En una baldosa\" sería el sitio web En Una Baldosa. \"Corre Guachín\" es el nombre de la cumbia según el subtitulado. \"La Ferrere\" se corrigió a Laferrere. El apellido de Alejandra y de Matías se supone Dubois, el video no lo dice. Se dice que Hermética nació en San Martín. No se aclara en qué año la AFA dictó la prohibición: fue alrededor de 1999.",
+  "status": "sin_resolver",
+  "status_note": "En 18 años no se dio a conocer ningún detenido ni sospechoso. Hay dos versiones, un robo al azar o una venganza, y ninguna se probó.",
+  "mentioned_people": [
+   {
+    "name": "Sandro",
+    "context": "debutó como cantante en los bailes de Victoriano Arenas"
+   },
+   {
+    "name": "Ernesto \"Che\" Guevara",
+    "context": "Dubois lo admiraba"
+   },
+   {
+    "name": "Edgar Davids",
+    "context": "comparación por los anteojos negros"
+   },
+   {
+    "name": "Diego Capusotto",
+    "context": "su programa habría tenido un muñequito de Dubois"
+   }
+  ]
+ }
+}

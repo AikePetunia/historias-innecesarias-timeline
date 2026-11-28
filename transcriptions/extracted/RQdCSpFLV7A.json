@@ -1,0 +1,413 @@
+{
+ "meta": {
+  "video_id": "RQdCSpFLV7A",
+  "video_title": "Historias Innecesarias: Selena Quintanilla - La historia completa",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "881008f48b6c0a33",
+  "transcript_words": 7021,
+  "seconds": 53.0,
+  "cost_usd_list": 0.27304839999999997,
+  "input_tokens": 25187,
+  "output_tokens": 5911,
+  "extracted_at": "2026-11-26T11:58:44"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El asesinato de Selena Quintanilla",
+  "category": "crimen",
+  "summary": "El video repasa la carrera de Selena Quintanilla: de la banda familiar que tocaba por Texas a estrella de la música tejana con un Grammy y un disco en inglés a punto de salir. En paralelo cuenta cómo Yolanda Saldívar pasó de fundar el club de fans a manejar los negocios de la cantante, hasta que en 1995 descubrieron un faltante de dinero y la enfrentaron en un motel de Corpus Christi. También sigue el juicio, el duelo masivo y el legado de Selena.",
+  "start": {
+   "value": "1995-03-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Viernes 31 de marzo de 1995, a las 11:48 de la mañana, en un motel de Texas"
+   }
+  },
+  "end": {
+   "value": "1995-10-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "38:56",
+    "quote": "El 23 de octubre de 1995, el jurado se retiró a deliberar. Tardó 2 horas y 23 minutos. El veredicto, culpable de asesinato en primer grado."
+   }
+  },
+  "end_label": "veredicto del juicio",
+  "places": [
+   {
+    "name": "Motel Days Inn, Corpus Christi",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Lake Jackson",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "San Antonio",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Oficinas de Q Productions, calle Leopard, Corpus Christi",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Houston",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Astrodome, Houston",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Bayfront Plaza Auditorium, Corpus Christi",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Radio City Music Hall, Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Monterrey",
+    "region": "Nuevo León",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Penal de mujeres de Gatesville",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Selena Quintanilla Pérez",
+    "role": "cantante de música tejana, víctima del asesinato",
+    "evidence": {
+     "t": "01:02",
+     "quote": "es la artista latina más grande de Estados Unidos. Se llama Selena Quintanilla."
+    }
+   },
+   {
+    "name": "Yolanda Saldívar",
+    "role": "fundadora del club de fans y gerente de las boutiques; autora del disparo, condenada a perpetua",
+    "evidence": {
+     "t": "10:31",
+     "quote": "nace el club de fans oficial de Selena con sede en San Antonio y Yolanda Saldívar como fundadora y presidenta"
+    }
+   },
+   {
+    "name": "Abraham Quintanilla",
+    "role": "padre y mánager de Selena, fundador de Q Productions; descubrió el desvío de fondos",
+    "evidence": {
+     "t": "20:27",
+     "quote": "Abraham comenzó a investigar y descubrió que la cuenta bancaria del club de fans estaba abierta nombre de una hermana de Yolanda"
+    }
+   },
+   {
+    "name": "Chris Pérez",
+    "role": "guitarrista de Los Dinos y esposo de Selena",
+    "evidence": {
+     "t": "13:03",
+     "quote": "se escaparon el 2 de abril de 1992 para casarse por civil y en secreto en el condado de Nueces"
+    }
+   },
+   {
+    "name": "A.B. Quintanilla",
+    "role": "hermano de Selena, bajista y compositor de Los Dinos",
+    "evidence": {
+     "t": "13:34",
+     "quote": "Como la flor, compuesta en solo 20 minutos por AB"
+    }
+   },
+   {
+    "name": "Suzette Quintanilla",
+    "role": "hermana y baterista de Selena; luego presidenta de Q Productions",
+    "evidence": {
+     "t": "46:40",
+     "quote": "Suzette, la baterista que odiaba la batería, desde 2016 preside Q Productions"
+    }
+   },
+   {
+    "name": "Marcella Quintanilla",
+    "role": "madre de Selena, al frente de su fundación benéfica",
+    "evidence": {
+     "t": "03:35",
+     "quote": "la esposa de Abraham, Marcela, dio a luz a su tercera hija, Selena"
+    }
+   },
+   {
+    "name": "José Behar",
+    "role": "ejecutivo de EMI Latin que la firmó en 1989",
+    "evidence": {
+     "t": "08:31",
+     "quote": "un ejecutivo discográfico cubano-americano llamado José Bejar, que acababa de mudarse a Texas para dirigir un sello nuevo, EMI Latin"
+    }
+   },
+   {
+    "name": "Martín Gómez",
+    "role": "diseñador de las boutiques de Selena, renunció por los sabotajes de Saldívar",
+    "evidence": {
+     "t": "18:55",
+     "quote": "Incluso Martín Gómez, el diseñador, contó que Yolanda le bloqueaba el acceso a Selena"
+    }
+   },
+   {
+    "name": "Debra Ramírez",
+    "role": "prima de Selena, contratada para la administración y apartada por Saldívar",
+    "evidence": {
+     "t": "18:55",
+     "quote": "una prima de Selena, Debra Ramírez, había sido"
+    }
+   },
+   {
+    "name": "Ricardo Martínez",
+    "role": "médico de confianza de Selena; Saldívar le contó una supuesta violación",
+    "evidence": {
+     "t": "22:29",
+     "quote": "llamó llorando a un médico de confianza de Selena, el doctor Ricardo Martínez"
+    }
+   },
+   {
+    "name": "Carlos Valdez",
+    "role": "fiscal de distrito en el juicio contra Saldívar",
+    "evidence": {
+     "t": "38:26",
+     "quote": "La fiscalía, encabezada por el fiscal de distrito Carlos Valdés"
+    }
+   },
+   {
+    "name": "Douglas Tinker",
+    "role": "abogado defensor de Yolanda Saldívar",
+    "evidence": {
+     "t": "38:26",
+     "quote": "La defensa, a cargo de Douglas Tinker, apostó todo a un accidente."
+    }
+   },
+   {
+    "name": "María Celeste Arrarás",
+    "role": "periodista de Primer Impacto que entrevistó a Saldívar en prisión y escribió un libro",
+    "evidence": {
+     "t": "41:55",
+     "quote": "dio otra a la periodista María Celeste Arrarás de Primer Impacto"
+    }
+   },
+   {
+    "name": "Howard Stern",
+    "role": "conductor radial que se burló de Selena el día de su entierro y luego se disculpó",
+    "evidence": {
+     "t": "33:24",
+     "quote": "el conductor radial más escuchado de Estados Unidos, Howard Stern, dedicó un segmento a burlarse de Selena"
+    }
+   },
+   {
+    "name": "George W. Bush",
+    "role": "gobernador de Texas que declaró el Día de Selena",
+    "evidence": {
+     "t": "35:32",
+     "quote": "el gobernador de Texas, un jovencísimo George Bush, declaraba el 16 de abril, cumpleaños de Selena, como"
+    }
+   },
+   {
+    "name": "Jennifer Lopez",
+    "role": "actriz que interpretó a Selena en la película de 1997",
+    "evidence": {
+     "t": "47:11",
+     "quote": "una bailarina y actriz emergente del Bronx de raíz puertorriqueña llamada Jennifer"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Selena (1997), protagonizada por Jennifer Lopez",
+    "evidence": {
+     "t": "47:11",
+     "quote": "La película que produjo \"Selena\", estrenada en 1997, convocó a 21.000 personas que audicionaron"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Selena: la serie (Netflix, 2020)",
+    "evidence": {
+     "t": "46:40",
+     "quote": "produjo tanto la serie de Netflix de 2020 que fue un poco criticada"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Selena y los Dinos (2025)",
+    "evidence": {
+     "t": "46:40",
+     "quote": "el documental de 2025 \"Selena y los Dinos\". Hecho con cintas caseras en VHS"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "To Selena, with Love, de Chris Pérez (2012)",
+    "evidence": {
+     "t": "45:38",
+     "quote": "En 2012 publicó un libro \"To Selena with love\" contando el"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "El secreto de Selena, de María Celeste Arrarás",
+    "evidence": {
+     "t": "43:02",
+     "quote": "De ese material salió un libro, El secreto de Selena"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Grammy a mejor álbum mexicano-americano por Live (1 de marzo de 1994)",
+    "evidence": {
+     "t": "13:34",
+     "quote": "El 1º de marzo de 1994"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Álbum póstumo Dreaming of You (18 de julio de 1995): 175.000 copias el primer día",
+    "evidence": {
+     "t": "37:25",
+     "quote": "Salió el 18 de julio de 1995 y solo en ese primer día vendió 175,000 copias"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Como la flor (1992), de A.B. Quintanilla",
+    "evidence": {
+     "t": "13:34",
+     "quote": "Como la flor, compuesta en solo 20 minutos por AB"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Nacimiento de la revista People en Español tras la edición dedicada a Selena",
+    "evidence": {
+     "t": "36:53",
+     "quote": "al año siguiente nació una revista nueva, People en español"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Grammy de Chris Pérez Band por Resurrection (1999)",
+    "evidence": {
+     "t": "45:38",
+     "quote": "En 1999 sacó un disco con su propia banda, Resurrection"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Monumento Mirador de la Flor en Corpus Christi (1997)",
+    "evidence": {
+     "t": "47:42",
+     "quote": "en 1997 se levantó un monumento junto al mar, el mirador de la flor"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Álbum Moonchild Mixes (2022), con la voz envejecida digitalmente",
+    "evidence": {
+     "t": "48:12",
+     "quote": "en 2022 salió el"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Juicio a O.J. Simpson (1995)",
+    "relation": "La absolución de Simpson tres semanas antes, en un juicio televisado, hizo que el juez prohibiera las cámaras en el juicio a Saldívar.",
+    "self_reference": false,
+    "evidence": {
+     "t": "37:55",
+     "quote": "tan solo 3 semanas antes O.J. Simpson había sido absuelto tras el primer juicio del siglo televisado"
+    }
+   },
+   {
+    "subject": "Asesinato de John Lennon (1980)",
+    "relation": "La prensa comparó el duelo por Selena con el de las muertes de Lennon y de Elvis Presley.",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:53",
+     "quote": "la prensa comparó las escenas de dolor con las muertes de John Lennon o de Elvis"
+    }
+   }
+  ],
+  "doubts": "Correcciones de nombres hechas sobre el subtitulado: \"José Bejar\" sería José Behar; \"más\" sería el grupo Mazz; \"su set\" y \"Evrahan\" son Suzette y Abraham; \"Place to Shoot\" sería la armería A Place to Shoot; \"Batesville\" sería Gatesville (penal de mujeres de Texas); el apellido del fiscal se escribe Valdez. La frase \"En la casa de Yolanda de Corpus Christi... hoy funciona el museo Selena\" parece mal transcripta: el museo funciona en el edificio de Q Productions. Elegí como cierre el veredicto (23/10/1995). Entre los desenlaces posteriores están el ingreso a prisión (22/11/1995) y la primera libertad condicional negada (27/03/2025). La transcripción dice que Becky G le dedicó un premio \"en 2026\", lo que podría ser un error.",
+  "status": "resuelto",
+  "status_note": "Yolanda Saldívar fue declarada culpable de asesinato en primer grado y condenada a perpetua. En marzo de 2025 le negaron la libertad condicional y la próxima revisión será en 2030.",
+  "mentioned_people": [
+   {
+    "name": "Laura Canales",
+    "context": "reina tejana de los 80, a quien Selena le ganó el premio en 1987"
+   },
+   {
+    "name": "Shelly Lares",
+    "context": "cantante tejana favorita de Saldívar y antigua banda de Chris Pérez"
+   },
+   {
+    "name": "Johnny Canales",
+    "context": "conductor del programa de televisión tejano"
+   },
+   {
+    "name": "Gloria Estefan",
+    "context": "Behar comparó a Selena con ella"
+   },
+   {
+    "name": "Little Joe",
+    "context": "pionero de la música tejana con Little Joe y la Familia"
+   },
+   {
+    "name": "O.J. Simpson",
+    "context": "juicio televisado de 1995"
+   },
+   {
+    "name": "Elvis Presley",
+    "context": "comparación del duelo masivo"
+   },
+   {
+    "name": "John Lennon",
+    "context": "comparación del duelo masivo"
+   },
+   {
+    "name": "Selena Gomez",
+    "context": "lleva su nombre por Selena"
+   },
+   {
+    "name": "Beyoncé",
+    "context": "artista influenciada por Selena"
+   },
+   {
+    "name": "Karol G",
+    "context": "artista influenciada por Selena"
+   },
+   {
+    "name": "Becky G",
+    "context": "le dedicó un premio y un homenaje"
+   },
+   {
+    "name": "Abraham Lincoln",
+    "context": "las pertenencias de Selena están cerca de las suyas en el Smithsonian"
+   }
+  ]
+ }
+}

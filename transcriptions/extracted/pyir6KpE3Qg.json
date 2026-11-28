@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "video_id": "pyir6KpE3Qg",
+  "video_title": "Historias Innecesarias: La destrucción de Pompeya",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ee57dbdf786724da",
+  "transcript_words": 2490,
+  "seconds": 28.2,
+  "cost_usd_list": 0.1545844,
+  "input_tokens": 58890,
+  "output_tokens": 3300,
+  "extracted_at": "2026-11-26T19:30:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La destrucción de Pompeya por el Vesubio",
+  "category": "catastrofe",
+  "summary": "En el año 79, una erupción del Vesubio enterró Pompeya bajo cenizas, lapilli y flujos piroclásticos en unas 24 horas, y también destruyó Herculano. La ciudad quedó olvidada durante siglos. Hallazgos casuales en 1592 y 1748 llevaron a excavarla, y en 1763 se confirmó que era Pompeya. Después vinieron los moldes de yeso de Fiorelli y estudios modernos que mostraron cómo era la vida cotidiana en una ciudad romana.",
+  "start": {
+   "value": "0079-08-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "A primera hora del 24 de agosto del año 79, la gente de Pompeya notaba algo raro."
+   }
+  },
+  "end": {
+   "value": "1763",
+   "precision": "año",
+   "evidence": {
+    "t": "09:43",
+    "quote": "Recién en 1763,"
+   }
+  },
+  "end_label": "identificación oficial de las ruinas como Pompeya",
+  "places": [
+   {
+    "name": "Pompeya",
+    "region": "Campania",
+    "country": "Italia",
+    "main": true
+   },
+   {
+    "name": "Herculano",
+    "region": "Campania",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Monte Vesubio",
+    "region": "Campania",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Miseno",
+    "region": "Campania",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Nápoles",
+    "region": "Campania",
+    "country": "Italia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Plinio el Joven",
+    "role": "testigo de la erupción desde Miseno; dejó escrita la descripción de la nube",
+    "evidence": {
+     "t": "03:37",
+     "quote": "Plinio, el joven, un joven aristócrata que"
+    }
+   },
+   {
+    "name": "Plinio el Viejo",
+    "role": "almirante de la flota romana y naturalista; salió en barco hacia la zona del desastre y murió",
+    "evidence": {
+     "t": "04:07",
+     "quote": "Su tío Plío, el Viejo, almirante de la flota romana y naturalista, partió un barco hacia la zona del desastre y nunca regresó."
+    }
+   },
+   {
+    "name": "Domenico Fontana",
+    "role": "arquitecto que encontró restos por casualidad en 1592 mientras desviaba el río Sarno",
+    "evidence": {
+     "t": "08:12",
+     "quote": "el arquitecto Domenico Fontana se topó de casualidad con fragmentos de mármol"
+    }
+   },
+   {
+    "name": "Giuseppe Fiorelli",
+    "role": "inspector de antigüedades que en 1863 inventó la técnica de los moldes de yeso de las víctimas",
+    "evidence": {
+     "t": "10:45",
+     "quote": "En 1863, el arqueólogo Josep Fiorelli, aunque técnicamente era inspector de antigüedades"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Pink Floyd: Live at Pompeii (concierto filmado en el anfiteatro de Pompeya)",
+    "evidence": {
+     "t": "13:20",
+     "quote": "Porque Pink Floyd, 2000 años después de la erupción, grabó en el anfiteatro del lugar"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Terremoto de Pompeya (año 62)",
+    "relation": "Antecedente: un sismo que dañó la ciudad 17 años antes de la erupción",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:05",
+     "quote": "En el año 62, un fuerte terremoto sacudió Pompeya y causó enormes daños"
+    }
+   },
+   {
+    "subject": "Hallazgo de esqueletos en Herculano (1980-1982)",
+    "relation": "Unos 300 esqueletos en la playa que demostraron que los flujos piroclásticos mataron a los habitantes de Herculano",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:10",
+     "quote": "en los años 1980 y 82 se encontraron"
+    }
+   },
+   {
+    "subject": "Erupción del Volcán de Fuego, Guatemala (2018)",
+    "relation": "Se usa como ejemplo actual para mostrar cómo es un flujo piroclástico como los que arrasaron Pompeya",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:37",
+     "quote": "El video es del 3 de junio de 2018 cuando el volcán de fuego en Guatemala entró en erupción."
+    }
+   },
+   {
+    "subject": "Erupción volcánica en la península de Kamchatka",
+    "relation": "Se usa como ejemplo actual de la acumulación de ceniza, en una erupción mucho más débil que la del Vesubio",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:37",
+     "quote": "Así quedó una parte de Rusia luego de la erupción de un volcán en la península de Kamchatka"
+    }
+   },
+   {
+    "subject": "Erupción del Vesubio de 1944",
+    "relation": "La última erupción del mismo volcán, durante la Segunda Guerra Mundial",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:51",
+     "quote": "La última erupción del besubio fue en 1944 durante la Segunda Guerra Mundial."
+    }
+   }
+  ],
+  "doubts": "La fecha del 24 de agosto del 79 sale de copias medievales de las cartas de Plinio el Joven. El mismo video cuenta que una inscripción del 17 de octubre, hallada en 2018, indica que la erupción pudo haber sido en otoño. Nombres corregidos del subtitulado: 'besubio' es Vesubio, 'Josep Fiorelli' es Giuseppe Fiorelli, 'la pili' es lapilli, 'villa de los papigos' es la Villa de los Papiros y 'Thermopolum' es thermopolium. Sobre las excavaciones, el video mezcla Herculano y Pompeya: dice que en 1748 los obreros perforaban 'el corazón de Herculano', pero lo que sigue habla de Pompeya. Por lo que sé (no lo dice el video), Herculano se excava desde 1738 y Pompeya desde 1748. La temperatura de los flujos quedó cortada en la transcripción ('superabac'). El video no nombra la película de Pink Floyd. El título 'Live at Pompeii' y su rodaje en 1971 los agrego por conocimiento propio.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Pink Floyd",
+    "context": "banda que grabó en el anfiteatro de Pompeya"
+   },
+   {
+    "name": "Celadus",
+    "context": "gladiador nombrado en un graffiti de Pompeya"
+   }
+  ]
+ }
+}

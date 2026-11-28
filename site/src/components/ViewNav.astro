@@ -1,0 +1,57 @@
+---
+// Selector de vistas. `current` marca la activa.
+interface Props { current: string; floating?: boolean }
+const { current, floating = false } = Astro.props;
+const views = [
+  ["linea", "/", "Línea"],
+  ["indice", "/historias/", "Índice"],
+  ["mapa", "/mapa/", "Mapa"],
+  ["subte", "/subte/", "Subte"],
+  ["grafo", "/grafo/", "Grafo"],
+  ["hoy", "/hoy/", "Hoy"],
+  ["personas", "/personas/", "Personas"],
+  ["datos", "/datos/", "Datos"],
+];
+---
+<nav class:list={["viewnav", { island: floating }]} aria-label="Vistas">
+  {views.map(([k, href, label]) => (
+    <a href={href} data-view={k} aria-current={k === current ? "page" : undefined}>
+      {k === current && <i class="navpill" aria-hidden="true"></i>}<span>{label}</span>
+    </a>
+  ))}
+</nav>
+<script is:inline>
+  // Va en línea, justo después del menú, para correr antes de que se dibuje la página: así la pastilla
+  // arranca en la sección de la que se viene y no hay parpadeo. Cada vista es una página aparte,
+  // por eso al tocar un link se anota desde dónde se salió.
+  (function () {
+    var nav = document.currentScript.previousElementSibling;
+    var now = nav && nav.querySelector("[aria-current]");
+    if (!now) return;
+    // en pantallas angostas la barra se desliza: la vista activa tiene que quedar a la vista
+    nav.scrollLeft += now.getBoundingClientRect().right - nav.getBoundingClientRect().right + 8;
+    nav.addEventListener("click", function (e) {
+      var a = e.target.closest("a");
+      if (!a || a === now || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey) return;
+      try { sessionStorage.setItem("hi-nav", JSON.stringify({ view: now.dataset.view, at: Date.now() })); } catch (err) {}
+    });
+    var from = null;
+    try { from = JSON.parse(sessionStorage.getItem("hi-nav")); sessionStorage.removeItem("hi-nav"); } catch (err) {}
+    var prev = from && Date.now() - from.at < 8000 && nav.querySelector('[data-view="' + from.view + '"]');
+    var pill = now.querySelector(".navpill"), label = now.querySelector("span");
+    if (!prev || !pill.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var a = prev.getBoundingClientRect(), b = now.getBoundingClientRect();
+    var timing = { duration: 320, easing: "cubic-bezier(.3,.8,.3,1)", fill: "backwards" };
+    pill.animate([{ transform: "translate(" + (a.left - b.left) + "px," + (a.top - b.top) + "px)", width: a.width + "px", right: "auto" },
+      { transform: "translate(0,0)", width: b.width + "px", right: "auto" }], timing);
+    // el texto cambia de color a medida que llega la pastilla, para que no desaparezca en el camino
+    label.animate([{ color: getComputedStyle(prev).color }, { color: getComputedStyle(now).color }], timing);
+  })();
+</script>
+<script>
+  // Al cambiar de vista se conserva la búsqueda (?q=).
+  const q = new URLSearchParams(location.search).get("q");
+  if (q) document.querySelectorAll<HTMLAnchorElement>(".viewnav a").forEach((a) => {
+    if (["linea", "indice", "mapa", "subte", "grafo"].includes(a.dataset.view!)) a.href = a.pathname + "?q=" + encodeURIComponent(q);
+  });
+</script>

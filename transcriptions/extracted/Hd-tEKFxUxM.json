@@ -1,0 +1,100 @@
+{
+ "meta": {
+  "video_id": "Hd-tEKFxUxM",
+  "video_title": "Historias Innecesarias: Troy Hurtubise y su traje anti-osos",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "85d78d4210bbd249",
+  "transcript_words": 1337,
+  "seconds": 16.9,
+  "cost_usd_list": null,
+  "input_tokens": 4554,
+  "output_tokens": 1898,
+  "extracted_at": "2026-11-26T20:22:37"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Troy Hurtubise y su traje anti-osos",
+  "category": "curiosidad",
+  "summary": "Tras sobrevivir a un encuentro cercano con un oso grizzly en 1984, un comerciante de chatarra canadiense se obsesionó con diseñar una armadura impenetrable contra estos animales. Sus extremas y peligrosas pruebas caseras lo llevaron a la fama internacional y a la creación de otros inventos insólitos.",
+  "start": {
+   "value": "1984",
+   "precision": "año",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Todo comenzó en 1984 cuando Troy con apenas 21 años tuvo un encuentro cercano con un oso mientras acampaba en las montañas de Columbia Británica."
+   }
+  },
+  "end": {
+   "value": "2018-06-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "07:17",
+    "quote": "El 17 de junio de 2018 la vida de Troy Hurtubise llegó a un final abrupto; falleció en un accidente automovilístico en la autopista 17."
+   }
+  },
+  "end_label": "muerte de Troy Hurtubise",
+  "places": [
+   {
+    "name": "North Bay",
+    "region": "Ontario",
+    "country": "Canadá",
+    "main": true
+   },
+   {
+    "name": "Columbia Británica",
+    "region": "Columbia Británica",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Elliot Lake",
+    "region": "Ontario",
+    "country": "Canadá",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Troy Hurtubise",
+    "role": "inventor del traje anti-osos",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Inventor, aventurero y para algunos un completo loco, dedicó gran parte de su vida a un objetivo singular: crear un traje a prueba de osos grizzly."
+    }
+   },
+   {
+    "name": "Peter Lynch",
+    "role": "cineasta y director del documental sobre Hurtubise",
+    "evidence": {
+     "t": "02:33",
+     "quote": "En 1996 el cineasta Peter Lynch se interesó en su historia y decidió hacer un documental, Project Grizzly."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Project Grizzly (1996)",
+    "evidence": {
+     "t": "02:33",
+     "quote": "En 1996 el cineasta Peter Lynch se interesó en su historia y decidió hacer un documental, Project Grizzly."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Premio Ig Nobel de la Paz (2007)",
+    "evidence": {
+     "t": "06:16",
+     "quote": "En 2007 recibió un reconocimiento inesperado: el premio Ig Nobel de la Paz."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El video indica que Troy Hurtubise recibió el Premio Ig Nobel en 2007, pero históricamente le fue otorgado en 1997.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

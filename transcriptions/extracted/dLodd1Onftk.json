@@ -1,0 +1,188 @@
+{
+ "meta": {
+  "video_id": "dLodd1Onftk",
+  "video_title": "Historias Innecesarias: Caso Natalia Melmann",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "46636d4fddd63855",
+  "transcript_words": 2642,
+  "seconds": 65.9,
+  "cost_usd_list": null,
+  "input_tokens": 12771,
+  "output_tokens": 2594,
+  "extracted_at": "2026-11-26T20:40:25"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Natalia Melmann",
+  "category": "crimen",
+  "summary": "En febrero de 2001, la adolescente de 15 años Natalia Melmann fue secuestrada, abusada sexualmente y asesinada en Miramar. La movilización comunitaria y la persistencia de su familia desarmaron el encubrimiento de la policía bonaerense, logrando la condena de varios efectivos y de un entregador civil.",
+  "start": {
+   "value": "2001-02-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:02",
+    "quote": "Sin embargo el 3 de febrero de ese año toda esta historia cambiaría en esa fecha Natalia fue a bailar con dos amigas."
+   }
+  },
+  "end": {
+   "value": "2018",
+   "precision": "año",
+   "evidence": {
+    "t": "13:23",
+    "quote": "por lo que en 2018 se comenzó a juzgar a Ricardo Panadero... al día de la realización de este vídeo no sólo que Ricardo Panadero fue absuelto sino que sigue aún sin condena."
+   }
+  },
+  "end_label": "absolución de Ricardo Panadero",
+  "places": [
+   {
+    "name": "Miramar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Palacio de Tribunales",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Necochea",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Natalia Melmann",
+    "role": "víctima de secuestro, violación y femicidio",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Para el año 2001 Natalia con 15 años asistía al colegio secundario... esa fue la última vez que vieron con vida a Natalia Melmann."
+    }
+   },
+   {
+    "name": "Gustavo Melmann",
+    "role": "padre de Natalia, organizador de búsquedas y reclamos de justicia",
+    "evidence": {
+     "t": "02:03",
+     "quote": "Junto a su esposo Gustavo fueron a buscarla a la casa de sus amigas pero nadie sabía nada."
+    }
+   },
+   {
+    "name": "Laura Calampuca",
+    "role": "madre de Natalia, impulsora activa de las marchas y el pedido de justicia",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Natalia Melmann de 6 años hija de Laura Karam Puca y Gustavo Melmann vivía junto a su familia en la provincia de Buenos Aires."
+    }
+   },
+   {
+    "name": "Gustavo Daniel Fernández",
+    "role": "entregador de Natalia a los policías, condenado por el crimen",
+    "evidence": {
+     "t": "02:34",
+     "quote": "Varios testigos habían visto a Natalia saliendo del boliche Amadeus y caminando varias cuadras junto a Gustavo Daniel El Gallo Fernández."
+    }
+   },
+   {
+    "name": "Ricardo Alfredo Suárez",
+    "role": "cabo de la policía bonaerense condenado a reclusión perpetua por el femicidio",
+    "evidence": {
+     "t": "04:40",
+     "quote": "Varios testimonios nombraban a policías a los cabos Ricardo Alfredo Suárez y Ricardo Anselmini y al sargento primero Oscar Alberto Echenique."
+    }
+   },
+   {
+    "name": "Oscar Alberto Echenique",
+    "role": "sargento primero de la policía bonaerense condenado a reclusión perpetua por el femicidio",
+    "evidence": {
+     "t": "10:48",
+     "quote": "Los tres Anselmini, Echenique y Suárez fueron declarados culpables y condenados a reclusión perpetua por tiempo indeterminado más accesorias."
+    }
+   },
+   {
+    "name": "Ricardo Anselmini",
+    "role": "cabo de la policía bonaerense condenado a reclusión perpetua por el femicidio",
+    "evidence": {
+     "t": "10:48",
+     "quote": "Los tres Anselmini, Echenique y Suárez fueron declarados culpables y condenados a reclusión perpetua por tiempo indeterminado más accesorias."
+    }
+   },
+   {
+    "name": "Ricardo Panadero",
+    "role": "policía bonaerense imputado por el hecho y absuelto en juicio oral en 2018",
+    "evidence": {
+     "t": "13:23",
+     "quote": "En 2018 se comenzó a juzgar a Ricardo Panadero ya que un ADN encontrado en el cuerpo de Natalia coincidía con el de él... fue absuelto."
+    }
+   },
+   {
+    "name": "Patricia Perelló",
+    "role": "abogada defensora de los policías condenados",
+    "evidence": {
+     "t": "12:22",
+     "quote": "La abogada defensora de los tres condenados es Patricia Perelló quien defendió a Carlos Monzón en el juicio oral por el femicidio de Alicia Muñiz."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Crimen de María Soledad Morales (1990)",
+    "relation": "Citado como precedente de encubrimiento institucional y manipulación del cuerpo de una víctima por parte de fuerzas policiales.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:13",
+     "quote": "Hacía que este caso se compare constantemente con el crimen de María Soledad Morales ocurrido tan sólo un par de años atrás en Catamarca."
+    }
+   },
+   {
+    "subject": "Doble crimen de los Pérez en Pinamar (2001)",
+    "relation": "Ocurrió de forma simultánea en la costa bonaerense mientras la familia Melmann buscaba a Natalia.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:33",
+     "quote": "Mientras el país se enteraba del misterioso doble asesinato de los Pérez en Pinamar otra zona de la costa argentina, la madre de Natalia se despertaba preocupada."
+    }
+   },
+   {
+    "subject": "Femicidio de Alicia Muñiz (1988)",
+    "relation": "Juicio en el que intervino Patricia Perelló defendiendo a Carlos Monzón, antes de asumir la defensa de los policías del caso Melmann.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:22",
+     "quote": "Patricia Perelló quien defendió a Carlos Monzón en el juicio oral por el femicidio de Alicia Muñiz."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe erróneamente el apellido de la madre como 'karam puca' y 'calan [ __ ]' (corregido a Calampuca), y el del cabo Anselmini como 'es el mismo' y 'ánsel mini' (corregido a Anselmini).",
+  "status": "resuelto",
+  "status_note": "Tres policías y un civil fueron condenados a penas de reclusión y prisión perpetua, aunque en 2018 un cuarto policía fue absuelto y un quinto perfil de ADN hallado no fue identificado.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Ruckauf",
+    "context": "gobernador de la provincia de Buenos Aires al momento del crimen"
+   },
+   {
+    "name": "Fernando de la Rúa",
+    "context": "presidente de la Nación que recibió a los padres de la víctima"
+   },
+   {
+    "name": "Carlos Monzón",
+    "context": "exboxeador defendido por Patricia Perelló tras asesinar a Alicia Muñiz"
+   },
+   {
+    "name": "Alicia Muñiz",
+    "context": "víctima de femicidio a manos de Carlos Monzón"
+   },
+   {
+    "name": "María Soledad Morales",
+    "context": "víctima de femicidio en Catamarca evocada por las maniobras de encubrimiento policial"
+   }
+  ]
+ }
+}

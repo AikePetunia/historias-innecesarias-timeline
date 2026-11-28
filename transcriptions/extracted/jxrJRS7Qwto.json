@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "jxrJRS7Qwto",
+  "video_title": "La ASESINA que MURIÓ antes de MATAR",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3d324609255d07fa",
+  "transcript_words": 990,
+  "seconds": 23.6,
+  "cost_usd_list": null,
+  "input_tokens": 3985,
+  "output_tokens": 2721,
+  "extracted_at": "2026-11-26T20:47:19"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Contaminación de ADN en la morgue de Londres",
+  "category": "crimen",
+  "summary": "En 1997, la policía británica halló el ADN de una mujer bajo las uñas de una víctima de homicidio, pero la supuesta atacante había sido asesinada tres semanas antes. La investigación del perito forense reveló una falla en los procedimientos de esterilización de instrumentos que transformó las prácticas forenses mundiales.",
+  "start": {
+   "value": "1997-03",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:30",
+    "quote": "corría marzo de 1997 en londres la policía encuentra el cadáver de una mujer en la calle y le toman todas las muestras de adn pertinentes"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Mike Silverman",
+    "role": "perito forense a cargo de investigar la anomalía del ADN",
+    "evidence": {
+     "t": "01:30",
+     "quote": "el forense mike silverman decidió dedicarse tiempo completo a descubrir cómo era posible que material biológico de una mujer muerta hace tres semanas haya aparecido"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "El fantasma de Heilbronn",
+    "relation": "Caso previo sobre contaminación sistemática en muestras de ADN policiales que expuso las vulnerabilidades del método forense.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "hace poquito hizo un vídeo sobre una brutal falla en el sistema de reconocimiento por adn que hubo en alemania"
+    }
+   }
+  ],
+  "doubts": "El video no menciona las identidades de las dos víctimas ni aclara si sus respectivos asesinatos llegaron a resolverse judicialmente.",
+  "status": "resuelto",
+  "status_note": "La presunta autoría fue descartada al comprobarse que el ADN fue transferido accidentalmente mediante tijeras reutilizadas en la morgue.",
+  "mentioned_people": []
+ }
+}

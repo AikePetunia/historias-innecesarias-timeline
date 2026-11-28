@@ -1,0 +1,200 @@
+{
+ "meta": {
+  "video_id": "Sxi9XfRP4xI",
+  "video_title": "Historias Innecesarias: Caso Romina Tejerina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "84e4845f8f763f42",
+  "transcript_words": 3570,
+  "seconds": 37.9,
+  "cost_usd_list": null,
+  "input_tokens": 7416,
+  "output_tokens": 5139,
+  "extracted_at": "2026-11-26T20:39:23"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Romina Tejerina",
+  "category": "crimen",
+  "summary": "Tras quedar embarazada a raíz de una presunta violación y ocultar la gestación por temor a represalias, Romina Tejerina dio a luz en el baño de su casa y apuñaló a la recién nacida en un presunto cuadro de psicosis. El caso y su posterior condena desencadenaron un intenso debate social sobre los derechos reproductivos y la violencia de género en Argentina.",
+  "start": {
+   "value": "2003-02-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:08",
+    "quote": "El sábado 22 de febrero de 2003, mientras cursaba su séptimo mes de embarazo, Romina fue a visitar a su otra hermana Mirtha y comenzó a sentir fuertes dolores abdominales."
+   }
+  },
+  "end": {
+   "value": "2012-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "14:47",
+    "quote": "En junio de 2012, después de pasar nueve años presa, Romina obtuvo la libertad condicional al cumplir los dos tercios de su condena."
+   }
+  },
+  "end_label": "libertad condicional",
+  "places": [
+   {
+    "name": "San Pedro",
+    "region": "Jujuy",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Salvador de Jujuy",
+    "region": "Jujuy",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Romina Tejerina",
+    "role": "joven condenada por el homicidio de su beba recién nacida",
+    "evidence": {
+     "t": "02:34",
+     "quote": "En esa ciudad nació el 24 de junio de 1983 Romina Tejerina, una chica tímida de una familia de escasos recursos."
+    }
+   },
+   {
+    "name": "Eduardo Vargas",
+    "role": "vecino acusado por Romina de violación, luego sobreseído",
+    "evidence": {
+     "t": "03:35",
+     "quote": "Ese hombre era Eduardo «Pocho» Vargas, su vecino, un hombre de 10 años mayor que Romina."
+    }
+   },
+   {
+    "name": "Erika Tejerina",
+    "role": "hermana de Romina que la asistió y halló a la beba",
+    "evidence": {
+     "t": "06:09",
+     "quote": "Erika entró rápidamente al baño y se encontró con Romina pálida, ensangrentada, mirando un punto fijo detrás de la cortina del baño."
+    }
+   },
+   {
+    "name": "Liliana Fernández de Montiel",
+    "role": "fiscal del juicio que pidió reclusión perpetua para Tejerina",
+    "evidence": {
+     "t": "08:43",
+     "quote": "La fiscal Liliana Fernández de Montiel sostuvo que Romina había actuado en pleno dominio de sus facultades mentales y pidió cadena perpetua."
+    }
+   },
+   {
+    "name": "Antonio Llermanos",
+    "role": "juez del tribunal que condenó a Romina Tejerina",
+    "evidence": {
+     "t": "09:44",
+     "quote": "Finalmente los jueces Antonio Llermanos, Héctor Carrillo y Alfredo José Frías [...] la condenaron a 14 años de prisión."
+    }
+   },
+   {
+    "name": "Héctor Carrillo",
+    "role": "juez del tribunal que condenó a Romina Tejerina",
+    "evidence": {
+     "t": "09:44",
+     "quote": "Los jueces Antonio Llermanos, Héctor Carrillo y Alfredo José Frías consideraron que Romina había vivido una infancia plagada de violencia."
+    }
+   },
+   {
+    "name": "Alfredo José Frías",
+    "role": "juez del tribunal que condenó a Romina Tejerina",
+    "evidence": {
+     "t": "09:44",
+     "quote": "Los jueces Antonio Llermanos, Héctor Carrillo y Alfredo José Frías [...] la condenaron a 14 años de prisión y no a perpetua."
+    }
+   },
+   {
+    "name": "María Teresa López",
+    "role": "perito de parte que diagnosticó estrés postraumático y psicosis aguda",
+    "evidence": {
+     "t": "08:43",
+     "quote": "La perito de parte María Teresa López determinó que Romina no era consciente de sus actos porque padecía estrés postraumático producto del ataque sexual."
+    }
+   },
+   {
+    "name": "Julio Moisés",
+    "role": "intendente de San Pedro de Jujuy entrevistado sobre el caso",
+    "evidence": {
+     "t": "17:23",
+     "quote": "Y además al entonces intendente de la ciudad Julio Moisés, que decía cosas como estas."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Santa Tejerina (2005)",
+    "evidence": {
+     "t": "13:16",
+     "quote": "En 2005, León Gieco incluyó en su álbum Por favor, perdón y gracias la canción «Santa Tejerina»."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "La cena blanca de Romina (2017)",
+    "evidence": {
+     "t": "17:23",
+     "quote": "En 2017 se estrenó La cena blanca de Romina, documental que se puede ver gratuitamente en Cine.ar."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Derogación de la figura de infanticidio del Código Penal (1994)",
+    "relation": "Su abolición eliminó la figura atenuada que hubiera evitado la acusación de homicidio calificado con pena de reclusión perpetua.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:44",
+     "quote": "Hasta 1994 el infanticidio estaba previsto en el artículo 81 inciso 2 del Código Penal y atenuaba la pena a la mujer que asesinaba a su hijo dentro de los 40 días posteriores al parto."
+    }
+   },
+   {
+    "subject": "Casos de Paraná y Córdoba (2006)",
+    "relation": "Fueron dos causas muy similares de mujeres acusadas de matar a sus recién nacidos que culminaron en absoluciones utilizando el caso Tejerina como referencia.",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:30",
+     "quote": "En 2006 en Paraná y Córdoba hubo dos casos muy similares pero con finales completamente diferentes [...] dos casos que tuvieron el caso Tejerina como referencia."
+    }
+   },
+   {
+    "subject": "Caso de la niña de 12 años en San Pedro (2019)",
+    "relation": "Demuestra la persistencia en Jujuy de la negativa institucional al acceso al aborto no punible ante casos de violación.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:20",
+     "quote": "En 2019 también en San Pedro una chica de 12 años fue violada por un vecino de 60 y quedó embarazada. Si bien solicitaron la interrupción legal del embarazo [...] se le negó."
+    }
+   },
+   {
+    "subject": "Sanción de la Ley de Interrupción Voluntaria del Embarazo (2020)",
+    "relation": "Modificó el marco legal nacional en torno a los derechos reproductivos que originaron el caso.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:01",
+     "quote": "Desde diciembre de 2020 la ley de interrupción voluntaria del embarazo es una realidad junto a la ley de los 1000 días."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe al juez Antonio Llermanos erróneamente como «antonio de hermanos». Al abogado defensor de Vargas lo transcribe como «miguel agradas», nombre posiblemente deformado por el audio.",
+  "status": "resuelto",
+  "status_note": "Romina Tejerina fue condenada a 14 años de prisión en 2005 y obtuvo la libertad condicional en 2012; la denuncia por violación contra Vargas fue cerrada con su sobreseimiento.",
+  "mentioned_people": [
+   {
+    "name": "León Gieco",
+    "context": "músico que compuso un tema sobre Tejerina y defendió públicamente su liberación"
+   },
+   {
+    "name": "Laura Restrepo",
+    "context": "escritora colombiana que firmó solicitadas por la libertad de Tejerina"
+   },
+   {
+    "name": "Jorge Lanata",
+    "context": "periodista que firmó peticiones por la liberación de Romina"
+   }
+  ]
+ }
+}

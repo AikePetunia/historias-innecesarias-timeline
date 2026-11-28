@@ -1,0 +1,278 @@
+{
+ "meta": {
+  "video_id": "SkcHFXjnvsc",
+  "video_title": "Historias Innecesarias: Masacre de Napalpí – El genocidio olvidado en Argentina",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "649908a78b38004e",
+  "transcript_words": 3591,
+  "seconds": 41.7,
+  "cost_usd_list": 0.2124684,
+  "input_tokens": 61533,
+  "output_tokens": 5137,
+  "extracted_at": "2026-11-26T19:35:29"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Masacre de Napalpí",
+  "category": "historia",
+  "summary": "En julio de 1924, policías, colonos y civiles armados atacaron a familias qom y mocoví que protestaban en la reducción de Napalpí, en el Territorio Nacional del Chaco, contra un impuesto a su algodón y la prohibición de ir a trabajar a otro lado. Un avión del Aeroclub Chaco marcó el comienzo del operativo y cientos de personas desarmadas murieron. El crimen se tapó durante décadas hasta que los testimonios de los sobrevivientes y un juicio por la verdad lo reconocieron oficialmente.",
+  "start": {
+   "value": "1924-07-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "07:08",
+    "quote": "Finalmente, el 19 de julio de 1924, Centeno, con el apoyo del presidente Marcelo Torcuato de Alvear, dio la"
+   }
+  },
+  "end": {
+   "value": "2022",
+   "precision": "año",
+   "evidence": {
+    "t": "19:02",
+    "quote": "y en 2022 el juicio concluyó con un fallo histórico"
+   }
+  },
+  "end_label": "fallo del juicio por la verdad",
+  "places": [
+   {
+    "name": "Reducción de Napalpí",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "El Aguará",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Resistencia",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Machagai",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Museo de La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Instituto Iberoamericano de Berlín",
+    "region": "Berlín",
+    "country": "Alemania",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Fernando Centeno",
+    "role": "gobernador del Territorio Nacional del Chaco; impuso el descuento del 15% y ordenó el ataque",
+    "evidence": {
+     "t": "05:36",
+     "quote": "el interventor federal en el territorio del Chaco, Fernando Centeno, autorizó la aplicación de un impuesto del 15%"
+    }
+   },
+   {
+    "name": "Marcelo Torcuato de Alvear",
+    "role": "presidente de la Nación que respaldó la orden de ataque",
+    "evidence": {
+     "t": "07:08",
+     "quote": "Centeno, con el apoyo del presidente Marcelo Torcuato de Alvear, dio la"
+    }
+   },
+   {
+    "name": "Enrique Lynch Arribálzaga",
+    "role": "naturalista que impulsó la fundación de la reducción y fue su primer director; después se carteó con Lehmann-Nitsche sobre la masacre",
+    "evidence": {
+     "t": "03:32",
+     "quote": "creación fue impulsada por el naturalista Enrique Lynch Arribálaga"
+    }
+   },
+   {
+    "name": "Dionisio Gómez",
+    "role": "líder indígena de la protesta que negoció con Centeno",
+    "evidence": {
+     "t": "07:08",
+     "quote": "se reunió con los líderes Dionisio Gómez, Pedro Gómez, José Machado y Pedro Maidana"
+    }
+   },
+   {
+    "name": "Pedro Gómez",
+    "role": "líder indígena de la protesta que negoció con Centeno",
+    "evidence": {
+     "t": "07:08",
+     "quote": "se reunió con los líderes Dionisio Gómez, Pedro Gómez, José Machado y Pedro Maidana"
+    }
+   },
+   {
+    "name": "José Machado",
+    "role": "líder indígena de la protesta que negoció con Centeno",
+    "evidence": {
+     "t": "07:08",
+     "quote": "se reunió con los líderes Dionisio Gómez, Pedro Gómez, José Machado y Pedro Maidana"
+    }
+   },
+   {
+    "name": "Pedro Maidana",
+    "role": "líder indígena de la protesta que negoció con Centeno",
+    "evidence": {
+     "t": "07:08",
+     "quote": "se reunió con los líderes Dionisio Gómez, Pedro Gómez, José Machado y Pedro Maidana"
+    }
+   },
+   {
+    "name": "Juan Chico",
+    "role": "historiador y comunicador qom que reconstruyó la masacre en base a testimonios",
+    "evidence": {
+     "t": "11:43",
+     "quote": "El primero en sistematizar esa información fue Juan Chico, historiador y comunicador indígena"
+    }
+   },
+   {
+    "name": "Melitona Enrique",
+    "role": "sobreviviente qom y testigo; murió en 2008 a los 107 años",
+    "evidence": {
+     "t": "12:14",
+     "quote": "Una de las voces más importantes fue la de Melitón Enrique, mujer del pueblo com que presenció la masacre"
+    }
+   },
+   {
+    "name": "Rosa Grilo",
+    "role": "sobreviviente qom y testigo, última sobreviviente conocida; murió en 2023 a los 115 años",
+    "evidence": {
+     "t": "14:11",
+     "quote": "Otra testigo fundamental fue Rosa Grilo, también del pueblo com"
+    }
+   },
+   {
+    "name": "Pedro Valquinta",
+    "role": "sobreviviente qom que escapó de niño; también declaró sobre la masacre de El Zapallar",
+    "evidence": {
+     "t": "14:41",
+     "quote": "Otro sobreviviente del pueblo com que aportó su relato fue Pedro Valquinta"
+    }
+   },
+   {
+    "name": "Robert Lehmann-Nitsche",
+    "role": "etnólogo alemán del Museo de La Plata que estaba en Napalpí en julio de 1924 y quedó registrado en fotos del operativo",
+    "evidence": {
+     "t": "15:25",
+     "quote": "Otra pieza importante fue la del etnólogo alemán Robert Lechman Nietzsche"
+    }
+   },
+   {
+    "name": "Lena Dávila",
+    "role": "investigadora del CONICET que en 2015 publicó las cartas y documentos inéditos de Lehmann-Nitsche",
+    "evidence": {
+     "t": "16:59",
+     "quote": "Recién en 2015, la investigadora Lena Dávila del CONISET publicó la investigación"
+    }
+   },
+   {
+    "name": "Jorge Capitanich",
+    "role": "gobernador del Chaco que en 2008 pidió perdón en nombre de la provincia",
+    "evidence": {
+     "t": "17:59",
+     "quote": "el entonces gobernador del Chaco, Jorge Capitanich, pidió perdón en nombre del Estado Provincial"
+    }
+   },
+   {
+    "name": "Zunilda Niremperger",
+    "role": "jueza federal que dictó la sentencia del juicio por la verdad en 2022",
+    "evidence": {
+     "t": "19:02",
+     "quote": "La jueza federal Sunilda Nenperger dictó una sentencia contundente"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "La astronomía de los tobas, de Robert Lehmann-Nitsche (primera parte, 1924)",
+    "evidence": {
+     "t": "15:25",
+     "quote": "en 1924 ya había publicado la primera parte de la astronomía de los tobas"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Primer juicio por una masacre indígena en Argentina (juicio por la verdad, sin imputados)",
+    "evidence": {
+     "t": "18:31",
+     "quote": "La justicia argentina inició este martes el primer juicio por una masacre indígena"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Fallo de 2022: crimen de lesa humanidad en el marco de un genocidio, el primero de ese tipo por un exterminio indígena",
+    "evidence": {
+     "t": "19:34",
+     "quote": "Fue la primera vez en la historia argentina que un exterminio indígena era juzgado bajo esa clase de delito"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El fallo instó a declarar el 19 de julio día nacional de conmemoración de la masacre de Napalpí",
+    "evidence": {
+     "t": "19:34",
+     "quote": "a declarar el 19 de julio como el día nacional de conmemoración de la masacre de Napalpí"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Pedido de perdón del Estado provincial del Chaco (2008)",
+    "evidence": {
+     "t": "17:59",
+     "quote": "pidió perdón en nombre del Estado Provincial"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Conquista del Desierto (1879)",
+    "relation": "Campaña anterior de despojo de tierras indígenas, presentada como antecedente de la política que llevó a las reducciones del Chaco",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:02",
+     "quote": "una de las más conocidas fue la campaña del desierto ocurrida en 1879 y encabezada por Julio argentino Roca"
+    }
+   },
+   {
+    "subject": "Ley de Inmigración y Colonización N.º 817 (1876)",
+    "relation": "Entregó a colonos tierras que ocupaban comunidades indígenas y motivó las expediciones militares para correrlas",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:32",
+     "quote": "En 1876 se había aprobado la ley de inmigración y colonización número 817"
+    }
+   },
+   {
+    "subject": "Masacre de El Zapallar (1933)",
+    "relation": "Otra masacre indígena en el Chaco que se reconstruyó en parte con el testimonio de Pedro Valquinta, sobreviviente de Napalpí",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:25",
+     "quote": "otra masacre, menos conocida, pero igual de brutal, la del Zapallar, ocurrida en 1933 en el norte chaqueño"
+    }
+   }
+  ],
+  "doubts": "Nombres corregidos de errores del subtitulado: \"Sunilda Nenperger\" es Zunilda Niremperger; \"Robert Lechman Nietzsche\" es Robert Lehmann-Nitsche; \"Lynch Arribálaga\"/\"Lincha Rival Saga\" es Enrique Lynch Arribálzaga; \"Machai\" sería Machagai; \"Melitón Enrique\" sería Melitona Enrique (el video dice que era mujer). El subtitulado no deja claro el apellido \"Pedro Valquinta\". El video no dice cómo se llama de verdad la investigadora \"Lena Dávila\"; el nombre se dejó como aparece. El video llama a Centeno tanto interventor como gobernador. La cantidad de muertos varía según la fuente: oficialmente 10 o 12, entre 400 y 500 según estimaciones actuales, y más de 700 según algunos cálculos. El video no dice qué año empezó el juicio por la verdad; solo dice que la investigación fiscal se abrió en 2014. El entrevistador del final (\"Rolly Ruiz\") no se pudo confirmar.",
+  "status": "impune",
+  "status_note": "Ningún responsable fue juzgado ni condenado: Centeno nunca fue investigado. En 2022, un juicio por la verdad sin imputados declaró que fue un crimen de lesa humanidad y ordenó medidas de reparación.",
+  "mentioned_people": [
+   {
+    "name": "Julio Argentino Roca",
+    "context": "encabezó la Conquista del Desierto de 1879"
+   }
+  ]
+ }
+}

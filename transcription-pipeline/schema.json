@@ -1,0 +1,273 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "kind",
+    "title",
+    "category",
+    "summary",
+    "start",
+    "end",
+    "end_label",
+    "places",
+    "people",
+    "facts",
+    "references",
+    "doubts",
+    "status",
+    "status_note",
+    "mentioned_people"
+  ],
+  "properties": {
+    "kind": {
+      "type": "string",
+      "enum": [
+        "hecho",
+        "tema",
+        "sin_historia"
+      ],
+      "description": "hecho: cuenta algo que pasó en un momento ubicable. tema: explica un tema sin un hecho central fechable (ej. paradoja de Fermi). sin_historia: anuncio, recopilación, video de canal."
+    },
+    "title": {
+      "type": "string",
+      "description": "Título corto y claro de la historia, sin 'Historias Innecesarias:'."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "crimen",
+        "catastrofe",
+        "politica",
+        "cultura",
+        "deporte",
+        "ciencia",
+        "historia",
+        "curiosidad",
+        "otro"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "description": "Dos o tres frases con palabras propias, sin spoilers del final si es un misterio. Nunca copiar frases textuales largas."
+    },
+    "start": {
+      "$ref": "#/$defs/date"
+    },
+    "end": {
+      "$ref": "#/$defs/date"
+    },
+    "end_label": {
+      "type": "string",
+      "description": "Qué cierra la historia: 'juicio', 'fallo', 'disculpa oficial', etc. Vacío si no aplica."
+    },
+    "places": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "region",
+          "country",
+          "main"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Lugar concreto: ciudad, barrio, edificio."
+          },
+          "region": {
+            "type": "string",
+            "description": "Provincia o estado. En Argentina usar 'CABA' para la Ciudad de Buenos Aires y 'Buenos Aires' para la provincia."
+          },
+          "country": {
+            "type": "string"
+          },
+          "main": {
+            "type": "boolean",
+            "description": "true solo para el lugar principal de la historia."
+          }
+        }
+      }
+    },
+    "people": {
+      "type": "array",
+      "description": "Personas con nombre propio que tienen un papel en la historia (no menciones al pasar).",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "role",
+          "evidence"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "description": "Nombre completo con ortografía correcta (corregir errores del subtitulado automático)."
+          },
+          "role": {
+            "type": "string",
+            "description": "Papel en esta historia: 'juez de la causa', 'víctima', 'gobernador de Buenos Aires', etc."
+          },
+          "evidence": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "facts": {
+      "type": "array",
+      "description": "Datos particulares verificables: adaptaciones (película, serie, documental, libro), récords, premios.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "type",
+          "value",
+          "evidence"
+        ],
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "pelicula",
+              "serie",
+              "documental",
+              "libro",
+              "cancion",
+              "otro"
+            ]
+          },
+          "value": {
+            "type": "string",
+            "description": "Ej: 'El robo del siglo (2020)'"
+          },
+          "evidence": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "references": {
+      "type": "array",
+      "description": "Otros hechos, casos o personas de los que el video habla y que podrían ser otra historia del canal. Sirven para buscar conexiones. Incluir cuando el video dice que tiene otro video, pero describir el hecho, no la frase.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "subject",
+          "relation",
+          "self_reference",
+          "evidence"
+        ],
+        "properties": {
+          "subject": {
+            "type": "string",
+            "description": "El otro hecho o persona, nombrado como se lo buscaría: 'Masacre de Ramallo (1999)'."
+          },
+          "relation": {
+            "type": "string",
+            "description": "Qué tiene que ver con esta historia, en una frase concreta: causa, consecuencia, misma persona con qué rol, mismo momento. No vale 'mismo lugar' ni 'el autor tiene un video'."
+          },
+          "self_reference": {
+            "type": "boolean",
+            "description": "true si el autor dice que tiene un video sobre eso."
+          },
+          "evidence": {
+            "$ref": "#/$defs/evidence"
+          }
+        }
+      }
+    },
+    "doubts": {
+      "type": "string",
+      "description": "Cualquier duda: fechas contradictorias, nombres que el subtitulado puede haber deformado. Vacío si no hay."
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "resuelto",
+        "sin_resolver",
+        "impune",
+        "en_curso",
+        "no_aplica"
+      ],
+      "description": "Solo para crímenes, desapariciones o tragedias con responsables. resuelto: hubo condena firme o se esclareció. sin_resolver: no se sabe qué pasó o quién fue. impune: se sabe o se sospecha quién fue pero nadie fue condenado (absoluciones, prescripción). en_curso: hay juicio o investigación abierta al momento del video. no_aplica: el resto."
+    },
+    "status_note": {
+      "type": "string",
+      "description": "Una frase que explique el estado según el video, ej. 'La causa prescribió en 2023 sin condenados'. Vacío si no aplica."
+    },
+    "mentioned_people": {
+      "type": "array",
+      "description": "Personas conocidas que el video nombra de pasada, como contexto, sin un papel en la historia (ej. el presidente de ese momento). No repetir las de people.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "context"
+        ],
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "context": {
+            "type": "string",
+            "description": "Por qué se la nombra, en pocas palabras: 'presidente en ese momento'."
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "t",
+        "quote"
+      ],
+      "properties": {
+        "t": {
+          "type": "string",
+          "description": "Marca de tiempo del párrafo, tal como aparece: '12:30'."
+        },
+        "quote": {
+          "type": "string",
+          "description": "Fragmento textual corto (máx. 30 palabras) que respalda el dato, con puntuación agregada."
+        }
+      }
+    },
+    "date": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "precision",
+        "evidence"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "description": "YYYY, YYYY-MM o YYYY-MM-DD. Vacío si no hay."
+        },
+        "precision": {
+          "type": "string",
+          "enum": [
+            "dia",
+            "mes",
+            "año",
+            "decada",
+            "aproximada",
+            "ninguna"
+          ]
+        },
+        "evidence": {
+          "$ref": "#/$defs/evidence"
+        }
+      }
+    }
+  }
+}

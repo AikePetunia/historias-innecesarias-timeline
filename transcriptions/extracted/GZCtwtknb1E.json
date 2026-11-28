@@ -1,0 +1,230 @@
+{
+ "meta": {
+  "video_id": "GZCtwtknb1E",
+  "video_title": "Historias Innecesarias: El secuestro de Cristian Schaerer",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b5a1b41cf02b7060",
+  "transcript_words": 2940,
+  "seconds": 32.7,
+  "cost_usd_list": null,
+  "input_tokens": 6665,
+  "output_tokens": 4200,
+  "extracted_at": "2026-11-26T20:52:00"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro de Cristian Schaerer",
+  "category": "crimen",
+  "summary": "En septiembre de 2003, Cristian Schaerer fue interceptado en la puerta de su casa en Corrientes por una peligrosa banda dedicada a secuestros extorsivos. A pesar de que su madre pagó un cuantioso rescate en Paraguay, los captores nunca liberaron al joven y su destino final continúa siendo una incógnita.",
+  "start": {
+   "value": "2003-09-21",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:33",
+    "quote": "el 21 de septiembre de 2003 comienza nuestra historia Cristian Schaerer el hijo de Juan Pedro volvía de los festejos del día del estudiante"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "15:54",
+    "quote": "Hasta el día de hoy nada se sabe de Cristian, nunca apareció con vida pero tampoco apareció su cuerpo, sigue siendo un misterio."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Barrio Las Tejas, Ciudad de Corrientes",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Paso de los Libres",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Uruguaiana",
+    "region": "Río Grande del Sur",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Ciudad del Este",
+    "region": "Alto Paraná",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Edelira",
+    "region": "Itapúa",
+    "country": "Paraguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Cristian Schaerer",
+    "role": "víctima del secuestro",
+    "evidence": {
+     "t": "02:33",
+     "quote": "Cristian Schaerer el hijo de Juan Pedro volvía de los festejos del día del estudiante bajó de su auto para abrir el portón de su casa [...] pero fue abordado por hombres armados"
+    }
+   },
+   {
+    "name": "Juan Pedro Schaerer",
+    "role": "padre de la víctima y exministro de Salud de Corrientes",
+    "evidence": {
+     "t": "01:33",
+     "quote": "Juan Pedro Schaerer estaba en su casa en Paraguay, Juan Pedro había sido ministro de Salud en Corrientes"
+    }
+   },
+   {
+    "name": "Pompeya Gómez",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "04:03",
+     "quote": "pompeya gómez la madre de cristian lo buscaba por cielo y tierra los secuestradores le hacían ir de un lado hacia el otro"
+    }
+   },
+   {
+    "name": "Rodolfo José Lohrman",
+    "role": "líder de la banda de secuestradores",
+    "evidence": {
+     "t": "02:03",
+     "quote": "entraron dos personas a su casa Rodolfo 'el Ruso' Lohrman y José Horacio 'el Potrillo' Maidana, líderes de la banda"
+    }
+   },
+   {
+    "name": "José Horacio Maidana",
+    "role": "líder de la banda de secuestradores",
+    "evidence": {
+     "t": "02:03",
+     "quote": "Rodolfo 'el Ruso' Lohrman y José Horacio 'el Potrillo' Maidana líderes de la banda que se dedicaba a robar blindados bancos joyerías o su especialidad secuestrar gente"
+    }
+   },
+   {
+    "name": "Néstor Horacio Barczuk",
+    "role": "cuidador de Cristian durante el cautiverio, condenado en la causa",
+    "evidence": {
+     "t": "06:39",
+     "quote": "Néstor Horacio Barczuk fue uno de los primeros en ser detenidos, era el encargado de cuidar a Cristian"
+    }
+   },
+   {
+    "name": "Cristian Carro Córdoba",
+    "role": "miembro de la banda de secuestradores, condenado en la causa",
+    "evidence": {
+     "t": "08:11",
+     "quote": "a los meses caen Cristian Carro Córdoba y después Claudio Cornelli Belén otros miembros de la banda"
+    }
+   },
+   {
+    "name": "Sergio Gustavo Salgán",
+    "role": "miembro de la banda que cobró el rescate, condenado",
+    "evidence": {
+     "t": "12:46",
+     "quote": "Sergio y Oscar Salgán, sus hijos, que cobraron el rescate, a 17 años de prisión"
+    }
+   },
+   {
+    "name": "Oscar Antonio Salgán",
+    "role": "miembro de la banda que cobró el rescate, condenado",
+    "evidence": {
+     "t": "12:46",
+     "quote": "Sergio y Oscar Salgán sus hijos que cobraron el rescate a 17 años de prisión"
+    }
+   },
+   {
+    "name": "Raúl Salgán",
+    "role": "miembro de la banda de secuestradores, condenado a 25 años",
+    "evidence": {
+     "t": "12:46",
+     "quote": "Raúl Salgán obtuvo la misma condena"
+    }
+   },
+   {
+    "name": "Ángel Barbieri",
+    "role": "entregador y partícipe logístico del secuestro, condenado",
+    "evidence": {
+     "t": "12:46",
+     "quote": "Ángel Barbieri, que aportó datos y la logística para el secuestro, fue condenado a 25 años"
+    }
+   },
+   {
+    "name": "Judith Alvarenga",
+    "role": "colaboradora logística de la banda, condenada",
+    "evidence": {
+     "t": "12:46",
+     "quote": "Judith Alvarenga, que colaboró con la logística, fue condenada a 8"
+    }
+   },
+   {
+    "name": "Miguel Ángel Ramírez",
+    "role": "policía cómplice que avisaba de allanamientos, condenado",
+    "evidence": {
+     "t": "08:11",
+     "quote": "después se detuvo a Miguel Ángel Ramírez, un policía que le decía a la banda sobre los allanamientos que se iban a hacer"
+    }
+   },
+   {
+    "name": "Ernesto González",
+    "role": "abogado querellante de la familia Schaerer",
+    "evidence": {
+     "t": "13:48",
+     "quote": "Tito González [...] Tito también era el abogado de la familia de Cristian Schaerer"
+    }
+   },
+   {
+    "name": "Mariela Rojas",
+    "role": "testigo clave que vio y alimentó a la víctima en cautiverio en Paraguay",
+    "evidence": {
+     "t": "14:51",
+     "quote": "Mariela Rojas discute con su marido [...] va a la comisaría y decide hablar y dice exactamente: 'yo le di de comer a Cristian Schaerer'"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Gusano Menocchio y homicidio del abogado Tito González",
+    "relation": "Ernesto 'Tito' González fue abogado querellante de los Schaerer y también defensor del criminal Menocchio, antes de ser asesinado por un cliente en una confitería.",
+    "self_reference": true,
+    "evidence": {
+     "t": "13:48",
+     "quote": "¿Te acordás del video del Gusano Menocchio? En ese video hablamos de un hombre que fue su abogado, Tito González [...] Tito también era el abogado de la familia de Cristian Schaerer"
+    }
+   }
+  ],
+  "doubts": "Los subtítulos automáticos transcriben de forma errónea el apellido Schaerer (como 'scherer', 'jetter' o 'chávez') y Barczuk (como 'barsouk' o 'garza').",
+  "status": "sin_resolver",
+  "status_note": "A pesar de que hubo dos juicios con múltiples condenados por el secuestro, el paradero y destino final del cuerpo de Cristian Schaerer nunca fueron esclarecidos.",
+  "mentioned_people": [
+   {
+    "name": "Antonio Echarri",
+    "context": "Mencionado como víctima de secuestro extorsivo en Argentina durante el año 2002."
+   },
+   {
+    "name": "Pablo Echarri",
+    "context": "Mencionado al citar el secuestro extorsivo que sufrió su padre en 2002."
+   },
+   {
+    "name": "Cristian Riquelme",
+    "context": "Mencionado como víctima de secuestro en 2002 dentro del contexto delictivo de la época."
+   },
+   {
+    "name": "Juan Román Riquelme",
+    "context": "Mencionado como hermano de Cristian Riquelme al contextualizar los secuestros de 2002."
+   },
+   {
+    "name": "Jorge Milito",
+    "context": "Mencionado como víctima de los secuestros extorsivos habituales entre 2002 y 2004."
+   }
+  ]
+ }
+}

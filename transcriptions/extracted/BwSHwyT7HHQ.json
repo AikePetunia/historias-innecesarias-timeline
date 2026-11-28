@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "video_id": "BwSHwyT7HHQ",
+  "video_title": "Historias Innecesarias: Norma Pla, jubilada - La historia completa",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c5a4b9d28f38d69b",
+  "transcript_words": 4132,
+  "seconds": 20.2,
+  "cost_usd_list": null,
+  "input_tokens": 8131,
+  "output_tokens": 2732,
+  "extracted_at": "2026-11-26T20:28:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La lucha de Norma Plá y las marchas de jubilados",
+  "category": "politica",
+  "summary": "A comienzos de la década de 1990, un grupo de jubilados afectados por los recortes y las bajas pensiones comenzó a organizar cortes y ollas populares frente al Congreso de la Nación. Encabezados por Norma Plá, los manifestantes sostuvieron protestas semanales y enfrentaron tanto al poder político como a los medios en reclamo de haberes dignos.",
+  "start": {
+   "value": "1990-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "02:02",
+    "quote": "Sus primeras apariciones públicas fueron en junio de 1990 durante un acampe de jubilados en Plaza Lavalle frente al palacio de tribunales."
+   }
+  },
+  "end": {
+   "value": "1996-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "24:47",
+    "quote": "En junio de ese año falleció en su casa del barrio San José a consecuencia de la metástasis con una jubilación de 272 pesos."
+   }
+  },
+  "end_label": "fallecimiento de Norma Plá",
+  "places": [
+   {
+    "name": "Congreso de la Nación",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Plaza Lavalle",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Barrio San José, Temperley",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Norma Beatriz Guimil de Plá",
+    "role": "jubilada y referente de las marchas de los jubilados",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Entre ese pequeño grupo estaba Norma Beatriz Guimil de Plá, quien en ese momento tenía 59 años."
+    }
+   },
+   {
+    "name": "Domingo Felipe Cavallo",
+    "role": "ministro de Economía de la Nación",
+    "evidence": {
+     "t": "04:34",
+     "quote": "Antonio Erman González ya había sido reemplazado por Domingo Cavallo como ministro de Economía y la ley de convertibilidad ya estaba vigente."
+    }
+   },
+   {
+    "name": "Carlos Menem",
+    "role": "presidente de la Nación",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Después de casi dos años en el poder, el gobierno de Carlos Menem mandaba al congreso una de las leyes claves que marcarían su gestión."
+    }
+   },
+   {
+    "name": "Raúl Castells",
+    "role": "dirigente del Movimiento Independiente de Jubilados y Desocupados",
+    "evidence": {
+     "t": "21:12",
+     "quote": "Se sumó un jubilado joven, Raúl Castells, dirigente del Movimiento Independiente de Jubilados y Desocupados que se convirtió en su mano derecha."
+    }
+   },
+   {
+    "name": "Carlos Alderete",
+    "role": "interventor del PAMI",
+    "evidence": {
+     "t": "17:07",
+     "quote": "Norma Plá descansa en uno de los sillones del hall del edificio central del PAMI aguardando que el señor Carlos Alderete la reciba."
+    }
+   },
+   {
+    "name": "Alberto Abad",
+    "role": "interventor del PAMI",
+    "evidence": {
+     "t": "18:39",
+     "quote": "Cuando Alderete se fue en 1995, Norma atendió al nuevo, Alberto Abad."
+    }
+   },
+   {
+    "name": "Mauro Viale",
+    "role": "conductor de televisión",
+    "evidence": {
+     "t": "11:57",
+     "quote": "Visitó el programa de Mauro Viale y los intentos por ridiculizarla eran enormes desde los canales oficialistas."
+    }
+   },
+   {
+    "name": "Gerardo Sofovich",
+    "role": "conductor de televisión y funcionario",
+    "evidence": {
+     "t": "15:37",
+     "quote": "Un mes después Norma visitó el programa Polémica en el bar y se enfrentó a Gerardo Sofovich."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Jubilados violentos (1991)",
+    "evidence": {
+     "t": "04:04",
+     "quote": "Mientras tanto Illya Kuryaki publicaba Jubilados violentos. El reclamo comenzaba a estar en boca de todos."
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Novedades (1994)",
+    "evidence": {
+     "t": "15:37",
+     "quote": "Mientras tanto 2 Minutos estrenaba la canción Novedades."
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Sr. Cobranza (1998)",
+    "evidence": {
+     "t": "25:49",
+     "quote": "En 1998 el nombre de Norma fue mencionado en el tema Señor Cobranza de Las Manos de Filippi, misma canción que meses después fue popularizada por Bersuit Vergarabat."
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Industria argentina (2003)",
+    "evidence": {
+     "t": "26:20",
+     "quote": "En 2003 también fue mencionada en la canción Industria argentina de Damas Gratis."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Crisis de diciembre de 2001",
+    "relation": "Desenlace del modelo económico de la convertibilidad que afectó las pensiones de los jubilados durante los noventa.",
+    "self_reference": false,
+    "evidence": {
+     "t": "25:49",
+     "quote": "En diciembre de 2001, cuatro años después del fallecimiento de Norma, el final anunciado se posó levemente sobre la Casa Rosada."
+    }
+   }
+  ],
+  "doubts": "En la transcripción se escucha 'J de ese año falleció', omitiendo la palabra completa, pero se deduce junio de 1996 por la mención de mayo de 2006 como un mes antes del décimo aniversario de su muerte.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Raúl Alfonsín",
+    "context": "Presidente argentino a quien Norma Plá votó en 1983."
+   },
+   {
+    "name": "Príncipe Andrés del Reino Unido",
+    "context": "Miembro de la realeza británica de visita en Argentina cuya embajada fue objeto de una protesta de Norma Plá."
+   },
+   {
+    "name": "Fernando de la Rúa",
+    "context": "Presidente de la Nación que renunció en helicóptero durante la crisis de 2001."
+   }
+  ]
+ }
+}

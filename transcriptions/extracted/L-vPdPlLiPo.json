@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "video_id": "L-vPdPlLiPo",
+  "video_title": "Historias Innecesarias: Spadone y la leche adulterada (Y el vino envenenado)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b33c2f3c455acb14",
+  "transcript_words": 2621,
+  "seconds": 31.5,
+  "cost_usd_list": null,
+  "input_tokens": 6280,
+  "output_tokens": 4187,
+  "extracted_at": "2026-11-26T20:46:26"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Spadone y la leche adulterada",
+  "category": "crimen",
+  "summary": "En 1991, el gobierno argentino licitó la compra millonaria de leche en polvo para familias vulnerables a través de una empresa ligada a funcionarios presidenciales. El producto entregado no sólo estaba vencido y contaminado con bacterias y componentes radioactivos, sino que desató un escándalo de corrupción e intoxicaciones que marcó una serie de fraudes alimentarios en la época.",
+  "start": {
+   "value": "1991-11",
+   "precision": "mes",
+   "evidence": {
+    "t": "02:02",
+    "quote": "En noviembre de 1991 el plan nacional materno-infantil se puso en marcha y comenzó su distribución pero había un pequeño problema."
+   }
+  },
+  "end": {
+   "value": "2005",
+   "precision": "año",
+   "evidence": {
+    "t": "11:19",
+    "quote": "pero por supuesto y como no podía ser de otra manera en 2005 en la causa prescribió y se cerró."
+   }
+  },
+  "end_label": "prescripción de la causa",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Entre Ríos",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Gran Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Spadone",
+    "role": "Asesor presidencial de Carlos Menem y dueño de la empresa Summum",
+    "evidence": {
+     "t": "01:02",
+     "quote": "y sólo se presentó una summum empresa de carlos spadone quien casualmente era asesor presidencial de menem."
+    }
+   },
+   {
+    "name": "Miguel Ángel Vicco",
+    "role": "Secretario privado de la presidencia y socio de la láctea Sastre",
+    "evidence": {
+     "t": "01:32",
+     "quote": "sastre que casualmente era de miguel' y secretario privado del presidente otra pura pura pura casualidad."
+    }
+   },
+   {
+    "name": "Simón Lázara",
+    "role": "Vocero político que denunció las irregularidades de la licitación de leche",
+    "evidence": {
+     "t": "02:33",
+     "quote": "En ese momento simon lázara el vocero del ex presidente raúl alfonsín denunció estas irregularidades."
+    }
+   },
+   {
+    "name": "Patricia Masolo",
+    "role": "Física nuclear que analizó la leche y constató presencia de cesio radioactivo",
+    "evidence": {
+     "t": "04:04",
+     "quote": "greenpeace contacto a la física nuclear patricia más solo y le hicieron llegar muestras de la leche en polvo soriano."
+    }
+   },
+   {
+    "name": "Avelino Porto",
+    "role": "Ministro de Salud y Acción Social que impulsó el plan y renunció tras el escándalo",
+    "evidence": {
+     "t": "09:47",
+     "quote": "y también lo hizo al ministro de salud avelino portó quien propuso el plan materno infantil en primer momento."
+    }
+   },
+   {
+    "name": "Horacio Verbitsky",
+    "role": "Periodista que investigó el caso y confrontó a Spadone en televisión",
+    "evidence": {
+     "t": "06:40",
+     "quote": "en cambio el que la fábrica que es el secretario personal del presidente no viene del está equivocado verbitsky."
+    }
+   },
+   {
+    "name": "Carlos Eugenio Santunione",
+    "role": "Socio propietario de la fábrica láctea Sastre-Gera condenado por el fraude",
+    "evidence": {
+     "t": "10:49",
+     "quote": "misma condena recibieron carlos eugenio sant uniones el socio propietario de la fábrica sastre llera."
+    }
+   },
+   {
+    "name": "Néstor Osvaldo Lorenzo",
+    "role": "Socio apoderado de la empresa Summum condenado por el fraude",
+    "evidence": {
+     "t": "11:19",
+     "quote": "y néstor osvaldo lorenzo socio apoderado de zumo."
+    }
+   },
+   {
+    "name": "Mario Torraga",
+    "role": "Dueño de la bodega que comercializó vino adulterado con alcohol metílico",
+    "evidence": {
+     "t": "14:23",
+     "quote": "se descubrió que una bodega a la de mariotto raga diluía el vino con alcohol metílico."
+    }
+   },
+   {
+    "name": "Daniel Llermanos",
+    "role": "Juez que desmanteló fábricas clandestinas de queso adulterado",
+    "evidence": {
+     "t": "13:22",
+     "quote": "que fueron desmanteladas por el juez daniel de hermanos que datos de color fue defensor de facundo macarrón."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Accidente nuclear de Chernóbil (1986)",
+    "relation": "La leche importada de Europa presentaba niveles de cesio compatibles con las áreas afectadas por la catástrofe de Chernóbil",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:34",
+     "quote": "coincidían con la que debía esperarse si se hubieran producido en la central de chernóbil cerca de la fecha del accidente nuclear."
+    }
+   },
+   {
+    "subject": "Caso Nora Dalmasso (2006)",
+    "relation": "El juez Llermanos que investigó el queso adulterado en los 90 actuó años después como abogado de Facundo Macarrón",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:22",
+     "quote": "el juez daniel de hermanos que datos de color fue defensor de facundo macarrón el hijo de nora dalmasso varios años después."
+    }
+   }
+  ],
+  "doubts": "La transcripción desfigura varios nombres propios: 'miguel' y secretario privado' y 'ángel vico' refieren a Miguel Ángel Vicco; 'daniel de hermanos' alude al juez Daniel Llermanos; 'patricia más solo' a Patricia Masolo; y 'mariotto raga' a Mario Torraga.",
+  "status": "impune",
+  "status_note": "A pesar de una condena en suspenso impuesta en 2003 a Spadone y sus socios, la causa prescribió definitivamente en 2005.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "Presidente de la Nación durante las irregularidades alimentarias y de contrataciones"
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "context": "Ex presidente argentino mencionado por la pertenencia de su vocero Simón Lázara"
+   },
+   {
+    "name": "Mariano Grondona",
+    "context": "Periodista y conductor de televisión en cuyo programa se debatió el escándalo"
+   },
+   {
+    "name": "Facundo Macarrón",
+    "context": "Hijo de Nora Dalmasso, mencionado de pasada como cliente del abogado Llermanos"
+   },
+   {
+    "name": "Nora Dalmasso",
+    "context": "Víctima de un conocido femicidio en Río Cuarto, mencionada en relación a la defensa de su hijo"
+   }
+  ]
+ }
+}

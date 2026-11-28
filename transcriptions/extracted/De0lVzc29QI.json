@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "video_id": "De0lVzc29QI",
+  "video_title": "Historias Innecesarias: Tragedia de Once",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7dae8926f89d5139",
+  "transcript_words": 4652,
+  "seconds": 28.3,
+  "cost_usd_list": null,
+  "input_tokens": 8785,
+  "output_tokens": 3799,
+  "extracted_at": "2026-11-26T20:21:01"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Tragedia de Once",
+  "category": "catastrofe",
+  "summary": "El 22 de febrero de 2012, una formación de la línea Sarmiento no frenó al ingresar a la estación de Once y se estrelló contra los paragolpes del andén, provocando 52 muertes y cientos de heridos. Las investigaciones judiciales revelaron graves fallas mecánicas, desvío de subsidios estatales y falta de mantenimiento, lo que derivó en la condena de funcionarios gubernamentales, directivos de la concesionaria TBA y el maquinista.",
+  "start": {
+   "value": "2012-02-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Lo cierto es que ese 22 de febrero de 2012 el tren número 3772 de la línea Sarmiento debía detenerse en la estación terminal de 11"
+   }
+  },
+  "end": {
+   "value": "2018-10",
+   "precision": "mes",
+   "evidence": {
+    "t": "21:57",
+    "quote": "En octubre de 2018 se condenó al exministro De Vido a 5 años y 8 meses de prisión."
+   }
+  },
+  "end_label": "condena en segundo juicio oral",
+  "places": [
+   {
+    "name": "Estación Once de Septiembre",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Castelar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Marcos Córdoba",
+    "role": "maquinista de la formación siniestrada condenado por el choque",
+    "evidence": {
+     "t": "08:39",
+     "quote": "le pasó el mando a Marcos Córdoba quien completaría el recorrido hasta 11."
+    }
+   },
+   {
+    "name": "Leonardo Ariel Andrada",
+    "role": "motorman que entregó la formación en Castelar advirtiendo fallas de frenos y fue asesinado antes del juicio",
+    "evidence": {
+     "t": "07:39",
+     "quote": "Leonardo Ariel Andrada de 35 años frenó el tren en la estación Castelar y se bajó, unos minutos antes había hecho un aviso a sus supervisores: la formación no estaba frenando bien"
+    }
+   },
+   {
+    "name": "Lucas Menghini Rey",
+    "role": "pasajero y víctima fatal hallada en el tren tras casi 60 horas de búsqueda",
+    "evidence": {
+     "t": "13:15",
+     "quote": "un misterio sobrevolaba la catástrofe nadie sabía dónde estaba Lucas Menghini Rey un joven de 20 años cuyos padres aseguraban que viajaba en el tren"
+    }
+   },
+   {
+    "name": "Tatiana Lezano",
+    "role": "víctima fatal embarazada de seis meses",
+    "evidence": {
+     "t": "14:47",
+     "quote": "una de las víctimas fatales era Tatiana Lezano, una mujer de 33 años que cursaba su sexto mes de embarazo"
+    }
+   },
+   {
+    "name": "Edwin Ojeda",
+    "role": "esposo de Tatiana Lezano que reclamó el reconocimiento de su hija por nacer como víctima",
+    "evidence": {
+     "t": "14:47",
+     "quote": "comenzó también la lucha de su marido Edwin Ojeda para que reconocieran a su futura hija como la víctima número 52"
+    }
+   },
+   {
+    "name": "Claudio Bonadio",
+    "role": "juez federal a cargo de la instrucción de la causa",
+    "evidence": {
+     "t": "17:50",
+     "quote": "El juez Claudio Bonadío primero sobreseyó a Córdoba y procesó a los peritos que habían detectado problemas en el sistema de frenado del tren pero luego su decisión quedó sin efecto"
+    }
+   },
+   {
+    "name": "Juan Pablo Schiavi",
+    "role": "secretario de Transporte al momento del hecho, condenado a prisión",
+    "evidence": {
+     "t": "21:25",
+     "quote": "fueron condenados los ex secretarios de transporte de la nación Juan Pablo Schiavi y Ricardo Jaime a 8 y 6 años de prisión respectivamente"
+    }
+   },
+   {
+    "name": "Ricardo Jaime",
+    "role": "exsecretario de Transporte de la Nación, condenado a prisión",
+    "evidence": {
+     "t": "21:25",
+     "quote": "fueron condenados los ex secretarios de transporte de la nación Juan Pablo Schiavi y Ricardo Jaime a 8 y 6 años de prisión respectivamente"
+    }
+   },
+   {
+    "name": "Julio De Vido",
+    "role": "exministro de Planificación Federal condenado en el segundo juicio oral",
+    "evidence": {
+     "t": "21:57",
+     "quote": "En octubre de 2018 se condenó al exministro De Vido a 5 años y 8 meses de prisión."
+    }
+   },
+   {
+    "name": "Sergio Claudio Cirigliano",
+    "role": "expresidente de TBA condenado por la tragedia",
+    "evidence": {
+     "t": "22:29",
+     "quote": "La condena más alta en lo que a directivos se refiere fue para Sergio Claudio Cirigliano, expresidente de TBA"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Choque de trenes en Flores (2011)",
+    "relation": "Siniestro ferroviario de la misma línea Sarmiento ocurrido cinco meses antes que anticipó las deficiencias de seguridad y mantenimiento.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:39",
+     "quote": "apenas 5 meses antes del episodio en 11 hubo otro choque que podría haber anticipado lo que terminaría ocurriendo el 13 de septiembre de 2011 en el barrio Porteño de flores"
+    }
+   },
+   {
+    "subject": "Tragedia ferroviaria de Benavídez (1970)",
+    "relation": "Siniestro histórico previo con mayor cantidad de víctimas fatales en los ferrocarriles argentinos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:08",
+     "quote": "En la historia Argentina Solo dos siniestros ferroviarios superaron al del 2012 y hay que retroceder varias décadas en 1970 en la localidad bonaerense de Benavídez"
+    }
+   },
+   {
+    "subject": "Tragedia ferroviaria de Sa Pereira (1978)",
+    "relation": "Otro de los siniestros históricos de ferrocarril con más víctimas que el choque de Once.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:08",
+     "quote": "y en 1978 en el municipio de Sa Pereira, Santa Fe, donde las víctimas fatales fueron 55"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'Tatiana leano' en lugar de Tatiana Pontiroli Lezano, y 'zapira' en lugar de Sa Pereira.",
+  "status": "resuelto",
+  "status_note": "La justicia determinó las causas del siniestro y condenó al motorman, a directivos de la empresa concesionaria TBA y a exfuncionarios del área de Transporte.",
+  "mentioned_people": [
+   {
+    "name": "Juan Domingo Perón",
+    "context": "Presidente argentino que impulsó la nacionalización de los ferrocarriles."
+   },
+   {
+    "name": "Carlos Saúl Menem",
+    "context": "Presidente argentino durante cuyo mandato se privatizó el sistema ferroviario en los años 90."
+   },
+   {
+    "name": "Néstor Kirchner",
+    "context": "Presidente argentino que creó las empresas estatales ADIF y SOFSE."
+   },
+   {
+    "name": "Cristina Fernández de Kirchner",
+    "context": "Presidenta argentina en ejercicio al momento del choque, cuyo gobierno revocó la concesión de TBA."
+   }
+  ]
+ }
+}

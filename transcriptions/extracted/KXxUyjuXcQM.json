@@ -1,0 +1,162 @@
+{
+ "meta": {
+  "video_id": "KXxUyjuXcQM",
+  "video_title": "Historias Innecesarias: Inundación La Plata 2013",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "caf71de7a664550f",
+  "transcript_words": 4397,
+  "seconds": 28.0,
+  "cost_usd_list": null,
+  "input_tokens": 8576,
+  "output_tokens": 3130,
+  "extracted_at": "2026-11-26T20:26:08"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Inundación de La Plata de 2013",
+  "category": "catastrofe",
+  "summary": "Un temporal sin precedentes provocó la caída de casi 400 milímetros de agua en pocas horas sobre la ciudad de La Plata y alrededores. La falta de obras hídricas, alertas tempranas y un plan de contingencia adecuado derivó en decenas de muertos, miles de evacuados e innumerables pérdidas materiales.",
+  "start": {
+   "value": "2013-04-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:34",
+    "quote": "ese mismo día pero unos 58 km al sur en la plata la situación iba a ser mucho peor entrada a la tarde alrededor de las 16 horas"
+   }
+  },
+  "end": {
+   "value": "2019",
+   "precision": "año",
+   "evidence": {
+    "t": "23:33",
+    "quote": "pero el juicio oral llevado a cabo recién en 2019 solo derivó en el enjuiciamiento y condena de un funcionario de segunda línea Sergio Ariel lesana"
+   }
+  },
+  "end_label": "juicio",
+  "places": [
+   {
+    "name": "La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Ensenada",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Berisso",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Pablo Bruera",
+    "role": "intendente de La Plata durante la inundación",
+    "evidence": {
+     "t": "10:18",
+     "quote": "estuvo Pablo bruera el intendente de la plata quien había publicado en su cuenta de Twitter una foto entregando vidones de agua"
+    }
+   },
+   {
+    "name": "Daniel Scioli",
+    "role": "gobernador de la provincia de Buenos Aires durante la inundación",
+    "evidence": {
+     "t": "11:19",
+     "quote": "Mientras tanto el gobernador Daniel cioli afirmaba que mediante botes y helicópteros seguían Rescatando a personas"
+    }
+   },
+   {
+    "name": "Sergio Ariel Lezana",
+    "role": "funcionario de Defensa Civil de La Plata condenado en juicio abreviado",
+    "evidence": {
+     "t": "23:33",
+     "quote": "solo derivó en el enjuiciamiento y condena de un funcionario de segunda línea Sergio Ariel lesana funcionario de defensa civil de esa ciudad"
+    }
+   },
+   {
+    "name": "Julio Alak",
+    "role": "exintendente de La Plata que recibió proyectos de obras hídricas",
+    "evidence": {
+     "t": "17:25",
+     "quote": "un equipo de expertos presentó un plan de obras hídricas al entonces intendente julio alac Pero el proyecto no llegó a concretarse"
+    }
+   },
+   {
+    "name": "Pablo Romanazzi",
+    "role": "ingeniero hidrólogo que advirtió sobre el riesgo de inundación y obras requeridas",
+    "evidence": {
+     "t": "18:27",
+     "quote": "el ingeniero Pablo romanasi experto en hidrología había presentado un trabajo 6 años antes de las inundaciones de 2013"
+    }
+   },
+   {
+    "name": "Antonio Elio Brailovsky",
+    "role": "especialista ambiental que advirtió el impacto del desborde del arroyo El Gato",
+    "evidence": {
+     "t": "17:56",
+     "quote": "según Antonio Elio brailovsky un especialista ambiental que venía advirtiendo de los peligros desde la el año 2008"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Festival solidario No están solos (2013)",
+    "evidence": {
+     "t": "16:24",
+     "quote": "el 7 de abril se realizó el festival solidario no están solos en el Planetario para recolectar donaciones"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Inundación de Santa Fe de 2003",
+    "relation": "Señalada como precedente similar de desastre urbano por desborde fluvial y falta de previsión en Argentina.",
+    "self_reference": true,
+    "evidence": {
+     "t": "20:30",
+     "quote": "no hay que olvidar que el desastre de la plata guarda similitudes con la tragedia que azotó a Santa Fe el 29 de abril de 2003... ese es un tema ya hablado en otro video"
+    }
+   },
+   {
+    "subject": "Tragedia de Once (2012)",
+    "relation": "Mencionada debido a las sospechas de que las autoridades limitaron inicialmente el conteo oficial a 52 víctimas para no superar las muertes de dicho choque de trenes.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:24",
+     "quote": "el gobierno decidía quedarse en 52 para no cargar con un número superior a las muertes en la tragedia de 11 hecho ocurrido solo un año atrás"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'lesana' por Lezana y 'cioli' por Scioli.",
+  "status": "impune",
+  "status_note": "La Justicia solo condenó en 2019 a un funcionario de segunda línea a una multa y un año de inhabilitación, sin indagar ni juzgar a los máximos responsables políticos.",
+  "mentioned_people": [
+   {
+    "name": "Cristina Fernández de Kirchner",
+    "context": "presidenta de la Nación que recorrió las áreas afectadas durante la emergencia"
+   },
+   {
+    "name": "Mauricio Macri",
+    "context": "jefe de Gobierno porteño durante el temporal que afectó previamente a la Ciudad de Buenos Aires"
+   },
+   {
+    "name": "Jorge Bergoglio",
+    "context": "Papa Francisco, cuya reciente elección acaparaba la atención pública en los días previos"
+   }
+  ]
+ }
+}

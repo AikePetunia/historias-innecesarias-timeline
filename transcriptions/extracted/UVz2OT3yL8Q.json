@@ -1,0 +1,154 @@
+{
+ "meta": {
+  "video_id": "UVz2OT3yL8Q",
+  "video_title": "Historias Innecesarias: Crisis de Fentanilo - Opioides",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0f5c7ba17c2ad3f5",
+  "transcript_words": 3711,
+  "seconds": 27.1,
+  "cost_usd_list": null,
+  "input_tokens": 8154,
+  "output_tokens": 3627,
+  "extracted_at": "2026-11-26T20:32:29"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Crisis de los opioides y fentanilo",
+  "category": "crimen",
+  "summary": "Un recorrido por la historia del consumo de opio y sus derivados hasta el estallido de la crisis contemporánea de opioides en Estados Unidos. Examina la responsabilidad de las corporaciones farmacéuticas en la prescripción masiva de analgésicos adictivos como el OxyContin, la posterior transición de los adictos a la heroína y la letal irrupción del fentanilo ilícito en el mercado global.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Para comenzar esta historia, tenemos que dejar en claro a qué nos referimos cuando hablamos de opioides, pequeña y corta clase de historia."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "16:31",
+    "quote": "Así llegamos al día de hoy con una crisis de opioides tan grande en Estados Unidos que la esperanza de vida hasta llegó a retroceder."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "China",
+    "region": "",
+    "country": "China",
+    "main": false
+   },
+   {
+    "name": "México",
+    "region": "",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "John Kapoor",
+    "role": "Fundador de Insys Therapeutics condenado a prisión por sobornos y venta fraudulenta de fentanilo",
+    "evidence": {
+     "t": "16:00",
+     "quote": "La farmacéutica Insis, que había fabricado un spray de fentanilo en 2013... A raíz de eso, JN Capur, su fundador, fue sentenciado a 5 años de prisión."
+    }
+   },
+   {
+    "name": "Friedrich Wilhelm Sertürner",
+    "role": "Farmacólogo alemán que aisló el principio activo del opio bautizándolo morfina",
+    "evidence": {
+     "t": "02:02",
+     "quote": "el farmacólogo alemán Friederick Wilhelm aisló el principio activo del opio y lo llamó morfina en honor a Morfeo, el dios del sueño de la antigua Grecia."
+    }
+   },
+   {
+    "name": "Joaquín Guzmán Loera",
+    "role": "Líder del Cártel de Sinaloa y traficante a gran escala de fentanilo",
+    "evidence": {
+     "t": "13:56",
+     "quote": "Uno de los reyes del fentanilo fue el Chapo Guzmán, ya que el cartel de Sinaloa fue un gran traficante de esta sustancia."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "El crimen del siglo (2021)",
+    "evidence": {
+     "t": "23:44",
+     "quote": "te recomiendo ampliamente el documental El crimen del siglo, que está disponible en HBO. Son dos capítulos de prácticamente 2 horas cada uno."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Dopesick (2021)",
+    "evidence": {
+     "t": "23:44",
+     "quote": "La serie Dopek con Michael Keiton haciendo justamente de Sacler, el creador de Purdu"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Cocaína adulterada en Buenos Aires (2022)",
+    "relation": "Intoxicación masiva provocada por carfentanilo, un derivado ultra potente del fentanilo utilizado para estirar droga.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:25",
+     "quote": "el carfentanilo, fue utilizado para adulterar la cocaína que mató a 24 personas en Argentina en febrero de 2022."
+    }
+   },
+   {
+    "subject": "Guerras del Opio",
+    "relation": "Conflictos comerciales y militares entre Gran Bretaña y el Imperio Chino surgidos por el tráfico ilegal y la adicción al opio.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:02",
+     "quote": "Los esfuerzos del Imperio Chino por frenar el comercio del opio contra los intereses de Gran Bretaña derivaron en lo que actualmente conocemos como las guerras del opio."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma varios nombres propios y marcas comerciales: 'loser' por la familia 'Sackler', 'JN Capur' por 'John Kapoor', 'Friederick Wilhelm' por 'Friedrich Wilhelm Sertürner', 'Purdu' por 'Purdue Pharma', 'Dopek' por la miniserie 'Dopesick', 'Duresic' por 'Duragesic' y 'Subsis' por 'Subsys'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Donald Trump",
+    "context": "Presidente estadounidense que declaró formalmente la emergencia por la crisis de opioides en 2017."
+   },
+   {
+    "name": "Prince",
+    "context": "Músico fallecido por una sobredosis accidental de fentanilo."
+   },
+   {
+    "name": "Mac Miller",
+    "context": "Músico hallado muerto tras consumir sustancias adulteradas con fentanilo."
+   },
+   {
+    "name": "Michael Keaton",
+    "context": "Actor protagónico en la serie dramática sobre la crisis de opioides Dopesick."
+   },
+   {
+    "name": "John Oliver",
+    "context": "Conductor de televisión recomendado por sus monólogos sobre la industria farmacéutica y los opioides."
+   }
+  ]
+ }
+}

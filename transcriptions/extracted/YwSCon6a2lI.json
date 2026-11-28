@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "video_id": "YwSCon6a2lI",
+  "video_title": "Historias Innecesarias: Historias Innecesarias: COVID, vacunas y dudas",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "60deb37736e6f5f9",
+  "transcript_words": 3916,
+  "seconds": 13.3,
+  "cost_usd_list": null,
+  "input_tokens": 7777,
+  "output_tokens": 1550,
+  "extracted_at": "2026-11-26T20:38:45"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "COVID, vacunas y dudas",
+  "category": "ciencia",
+  "summary": "Explicación divulgativa sobre el funcionamiento, desarrollo y fases de aprobación de las vacunas contra el COVID-19. El informe responde a las principales dudas y mitos que alimentan la reticencia a vacunarse y analiza los datos de seguridad y eficacia disponibles a mediados de 2021.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "al día de hoy junio de 2021"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "al día de hoy junio de 2021"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Fiebre amarilla en Buenos Aires (1871)",
+    "relation": "Se menciona como antecedente histórico de una epidemia en la que la población debió huir de las ciudades por falta de vacunas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:04",
+     "quote": "casi como sucedió con la fiebre amarilla en buenos aires- en 1871"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'juan manuel carballo ida' al referirse al biólogo e investigador Juan Manuel Carballeda.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Bill Gates",
+    "context": "Mencionado al desmentir la teoría conspirativa sobre la supuesta implantación de microchips a través de las vacunas."
+   },
+   {
+    "name": "Juan Manuel Carballeda",
+    "context": "Científico y divulgador agradecido al inicio por haber colaborado en la revisión del guion."
+   }
+  ]
+ }
+}

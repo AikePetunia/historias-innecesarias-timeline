@@ -1,0 +1,149 @@
+{
+ "meta": {
+  "video_id": "inpSV2nJ4k4",
+  "video_title": "Historias Innecesarias: Maestro Carlos Fuentealba",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0bacdd5c46702a9e",
+  "transcript_words": 1989,
+  "seconds": 23.2,
+  "cost_usd_list": null,
+  "input_tokens": 5591,
+  "output_tokens": 2871,
+  "extracted_at": "2026-11-26T20:16:19"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Asesinato del maestro Carlos Fuentealba",
+  "category": "crimen",
+  "summary": "Durante una protesta docente en una ruta de Neuquén en 2007, la represión de la policía provincial culminó con el asesinato a quemarropa del profesor Carlos Fuentealba por un disparo de gas lacrimógeno. El crimen desató movilizaciones masivas en todo el país y abrió una prolongada batalla judicial contra los responsables materiales y la cúpula policial.",
+  "start": {
+   "value": "2007-04-04",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 4 de abril de 2007, una protesta docente en Neuken terminó en tragedia cuando la policía provincial recibió la orden de despejar la ruta a cualquier costo."
+   }
+  },
+  "end": {
+   "value": "2023",
+   "precision": "año",
+   "evidence": {
+    "t": "10:43",
+    "quote": "Recién en 2023, 16 años después de la muerte de Fuente Alba, la justicia avanzó significativamente. Varios altos mandos policiales involucrados en el operativo fueron finalmente condenados por abuso de autoridad."
+   }
+  },
+  "end_label": "condena a mandos policiales",
+  "places": [
+   {
+    "name": "Arroyito, Ruta Nacional 22",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Neuquén",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Zapala",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Junín de los Andes",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Fuentealba",
+    "role": "víctima, docente de química asesinado por la policía",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Carlos Fuentealba nació el 14 de septiembre de 1966 en Junín de los Andes, Neuken. Era docente y trabajaba como profesor de química en un barrio popular de la ciudad."
+    }
+   },
+   {
+    "name": "José Darío Poblete",
+    "role": "cabo primero de la policía provincial, autor material del disparo condenado a perpetua",
+    "evidence": {
+     "t": "04:38",
+     "quote": "El tirador era el cabo primero José Darío Poblete. La granada de gas lacrimógeno atravesó el vidrio trasero del auto y golpeó directamente en la cabeza a Fuente Alba"
+    }
+   },
+   {
+    "name": "Jorge Sobisch",
+    "role": "gobernador de Neuquén al momento del hecho",
+    "evidence": {
+     "t": "02:37",
+     "quote": "Ante la falta de respuestas del gobierno de Jorge Sovich, que ofreció un salario de 11,140 pes, las asambleas definieron el corte de la ruta en Arrollito"
+    }
+   },
+   {
+    "name": "Aquiles González",
+    "role": "subcomisario de la policía provincial que ordenó detener el vehículo de la víctima",
+    "evidence": {
+     "t": "04:07",
+     "quote": "Este auto rozó con uno de los espejos a un agente, por lo que el subcomisario Aquiles González pidió que lo detuvieran."
+    }
+   },
+   {
+    "name": "Marcelo Guagliardo",
+    "role": "secretario general del gremio docente ATEN provincial",
+    "evidence": {
+     "t": "02:06",
+     "quote": "Por otro lado, en Neuquen, la huelga que era dirigida por las conducciones de Marcelo Guagliardo de Atén provincia y Gustavo Aguirre de Atén Capital"
+    }
+   },
+   {
+    "name": "Gustavo Aguirre",
+    "role": "dirigente gremial de ATEN Capital",
+    "evidence": {
+     "t": "02:06",
+     "quote": "la huelga que era dirigida por las conducciones de Marcelo Guagliardo de Atén provincia y Gustavo Aguirre de Atén Capital, comenzó el 5 de marzo"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Huelga docente de Santa Cruz (2007)",
+    "relation": "Conflicto docente simultáneo al de Neuquén que provocó la intervención de Gendarmería y la posterior renuncia del gobernador santacruceño.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:34",
+     "quote": "En Santa Cruz se realizaron marchas masivas, se cortaron rutas y se bloquearon yacimientos petroleros... el paro duró 41 días y logró un primer triunfo... y provocó la renuncia del gobernador Carlos Sancho"
+    }
+   },
+   {
+    "subject": "Huelga docente de Salta (2007)",
+    "relation": "Conflicto docente provincial paralelo al reclamo en Neuquén con huelga por tiempo indeterminado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:34",
+     "quote": "En Salta el paro se volvió indeterminado, se hizo una huelga de hambre y los docentes se organizaron en asambleas de autoconvocados como forma de continuar la lucha"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe el apellido del gobernador Jorge Sobisch como 'Sovich', 'Sobis' y 'Ov'. También menciona la fuerza especial como 'la despo' (DESPO) y el hospital 'Castro Rendón'.",
+  "status": "resuelto",
+  "status_note": "José Darío Poblete fue condenado a prisión perpetua en 2008 y mandos policiales recibieron condenas en 2023, aunque el exgobernador Jorge Sobisch no fue juzgado penalmente.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Sancho",
+    "context": "gobernador de Santa Cruz que renunció en 2007 tras la huelga docente provincial"
+   },
+   {
+    "name": "Edgardo Pino",
+    "context": "cronista o periodista radial que transmitía desde la ruta al momento del hecho"
+   }
+  ]
+ }
+}

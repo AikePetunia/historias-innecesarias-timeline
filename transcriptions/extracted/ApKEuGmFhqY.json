@@ -1,0 +1,580 @@
+{
+ "meta": {
+  "video_id": "ApKEuGmFhqY",
+  "video_title": "Diario del Colapso: Enero 2026",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5a3a6f767e6d6bf7",
+  "transcript_words": 6537,
+  "seconds": 63.5,
+  "cost_usd_list": 0.3284524,
+  "input_tokens": 68571,
+  "output_tokens": 8121,
+  "extracted_at": "2026-11-26T19:26:35"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Diario del Colapso: resumen de noticias de enero de 2026",
+  "category": "otro",
+  "summary": "Repaso mensual de las noticias de enero de 2026, en Argentina y en el mundo. Los temas centrales son la captura de Nicolás Maduro por fuerzas estadounidenses, los incendios en la Patagonia y en Chile, la represión en Irán, las muertes a manos de agentes de ICE en Minneapolis y la presión de Trump sobre Groenlandia. También aparecen tragedias, récords, polémicas del gobierno de Milei como la del sable de San Martín y novedades sobre inteligencia artificial.",
+  "start": {
+   "value": "2026-01",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Enero de 2026 acaba de terminar."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Caracas",
+    "region": "Distrito Capital",
+    "country": "Venezuela",
+    "main": false
+   },
+   {
+    "name": "El Hoyo y Puerto Patriada",
+    "region": "Chubut",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Parque Nacional Los Alerces",
+    "region": "Chubut",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Minneapolis",
+    "region": "Minnesota",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Santo Tomé",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Pinamar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Mar del Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "General Mosconi",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Comodoro Rivadavia",
+    "region": "Chubut",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Museo Histórico Nacional",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Bar de un centro de esquí (Crans-Montana)",
+    "region": "Valais",
+    "country": "Suiza",
+    "main": false
+   },
+   {
+    "name": "Vondelkerk, Ámsterdam",
+    "region": "Holanda Septentrional",
+    "country": "Países Bajos",
+    "main": false
+   },
+   {
+    "name": "Groenlandia",
+    "region": "",
+    "country": "Dinamarca",
+    "main": false
+   },
+   {
+    "name": "Centro comercial Gul Plaza, Karachi",
+    "region": "Sindh",
+    "country": "Pakistán",
+    "main": false
+   },
+   {
+    "name": "Salamanca",
+    "region": "Guanajuato",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Taipei 101",
+    "region": "Taipéi",
+    "country": "Taiwán",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Nicolás Maduro",
+    "role": "presidente venezolano capturado por fuerzas especiales de EE.UU. en Caracas",
+    "evidence": {
+     "t": "05:45",
+     "quote": "fuerzas especiales estadounidenses capturaron a Nicolás Maduro y a su esposa Cilia Flores en Caracas"
+    }
+   },
+   {
+    "name": "Cilia Flores",
+    "role": "esposa de Maduro, capturada con él",
+    "evidence": {
+     "t": "05:45",
+     "quote": "capturaron a Nicolás Maduro y a su esposa Cilia Flores"
+    }
+   },
+   {
+    "name": "Donald Trump",
+    "role": "presidente de EE.UU.: ordenó la operación en Venezuela y amenazó por Groenlandia",
+    "evidence": {
+     "t": "05:45",
+     "quote": "Bajo las órdenes de Donald Trump, fuerzas especiales estadounidenses"
+    }
+   },
+   {
+    "name": "Delcy Rodríguez",
+    "role": "juró como presidenta interina de Venezuela tras la captura de Maduro",
+    "evidence": {
+     "t": "07:47",
+     "quote": "Delsey Rodríguez fue juramentada como presidenta interina"
+    }
+   },
+   {
+    "name": "Javier Milei",
+    "role": "presidente argentino: discurso en Davos, cantó en Mar del Plata durante los incendios y firmó el decreto sobre el sable de San Martín",
+    "evidence": {
+     "t": "29:12",
+     "quote": "Ahora Javier Miley firmó otro decreto para sacarlo del museo"
+    }
+   },
+   {
+    "name": "Ignacio Torres",
+    "role": "gobernador de Chubut; denunció que los incendios fueron intencionales y ofreció una recompensa",
+    "evidence": {
+     "t": "10:39",
+     "quote": "El gobernador Ignacio Torres denunció que el fuego fue intencional"
+    }
+   },
+   {
+    "name": "Renée Good",
+    "role": "mujer de 37 años baleada por una agente de ICE en Minneapolis",
+    "evidence": {
+     "t": "12:12",
+     "quote": "una madre de 37 años llamada René Good Wood fue valiada por una agente del ISE"
+    }
+   },
+   {
+    "name": "Alex Pretti",
+    "role": "enfermero baleado por agentes de la Border Patrol en Minneapolis",
+    "evidence": {
+     "t": "12:42",
+     "quote": "Alex Pretty, un enfermero de terapia intensiva de 37 años"
+    }
+   },
+   {
+    "name": "Gregory Bovino",
+    "role": "comandante de la Border Patrol, removido del operativo en Minnesota",
+    "evidence": {
+     "t": "34:14",
+     "quote": "el comandante de la Border Patrol, Gregory Bovino"
+    }
+   },
+   {
+    "name": "Jeremías Monzón",
+    "role": "adolescente de 15 años asesinado en Santo Tomé, Santa Fe",
+    "evidence": {
+     "t": "14:13",
+     "quote": "Jeremías Monzón, de 15 años, quien había desaparecido el 18 de diciembre en Santo Tomé"
+    }
+   },
+   {
+    "name": "Diego Pérez",
+    "role": "nuevo titular del RENAPER, procesado en 2017 en la causa Time Warp",
+    "evidence": {
+     "t": "18:23",
+     "quote": "Diego Pérez, un hombre que había sido procesado en 2017 por el juez Casanelo"
+    }
+   },
+   {
+    "name": "Sebastián Casanello",
+    "role": "juez que procesó a Diego Pérez en la causa Time Warp",
+    "evidence": {
+     "t": "18:23",
+     "quote": "procesado en 2017 por el juez Casanelo en la causa por la tragedia de Time Warp"
+    }
+   },
+   {
+    "name": "Ezequiel Tutolmondo",
+    "role": "hombre de la máscara de Mickey en el caso Claudia Ferro, ahora buscado por estar desaparecido",
+    "evidence": {
+     "t": "21:59",
+     "quote": "Ezequiel Tutolomondo, el famoso hombre de la máscara de Mickey y del caso Claudia Ferro"
+    }
+   },
+   {
+    "name": "Lucía Ezcurra",
+    "role": "descendiente de Rosas que criticó a Milei por el decreto sobre el sable",
+    "evidence": {
+     "t": "29:42",
+     "quote": "Lucía Escurra, descendiente directa de rosas"
+    }
+   },
+   {
+    "name": "Hayden Davis",
+    "role": "firmó con Milei el acuerdo confidencial sobre Libra que filtró Clarín",
+    "evidence": {
+     "t": "33:14",
+     "quote": "acuerdo confidencial firmado en enero de 2025 entre Miley y Heiden Davis"
+    }
+   },
+   {
+    "name": "Elon Musk",
+    "role": "dueño de X y de xAI, investigado por las imágenes sexualizadas que generaba Grok",
+    "evidence": {
+     "t": "01:38",
+     "quote": "Ilon se enfrentará a problemas judiciales"
+    }
+   },
+   {
+    "name": "Yeison Jiménez",
+    "role": "cantante colombiano muerto en un accidente aéreo",
+    "evidence": {
+     "t": "20:27",
+     "quote": "incluyendo al cantante de música popular, Jason Jiménez, de 34 años"
+    }
+   },
+   {
+    "name": "Alex Honnold",
+    "role": "escalador que subió el Taipei 101 sin cuerdas",
+    "evidence": {
+     "t": "19:56",
+     "quote": "el escalador estadounidense Alex Honold completó una escalada sin cuerdas"
+    }
+   },
+   {
+    "name": "Gladis Aurora López",
+    "role": "congresista hondureña herida por un explosivo casero",
+    "evidence": {
+     "t": "21:59",
+     "quote": "la congresista Gladis Aurora López fue herida cuando un explosivo casero"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Sinners (Pecadores): récord de 16 nominaciones al Oscar",
+    "evidence": {
+     "t": "18:54",
+     "quote": "Cinners tuvo 16 nominaciones, lo que rompió el récord histórico de 14"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Alex Honnold escala el Taipei 101 sin cuerdas, transmitido por Netflix: récord de la escalada en solitario más alta en una estructura urbana",
+    "evidence": {
+     "t": "20:27",
+     "quote": "Completó los 508 m, o sea, 101 pisos, en 1 hora y 31 minutos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Kiyoshi Kimura paga un récord de unos 3,2 millones de dólares por un atún rojo en Toyosu",
+    "evidence": {
+     "t": "16:50",
+     "quote": "pagó un récord histórico de unos 3.2 millones dólar por un atún rojo de 243 kg"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Luke Littler, campeón mundial de dardos más joven de la historia, con un premio récord de 1 millón de libras",
+    "evidence": {
+     "t": "04:40",
+     "quote": "es el cuarto jugador en retener el título y el campeón más joven"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Venus Williams, jugadora de mayor edad en el cuadro principal de singles femenino del Australian Open",
+    "evidence": {
+     "t": "04:40",
+     "quote": "la jugadora de mayor edad en participar en el cuadro principal de Singles femenino"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Faustino Oro, reconocido como el mejor ajedrecista juvenil del mundo",
+    "evidence": {
+     "t": "04:09",
+     "quote": "Faustino Oro, quien fue oficialmente reconocido como el mejor ajedrecista juvenil del mundo"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El Reloj del Apocalipsis queda a 85 segundos de la medianoche",
+    "evidence": {
+     "t": "26:06",
+     "quote": "movió el reloj del juicio final a 85 segundos de la medianoche"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Claudia Ferro / el hombre de la máscara de Mickey",
+    "relation": "Ezequiel Tutolmondo, protagonista de ese caso, aparece en enero de 2026 como desaparecido y con alertas en Brasil y Colombia",
+    "self_reference": true,
+    "evidence": {
+     "t": "21:59",
+     "quote": "caso Claudia Ferro, caso que tiene un video en este canal, ahora también está desaparecido"
+    }
+   },
+   {
+    "subject": "Tragedia de Time Warp (2016)",
+    "relation": "el nuevo titular del RENAPER, Diego Pérez, fue procesado en esa causa en 2017",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:23",
+     "quote": "procesado en 2017 por el juez Casanelo en la causa por la tragedia de Time Warp"
+    }
+   },
+   {
+    "subject": "Escándalo de la criptomoneda $LIBRA (2025)",
+    "relation": "Clarín filtró el acuerdo confidencial entre Milei y Hayden Davis y una transferencia hecha ese mismo día",
+    "self_reference": false,
+    "evidence": {
+     "t": "33:14",
+     "quote": "acuerdo confidencial firmado en enero de 2025 entre Miley y Heiden Davis en Casa Rosada por el tema Libra"
+    }
+   },
+   {
+    "subject": "Traslado del sable corvo de San Martín por la dictadura de Onganía (1967)",
+    "relation": "el decreto de Milei repite el traslado del sable a los Granaderos que hizo Onganía",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:12",
+     "quote": "en 1967 la dictadura de Onganía lo trasladó al regimiento de granaderos"
+    }
+   },
+   {
+    "subject": "Archivos Epstein",
+    "relation": "el Departamento de Justicia liberó millones de páginas con menciones a Trump y al príncipe Andrés",
+    "self_reference": false,
+    "evidence": {
+     "t": "33:44",
+     "quote": "el Departamento de Justicia liberó 3.5,0000000000es de páginas de los archivos Epstein"
+    }
+   }
+  ],
+  "doubts": "Es una recopilación mensual, sin un hecho central. Nombres corregidos por contexto: «Bondel Kirk» = Vondelkerk; «René Good Wood» = Renée Good; «Alex Pretty» = Alex Pretti; «Jason Jiménez» = Yeison Jiménez; «Key West» = Kanye West (Ye); «Maten» = Mattel; «Moscón y Salta» probablemente = General Mosconi, Salta; «Lucía Escurra» = Lucía Ezcurra; «Casanelo» = Sebastián Casanello (el nombre de pila sale de conocimiento propio); «Cloud Bot» = Clawdbot; «Molook» = Moltbook; «Cloud Cowork» = Claude Cowork; «Project Jenny» = Project Genie; «Gul Plaza» (Karachi). El nombre del centro de esquí suizo (Crans-Montana) no está en el video. No pude identificar con seguridad: «Pablo Luis Santos» (extitular del RENAPER), «Kabilan», la fábrica «Cocot», «Adela Giger», «Mariena Monti», «Sergio Goisauscas» y «Ángel Coeresa». La cifra de páginas de los archivos Epstein está deformada en la transcripción (probablemente 3,5 millones).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Giorgia Meloni",
+    "context": "primera ministra de Italia, criticó la liberación del dueño del bar incendiado en Suiza"
+   },
+   {
+    "name": "Kim Jong-un",
+    "context": "líder norcoreano, saludo de Año Nuevo a los soldados enviados a Rusia"
+   },
+   {
+    "name": "Emmanuel Macron",
+    "context": "presidente de Francia, envió fuerzas a Groenlandia"
+   },
+   {
+    "name": "Mark Rutte",
+    "context": "secretario general de la OTAN, acordó un marco con Trump sobre Groenlandia"
+   },
+   {
+    "name": "Rumen Radev",
+    "context": "renunció a la presidencia de Bulgaria"
+   },
+   {
+    "name": "Iliana Iotova",
+    "context": "primera mujer presidenta de Bulgaria"
+   },
+   {
+    "name": "Christian Petersen",
+    "context": "chef dado de alta tras una falla multiorgánica en un volcán"
+   },
+   {
+    "name": "Mauricio Macri",
+    "context": "confirmó su separación de Juliana Awada"
+   },
+   {
+    "name": "Juliana Awada",
+    "context": "confirmó su separación de Mauricio Macri"
+   },
+   {
+    "name": "Logan Paul",
+    "context": "subastó la carta Pokémon más cara del mundo"
+   },
+   {
+    "name": "Marcelo Hernández",
+    "context": "parodió a Milei en SNL"
+   },
+   {
+    "name": "Colin Jost",
+    "context": "comparó a Milei con Austin Powers en Weekend Update"
+   },
+   {
+    "name": "Daniel Scioli",
+    "context": "cortó una entrevista cuando le preguntaron por Chiqui Tapia"
+   },
+   {
+    "name": "Claudio «Chiqui» Tapia",
+    "context": "presidente de la AFA, tema de la pregunta a Scioli"
+   },
+   {
+    "name": "Fátima Florez",
+    "context": "exnovia de Milei, que cantó en su show en Mar del Plata"
+   },
+   {
+    "name": "Chaqueño Palavecino",
+    "context": "Milei subió a cantar con él"
+   },
+   {
+    "name": "Pedro Aznar",
+    "context": "el público de su show insultó a Milei a la salida"
+   },
+   {
+    "name": "Marcelo Polino",
+    "context": "dejó sus manos en el paseo de las estrellas de Mar del Plata"
+   },
+   {
+    "name": "Juan Manuel de Rosas",
+    "context": "heredó el sable de San Martín"
+   },
+   {
+    "name": "José de San Martín",
+    "context": "dueño original del sable"
+   },
+   {
+    "name": "Manuelita Rosas",
+    "context": "donó el sable al Museo Histórico Nacional en 1897"
+   },
+   {
+    "name": "Juan Carlos Onganía",
+    "context": "dictador que trasladó el sable a los Granaderos en 1967"
+   },
+   {
+    "name": "Cristina Fernández de Kirchner",
+    "context": "devolvió el sable al museo en 2015"
+   },
+   {
+    "name": "Karina Milei",
+    "context": "teorías en redes sobre su interés en el sable"
+   },
+   {
+    "name": "Kanye West",
+    "context": "pidió disculpas por sus declaraciones nazis"
+   },
+   {
+    "name": "Bianca Censori",
+    "context": "esposa de Kanye West"
+   },
+   {
+    "name": "Nicki Minaj",
+    "context": "presentó las Trump Accounts en la Casa Blanca"
+   },
+   {
+    "name": "Bad Bunny",
+    "context": "show de medio tiempo del Super Bowl"
+   },
+   {
+    "name": "Juan Orlando Hernández",
+    "context": "expresidente hondureño indultado por Trump"
+   },
+   {
+    "name": "Daniel Rosen",
+    "context": "fiscal federal de Minnesota de quien se burló Bovino"
+   },
+   {
+    "name": "Prince Andrew",
+    "context": "aparece en una foto de los archivos Epstein"
+   },
+   {
+    "name": "Kiyoshi Kimura",
+    "context": "«rey del atún», pagó un récord por un atún"
+   },
+   {
+    "name": "Luke Littler",
+    "context": "campeón mundial de dardos"
+   },
+   {
+    "name": "Venus Williams",
+    "context": "récord de edad en el Australian Open"
+   },
+   {
+    "name": "Faustino Oro",
+    "context": "joven ajedrecista argentino"
+   },
+   {
+    "name": "MrBeast",
+    "context": "financió 1000 cirugías en Kenia"
+   },
+   {
+    "name": "Valentino Garavani",
+    "context": "diseñador italiano muerto en enero"
+   },
+   {
+    "name": "Bob Weir",
+    "context": "músico de Grateful Dead muerto en enero"
+   },
+   {
+    "name": "Scott Adams",
+    "context": "creador de Dilbert, muerto en enero"
+   },
+   {
+    "name": "Roger Allers",
+    "context": "codirector de El Rey León, muerto en enero"
+   },
+   {
+    "name": "Guillermo Salatino",
+    "context": "periodista muerto en enero"
+   },
+   {
+    "name": "Rubén Patagonia",
+    "context": "músico muerto en enero"
+   },
+   {
+    "name": "Horacio Usandizaga",
+    "context": "político muerto en enero"
+   },
+   {
+    "name": "Catherine O'Hara",
+    "context": "actriz muerta en enero"
+   },
+   {
+    "name": "Raúl Guglielminetti",
+    "context": "agente de inteligencia y torturador de la dictadura, muerto en enero"
+   }
+  ]
+ }
+}

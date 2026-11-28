@@ -1,0 +1,175 @@
+{
+ "meta": {
+  "video_id": "BtvzhCk172A",
+  "video_title": "Historias Innecesarias: Caso Alejandro Cohn",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a4529b20b2213a2b",
+  "transcript_words": 1557,
+  "seconds": 24.4,
+  "cost_usd_list": null,
+  "input_tokens": 5035,
+  "output_tokens": 3139,
+  "extracted_at": "2026-11-26T20:19:34"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Alejandro Cohn",
+  "category": "crimen",
+  "summary": "En julio de 2015, Alejandro Cohn sufrió una descompensación diabética en la vía pública e ingresó caminando y lúcido a un hospital municipal de San Isidro. Tras horas sin adecuada atención médica y en medio de un sugestivo extravío de registros clínicos, fue derivado con lesiones inexplicables y muerte cerebral. Casi una década después, tres médicos fueron condenados por homicidio culposo.",
+  "start": {
+   "value": "2015-07-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "Pero el 27 de julio de 2015, alrededor de las 8:30 de la noche, Alejandro Cohn salió de su casa en moto para ir a jugar al fútbol con sus amigos."
+   }
+  },
+  "end": {
+   "value": "2024-06-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:40",
+    "quote": "Finalmente, el 29 de junio de 2024, el juez Facundo Campo dictó sentencia. Tres de los seis médicos que llegaron al final del juicio fueron condenados."
+   }
+  },
+  "end_label": "sentencia",
+  "places": [
+   {
+    "name": "Hospital Municipal Melchor Posse",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Martínez",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hospital Italiano",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Alejandro Cohn",
+    "role": "víctima",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Alejandro, quien padecía diabetes, sufrió una descompensación y una baja de azúcar."
+    }
+   },
+   {
+    "name": "Mariano Cohn",
+    "role": "hermano de la víctima e impulsor de la causa penal",
+    "evidence": {
+     "t": "03:37",
+     "quote": "Mariano Cohn brindó detalles de la muerte de su hermano en el programa de Mirtha Legrand, donde habló de la mala praxis que había recibido."
+    }
+   },
+   {
+    "name": "Mario Cohn",
+    "role": "padre de la víctima y denunciante",
+    "evidence": {
+     "t": "02:35",
+     "quote": "El 26 de agosto de 2015, casi un mes después de la muerte de Alejandro, Mario Cohn, su padre, presentó una denuncia en un juzgado penal."
+    }
+   },
+   {
+    "name": "Marcelo Toro Solano",
+    "role": "médico de ambulancia condenado por homicidio culposo",
+    "evidence": {
+     "t": "06:40",
+     "quote": "Marcelo Torosolano fue condenado a 3 años y 6 meses de prisión efectiva y 7 años de inhabilitación para ejercer la medicina. Era quien estaba en la ambulancia que asistió a Alejandro."
+    }
+   },
+   {
+    "name": "Ana María Sánchez",
+    "role": "médica de guardia del hospital condenada por homicidio culposo",
+    "evidence": {
+     "t": "07:10",
+     "quote": "Ana María Sánchez fue condenada a 1 año y 8 meses de prisión excarcelables y a 5 años de inhabilitación. Era una de las médicas de guardia que debió haber asistido."
+    }
+   },
+   {
+    "name": "Carla Setti",
+    "role": "médica de guardia del hospital condenada por homicidio culposo",
+    "evidence": {
+     "t": "07:41",
+     "quote": "Y por último, Carla Seti fue condenada a 1 año y 8 meses de prisión, también excarcelables, y a 5 años de inhabilitación. Era otra médica de la guardia"
+    }
+   },
+   {
+    "name": "Facundo Campo",
+    "role": "juez del Juzgado Correccional N° 4 de San Isidro",
+    "evidence": {
+     "t": "05:07",
+     "quote": "comenzó el juicio oral en el Juzgado Correccional número 4 de San Isidro bajo la dirección del juez Facundo Campo."
+    }
+   },
+   {
+    "name": "Diego Molina Pico",
+    "role": "fiscal del juicio",
+    "evidence": {
+     "t": "05:38",
+     "quote": "Durante el juicio, el fiscal Diego Molina Pico, a quien seguramente recuerden por el caso María Marta García Belsunce, pidió un nuevo peritaje"
+    }
+   },
+   {
+    "name": "Cristina Bustos",
+    "role": "médica forense que participó de la autopsia",
+    "evidence": {
+     "t": "06:09",
+     "quote": "La médica forense Cristina Bustos, que participó en la autopsia, declaró que las lesiones de Alejandro podrían ser compatibles con una caída de una camilla sin barandas durante una convulsión."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Hermanos, una historia de sangre (2024)",
+    "evidence": {
+     "t": "06:40",
+     "quote": "Paralelamente al proceso judicial, se estrenó Hermanos, una historia de sangre, un documental dirigido por Carlos de Lía que narra la tragedia de los hermanos Cohn."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso María Marta García Belsunce (2002)",
+    "relation": "El fiscal a cargo de la acusación en el juicio por Alejandro Cohn fue Diego Molina Pico, quien instruyó la causa por el crimen de María Marta García Belsunce.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:38",
+     "quote": "Durante el juicio, el fiscal Diego Molina Pico, a quien seguramente recuerden por el caso María Marta García Belsunce, pidió un nuevo peritaje"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'Seti' en lugar de 'Setti' y junta el apellido del médico como 'Torosolano' en algunos pasajes en vez de 'Toro Solano'.",
+  "status": "resuelto",
+  "status_note": "El juez dictó sentencia condenando a tres médicos por homicidio culposo y absolviendo a otros tres.",
+  "mentioned_people": [
+   {
+    "name": "Mirtha Legrand",
+    "context": "Conductora televisiva en cuyo programa Mariano Cohn expuso el caso a finales de 2023."
+   },
+   {
+    "name": "Carlos de Lía",
+    "context": "Director del documental sobre el caso estrenado durante el juicio."
+   },
+   {
+    "name": "Beatriz Arroyo",
+    "context": "Madre de Alejandro Cohn que se presentó en el hospital al ser avisada de la internación."
+   },
+   {
+    "name": "Leonardo Falasconi",
+    "context": "Amigo de Alejandro al que llamó cuando empezó a sentirse mal antes de jugar al fútbol."
+   }
+  ]
+ }
+}

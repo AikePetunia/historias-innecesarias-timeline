@@ -1,0 +1,479 @@
+{
+ "meta": {
+  "video_id": "ylPKQr_tZrY",
+  "video_title": "Historias Innecesarias: Virgenes que lloran",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "74597da292323ae2",
+  "transcript_words": 6628,
+  "seconds": 60.6,
+  "cost_usd_list": 0.3125044,
+  "input_tokens": 68545,
+  "output_tokens": 7334,
+  "extracted_at": "2026-11-26T19:33:01"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Vírgenes que lloran",
+  "category": "curiosidad",
+  "summary": "Recorrido por la historia de las imágenes religiosas que lloran, sangran o se mueven, desde las estatuas de la Grecia y la Roma antiguas hasta los casos virales de hoy en Latinoamérica. Se detiene en Siracusa (1953), Akita, las estatuas que se movían en Irlanda y varios fraudes comprobados con ADN, y abre y cierra con el caso de Gisella Cardia en Trevignano Romano. También explica por qué la Iglesia es cautelosa y cuáles son las nuevas normas del Vaticano de 2024 para evaluar estos fenómenos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:32",
+    "quote": "para entender cómo llegamos hasta ahí, hay que retroceder varios siglos"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Trevignano Romano",
+    "region": "Lacio",
+    "country": "Italia",
+    "main": true
+   },
+   {
+    "name": "Siracusa",
+    "region": "Sicilia",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Akita",
+    "region": "Akita",
+    "country": "Japón",
+    "main": false
+   },
+   {
+    "name": "Civitavecchia",
+    "region": "Lacio",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Mesina",
+    "region": "Sicilia",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Condado de Cork",
+    "region": "Munster",
+    "country": "Irlanda",
+    "main": false
+   },
+   {
+    "name": "Abadía de Boxley",
+    "region": "Kent",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Syracuse",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Long Island",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Sacramento",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Rockingham",
+    "region": "Australia Occidental",
+    "country": "Australia",
+    "main": false
+   },
+   {
+    "name": "Nueva Delhi",
+    "region": "Delhi",
+    "country": "India",
+    "main": false
+   },
+   {
+    "name": "Bombay",
+    "region": "Maharashtra",
+    "country": "India",
+    "main": false
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Fontana",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Itatí",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San José de Metán",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Vinará",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Paraná",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Limpio",
+    "region": "Central",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Villarrica",
+    "region": "Guairá",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Luque",
+    "region": "Central",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Cochabamba",
+    "region": "Cochabamba",
+    "country": "Bolivia",
+    "main": false
+   },
+   {
+    "name": "Acapulco",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Zapopan",
+    "region": "Jalisco",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Chihuahua",
+    "region": "Chihuahua",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Bucaramanga",
+    "region": "Santander",
+    "country": "Colombia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Gisella Cardia (María Giuseppa Scarpulla)",
+    "role": "vidente de Trevignano Romano que aseguraba que su estatua de la Virgen lloraba sangre; investigada por abuso de credulidad popular",
+    "evidence": {
+     "t": "22:21",
+     "quote": "Gisel Cardia, que en realidad se llama María Yusp Escarpula, comenzó a convocar a reuniones mensuales de oración"
+    }
+   },
+   {
+    "name": "Marco Salvi",
+    "role": "obispo de Civita Castellana que creó la comisión y declaró no sobrenatural el caso de Trevignano",
+    "evidence": {
+     "t": "24:22",
+     "quote": "presidida por el nuevo obispo Marcos Salvi, anunció la creación de una comisión"
+    }
+   },
+   {
+    "name": "Andrea Cacciotti",
+    "role": "investigador privado que denunció el caso Cardia en marzo de 2023",
+    "evidence": {
+     "t": "23:52",
+     "quote": "el investigador privado Andrea Cachoti realizó una denuncia sobre este caso"
+    }
+   },
+   {
+    "name": "Emiliano Giardina",
+    "role": "genetista forense que confirmó que la sangre de la estatua era de Gisella Cardia",
+    "evidence": {
+     "t": "25:25",
+     "quote": "realizado por el genetista forense Emiliano Yardina, confirmó que la sangre de la estatua pertenecía a Gisela Cardia"
+    }
+   },
+   {
+    "name": "Solange Marchignoli",
+    "role": "abogada de Gisella Cardia",
+    "evidence": {
+     "t": "25:25",
+     "quote": "su abogada Solangech Marchinoli"
+    }
+   },
+   {
+    "name": "Antonina Giusto",
+    "role": "dueña de la imagen que lloró en Siracusa en 1953, primera en ver el llanto",
+    "evidence": {
+     "t": "04:40",
+     "quote": "Antonina, de 20 años, estaba embarazada y padecía toxemia con episodios de ceguera temporal"
+    }
+   },
+   {
+    "name": "Angelo Iannuso",
+    "role": "esposo de Antonina Giusto, dueño de la imagen de Siracusa",
+    "evidence": {
+     "t": "04:40",
+     "quote": "en la casa de los recién casados Ángelo Yanuso y Antonina Lucía Gusti"
+    }
+   },
+   {
+    "name": "Agnes Katsuko Sasagawa",
+    "role": "religiosa de Akita que decía recibir mensajes de la Virgen cuya estatua lloraba",
+    "evidence": {
+     "t": "07:50",
+     "quote": "la religiosa Agnes Katsuko Sasagwa ingresó a la Congregación de las Siervas de la Eucaristía"
+    }
+   },
+   {
+    "name": "John Shojiro Ito",
+    "role": "obispo local que declaró sobrenatural el caso de Akita en 1984",
+    "evidence": {
+     "t": "09:54",
+     "quote": "el obispo local John Shojiro declaró que el caso de Akita era de origen sobrenatural"
+    }
+   },
+   {
+    "name": "Renato Núñez",
+    "role": "dueño de la casa en Chile cuya sangre resultó ser la de la Virgen del Carmen que lloraba",
+    "evidence": {
+     "t": "12:58",
+     "quote": "La sangre que brotaba de la Virgen pertenecía a Renato Núñez, uno de los dueños de la casa"
+    }
+   },
+   {
+    "name": "Girolamo Grillo",
+    "role": "obispo de Civitavecchia que pasó de escéptico a convencido en el caso de 1995",
+    "evidence": {
+     "t": "14:00",
+     "quote": "el entonces obispo Guirolamo Grilo, que pasó de ser escéptico a convencido"
+    }
+   },
+   {
+    "name": "Sanal Edamaruku",
+    "role": "investigador que demostró que el crucifijo de Bombay goteaba agua de un desagüe; demandado y exiliado en Finlandia",
+    "evidence": {
+     "t": "18:35",
+     "quote": "Sanale Damaruku, un periodista, investigó el caso y descubrió que el crucifijo simplemente estaba absorbiendo agua de un desagüe"
+    }
+   },
+   {
+    "name": "George Papadeas",
+    "role": "reverendo testigo de la imagen que lloraba en Long Island en 1960",
+    "evidence": {
+     "t": "07:18",
+     "quote": "The reverend George Papadas describes what he has seen"
+    }
+   },
+   {
+    "name": "Chiche Gelblung",
+    "role": "periodista cuyo informe televisivo de 2003 mostró cómo se fabrica una Virgen que llora",
+    "evidence": {
+     "t": "19:37",
+     "quote": "me encontré con este informe de Chiche que data del 2003"
+    }
+   },
+   {
+    "name": "Enrique Márquez",
+    "role": "invitado del informe de Chiche que reveló el mecanismo para simular el llanto",
+    "evidence": {
+     "t": "20:18",
+     "quote": "Luego junto a Enrique Márquez revelaron el mecanismo utilizado para generar el efecto"
+    }
+   },
+   {
+    "name": "Ariel Guanuco",
+    "role": "dueño de la casa de campo en Jujuy donde una imagen derramó sangre",
+    "evidence": {
+     "t": "29:30",
+     "quote": "una casa de campo que pertenece a Ariel Guanuco, que es esclavo de la Virgen"
+    }
+   },
+   {
+    "name": "Mirta Cardoso",
+    "role": "dueña, con su pareja, de la Virgen que lloró en Fontana, Chaco, en 2004",
+    "evidence": {
+     "t": "15:31",
+     "quote": "la casa de Walter Hill y Mirta Cardoso, una pareja que había comprado la figura de la Virgen en Itatí"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Santuario de la Virgen de las Lágrimas de Siracusa, consagrado por Juan Pablo II en 1994",
+    "evidence": {
+     "t": "06:47",
+     "quote": "la construcción de un santuario en Siracusa que Juan Pablo Segi consagró después, en 1994"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "101 episodios de llanto registrados en la estatua de Akita (1975-1981)",
+    "evidence": {
+     "t": "09:23",
+     "quote": "durante 6 años hasta 1981 con un total de 101 episodios registrados"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Normas del Vaticano para proceder en el discernimiento de presuntos fenómenos sobrenaturales (17 de mayo de 2024)",
+    "evidence": {
+     "t": "35:07",
+     "quote": "el 17 de mayo de 2024, el Vaticano publicó un documento titulado normas para proceder en el discernimiento"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Informe televisivo de Chiche Gelblung (2003) sobre cómo simular una Virgen que llora",
+    "evidence": {
+     "t": "19:37",
+     "quote": "este informe de Chiche que data del 2003"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Virgen de las Lágrimas de Siracusa (1953)",
+    "relation": "Caso que marcó el punto de inflexión: tuvo aprobación eclesiástica y convirtió cualquier imagen que llora en posible noticia internacional",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:40",
+     "quote": "el verdadero punto de inflexión para este fenómeno llegó en 1953, también en Siracusa, pero en Italia"
+    }
+   },
+   {
+    "subject": "Nuestra Señora de Akita (1973-1981)",
+    "relation": "Caso japonés con análisis de fluidos y reconocimiento del obispo local, pero sin aval universal del Vaticano",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:54",
+     "quote": "En 1984, el obispo local John Shojiro declaró que el caso de Akita era de origen sobrenatural"
+    }
+   },
+   {
+    "subject": "Estatuas que se movían en Irlanda (1985)",
+    "relation": "Ola de estatuas marianas que parecían moverse, atribuida a ilusiones ópticas en un contexto de crisis social",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:25",
+     "quote": "Así se reportó en 1985 en Irlanda, cuando comenzaron a circular testimonios sobre estatuas de la Virgen María que se movían"
+    }
+   },
+   {
+    "subject": "Muerte de Ann Lovett (1984)",
+    "relation": "Conmoción nacional que, según el video, preparó el clima para creer en las estatuas que se movían en Irlanda",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:26",
+     "quote": "la conmoción nacional por la muerte de Ann Lovet, un adolescente de 15 años que en enero del 84 falleció"
+    }
+   },
+   {
+    "subject": "Milagro de la leche de Ganesha en la India (1995)",
+    "relation": "Ejemplo de fenómeno masivo que se explicó por capilaridad",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:30",
+     "quote": "estatuas de Ganella y otras deidades hindúes bebían la leche que se les ofrecía"
+    }
+   },
+   {
+    "subject": "Virgen de Civitavecchia (1995)",
+    "relation": "Caso con ADN de sangre masculina cuyo dueño se negó a hacerse pruebas genéticas",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:20",
+     "quote": "la sangre era humana y de hombre, pero el dueño se negó a someterse a pruebas genéticas"
+    }
+   },
+   {
+    "subject": "Caso del crucifijo de Velankanni y Sanal Edamaruku (2012)",
+    "relation": "Desmentir el goteo del crucifijo le valió al investigador una demanda por blasfemia y el exilio",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:35",
+     "quote": "el foro secular católico de Bombai lo demandó y lo obligó a pedir perdón"
+    }
+   },
+   {
+    "subject": "Rood of Grace de la abadía de Boxley (1538)",
+    "relation": "Fraude mecánico desmantelado en público durante la Reforma inglesa",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:37",
+     "quote": "el caso del Rot of Grace de la badía de Boxley en Inglaterra, un crucifijo articulado"
+    }
+   }
+  ],
+  "doubts": "Correcciones del subtitulado: \"Treviñano\" = Trevignano Romano y \"lago brachiano\" = lago de Bracciano; \"Cbita Castellana\" = Civita Castellana; \"Civitachia/Civitabe\" = Civitavecchia (la familia sería Gregori); \"Gusti\" = Giusto; \"Sasagwa\" = Sasagawa; el obispo \"John Shojiro\" sería John Shojiro Ito; \"Ganella\" = Ganesha; \"Belancani en Buombai\" = Velankanni, Bombay; \"Rot of Grace\" = Rood of Grace. El papa de 1954 aparece como \"Pío X\", pero en esa fecha era Pío XII. \"Juan Pablo Segi\" = Juan Pablo II. \"Siglos y 5\" serían los siglos IV y V. \"Siglo Xó\" sería el siglo XVI (1538). \"Siglos XVI y XIX\" probablemente sean XVIII y XIX. No es seguro cómo se escriben \"Andrea Cachoti\" (Cacciotti?), \"Solangech Marchinoli\" (Solange Marchignoli) y \"Walter Hill\", el de Fontana, Chaco. \"Vinará\" en Santiago del Estero es dudoso. El pueblo de Cork no se nombra (probablemente Ballinspittle). Chiche sería Chiche Gelblung, pero el video solo dice \"Chiche\". El caso de Gisella Cardia sigue abierto en la justicia según el video. Se clasificó como tema porque recorre muchos casos sin un único hecho central.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Plutarco",
+    "context": "registró estatuas que sudaban y lloraban en la Antigüedad"
+   },
+   {
+    "name": "Luciano de Samosata",
+    "context": "escéptico antiguo que atribuía los prodigios a trucos"
+   },
+   {
+    "name": "Pío XII",
+    "context": "papa que habló de la Virgen de Siracusa en 1954"
+   },
+   {
+    "name": "Juan Pablo II",
+    "context": "papa que consagró el santuario de Siracusa en 1994"
+   },
+   {
+    "name": "Óscar González-Quevedo",
+    "context": "parapsicólogo citado en el informe de Chiche"
+   }
+  ]
+ }
+}

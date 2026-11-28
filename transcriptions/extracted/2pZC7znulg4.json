@@ -1,0 +1,368 @@
+{
+ "meta": {
+  "video_id": "2pZC7znulg4",
+  "video_title": "Historias Innecesarias: Los 43 de Ayotzinapa",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "fbe0338bc493e2c2",
+  "transcript_words": 4454,
+  "seconds": 49.6,
+  "cost_usd_list": 0.24044440000000003,
+  "input_tokens": 19649,
+  "output_tokens": 6496,
+  "extracted_at": "2026-11-26T19:31:02"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La desaparición de los 43 estudiantes de Ayotzinapa",
+  "category": "crimen",
+  "summary": "En septiembre de 2014, estudiantes de la Normal Rural de Ayotzinapa tomaron autobuses para viajar a la conmemoración de Tlatelolco en Ciudad de México. En Iguala, la policía y otras fuerzas los atacaron, y 43 de ellos fueron subidos a camionetas y nunca reaparecieron. El gobierno de Peña Nieto presentó una «verdad histórica» que culpaba al alcalde y a Guerreros Unidos. Peritos independientes la desmintieron, y más tarde surgió la hipótesis de un cargamento de heroína escondido en uno de los autobuses.",
+  "start": {
+   "value": "2014-09-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En la noche del 26 de septiembre de 2014, tres autobuses llenos de estudiantes avanzaban a paso de hombre por las angostas calles de Iguala"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Iguala",
+    "region": "Guerrero",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Escuela Normal Rural Raúl Isidro Burgos, Ayotzinapa",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Chilpancingo (Autopista del Sol)",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Palacio de Justicia de Iguala",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Colonia Pajaritos, Iguala",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Basural a 14 km de Iguala",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Río San Juan",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Barranca de la Carnicería",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Pozo Viejo",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José Luis Abarca",
+    "role": "alcalde de Iguala, acusado por la versión oficial de ordenar el ataque; absuelto de desaparición forzada en 2023",
+    "evidence": {
+     "t": "12:12",
+     "quote": "ese fue José Luis Abarca, el presidente municipal o alcalde de Iguala"
+    }
+   },
+   {
+    "name": "María de los Ángeles Pineda",
+    "role": "esposa del alcalde de Iguala; organizó un acto político esa tarde y se la vinculaba con Guerreros Unidos",
+    "evidence": {
+     "t": "12:12",
+     "quote": "la esposa del alcalde, María de los Ángeles Pineda, organizaba un acto político"
+    }
+   },
+   {
+    "name": "Jesús Murillo Karam",
+    "role": "procurador general de la República; presentó la «verdad histórica» y luego fue procesado por tortura, desaparición forzada y obstrucción de la justicia",
+    "evidence": {
+     "t": "24:30",
+     "quote": "incluido el exprocurador Jesús Murillo Caram, procesado por tortura, desaparición forzada y obstrucción a la justicia"
+    }
+   },
+   {
+    "name": "Tomás Zerón",
+    "role": "director de la Agencia de Investigación Criminal; acusado de torturar a detenidos y manipular pruebas, prófugo en Israel",
+    "evidence": {
+     "t": "24:30",
+     "quote": "Tomás Erón, exjefe de la Agencia de Investigación Criminal, está prófugo en Israel desde hace 10 años"
+    }
+   },
+   {
+    "name": "Alexander Mora Venancio",
+    "role": "estudiante desaparecido, el primero en ser identificado por sus restos (hallados en el río San Juan)",
+    "evidence": {
+     "t": "13:46",
+     "quote": "los restos de Alexander Mora Venancio fueron hallados en ese mismo río unos días después"
+    }
+   },
+   {
+    "name": "Christian Alfonso Rodríguez Telumbre",
+    "role": "estudiante desaparecido, restos identificados en la Barranca de la Carnicería en 2020",
+    "evidence": {
+     "t": "22:26",
+     "quote": "la familia de Cristian Alfonso Rodríguez Telumbre fue notificada de que sus restos habían sido encontrados"
+    }
+   },
+   {
+    "name": "Jhosivani Guerrero de la Cruz",
+    "role": "estudiante desaparecido, restos identificados en 2021 por la Universidad de Innsbruck",
+    "evidence": {
+     "t": "22:57",
+     "quote": "Los restos de un tercer joven fueron identificados en 2021. Era Josivani Guerrero de la Cruz"
+    }
+   },
+   {
+    "name": "Julio César Mondragón",
+    "role": "estudiante normalista hallado muerto y desollado el 27 de septiembre",
+    "evidence": {
+     "t": "11:11",
+     "quote": "fue hallado el cadáver de otro estudiante normalista, identificado como Julio César Mondragón"
+    }
+   },
+   {
+    "name": "Daniel Solís Gallardo",
+    "role": "estudiante asesinado durante la conferencia de prensa improvisada en la calle",
+    "evidence": {
+     "t": "10:41",
+     "quote": "asesinando a Daniel Solís Gallardo, de 18 años"
+    }
+   },
+   {
+    "name": "Julio César Ramírez Nava",
+    "role": "estudiante asesinado durante la conferencia de prensa improvisada en la calle",
+    "evidence": {
+     "t": "10:41",
+     "quote": "y a Julio César Ramírez Nava, de 23"
+    }
+   },
+   {
+    "name": "Víctor Manuel Lugo Ortiz",
+    "role": "chofer del autobús de Los Avispones de Chilpancingo, asesinado en el ataque",
+    "evidence": {
+     "t": "11:11",
+     "quote": "la muerte del chóer Víctor Manuel Ortiz"
+    }
+   },
+   {
+    "name": "David Josué García Evangelista",
+    "role": "jugador de 15 años de Los Avispones de Chilpancingo, asesinado en el ataque al autobús del equipo",
+    "evidence": {
+     "t": "11:11",
+     "quote": "del jugador David Josué García, evangelista, apodado el zurdito, de apenas 15 años"
+    }
+   },
+   {
+    "name": "Blanca Montiel Sánchez",
+    "role": "pasajera de un taxi, asesinada en el ataque al autobús de Los Avispones",
+    "evidence": {
+     "t": "11:11",
+     "quote": "de Blanca Montiel Sánchez, una mujer que viajaba en un taxi que pasaba cerca"
+    }
+   },
+   {
+    "name": "Osvaldo Ríos Sánchez",
+    "role": "detenido que denunció torturas para que inculpara a Guerreros Unidos",
+    "evidence": {
+     "t": "17:19",
+     "quote": "Osvaldo Río Sánchez y su hermano Miguel Ángel, por ejemplo, afirmaron haber sido amenazados por la policía"
+    }
+   },
+   {
+    "name": "Miguel Ángel Ríos Sánchez",
+    "role": "detenido, hermano de Osvaldo, que denunció amenazas y torturas",
+    "evidence": {
+     "t": "17:19",
+     "quote": "Osvaldo Río Sánchez y su hermano Miguel Ángel"
+    }
+   },
+   {
+    "name": "Anabel Hernández",
+    "role": "periodista, autora del libro que plantea la hipótesis del autobús con heroína",
+    "evidence": {
+     "t": "20:55",
+     "quote": "el libro La verdadera noche de iguala de la periodista Nabel Hernández"
+    }
+   },
+   {
+    "name": "José Luis Rodríguez Pérez",
+    "role": "coronel de infantería al que, según Anabel Hernández, un capo narco le pidió intervenir",
+    "evidence": {
+     "t": "21:56",
+     "quote": "el coronel de infantería José Luis Rodríguez Pérez para que interviniera lo antes posible"
+    }
+   },
+   {
+    "name": "Andrés Manuel López Obrador",
+    "role": "presidente de México desde 2018; creó la Comisión de la Verdad y calificó el caso como crimen de Estado",
+    "evidence": {
+     "t": "19:52",
+     "quote": "en 2018, Andrés Manuel López Obrador asumió la presidencia"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "La verdadera noche de Iguala, de Anabel Hernández",
+    "evidence": {
+     "t": "20:55",
+     "quote": "el libro La verdadera noche de iguala de la periodista Nabel Hernández"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental de Max en el que Tomás Zerón da su versión",
+    "evidence": {
+     "t": "24:30",
+     "quote": "apareció en un documental de Max dando su versión"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Informe Ayotzinapa del GIEI (6 de septiembre de 2015), que desmintió la «verdad histórica»",
+    "evidence": {
+     "t": "18:20",
+     "quote": "el 6 de septiembre de 2015 presentaron los informesinapa en los que desmentían una por una las afirmaciones de la verdad histórica"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Frase «Ya me cansé» de Jesús Murillo Karam en la conferencia del 27 de enero de 2015",
+    "evidence": {
+     "t": "15:48",
+     "quote": "Ya me cansé. Muchas gracias."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Desalojo de normalistas en la Autopista del Sol, Chilpancingo (12 de diciembre de 2011)",
+    "relation": "Represión anterior contra estudiantes de Ayotzinapa, con dos muertos, en la que participaron las mismas fuerzas que actuaron en Iguala en 2014.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "12 de diciembre de 2011. Ese día en Chilpancingo, capital de Guerrero, los estudiantes bloquearon la autopista del Sol"
+    }
+   },
+   {
+    "subject": "Masacre de Tlatelolco (2 de octubre de 1968)",
+    "relation": "Los estudiantes viajaban a Ciudad de México para la marcha que la conmemora, y por eso tomaron los autobuses.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:33",
+     "quote": "asistir a las manifestaciones en conmemoración de la masacre de Tratelolco, un evento ocurrido el 2 de octubre de 1968"
+    }
+   },
+   {
+    "subject": "Equipo Argentino de Antropología Forense",
+    "relation": "Formó parte del grupo de expertos independientes (GIEI) que investigó el caso y desmintió la versión oficial.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:49",
+     "quote": "incluido el equipo argentino de antropología forense"
+    }
+   },
+   {
+    "subject": "Desaparecidos de la última dictadura militar argentina (1976-1983)",
+    "relation": "El Equipo Argentino de Antropología Forense se formó identificándolos, y esa experiencia la aplicó después en Ayotzinapa.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:49",
+     "quote": "tuvo una participación clave en la identificación de los desaparecidos en la última dictadura militar argentina"
+    }
+   },
+   {
+    "subject": "Guerra sucia mexicana (años 70)",
+    "relation": "En esa etapa fueron asesinados guerrilleros salidos de las normales rurales, como Lucio Cabañas y Genaro Vázquez, lo que explica por qué el Estado ve a estas escuelas como un semillero subversivo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:02",
+     "quote": "durante los años 70, en la etapa conocida como la guerra sucia mexicana, serían asesinados"
+    }
+   }
+  ],
+  "doubts": "Correcciones del subtitulado: «Ayotsinapa» es Ayotzinapa; «Murillo Kar/Karó/Caram» es Jesús Murillo Karam; «Tomásón/Tomás Erón» es Tomás Zerón; «Nabel Hernández» es Anabel Hernández; «Claudia Shane» es Claudia Sheinbaum; «Innsbrook» es Innsbruck; «Tratelolco» es Tlatelolco; «Josivani» es Jhosivani; «Cristian» es Christian; «Costa Line» es probablemente Costa Line/Costa Line. El chofer aparece solo como «Víctor Manuel Ortiz»; su apellido completo, Lugo Ortiz, sale de conocimiento propio. El basural a 14 km es el de Cocula, pero el video no lo nombra. El video dice que Tlatelolco fue «casi seis décadas atrás», cuando en 2014 habían pasado 46 años. La cifra del cargamento de heroína quedó cortada en la transcripción («,000esó»). El video no dice el nombre del capo narco. Dice que la CIDH intervino «a partir del 3 de octubre de 2014». En el ataque a Los Avispones el video atribuye la muerte de Blanca Montiel Sánchez al mismo episodio.",
+  "status": "en_curso",
+  "status_note": "A septiembre de 2025 hay unos 100 detenidos y procesos abiertos, pero solo se identificaron los restos de 3 de los 43 estudiantes. Abarca fue absuelto de desaparición forzada en 2023, Zerón sigue prófugo y los familiares denuncian impunidad.",
+  "mentioned_people": [
+   {
+    "name": "Enrique Peña Nieto",
+    "context": "presidente de México durante los hechos y cuando se presentó la «verdad histórica»"
+   },
+   {
+    "name": "Claudia Sheinbaum",
+    "context": "presidenta de México al momento del video, se reunió con los familiares"
+   },
+   {
+    "name": "José Vasconcelos",
+    "context": "secretario de Educación Pública que impulsó las escuelas normales rurales"
+   },
+   {
+    "name": "Pancho Villa",
+    "context": "figura de la Revolución mexicana"
+   },
+   {
+    "name": "Emiliano Zapata",
+    "context": "figura de la Revolución mexicana"
+   },
+   {
+    "name": "Lucio Cabañas",
+    "context": "guerrillero que se formó en las normales rurales"
+   },
+   {
+    "name": "Genaro Vázquez",
+    "context": "guerrillero que se formó en las normales rurales"
+   },
+   {
+    "name": "Jorge Alexis Herrera Pino",
+    "context": "estudiante asesinado en el desalojo de Chilpancingo en 2011"
+   },
+   {
+    "name": "Gabriel Echeverría de Jesús",
+    "context": "estudiante asesinado en el desalojo de Chilpancingo en 2011"
+   }
+  ]
+ }
+}

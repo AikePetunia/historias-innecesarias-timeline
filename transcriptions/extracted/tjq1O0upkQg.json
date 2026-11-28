@@ -1,0 +1,71 @@
+{
+ "meta": {
+  "video_id": "tjq1O0upkQg",
+  "video_title": "El DELIVERY que PERFECCIONÓ el CHALECO ANTIBALAS",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5c12a884a6f4d554",
+  "transcript_words": 1163,
+  "seconds": 14.4,
+  "cost_usd_list": null,
+  "input_tokens": 4240,
+  "output_tokens": 1738,
+  "extracted_at": "2026-11-26T20:41:14"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La creación del chaleco antibalas moderno",
+  "category": "historia",
+  "summary": "Tras ser asaltado a los tiros mientras repartía pizzas en Detroit, el exmarine Richard Davis ideó un chaleco de protección personal. Davis aprovechó el reciente descubrimiento del kevlar, una fibra sintética ultrarresistente creada por la química Stephanie Kwolek en la empresa DuPont, y probó la efectividad de su diseño disparándose a sí mismo frente a la policía.",
+  "start": {
+   "value": "1970",
+   "precision": "año",
+   "evidence": {
+    "t": "01:33",
+    "quote": "en 1970 se ubica la historia o mejor dicho en las historias que les quiero contar en el día de hoy."
+   }
+  },
+  "end": {
+   "value": "1986",
+   "precision": "año",
+   "evidence": {
+    "t": "05:36",
+    "quote": "se retiró en 1986 y hasta los últimos de sus días se dedicó a motivar y animar a diferentes chicas a que se interesen justamente por la química y la ciencia."
+   }
+  },
+  "end_label": "retiro de Stephanie Kwolek",
+  "places": [
+   {
+    "name": "Detroit",
+    "region": "Míchigan",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Richard Davis",
+    "role": "exmarine, repartidor de pizzas e inventor del chaleco antibalas Second Chance",
+    "evidence": {
+     "t": "01:33",
+     "quote": "richard davis un hombre que había estado en el cuerpo de marines de eeuu y que cuando se retiró puso una pizzería en detroit."
+    }
+   },
+   {
+    "name": "Stephanie Kwolek",
+    "role": "química de DuPont e inventora del kevlar",
+    "evidence": {
+     "t": "02:03",
+     "quote": "stephanie cual es una científica que si bien quería ser doctora terminó agarrando un laburo temporal entre comillas en dupont."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El reconocimiento de voz transcribió fonéticamente el apellido de Stephanie Kwolek como «stephanie cual es» y la Medalla Lavoisier como «medalla de lameda dale boissier».",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

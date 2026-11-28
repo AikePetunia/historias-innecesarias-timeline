@@ -1,0 +1,164 @@
+{
+ "meta": {
+  "video_id": "KKfRwt4RG_A",
+  "video_title": "Historias Innecesarias: Giselle Rimolo - La falsa médica",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "91fcb2e4c7d6a0ac",
+  "transcript_words": 4008,
+  "seconds": 26.8,
+  "cost_usd_list": null,
+  "input_tokens": 8592,
+  "output_tokens": 3661,
+  "extracted_at": "2026-11-26T20:34:35"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Giselle Rímolo: la falsa médica",
+  "category": "crimen",
+  "summary": "Mónica Cristina Rímolo saltó a la fama mediática presentándose como médica especialista en tratamientos adelgazantes y terapias alternativas. Tras una investigación televisiva con cámara oculta y la muerte de una paciente que consumió sus preparados, fue imputada, juzgada y condenada por estafas reiteradas, ejercicio ilegal de la medicina y homicidio culposo.",
+  "start": {
+   "value": "2001-10",
+   "precision": "mes",
+   "evidence": {
+    "t": "09:38",
+    "quote": "Sin embargo, en octubre de 2001, mientras el país seguía el caso de la venta ilegal de armas Ecuador y Croacia, un informe de Canal 13 cambiaría esta historia."
+   }
+  },
+  "end": {
+   "value": "2021-09",
+   "precision": "mes",
+   "evidence": {
+    "t": "22:19",
+    "quote": "En septiembre de 2021, finalmente logró la libertad condicional al haber cumplido más de la mitad de su condena y abandonó el penal de Seisa con un vozal mediático."
+   }
+  },
+  "end_label": "libertad condicional",
+  "places": [
+   {
+    "name": "Belgrano, CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Complejo Penitenciario Federal de Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cárcel de Villa Devoto",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Giselle Rímolo",
+    "role": "Falsa médica condenada por estafas, ejercicio ilegal de la medicina y homicidio culposo",
+    "evidence": {
+     "t": "02:30",
+     "quote": "Comenzó a aparecer en algunos programas presentada como la doctora Giselle Rímolo y prometía, entre otras cosas, tener un tratamiento perfecto para adelgazar en muy poco tiempo."
+    }
+   },
+   {
+    "name": "Silvio Soldán",
+    "role": "Conductor y locutor, expareja de Rímolo, imputado y luego sobreseído",
+    "evidence": {
+     "t": "17:13",
+     "quote": "Él fue detenido en abril de 2004... estuvo detenido en la cárcel de devoto durante 61 días, pero luego fue sobreseo, mientras que Gisel Rímolo continuaba presa."
+    }
+   },
+   {
+    "name": "Silvia Süller",
+    "role": "Vedette y expareja de Soldán que denunció públicamente a Rímolo por no poseer títulos médicos",
+    "evidence": {
+     "t": "08:36",
+     "quote": "Mientras todo esto ocurría, Silvia Zuller se paseaba por todos los programas de televisión diciendo que Rímolo no tenía absolutamente ningún título y que no era médica."
+    }
+   },
+   {
+    "name": "Lilian Díaz",
+    "role": "Víctima fallecida a causa del tratamiento con medicamentos recetados por Rímolo",
+    "evidence": {
+     "t": "11:40",
+     "quote": "La familia de Lilian Díaz, quien falleció en junio de 2001, unos meses antes de la publicación del informe, denunció que su muerte fue consecuencia de la medicación que Rímolo le había dado."
+    }
+   },
+   {
+    "name": "Mariano Bergés",
+    "role": "Juez de instrucción que investigó la causa y ordenó la detención de Rímolo",
+    "evidence": {
+     "t": "13:12",
+     "quote": "A raíz de la denuncia de la familia de Díaz, el entonces juez Mariano Vergez tomó la causa y comenzó a investigar a Rímolo por estafa, ejercicio ilegal de la medicina y asociación ilícita."
+    }
+   },
+   {
+    "name": "Roberto Schlagel",
+    "role": "Abogado defensor de Rímolo",
+    "evidence": {
+     "t": "19:17",
+     "quote": "Su abogado de aquel entonces, Roberto Schlagel, contó que Rímolo sufría un estado psiquiátrico de estrés postraumático producido por una brutal agresión."
+    }
+   },
+   {
+    "name": "Juan Gaineddu",
+    "role": "Marido de Rímolo durante su período en prisión",
+    "evidence": {
+     "t": "22:19",
+     "quote": "Hasta el momento de la pandemia, solo una persona la visitaba en la cárcel tres veces por semana. Su marido de ese entonces, Juan Gainedu, quien siempre creyó en su inocencia."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Causa por la venta ilegal de armas a Ecuador y Croacia",
+    "relation": "Caso judicial de alto impacto que acaparaba la atención pública en octubre de 2001 al emitirse la cámara oculta contra Rímolo",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:38",
+     "quote": "Sin embargo, en octubre de 2001, mientras el país seguía el caso de la venta ilegal de armas Ecuador y Croacia, un informe de Canal 13 cambiaría esta historia."
+    }
+   },
+   {
+    "subject": "Secuestro y asesinato de Axel Blumberg (2004)",
+    "relation": "Crimen de gran conmoción social que ocurría en paralelo a la detención de Silvio Soldán y Giselle Rímolo en abril de 2004",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:13",
+     "quote": "Él fue detenido en abril de 2004 mientras una ola de calor azotaba la ciudad de Buenos Aires y el país aún no salía del shock por el secuestro y asesinato de Axel Bloomberg."
+    }
+   },
+   {
+    "subject": "Caso del jarrón de Guillermo Cóppola (1996)",
+    "relation": "Causa en la que el abogado de Rímolo, Roberto Schlagel, se desempeñaba como secretario judicial del Juzgado Federal de Dolores",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:48",
+     "quote": "Otro dato de color, Schlagel era secretario del Juzgado Federal de Dolores en la época del caso del jarrón de Cópola, pero eso merece un video aparte."
+    }
+   }
+  ],
+  "doubts": "El juez Mariano Bergés aparece transcripto como 'Mariano Vergez'. El penal de Ezeiza aparece transcripto como 'Seisa' y 'N6A'. El apellido del marido de Rímolo aparece como 'Gainedu' (correctamente Juan Gaineddu).",
+  "status": "resuelto",
+  "status_note": "Rímolo fue condenada a 9 años de prisión en 2012, condena confirmada por la Corte Suprema en 2017, y accedió a la libertad condicional en 2021 tras cumplir más de la mitad de la pena.",
+  "mentioned_people": [
+   {
+    "name": "Susana Giménez",
+    "context": "Conductora que contó haber sufrido un pico de presión tras ingerir una pastilla recetada por Rímolo"
+   },
+   {
+    "name": "Axel Blumberg",
+    "context": "Joven víctima de secuestro y asesinato mencionado como contexto de la detención de 2004"
+   },
+   {
+    "name": "Enrique De Rosa Alabaster",
+    "context": "Psiquiatra forense que diagnosticó clinofilia a Rímolo en 2017 antes de su traslado penitenciario"
+   }
+  ]
+ }
+}

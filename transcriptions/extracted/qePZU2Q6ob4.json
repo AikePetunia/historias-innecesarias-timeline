@@ -1,0 +1,136 @@
+{
+ "meta": {
+  "video_id": "qePZU2Q6ob4",
+  "video_title": "Actualización Historias Innecesarias 3 (Dalmasso, Grottini, Maria Cash y más)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "656ab70763f222a9",
+  "transcript_words": 1754,
+  "seconds": 21.8,
+  "cost_usd_list": null,
+  "input_tokens": 5124,
+  "output_tokens": 2837,
+  "extracted_at": "2026-11-26T20:17:11"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Actualización de casos: 2024-2025",
+  "category": "otro",
+  "summary": "Recopilación de novedades judiciales y debates legislativos ocurridos entre 2024 y comienzos de 2025 sobre casos previamente tratados en el canal. Incluye avances y resoluciones en causas penales notorias, así como modificaciones normativas en temas de salud y medio ambiente.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "a lo largo de 2024 y Durante los primeros meses de 2025 hubo algunas novedades en torno a casos narrados en el canal"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy vamos a hacer un pequeño repaso para saber en qué quedaron algunas de las historias más icónicas al igual que como ya hicimos en dos ocasiones"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Asesinato de Nora Dalmasso (2006)",
+    "relation": "Se halló compatibilidad de ADN del parquetista Roberto Barzola en prendas y vellos de la víctima.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "una de las novedades más sorpresivas fue la que se dio en torno al caso Nora dalmazo asesinada el 25 de noviembre de 2006"
+    }
+   },
+   {
+    "subject": "Caso Pablo Damián Grottini",
+    "relation": "Fue condenado a prisión perpetua por asesinar a su madre, pero absuelto por beneficio de la duda respecto a su hija y hermano.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:32",
+     "quote": "otra novedad se dio en el caso de Pablo Damián grottini el chófer de coche fúnebres acusado de asesinar a su madre hija y hermano"
+    }
+   },
+   {
+    "subject": "Doble parricidio de Vicente López (Martín del Río)",
+    "relation": "Martín del Río fue condenado a prisión perpetua de forma unánime por el asesinato de sus padres.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:02",
+     "quote": "otro acusado que recibió también en la condena a cadena perpetua fue Martín del río que fue declarado culpable de matar a sus padres en Vicente López"
+    }
+   },
+   {
+    "subject": "Desaparición de María Cash (2011)",
+    "relation": "El camionero Héctor Romero fue imputado y detenido bajo prisión domiciliaria por homicidio calificado.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:33",
+     "quote": "también hubo novedades respecto al caso María Cash pero fueron un tanto confusas durante noviembre de 2024"
+    }
+   },
+   {
+    "subject": "Femicidio de Natalia Melman (2001)",
+    "relation": "El policía condenado Ricardo Anselmini recibió salidas transitorias y fue visto circulando fuera de su domicilio.",
+    "self_reference": true,
+    "evidence": {
+     "t": "05:34",
+     "quote": "por otro lado en mar del plata encontraron paseando en un parque a uno de los asesinos de Natalia melman esto sucedió Ya que en septiembre de 2024 la justicia autorizó salidas"
+    }
+   },
+   {
+    "subject": "Secuestro de Cristian Schaerer (2003)",
+    "relation": "Rodolfo «El Ruso» Lohrmann fue recapturado en Alicante, España, tras fugarse de una prisión en Portugal.",
+    "self_reference": true,
+    "evidence": {
+     "t": "06:37",
+     "quote": "Mientras tanto en España fue recapturado el ruso lorman acusado de secuestrar a Christian sheren en 2001 se había fugado en septiembre de 2024 de Portugal"
+    }
+   },
+   {
+    "subject": "Crimen de las turistas francesas en Salta (2011)",
+    "relation": "Clemente Vera fue sobreseído definitivamente por extinción de la acción penal tras casi 11 años preso.",
+    "self_reference": true,
+    "evidence": {
+     "t": "07:08",
+     "quote": "Finalmente y después de 13 años Clemente Vera fue sobreseído del crimen de las turistas francesas recordemos que permaneció casi 11 años en prisión"
+    }
+   },
+   {
+    "subject": "Ley de Etiquetado Frontal en Argentina",
+    "relation": "El autor actualiza las novedades respecto a los cambios normativos y el debate sobre la cantidad de sellos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "07:39",
+     "quote": "volvimos a debatir la ley de etiquetado que si bien estudios recientes muestran que el etiquetado frontal modificó las intenciones de compra"
+    }
+   },
+   {
+    "subject": "Especies exóticas invasoras en el Litoral argentino",
+    "relation": "La provincia de Entre Ríos declaró plagas al jabalí, al ciervo axis y al chancho asilvestrado y autorizó su caza de control.",
+    "self_reference": true,
+    "evidence": {
+     "t": "07:39",
+     "quote": "en Entre Ríos se aprobó una ley que declara plagas a tres animales exóticos Invasores los jabalíes los cieros axis y los chanchos asilvestrados"
+    }
+   }
+  ],
+  "doubts": "El video menciona que el secuestro de Cristian Schaerer ocurrió en 2001, cuando históricamente sucedió en septiembre de 2003.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

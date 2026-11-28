@@ -1,0 +1,191 @@
+{
+ "meta": {
+  "video_id": "FDdTuKGJsCI",
+  "video_title": "Historias Innecesarias: El SECUESTRO de Melodie Nakachian",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0280663fea8a5914",
+  "transcript_words": 2594,
+  "seconds": 25.2,
+  "cost_usd_list": null,
+  "input_tokens": 6252,
+  "output_tokens": 3166,
+  "extracted_at": "2026-11-26T20:26:46"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro de Melodie Nakachian",
+  "category": "crimen",
+  "summary": "Melodie Nakachian, una niña de cinco años e hija de un magnate libanés y una cantante lírica coreana, fue secuestrada en Estepona en 1987 por una banda criminal franco-española. Tras once días de negociaciones extorsivas, pistas fortuitas y un seguimiento policial, el Grupo Especial de Operaciones logró rescatarla ilesa antes de que se pagara el rescate.",
+  "start": {
+   "value": "1987-11-09",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:12",
+    "quote": "la mañana del lunes 9 de noviembre de 1987 Raymond nakachian Junior iba a llevar a su propia hija y a su hermanastra Melody de 5 años al colegio"
+   }
+  },
+  "end": {
+   "value": "1993-09",
+   "precision": "mes",
+   "evidence": {
+    "t": "13:29",
+    "quote": "en septiembre de 1993 el tribunal supremo decretó que nadin era el verdadero cerebro de la banda y que sin ella camer no podría haber tenido acceso a Melody"
+   }
+  },
+  "end_label": "fallo del Tribunal Supremo",
+  "places": [
+   {
+    "name": "Estepona",
+    "region": "Málaga",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "Toulouse",
+    "region": "Occitania",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Madrid",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Melodie Nakachian",
+    "role": "víctima del secuestro",
+    "evidence": {
+     "t": "01:02",
+     "quote": "vio a quien sería su futura víctima Melody nakachian"
+    }
+   },
+   {
+    "name": "Jean-Louis Camerini",
+    "role": "ideólogo y líder de la banda de secuestradores",
+    "evidence": {
+     "t": "00:00",
+     "quote": "estaba detenido Jean Luis camerini un destacado miembro de ampa francesa ahí planeaban junto a Ángel García Menéndez"
+    }
+   },
+   {
+    "name": "Raymond Nakachian",
+    "role": "padre de Melodie y empresario financiero libanés",
+    "evidence": {
+     "t": "01:40",
+     "quote": "quimera conoció en París a Raymond nakachian un financiero libanés con una fortuna considerable forjada principalmente en Inglaterra"
+    }
+   },
+   {
+    "name": "Kimera",
+    "role": "madre de Melodie y cantante de ópera pop coreana",
+    "evidence": {
+     "t": "01:02",
+     "quote": "su madre quimera era una cantante de ópera pop rock coreana que destacaba por su extravagante Estilo"
+    }
+   },
+   {
+    "name": "Raymond Nakachian Jr.",
+    "role": "medio hermano de Melodie, emboscado mientras la llevaba al colegio",
+    "evidence": {
+     "t": "03:12",
+     "quote": "Raymond nakachian Junior iba a llevar a su propia hija y a su hermanastra Melody de 5 años al colegio junto a su esposa Débora"
+    }
+   },
+   {
+    "name": "Ángel García Menéndez",
+    "role": "secuestrador que actuaba como interlocutor telefónico bajo el alias 'Óscar'",
+    "evidence": {
+     "t": "05:16",
+     "quote": "un hombre español con fuerte acento francés ángel que se hacía Llamar Oscar exigía un rescate de 13 millones de dólares"
+    }
+   },
+   {
+    "name": "Nadine Etienne",
+    "role": "cómplice y entregadora que facilitó el objetivo",
+    "evidence": {
+     "t": "02:41",
+     "quote": "camerini y nadine tien con la colaboración de su marido comenzaban a Trazar el plan"
+    }
+   },
+   {
+    "name": "Jean-Pierre Saint-Ours",
+    "role": "cómplice del secuestro y esposo de Nadine Etienne",
+    "evidence": {
+     "t": "00:31",
+     "quote": "ahí conoció un matrimonio francés Jen pier santul y nadine etien quienes tenían una hija llamada Melanie"
+    }
+   },
+   {
+    "name": "Alain Scellier",
+    "role": "miembro de la banda de secuestradores",
+    "evidence": {
+     "t": "02:41",
+     "quote": "un yate de 10 m de eslora en el que viajaban Jean Marie cayol Y Alan cellier"
+    }
+   },
+   {
+    "name": "Jean-Marie Cayol",
+    "role": "miembro de la banda de secuestradores",
+    "evidence": {
+     "t": "02:41",
+     "quote": "un yate de 10 m de eslora en el que viajaban Jean Marie cayol Y Alan cellier"
+    }
+   },
+   {
+    "name": "Pedro Rodríguez Nicolás",
+    "role": "comisario general de la policía judicial a cargo del operativo de rescate",
+    "evidence": {
+     "t": "06:46",
+     "quote": "se envió a este Pon un destacado miembro de la policía española Pedro Rodríguez Nicolás entonces comisario general de la policía judicial"
+    }
+   },
+   {
+    "name": "Jaime Torrabadella",
+    "role": "abogado de la familia Nakachian",
+    "evidence": {
+     "t": "04:44",
+     "quote": "El abogado de los nakachian Jaime torrabadella pidió públicamente a los secuestradores que trataran a Melody con afecto y delicadeza"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Mother",
+    "evidence": {
+     "t": "15:30",
+     "quote": "Melody grabó una canción con su madre titulada mother escrita por su padre y compuesta por Frank purcell"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Secuestros extorsivos de ETA",
+    "relation": "Las normas bancarias antiterroristas contra ETA impidieron entregar grandes sumas en efectivo para pagar el rescate pedido por los secuestradores.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:46",
+     "quote": "debido a las políticas del gobierno español de la época que habían prohibido a los bancos entregar grandes sumas de dinero para evitar el pago de rescates Ya que en esta época había muchos secuestros por parte de la Banda terrorista eta"
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deforma varios apellidos franceses: Jean-Pierre Saint-Ours figura como 'Jen pier santul', Nadine Etienne como 'nadine etien', Alain Scellier como 'Alan cellier' / 'cuier' / 'quellier', y Jean-Louis Camerini como 'camerina'. Se corrigieron según la bibliografía histórica del caso.",
+  "status": "resuelto",
+  "status_note": "Melodie fue rescatada ilesa por el GEO tras once días de cautiverio y los integrantes de la banda fueron juzgados y condenados a prisión.",
+  "mentioned_people": [
+   {
+    "name": "The Beatles",
+    "context": "banda musical británica rechazada por Raymond Nakachian cuando le ofrecieron tocar en sus discotecas antes del éxito mundial"
+   },
+   {
+    "name": "Franck Pourcel",
+    "context": "compositor musical de la canción grabada por Melodie y Kimera tras la liberación"
+   }
+  ]
+ }
+}

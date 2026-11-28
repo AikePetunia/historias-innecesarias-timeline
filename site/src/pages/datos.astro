@@ -1,0 +1,181 @@
+---
+// Datos sobre cómo se relacionan los videos entre sí. Todo se calcula al compilar.
+import ViewShell from "../layouts/ViewShell.astro";
+import StoryCard from "../components/StoryCard.astro";
+import { stories, byId, storyUrl, keptConnections as conns, yearOf, safeTitle, miniJSON } from "../lib/views";
+import { CATS, REL, type Story } from "../lib/data";
+
+const adj = new Map<string, Set<string>>();
+for (const c of conns) for (const [x, y] of [[c.a, c.b], [c.b, c.a]]) (adj.get(x) ?? adj.set(x, new Set()).get(x)!).add(y);
+const linked = adj.size;
+
+const top = [...adj].filter(([, n]) => n.size > 1).sort((a, b) => b[1].size - a[1].size).map(([id, n]) => ({ s: byId[id], n: n.size }));
+
+// Cadenas: grupos de historias unidas entre sí, directa o indirectamente.
+const seen = new Set<string>();
+const groups: Story[][] = [];
+for (const id of adj.keys()) {
+  if (seen.has(id)) continue;
+  const queue = [id], out: Story[] = [];
+  seen.add(id);
+  while (queue.length) {
+    const x = queue.pop()!;
+    out.push(byId[x]);
+    for (const y of adj.get(x)!) if (!seen.has(y)) { seen.add(y); queue.push(y); }
+  }
+  groups.push(out.sort((a, b) => String(a.start ?? "9999").localeCompare(String(b.start ?? "9999"))));
+}
+groups.sort((a, b) => b.length - a.length);
+
+const leaps = conns
+  .map((c) => ({ c, a: byId[c.a], b: byId[c.b], ya: yearOf(byId[c.a].start), yb: yearOf(byId[c.b].start) }))
+  .filter((x) => x.ya != null && x.yb != null)
+  .map((x) => ({ ...x, gap: Math.round(Math.abs(x.ya! - x.yb!)) }))
+  .sort((a, b) => b.gap - a.gap).slice(0, 8);
+
+const count = (keys: string[]) => {
+  const m = new Map<string, number>();
+  for (const k of keys) m.set(k, (m.get(k) ?? 0) + 1);
+  return [...m].sort((a, b) => b[1] - a[1]);
+};
+const kinds = count(conns.map((c) => REL[c.kind] ?? c.kind));
+const pairs = count(conns.map((c) => [byId[c.a].cat, byId[c.b].cat].map((k) => CATS[k] ?? k).sort().join(" y "))).slice(0, 8);
+const share = Object.keys(CATS)
+  .map((k) => ({ k, total: stories.filter((s) => s.cat === k).length, on: stories.filter((s) => s.cat === k && adj.has(s.id)).length }))
+  .filter((x) => x.total >= 5)
+  .map((x) => ({ ...x, pct: Math.round((x.on / x.total) * 100) }))
+  .sort((a, b) => b.pct - a.pct);
+const bios = stories.filter((s) => s.bio).length;
+const shownIds = new Set(top.map((t) => t.s.id));
+const max = (list: [string, number][]) => Math.max(...list.map((x) => x[1]));
+const when = (s: Story) => s.dateText || "sin fecha";
+---
+<ViewShell title="Datos entre videos · Historias Innecesarias, en el tiempo" description="Cómo se relacionan las historias del canal Historias Innecesarias: las más conectadas, las cadenas más largas y los saltos en el tiempo." current="datos" miniData={miniJSON(stories.filter((s) => shownIds.has(s.id)))}>
+  <div class="vhead">
+    <h1>Datos entre videos</h1>
+    <p>Cómo se relacionan las historias entre sí. Una conexión es un hecho concreto que une dos videos. <a href="/acerca/#conexiones">Qué cuenta como conexión</a>.</p>
+  </div>
+  <div class="datos">
+    <dl class="figs">
+      <div><dt>Conexiones</dt><dd>{conns.length}</dd></div>
+      <div><dt>Historias conectadas</dt><dd>{linked}<small> de {stories.length}</small></dd></div>
+      <div><dt>Grupos unidos</dt><dd>{groups.length}</dd></div>
+      <div><dt>Grupo más grande</dt><dd>{groups[0].length}<small> historias</small></dd></div>
+      <div><dt>Biografías</dt><dd>{bios}</dd></div>
+    </dl>
+
+    <section>
+      <h2>Las historias más conectadas</h2>
+      <ul class="cards" id="top-list">{top.map((t) => <StoryCard sheet s={t.s} extra={`${t.n} conexiones`} />)}</ul>
+      <button type="button" class="more" id="top-more" hidden></button>
+    </section>
+
+    <div class="cols">
+      <section>
+        <h2>Tipos de conexión</h2>
+        <ul class="bars">{kinds.map(([k, n]) => <li><span>{k}</span><i style={`width:${(n / max(kinds)) * 100}%`}></i><b>{n}</b></li>)}</ul>
+        <h2>Temas que más se cruzan</h2>
+        <ul class="bars">{pairs.map(([k, n]) => <li><span>{k}</span><i style={`width:${(n / max(pairs)) * 100}%`}></i><b>{n}</b></li>)}</ul>
+      </section>
+      <section>
+        <h2>Qué parte de cada tema está conectada</h2>
+        <ul class="bars">{share.map((x) => <li><span>{CATS[x.k]}</span><i style={`width:${x.pct}%; background: var(--c-${x.k})`}></i><b>{x.pct}% <small>({x.on} de {x.total})</small></b></li>)}</ul>
+      </section>
+    </div>
+
+    <section>
+      <h2>Los saltos más largos en el tiempo</h2>
+      <ol class="leaps">
+        {leaps.map((x) => (
+          <li>
+            <b>{x.gap} años</b>
+            <span><a href={storyUrl(x.a)}>{safeTitle(x.a)}</a> ({when(x.a)}) y <a href={storyUrl(x.b)}>{safeTitle(x.b)}</a> ({when(x.b)})</span>
+            {!x.a.ageRestricted && !x.b.ageRestricted && <small>{x.c.why}</small>}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section>
+      <h2>Los grupos más grandes</h2>
+      <p class="muted">Historias unidas entre sí, directa o indirectamente, en orden de fecha.</p>
+      {groups.slice(0, 6).map((g) => (
+        <details>
+          <summary>{g.length} historias, empezando por {safeTitle(g[0])}</summary>
+          <ol>{g.map((s) => <li><a href={storyUrl(s)}>{safeTitle(s)}</a> <small>{when(s)}</small></li>)}</ol>
+        </details>
+      ))}
+    </section>
+  </div>
+</ViewShell>
+
+<script>
+  // Se muestran de a 8. Sin JavaScript quedan todas a la vista.
+  const STEP = 8, rows = [...document.querySelectorAll<HTMLElement>("#top-list > li")], more = document.getElementById("top-more")!;
+  let shown = STEP;
+  function paint() {
+    rows.forEach((li, i) => (li.hidden = i >= shown));
+    more.hidden = shown >= rows.length;
+    more.textContent = `Mostrar más (quedan ${rows.length - shown})`;
+  }
+  more.addEventListener("click", () => { const first = rows[shown]; shown += STEP; paint(); first?.querySelector<HTMLElement>(".face")?.focus({ preventScroll: true }); });
+  paint();
+</script>
+<script>
+  // Una sola vez, cuando cada bloque entra en pantalla. El HTML ya trae los valores finales:
+  // sin JavaScript o con movimiento reducido se ven directamente.
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+    const nf = (n: number) => String(Math.round(n));
+    function countUp(node: Node) {
+      const end = Number(node.textContent), t0 = performance.now();
+      if (!Number.isFinite(end)) return;
+      const step = (now: number) => {
+        const k = Math.max(0, Math.min(1, (now - t0) / 1000));
+        node.textContent = nf(end * (1 - (1 - k) ** 3));
+        if (k < 1) requestAnimationFrame(step);
+      };
+      node.textContent = "0";
+      requestAnimationFrame(step);
+    }
+    const io = new IntersectionObserver((entries) => {
+      for (const e of entries) {
+        if (!e.isIntersecting) continue;
+        io.unobserve(e.target);
+        // solo el primer texto: así no se borra el <small> que acompaña al número
+        if (e.target.matches(".figs dd")) countUp(e.target.firstChild!);
+        else e.target.classList.add("in");
+      }
+    }, { threshold: 0.15 });
+    document.querySelectorAll(".figs dd").forEach((el) => io.observe(el));
+    document.querySelectorAll(".bars").forEach((el) => { el.classList.add("grow"); io.observe(el); });
+  }
+</script>
+
+<style>
+  .bars.grow i { transform: scaleX(0); transform-origin: left; }
+  .bars.grow.in i { transform: none; transition: transform .9s cubic-bezier(.2, .7, .2, 1); }
+  .bars.grow.in li:nth-child(2) i { transition-delay: .06s; }
+  .bars.grow.in li:nth-child(3) i { transition-delay: .12s; }
+  .bars.grow.in li:nth-child(n+4) i { transition-delay: .18s; }
+  .more { display: block; margin: 16px auto 0; padding: 11px 18px; font: 700 14px/1 var(--f-body); color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 999px; cursor: pointer; }
+  .more:hover { border-color: var(--accent); }
+  .figs dd { font-variant-numeric: tabular-nums; }
+  .datos { max-width: 1200px; margin: 0 auto; padding: 0 16px 80px; }
+  .figs { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 0 0 28px; }
+  .figs div { border: 1.5px solid var(--island-line); border-radius: 12px; padding: 12px 16px; }
+  .figs dt { font-size: .85rem; opacity: .75; }
+  .figs dd { margin: 0; font-size: 2rem; font-weight: 800; }
+  .figs small { font-size: .85rem; font-weight: 400; opacity: .75; }
+  section { margin-bottom: 32px; min-width: 0; }
+  .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 0 40px; }
+  .bars { list-style: none; padding: 0; margin: 0 0 24px; }
+  .bars li { display: grid; grid-template-columns: 150px 1fr 96px; gap: 10px; align-items: center; padding: 4px 0; font-size: .9rem; }
+  .bars i { display: block; height: 12px; border-radius: 4px; background: var(--accent); }
+  .bars b small { font-weight: 400; opacity: .7; }
+  .leaps li { margin-bottom: 12px; }
+  .leaps b { margin-right: 8px; }
+  .leaps small { display: block; opacity: .75; }
+  details { border-bottom: 1px solid var(--island-line); padding: 8px 0; }
+  summary { cursor: pointer; font-weight: 700; }
+  .muted { opacity: .75; }
+</style>

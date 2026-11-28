@@ -1,0 +1,175 @@
+{
+ "meta": {
+  "video_id": "edHaPX1mmxg",
+  "video_title": "Historias Innecesarias: Genocidio de Ruanda - Como dividir a una sociedad",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6ddc62583b2a1989",
+  "transcript_words": 4917,
+  "seconds": 36.4,
+  "cost_usd_list": null,
+  "input_tokens": 10167,
+  "output_tokens": 4671,
+  "extracted_at": "2026-11-26T20:14:17"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Genocidio de Ruanda de 1994",
+  "category": "crimen",
+  "summary": "En abril de 1994, tras el derribo del avión del presidente ruandés, extremistas hutus ejecutaron un plan sistemático de exterminio contra la minoría tutsi y opositores moderados. En apenas cien días y ante la pasividad de la comunidad internacional, cerca de 800.000 personas fueron masacradas con machetes e instigadas por emisoras de radio, hasta que la ofensiva militar del Frente Patriótico Ruandés puso fin a las matanzas.",
+  "start": {
+   "value": "1994-04-06",
+   "precision": "dia",
+   "evidence": {
+    "t": "09:26",
+    "quote": "Faltaba solo una chispa y llegó el 6 de abril de 1994."
+   }
+  },
+  "end": {
+   "value": "1994-07",
+   "precision": "mes",
+   "evidence": {
+    "t": "20:59",
+    "quote": "Finalmente, el genocidio terminó en las primeras semanas de julio de 1994, cuando el Frente Patriótico Randés, la fuerza armada Tutsi, liderada por Paul Kagame, aceleró su avance militar."
+   }
+  },
+  "end_label": "Toma del control por parte del Frente Patriótico Ruandés",
+  "places": [
+   {
+    "name": "Kigali",
+    "region": "Kigali",
+    "country": "Ruanda",
+    "main": true
+   },
+   {
+    "name": "Nyarubuye",
+    "region": "Provincia Oriental",
+    "country": "Ruanda",
+    "main": false
+   },
+   {
+    "name": "Kibuye",
+    "region": "Provincia Occidental",
+    "country": "Ruanda",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Juvénal Habyarimana",
+    "role": "Presidente de Ruanda asesinado en el derribo del avión que desencadenó el genocidio",
+    "evidence": {
+     "t": "10:26",
+     "quote": "A bordo viajaban Juvenal Javarimana, el presidente de Ruanda, y Cipren Tarjamira, presidente de Burundi, junto con otros altos funcionarios. Ninguno sobrevivió."
+    }
+   },
+   {
+    "name": "Agathe Kanziga",
+    "role": "Esposa del presidente Habyarimana y líder informal de la red extremista Akazu",
+    "evidence": {
+     "t": "04:37",
+     "quote": "Su esposa Agate Cansiga, perteneciente a una familia jutu del norte, comenzó a rodearse de parientes, amigos y aliados que tomaron el control de áreas clave del Estado."
+    }
+   },
+   {
+    "name": "Agathe Uwilingiyimana",
+    "role": "Primera ministra ruandesa asesinada al inicio de las masacres junto a custodios de la ONU",
+    "evidence": {
+     "t": "11:30",
+     "quote": "Entre ellos estaba la primera ministra Agate Wilingimana, una jutu que intentó calmar la situación. Fue brutalmente asesinada junto con los 10 cascos azules belgas que intentaron protegerla."
+    }
+   },
+   {
+    "name": "Félicien Kabuga",
+    "role": "Empresario financista de la Radio RTLM e importador masivo de machetes",
+    "evidence": {
+     "t": "06:09",
+     "quote": "Detrás de ella estaban Félix y En Cabuga, un empresario millonario que financió la radio y gestionó su logística."
+    }
+   },
+   {
+    "name": "Roméo Dallaire",
+    "role": "General canadiense al mando de la misión de paz UNAMIR de la ONU",
+    "evidence": {
+     "t": "15:48",
+     "quote": "Pero esa misión dirigida por el general canadiense Romeo Dair apenas contaba con 2500 efectivos mal equipados y con órdenes estrictas de no intervenir militarmente."
+    }
+   },
+   {
+    "name": "Paul Kagame",
+    "role": "Comandante militar del Frente Patriótico Ruandés y posterior presidente de Ruanda",
+    "evidence": {
+     "t": "20:59",
+     "quote": "cuando el Frente Patriótico Randés, la fuerza armada Tutsi, liderada por Paul Kagame, aceleró su avance militar y tomó el control del país."
+    }
+   },
+   {
+    "name": "Ferdinand Nahimana",
+    "role": "Historiador e ideólogo cofundador de la Radio RTLM",
+    "evidence": {
+     "t": "06:09",
+     "quote": "Ferdinand Naimana, un historiador y académico que aportó el marco ideológico."
+    }
+   },
+   {
+    "name": "Hassan Ngeze",
+    "role": "Editor del periódico extremista Kangura y difusor de los Diez Mandamientos Hutu",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Además de la radio, el periódico extremista Cangura también jugó un papel importante. Estaba dirigido por Hassan Gese."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "100 días (2001)",
+    "evidence": {
+     "t": "33:20",
+     "quote": "100 días estrenada en 2001 fue la primera película de ficción rodada íntegramente en Ruanda después del genocidio."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Hotel Ruanda (2004)",
+    "evidence": {
+     "t": "33:20",
+     "quote": "La más conocida es, sin dudas, Hotel Ruanda, estrenada en 2004 y basada en una historia real en la del gerente de un hotel en Kigali que protegió a más de 1000 refugiados."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Ruanda: La historia jamás contada (2014)",
+    "evidence": {
+     "t": "33:50",
+     "quote": "El documental Ruanda La historia jamás contada, producido por la BBC, plantea dudas sobre quién fue el responsable del derribo del avión presidencial en 1994."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Batalla de Mogadiscio (1993)",
+    "relation": "La muerte de soldados estadounidenses en Somalia motivó la política de no intervención de la ONU y EE. UU. en Ruanda",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:50",
+     "quote": "En 1993, durante una operación humanitaria en Somalía, tropas estadounidenses intentaron capturar al líder de una milicia local, pero la misión fue un desastre."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma fonéticamente gran parte de los nombres ruandeses (ej. 'Jabjarimana' por Juvénal Habyarimana, 'Cansiga' por Kanziga, 'Félix En Cabuga' por Félicien Kabuga, 'Romeo Dair' por Roméo Dallaire, 'Cangura' por Kangura, 'Barouixa' por Barayagwiza, 'Rakmugyo' por Rwamucyo). En el minuto 29:16 el narrador dice 'en abril de 2025' al hablar del arresto en EE. UU., probablemente un lapsus al grabar en torno a 2024.",
+  "status": "resuelto",
+  "status_note": "Los principales líderes políticos, mediáticos y perpetradores fueron juzgados y condenados por el Tribunal Penal Internacional para Ruanda y tribunales comunitarios Gacaca.",
+  "mentioned_people": [
+   {
+    "name": "Bill Clinton",
+    "context": "Presidente de EE. UU. que adoptó una política cautelosa de no intervención militar en África tras la crisis en Somalia"
+   },
+   {
+    "name": "Emmanuel Macron",
+    "context": "Presidente de Francia que desclasificó los archivos del rol francés en Ruanda"
+   }
+  ]
+ }
+}

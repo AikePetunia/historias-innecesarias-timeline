@@ -1,0 +1,188 @@
+{
+ "meta": {
+  "video_id": "cs2FW-pm-Ac",
+  "video_title": "Historias Innecesarias: Caso Marito Salto",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "605f5974c5ae0f1a",
+  "transcript_words": 3186,
+  "seconds": 29.3,
+  "cost_usd_list": null,
+  "input_tokens": 6929,
+  "output_tokens": 4242,
+  "extracted_at": "2026-11-26T20:25:40"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Marito Salto",
+  "category": "crimen",
+  "summary": "En mayo de 2016, Marito Salto, un niño de 11 años, desapareció mientras pescaba en Quimilí, Santiago del Estero, y fue hallado descuartizado dos días después. La causa transitó entre hipótesis de narcotráfico, acusaciones políticas y un macabro crimen ritual a San La Muerte guiado por pistas de peritos caninos cuestionados, culminando en un juicio con condenas en 2022.",
+  "start": {
+   "value": "2016-05-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "31 de mayo de 2016 3:30 de la tarde Marito Agustín salto de 11 años sale de su casa ubicada en quimilí en Santiago Del Estero."
+   }
+  },
+  "end": {
+   "value": "2022-09-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "17:27",
+    "quote": "finalmente el 23 de septiembre de 2022 se conoció El veredicto cadena perpetua para Miguel Ángel el brujo Jiménez por considerarlo autor intelectual del asesinato."
+   }
+  },
+  "end_label": "sentencia",
+  "places": [
+   {
+    "name": "Quimilí",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Marito Agustín Salto",
+    "role": "víctima",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Marito Agustín salto de 11 años sale de su casa ubicada en quimilí en Santiago Del Estero a unos 210 km de la capital."
+    }
+   },
+   {
+    "name": "Mario Salto",
+    "role": "padre de la víctima",
+    "evidence": {
+     "t": "00:30",
+     "quote": "su padre que vivía en Córdoba viajó rápidamente hasta Santiago Del Estero."
+    }
+   },
+   {
+    "name": "Marta Salto",
+    "role": "tía de la víctima, docente y concejal impulsora de los reclamos de justicia",
+    "evidence": {
+     "t": "04:06",
+     "quote": "en su gran mayoría organizadas por Marta salto tía de Marito y una de las principales impulsoras del pedido de Justicia."
+    }
+   },
+   {
+    "name": "Miguel Ángel Jiménez",
+    "role": "productor algodonero, condenado a prisión perpetua como autor intelectual del crimen",
+    "evidence": {
+     "t": "17:27",
+     "quote": "cadena perpetua para Miguel Ángel el brujo Jiménez por considerarlo autor intelectual del asesinato."
+    }
+   },
+   {
+    "name": "Rodolfo Sequeira",
+    "role": "vecino de la zona, condenado a prisión perpetua como partícipe primario",
+    "evidence": {
+     "t": "17:27",
+     "quote": "y también para Rodolfo Rod sequeira acusado de partícipe primario."
+    }
+   },
+   {
+    "name": "Ramón Rodríguez",
+    "role": "ladrillero de la zona, condenado a 11 años de prisión como partícipe secundario",
+    "evidence": {
+     "t": "17:27",
+     "quote": "también fueron condenados Ramón Rodríguez a 11 años de prisión como partícipe secundario."
+    }
+   },
+   {
+    "name": "Pablo Ramírez",
+    "role": "condenado por redactar los manuscritos rituales encontrados durante la investigación",
+    "evidence": {
+     "t": "10:14",
+     "quote": "La prueba caligráfica determinó que él era el autor de todos los manuscritos hallados por los perros."
+    }
+   },
+   {
+    "name": "Miguel Ángel Moreno",
+    "role": "primer juez de la causa, recusado y posteriormente detenido por irregularidades",
+    "evidence": {
+     "t": "03:35",
+     "quote": "recusar al juez Miguel Ángel Moreno por irregularidades en otra causa y la jueza falco pasó a estar al frente del caso de Marito."
+    }
+   },
+   {
+    "name": "Rosa Falco",
+    "role": "jueza de instrucción que reemplazó al juez Moreno",
+    "evidence": {
+     "t": "04:06",
+     "quote": "y la jueza falco pasó a estar al frente del caso de Marito."
+    }
+   },
+   {
+    "name": "Marcos Herrero",
+    "role": "adiestrador canino que intervino en la búsqueda de pruebas, posteriormente cuestionado",
+    "evidence": {
+     "t": "06:09",
+     "quote": "llegó hasta Marcos herrero un adiestrador canino quien viajó hasta Santiago Del Estero para que sus perros duca y alcón [...] comiencen a buscar pruebas."
+    }
+   },
+   {
+    "name": "Marcelo Salto",
+    "role": "tío de la víctima y agente policial antinarcóticos",
+    "evidence": {
+     "t": "13:17",
+     "quote": "era un mensaje para el tío de Marito Marcelo salto que era agente de policía y que había participado en operativos antidroga."
+    }
+   },
+   {
+    "name": "María Eugenia Montes",
+    "role": "esposa de Miguel Ángel Jiménez, exdirectora escolar condenada por encubrimiento",
+    "evidence": {
+     "t": "17:57",
+     "quote": "y a María Eugenia Montes esposa del brujo Jiménez y a Pablo Ramírez."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Ramoncito González (2006)",
+    "relation": "Caso de asesinato en ritual satánico de un menor en Corrientes comparado con el crimen de Marito.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:28",
+     "quote": "casos como el de Marito o el de Ramoncito sucedido en corrientes ocultan una oscura trama de poder."
+    }
+   },
+   {
+    "subject": "Desaparición de Viviana Luna",
+    "relation": "Causa en Mendoza en la cual el perito canino Marcos Herrero fue condenado por plantar pruebas falsas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:57",
+     "quote": "el 22 de marzo de 2023 Marcos herrero fue condenado en Mendoza por plantar pruebas en la búsqueda de Viviana Luna."
+    }
+   },
+   {
+    "subject": "Desaparición de Santiago Maldonado (2017)",
+    "relation": "Caso previo donde actuaron los perros de rastreo del adiestrador canino Marcos Herrero.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:09",
+     "quote": "sus perros duca y alcón quienes ya habían trabajado en el caso de aracel y fules Micaela Ortega y en el de Santiago Maldonado."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "La justicia dictó sentencia en septiembre de 2022 con condenas a prisión perpetua y otras penas a los implicados en el crimen ritual.",
+  "mentioned_people": [
+   {
+    "name": "Gerardo Zamora",
+    "context": "Gobernador y senador santiagueño a cuyo entorno el juez Moreno intentó vincular con encubrimientos."
+   },
+   {
+    "name": "Santiago Luna",
+    "context": "Payador que difundió un video en YouTube pidiendo justicia que viralizó la causa."
+   }
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "video_id": "cr87uosAA0M",
+  "video_title": "¿Por qué las MUJERES se DEPILAN?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "969201e631adf57e",
+  "transcript_words": 539,
+  "seconds": 14.3,
+  "cost_usd_list": null,
+  "input_tokens": 3442,
+  "output_tokens": 1404,
+  "extracted_at": "2026-11-26T20:54:34"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El origen de la depilación femenina y el marketing de Gillette",
+  "category": "historia",
+  "summary": "Hasta principios del siglo XX afeitarse era peligroso y las mujeres no se depilaban el cuerpo. Con la invención de las hojas descartables, King Camp Gillette impulsó campañas publicitarias para convencer al público femenino de que el vello corporal era motivo de vergüenza y crear así un nuevo mercado.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:31",
+    "quote": "hasta ese momento hasta el 1920 aproximadamente las mujeres no se afectaban casi en absoluto"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "King Camp Gillette",
+    "role": "empresario e inventor de la hoja de afeitar descartable",
+    "evidence": {
+     "t": "00:00",
+     "quote": "hasta que apareció este hombre llamado kin camps gillette e inventó las cuchillas de afeitar descartables"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "En [02:02] el subtitulado transcribe 'lograr que los globos de oro', lo cual corresponde a la actriz Lola Kirke asistiendo sin depilarse a la entrega de los Globos de Oro en 2017.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Lola Kirke",
+    "context": "actriz que concurrió a la gala de los premios Globos de Oro sin afeitarse las axilas"
+   }
+  ]
+ }
+}

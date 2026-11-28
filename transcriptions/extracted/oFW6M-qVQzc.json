@@ -1,0 +1,175 @@
+{
+ "meta": {
+  "video_id": "oFW6M-qVQzc",
+  "video_title": "Historias Innecesarias: Travis el chimpancé y Charla Nash",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b5b2716ca71efe2d",
+  "transcript_words": 3318,
+  "seconds": 25.9,
+  "cost_usd_list": 0.14748440000000002,
+  "input_tokens": 16449,
+  "output_tokens": 3128,
+  "extracted_at": "2026-11-26T19:27:11"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Travis el chimpancé y el ataque a Charla Nash",
+  "category": "crimen",
+  "summary": "Travis fue un chimpancé que el matrimonio Herold crió como un hijo en Connecticut. Llegó a aparecer en publicidades y en televisión. Con los años mostró cada vez más agresividad, y después de las muertes de Jerry y de la hija del matrimonio vivió solo con Sandra, cada vez más aislado. En febrero de 2009 atacó con brutalidad a Charla Nash, amiga y empleada de Sandra. El caso trajo un juicio civil y un debate legal en Estados Unidos sobre tener primates como mascotas.",
+  "start": {
+   "value": "2009-02",
+   "precision": "mes",
+   "evidence": {
+    "t": "08:19",
+    "quote": "en febrero de 2009 Sandra y Charla decidieron hacer un plan distinto"
+   }
+  },
+  "end": {
+   "value": "2012-11",
+   "precision": "mes",
+   "evidence": {
+    "t": "18:14",
+    "quote": "Finalmente, en noviembre de 2012, ambas partes alcanzaron un acuerdo judicial."
+   }
+  },
+  "end_label": "acuerdo judicial civil con el patrimonio de Sandra Herold",
+  "places": [
+   {
+    "name": "Stamford",
+    "region": "Connecticut",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Cleveland Clinic",
+    "region": "Ohio",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Criadero privado de Connie Casey",
+    "region": "Missouri",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Charla Nash",
+    "role": "víctima del ataque del chimpancé, amiga y empleada de Sandra Herold",
+    "evidence": {
+     "t": "07:47",
+     "quote": "había retomado contacto con una amiga del pasado, Charla Nash"
+    }
+   },
+   {
+    "name": "Sandra Herold",
+    "role": "dueña del chimpancé Travis, llamó al 911 durante el ataque",
+    "evidence": {
+     "t": "00:37",
+     "quote": "fue comprado por Sandra y Jerry Herold, un matrimonio de Connecticutat"
+    }
+   },
+   {
+    "name": "Jerry Herold",
+    "role": "dueño de Travis y esposo de Sandra, murió de cáncer en 2004",
+    "evidence": {
+     "t": "06:13",
+     "quote": "Jerry murió el 12 de abril de 2004"
+    }
+   },
+   {
+    "name": "Susan Herold",
+    "role": "hija de los Herold, murió en un accidente de auto en 2000",
+    "evidence": {
+     "t": "05:12",
+     "quote": "la única hija de Sandra y Jerry, Susan, murió en un accidente automovilístico"
+    }
+   },
+   {
+    "name": "Frank Chiafari",
+    "role": "policía que mató a Travis de cuatro disparos",
+    "evidence": {
+     "t": "12:55",
+     "quote": "el oficial Frank Cafari le disparó cuatro veces a corta distancia"
+    }
+   },
+   {
+    "name": "Connie Casey",
+    "role": "dueña del criadero de Missouri que vendió a Travis",
+    "evidence": {
+     "t": "00:37",
+     "quote": "por unos $40,000 a la creadora Connie Casy"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Nope (2022), de Jordan Peele: la subtrama del chimpancé Gordy remite al caso",
+    "evidence": {
+     "t": "19:14",
+     "quote": "La historia de Travis tiene una pequeña pseudo aparición en Nope. La película de Jordan Pill."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Charla Nash recibió un trasplante de rostro en 2011; el trasplante de manos fracasó",
+    "evidence": {
+     "t": "17:34",
+     "quote": "En 2011 recibió un trasplante de rostro que fue exitoso"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Acuerdo judicial de casi 4 millones de dólares (el reclamo inicial era de 50 millones)",
+    "evidence": {
+     "t": "18:14",
+     "quote": "El monto final fue de casi 4"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Escape de Travis en Stamford (19 de octubre de 2003)",
+    "relation": "Antecedente: después de ese incidente Connecticut exigió permiso para primates de más de 50 libras, pero Travis quedó exceptuado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:12",
+     "quote": "el episodio que terminó de instalar estas preocupaciones ocurrió el 19 de octubre de 2003"
+    }
+   },
+   {
+    "subject": "Proyecto de ley federal para prohibir primates como mascotas en Estados Unidos (Captive Primate Safety Act)",
+    "relation": "Consecuencia del ataque: pasó en la Cámara de Representantes, no en el Senado, y Charla Nash lo apoyó en 2014.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:57",
+     "quote": "una ley que buscaba prohibir la venta y posesión de monos, simios y lemures como mascotas"
+    }
+   }
+  ],
+  "doubts": "Nombres corregidos del subtitulado: «Travis Street» → Travis Tritt; «Connie Casy» → Connie Casey; «Frank Cafari» → Frank Chiafari; «Stanford» → Stamford; «Snax» → Xanax; «Fabaloro» → René Favaloro; «programa de RA» → probablemente The Oprah Winfrey Show; «Jordan Pill» → Jordan Peele; «Gordi» → Gordy. El video no da el día del ataque, solo febrero de 2009 (por fuentes externas fue el 16 de febrero de 2009). El nacimiento de Travis se ubica entre junio de 1994 y octubre de 1995. Sandra murió 15 meses después del ataque, o sea hacia 2010; el video no da la fecha exacta.",
+  "status": "resuelto",
+  "status_note": "El chimpancé murió baleado por la policía, y la demanda civil contra el patrimonio de Sandra Herold terminó en un acuerdo en noviembre de 2012.",
+  "mentioned_people": [
+   {
+    "name": "Travis Tritt",
+    "context": "cantante del que tomaron el nombre del chimpancé"
+   },
+   {
+    "name": "René Favaloro",
+    "context": "trabajó en la Cleveland Clinic, donde atendieron a Charla"
+   },
+   {
+    "name": "Oprah Winfrey",
+    "context": "en su programa fue la primera aparición pública de Charla, en noviembre de 2009"
+   },
+   {
+    "name": "Jordan Peele",
+    "context": "director de Nope, película que alude al caso"
+   }
+  ]
+ }
+}

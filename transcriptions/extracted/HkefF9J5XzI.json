@@ -1,0 +1,263 @@
+{
+ "meta": {
+  "video_id": "HkefF9J5XzI",
+  "video_title": "Historias Innecesarias: Canserbero - Caso completo",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6eac7ddb9a5167ba",
+  "transcript_words": 4993,
+  "seconds": 39.9,
+  "cost_usd_list": 0.2221164,
+  "input_tokens": 63664,
+  "output_tokens": 4767,
+  "extracted_at": "2026-11-26T11:44:14"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La muerte de Canserbero y Carlos Molnar",
+  "category": "crimen",
+  "summary": "El video repasa la vida de Tyrone González, el rapero venezolano conocido como Canserbero: su infancia, sus pérdidas familiares y su ascenso en el rap consciente con los discos Vida y Muerte. En enero de 2015 lo encontraron muerto al pie de un edificio, y en el departamento estaba el cadáver apuñalado de su amigo Carlos Molnar. La versión oficial habló de homicidio seguido de suicidio. Casi nueve años después la fiscalía reabrió la causa y apareció otra verdad.",
+  "start": {
+   "value": "2015-01-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "sin embargo el 19 de enero de 2015 su historia tuvo un abrupto final"
+   }
+  },
+  "end": {
+   "value": "2024-12-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "28:12",
+    "quote": "finalmente el 18 de diciembre de 2024 se sumaron cinco condenados más"
+   }
+  },
+  "end_label": "condena de los cinco cómplices que encubrieron el crimen",
+  "places": [
+   {
+    "name": "Edificio Camino Real",
+    "region": "",
+    "country": "Venezuela",
+    "main": true
+   },
+   {
+    "name": "El Junquito, municipio Libertador",
+    "region": "Distrito Capital",
+    "country": "Venezuela",
+    "main": false
+   },
+   {
+    "name": "Plaza Bolívar de Maracay",
+    "region": "Aragua",
+    "country": "Venezuela",
+    "main": false
+   },
+   {
+    "name": "Argentina (último recital)",
+    "region": "",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Chile",
+    "region": "",
+    "country": "Chile",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Tyrone José González Orama (Canserbero)",
+    "role": "rapero venezolano, víctima de homicidio",
+    "evidence": {
+     "t": "01:02",
+     "quote": "decidieron llamarlo tyron José González orama"
+    }
+   },
+   {
+    "name": "Carlos Molnar",
+    "role": "bajista y productor musical de Canserbero, novio de Natalia Améstica, víctima de homicidio",
+    "evidence": {
+     "t": "16:31",
+     "quote": "era el de Carlos molnar También conocido como estop perro bajista de la banda"
+    }
+   },
+   {
+    "name": "Natalia Améstica",
+    "role": "manager de Canserbero y novia de Molnar; única testigo, luego confesa autora del doble homicidio, condenada a 25 años",
+    "evidence": {
+     "t": "17:32",
+     "quote": "la única testigo de aquella noche feroz había sido su novia Natalia améstica"
+    }
+   },
+   {
+    "name": "Guillermo Améstica",
+    "role": "hermano de Natalia; armó la escena del falso suicidio y arrojó el cuerpo, condenado a 25 años",
+    "evidence": {
+     "t": "17:32",
+     "quote": "una versión comentada por el hermano de de Natalia llamado Guillermo"
+    }
+   },
+   {
+    "name": "Tarek William Saab",
+    "role": "defensor del pueblo en 2015 y luego fiscal general, impulsor de la reapertura del caso",
+    "evidence": {
+     "t": "19:34",
+     "quote": "tarek William sa defensor del pueblo de Venezuela que en 2015 había participado en las primeras diligencias"
+    }
+   },
+   {
+    "name": "José Rafael González",
+    "role": "padre de Canserbero (Cheo)",
+    "evidence": {
+     "t": "00:32",
+     "quote": "habían formado José Rafael González oares y a coromoto orama"
+    }
+   },
+   {
+    "name": "Leticia Coromoto Orama",
+    "role": "madre de Canserbero, murió en 1997",
+    "evidence": {
+     "t": "03:36",
+     "quote": "el 19 de diciembre de ese año su madre que ya venía con problemas de hipertensión falleció"
+    }
+   },
+   {
+    "name": "Rosalba",
+    "role": "pareja del padre y madrastra de Canserbero",
+    "evidence": {
+     "t": "04:07",
+     "quote": "rosalva la nueva pareja de Cheo"
+    }
+   },
+   {
+    "name": "Luis Olavarrieta",
+    "role": "autor del documental de YouTube del que sale el archivo del video",
+    "evidence": {
+     "t": "03:36",
+     "quote": "en un documental realizado por Luis olabarrieta para YouTube"
+    }
+   },
+   {
+    "name": "Gilbert Cruz",
+    "role": "cómplice condenado por el encubrimiento",
+    "evidence": {
+     "t": "28:12",
+     "quote": "Gilbert Cruz Edgar trillo Teresa pinto sol Angela Mendoza y Marcos pratolongo"
+    }
+   },
+   {
+    "name": "Edgar Trillo",
+    "role": "cómplice condenado por el encubrimiento",
+    "evidence": {
+     "t": "28:12",
+     "quote": "Gilbert Cruz Edgar trillo Teresa pinto sol Angela Mendoza y Marcos pratolongo"
+    }
+   },
+   {
+    "name": "Teresa Pinto",
+    "role": "cómplice condenada por el encubrimiento",
+    "evidence": {
+     "t": "28:12",
+     "quote": "Gilbert Cruz Edgar trillo Teresa pinto sol Angela Mendoza y Marcos pratolongo"
+    }
+   },
+   {
+    "name": "Sol Ángela Mendoza",
+    "role": "cómplice condenada por el encubrimiento",
+    "evidence": {
+     "t": "28:12",
+     "quote": "Gilbert Cruz Edgar trillo Teresa pinto sol Angela Mendoza y Marcos pratolongo"
+    }
+   },
+   {
+    "name": "Marcos Pratolongo",
+    "role": "cómplice condenado por el encubrimiento",
+    "evidence": {
+     "t": "28:12",
+     "quote": "Gilbert Cruz Edgar trillo Teresa pinto sol Angela Mendoza y Marcos pratolongo"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Vida (2010), primer álbum solista de Canserbero",
+    "evidence": {
+     "t": "09:21",
+     "quote": "su carrera tomó vuelo definitivamente en 2010 cuando publicó vida su primer álbum"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Muerte (2012), segundo álbum de Canserbero",
+    "evidence": {
+     "t": "10:23",
+     "quote": "dos años después de ese Debut llegó la segunda parte la contracara muerte"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Jeremías 17:5",
+    "evidence": {
+     "t": "10:55",
+     "quote": "la canción Jeremías 17:5 por ejemplo explora temas como la traición"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental sobre Canserbero de Luis Olavarrieta (YouTube)",
+    "evidence": {
+     "t": "03:36",
+     "quote": "en un documental realizado por Luis olabarrieta para YouTube"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Natalia y Guillermo Améstica condenados a 25 años de prisión (febrero de 2024)",
+    "evidence": {
+     "t": "27:41",
+     "quote": "Natalia y Guillermo fueron condenados a 25 años de prisión cada uno"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Asesinato del hermano de Canserbero (2000)",
+    "relation": "Su hermano mayor murió baleado en un robo, y esa pérdida marcó la obsesión con la muerte que aparece en sus letras",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:07",
+     "quote": "en el año 2000 el único hermano varón de tyron 5 años mayor que él fue asesinado"
+    }
+   },
+   {
+    "subject": "Atracción fatal (película de 1987)",
+    "relation": "Según la confesión de Guillermo, su hermana tomó la película como modelo para lo que hizo",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:38",
+     "quote": "le pareció la película Atracción fatal que tomó como como una especie de de base"
+    }
+   }
+  ],
+  "doubts": "La fecha de la muerte no es del todo clara: el video habla del 19 de enero de 2015, pero también dice que la noticia salió en la madrugada del 20 y que la caída fue la noche anterior. En la cobertura se menciona además un horario de 5:30 de la madrugada del martes 20. El video no dice en qué ciudad está el Edificio Camino Real (se supone que es en Maracay, Aragua). El apodo de Molnar sale como \"estop perro\" y la banda como \"región tpl\", y no se pudieron verificar. El apellido del padre figura como \"oares\". A Tarek William Saab se lo presenta como defensor del pueblo, pero en 2023 ya era fiscal general. Los nombres de los cómplices pueden estar deformados: \"Teresa pinto sol Angela Mendoza\" podría ser Teresa Pinto y Sol Ángela Mendoza, u otra combinación. Según la confesión los ayudaron tres funcionarios del SEBIN, aunque al final hay cinco condenados. El fármaco suministrado sale como \"al pram\" (sería alprazolam).",
+  "status": "resuelto",
+  "status_note": "Los hermanos Améstica confesaron en diciembre de 2023 y en febrero de 2024 los condenaron a 25 años cada uno. En diciembre de 2024 se condenó a cinco cómplices más, con penas de 15 a 20 años.",
+  "mentioned_people": [
+   {
+    "name": "Hugo Chávez",
+    "context": "presidente de Venezuela durante el ascenso de Canserbero"
+   },
+   {
+    "name": "Nicolás Maduro",
+    "context": "presidente de Venezuela, criticado por Canserbero"
+   },
+   {
+    "name": "Julio Herrera",
+    "context": "conductor del programa dominicano que entrevistó a Canserbero"
+   }
+  ]
+ }
+}

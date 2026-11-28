@@ -1,0 +1,104 @@
+{
+ "meta": {
+  "video_id": "PXqOTx14g28",
+  "video_title": "Historias Innecesarias: Los ENFERMEROS ¿asesinos? de URUGUAY (Angeles de la Muerte)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c75682d137ede041",
+  "transcript_words": 2441,
+  "seconds": 19.4,
+  "cost_usd_list": null,
+  "input_tokens": 5911,
+  "output_tokens": 2217,
+  "extracted_at": "2026-11-26T20:44:32"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los enfermeros acusados de homicidio en Uruguay",
+  "category": "crimen",
+  "summary": "En marzo de 2012, dos enfermeros y una enfermera fueron detenidos en Uruguay bajo la acusación de asesinar a decenas de pacientes en terapia intensiva. El caso desató una psicosis colectiva alimentada por la prensa y confesiones bajo presión, hasta que las pericias médicas y la falta de pruebas terminaron desmoronando la acusación.",
+  "start": {
+   "value": "2012-03",
+   "precision": "mes",
+   "evidence": {
+    "t": "01:00",
+    "quote": "uruguay marzo de 2012 dos enfermeros marcelo pereyra y ariel acevedo y una enfermera llamada andrea acosta fueron detenidos ya que se los acusaba de asesinar a pacientes"
+   }
+  },
+  "end": {
+   "value": "2015",
+   "precision": "año",
+   "evidence": {
+    "t": "06:41",
+    "quote": "estuvieron presos desde marzo de 2012 hasta 2015 cuando todo terminó cambiando rotundamente"
+   }
+  },
+  "end_label": "absolución",
+  "places": [
+   {
+    "name": "Montevideo",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Marcelo Pereira",
+    "role": "enfermero detenido y acusado erróneamente de homicidio",
+    "evidence": {
+     "t": "01:00",
+     "quote": "dos enfermeros marcelo pereyra y ariel acevedo y una enfermera llamada andrea acosta fueron detenidos"
+    }
+   },
+   {
+    "name": "Ariel Acevedo",
+    "role": "enfermero detenido y acusado erróneamente de homicidio",
+    "evidence": {
+     "t": "01:00",
+     "quote": "dos enfermeros marcelo pereyra y ariel acevedo y una enfermera llamada andrea acosta fueron detenidos"
+    }
+   },
+   {
+    "name": "Andrea Acosta",
+    "role": "enfermera detenida y acusada de encubrimiento",
+    "evidence": {
+     "t": "01:00",
+     "quote": "dos enfermeros marcelo pereyra y ariel acevedo y una enfermera llamada andrea acosta fueron detenidos ya que se los acusaba de asesinar a pacientes en terapia intensiva"
+    }
+   },
+   {
+    "name": "Santa Gladys Lemos",
+    "role": "paciente fallecida cuya autopsia e historial clínico originaron la causa",
+    "evidence": {
+     "t": "01:32",
+     "quote": "a raíz de que una mujer que ya tenía el alta médica santa gladys lemos había fallecido"
+    }
+   },
+   {
+    "name": "Inés Massiotti",
+    "role": "abogada defensora inicial de Ariel Acevedo",
+    "evidence": {
+     "t": "05:06",
+     "quote": "apareció inés massiotti, abogada de ariel acevedo: mi cliente es consciente de sus actos, confesó plenamente ante juez, fiscal y esta defensa que lo hizo por móviles de piedad"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Libro de Emiliano Zecca sobre el caso",
+    "evidence": {
+     "t": "00:30",
+     "quote": "prácticamente todos me pasaron el contacto de emiliano zecca, que había sido el que escribe un libro sobre este caso"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtítulo transcribe 'emiliano seca' por el periodista Emiliano Zecca e 'inés mas yo te' por la abogada Inés Massiotti. Asimismo, el apellido Pereira a veces figura transcripto como 'pereyra'.",
+  "status": "resuelto",
+  "status_note": "La justicia uruguaya absolvió e indemnizó a los tres acusados al determinarse la inexistencia de pruebas de homicidio y que los decesos respondieron a causas médicas.",
+  "mentioned_people": []
+ }
+}

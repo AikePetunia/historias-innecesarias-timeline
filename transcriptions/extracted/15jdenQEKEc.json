@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "video_id": "15jdenQEKEc",
+  "video_title": "Historias Innecesarias: Cris Miró - Historia Completa",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "913c586b96ec4a5e",
+  "transcript_words": 4499,
+  "seconds": 36.1,
+  "cost_usd_list": null,
+  "input_tokens": 8448,
+  "output_tokens": 4663,
+  "extracted_at": "2026-11-26T20:23:53"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Cris Miró",
+  "category": "cultura",
+  "summary": "Nacida en Buenos Aires en 1965, Cris Miró rompió los esquemas culturales y mediáticos de la Argentina de los años noventa al convertirse en la primera vedette trans del teatro de revista comercial. Pese al constante asedio y los prejuicios de la época, construyó una presencia magnética en el espectáculo nacional. Su temprana muerte a los 33 años dejó una huella imborrable en la lucha por la visibilidad y los derechos de la comunidad trans.",
+  "start": {
+   "value": "1965-09-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "el 16 de septiembre de 1965 la familia virges recibió a su segundo bebé"
+   }
+  },
+  "end": {
+   "value": "1999-06-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "22:11",
+    "quote": "El martes primero de junio de 1999 la bedet entró en un estado de coma que los especialistas marcaron en su historia clínica como Irreversible a las 2:10 de la tarde... su corazón se detuvo."
+   }
+  },
+  "end_label": "fallecimiento",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Flores",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Cris Miró",
+    "role": "primera vedette trans de la calle Corrientes y figura televisiva",
+    "evidence": {
+     "t": "07:41",
+     "quote": "Por primera vez surgía la figura de una bedette trans cuando ni siquiera se utilizaba esa palabra para definirla."
+    }
+   },
+   {
+    "name": "Esteban Virguez",
+    "role": "hermano mayor de Cris Miró",
+    "evidence": {
+     "t": "01:30",
+     "quote": "Esteban recuerda a su hermana como lo que fue una estrella fugaz su influencia en la sociedad marcó para siempre el inconsciente colectivo argentino"
+    }
+   },
+   {
+    "name": "Lino Patalano",
+    "role": "productor teatral del Teatro Maipo que contrató a Cris Miró",
+    "evidence": {
+     "t": "05:09",
+     "quote": "A fines de ese mismo año 1995 el productor teatral Lino patalano buscaba una vuelta de tuerca para la función que presentaría en su obra de teatro de revista en el maipo"
+    }
+   },
+   {
+    "name": "Tu Sam",
+    "role": "hipnotizador que realizó una regresión a Cris Miró en televisión",
+    "evidence": {
+     "t": "02:32",
+     "quote": "debía ser parte de una sesión de regresión hipnótica que iba a estar dirigida por tusam uno de Los ilusionistas más admirados de esa época"
+    }
+   },
+   {
+    "name": "Juanito Belmonte",
+    "role": "representante y descubridor de Cris Miró",
+    "evidence": {
+     "t": "22:43",
+     "quote": "Por esos días su representante y descubridor Juanito belmonte confirmó que había muerto a causa de un agresivo cáncer"
+    }
+   },
+   {
+    "name": "Carlos Sanzol",
+    "role": "periodista y biógrafo, autor del libro sobre Cris Miró",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Los recuerdos de su hermano hicieron posible el libro hembra del periodista Carlos szol publicado en 2016"
+    }
+   },
+   {
+    "name": "Florencia de la V",
+    "role": "artista trans sucesora de Cris Miró en el teatro de revista",
+    "evidence": {
+     "t": "24:14",
+     "quote": "cuando la salud de chis miro ya la alejaba de las tablas y de la televisión su rol en el teatro fue tomado por otra joven que pisara fuerte en los medios flor de la B"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Hembra. Cris Miró: vivir y morir en un país de machos (2016)",
+    "evidence": {
+     "t": "02:01",
+     "quote": "hicieron posible el libro hembra del periodista Carlos szol publicado en 2016"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Cris Miró (Ella) (2024)",
+    "evidence": {
+     "t": "25:15",
+     "quote": "a fines de junio de 2024 en flowy TNT se extren una biopic sobre ella basada en el libro embra"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Dios los cría (1991)",
+    "evidence": {
+     "t": "12:56",
+     "quote": "En 1991 estuvo en Dios los cría bajo la dirección de Fernando Ayala."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Con pecado concebidas (1992)",
+    "evidence": {
+     "t": "13:27",
+     "quote": "En 1992 participó del unitario con pecado concebidas que transmitía canal 9"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Ley de Identidad de Género (2012)",
+    "relation": "Conquista legal para la comunidad trans argentina sancionada años después del fallecimiento de Cris Miró.",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:37",
+     "quote": "hasta que finalmente el 9 de mayo de 2012 se aprobó en la cámara de senadores la ley de identidad de género"
+    }
+   },
+   {
+    "subject": "Ley de Matrimonio Igualitario (2010)",
+    "relation": "Hito legislativo para los derechos de la diversidad sexual en Argentina previo a la ley de identidad de género.",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:05",
+     "quote": "hasta el 15 de julio de 2010 en Argentina no estaba permitido que las personas homosexuales contrajera matrimonio... se sancionó la ley de matrimonio igualitario"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe el apellido familiar como 'virges' y el apellido del periodista como 'szol', cuando corresponden a Virguez y Sanzol.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "Presidente argentino durante el ascenso a la fama de Cris Miró en 1995."
+   },
+   {
+    "name": "Susana Giménez",
+    "context": "Conductora del programa Hola Susana donde se invitó a Cris Miró."
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "Conductora televisiva en cuyos almuerzos entrevistó a Cris Miró."
+   },
+   {
+    "name": "Marcelo Tinelli",
+    "context": "Conductor de televisión con quien Cris Miró interactuó al aire."
+   },
+   {
+    "name": "Cecilia Narova",
+    "context": "Vedette principal del espectáculo Viva la revista en el Teatro Maipo."
+   }
+  ]
+ }
+}

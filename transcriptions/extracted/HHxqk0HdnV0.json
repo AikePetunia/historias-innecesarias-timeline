@@ -1,0 +1,140 @@
+{
+ "meta": {
+  "video_id": "HHxqk0HdnV0",
+  "video_title": "Historias Innecesarias: El INCENDIO de la discoteca KHEYVIS",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8525777ca2e2a0bb",
+  "transcript_words": 2624,
+  "seconds": 27.8,
+  "cost_usd_list": 0.15243240000000002,
+  "input_tokens": 59026,
+  "output_tokens": 3138,
+  "extracted_at": "2026-11-26T19:28:08"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El incendio de la discoteca Kheyvis",
+  "category": "catastrofe",
+  "summary": "En diciembre de 1993, durante una fiesta de egresados del colegio La Salle de Florida, se prendió fuego el boliche Kheyvis de Olivos. El local estaba habilitado por el municipio de Vicente López pese a tener materiales inflamables, una sola salida obstruida y una puerta de emergencia con candado, y esa noche tenía mucha más gente de la permitida. Murieron 17 jóvenes. El video sigue la larga lucha judicial de las familias, encabezada por Roberto Bonomi: primero contra dueños e inspectores municipales y después en un juicio civil contra el municipio.",
+  "start": {
+   "value": "1993-12-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:05",
+    "quote": "exactamente así fue la noche del 20 de diciembre de 1993"
+   }
+  },
+  "end": {
+   "value": "2014",
+   "precision": "año",
+   "evidence": {
+    "t": "13:44",
+    "quote": "El acuerdo final recién se alcanzó en 2014, 21 años después del incendio."
+   }
+  },
+  "end_label": "acuerdo de indemnización con el municipio",
+  "places": [
+   {
+    "name": "Discoteca Kheyvis, Av. del Libertador al 1900, Olivos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Vicente López",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Isidro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Roberto Bonomi",
+    "role": "padre de la víctima Nicolás Bonomi; organizó a las familias y fue el principal impulsor de la causa judicial",
+    "evidence": {
+     "t": "05:36",
+     "quote": "Roberto Bonomi, el padre de Nicolás, una de las víctimas."
+    }
+   },
+   {
+    "name": "Nicolás Bonomi",
+    "role": "víctima fatal del incendio",
+    "evidence": {
+     "t": "05:36",
+     "quote": "el padre de Nicolás, una de las víctimas"
+    }
+   },
+   {
+    "name": "Carlos Antillán",
+    "role": "juez en lo criminal y correccional de San Isidro; ordenó exhumar el cuerpo del dueño Fajardo",
+    "evidence": {
+     "t": "09:39",
+     "quote": "el juez en lo criminal y correccional de San Isidro, Carlos Antillán, ordenó la exumación"
+    }
+   },
+   {
+    "name": "Jorge Luis Fajardo",
+    "role": "uno de los dueños de Kheyvis; murió en el incendio tras entrar varias veces a rescatar gente",
+    "evidence": {
+     "t": "09:39",
+     "quote": "Jorge Luis Fajardo, uno de los dueños de la disco"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Testimonios de sobrevivientes en el programa de TV «Siglo XX» (1994)",
+    "evidence": {
+     "t": "07:37",
+     "quote": "En 1994, algunos testigos fueron a hablar sobre lo que vivieron al programa siglo XX."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Tragedia de República Cromañón (2004)",
+    "relation": "Tragedia posterior con las mismas condiciones (sobreaforo, materiales combustibles, salida cerrada); los familiares sostienen que si se hubiera reconocido lo de Kheyvis, Cromañón no habría pasado",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:45",
+     "quote": "Hasta que en 2004, 11 años después, Croma repitió la historia casi que punto por punto."
+    }
+   },
+   {
+    "subject": "Santiagueñazo (1993)",
+    "relation": "Estallido social del mismo año, que el video usa como contexto del clima del menemismo",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:01",
+     "quote": "tanto en La Rioja como en Santiago del Estero. De este último incluso ya hay un video en el canal."
+    }
+   },
+   {
+    "subject": "Estallido social en La Rioja (1993)",
+    "relation": "Otro estallido social de la época, citado como contexto de la crisis bajo el menemismo",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "ya se habían producido grandes estallidos sociales, tanto en La Rioja como en Santiago del Estero"
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe el nombre del boliche como «Cavis», «Kavies», «Kavis» y «Kevis»; el título dice «Kheyvis». La fecha es «la noche del 20 de diciembre de 1993» con el fuego cerca de las 3 de la mañana; no queda claro si fue la madrugada del 20 o la del 21. Que el juez se llame «Carlos Antillán» sale del subtitulado y no está confirmado. Hay cifras que no coinciden: la capacidad aparece como 150 y como entre 150 y 280 personas; los inspectores procesados son 11 en un pasaje y 12 (después 10) en otro. También hay una tensión: el video dice que entre 1999 y 2002 se dictaron penas en suspenso a dueños y funcionarios, pero después dice que la causa penal prescribió en 2006 sin justicia para ninguna muerte. «Croma» es Cromañón.",
+  "status": "impune",
+  "status_note": "Hubo penas en suspenso entre 1999 y 2002 pero nadie fue preso, y la causa penal prescribió en 2006. En lo civil, el municipio de Vicente López fue declarado responsable en 2011 y pagó indemnizaciones por un acuerdo en 2014.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Saúl Menem",
+    "context": "presidente en ese momento (el video habla del menemismo)"
+   }
+  ]
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "video_id": "cdPDrL1M1tQ",
+  "video_title": "La PÉSIMA idea de ENVIARSE por CORREO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "dc0f6111c5014ce3",
+  "transcript_words": 1163,
+  "seconds": 19.5,
+  "cost_usd_list": null,
+  "input_tokens": 4192,
+  "output_tokens": 2268,
+  "extracted_at": "2026-11-26T20:45:48"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los hombres que se enviaron a sí mismos por correo",
+  "category": "curiosidad",
+  "summary": "En la década de 1960, dos hombres decidieron enviarse por transporte de carga aérea para evitar pagar pasajes de avión. Mientras que el primero completó el viaje sin complicaciones, el segundo pasó cuatro días atrapado en una caja sufriendo deshidratación y desorientación extrema.",
+  "start": {
+   "value": "1964",
+   "precision": "año",
+   "evidence": {
+    "t": "01:00",
+    "quote": "El segundo tipo fue Bryan Robson que en 1964 había llegado a Australia a través de un plan de inmigración y no le gustó el país para nada."
+   }
+  },
+  "end": {
+   "value": "1964",
+   "precision": "año",
+   "evidence": {
+    "t": "05:06",
+    "quote": "La aerolínea que llevó la caja donde estaba metido Brian aprovechó el boom mediático y le regaló a Brian un pasaje gratis en primera clase hasta Londres."
+   }
+  },
+  "end_label": "rescate y traslado a Londres",
+  "places": [
+   {
+    "name": "Melbourne",
+    "region": "Victoria",
+    "country": "Australia",
+    "main": true
+   },
+   {
+    "name": "Sídney",
+    "region": "Nueva Gales del Sur",
+    "country": "Australia",
+    "main": false
+   },
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Brian Robson",
+    "role": "inmigrante que intentó regresar a Londres dentro de una caja de madera",
+    "evidence": {
+     "t": "01:00",
+     "quote": "El segundo tipo fue Bryan Robson que en 1964 había llegado a Australia a través de un plan de inmigración y no le gustó el país para nada y quería volverse a Londres."
+    }
+   },
+   {
+    "name": "Reg Spiers",
+    "role": "atleta australiano que se envió exitosamente por correo aéreo desde Londres a Australia",
+    "evidence": {
+     "t": "00:30",
+     "quote": "El primero en hacerlo o al menos el primero del que hay registro es Reg Spiers, un atleta australiano que en 1960 decidió enviarse desde Londres a Australia por correo."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "En [02:33] el subtitulado automático dice 'smartphone hasta Sydney', deformando probablemente 'Melbourne'. Por otra parte, históricamente el periplo de Brian Robson ocurrió en 1965, aunque el video menciona 1964 como su año de llegada a Australia.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

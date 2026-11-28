@@ -1,0 +1,293 @@
+{
+ "meta": {
+  "video_id": "-pdLDLVPxz0",
+  "video_title": "Historias Innecesarias: La desaparición de Martita Stutz - Crimen sin resolver",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "bfa4a153d86e7678",
+  "transcript_words": 2320,
+  "seconds": 41.6,
+  "cost_usd_list": 0.1855404,
+  "input_tokens": 58362,
+  "output_tokens": 5059,
+  "extracted_at": "2026-11-26T11:44:42"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La desaparición de Martita Stutz",
+  "category": "crimen",
+  "summary": "En noviembre de 1938, Martita Stutz, una nena de 9 años, salió a comprar la revista Billiken al quiosco de su cuadra en el barrio San Martín de Córdoba y no volvió. La búsqueda movilizó a la policía, al ejército, a videntes y a perros rastreadores, con testigos contradictorios, detenidos torturados y un sospechoso muerto a golpes en la comisaría. El caso terminó en un proceso judicial contra Antonio Suárez Zabala, conocido como el «Vampiro de Córdoba», y en un escándalo político para el gobierno de Amadeo Sabattini.",
+  "start": {
+   "value": "1938-11-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "19 de noviembre de 1938."
+   }
+  },
+  "end": {
+   "value": "1943-01",
+   "precision": "mes",
+   "evidence": {
+    "t": "12:13",
+    "quote": "En enero de 1943, la Cámara del Crimen se dividió."
+   }
+  },
+  "end_label": "fallo de la Cámara del Crimen que revoca la condena",
+  "places": [
+   {
+    "name": "Barrio San Martín, calle José María Galán",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Camino a Pajas Blancas",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Pasaje Rioja (casa de los Barrientos, cerca de la cancha de Belgrano)",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hornos de ladrillos de La Calera",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Río Primero (Suquía), barrancas y cañada",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Chile",
+    "region": "",
+    "country": "Chile",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Marta Ofelia Stutz",
+    "role": "víctima, nena de 9 años desaparecida",
+    "evidence": {
+     "t": "01:00",
+     "quote": "llamaba Martita Ofelia Stutz."
+    }
+   },
+   {
+    "name": "Arnoldo Stutz",
+    "role": "padre de la víctima, oficinista",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Su padre, Arnoldo, era un oficinista de ascendencia suiza"
+    }
+   },
+   {
+    "name": "María Lola Eudora Ceballos",
+    "role": "madre de la víctima, última familiar que la vio",
+    "evidence": {
+     "t": "01:00",
+     "quote": "su madre, María Lola Eudora Ceballos, era ama de casa."
+    }
+   },
+   {
+    "name": "Manuel Cardoso",
+    "role": "quiosquero que le vendió la revista, testigo",
+    "evidence": {
+     "t": "02:01",
+     "quote": "El quiosquero, Manuel Cardoso, dijo que le había vendido la revista"
+    }
+   },
+   {
+    "name": "Domingo Flores",
+    "role": "testigo, peón de Obras Sanitarias que la vio con una mujer rubia",
+    "evidence": {
+     "t": "04:31",
+     "quote": "Domingo Flores, un peón de obras sanitarias, había visto a Martita alejándose de la mano de una mujer rubia"
+    }
+   },
+   {
+    "name": "Hugo Jiménez",
+    "role": "testigo de 7 años, vio a una nena parecida en un coche verde",
+    "evidence": {
+     "t": "05:02",
+     "quote": "Hugo Jiménez, un niño de 7 años, y Antonio Cobos, de 12"
+    }
+   },
+   {
+    "name": "Antonio Cobos",
+    "role": "testigo de 12 años, vio a una nena parecida en un coche verde",
+    "evidence": {
+     "t": "05:02",
+     "quote": "Antonio Cobos, de 12, se presentaron para contar"
+    }
+   },
+   {
+    "name": "Domingo Sabatino",
+    "role": "conductor del coche verde detenido y liberado",
+    "evidence": {
+     "t": "05:33",
+     "quote": "resultó ser un hombre llamado Domingo Sabatino"
+    }
+   },
+   {
+    "name": "José Bautista Barrientos",
+    "role": "conductor de tranvías acusado de complicidad; confesó bajo tortura",
+    "evidence": {
+     "t": "06:04",
+     "quote": "el conductor de tranvías llamado José Bautista Barrientos"
+    }
+   },
+   {
+    "name": "Humberto Bidoni",
+    "role": "vecino dueño de un horno de ladrillos, muerto a golpes en el interrogatorio policial",
+    "evidence": {
+     "t": "07:05",
+     "quote": "un vecino llamado Humberto Bidoni, quien era propietario de un horno de ladrillos"
+    }
+   },
+   {
+    "name": "Argentino Auster",
+    "role": "jefe de policía de Córdoba a cargo de la búsqueda; tuvo que renunciar",
+    "evidence": {
+     "t": "07:37",
+     "quote": "El jefe de policía Argentino Auster"
+    }
+   },
+   {
+    "name": "Guenzel Aguachaval",
+    "role": "juez de instrucción de la causa (nombre dudoso)",
+    "evidence": {
+     "t": "08:07",
+     "quote": "el juez de instrucción Guenzel Aguachaval, aumentaron la búsqueda."
+    }
+   },
+   {
+    "name": "Lucio Berto",
+    "role": "adivino y astrólogo contratado por el juzgado",
+    "evidence": {
+     "t": "08:07",
+     "quote": "el adivino y astrólogo Lucio Berto"
+    }
+   },
+   {
+    "name": "Finocchieto",
+    "role": "comisario de la Policía Federal que reforzó la investigación",
+    "evidence": {
+     "t": "08:07",
+     "quote": "comisarios Finocchieto y Biancarlos."
+    }
+   },
+   {
+    "name": "Biancarlos",
+    "role": "comisario de la Policía Federal que reforzó la investigación; había atrapado al Pibe Cabeza",
+    "evidence": {
+     "t": "08:37",
+     "quote": "Este último era conocido por haber atrapado al Pibe Cabeza"
+    }
+   },
+   {
+    "name": "Amadeo Sabattini",
+    "role": "gobernador de Córdoba; le pidió ayuda al presidente y su gobierno quedó señalado por el caso",
+    "evidence": {
+     "t": "08:37",
+     "quote": "el gobernador Amadeo Sabattini le pidió al presidente Roberto Ortiz que resolviera el caso"
+    }
+   },
+   {
+    "name": "Antonio Suárez Zabala",
+    "role": "principal acusado, apodado el Vampiro de Córdoba; condenado en primera instancia y absuelto por la Cámara",
+    "evidence": {
+     "t": "09:08",
+     "quote": "Antonio Suárez Zabala, apodado como el Vampiro de Córdoba"
+    }
+   },
+   {
+    "name": "Deodoro Roca",
+    "role": "abogado defensor de Suárez Zabala, agredido por la multitud",
+    "evidence": {
+     "t": "11:43",
+     "quote": "Hasta su abogado, uno de los más importantes, Diodoro Roca, fue atacado por defenderlo."
+    }
+   },
+   {
+    "name": "Antonio de la Rúa",
+    "role": "vocal de la Cámara del Crimen que votó por la culpabilidad",
+    "evidence": {
+     "t": "12:44",
+     "quote": "vocal Antonio de la Rúa consideró culpable a Suárez Zabala"
+    }
+   },
+   {
+    "name": "Alfredo Vélez Mariconde",
+    "role": "camarista que votó por revocar la condena",
+    "evidence": {
+     "t": "12:44",
+     "quote": "los otros dos camaristas, Alfredo Vélez Mariconde y Jorge Díaz"
+    }
+   },
+   {
+    "name": "Jorge Díaz",
+    "role": "camarista que votó por revocar la condena",
+    "evidence": {
+     "t": "12:44",
+     "quote": "Alfredo Vélez Mariconde y Jorge Díaz, afirmaron que las pruebas no eran suficientes"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Secuestro y asesinato de Eugenio Pereyra Iraola (1938)",
+    "relation": "Fue el antecedente que hizo pensar en un secuestro extorsivo, hipótesis que se descartó porque nunca pidieron rescate por Martita.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:31",
+     "quote": "volvió a la mente de los argentinos el caso del el Eugenio Pereira Iraola, de apenas 2 años de edad"
+    }
+   },
+   {
+    "subject": "Pibe Cabeza (asaltante de la década de 1930)",
+    "relation": "Al comisario federal que se sumó a la búsqueda se lo conocía por haber atrapado a este asaltante.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:37",
+     "quote": "atrapado al Pibe Cabeza, un asaltante reconocido de la década de 1930."
+    }
+   },
+   {
+    "subject": "Suicidio de Alfonsina Storni (1938)",
+    "relation": "Era la noticia que dominaba los diarios en los días en que desapareció Martita.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "todos hablaban del suicidio de la escritora Alfonsina Storni"
+    }
+   }
+  ],
+  "doubts": "El nombre del juez de instrucción («Guenzel Aguachaval») y el pasaje «el juez Zavalo se elevó la causa» se entienden mal en la transcripción; puede ser el mismo juez con un nombre deformado. Los apellidos de los comisarios federales («Finocchieto», «Biancarlos») pueden estar mal transcriptos. El video escribe tanto «Zabala» como «Zavala». Corregí «Diodoro Roca» por Deodoro Roca, el abogado cordobés. No queda claro de qué año es el 19 de diciembre del intento de linchamiento. El video dice que Suárez Zabala estuvo cinco años preso, pero entre fines de 1938 y enero de 1943 pasaron unos cuatro. Pone a Argentino Auster como futuro gobernador peronista; no lo verifiqué. Ubica la desaparición en el contexto del «comienzo de la Segunda Guerra Mundial», aunque la guerra empezó en 1939.",
+  "status": "impune",
+  "status_note": "Suárez Zabala recibió 17 años en primera instancia, pero en enero de 1943 la Cámara lo absolvió por dos votos a uno. Martita nunca apareció.",
+  "mentioned_people": [
+   {
+    "name": "Roberto M. Ortiz",
+    "context": "presidente de la Nación en ese momento"
+   },
+   {
+    "name": "Alfonsina Storni",
+    "context": "escritora cuyo suicidio ocupaba las tapas en esos días"
+   },
+   {
+    "name": "Francisco Suárez Zabala",
+    "context": "hermano del acusado, farmacéutico inventor del Geniol"
+   }
+  ]
+ }
+}

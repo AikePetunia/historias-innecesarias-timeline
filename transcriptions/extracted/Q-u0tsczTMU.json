@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "video_id": "Q-u0tsczTMU",
+  "video_title": "Historias Innecesarias: El PEOR error de los ROLLING STONES (Altamont)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "812275d296135401",
+  "transcript_words": 1999,
+  "seconds": 24.1,
+  "cost_usd_list": null,
+  "input_tokens": 5569,
+  "output_tokens": 3210,
+  "extracted_at": "2026-11-26T20:45:54"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Festival de Altamont",
+  "category": "crimen",
+  "summary": "En diciembre de 1969, los Rolling Stones organizaron un masivo festival gratuito en un circuito de carreras de California para cerrar su gira por Estados Unidos. La pésima organización y la contratación de los Hells Angels como cuerpo de seguridad derivaron en constantes hechos de violencia que culminaron con el apuñalamiento fatal de un joven espectador.",
+  "start": {
+   "value": "1969-12-06",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:39",
+    "quote": "El festival se iba a realizar el 6 de diciembre y recién se dio a conocer al público el lugar el 4 de diciembre."
+   }
+  },
+  "end": {
+   "value": "2005-05-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:13",
+    "quote": "El 25 de mayo de 2005 se anunció el cierre oficial de la investigación."
+   }
+  },
+  "end_label": "cierre definitivo de la investigación",
+  "places": [
+   {
+    "name": "Altamont Raceway Park",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Mick Jagger",
+    "role": "vocalista de The Rolling Stones y organizador del festival",
+    "evidence": {
+     "t": "03:09",
+     "quote": "En una conferencia de prensa, Mick Jager anunció que iban a dar un concierto gratuito el 6 de diciembre."
+    }
+   },
+   {
+    "name": "Meredith Hunter",
+    "role": "joven de 18 años asesinado a puñaladas por los Hells Angels frente al escenario",
+    "evidence": {
+     "t": "08:10",
+     "quote": "Entre el público estaba Meredit Hunter, un chico de 18 años que supuestamente estaba un tanto pasado de metanfetaminas."
+    }
+   },
+   {
+    "name": "Alan Passaro",
+    "role": "miembro de los Hells Angels que apuñaló a Meredith Hunter",
+    "evidence": {
+     "t": "10:13",
+     "quote": "Alan Pasar efectivamente fue detenido por apuñalar a Hunter. Fue juzgado en 1972, pero luego fue absuelto, ya que se determinó que actuó en defensa propia."
+    }
+   },
+   {
+    "name": "Marty Balin",
+    "role": "vocalista de Jefferson Airplane golpeado en el escenario por un miembro de los Hells Angels",
+    "evidence": {
+     "t": "06:45",
+     "quote": "Incluso Merty Bailey, el vocalista de Jefferson Airplane, una de las bandas que formaba parte del festival, fue noqueado por uno de ellos mientras intentaba parar una pelea."
+    }
+   },
+   {
+    "name": "Ken Kesey",
+    "role": "escritor que introdujo a los Hells Angels en la escena contracultural y pacifista",
+    "evidence": {
+     "t": "04:42",
+     "quote": "empezaron a aparecer en la cena de los 60 gracias al escritor Ken Keisy, un gurú del LCD."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Gimme Shelter (1970)",
+    "evidence": {
+     "t": "09:43",
+     "quote": "lo documentaron todo en una película que se llama Gimmy Shelter."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Festival de Woodstock (1969)",
+    "relation": "Festival masivo y pacífico celebrado meses antes, cuyo espíritu de convivencia los Rolling Stones buscaron emular en Altamont.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:02",
+     "quote": "Y a los pocos días se lleva a cabo un festival icono de la misma cultura, Woodstock."
+    }
+   },
+   {
+    "subject": "Crímenes de la familia Manson (1969)",
+    "relation": "Serie de asesinatos cometidos poco antes del festival que habían quebrado la percepción social positiva sobre el movimiento hippie.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:31",
+     "quote": "Por un lado, la familia, la secta de Charles Manson, comete sus atroces crímenes, llevando el sueño hippi a un lado completamente oscuro."
+    }
+   },
+   {
+    "subject": "Monterey Pop Festival (1967)",
+    "relation": "Primer gran festival multitudinario contracultural que inició la era que concluiría trágicamente en Altamont.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:09",
+     "quote": "Todo había empezado en 1967 con el Monterrey Pop Festival."
+    }
+   },
+   {
+    "subject": "Festival de Woodstock 1999",
+    "relation": "Edición conmemorativa de Woodstock mencionada como ejemplo de los desastres y caos provocados en posteriores intentos de réplica.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:07",
+     "quote": "La última vez fue en 1999 y fue literalmente un caos, incendios, violaciones y robos."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe nombres con errores fonéticos corregidos en el JSON: 'Mick Jager/Mixer/Mick Zagger' (Mick Jagger), 'Merty Bailey' (Marty Balin), 'Alan Pasar' (Alan Passaro), 'Ken Keisy' (Ken Kesey) y 'Gimmy Shelter' (Gimme Shelter).",
+  "status": "impune",
+  "status_note": "Alan Passaro fue absuelto en 1972 tras alegar defensa propia y la reapertura de la causa concluyó en 2005 sin condenados.",
+  "mentioned_people": [
+   {
+    "name": "Charles Manson",
+    "context": "Líder sectario cuyos crímenes quebraron el ideal de la cultura hippie en 1969."
+   },
+   {
+    "name": "Neil Armstrong",
+    "context": "Astronauta mencionado como hito del año 1969 al pisar la Luna."
+   },
+   {
+    "name": "Brian Jones",
+    "context": "Miembro fundador de The Rolling Stones fallecido meses antes del festival."
+   },
+   {
+    "name": "Hunter S. Thompson",
+    "context": "Periodista y escritor que investigaba y redactaba un libro sobre los Hells Angels."
+   },
+   {
+    "name": "Janis Joplin",
+    "context": "Cantante mencionada entre los principales artistas que formaron parte de Woodstock."
+   },
+   {
+    "name": "Jimi Hendrix",
+    "context": "Músico mencionado entre los artistas destacados presentes en Woodstock."
+   }
+  ]
+ }
+}

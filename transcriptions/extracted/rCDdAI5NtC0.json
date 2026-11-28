@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "video_id": "rCDdAI5NtC0",
+  "video_title": "Historias Innecesarias: Los OVNIS de CHASCOMUS",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4e8e7c4956e7d33f",
+  "transcript_words": 1771,
+  "seconds": 26.4,
+  "cost_usd_list": null,
+  "input_tokens": 5114,
+  "output_tokens": 3124,
+  "extracted_at": "2026-11-26T20:24:06"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los OVNIs de Chascomús",
+  "category": "curiosidad",
+  "summary": "En agosto de 1973, un hombre que afirmaba tener contacto con extraterrestres anunció por televisión que cincuenta naves espaciales aterrizarían en Chascomús. El frenesí mediático movilizó a una multitud hasta la laguna para presenciar un contacto alienígena que terminó en decepción generalizada.",
+  "start": {
+   "value": "1973-08-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:05",
+    "quote": "ese sábado 25 de agosto cuando una multitud se acercó a la laguna para esperarlos."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Laguna de Chascomús",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estudios de Canal 13",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Francisco García",
+    "role": "ufólogo que convocó a la multitud anunciando el descenso de ovnis",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Francisco García un uruguayo del cual no se tenía mucha información pero que solía ser entrevistado en el programa teleshow de Canal 13 bajo el título de investigador de ovnis."
+    }
+   },
+   {
+    "name": "Víctor Sueiro",
+    "role": "conductor del programa televisivo Teleshow",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Los conductores del programa Víctor sueiro y José Deer no sabían cómo reaccionar ni qué decir."
+    }
+   },
+   {
+    "name": "José de Zer",
+    "role": "conductor y movilero del programa Teleshow",
+    "evidence": {
+     "t": "00:30",
+     "quote": "José Deer años después sería el notero de excelencia en cualquier tema que involucrara duendes en anitos verdes ovnis y al cerro uritorco."
+    }
+   },
+   {
+    "name": "José María Castedo",
+    "role": "conductor radial que realizó una recreación ficticia de una invasión ovni en Chascomús en 1998",
+    "evidence": {
+     "t": "06:10",
+     "quote": "En 1998 en un programa de radio el conductor José María castedo ficcionalizó la caída de un ovni."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Che, OVNI (1968)",
+    "evidence": {
+     "t": "02:35",
+     "quote": "Eso incluso inspiró la película Che ovni sin embargo al final resultó ser un fraude una leyenda urbana."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Invasores: historias reales de extraterrestres en la Argentina",
+    "evidence": {
+     "t": "05:08",
+     "quote": "Hay una excelente investigación hecha por Alejandro agostinelli en el libro Invasores historias reales de extraterrestres en la Argentina."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso de la familia Vidal (1968)",
+    "relation": "Supuesta abducción y teletransportación desde Chascomús hacia México que cimentó la fama ufológica de la zona.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:03",
+     "quote": "Chascomú ya tenía cierta fama porque En 1968 la familia Vidal que viajaba desde ahí H tpu fue Supuestamente teletransportada México Df."
+    }
+   },
+   {
+    "subject": "Falso aterrizaje OVNI de Casimiro de Abreu (1980)",
+    "relation": "Caso análogo en Brasil donde un autoproclamado emisario prometió la llegada de naves espaciales convocando a miles de personas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:08",
+     "quote": "El 8 de marzo de 1980 algo parecido pasó en Brasil cuando un hombre llamado edilicio Barbosa dijo que una nave espacial de Júpiter aterrizara en Casimiro de Abreu."
+    }
+   },
+   {
+    "subject": "Transmisión radial de La guerra de los mundos (1938)",
+    "relation": "Emisión de Orson Welles homenajeada en 1998 por una radio local de Chascomús, desatando pánico en la ciudad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:46",
+     "quote": "Había sido hecha para conmemorar los 60 años de la Guerra de los mundos de orson Wells."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe erróneamente 'José Deer' en lugar de José de Zer. El interlocutor entrerriano que debatió en vivo solo es mencionado con su apellido Martínez.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Alejandro Agostinelli",
+    "context": "Periodista e investigador citado por su libro sobre el caso."
+   },
+   {
+    "name": "Orson Welles",
+    "context": "Director y actor citado por el aniversario de su transmisión de La guerra de los mundos."
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "context": "Expresidente argentino mencionado en relación a su ciudad natal, Chascomús."
+   }
+  ]
+ }
+}

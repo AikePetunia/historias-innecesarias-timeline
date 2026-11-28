@@ -1,0 +1,435 @@
+[
+ {
+  "a": "e21aLVxgIa4",
+  "b": "g_1e77pJZGA",
+  "why": "Cabezas fotografió a Yabrán y fue asesinado; Yabrán, señalado como quien ordenó el crimen, es el protagonista de las dudas sobre si realmente murió."
+ },
+ {
+  "a": "Ya1WeNu5LZg",
+  "b": "maTuFiH54jo",
+  "why": "Fernando Burlando fue abogado querellante de familiares de las víctimas del cuádruple crimen de La Plata, y antes había defendido a Alfredo Pesquera en el juicio por la muerte de Rodrigo Bueno."
+ },
+ {
+  "a": "Ya1WeNu5LZg",
+  "b": "iojI9ZbbIE8",
+  "why": "Fernando Burlando representó a familiares de las víctimas del cuádruple crimen y años después defendió a Adrián Conci en la causa Time Warp."
+ },
+ {
+  "a": "UdR6h4IBJwY",
+  "b": "iojI9ZbbIE8",
+  "why": "Fernando Burlando defendió a Adrián Conci en la causa Time Warp y años después representó como querellante a la familia de Cecilia."
+ },
+ {
+  "a": "1bGiIEoRjfo",
+  "b": "ywU-LmdNZPM",
+  "why": "El juez de garantías de Pilar Nicolás Ceballos sobreseyó a Jorge Neuss por su muerte y, años antes, había dictado la falta de mérito inicial de Karen Klein."
+ },
+ {
+  "a": "jMCWYz5Hnd8",
+  "b": "ks_rJF0MmOI",
+  "why": "El forense Osvaldo Raffo analizó la conducta de Francisco Laureana y, décadas después, fue perito de la defensa de Macarrón en el caso Dalmasso."
+ },
+ {
+  "a": "UdR6h4IBJwY",
+  "b": "nRlk07qeb20",
+  "why": "Miguel Ángel Pierri defendió a Julio César Grassi y años después fue abogado de la familia de Cecilia."
+ },
+ {
+  "a": "bKm_tDgxwM4",
+  "b": "nRlk07qeb20",
+  "why": "El repaso sobre los abusos en la Iglesia menciona al sacerdote Julio César Grassi, fundador de Felices los Niños y condenado por abuso de menores; ese caso tiene su propio video."
+ },
+ {
+  "a": "GZCtwtknb1E",
+  "b": "NwKWAH14V6M",
+  "why": "El abogado Ernesto González representó a la familia Schaerer como querellante y defendió a Luis Menocchio."
+ },
+ {
+  "a": "rTW-IAQxu9U",
+  "b": "rlwQaZyVjl8",
+  "why": "El juez Luis Cevasco intervino en la causa por la muerte de Jimena Hernández y en la del ingeniero Horacio Santos."
+ },
+ {
+  "a": "Ds_4285beVQ",
+  "b": "_KUMgrOu08Q",
+  "why": "José de Zer cubrió para Nuevediario la búsqueda de Cecilia Giubileo, incluso bajo amenazas de muerte.",
+  "evidence": [
+   {
+    "in": "Ds_4285beVQ",
+    "quote": "el movilero encargado de cubrir los primeros días del perturbador caso de la desaparición de la doctora Cecilia Giubileo"
+   }
+  ]
+ },
+ {
+  "a": "SvoIFswooKA",
+  "b": "nRJ4mmJKgC0",
+  "why": "Son dos videos sobre el mismo hecho: la caída del helicóptero en la que murió Carlos Menem Jr."
+ },
+ {
+  "a": "-UGoGwH8s4Q",
+  "b": "XG0FfCIsX9M",
+  "why": "La guerra de Malvinas la lanzó la dictadura, y el repaso de ese régimen también la incluye.",
+  "evidence": [
+   {
+    "in": "XG0FfCIsX9M",
+    "quote": "La guerra de Malvinas. Si quieren venir, que vengan. Les presentaremos batalla."
+   }
+  ]
+ },
+ {
+  "a": "3383AB6Fbz0",
+  "b": "X7N3s3XNcb8",
+  "why": "El estudio fraudulento de Andrew Wakefield de 1998, que vinculó la vacuna triple viral con el autismo, alimentó el movimiento antivacunas que está detrás del regreso del sarampión."
+ },
+ {
+  "a": "DQOlFsIrPMI",
+  "b": "lGAYMzWyIMo",
+  "why": "Carlos Juan Finlay identificó a los mosquitos como transmisores: de la fiebre amarilla, que provocó la epidemia de 1871, y del grupo de insectos del que habla el video sobre mosquitos."
+ },
+ {
+  "a": "SagIuvaJKio",
+  "b": "si9s6jzrrJI",
+  "why": "Osama bin Laden: al líder de Al Qaeda se le atribuye haber llevado los ataques suicidas, como el de Beirut, a escala global, y haber aprobado y supervisado los atentados del 11 de septiembre."
+ },
+ {
+  "a": "5B1PdCWUR6c",
+  "b": "XG0FfCIsX9M",
+  "why": "Jorge Rafael Videla encabezó la dictadura y fue condenado por crímenes de lesa humanidad, los mismos por los que se persigue a los represores prófugos."
+ },
+ {
+  "a": "4_B98auIULs",
+  "b": "QDhoZLgAw2U",
+  "why": "Josef Mengele hizo experimentos con gemelos en Auschwitz y después se refugió un tiempo en la Argentina."
+ },
+ {
+  "a": "-oGHg04dQkU",
+  "b": "NsK2l755Ff8",
+  "why": "Presos, Carlos Carrascosa (caso García Belsunce) y José Arce (condenado por el crimen de Rosana Galliano) coincidieron en el mismo penal."
+ },
+ {
+  "a": "l1JZ9a_obUs",
+  "b": "ySvikZmmtQs",
+  "why": "En la cárcel, Jorge Pedraza, uno de los cabecillas de los Doce Apóstoles, protegió a Ricardo Barreda."
+ },
+ {
+  "a": "3VfqBq4CaF4",
+  "b": "jCARX3hKCyU",
+  "why": "Roberto Carmona estaba preso en el penal de San Martín durante el motín y su custodia logró resguardarlo antes de que todo se saliera de control.",
+  "evidence": [
+   {
+    "in": "3VfqBq4CaF4",
+    "quote": "Carmona logró ser resguardado por su propia seguridad antes de que todo se saliera de control"
+   }
+  ]
+ },
+ {
+  "a": "SagIuvaJKio",
+  "b": "unQokaVMWGw",
+  "why": "A Baba Vanga se le atribuye como acierto una predicción de ataques contra estadounidenses que se relacionó con el 11 de septiembre."
+ },
+ {
+  "a": "1MB_GwRX8w4",
+  "b": "_3n54puJ-RI",
+  "why": "Los restos del Titanic, hundido en 1912, aparecen entre los naufragios del fondo marino."
+ },
+ {
+  "a": "bAuA6UEa05w",
+  "b": "lJtN57dnHGc",
+  "why": "Ricardo Fort y Juan Castro tuvieron una relación de seis meses."
+ },
+ {
+  "a": "Ds_4285beVQ",
+  "b": "jCARX3hKCyU",
+  "why": "José de Zer entrevistó en la cárcel al asesino Roberto Carmona.",
+  "evidence": [
+   {
+    "in": "Ds_4285beVQ",
+    "quote": "entrevistó a Roberto Carmona, asesino"
+   }
+  ]
+ },
+ {
+  "a": "2CBCqwn2w64",
+  "b": "Ds_4285beVQ",
+  "why": "José de Zer cubrió la detención del Clan Puccio y entrevistó a Federico Puccio.",
+  "evidence": [
+   {
+    "in": "Ds_4285beVQ",
+    "quote": "señor Federico Pipo en el día de ayer dos de sus hermanos Alberto y Esteban más un primo hermano suyo"
+   }
+  ]
+ },
+ {
+  "a": "nRlk07qeb20",
+  "b": "ouhWSkbWCbo",
+  "why": "Julio César Grassi y Fernando Farré comparten en la cárcel de Campana el pabellón de presos de alto perfil.",
+  "evidence": [
+   {
+    "in": "nRlk07qeb20",
+    "quote": "Donde también se encuentra la Hiena Barrios y Fernando Farré"
+   },
+   {
+    "in": "ouhWSkbWCbo",
+    "quote": "ahí comparte pabellón entre otros con el sacerdote julio césar grassi"
+   }
+  ]
+ },
+ {
+  "a": "NUvNRzRLPaU",
+  "b": "SagIuvaJKio",
+  "why": "Una psicografía de Parravicini de 1939 se interpretó después como una predicción del ataque a las Torres Gemelas."
+ },
+ {
+  "a": "OVHUngFBy0c",
+  "b": "eMk1Jr2jeXM",
+  "why": "Luis «El Gordo» Valor, líder de la Superbanda, intentó ejecutar al Malevo Ferreyra en Tucumán.",
+  "evidence": [
+   {
+    "in": "eMk1Jr2jeXM",
+    "quote": "El Gordo Valor viajó a Tucumán para intentar matar al Malevo Ferreyra"
+   }
+  ]
+ },
+ {
+  "a": "GZCtwtknb1E",
+  "b": "eMk1Jr2jeXM",
+  "why": "Rodolfo Lohrmann, líder de la banda que secuestró a Cristian Schaerer, había estado vinculado en sus inicios a la Superbanda de Luis Valor.",
+  "evidence": [
+   {
+    "in": "eMk1Jr2jeXM",
+    "quote": "La superbanda tuvo mucho vínculo con el Ruso Lohrmann"
+   }
+  ]
+ },
+ {
+  "a": "_3n54puJ-RI",
+  "b": "Z22oPkE9rmQ",
+  "why": "Charles Joughin, jefe de panaderos del Titanic, sobrevivió al hundimiento de 1912.",
+  "evidence": [
+   {
+    "in": "_3n54puJ-RI",
+    "quote": "aquella fatídica noche de abril de 1912"
+   },
+   {
+    "in": "Z22oPkE9rmQ",
+    "quote": "en aquel fatídico 14 de abril de 1912 cuando el barco chocó"
+   }
+  ]
+ },
+ {
+  "a": "_3n54puJ-RI",
+  "b": "zyaysOcaHFw",
+  "why": "Son dos videos sobre el mismo naufragio de 1912: el desastre completo y las historias de huérfanos y perros que iban a bordo.",
+  "evidence": [
+   {
+    "in": "_3n54puJ-RI",
+    "quote": "aquella fatídica noche de abril de 1912"
+   },
+   {
+    "in": "zyaysOcaHFw",
+    "quote": "rápidamente los apodaron como los huérfanos del titanic"
+   }
+  ]
+ },
+ {
+  "a": "4_B98auIULs",
+  "b": "CR4CWIhMiUg",
+  "why": "El cuadro que apareció en Mar del Plata en 2025 está ligado a la huida de nazis a la Argentina después de la guerra.",
+  "evidence": [
+   {
+    "in": "CR4CWIhMiUg",
+    "quote": "Frederich Catgins llegó a Argentina. tenía 44 años, una fortuna de origen criminal y un cuadro del siglo XVIII"
+   }
+  ]
+ },
+ {
+  "a": "RSvZXltcUfc",
+  "b": "XG0FfCIsX9M",
+  "kind": "contexto",
+  "title": "el modelo económico",
+  "why": "El video sobre la crisis de 2001 empieza la historia en el modelo económico que arrancó con la dictadura."
+ },
+ {
+  "a": "AEwM1LcVoB4",
+  "b": "WpYFuuj64hw",
+  "evidence": [
+   {
+    "in": "AEwM1LcVoB4",
+    "quote": "Desde ese día se cambiaron todos los protocolos ante una toma de rehenes."
+   },
+   {
+    "in": "WpYFuuj64hw",
+    "quote": "la policía no ingresa hasta no saber que de un solo golpe pueden garantizar la seguridad de todos los rehenes"
+   }
+  ]
+ },
+ {
+  "a": "jMCWYz5Hnd8",
+  "b": "n6Ap_sUKYYw",
+  "evidence": [
+   {
+    "in": "jMCWYz5Hnd8",
+    "quote": "osvaldo raffo a uno de los peritos forenses más importantes de nuestro país"
+   },
+   {
+    "in": "n6Ap_sUKYYw",
+    "quote": "al perito Osvaldo Rafo, que examinó unas 25 veces a Robledo"
+   }
+  ]
+ },
+ {
+  "a": "2CBCqwn2w64",
+  "b": "Vmv5n_lcBCA",
+  "why": "En la cárcel, Sergio Schoklender armó un centro universitario con un Puccio: el video de los Schoklender nombra a Alejandro y el del clan, a Arquímedes.",
+  "evidence": [
+   {
+    "in": "Vmv5n_lcBCA",
+    "quote": "sergio fundó el centro universitario de devoto junto a alejandro puig"
+   },
+   {
+    "in": "2CBCqwn2w64",
+    "quote": "en la cárcel conoció a sergio schoklender y formaron un centro universitario"
+   }
+  ]
+ },
+ {
+  "a": "-UGoGwH8s4Q",
+  "b": "ojQFM2tP5j0",
+  "evidence": [
+   {
+    "in": "-UGoGwH8s4Q",
+    "quote": "En Argentina gobernaba Leopoldo Fortunato Galtieri"
+   },
+   {
+    "in": "ojQFM2tP5j0",
+    "quote": "El decreto que dio origen al fondo patriótico llevaba la firma de Leopoldo Galtieri"
+   }
+  ]
+ },
+ {
+  "a": "ySvikZmmtQs",
+  "b": "zXkl5w53piQ",
+  "evidence": [
+   {
+    "in": "ySvikZmmtQs",
+    "quote": "marcelo popo brandán juárez uno de los líderes de este grupo de 12"
+   },
+   {
+    "in": "zXkl5w53piQ",
+    "quote": "marcelo brandán juárez el líder de la banda"
+   }
+  ]
+ },
+ {
+  "a": "mzStMtF-KgI",
+  "b": "rWYWEayZeRE",
+  "evidence": [
+   {
+    "in": "mzStMtF-KgI",
+    "quote": "Luego llegó el turno de la casa de Carlos Juárez"
+   },
+   {
+    "in": "rWYWEayZeRE",
+    "quote": "un poder político conformado por Carlos Arturo Juárez"
+   }
+  ]
+ },
+ {
+  "a": "C_e0RUYQSZo",
+  "b": "Uq0PUlMrJnk",
+  "evidence": [
+   {
+    "in": "C_e0RUYQSZo",
+    "quote": "james randi reveló el fraude en el programa de johnnie carson en televisión nacional"
+   },
+   {
+    "in": "Uq0PUlMrJnk",
+    "quote": "El caso de Peter Popov, un telepredicador y curandero"
+   }
+  ]
+ },
+ {
+  "a": "5xwT0HuOpdI",
+  "b": "leeoTb1hKxI",
+  "evidence": [
+   {
+    "in": "leeoTb1hKxI",
+    "quote": "Susana Trimarco, madre de Marita Verón"
+   }
+  ]
+ },
+ {
+  "a": "MYzrQBHe07I",
+  "b": "wmczCd_3xUU",
+  "evidence": [
+   {
+    "in": "MYzrQBHe07I",
+    "quote": "Uno de esos reyes de la noche era, por ejemplo, Poli Armentano"
+   }
+  ]
+ },
+ {
+  "a": "eMk1Jr2jeXM",
+  "b": "n6Ap_sUKYYw",
+  "evidence": [
+   {
+    "in": "eMk1Jr2jeXM",
+    "quote": "el gordo valor con lucía robledo puch en 1975 en la cárcel de olmos"
+   }
+  ]
+ },
+ {
+  "a": "1iPX0wTLDvI",
+  "b": "HUR_LwnEasU",
+  "evidence": [
+   {
+    "in": "HUR_LwnEasU",
+    "quote": "su perito de parte Mariano castex"
+   }
+  ]
+ },
+ {
+  "a": "SagIuvaJKio",
+  "b": "jD0Uk5dZaJY",
+  "evidence": [
+   {
+    "in": "SagIuvaJKio",
+    "quote": "El 11 de septiembre de 2001 amaneció como cualquier otro martes en Nueva York"
+   },
+   {
+    "in": "jD0Uk5dZaJY",
+    "quote": "hace tan sólo un mes se había llevado a cabo el atentado a las torres gemelas"
+   }
+  ]
+ },
+ {
+  "a": "XG0FfCIsX9M",
+  "b": "CArC7YtRwFs",
+  "evidence": [
+   {
+    "in": "CArC7YtRwFs",
+    "quote": "Julio López era uno más de los tantos desaparecidos por la dictadura militar"
+   }
+  ]
+ },
+ {
+  "a": "RSvZXltcUfc",
+  "b": "y9xwMcoZyoM",
+  "evidence": [
+   {
+    "in": "RSvZXltcUfc",
+    "quote": "la Asamblea votó a Eduardo Dualde como nuevo presid"
+   },
+   {
+    "in": "y9xwMcoZyoM",
+    "quote": "dualde anunció el adelantamiento de las elecciones presidenciales de septiembre a marzo de 2003"
+   }
+  ]
+ },
+ {
+  "a": "aNRjvBbQQZg",
+  "b": "maTuFiH54jo",
+  "title": "su padrino en la música",
+  "why": "Rodrigo Bueno apadrinó artísticamente a Walter Olmos, que después de su muerte en el año 2000 se presentó como su discípulo y heredero del cuarteto."
+ }
+]

@@ -1,0 +1,516 @@
+{
+ "meta": {
+  "video_id": "HDfHHIDMhgI",
+  "video_title": "Historias Innecesarias: Masacre de Carandiru",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "83d9dfe95ff5a159",
+  "transcript_words": 6666,
+  "seconds": 73.7,
+  "cost_usd_list": 0.31656839999999997,
+  "input_tokens": 24057,
+  "output_tokens": 8539,
+  "extracted_at": "2026-11-26T11:56:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Masacre de Carandiru",
+  "category": "crimen",
+  "summary": "En octubre de 1992, una pelea entre presos del pabellón 9 de la Casa de Detención de São Paulo (Carandiru) terminó con la entrada de la Policía Militar, que mató a 111 internos casi sin resistencia. El gobierno paulista escondió la cifra real hasta que cerraron las urnas de las elecciones municipales. El video repasa el contexto de violencia policial y hacinamiento, cómo nació el PCC y el largo camino judicial: condenas, anulaciones y el indulto de Bolsonaro, con el que ningún policía llegó a estar preso.",
+  "start": {
+   "value": "1992-10-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Sao Paulo, viernes 2 de octubre de 1992, 9:30 de la noche."
+   }
+  },
+  "end": {
+   "value": "2024-10-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "31:34",
+    "quote": "el 2 de octubre de 2024, el día del aniversario número 32 de la masacre, declaró extinguidas las penas de todos los policías condenados"
+   }
+  },
+  "end_label": "extinción de las penas de los policías por el indulto",
+  "places": [
+   {
+    "name": "Casa de Detención de São Paulo (Complejo de Carandiru), pabellón 9",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": true
+   },
+   {
+    "name": "Penitenciaria do Estado (Carandiru)",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Sorocaba",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Cárcel de Taubaté",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Penal de Presidente Venceslau",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Barrio Jardins, São Paulo",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Parque da Juventude, São Paulo",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Luiz Antônio Fleury Filho",
+    "role": "gobernador de São Paulo durante la masacre; puso las cárceles bajo Seguridad Pública y nunca fue investigado",
+    "evidence": {
+     "t": "01:31",
+     "quote": "El gobernador Luis Antonio Fleury Filho había pasado el viernes en Sorocaba"
+    }
+   },
+   {
+    "name": "Pedro Franco de Campos",
+    "role": "secretario de Seguridad Pública de São Paulo que autorizó la invasión del pabellón 9; renunció después",
+    "evidence": {
+     "t": "13:11",
+     "quote": "el que confirmó la orden, también por teléfono, fue el propio secretario, Pedro Franco de Campos"
+    }
+   },
+   {
+    "name": "Ubiratan Guimarães",
+    "role": "coronel al mando de la Policía Militar en la invasión; condenado a 632 años y luego absuelto; diputado estadual; asesinado en 2006",
+    "evidence": {
+     "t": "08:39",
+     "quote": "El segundo es el coronel Ubiratan Guimaraes, de 49 años."
+    }
+   },
+   {
+    "name": "José Ismael Pedrosa",
+    "role": "director de la Casa de Detención; luego director de Taubaté; asesinado por el PCC en 2005",
+    "evidence": {
+     "t": "08:08",
+     "quote": "El primero es el director, José Ismael Pedrosa, Seu Pedrosa."
+    }
+   },
+   {
+    "name": "Drauzio Varella",
+    "role": "médico voluntario de la cárcel; autor del libro con la versión de los presos que inspiró la película",
+    "evidence": {
+     "t": "09:09",
+     "quote": "El tercero es el médico, Drauzio Varela, de 49 años, oncólogo."
+    }
+   },
+   {
+    "name": "Antônio Filardi Luís",
+    "role": "asesor de asuntos penitenciarios del secretario de Seguridad; comunicó el traspaso de mando a la PM",
+    "evidence": {
+     "t": "13:11",
+     "quote": "El que se lo comunicó a Pedrosa por teléfono fue Antonio Filardi Luis, asesor de asuntos penitenciarios"
+    }
+   },
+   {
+    "name": "Moacir dos Santos",
+    "role": "subdirector de seguridad de la cárcel; hizo sonar la alarma y declaró que no hubo motín",
+    "evidence": {
+     "t": "11:40",
+     "quote": "El subdirector de seguridad de la cárcel, Moacir dos Santos, estaba almorzando"
+    }
+   },
+   {
+    "name": "Luiz Tavares de Azevedo (Coelho)",
+    "role": "preso de la zona norte cuya pelea desató el conflicto",
+    "evidence": {
+     "t": "10:39",
+     "quote": "Luis Tavares de Acevedo y le decían Coelho, conejo, era de la zona norte"
+    }
+   },
+   {
+    "name": "Antônio Luiz do Nascimento (Barba)",
+    "role": "preso de la zona sur que se peleó con Coelho",
+    "evidence": {
+     "t": "10:39",
+     "quote": "El otro se llamaba Antonio Luis Nascimento y le decían Barba, era de la zona sur."
+    }
+   },
+   {
+    "name": "Osvaldo Negrini Neto",
+    "role": "perito criminal que entró escondido y contó 90 cadáveres en el primer piso",
+    "evidence": {
+     "t": "17:17",
+     "quote": "Los jueces, Amnistía y el perito Negrini dicen que fue un televisor"
+    }
+   },
+   {
+    "name": "Wilton Parreira",
+    "role": "coronel que tomó el mando cuando Guimarães quedó herido por la explosión",
+    "evidence": {
+     "t": "17:17",
+     "quote": "A partir de ese momento, el mando pasó al coronel Wilton Parreira."
+    }
+   },
+   {
+    "name": "Edson Faroro",
+    "role": "teniente coronel del segundo batallón de choque; dijo a los jueces que había más de 50 muertos",
+    "evidence": {
+     "t": "19:19",
+     "quote": "A las 22:30, el teniente coronel Edson Faroro, del segundo batallón de choque"
+    }
+   },
+   {
+    "name": "Michel Temer",
+    "role": "reemplazó a Campos como secretario de Seguridad Pública de São Paulo y defendió a la tropa de choque",
+    "evidence": {
+     "t": "22:54",
+     "quote": "el gobernador nombra un constitucionalista que años después iba a ser presidente de Brasil, Michel Temer"
+    }
+   },
+   {
+    "name": "Jair Bolsonaro",
+    "role": "diputado que felicitó a Fleury por la operación; como presidente firmó el indulto de 2022 que favoreció a los policías condenados",
+    "evidence": {
+     "t": "30:02",
+     "quote": "Jair Bolsonaro firmó el decreto de indulto navideño"
+    }
+   },
+   {
+    "name": "Caco Barcellos",
+    "role": "periodista autor de 'Rota 66', amenazado por oficiales de la ROTA",
+    "evidence": {
+     "t": "03:33",
+     "quote": "En las presentaciones del libro, el autor Barcelos fue amenazado por esos mismos oficiales."
+    }
+   },
+   {
+    "name": "Marina Amaral",
+    "role": "periodista de TV Cultura cuya nota sobre la cárcel fue censurada; renunció",
+    "evidence": {
+     "t": "22:23",
+     "quote": "Una periodista de TV Cultura, Marina Amaral, describió agua teñida de rojo en los pasillos"
+    }
+   },
+   {
+    "name": "Mariano Castex",
+    "role": "patólogo forense argentino de la delegación de Amnistía Internacional que inspeccionó la cárcel",
+    "evidence": {
+     "t": "23:55",
+     "quote": "con un patólogo forense argentino llamado Mariano Castex"
+    }
+   },
+   {
+    "name": "Ivan Sartori",
+    "role": "juez relator del TJSP que votó absolver a los policías en 2016: 'No hubo masacre'",
+    "evidence": {
+     "t": "30:02",
+     "quote": "El juez relator, Iván Sartori, votó directamente por absolverlos"
+    }
+   },
+   {
+    "name": "Héctor Babenco",
+    "role": "director de la película Carandiru",
+    "evidence": {
+     "t": "28:31",
+     "quote": "el director Héctor Babenco había filmado adentro, con el edificio todavía en pie, la película Carandirú"
+    }
+   },
+   {
+    "name": "Dionisio Paiva Filho",
+    "role": "preso sobreviviente de la celda 307E",
+    "evidence": {
+     "t": "16:15",
+     "quote": "Uno de ellos, Dionisio Paiva Filho, contó después que la policía abrió la puerta"
+    }
+   },
+   {
+    "name": "Antônio Márcio dos Santos Fraga",
+    "role": "preso asesinado en la celda 307E mientras esperaba un traslado a Río",
+    "evidence": {
+     "t": "16:15",
+     "quote": "Un preso llamado Antonio Marcio dos Santos Fraga, que estaba ahí de paso esperando un traslado a Río"
+    }
+   },
+   {
+    "name": "Luís Carlos dos Santos Silva",
+    "role": "preso sobreviviente de la celda 512E, con cinco balazos en la espalda",
+    "evidence": {
+     "t": "16:46",
+     "quote": "Luis Carlos dos Santos Silva, de 24 años, recibió cinco balazos por la espalda"
+    }
+   },
+   {
+    "name": "David Ferreira de Lima",
+    "role": "preso sobreviviente que quedó debajo de ocho compañeros muertos",
+    "evidence": {
+     "t": "16:46",
+     "quote": "un preso llamado David Ferreira de Lima quedó debajo de los ocho compañeros que mataron"
+    }
+   },
+   {
+    "name": "Edrialdo Pereira",
+    "role": "preso sobreviviente y testigo de una ejecución",
+    "evidence": {
+     "t": "15:44",
+     "quote": "Un preso de 25 años, Edrialdo Pereira, contó que escuchó"
+    }
+   },
+   {
+    "name": "Luis Enrique Suárez",
+    "role": "preso testigo de la ejecución de un compañero en la sala de deportes",
+    "evidence": {
+     "t": "18:17",
+     "quote": "Un preso, Luis Enrique Suárez, vio un compañero"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Rota 66: La historia de la policía que mata, de Caco Barcellos (1992)",
+    "evidence": {
+     "t": "03:03",
+     "quote": "un periodista había publicado Rota 66, La historia de la policía que mata"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Libro de Drauzio Varella sobre Carandiru (Estação Carandiru)",
+    "evidence": {
+     "t": "09:39",
+     "quote": "con eso escribió el libro que iba a fijar la versión de los presos sobre esa tarde"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Carandiru (2003), de Héctor Babenco",
+    "evidence": {
+     "t": "28:31",
+     "quote": "Se estrenó en abril de 2003, la vieron más de cuatro millones y medio de personas solo en Brasil y compitió en Cannes."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "El prisionero de la reja de hierro (O Prisioneiro da Grade de Ferro, 2003)",
+    "evidence": {
+     "t": "28:31",
+     "quote": "un documental que se llama El prisionero de la reja de hierro mostró la cárcel desde adentro"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Haití, de Caetano Veloso y Gilberto Gil (1993)",
+    "evidence": {
+     "t": "24:59",
+     "quote": "Caetano Veloso y Gilberto Gil grabaron una canción que se llama Haití"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "Canción de Sepultura sobre el pabellón 9 (1993)",
+    "evidence": {
+     "t": "24:59",
+     "quote": "ese mismo año Sepultura sacó un disco con una canción sobre el pabellón nueve"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Ubiratan Guimarães condenado en 2001 a 632 años por 102 homicidios y cinco tentativas",
+    "evidence": {
+     "t": "27:30",
+     "quote": "Veredicto: culpable de 102 homicidios y cinco tentativas."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Un fiscal militar la denunció como la mayor matanza jamás registrada en un presidio",
+    "evidence": {
+     "t": "25:59",
+     "quote": "un fiscal militar denunció a 120 policías por la mayor matanza jamás registrada mundialmente en un presidio"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Implosión de los pabellones 6, 8 y 9 de Carandiru en diciembre de 2002",
+    "evidence": {
+     "t": "28:01",
+     "quote": "en diciembre de ese año el gobierno implosionó los pabellones 6, 8 y 9"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Placa con los nombres de los 111 muertos instalada en 2022",
+    "evidence": {
+     "t": "29:02",
+     "quote": "la placa con los nombres de los 111 se instaló recién en 2022, 30 años después"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Juicio político y suspensión de Fernando Collor de Mello (1992)",
+    "relation": "Collor quedó suspendido el mismo día de la masacre, y esa fue la noticia del día",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "Aquella tarde del 2 de octubre, a 1000 km de ahí, Brasil se había quedado sin presidente."
+    }
+   },
+   {
+    "subject": "Elecciones municipales de São Paulo (1992)",
+    "relation": "el gobierno retuvo la cifra real de muertos hasta media hora antes de que cerraran las urnas",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:52",
+     "quote": "La información fue deliberadamente retenida hasta ese anuncio."
+    }
+   },
+   {
+    "subject": "Masacre del penal de Presidente Venceslau (1986)",
+    "relation": "antecedente: la PM ya había matado a 13 presos al controlar un motín",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:03",
+     "quote": "En septiembre de 1986, en el penal de Presidente Venceslau"
+    }
+   },
+   {
+    "subject": "Motín de la Penitenciaria do Estado de São Paulo (1987)",
+    "relation": "antecedente en el mismo complejo: tropas de choque mataron a 30 presos y hubo ejecuciones",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:35",
+     "quote": "el 29 de julio de 1987, un intento de fuga desató un motín de dos días en la penitenciaría"
+    }
+   },
+   {
+    "subject": "Fundación del Primeiro Comando da Capital (PCC) en Taubaté (1993)",
+    "relation": "el estatuto del PCC cita la masacre de Carandiru como motivo para organizarse",
+    "self_reference": false,
+    "evidence": {
+     "t": "25:29",
+     "quote": "Le pusieron el nombre de su equipo de fútbol, Primeiro Comando da Capital."
+    }
+   },
+   {
+    "subject": "Motín en la cárcel de Taubaté (2000)",
+    "relation": "ocurrió con Pedrosa como director después de Carandiru; murieron nueve presos",
+    "self_reference": false,
+    "evidence": {
+     "t": "33:04",
+     "quote": "En el 2000, un motín ahí dejó nueve presos muertos, tres de ellos decapitados."
+    }
+   },
+   {
+    "subject": "Secuestro de la hija de José Ismael Pedrosa por el PCC (2001)",
+    "relation": "el PCC secuestró a la hija del exdirector de Carandiru para exigir que liberaran a sus líderes",
+    "self_reference": false,
+    "evidence": {
+     "t": "33:04",
+     "quote": "En abril de 2001, el PCC secuestró a su hija, una médica de 45 años"
+    }
+   },
+   {
+    "subject": "Asesinato de José Ismael Pedrosa (2005)",
+    "relation": "el exdirector de Carandiru fue asesinado; condenaron a tres integrantes del PCC",
+    "self_reference": false,
+    "evidence": {
+     "t": "33:36",
+     "quote": "un hombre le disparó 11 veces, casi todas a la cabeza. Tres integrantes del PCC fueron condenados por el crimen en 2010."
+    }
+   },
+   {
+    "subject": "Asesinato del coronel Ubiratan Guimarães (2006)",
+    "relation": "el comandante de la invasión fue asesinado en su departamento; absolvieron a su novia y el caso sigue abierto",
+    "self_reference": false,
+    "evidence": {
+     "t": "32:34",
+     "quote": "El sábado 9 de septiembre por la noche, alguien le disparó un solo tiro en su departamento del barrio de Jardins."
+    }
+   },
+   {
+    "subject": "Referéndum sobre la prohibición de venta de armas en Brasil (2005)",
+    "relation": "Ubiratan hizo campaña contra la prohibición, y a Pedrosa lo mataron el día de la votación",
+    "self_reference": false,
+    "evidence": {
+     "t": "33:36",
+     "quote": "cuando Brasil votaba un referéndum si prohibía la ventas de armas de fuego, Pedrosa fue a votar"
+    }
+   },
+   {
+    "subject": "Indulto navideño de Jair Bolsonaro (2022)",
+    "relation": "el decreto benefició a los policías condenados por Carandiru y llevó a que se extinguieran sus penas",
+    "self_reference": false,
+    "evidence": {
+     "t": "30:32",
+     "quote": "El artículo 6 concedía el indulto a los agentes de seguridad pública condenados por hecho practicado hace más de 30 años."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe \"Pilardi Luis\" y \"Filardi Luis\"; se unificó como Antônio Filardi Luís. Del perito solo aparece el apellido \"Negrini\"; el nombre completo, Osvaldo Negrini Neto, sale de conocimiento propio. En la transcripción el autor de Rota 66 figura solo como \"Barcelos\"; se identificó como Caco Barcellos. El video no da el título del libro de Varella (Estação Carandiru) ni de la canción de Sepultura (sería \"Manifest\", del disco Chaos A.D.). La transcripción dice que la CIDH publicó su informe en \"el año 20\"; puede ser 2000 o 2020. El año del asesinato de Ubiratan (2006) se deduce de que buscaba la reelección en 2006. Los nombres de los presos (Azevedo, Nascimento, Suárez) pueden estar deformados por el subtitulado. El STF todavía no resolvió sobre la constitucionalidad del indulto.",
+  "status": "impune",
+  "status_note": "74 policías tenían condenas firmes desde 2022, pero el indulto de Bolsonaro extinguió sus penas en 2024 y ninguno pasó un día preso. Las autoridades civiles nunca fueron acusadas y sus delitos prescribieron. El STF sigue sin resolver.",
+  "mentioned_people": [
+   {
+    "name": "Fernando Collor de Mello",
+    "context": "presidente de Brasil suspendido por juicio político el día de la masacre"
+   },
+   {
+    "name": "Itamar Franco",
+    "context": "vicepresidente que asumió como presidente interino"
+   },
+   {
+    "name": "Paulo Maluf",
+    "context": "candidato que ganó la intendencia de São Paulo en 1992"
+   },
+   {
+    "name": "Eduardo Suplicy",
+    "context": "candidato a intendente de São Paulo en 1992"
+   },
+   {
+    "name": "Aloysio Nunes",
+    "context": "candidato a intendente apoyado por Fleury"
+   },
+   {
+    "name": "Orestes Quércia",
+    "context": "gobernador que ordenó reprimir el motín de 1987"
+   },
+   {
+    "name": "Stefan Zweig",
+    "context": "escritor que visitó la Penitenciaria do Estado en 1936"
+   },
+   {
+    "name": "Jânio Quadros",
+    "context": "gobernador cuando se inauguró la Casa de Detención en 1956"
+   },
+   {
+    "name": "Luiz Inácio Lula da Silva",
+    "context": "presidente cuando el STF suspendió el indulto en 2023"
+   },
+   {
+    "name": "Caetano Veloso",
+    "context": "coautor de la canción Haití"
+   },
+   {
+    "name": "Gilberto Gil",
+    "context": "coautor de la canción Haití"
+   }
+  ]
+ }
+}

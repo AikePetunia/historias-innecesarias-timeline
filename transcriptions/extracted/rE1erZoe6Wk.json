@@ -1,0 +1,148 @@
+{
+ "meta": {
+  "video_id": "rE1erZoe6Wk",
+  "video_title": "Historias Innecesarias: Rodrigo Anfruns – El misterio que estremeció a Chile",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "691c709cadcc6c06",
+  "transcript_words": 2879,
+  "seconds": 26.3,
+  "cost_usd_list": 0.15531240000000002,
+  "input_tokens": 59561,
+  "output_tokens": 3068,
+  "extracted_at": "2026-11-26T19:33:30"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Rodrigo Anfruns: el chico desaparecido en Santiago en 1979",
+  "category": "crimen",
+  "summary": "En junio de 1979, durante la dictadura chilena, un chico de seis años desapareció del jardín de la casa de sus abuelos en Providencia. Su búsqueda tuvo en vilo a todo el país durante 11 días. El cuerpo apareció en un terreno que ya se había revisado, y la policía culpó a un adolescente. Con los años, peritajes, testigos y la propia familia pusieron en duda esa versión oficial y apuntaron a la posible participación de agentes del Estado.",
+  "start": {
+   "value": "1979-06-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "ese domingo 3 de junio de 1979 fue a almorzar a lo de sus abuelos paternos en el barrio de Providencia"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "13:47",
+    "quote": "Y así el caso se cerró una vez más, esta vez por falta de pruebas."
+   }
+  },
+  "end_label": "cierre de la causa por falta de pruebas",
+  "places": [
+   {
+    "name": "Providencia, Santiago",
+    "region": "Región Metropolitana",
+    "country": "Chile",
+    "main": true
+   },
+   {
+    "name": "Cajón del Maipo",
+    "region": "Región Metropolitana",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Chaitén",
+    "region": "Los Lagos",
+    "country": "Chile",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Rodrigo Anfruns Papi",
+    "role": "víctima, chico de 6 años desaparecido y hallado muerto",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Rodrigo Anfruns tenía 6 años, vivía con su mamá Paola Papi en Santiago"
+    }
+   },
+   {
+    "name": "Paola Papi",
+    "role": "madre de la víctima, impulsó la reapertura de la causa",
+    "evidence": {
+     "t": "02:32",
+     "quote": "Su madre, Paola Papi, dio entrevistas y suplicó por televisión"
+    }
+   },
+   {
+    "name": "Patricio Pincheira Villalobos",
+    "role": "adolescente de 16 años acusado oficialmente del crimen (siglas PPB), declarado inimputable; luego dijo que lo obligaron a confesar",
+    "evidence": {
+     "t": "06:07",
+     "quote": "la confesión de un adolescente, Patricio Pincheira Villalobos, de 16 años"
+    }
+   },
+   {
+    "name": "Ricardo Gálvez",
+    "role": "juez que cerró la causa en 1982 sin otros responsables",
+    "evidence": {
+     "t": "06:37",
+     "quote": "En 1982, el juez Ricardo Gálvez cerró la causa sin otros responsables."
+    }
+   },
+   {
+    "name": "Jorge Rodríguez Márquez",
+    "role": "ex carabinero que en 2003 declaró haber visto a agentes enterrar el cuerpo",
+    "evidence": {
+     "t": "09:42",
+     "quote": "un ex carabinero habló por primera vez. Se llamaba Jorge Rodríguez Márquez."
+    }
+   },
+   {
+    "name": "Mario Neumann",
+    "role": "abogado de la familia Anfruns; denunció amenazas y un intento de secuestro de su hijo",
+    "evidence": {
+     "t": "10:13",
+     "quote": "el abogado de la familia, Mario Neuman, denunció amenazas"
+    }
+   },
+   {
+    "name": "Manuel Valderrama",
+    "role": "ministro (juez) que ordenó exhumar el cuerpo al reabrirse la causa",
+    "evidence": {
+     "t": "11:15",
+     "quote": "las declaraciones del ministro Manuel Valderrama"
+    }
+   },
+   {
+    "name": "Luis Irazábal Lobo",
+    "role": "tío político de la víctima, capitán del Ejército, ex DINA y funcionario de la CNI; está en el centro de las hipótesis sobre el móvil",
+    "evidence": {
+     "t": "12:15",
+     "quote": "El tío político de Rodrigo, Luis Irazaba Lobo, era capitán del ejército, ex Dina"
+    }
+   },
+   {
+    "name": "Alberto Irazábal Irigoyen",
+    "role": "coronel, padre de Luis y segundo marido de la abuela paterna de la víctima",
+    "evidence": {
+     "t": "12:46",
+     "quote": "el coronel Alberto Irazaba Irigoyen, estaba casado en segundas nupsias con la abuela paterna"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Sumario en Correos de Chile contra funcionarios vinculados a la DINA",
+    "relation": "Según una de las hipótesis, el sumario que habría encabezado el tío de Rodrigo fue el motivo de una venganza contra su familia",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:46",
+     "quote": "mientras trabajaba en Correos de Chile habría encabezado un sumario contra funcionarios vinculados a la Dina"
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice el apellido de varias formas: \"Anfron\", \"Anfrun\", \"Anfon\", \"Anfruz\"; se usó Anfruns. \"Irazaba Lobo\" / \"Irazaba Irigoyen\" se transcribió como Irazábal, pero también podría ser Irarrázabal. \"Mario Neuman\" se normalizó como Neumann. El video no fecha el cierre final de la causa por falta de pruebas, ni la reapertura posterior a 2003, ni la exhumación. Hay contradicciones en la data de muerte: un informe habla de 36 a 48 horas antes del hallazgo, otro de 3 días y otro de hasta 5.",
+  "status": "sin_resolver",
+  "status_note": "La versión oficial culpó a un adolescente declarado inimputable. La causa reabierta tras 2003 se volvió a cerrar por falta de pruebas sin identificar a otros responsables, y según el video nadie sabe con certeza qué pasó.",
+  "mentioned_people": []
+ }
+}

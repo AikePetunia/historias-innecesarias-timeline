@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "video_id": "yy_qB7WsBt4",
+  "video_title": "Los RAMONES en ARGENTINA - PUBLICIDAD sale MAL",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "62bfce4c6da81152",
+  "transcript_words": 1012,
+  "seconds": 27.8,
+  "cost_usd_list": null,
+  "input_tokens": 4081,
+  "output_tokens": 3312,
+  "extracted_at": "2026-11-26T20:48:28"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Disturbios por el canje de entradas para los Ramones",
+  "category": "curiosidad",
+  "summary": "En 1996, con motivo del último show de los Ramones en Argentina, una marca de gaseosas lanzó una promoción de entradas a cambio de diez tapitas. La enorme concurrencia desbordó el centro de canje en el microcentro porteño y la abrupta cancelación de la entrega desató disturbios y saqueos a comercios de la zona.",
+  "start": {
+   "value": "1996",
+   "precision": "año",
+   "evidence": {
+    "t": "01:01",
+    "quote": "pero sin duda es la más recordada por todos fue su última fecha aquí en el país el 13 de marzo de 1996 cuando iban a tocar en el estadio river plate"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "05:13",
+    "quote": "Como resultado hubo unos 14 detenidos y daños valuados en unos 50 mil dólares de la época por supuesto y en teoría hasta donde me pude enterar cocacola había aceptado hacerse cargo"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Microcentro",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estadio River Plate",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Iggy Pop",
+    "role": "Músico telonero en el recital de los Ramones en River Plate",
+    "evidence": {
+     "t": "05:45",
+     "quote": "el recital fue increíble imagínense con sólo decirles qué iggy pop era el telonero de los ramones"
+    }
+   },
+   {
+    "name": "Johnny Ramone",
+    "role": "Guitarrista de los Ramones",
+    "evidence": {
+     "t": "00:31",
+     "quote": "incluso son y ramones en una ocasión dijo acá somos los beatles en inglés por supuesto o here we are the beatles"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado transcribe 'son y ramones' por Johnny Ramone y 'perdamos' por Pearl Jam. Además, el video sitúa la última fecha de la banda el 13 de marzo de 1996 (históricamente tocaron el 16 de marzo), pero no indica el día exacto en que se realizaron los canjes y desmanes.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

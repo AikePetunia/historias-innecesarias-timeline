@@ -1,0 +1,83 @@
+{
+ "meta": {
+  "video_id": "HowOIZhw9XQ",
+  "video_title": "La MENTIRA de la VITAMINA C",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ed201af59e1d9c72",
+  "transcript_words": 1094,
+  "seconds": 16.3,
+  "cost_usd_list": null,
+  "input_tokens": 4123,
+  "output_tokens": 1810,
+  "extracted_at": "2026-11-26T20:43:25"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El mito de la vitamina C y Linus Pauling",
+  "category": "ciencia",
+  "summary": "Explicación del origen científico y popular de la creencia de que la vitamina C previene y cura los resfriados. La hipótesis fue difundida por el dos veces premio Nobel Linus Pauling a través de investigaciones sesgadas y un libro publicado en 1970, instalando un mito que subsiste por tradición familiar y mercadotecnia a pesar de los desmentidos científicos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:02",
+    "quote": "eso me lleva a preguntarme de dónde salió ese mito de la vitamina c porque estoy consciente de que no es algo que pasa únicamente en mi familia."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "05:08",
+    "quote": "al menos hasta hoy en día no hay ninguna evidencia concreta de que la vitamina c prevenga el resfriado la bronquitis las alergias o lo que sea."
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "Linus Pauling",
+    "role": "Científico galardonado con dos premios Nobel que promovió la teoría del consumo de vitamina C para evitar resfriados",
+    "evidence": {
+     "t": "01:32",
+     "quote": "este es linux bowling un científico [...] súper importante una eminencia en el mundo de la ciencia incluso ganó varios premios nobel."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Libro sobre la vitamina C y los resfriados (1970)",
+    "evidence": {
+     "t": "02:04",
+     "quote": "volcó esa experiencia y esos pequeños experimentos que fue haciendo en un libro que fue publicado en 1970 y eso popularizó tremendamente esa teoría."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Ganador de dos Premios Nobel en categorías distintas",
+    "evidence": {
+     "t": "01:32",
+     "quote": "es una de las pocas personas en ganar más de un premio nobel y encima en diferentes categorías."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Pseudociencias y acupuntura",
+    "relation": "Video anterior del canal sobre pseudoterapias cuya repercusión motivó el tratamiento del mito de la vitamina C.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "hace relativamente poco en este canal hice un vídeo hablando sobre distintas pseudociencias y nombre entre otras a por ejemplo la acupuntura."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe erróneamente el nombre del científico Linus Pauling como «linux bowling».",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

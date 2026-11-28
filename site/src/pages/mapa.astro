@@ -1,0 +1,396 @@
+---
+// Vista "mapa": cartograma de provincias argentinas (una baldosa por provincia) y países del resto del mundo.
+// Sin servicio de mapas: se dibuja al compilar.
+import "../styles/searchbar.css";
+import FocusButton from "../components/FocusButton.astro";
+import ViewShell from "../layouts/ViewShell.astro";
+import StoryCard from "../components/StoryCard.astro";
+import { stories, yearOf, miniJSON } from "../lib/views";
+import { CATS } from "../lib/data";
+
+// [columna, fila, ancho, alto] de cada provincia en la grilla (aproximado a su ubicación real)
+const TILES: Record<string, [number, number, number?, number?]> = {
+  "Jujuy": [1, 0], "Salta": [2, 0], "Formosa": [3, 0],
+  "Catamarca": [1, 1], "Tucumán": [2, 1], "Chaco": [3, 1], "Misiones": [4, 1],
+  "San Juan": [0, 2], "La Rioja": [1, 2], "Santiago del Estero": [2, 2], "Santa Fe": [3, 2], "Corrientes": [4, 2],
+  "Mendoza": [0, 3], "San Luis": [1, 3], "Córdoba": [2, 3], "Entre Ríos": [4, 3],
+  "Neuquén": [0, 4], "La Pampa": [1, 4], "Provincia de Buenos Aires": [2, 4, 2, 2], "CABA": [4, 4],
+  "Río Negro": [0, 5, 2], "Chubut": [0, 6, 2], "Santa Cruz": [0, 7, 2],
+  "Tierra del Fuego": [1, 8], "Islas del Atlántico Sur": [3, 8],
+};
+const SHORT: Record<string, string> = { "Provincia de Buenos Aires": "Buenos Aires", "Santiago del Estero": "Sgo. del Estero", "Islas del Atlántico Sur": "Malvinas e islas", "Tierra del Fuego": "T. del Fuego" };
+const slugify = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const byDate = (a: (typeof stories)[number], b: (typeof stories)[number]) => (yearOf(a.start) ?? 9999) - (yearOf(b.start) ?? 9999);
+
+const ar = stories.filter((s) => s.countryCode === "AR");
+const prov = Object.keys(TILES).map((name) => ({ name, list: ar.filter((s) => s.region === name).sort(byDate) }));
+const arNoRegion = ar.filter((s) => !TILES[s.region]);
+const world = [...new Map(stories.filter((s) => s.country && s.countryCode !== "AR").map((s) => [s.country, s.flag])).entries()]
+  .map(([country, flag]) => ({ country, flag, list: stories.filter((s) => s.country === country).sort(byDate) }))
+  .sort((a, b) => b.list.length - a.list.length || a.country.localeCompare(b.country));
+const max = Math.max(...prov.map((p) => p.list.length));
+const T = 104, G = 6;
+const WIDTH = 5 * (T + G) + G, HEIGHT = 9 * (T + G) + G;
+// Puntos para el mapa 3D. Los que solo tienen provincia o país se separan un poco para que no queden encimados.
+const jitter = (id: string, k: number) => { let h = 0; for (const c of id) h = (h * 31 + c.charCodeAt(0)) | 0; return ((h % 1000) / 1000 - 0.5) * k; };
+const located = stories.filter((s) => s.geo);
+const geojson = JSON.stringify({
+  type: "FeatureCollection",
+  features: located.map((s) => {
+    const [lat, lng, lvl] = s.geo as [number, number, string];
+    const k = lvl === "pais" ? 2.2 : lvl === "provincia" ? 0.6 : 0;
+    return { type: "Feature", geometry: { type: "Point", coordinates: [lng + jitter(s.id, k), lat + jitter(s.id + "y", k)] }, properties: { id: s.id, c: s.cat, r: s.ageRestricted ? 1 : 0, l: lvl } };
+  }),
+}).replace(/</g, "\\u003c");
+const sections = [
+  ...prov.filter((p) => p.list.length).map((p) => ({ id: "p-" + slugify(p.name), title: p.name, flag: "🇦🇷", list: p.list })),
+  ...(arNoRegion.length ? [{ id: "p-argentina", title: "Argentina, sin provincia", flag: "🇦🇷", list: arNoRegion.sort(byDate) }] : []),
+  ...world.map((w) => ({ id: "w-" + slugify(w.country), title: w.country, flag: w.flag, list: w.list })),
+];
+---
+<ViewShell title="Mapa de historias · Historias Innecesarias, en el tiempo" description="Las historias del canal por provincia argentina y por país: qué pasó en cada lugar." current="mapa" miniData={miniJSON(located)}>
+  <div class="mhead">
+    <h1>Mapa</h1>
+    <span class="seg" role="radiogroup" aria-label="Tipo de mapa">
+      <button type="button" role="radio" aria-checked="true" data-mmode="3d">Mapa 3D</button>
+      <button type="button" role="radio" aria-checked="false" data-mmode="prov">Por provincia y país</button>
+    </span>
+    <span class="cats-legend" data-only-m="3d">{Object.keys(CATS).filter((k) => located.some((s) => s.cat === k)).map((k) => <span><i style={`background: var(--c-${k})`}></i>{CATS[k]}</span>)}</span>
+    <p id="desc-3d">{located.length} de {stories.length} historias tienen lugar. Tocá un punto para ver la historia; de cerca, los edificios se ven en 3D.</p>
+    <p id="desc-prov" hidden>Cada baldosa es una provincia, ubicada más o menos donde está; el color indica cuántas historias tiene. Tocá una provincia o un país para ver sus historias.</p>
+  </div>
+  <p class="map-warn" id="m-slow" role="status" data-only-m="3d" hidden>Tu navegador está dibujando sin aceleración por hardware, así que el mapa puede andar muy lento. Podés activarla en la configuración del navegador o usar la vista <a href="#provincias">Por provincia y país</a>.</p>
+  <div class="map-root" id="map3d" data-only-m="3d" aria-label="Mapa 3D de las historias">
+    <div class="map-nogl" id="m-nogl" role="alert" hidden>
+      <b>El mapa no va a cargar en este navegador</b>
+      <p>Necesita WebGL y acá no está disponible. Probá con la aceleración por hardware activada o con otro navegador. Mientras tanto podés ver las historias <a href="#provincias">por provincia y país</a>.</p>
+    </div>
+    <div class="msearch" id="m-ui">
+      <div class="searchbox" role="search">
+        <svg class="lupa" viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <div class="sb-chips" id="sb-chips"></div>
+        <input id="search" type="search" placeholder="Buscar por título o año" autocomplete="off" enterkeyhint="search" aria-label="Buscar por título o año" />
+        <span class="sb-n" id="search-n" hidden></span>
+        <button type="button" class="sb-filters" id="filters-btn" aria-expanded="false" aria-controls="filters" title="Agregar filtros">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="lbl">Filtros</span> <span class="count" id="filters-count" hidden>0</span>
+        </button>
+      </div>
+      <div class="filters" id="filters" hidden role="dialog" aria-label="Filtros"><div id="filters-body"></div></div>
+    </div>
+    <div class="map-tools">
+      <button type="button" id="m-reset">Restablecer vista</button>
+      <button type="button" id="m-world">Mundo</button>
+      <button type="button" id="m-city">Edificios</button>
+      <button type="button" id="m-tilt" aria-pressed="true">3D</button>
+      <FocusButton />
+    </div>
+    <button type="button" class="map-compass" id="m-compass" aria-label="Brújula: tocá para poner el norte arriba" title="Poner el norte arriba">
+      <svg id="m-needle" viewBox="0 0 48 48" width="48" height="48" aria-hidden="true">
+        <text x="24" y="11" text-anchor="middle">N</text>
+        <path class="north" d="M24 13 L29 25 H19 Z" />
+        <path class="south" d="M24 39 L19 25 H29 Z" />
+      </svg>
+    </button>
+    <div class="map-notes">
+      <p id="m-status" role="status" hidden></p>
+      <p>Las ubicaciones son aproximadas: es difícil que sean exactas.</p>
+    </div>
+  </div>
+  <script type="application/json" id="geo-data" set:html={geojson} />
+  <script type="application/json" id="cats-data" set:html={JSON.stringify(CATS)} />
+  <div class="map-wrap" data-only-m="prov" hidden>
+    <section class="map-ar" aria-label="Argentina por provincia">
+      <h2>🇦🇷 Argentina <small>{ar.length} historias</small></h2>
+      <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} role="img" aria-label="Cartograma de provincias argentinas">
+        {prov.map((p) => {
+          const [c, r, w = 1, h = 1] = TILES[p.name];
+          const x = G + c * (T + G), y = G + r * (T + G), ww = w * T + (w - 1) * G, hh = h * T + (h - 1) * G;
+          const n = p.list.length, op = n ? 0.18 + 0.82 * Math.sqrt(n / max) : 0;
+          const inner = (
+            <g>
+              <rect x={x} y={y} width={ww} height={hh} rx="10" fill={n ? "var(--accent)" : "transparent"} fill-opacity={op} stroke={n ? "var(--accent)" : "var(--island-line)"} stroke-width="1.5" stroke-dasharray={n ? "" : "4 4"} />
+              <text x={x + 10} y={y + 22} font-size="13" font-weight="800" class={n ? "" : "muted"} style={op > 0.6 ? "fill: var(--bg)" : undefined}>{SHORT[p.name] ?? p.name}</text>
+              <text x={x + 10} y={y + hh - 12} font-size={n ? 28 : 16} font-weight="800" class={n ? "hand" : "hand muted"} style={op > 0.6 ? "fill: var(--bg)" : undefined}>{n || "—"}</text>
+            </g>
+          );
+          return n ? <a href={`#p-${slugify(p.name)}`} class="tile" aria-label={`${p.name}: ${n} historias`}>{inner}</a> : inner;
+        })}
+      </svg>
+    </section>
+    <section class="map-world" aria-label="Resto del mundo">
+      <h2>🌎 Resto del mundo <small>{world.reduce((n, w) => n + w.list.length, 0)} historias en {world.length} lugares</small></h2>
+      <ul class="countries">
+        {world.map((w) => (
+          <li><a href={`#w-${slugify(w.country)}`}><span class="fl">{w.flag || "🌐"}</span><span class="nm">{w.country}</span><b>{w.list.length}</b></a></li>
+        ))}
+      </ul>
+    </section>
+  </div>
+  {sections.map((sec) => (
+    <section class="place-sec" id={sec.id} hidden data-prov-sec>
+      <h2>{sec.flag} {sec.title} <small>{sec.list.length} {sec.list.length === 1 ? "historia" : "historias"}</small></h2>
+      <ul class="cards">{sec.list.map((s) => <StoryCard s={s} extra={[s.flag, s.place].filter(Boolean).join(" ")} />)}</ul>
+    </section>
+  ))}
+  <script>
+    import maplibregl from "maplibre-gl";
+    import { createSearch, syncQuery } from "../scripts/search.js";
+    import "maplibre-gl/dist/maplibre-gl.css";
+
+    // --- modo: mapa 3D o cartograma por provincia
+    const modeBtns = document.querySelectorAll<HTMLButtonElement>("[data-mmode]");
+    let map: maplibregl.Map | null = null;
+    let slow = false;
+    const setMode = (m: string) => {
+      modeBtns.forEach((b) => b.setAttribute("aria-checked", String(b.dataset.mmode === m)));
+      document.querySelectorAll<HTMLElement>("[data-only-m]").forEach((e) => (e.hidden = e.dataset.onlyM !== m || (e.id === "m-slow" && !slow)));
+      document.getElementById("desc-3d")!.hidden = m !== "3d"; document.getElementById("desc-prov")!.hidden = m !== "prov";
+      if (m === "3d") { fitHeight(); if (!map) initMap(); else map.resize(); }
+    };
+    modeBtns.forEach((b) => (b.onclick = () => { setMode(b.dataset.mmode!); history.replaceState(null, "", location.pathname + location.search + (b.dataset.mmode === "prov" ? "#provincias" : "")); }));
+
+    // --- mapa 3D (MapLibre + OpenFreeMap, datos de OpenStreetMap): estilo oscuro con los edificios en volumen. Sin relieve.
+    // Mapamundi plano: llena todo el recuadro y deja a la vista todos los resultados a la vez.
+    const arView = () => ({ center: [-63.5, -37] as [number, number], zoom: innerWidth < 640 ? 2.9 : 3.7, pitch: 30, bearing: 0 });
+    const CITY_VIEW = { center: [-58.3816, -34.6037] as [number, number], zoom: 15.6, pitch: 62, bearing: -24 };
+    // Zoom mínimo: el mundo siempre cubre el recuadro, así no se puede alejar hasta dejarlo flotando en el vacío.
+    const mapEl = document.getElementById("map3d")!;
+    const fillZoom = () => Math.max(0, Math.log2(Math.max(mapEl.clientWidth, mapEl.clientHeight) / 512));
+    // El mapa ocupa lo que queda de pantalla debajo del encabezado.
+    function fitHeight() {
+      if (mapEl.hidden) return;
+      mapEl.style.height = Math.max(280, innerHeight - (mapEl.getBoundingClientRect().top + scrollY) - 90) + "px";
+    }
+    addEventListener("resize", () => { fitHeight(); map?.resize(); });
+
+    // --- búsqueda y filtros: el mismo módulo que la línea del tiempo
+    type S = { id: string; start?: string | null; ageRestricted?: boolean; geo?: unknown };
+    const allPoints = JSON.parse(document.getElementById("geo-data")!.textContent!) as GeoJSON.FeatureCollection<GeoJSON.Point>;
+    let matched: Set<string> | null = null; // null = sin filtros
+    const visiblePoints = () => ({ ...allPoints, features: matched ? allPoints.features.filter((f) => matched!.has(f.properties!.id)) : allPoints.features });
+    let stories: S[] = [];
+    const ageOk = () => { try { return localStorage.getItem("hi-age-ok") === "1"; } catch { return false; } };
+    function applyResults() {
+      matched = search.active() ? new Set(stories.filter((s) => search.match(s)).map((s) => s.id)) : null;
+      (map?.getSource("hist") as maplibregl.GeoJSONSource | undefined)?.setData(visiblePoints());
+      document.getElementById("m-list")?.setAttribute("hidden", "");
+      const status = document.getElementById("m-status")!;
+      status.hidden = !matched;
+      if (matched) {
+        const on = visiblePoints().features.length, off = matched.size - on;
+        status.hidden = !matched.size;
+        status.textContent = `${on} en el mapa${off ? ` · ${off} sin lugar: no aparecen` : ""}`;
+      }
+    }
+    function frameResults() {
+      const pts = visiblePoints().features.map((f) => f.geometry.coordinates as [number, number]);
+      if (!map || !matched || !pts.length) return;
+      if (pts.length === 1) return void map.easeTo({ center: pts[0], zoom: 14.5, pitch: 55 });
+      const bounds = pts.reduce((b, p) => b.extend(p), new maplibregl.LngLatBounds(pts[0], pts[0]));
+      map.fitBounds(bounds, { padding: Math.min(110, mapEl.clientWidth / 6), maxZoom: 14, pitch: 0, bearing: 0 });
+    }
+    const search = createSearch({
+      cats: JSON.parse(document.getElementById("cats-data")!.textContent!),
+      censored: (s: S) => !!s.ageRestricted && !ageOk(),
+      onChange: () => { if (stories.length) { applyResults(); syncQuery(search.query); } },
+      onEnter: () => frameResults(),
+      noResults: (n: number) => (!n ? "No hay resultados." : allPoints.features.some((f) => stories.some((s) => s.id === f.properties!.id && search.match(s))) ? null : `Hay ${n} ${n === 1 ? "resultado" : "resultados"}, pero sin lugar en el mapa.`),
+    });
+    fetch("/data/stories.json").then((r) => r.json()).then((data) => {
+      stories = data.stories;
+      search.init(data.stories, data.people || []);
+    }).catch(() => {
+      const status = document.getElementById("m-status")!;
+      status.hidden = false; status.textContent = "No se pudo cargar la búsqueda. Recargá la página.";
+    });
+
+    // ¿Puede el navegador dibujar el mapa? "no": sin WebGL. "lento": WebGL por software (sin aceleración por hardware).
+    function webgl(): "ok" | "lento" | "no" {
+      const get = (opts?: WebGLContextAttributes) => {
+        const c = document.createElement("canvas");
+        return (c.getContext("webgl2", opts) || c.getContext("webgl", opts)) as WebGLRenderingContext | null;
+      };
+      try {
+        const gl = get();
+        if (!gl) return "no";
+        const ext = gl.getExtension("WEBGL_debug_renderer_info");
+        const gpu = String(gl.getParameter(ext ? ext.UNMASKED_RENDERER_WEBGL : gl.RENDERER));
+        const software = /swiftshader|llvmpipe|softpipe|software|basic render/i.test(gpu) || !get({ failIfMajorPerformanceCaveat: true });
+        gl.getExtension("WEBGL_lose_context")?.loseContext();
+        return software ? "lento" : "ok";
+      } catch { return "no"; }
+    }
+    function noMap() {
+      document.getElementById("m-nogl")!.hidden = false;
+      for (const el of document.querySelectorAll<HTMLElement>(".map-tools, .map-compass, .map-notes, .msearch")) el.hidden = true;
+    }
+
+    function initMap() {
+      const support = webgl();
+      if (support === "no") return noMap();
+      slow = support === "lento";
+      document.getElementById("m-slow")!.hidden = !slow;
+      if (slow) fitHeight(); // el aviso empuja el mapa: se vuelve a medir
+      // El mapa base siempre es oscuro, así que los puntos usan los colores del tema oscuro en los dos temas.
+      const probe = document.body.appendChild(Object.assign(document.createElement("i"), { className: "on-dark", hidden: true }));
+      const css = getComputedStyle(probe);
+      const night = "#010024"; // borde de los puntos: el mapa siempre es oscuro
+      const catColor = (k: string) => css.getPropertyValue(`--c-${k}`).trim() || "#888";
+      const cats = ["crimen", "catastrofe", "politica", "cultura", "deporte", "ciencia", "historia", "curiosidad", "otro"];
+      try {
+        map = new maplibregl.Map({
+          container: "map3d", style: "https://tiles.openfreemap.org/styles/dark",
+          ...arView(), minZoom: fillZoom(), attributionControl: { compact: true }, maxPitch: 75,
+          canvasContextAttributes: { antialias: support === "ok" },
+        });
+      } catch { return noMap(); }
+      map.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right"); // la brújula es la grande, arriba
+      map.on("resize", () => map!.setMinZoom(fillZoom()));
+      const needle = document.getElementById("m-needle")!;
+      map.on("rotate", () => (needle.style.transform = `rotate(${-map!.getBearing()}deg)`));
+      document.getElementById("m-compass")!.onclick = () => map!.easeTo({ bearing: 0 });
+      map.on("style.load", () => {
+        // nombres en español cuando OSM los tiene
+        for (const l of map!.getStyle().layers) {
+          if (l.type === "symbol" && map!.getLayoutProperty(l.id, "text-field")) map!.setLayoutProperty(l.id, "text-field", ["coalesce", ["get", "name:es"], ["get", "name"]]);
+        }
+        // Edificios en volumen, en grises, con la altura que registra OpenStreetMap. Aparecen al acercarse.
+        map!.setLight({ anchor: "viewport", color: "#ffffff", intensity: 0.5, position: [1.4, 210, 40] });
+        // Van arriba de calles y manzanas (si no, esas líneas se pintan sobre los techos) y debajo de los nombres.
+        const layers = map!.getStyle().layers;
+        const lastFlat = layers.map((l) => l.type !== "symbol").lastIndexOf(true);
+        const above = layers[lastFlat + 1]?.id;
+        map!.addLayer({ id: "edificios-3d", type: "fill-extrusion", source: "openmaptiles", "source-layer": "building", minzoom: 13.5,
+          filter: ["!=", ["get", "hide_3d"], true],
+          paint: {
+            "fill-extrusion-color": ["interpolate", ["linear"], ["coalesce", ["get", "render_height"], 6], 0, "#55595f", 40, "#777c85", 160, "#a2a8b2"],
+            "fill-extrusion-height": ["interpolate", ["linear"], ["zoom"], 13.5, 0, 14.5, ["coalesce", ["get", "render_height"], 6]],
+            "fill-extrusion-base": ["coalesce", ["get", "render_min_height"], 0],
+            "fill-extrusion-opacity": 0.95,
+          } }, above);
+        map!.addSource("hist", { type: "geojson", data: visiblePoints(), cluster: true, clusterRadius: 38, clusterMaxZoom: 13 });
+        map!.addLayer({ id: "clusters", type: "circle", source: "hist", filter: ["has", "point_count"],
+          paint: { "circle-color": css.getPropertyValue("--accent").trim(), "circle-opacity": 0.9, "circle-stroke-color": night, "circle-stroke-width": 2,
+            "circle-radius": ["step", ["get", "point_count"], 14, 10, 19, 40, 25] } });
+        map!.addLayer({ id: "cluster-n", type: "symbol", source: "hist", filter: ["has", "point_count"],
+          layout: { "text-field": ["get", "point_count_abbreviated"], "text-size": 13, "text-font": ["Noto Sans Bold"], "text-allow-overlap": true, "text-ignore-placement": true }, paint: { "text-color": night } });
+        map!.addLayer({ id: "points", type: "circle", source: "hist", filter: ["!", ["has", "point_count"]],
+          paint: {
+            "circle-color": ["case", ["==", ["get", "r"], 1], "#888", ["match", ["get", "c"], ...cats.flatMap((k) => [k, catColor(k)]), "#888"]],
+            "circle-radius": ["interpolate", ["linear"], ["zoom"], 2, 6, 10, 9], "circle-stroke-color": night, "circle-stroke-width": 2,
+          } });
+        const card = (window as unknown as { hiShowCard: (id: string, x: number, y: number) => void }).hiShowCard;
+        map!.on("click", "points", (e) => { const f = e.features![0]; card(f.properties!.id, e.originalEvent.clientX, e.originalEvent.clientY); });
+        map!.on("click", "clusters", async (e) => {
+          const f = e.features![0], src = map!.getSource("hist") as maplibregl.GeoJSONSource;
+          const z = await src.getClusterExpansionZoom(f.properties!.cluster_id);
+          // si acercar ya no separa los puntos (mismo lugar), se muestra la lista
+          if (z > map!.getZoom() + 0.3 && z <= 14) map!.easeTo({ center: (f.geometry as GeoJSON.Point).coordinates as [number, number], zoom: z });
+          else { const leaves = await src.getClusterLeaves(f.properties!.cluster_id, 50, 0); showList(leaves.map((l) => l.properties!.id), e.originalEvent.clientX, e.originalEvent.clientY); }
+        });
+        for (const l of ["points", "clusters"]) {
+          map!.on("mouseenter", l, () => (map!.getCanvas().style.cursor = "pointer"));
+          map!.on("mouseleave", l, () => (map!.getCanvas().style.cursor = ""));
+        }
+      });
+      const tilt = document.getElementById("m-tilt")!;
+      tilt.onclick = () => { const on = map!.getPitch() < 20; map!.easeTo({ pitch: on ? 60 : 0, bearing: on ? -20 : 0 }); };
+      map.on("pitchend", () => tilt.setAttribute("aria-pressed", String(map!.getPitch() >= 20)));
+      document.getElementById("m-reset")!.onclick = () => map!.flyTo(arView()); // vuelve al punto de partida, con el norte arriba
+      document.getElementById("m-world")!.onclick = () => map!.flyTo({ center: [-20, 15], zoom: fillZoom(), pitch: 0, bearing: 0 });
+      // Vuelo hasta el centro de Buenos Aires, para ver los edificios. Sin aceleración, salta sin animar.
+      document.getElementById("m-city")!.onclick = () => (support === "lento" ? map!.jumpTo(CITY_VIEW) : map!.flyTo({ ...CITY_VIEW, duration: 3000 }));
+    }
+    // Varias historias en el mismo punto: lista para elegir.
+    const minis = JSON.parse(document.getElementById("mini")?.textContent || "{}");
+    function showList(ids: string[], x: number, y: number) {
+      let box = document.getElementById("m-list");
+      if (!box) { box = document.createElement("div"); box.id = "m-list"; box.className = "vcard m-list"; document.body.appendChild(box); }
+      let ageAll = false; try { ageAll = localStorage.getItem("hi-age-ok") === "1"; } catch { /* */ }
+      const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
+      box.innerHTML = `<button class="x" aria-label="Cerrar">✕</button><b>${ids.length} historias en este lugar</b>` +
+        ids.map((id) => { const m = minis[id]; const hide = m.r && !ageAll; return `<button class="m-item" data-id="${id}"><span>${hide ? "Video con restricción de edad" : esc(m.t)}</span><small>${esc(m.d)}</small></button>`; }).join("");
+      box.hidden = false;
+      const small = innerWidth < 640;
+      box.style.left = small ? "12px" : Math.min(innerWidth - 340, x + 14) + "px";
+      box.style.top = small ? "auto" : Math.max(70, Math.min(innerHeight - 420, y - 100)) + "px";
+      box.style.bottom = small ? "12px" : "auto";
+      box.querySelector<HTMLButtonElement>(".x")!.onclick = () => (box!.hidden = true);
+      box.querySelectorAll<HTMLButtonElement>(".m-item").forEach((b) => (b.onclick = (ev) => { box!.hidden = true; (window as any).hiShowCard(b.dataset.id, (ev as MouseEvent).clientX, (ev as MouseEvent).clientY); }));
+    }
+    setMode(location.hash === "#provincias" || location.hash.startsWith("#p-") || location.hash.startsWith("#w-") ? "prov" : "3d");
+
+    // Muestra solo la sección del lugar elegido (por el #), así la página no es una lista eterna.
+    const show = () => {
+      const id = decodeURIComponent(location.hash.slice(1));
+      let any = false;
+      if (id === "provincias" || id.startsWith("p-") || id.startsWith("w-")) setMode("prov");
+      document.querySelectorAll<HTMLElement>(".place-sec").forEach((s) => { s.hidden = s.id !== id; if (!s.hidden) any = true; });
+      document.querySelectorAll(".tile, .countries a").forEach((a) => a.toggleAttribute("aria-current", a.getAttribute("href") === "#" + id));
+      if (any) document.getElementById(id)?.scrollIntoView({ behavior: "smooth", block: "start" });
+    };
+    addEventListener("hashchange", show); show();
+  </script>
+</ViewShell>
+<style>
+  .map-wrap { display: grid; grid-template-columns: minmax(260px, 520px) 1fr; gap: 28px; max-width: 1200px; margin: 0 auto 24px; align-items: start; }
+  @media (max-width: 860px) { .map-wrap { grid-template-columns: 1fr; } }
+  .map-wrap h2, .place-sec h2 { font: 800 1.15rem/1.2 var(--f-display); margin: 0 0 10px; }
+  h2 small { font: 400 13px var(--f-body); color: var(--muted); margin-left: 6px; }
+  .map-ar svg { width: 100%; height: auto; display: block; }
+  .tile:hover rect, .tile[aria-current] rect { stroke-width: 3.5; fill-opacity: 1; }
+  .tile:focus-visible rect { stroke: var(--sel); stroke-width: 4; }
+  .countries { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 6px; }
+  .countries a { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border: 1.5px solid var(--island-line); border-radius: 10px; text-decoration: none; color: var(--ink); background: var(--island); }
+  .countries a:hover, .countries a[aria-current] { border-color: var(--accent); }
+  .countries .fl { font-size: 18px; }
+  .countries .nm { flex: 1; font-weight: 600; font-size: 14px; }
+  .countries b { font: 700 14px var(--f-hand); color: var(--link); }
+  .mhead { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; padding: 0 12px 8px; }
+  .mhead h1 { margin: 0; font: 800 24px/1.2 var(--f-display); }
+  .mhead p { flex-basis: 100%; margin: 0; font-size: 13px; color: var(--muted); }
+  .mhead p[hidden] { display: none; }
+  .map-root { position: relative; height: 70vh; min-height: 280px; border-radius: 12px; overflow: hidden; border: 1px solid var(--island-line); margin: 0 8px; }
+  .map-root[hidden] { display: none; }
+  .mhead .cats-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; color: var(--muted); min-width: 0; }
+  .mhead .cats-legend[hidden] { display: none; }
+  .mhead .cats-legend span { display: inline-flex; align-items: center; gap: 5px; }
+  .mhead .cats-legend i { display: inline-block; }
+  .map-compass { all: unset; position: absolute; z-index: 2; top: 64px; right: 10px; width: 56px; height: 56px; display: grid; place-items: center; cursor: pointer; background: var(--island); border: 1px solid var(--island-line); border-radius: 50%; }
+  .map-compass[hidden] { display: none; }
+  .map-compass:focus-visible { outline: 2px solid var(--accent); }
+  .map-compass text { font: 800 11px var(--f-body); fill: var(--ink); }
+  .map-compass .north { fill: var(--c-crimen); }
+  .map-compass .south { fill: var(--muted); }
+  .map-compass svg { transform-origin: 50% 50%; }
+  .map-notes { position: absolute; z-index: 2; left: 10px; bottom: 10px; display: grid; justify-items: start; gap: 4px; max-width: min(62%, 460px); pointer-events: none; }
+  .map-notes[hidden] { display: none; }
+  .map-notes p { margin: 0; padding: 6px 10px; font-size: 12.5px; line-height: 1.35; background: var(--island); border: 1px solid var(--island-line); border-radius: 8px; color: var(--ink); }
+  .map-notes p[hidden] { display: none; }
+  .map-warn { max-width: 1400px; margin: 0 auto 8px; padding: 9px 12px; font-size: 13.5px; border: 1.5px solid var(--c-catastrofe); border-radius: 10px; }
+  .map-warn[hidden] { display: none; }
+  .map-warn a, .map-nogl a { color: var(--link); }
+  .map-nogl { position: absolute; inset: 0; z-index: 3; display: grid; align-content: center; justify-items: center; gap: 8px; padding: 24px; text-align: center; background: var(--island); }
+  .map-nogl[hidden] { display: none; }
+  .map-nogl p { max-width: 52ch; margin: 0; }
+  .map-tools[hidden] { display: none; }
+  .map-tools { position: absolute; z-index: 2; top: 64px; left: 10px; flex-wrap: wrap; max-width: calc(100% - 86px); display: flex; gap: 4px; padding: 4px; background: var(--island); border: 1px solid var(--island-line); border-radius: 10px; }
+  .map-tools button { all: unset; cursor: pointer; font: 700 13px/1 var(--f-body); color: var(--ink); padding: 8px 10px; border-radius: 7px; }
+  .map-tools button:hover, .map-tools button[aria-pressed="true"] { background: var(--grid); }
+  .map-tools button:focus-visible { outline: 2px solid var(--accent); }
+  .cats-legend { display: inline-flex; flex-wrap: wrap; gap: 4px 12px; }
+  .cats-legend i { width: 10px !important; height: 10px !important; border-radius: 50% !important; }
+  :global(.m-list) { max-height: 380px; overflow: auto; }
+  :global(.m-item) { all: unset; cursor: pointer; display: grid; gap: 2px; padding: 8px; border-radius: 8px; border: 1px solid var(--island-line); }
+  :global(.m-item:hover) { border-color: var(--accent); }
+  :global(.m-item small) { color: var(--muted); }
+  @media (max-width: 640px) {
+    .cats-legend { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; white-space: nowrap; scrollbar-width: none; }
+    .map-notes { bottom: 62px; max-width: calc(100% - 70px); }
+  }
+  .place-sec { max-width: 1200px; margin: 0 auto 24px; scroll-margin-top: 70px; }
+</style>
+<style is:global>
+  /* Caja de búsqueda y filtros sobre el mapa (la misma que en la línea del tiempo). */
+</style>

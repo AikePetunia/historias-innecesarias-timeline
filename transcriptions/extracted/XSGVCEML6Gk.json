@@ -1,0 +1,175 @@
+{
+ "meta": {
+  "video_id": "XSGVCEML6Gk",
+  "video_title": "Historias Innecesarias: La desaparición de Arshak Karhanyan",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4fdc57fe1694177c",
+  "transcript_words": 3846,
+  "seconds": 23.8,
+  "cost_usd_list": null,
+  "input_tokens": 8134,
+  "output_tokens": 3112,
+  "extracted_at": "2026-11-26T20:23:29"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La desaparición de Arshak Karhanyan",
+  "category": "crimen",
+  "summary": "Arshak Karhanyan, un oficial de la Policía de la Ciudad especializado en informática forense, desaparece misteriosamente tras mantener una breve reunión en la calle con un excompañero de la fuerza. La investigación judicial queda envuelta en maniobras de encubrimiento, borrado sistemático de pruebas informáticas y demoras deliberadas por parte de sus propios colegas y del juzgado a cargo.",
+  "start": {
+   "value": "2019-02-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:04",
+    "quote": "El domingo 24 de febrero al mediodía, mientras disfrutaba de su franco laboral, Arjak recibió una llamada."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "21:52",
+    "quote": "Al menos hasta el momento de la publicación de este video, no hay ninguna nueva información sobre el paradero de Darak."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Caballito",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Flores",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ezeiza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Arshak Karhanyan",
+    "role": "agente de la Policía de la Ciudad desaparecido",
+    "evidence": {
+     "t": "00:00",
+     "quote": "De origen armenio, Arj Carnián, de 27 años, había emigrado a Argentina con su familia en 1997."
+    }
+   },
+   {
+    "name": "Leonel Herba",
+    "role": "agente de la Policía de la Ciudad y última persona vista con la víctima",
+    "evidence": {
+     "t": "03:04",
+     "quote": "Quien lo había llamado era quien había sido su compañero en la división exposiciones, Leonel Erba, para avisarle que estaba fuera."
+    }
+   },
+   {
+    "name": "Tigrán Karhanyan",
+    "role": "hermano de la víctima",
+    "evidence": {
+     "t": "05:06",
+     "quote": "El lunes al mediodía, sin tener noticias sobre él, su hermano Tigrán fue a buscarlo hasta su departamento."
+    }
+   },
+   {
+    "name": "Vardush Datyvian",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "02:32",
+     "quote": "El sábado 23 de febrero de 2019, Arjak le envió un mensaje a su madre. Bardou diciéndole que al otro día le gustaría cenar algo en particular."
+    }
+   },
+   {
+    "name": "Santiago Vismara",
+    "role": "fiscal a cargo de la causa",
+    "evidence": {
+     "t": "07:08",
+     "quote": "El fiscal a cargo del caso era el Dr. Santiago Bismara, mientras que el juez era Alberto Baños."
+    }
+   },
+   {
+    "name": "Alberto Baños",
+    "role": "juez de instrucción inicial del caso, luego secretario de Derechos Humanos de la Nación",
+    "evidence": {
+     "t": "07:08",
+     "quote": "El fiscal a cargo del caso era el Dr. Santiago Bismara, mientras que el juez era Alberto Baños."
+    }
+   },
+   {
+    "name": "Juan Kassargian",
+    "role": "abogado de la familia Karhanyan",
+    "evidence": {
+     "t": "12:11",
+     "quote": "Ese mismo año, el abogado de la familia en ese entonces, Juan Casargia, confirmó que iban a pedir el cambio de carátula en la causa."
+    }
+   },
+   {
+    "name": "Mariano Przybylski",
+    "role": "abogado de la Secretaría de Derechos Humanos incorporado a la querella",
+    "evidence": {
+     "t": "17:18",
+     "quote": "Además, se sumaron a la querella el abogado y director nacional de políticas contra la violencia institucional de la Secretaría de Derechos Humanos, Mariano Sibilski."
+    }
+   },
+   {
+    "name": "Martín Yadarola",
+    "role": "juez que asumió la causa tras la renuncia de Baños",
+    "evidence": {
+     "t": "18:19",
+     "quote": "De esa manera, la causa quedó a cargo del juez subrogante Martín Yadarola, titular del juzgado en lo criminal y correccional número cuatro."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Muerte de Alberto Nisman (2015)",
+    "relation": "Karhanyan intervino como perito informático en el inicio de la investigación y una hipótesis vincula su degradación laboral a presiones sobre un dispositivo analizado en ese caso.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:02",
+     "quote": "Una que dice que en cibercrimen tuvo un cruce con un comisario cuando le pidieron que no incluyera un dispositivo analizado en la investigación por la muerte del fiscal Nichman."
+    }
+   },
+   {
+    "subject": "Robo de las manos de Juan Domingo Perón (1987)",
+    "relation": "El juez Alberto Baños estuvo a cargo de la reapertura de la investigación judicial en 1994, proceso durante el cual le robaron el expediente.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:38",
+     "quote": "tuvo a su cargo casos como la investigación sobre el robo de las manos de Perón, causa que reabrió en 1994 afirmando que había identificado un grupo que podría haber llevado a cabo el hecho."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe con errores fonéticos nombres y apellidos: «Arj Carnián» / «Arjak» por Arshak Karhanyan, «Bardou» / «Bard» por Vardush Datyvian, «Juan Casargia» por Juan Kassargian y «Mariano Sibilski» por Mariano Przybylski.",
+  "status": "en_curso",
+  "status_note": "La causa continúa abierta bajo el juez Martín Yadarola con intervención del EAAF y del Comité contra la Desaparición Forzada de la ONU, sin rastros del paradero de Karhanyan.",
+  "mentioned_people": [
+   {
+    "name": "Alberto Nisman",
+    "context": "fiscal cuya causa de muerte peritó Arshak Karhanyan"
+   },
+   {
+    "name": "Mauricio Macri",
+    "context": "presidente durante cuya gestión habría operado un presunto grupo de espionaje policial al que Arshak habría tenido acceso"
+   },
+   {
+    "name": "Juan Domingo Perón",
+    "context": "expresidente argentino cuyo expediente de profanación tramitó ante el juez Alberto Baños"
+   },
+   {
+    "name": "Alberto Fernández",
+    "context": "presidente de la Nación que recibió a la madre de Karhanyan e incrementó la recompensa"
+   }
+  ]
+ }
+}

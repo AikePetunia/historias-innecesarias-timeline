@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "video_id": "9LtWIG2c7G4",
+  "video_title": "Historias Innecesarias: NIKE",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "10720af7b0812e7a",
+  "transcript_words": 3401,
+  "seconds": 39.2,
+  "cost_usd_list": null,
+  "input_tokens": 7559,
+  "output_tokens": 5277,
+  "extracted_at": "2026-11-26T20:33:08"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Historia de Nike",
+  "category": "historia",
+  "summary": "Recorrido por los orígenes y el desarrollo de la marca deportiva Nike, nacida de la alianza entre Phil Knight y el entrenador Bill Bowerman. Abarca la ruptura con Onitsuka, el diseño del logotipo y del nombre en 1971, sus innovaciones en suelas y amortiguación, y las alianzas clave con figuras del deporte mundial.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:30",
+    "quote": "Nike cumple 50 años, pero para conocer la historia completa tenemos que remontarnos un poco más atrás, específicamente al año 1955."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "22:11",
+    "quote": "Me gustaría agradecer a toda la gente de Nike que confió en mí para hacer este video y para contar su historia en este 50 aniversario."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Oregón",
+    "region": "Oregón",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Japón",
+    "region": "",
+    "country": "Japón",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Phil Knight",
+    "role": "Cofundador de Blue Ribbon Sports y Nike",
+    "evidence": {
+     "t": "00:30",
+     "quote": "un joven atleta llamado Phil Knight ingresó a la universidad y conoció a quién sería su entrenador, Bill Bowerman."
+    }
+   },
+   {
+    "name": "Bill Bowerman",
+    "role": "Cofundador de Nike, entrenador de atletismo y creador de la suela de waffle",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Bowerman tenía una particularidad, lo obsesionaba el calzado, prestaba especial atención a lo que la gente se ponía en los pies."
+    }
+   },
+   {
+    "name": "Carolyn Davidson",
+    "role": "Diseñadora gráfica creadora del logotipo 'Swoosh'",
+    "evidence": {
+     "t": "04:04",
+     "quote": "Phil conoció de casualidad a Caroline Davidson, una estudiante de arte... por lo que contrató a Caroline por 2 la hora y le encargó el diseño de algunos anuncios."
+    }
+   },
+   {
+    "name": "Jeff Johnson",
+    "role": "Empleado de Blue Ribbon que propuso el nombre 'Nike'",
+    "evidence": {
+     "t": "06:37",
+     "quote": "Hasta que al otro día uno de sus empleados, Johnson, dijo haber soñado con el nombre correcto, Nike. A Phil encantó, lo asoció a la diosa griega de la victoria."
+    }
+   },
+   {
+    "name": "Frank Rudy",
+    "role": "Ingeniero aeroespacial que ideó el sistema de amortiguación con aire para zapatillas",
+    "evidence": {
+     "t": "13:50",
+     "quote": "apareció en escena Frank Rudy, un ingeniero aeroespacial que propuso algo que en principio sonaba algo extraño, inyectar aire en las zapatillas deportivas."
+    }
+   },
+   {
+    "name": "Diane Katz",
+    "role": "Diseñadora de indumentaria textil de Nike, creadora de la campera Windrunner",
+    "evidence": {
+     "t": "13:50",
+     "quote": "contrataron a Dian Cats y ella comenzó a trabajar como diseñadora. Es la responsable de que existan las, entre otras cosas, Wind Runners."
+    }
+   },
+   {
+    "name": "Jacqueline Hansen",
+    "role": "Atleta que fundó el Comité Internacional de Atletas con el respaldo de Nike",
+    "evidence": {
+     "t": "14:20",
+     "quote": "Los 70 finalizan con Jacquelyn Hansen, fundando el Comité Internacional de Atletas, fuertemente apoyado por Nike, que luchaba por darle más lugar y visibilidad a las mujeres."
+    }
+   },
+   {
+    "name": "Ilie Năstase",
+    "role": "Primer tenista profesional en firmar un contrato de patrocinio con Nike",
+    "evidence": {
+     "t": "11:48",
+     "quote": "un tenista rumano Il Nastas estaba ganando a todos con un flamante par de zapatillas Match Point... Él fue el primer atleta en tener un contrato con Nike."
+    }
+   },
+   {
+    "name": "Michael Jordan",
+    "role": "Estrella de la NBA contratada por Nike en 1984, figura de la línea Air Jordan",
+    "evidence": {
+     "t": "15:22",
+     "quote": "En 1984, Nike firma contrato con un prometedor novato en el basket, Michael Jordan, quien no buscaba una marca que solo hiciese cosas por él."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Volver al futuro (1985)",
+    "evidence": {
+     "t": "18:08",
+     "quote": "Otro dato que no podemos dejar pasar de esta época es esta aparición en una de las películas más importantes de la década, Volver al futuro."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Forrest Gump (1994)",
+    "evidence": {
+     "t": "18:38",
+     "quote": "Además, las Nike Cortés hicieron una aparición estelar en Forest Gamp."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Masacre de Múnich (1972)",
+    "relation": "El atentado terrorista contra la delegación israelí ocurrió mientras Bowerman estaba en Múnich y motivó su retiro como entrenador.",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:16",
+     "quote": "11 miembros del equipo israelí, tanto atletas como entrenadores, fueron secuestrados y asesinados por un grupo terrorista. Bowerman volvió a Oregon consternado y decidió dejar de ser entrenador."
+    }
+   },
+   {
+    "subject": "Copa Mundial de Fútbol de 2002",
+    "relation": "Marco del lanzamiento de la primera gran campaña publicitaria global de la empresa, titulada Secret Tournament.",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:09",
+     "quote": "otro gran envión para la marca fue el Mundial 2002, donde Nike desplegaría su primera campaña de marketing a nivel mundial, Secret Tournament."
+    }
+   }
+  ],
+  "doubts": "Varios nombres propios fueron deformados por los subtítulos: 'Caroline Davidson' en lugar de Carolyn Davidson, 'Il Nastas' por Ilie Năstase, 'Dian Cats' por Diane Katz, 'Forest Gamp' por Forrest Gump y 'Jeff Petriy' por Geoff Petrie.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Tiger Woods",
+    "context": "Golfista patrocinado por la marca desde comienzos de los años noventa."
+   },
+   {
+    "name": "Serena Williams",
+    "context": "Tenista de élite patrocinada por la marca."
+   },
+   {
+    "name": "Geoff Petrie",
+    "context": "Basquetbolista de los Portland Trail Blazers fotografiado usando zapatillas Nike en 1972."
+   },
+   {
+    "name": "Joan Benoit",
+    "context": "Corredora que ganó la carrera de 10.000 metros en 1984 calzando zapatillas Nike Pegasus."
+   },
+   {
+    "name": "Steve Prefontaine",
+    "context": "Corredor para quien Bowerman confeccionó zapatillas especiales de clavos."
+   }
+  ]
+ }
+}

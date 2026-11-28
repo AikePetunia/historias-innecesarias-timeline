@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "video_id": "0AlTHZ1Cb6s",
+  "video_title": "QUE PASA si te encuentran MARIHUANA en...",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e378e870c5f20685",
+  "transcript_words": 1508,
+  "seconds": 27.1,
+  "cost_usd_list": null,
+  "input_tokens": 4703,
+  "output_tokens": 3303,
+  "extracted_at": "2026-11-26T20:50:47"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Leyes y penas por marihuana en el mundo",
+  "category": "curiosidad",
+  "summary": "Repaso de las legislaciones más severas del planeta respecto al consumo y tenencia de marihuana. A través de varios países, se exponen casos reales de personas condenadas a prisión, deportación o pena de muerte por cantidades mínimas.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "hoy vamos a hablar de esos países donde es ilegal a escalas mucho mayores países donde no te gustaría que te encuentren con un porro en el bolsillo."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "07:39",
+    "quote": "ya saben a dónde no viajar si por algún motivo tienen algo de faso encima."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Singapur",
+    "region": "Singapur",
+    "country": "Singapur",
+    "main": false
+   },
+   {
+    "name": "Dubái",
+    "region": "Dubái",
+    "country": "Emiratos Árabes Unidos",
+    "main": false
+   },
+   {
+    "name": "Indonesia",
+    "region": "Indonesia",
+    "country": "Indonesia",
+    "main": false
+   },
+   {
+    "name": "Japón",
+    "region": "Japón",
+    "country": "Japón",
+    "main": false
+   },
+   {
+    "name": "Tailandia",
+    "region": "Tailandia",
+    "country": "Tailandia",
+    "main": false
+   },
+   {
+    "name": "Malasia",
+    "region": "Malasia",
+    "country": "Malasia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Junnosuke Taguchi",
+    "role": "cantante de pop japonés detenido por posesión de cannabis",
+    "evidence": {
+     "t": "02:02",
+     "quote": "en mayo de 2019 el cantante de pop japonés ya no tsuki tabucchi y su novia reina com y fueron arrestados por tener 2,2 gramos de cannabis en su casa."
+    }
+   },
+   {
+    "name": "Rena Komine",
+    "role": "actriz japonesa detenida junto a Junnosuke Taguchi",
+    "evidence": {
+     "t": "02:02",
+     "quote": "su novia reina com y fueron arrestados por tener 2,2 gramos de cannabis en su casa tuvieron que pagar una fianza de 28 mil 900 dólares cada uno."
+    }
+   },
+   {
+    "name": "Chijioke Stephen Obioha",
+    "role": "turista nigeriano ejecutado en la horca en Singapur",
+    "evidence": {
+     "t": "05:06",
+     "quote": "en el año 2016 un turista nigeriano llamado chico que steve y no vio a fue ahorcado porque le encontraron unos dos kilos y medio de marihuana."
+    }
+   },
+   {
+    "name": "Keith Andrew Brown",
+    "role": "condenado a prisión en Emiratos Árabes Unidos por restos en el calzado",
+    "evidence": {
+     "t": "05:36",
+     "quote": "en 2008 en ese país en los emiratos árabes unidos kate andrew brown fue condenado a 4 años de prisión porque le encontraron escucha bien 0000 3 gramos de marihuana pegado en sus zapatos."
+    }
+   },
+   {
+    "name": "Connor Clements",
+    "role": "británico condenado a prisión en Dubái por admitir consumo previo",
+    "evidence": {
+     "t": "06:07",
+     "quote": "en el año 2017 connor clements fue condenado a 2 años de prisión cuando se mudó a dubai porque le preguntaron si en algún momento consumió algún tipo de estupefaciente y él dijo que sí."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Historia y prohibición de la marihuana",
+    "relation": "Video previo del canal donde se aborda la historia de la planta y el proceso de su prohibición global.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "hace un tiempo hice un vídeo sobre la marihuana donde te contaba toda su historia y cómo fue que terminó siendo ilegal y la situación en ese aspecto en muchos países."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deformó varios nombres extranjeros que fueron corregidos: 'ya no tsuki tabucchi' (Junnosuke Taguchi), 'reina com y' (Rena Komine), 'chico que steve y no vio a' (Chijioke Stephen Obioha) y 'kate andrew brown' (Keith Andrew Brown).",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

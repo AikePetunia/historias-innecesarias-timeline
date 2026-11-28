@@ -1,0 +1,106 @@
+{
+ "meta": {
+  "video_id": "OWmRNbsLjr0",
+  "video_title": "Historias Innecesarias: Ycua Bolaños - El infierno en la tierra - 20 años",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d06dbdf5221894ed",
+  "transcript_words": 2469,
+  "seconds": 20.9,
+  "cost_usd_list": null,
+  "input_tokens": 6043,
+  "output_tokens": 2750,
+  "extracted_at": "2026-11-26T20:45:05"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Tragedia de Ycuá Bolaños",
+  "category": "catastrofe",
+  "summary": "Un incendio desatado en el patio de comidas del supermercado Ycuá Bolaños en Asunción se propagó velozmente por todo el edificio debido a fallas estructurales y falta de mantenimiento. Durante la evacuación, los accesos fueron clausurados por orden patronal para evitar saqueos, provocando la muerte de cientos de personas atrapadas.",
+  "start": {
+   "value": "2004-08-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "Asunción, Paraguay, primero de agosto del año 2004. El supermercado Ycuá Bolaños, ubicado en el barrio Santísima Trinidad, está repleto de gente."
+   }
+  },
+  "end": {
+   "value": "2008-02-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:18",
+    "quote": "El 9 de enero de 2008 el tribunal de sentencia dio por finalizado el debate del juicio y el 2 de febrero se leería la sentencia."
+   }
+  },
+  "end_label": "sentencia del segundo juicio",
+  "places": [
+   {
+    "name": "Supermercado Ycuá Bolaños, Barrio Santísima Trinidad",
+    "region": "Asunción",
+    "country": "Paraguay",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Juan Pío Paiva",
+    "role": "fundador y copropietario del supermercado",
+    "evidence": {
+     "t": "01:32",
+     "quote": "La cadena de supermercados había sido fundada por Juan Pío Paiva y al menos la sucursal de Santísima Trinidad era manejada por su hijo Daniel Paiva."
+    }
+   },
+   {
+    "name": "Víctor Daniel Paiva",
+    "role": "administrador y copropietario del supermercado",
+    "evidence": {
+     "t": "11:18",
+     "quote": "Fueron detenidos Juan Pío Paiva, el dueño; su hijo Víctor Daniel Paiva; el guardia Daniel Areco, quien disparó al aire y cerró las puertas."
+    }
+   },
+   {
+    "name": "Daniel Areco",
+    "role": "guardia de seguridad del supermercado",
+    "evidence": {
+     "t": "04:06",
+     "quote": "Un guardia de seguridad llamado Daniel Areco lo vio y después de disparar dos veces al aire para asustarlo, cerró la reja y literalmente encerró a la gente."
+    }
+   },
+   {
+    "name": "Humberto Casaccia",
+    "role": "accionista del supermercado",
+    "evidence": {
+     "t": "12:50",
+     "quote": "Humberto Casaccia, un accionista, a 2 años y 6 meses de cárcel."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Peor tragedia en tiempos de paz en la historia de Paraguay",
+    "evidence": {
+     "t": "05:40",
+     "quote": "Y así, con un saldo de 327 muertos y 249 heridos, finalizaba la que es considerada como la peor tragedia en tiempos de paz en la historia de Paraguay."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Tragedia de República Cromañón (2004)",
+    "relation": "Incendio ocurrido cuatro meses después en Buenos Aires marcado por negligencia, salidas clausuradas y fallas en los controles estatales.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:51",
+     "quote": "Y acá en Argentina no nos quedamos atrás, ya que tan sólo cuatro meses después del incendio del supermercado sufrimos un hecho que también reflejó la irresponsabilidad y la corrupción."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "La justicia paraguaya condenó a penas de prisión a los dueños del supermercado, a un guardia de seguridad y a funcionarios municipales.",
+  "mentioned_people": []
+ }
+}

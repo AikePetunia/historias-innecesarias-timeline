@@ -1,0 +1,313 @@
+{
+ "meta": {
+  "video_id": "ceBAzgWrS_8",
+  "video_title": "Historias Innecesarias: Los Narcosatánicos",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0989f50dca33edc8",
+  "transcript_words": 5591,
+  "seconds": 47.2,
+  "cost_usd_list": 0.2640884,
+  "input_tokens": 66373,
+  "output_tokens": 5782,
+  "extracted_at": "2026-11-26T19:25:31"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los Narcosatánicos de Matamoros",
+  "category": "crimen",
+  "summary": "Adolfo de Jesús Constanzo, criado entre rituales afrocubanos, armó en México una secta que vendía protección sobrenatural a narcotraficantes del Cártel del Golfo y que practicaba sacrificios humanos en el rancho Santa Elena, en las afueras de Matamoros. Durante más de un año mataron a decenas de personas sin que nadie investigara. Todo cambió cuando secuestraron a un estudiante estadounidense durante el Spring Break y la presión de Estados Unidos obligó a las autoridades mexicanas a buscarlo.",
+  "start": {
+   "value": "1989-04-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "11 de abril de 1989, Matamoros, México. Un grupo de agentes de la Policía Judicial Federal camina bajo el sol"
+   }
+  },
+  "end": {
+   "value": "1994",
+   "precision": "año",
+   "evidence": {
+    "t": "26:24",
+    "quote": "pero en 1994 un segundo juicio le sumó cargos mucho más graves y mucho más específicos"
+   }
+  },
+  "end_label": "segundo juicio y condena de Sara Aldrete",
+  "places": [
+   {
+    "name": "Rancho Santa Elena, Matamoros",
+    "region": "Tamaulipas",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "London Pub, Matamoros",
+    "region": "Tamaulipas",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Departamento de calle Río Sena 19, colonia Cuauhtémoc, Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Centro Femenil de Reinserción Social de Tepepan, Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Miami",
+    "region": "Florida",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Brownsville",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "South Padre Island",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Santa Fe",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Universidad de Texas en Austin",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Adolfo de Jesús Constanzo",
+    "role": "líder de la secta narcosatánica y palero que dirigía los sacrificios",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Adolfo de Jesús Constanzo nació el primero de noviembre de 1962 en Miami, Florida."
+    }
+   },
+   {
+    "name": "Delia Aurora González",
+    "role": "madre de Constanzo, practicante de Palo Mayombe que lo inició en los rituales",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Su madre, Delia Aurora González, era una inmigrante cubana que practicaba Palo Mayombe"
+    }
+   },
+   {
+    "name": "Martín Quintana Rodríguez",
+    "role": "primer discípulo y amante de Constanzo, mano derecha; reclutaba víctimas; murió con él",
+    "evidence": {
+     "t": "03:35",
+     "quote": "Su primer discípulo y amante fue Martín Quintana Rodríguez, quien se convirtió en su mano derecha"
+    }
+   },
+   {
+    "name": "Omar Orea Ochoa",
+    "role": "amante y colaborador de Constanzo; detenido, murió en prisión en 1990",
+    "evidence": {
+     "t": "04:06",
+     "quote": "Poco después incorporó a Omar Orea Ochoa, otro joven que se convirtió en amante y colaborador."
+    }
+   },
+   {
+    "name": "Sara María Aldrete Villarreal",
+    "role": "«la madrina», suma sacerdotisa y segunda al mando de la secta; condenada",
+    "evidence": {
+     "t": "12:14",
+     "quote": "una persona cuya presencia le daría al caso su nombre más conocido, Sara María Aldrete Villarreal"
+    }
+   },
+   {
+    "name": "Serafín Hernández García",
+    "role": "copropietario del rancho Santa Elena y narcotraficante local; detenido en un retén y condenado",
+    "evidence": {
+     "t": "19:20",
+     "quote": "Serafín Hernández García, uno de los dueños del rancho, fue detenido en un retén de rutina"
+    }
+   },
+   {
+    "name": "Elio Hernández Rivera",
+    "role": "copropietario del rancho Santa Elena; guió a la policía hasta las fosas; condenado",
+    "evidence": {
+     "t": "19:50",
+     "quote": "Bajo presión y amenaza, Elio aceptó guiar a los agentes hasta el rancho Santa Elena."
+    }
+   },
+   {
+    "name": "Mark James Kilroy",
+    "role": "víctima, estudiante estadounidense secuestrado en Matamoros durante el Spring Break",
+    "evidence": {
+     "t": "17:20",
+     "quote": "Kilroy, de 21 años, hijo de una familia de Santa Fe, Texas, estudiaba premedicina en la Universidad de Texas"
+    }
+   },
+   {
+    "name": "Ken Kilroy",
+    "role": "tío de Mark Kilroy, agente de aduanas de Estados Unidos",
+    "evidence": {
+     "t": "17:20",
+     "quote": "su tío Ken Kilroy trabajaba como agente de aduanas en Estados Unidos"
+    }
+   },
+   {
+    "name": "David Serna",
+    "role": "colaborador menor de la secta que dio datos sobre el rancho a la policía",
+    "evidence": {
+     "t": "19:50",
+     "quote": "llamado David Serna proporcionó datos adicionales sobre la ubicación del rancho"
+    }
+   },
+   {
+    "name": "Álvaro de León Valdés",
+    "role": "«el Duby», miembro de la secta que mató a Constanzo y Quintana por orden del líder",
+    "evidence": {
+     "t": "30:00",
+     "quote": "Álvaro de León Valdés, el Dubi, el hombre que acribilló a Constanzo y a Quintana"
+    }
+   },
+   {
+    "name": "Ramón Paz Esquivel",
+    "role": "víctima, apodado «La Claudia», reclutado en ambientes nocturnos y sacrificado",
+    "evidence": {
+     "t": "15:17",
+     "quote": "Ramón Paz Esquivel, apodado La Claudia, fue una de esas víctimas."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Borderland (2007)",
+    "evidence": {
+     "t": "31:30",
+     "quote": "todo esto inspiró la película Borderland de 2007 que recrea libremente la historia"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Docuserie de HBO de tres episodios sobre Sara Aldrete",
+    "evidence": {
+     "t": "31:30",
+     "quote": "En HBO, por su parte, hay una docuserie de tres episodios que se centra en Sara"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Serie documental de Vix sobre el caso",
+    "evidence": {
+     "t": "31:30",
+     "quote": "la plataforma Vix también tiene una serie documental respecto al caso"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Entrevista a Sara Aldrete en el podcast Penitencia (2024)",
+    "evidence": {
+     "t": "27:57",
+     "quote": "En 2024 dio otra entrevista desde la cárcel para el podcast penitencia."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La palabra «narcosatánico» se incorporó al lenguaje popular",
+    "evidence": {
+     "t": "31:30",
+     "quote": "La palabra narcosatánico se incorporó al lenguaje popular mexicano y latinoamericano"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Asesinato del periodista Manuel Buendía (1984)",
+    "relation": "Muestra la connivencia de la Dirección Federal de Seguridad con el narco, el contexto de impunidad en el que creció la secta de Constanzo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:07",
+     "quote": "fue señalado como intelectual del asesinato del periodista Manuel Buendía en mayo del 84"
+    }
+   },
+   {
+    "subject": "Cártel del Golfo y Juan García Ábrego",
+    "relation": "Constanzo se instaló en Matamoros para vender protección sobrenatural al entorno de este cártel, y algunas víctimas eran rivales suyos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:09",
+     "quote": "comenzó a ofrecer sus servicios al entorno del cártel del Golfo"
+    }
+   },
+   {
+    "subject": "Crisis económica mexicana de 1982",
+    "relation": "La crisis y la debilidad institucional que dejó favorecieron la expansión del narcotráfico en el que se apoyó la secta.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:36",
+     "quote": "La década de los 80 en México arrancó con una crisis económica brutal."
+    }
+   },
+   {
+    "subject": "Cártel de Guadalajara y Miguel Ángel Félix Gallardo",
+    "relation": "Formaba parte del mapa del narcotráfico mexicano de los 80 en el que operaba la secta.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:37",
+     "quote": "el Cártel de Guadalajara, liderado por Miguel Ángel Félix Gallardo, controlaba el tráfico de drogas"
+    }
+   }
+  ],
+  "doubts": "Edades inconsistentes: el video dice que Constanzo murió «hacia los 26 años», pero un noticiero de archivo le da 27; Sara tenía 23 años en 1987 y un noticiero le da 24 en 1989. Número de víctimas: el video habla de 15 cuerpos en un año y medio, mientras que un noticiero dice 14 personas en 9 meses. Sobre la condena de Sara, el video habla de 62 años reducidos a 50, pero un clip de archivo dice que un juez la absolvió de homicidio y asociación delictuosa. El video llama «hermanos» a Serafín Hernández García y Elio Hernández Rivera, pero los apellidos no coinciden: la relación de parentesco es dudosa. El alias aparece en el subtitulado como «Dubi» y «Duby», y el apellido como «Valdés» (las fuentes suelen escribir «Valdez»). Sobre si Álvaro de León murió en prisión, el propio video dice que no está claro. El nombre de la entrevistadora del podcast Penitencia aparece solo como «Saskia». El presidente de Estados Unidos al que se refiere el video es George H. W. Bush.",
+  "status": "resuelto",
+  "status_note": "Constanzo y Quintana murieron en 1989. Sara Aldrete y los Hernández fueron condenados, y Sara sigue presa. Álvaro de León pasó más de 33 años sin sentencia firme, y nunca se investigó a los clientes de alto perfil.",
+  "mentioned_people": [
+   {
+    "name": "José López Portillo",
+    "context": "presidente de México durante la crisis petrolera de principios de los 80"
+   },
+   {
+    "name": "Miguel de la Madrid",
+    "context": "presidente de México desde 1982"
+   },
+   {
+    "name": "José Antonio Zorrilla Pérez",
+    "context": "director de la Dirección Federal de Seguridad, señalado por el crimen de Buendía"
+   },
+   {
+    "name": "Manuel Buendía",
+    "context": "periodista asesinado en 1984"
+   },
+   {
+    "name": "Miguel Ángel Félix Gallardo",
+    "context": "líder del Cártel de Guadalajara"
+   },
+   {
+    "name": "Juan García Ábrego",
+    "context": "líder del Cártel del Golfo"
+   },
+   {
+    "name": "George H. W. Bush",
+    "context": "presidente de Estados Unidos que exigió respuestas por Kilroy"
+   },
+   {
+    "name": "Carlos Salinas de Gortari",
+    "context": "presidente de México en 1989"
+   },
+   {
+    "name": "Saskia Niño de Rivera",
+    "context": "conductora del podcast Penitencia que entrevistó a Sara Aldrete en 2024"
+   }
+  ]
+ }
+}

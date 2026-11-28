@@ -1,0 +1,126 @@
+{
+ "meta": {
+  "video_id": "qzDQKPCbcb8",
+  "video_title": "Historias Innecesarias: No soy un robot (CAPTCHA)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "821725f2d990d088",
+  "transcript_words": 2398,
+  "seconds": 27.3,
+  "cost_usd_list": null,
+  "input_tokens": 5734,
+  "output_tokens": 3518,
+  "extracted_at": "2026-11-26T20:36:09"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Historia y funcionamiento del CAPTCHA",
+  "category": "ciencia",
+  "summary": "Para frenar el avance de bots y correos spam, el informático guatemalteco Luis von Ahn y su equipo idearon a principios de los 2000 un sistema de autenticación basado en la capacidad humana de reconocer caracteres distorsionados. Con el tiempo, el método evolucionó hacia reCAPTCHA para transcribir textos históricos y terminó siendo adquirido por Google para perfeccionar sus modelos de inteligencia artificial y reconocimiento visual.",
+  "start": {
+   "value": "2000",
+   "precision": "año",
+   "evidence": {
+    "t": "02:35",
+    "quote": "en ese año del año 2000 louis asistió a una charla que brindaba una persona que trabajaba en yahoo... comentaron 10 problemas puntuales que aún no sabían cómo resolver"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "13:23",
+    "quote": "actualmente tanto el captcha como el re captcha quedaron por completo en las manos de google"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Guatemala",
+    "region": "",
+    "country": "Guatemala",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Luis von Ahn",
+    "role": "Informático guatemalteco, creador del CAPTCHA y reCAPTCHA",
+    "evidence": {
+     "t": "02:05",
+     "quote": "tenemos que conocer a luis von ahn un guatemalteco nacido el 19 de agosto de 1978"
+    }
+   },
+   {
+    "name": "Manuel Blum",
+    "role": "Profesor, mentor de Luis von Ahn y co-creador de CAPTCHA",
+    "evidence": {
+     "t": "02:35",
+     "quote": "estuvo bajo la tutela de uno de los profesores más renombrados de esa universidad manuel bloom el único latinoamericano ganador del premio turing"
+    }
+   },
+   {
+    "name": "Nicholas J. Hopper",
+    "role": "Co-creador de CAPTCHA",
+    "evidence": {
+     "t": "04:37",
+     "quote": "en 2003 louis junto a manuel blum nicholas hooper y jon lankford crearon una versión del desde ese preciso momento denominado captcha"
+    }
+   },
+   {
+    "name": "John Langford",
+    "role": "Co-creador de CAPTCHA",
+    "evidence": {
+     "t": "04:37",
+     "quote": "en 2003 louis junto a manuel blum nicholas hooper y jon lankford crearon una versión del desde ese preciso momento denominado captcha"
+    }
+   },
+   {
+    "name": "Ben Maurer",
+    "role": "Co-desarrollador de reCAPTCHA",
+    "evidence": {
+     "t": "07:13",
+     "quote": "louis solicitó ayuda a ben maurer calling mcmillen y david abraham y desarrollaron lo que sería la siguiente fase del captcha"
+    }
+   },
+   {
+    "name": "Colin McMillen",
+    "role": "Co-desarrollador de reCAPTCHA",
+    "evidence": {
+     "t": "07:13",
+     "quote": "louis solicitó ayuda a ben maurer calling mcmillen y david abraham y desarrollaron lo que sería la siguiente fase del captcha"
+    }
+   },
+   {
+    "name": "David Abraham",
+    "role": "Co-desarrollador de reCAPTCHA",
+    "evidence": {
+     "t": "07:13",
+     "quote": "louis solicitó ayuda a ben maurer calling mcmillen y david abraham y desarrollaron lo que sería la siguiente fase del captcha"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Premio Turing otorgado a Manuel Blum",
+    "evidence": {
+     "t": "02:35",
+     "quote": "manuel bloom el único latinoamericano ganador del premio turing"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtítulo transcribe fonéticamente varios nombres en inglés: 'manuel bloom' (Manuel Blum), 'nicholas hooper' (Nicholas Hopper), 'jon lankford' (John Langford) y 'calling mcmillen' (Colin McMillen). Además, el video sitúa el doctorado de Von Ahn con Blum en Duke, cuando históricamente el doctorado y el desarrollo de CAPTCHA se realizaron en Carnegie Mellon University.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,203 @@
+{
+ "meta": {
+  "video_id": "Cl0jSuFIWis",
+  "video_title": "Historias Innecesarias: Miguel Bru",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "db1910bab9cbb1b1",
+  "transcript_words": 3454,
+  "seconds": 40.9,
+  "cost_usd_list": null,
+  "input_tokens": 7261,
+  "output_tokens": 5450,
+  "extracted_at": "2026-11-26T20:34:08"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición y asesinato de Miguel Bru",
+  "category": "crimen",
+  "summary": "En agosto de 1993, el estudiante de periodismo Miguel Bru fue secuestrado, torturado y asesinado en la comisaría 9.ª de La Plata tras haber denunciado hostigamiento policial. Pese a la complicidad judicial inicial y a que sus restos nunca fueron hallados, la incansable lucha de su madre logró la condena de los policías responsables.",
+  "start": {
+   "value": "1993-08-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "13:01",
+    "quote": "pudo saberse que miguel bru fue ingresado en esa seccional el 17 de agosto de 1993 entre las 11 y las 12 de la noche"
+   }
+  },
+  "end": {
+   "value": "1999-05",
+   "precision": "mes",
+   "evidence": {
+    "t": "16:07",
+    "quote": "el juicio oral y público comenzó recién en mayo de 1999"
+   }
+  },
+  "end_label": "juicio",
+  "places": [
+   {
+    "name": "La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Magdalena",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Miguel Bru",
+    "role": "estudiante de periodismo y músico, víctima de desaparición forzada, tortura y asesinato",
+    "evidence": {
+     "t": "01:31",
+     "quote": "en 1993 se sumaría a la lista de víctimas de la policía miguel bru en ese entonces miguelo como le decían sus amigos amiga tenía 23 años"
+    }
+   },
+   {
+    "name": "Rosa Schonfeld de Bru",
+    "role": "madre de la víctima e impulsora del reclamo de justicia y la búsqueda de su cuerpo",
+    "evidence": {
+     "t": "05:08",
+     "quote": "desesperada a la madre de miguel rosa se dirigió a la comisaría de su barrio para realizar la denuncia"
+    }
+   },
+   {
+    "name": "Amílcar Vara",
+    "role": "juez penal a cargo del encubrimiento inicial de la causa, posteriormente destituido",
+    "evidence": {
+     "t": "05:38",
+     "quote": "el juez a cargo de la causa amílcar vara orden un rastrillaje en punta blanca con caballería y los bomberos pero no encontraron nada"
+    }
+   },
+   {
+    "name": "Walter Abrigo",
+    "role": "subcomisario de la comisaría 9.ª de La Plata, condenado a prisión perpetua por tortura seguida de muerte",
+    "evidence": {
+     "t": "17:39",
+     "quote": "finalmente en el juicio se condenó a prisión perpetua a los policías justo josé lópez y walter abrigo"
+    }
+   },
+   {
+    "name": "Justo José López",
+    "role": "sargento de la comisaría 9.ª de La Plata, condenado a prisión perpetua por tortura seguida de muerte",
+    "evidence": {
+     "t": "17:39",
+     "quote": "finalmente en el juicio se condenó a prisión perpetua a los policías justo josé lópez y walter abrigo"
+    }
+   },
+   {
+    "name": "Juan Domingo Ojeda",
+    "role": "comisario de la seccional 9.ª de La Plata, condenado por omisión y encubrimiento de torturas",
+    "evidence": {
+     "t": "18:09",
+     "quote": "juan domingo juega como actor penalmente responsable del delito de tortura posibilitada por la indiferencia la pena de dos años de prisión"
+    }
+   },
+   {
+    "name": "Ramón Eduardo Ceressetto",
+    "role": "oficial de policía condenado por adulterar y suprimir el nombre de Bru en el libro de guardia",
+    "evidence": {
+     "t": "18:39",
+     "quote": "ramón eduardo ser excepto como autor penalmente responsable de los delitos de favorecimiento real y supresión del documento público"
+    }
+   },
+   {
+    "name": "Horacio Suazo",
+    "role": "detenido testigo de las torturas que confesó a su hermana lo ocurrido y fue asesinado tiempo después",
+    "evidence": {
+     "t": "10:27",
+     "quote": "el preso que había contado lo que vio a su hermana horacio suazo fue asesinado en un operativo con pruebas plantadas"
+    }
+   },
+   {
+    "name": "Mauro Martínez",
+    "role": "preso testigo en el juicio contra los policías, asesinado por fuerzas de seguridad en 2002",
+    "evidence": {
+     "t": "18:39",
+     "quote": "en 2002 otro de los presos que había declarado en el juicio mauro veto martínez fue asesinado"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Asociación Miguel Bru (creada formalmente con apoyo de León Gieco en 2002)",
+    "evidence": {
+     "t": "19:10",
+     "quote": "desde 2002 leon gieco es fundador y padrino de la asociación miguel bru que brinda apoyo contención y acompañamiento en la búsqueda de justicia"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Walter Bulacio (1991)",
+    "relation": "Citado como antecedente de la brutalidad y detenciones arbitrarias de jóvenes por parte de la policía tras el regreso democrático.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:00",
+     "quote": "en abril de 1991 walter bulacio fue arrestado por efectivos cuando iba un recital de patricio rey y sus redonditos de ricota"
+    }
+   },
+   {
+    "subject": "Caso Andrés Núñez (1990)",
+    "relation": "Mencionado como caso previo de tortura seguida de muerte en dependencias policiales de La Plata.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:00",
+     "quote": "en septiembre de ese mismo año andrés núñez murió a manos de policías de la brigada de investigaciones de la plata"
+    }
+   },
+   {
+    "subject": "Asesinato de José Luis Cabezas (1997)",
+    "relation": "Se lo referencia al recordar que fue el reportero gráfico que fotografió al jefe de la Policía Bonaerense para la revista Noticias.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:49",
+     "quote": "ahí se nombraba al oficial como el jefe de la [ __ ] policía la fotografía de la tapa la tomó josé luís cabezas"
+    }
+   }
+  ],
+  "doubts": "En el minuto 08:18 la transcripción dice 'anastasio el jefe de la policía bonaerense'; se refiere al comisario general Pedro Klodczyk. En 10:57 se menciona a un 'juez de la busque' reemplazando a Vara, lo que parece una deformación fonética del nombre del magistrado.",
+  "status": "resuelto",
+  "status_note": "La justicia condenó a prisión perpetua a los policías autores materiales del crimen y con penas de prisión a los encubridores, si bien el paradero del cuerpo de Miguel Bru continúa sin esclarecerse.",
+  "mentioned_people": [
+   {
+    "name": "Pedro Klodczyk",
+    "context": "Jefe de la Policía Bonaerense durante la investigación (deformado en el subtítulo como 'anastasio')."
+   },
+   {
+    "name": "José Luis Cabezas",
+    "context": "Fotógrafo que retrató al jefe de la policía provincial para la revista Noticias."
+   },
+   {
+    "name": "León Gieco",
+    "context": "Músico popular, fundador y padrino de la Asociación Miguel Bru."
+   },
+   {
+    "name": "Jorge Rial",
+    "context": "Conductor de televisión que contactó a la madre de Bru con un supuesto psíquico."
+   },
+   {
+    "name": "Maximiliano Albanese",
+    "context": "Joven asesinado por policías en 1990, citado como antecedente de violencia policial."
+   },
+   {
+    "name": "Sergio Sabini",
+    "context": "Víctima fatal de un tiroteo policial en 1991, citada como contexto."
+   },
+   {
+    "name": "Paulo Guardati",
+    "context": "Joven desaparecido por la policía en Mendoza en 1992, citado como precedente."
+   },
+   {
+    "name": "Néstor Bru",
+    "context": "Padre de Miguel Bru, fallecido en 2022 tras años de reclamo de justicia."
+   }
+  ]
+ }
+}

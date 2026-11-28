@@ -1,0 +1,168 @@
+{
+ "meta": {
+  "video_id": "gz_QmeFFQG4",
+  "video_title": "Historias Innecesarias: San Juanico - La peor explosión de gas en la historia de México",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "77bdee04a8bb076d",
+  "transcript_words": 2625,
+  "seconds": 29.8,
+  "cost_usd_list": 0.1586204,
+  "input_tokens": 59077,
+  "output_tokens": 3427,
+  "extracted_at": "2026-11-26T19:28:32"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Explosión de San Juanico (1984)",
+  "category": "catastrofe",
+  "summary": "En la madrugada del 19 de noviembre de 1984 se rompió una válvula en la terminal de gas licuado de Pemex en San Juan Ixhuatepec. La nube de gas llegó a una antorcha de la planta y desató una cadena de explosiones tipo BLEVE que arrasó el barrio obrero que había crecido alrededor de los tanques. El video repasa la respuesta caótica, las causas técnicas, la falta de indemnizaciones a los sobrevivientes, la creación de Protección Civil y las tragedias parecidas que vinieron después en México.",
+  "start": {
+   "value": "1984-11-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "A las 5:30 de la mañana del 19 de noviembre de 1984, una nube invisible empezó a expandirse"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "San Juan Ixhuatepec (San Juanico), terminal de gas de Pemex",
+    "region": "Estado de México",
+    "country": "México",
+    "main": true
+   },
+   {
+    "name": "Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Tlahuelilpan",
+    "region": "Hidalgo",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Puente de la Concordia, Iztapalapa",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Bhopal",
+    "region": "Madhya Pradesh",
+    "country": "India",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Alabado a San Juanico, de Óscar Chávez",
+    "evidence": {
+     "t": "14:32",
+     "quote": "el cantautor Ócar Chávez compuso alabado a San Juanico, una canción de protesta"
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "San Juanico, de El Tri",
+    "evidence": {
+     "t": "14:32",
+     "quote": "Años después el TRI lanzó su tema San Juanito."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Peligro prohibido excavar (proyecto artístico comunitario de memoria)",
+    "evidence": {
+     "t": "15:02",
+     "quote": "proyectos culturales como Peligro prohibido excavar, una iniciativa comunitaria"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Cifras oficiales: 498 muertos y más de 4.000 heridos",
+    "evidence": {
+     "t": "05:50",
+     "quote": "Las cifras oficiales hablaron de 498 muertos y más de 4,000 heridos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Origen de la Dirección General de Protección Civil de México",
+    "evidence": {
+     "t": "13:02",
+     "quote": "fue el detonante para la creación de la Dirección General de Protección Civil en México"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Parque ecológico en el predio de la planta, inaugurado en 1987",
+    "evidence": {
+     "t": "14:02",
+     "quote": "se construyó el parque ecológico inaugurado en 1987"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Terremoto de México (1985)",
+    "relation": "El autor relaciona ese terremoto con el crecimiento desordenado de la zona metropolitana que llevó a construir viviendas pegadas a la planta.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:15",
+     "quote": "algo que ya hablamos en el video sobre el terremoto del 85"
+    }
+   },
+   {
+    "subject": "Desastre de Bhopal (1984)",
+    "relation": "Catástrofe industrial casi simultánea con las mismas causas: negligencia y barrios pobres rodeando la planta.",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:02",
+     "quote": "tan solo dos semanas después de lo ocurrido en Bopal, India, sucedió algo parecido"
+    }
+   },
+   {
+    "subject": "Explosión del ducto de Pemex en Tlahuelilpan (2019)",
+    "relation": "Otra explosión ligada a instalaciones de Pemex que el video presenta como prueba de que los errores de San Juanico se repiten.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:32",
+     "quote": "en enero de 2019 en el municipio de Tlahuelilpán, Hidalgo, cientos de personas se acercaron a un ducto de Pemex"
+    }
+   },
+   {
+    "subject": "Explosión de una pipa de gas en el puente de la Concordia, Iztapalapa (2025)",
+    "relation": "Explosión de gas licuado en zona densamente poblada que repite el patrón de San Juanico: transporte de GLP sin controles.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:03",
+     "quote": "en septiembre de 2025, una pipa cargada con casi 50,000 L de gas licuado de petróleo volcó en el puente de la Concordia"
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice \"San Juan Xuatepec\": es San Juan Ixhuatepec (Tlalnepantla de Baz, Estado de México). El video no nombra el municipio ni el estado, que agregué por conocimiento propio. El video da dos temperaturas distintas para la primera explosión: \"más de 1000 gr\" y \"superior a 10000ºC\". Da el volumen de la nube en \"m²\", cuando debería ser m³. Dice que San Juanico pasó \"dos semanas después\" de Bhopal, pero Bhopal fue el 3 de diciembre de 1984, o sea, unas dos semanas después de San Juanico. \"Union Carvide\" es Union Carbide y \"metil yato\" es isocianato de metilo. La canción de El Tri sale transcrita como \"San Juanito\": probablemente es \"San Juanico\". \"Ócar Chávez\" es Óscar Chávez. \"Itapalapa\" es Iztapalapa. \"Bopal\" es Bhopal.",
+  "status": "impune",
+  "status_note": "Los peritos atribuyeron la tragedia a errores de diseño y mantenimiento de Pemex, pero el video no menciona condenas y dice que muchos sobrevivientes nunca recibieron reparación.",
+  "mentioned_people": [
+   {
+    "name": "Óscar Chávez",
+    "context": "cantautor que compuso una canción de protesta sobre la tragedia"
+   }
+  ]
+ }
+}

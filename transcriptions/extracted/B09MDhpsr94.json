@@ -1,0 +1,138 @@
+{
+ "meta": {
+  "video_id": "B09MDhpsr94",
+  "video_title": "Historias Innecesarias: LANGOSTAS - La octava plaga",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2b45e5af673537db",
+  "transcript_words": 3078,
+  "seconds": 25.3,
+  "cost_usd_list": null,
+  "input_tokens": 7044,
+  "output_tokens": 3131,
+  "extracted_at": "2026-11-26T20:27:56"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Langostas: La octava plaga",
+  "category": "ciencia",
+  "summary": "Explicación del fenómeno biológico por el cual los saltamontes solitarios sufren una metamorfosis gregaria y se transforman en enjambres destructivos de langostas. Se repasa el impacto histórico de estas plagas desde la antigüedad bíblica hasta los brotes contemporáneos y los métodos desarrollados para su control.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Así es como la Biblia menciona la octava plaga: las langostas, una metamorfosis de algunas pocas especies de saltamontes."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "20:20",
+    "quote": "Mientras tanto, los enormes enjambres que arrasan con toda la vegetación seguirán apareciendo y modificando la vida de los seres humanos."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Egipto",
+    "region": "",
+    "country": "Egipto",
+    "main": false
+   },
+   {
+    "name": "España",
+    "region": "",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Kenia",
+    "region": "",
+    "country": "Kenia",
+    "main": false
+   },
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sargón II",
+    "role": "rey asirio que ordenó al ejército combatir la plaga de langostas en el 710 a. C.",
+    "evidence": {
+     "t": "04:53",
+     "quote": "afectó a Asiria en el año 710 antes de Cristo y el rey Sargón tomó medidas de emergencia para combatirla, incluyendo el envío del ejército."
+    }
+   },
+   {
+    "name": "Juan de Quiñones",
+    "role": "autor de un tratado científico sobre el combate de las langostas en 1620",
+    "evidence": {
+     "t": "05:24",
+     "quote": "En 1620, por ejemplo, Iván de Quiñones escribió un tratado científico sobre las langostas proponiendo métodos para su control."
+    }
+   },
+   {
+    "name": "Boris Petrovich Uvarov",
+    "role": "entomólogo que descubrió la teoría de fases entre saltamontes solitarios y langostas gregarias",
+    "evidence": {
+     "t": "07:30",
+     "quote": "Boris Petrovich Uvarov estudió las langostas e identificó que los saltamontes solitarios y las langostas gregarias eran en realidad la misma especie en diferentes fases."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Tratado del uso, origen y prevenciones de la langosta (1620)",
+    "evidence": {
+     "t": "05:24",
+     "quote": "En 1620, por ejemplo, Iván de Quiñones escribió un tratado científico sobre las langostas proponiendo métodos para su control."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Locusts: The 8th Plague (2005)",
+    "evidence": {
+     "t": "10:36",
+     "quote": "En ese año 2005 se estrenó la película Langostas: la octava plaga."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Invasión global de la hormiga argentina",
+    "relation": "Compara indirectamente el impacto y la dominación ecológica de otra plaga de insectos originada en la región.",
+    "self_reference": true,
+    "evidence": {
+     "t": "20:20",
+     "quote": "te recomiendo Hormigas de Argentina al mundo, donde te explico cómo la hormiga argentina está dominando esta tierra."
+    }
+   },
+   {
+    "subject": "El reino fungi y los hongos",
+    "relation": "Aborda el funcionamiento del mundo biológico de los hongos, de los cuales algunas especies patógenas son empleadas en el control biológico de insectos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "20:20",
+     "quote": "y Hongos: creadores de vida, donde nos sumergimos en el maravilloso mundo fungi."
+    }
+   }
+  ],
+  "doubts": "El audio dice 'Iván de Quiñones' cuando el autor del tratado de 1620 es Juan de Quiñones. El subtítulo transcribe 'Boris petrov chubarov' por el entomólogo Boris Petrovich Uvarov, y nombra 'sargón I' cuando cronológicamente en el 710 a. C. reinaba Sargón II.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Moisés",
+    "context": "figura bíblica mencionada en la cita de la plaga de langostas de Egipto"
+   }
+  ]
+ }
+}

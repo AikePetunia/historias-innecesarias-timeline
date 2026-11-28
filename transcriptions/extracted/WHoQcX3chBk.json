@@ -1,0 +1,182 @@
+{
+ "meta": {
+  "video_id": "WHoQcX3chBk",
+  "video_title": "Actualización Historias Innecesarias 2 (Dalmasso, Gil Pereg, Galarza, Clemente Vera y más)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "69c9cb64667603a7",
+  "transcript_words": 1949,
+  "seconds": 20.5,
+  "cost_usd_list": null,
+  "input_tokens": 5371,
+  "output_tokens": 2786,
+  "extracted_at": "2026-11-26T20:28:10"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Actualización de casos del canal",
+  "category": "otro",
+  "summary": "Video recopilatorio en el que se repasan novedades judiciales y personales de distintos casos tratados con anterioridad en el canal. Entre ellos se mencionan avances en las causas de Nahir Galarza, Clemente Vera, Cromañón, Gil Pereg, Robledo Puch y el destino de la casa de Lily Süllös.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "muchas cosas pasaron desde el momento en que publiqué cada uno de ellos por eso hoy vamos a hacer una actualización de algunos casos"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "muchas cosas pasaron desde el momento en que publiqué cada uno de ellos por eso hoy vamos a hacer una actualización de algunos casos"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "El viaje final de los cadetes",
+    "evidence": {
+     "t": "06:41",
+     "quote": "sacó a la luz una investigación que la fuerza aérea mantuvo en secreto [...] se publicó todo en un libro El viaje final de Los Cadetes"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Serie sobre la Masacre de Cromañón (2024)",
+    "evidence": {
+     "t": "01:02",
+     "quote": "se dieron a conocer las primeras imágenes de la serie sobre este caso que se estrenará en 2024"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Miniserie sobre la Triple Fuga",
+    "evidence": {
+     "t": "07:41",
+     "quote": "En otro orden de cosas filmaron una serie sobre la triple Fuga que en teoría se transmitirá por TV pública."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Nahir Galarza (2017)",
+    "relation": "Actualiza la situación procesal de la condena a perpetua y los reclamos de la defensa.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "El último video del 2022 fue el de Nair Galarza. El 24 de julio de 2018 fue condenada a prisión perpetua."
+    }
+   },
+   {
+    "subject": "Tragedia de Cromañón (2004)",
+    "relation": "Informa sobre la expropiación y declaración del local boliche como monumento histórico nacional.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:02",
+     "quote": "Cromañón fue declarado monumento histórico nacional el 2 de noviembre de 2023 por decreto presidencial."
+    }
+   },
+   {
+    "subject": "Crimen de Anahí Benítez (2017)",
+    "relation": "Actualiza el veredicto del segundo juicio, con la absolución de Marcos Bazán y la condena a Marcelo Villalba.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:33",
+     "quote": "Respecto al caso Anahí Benítez, Marcos Bazán fue absuelto por el beneficio de la duda."
+    }
+   },
+   {
+    "subject": "Crimen de las turistas francesas en Salta (2011)",
+    "relation": "Comenta el fallo de la Corte Suprema que liberó a Clemente Vera tras 11 años preso.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:33",
+     "quote": "La Corte Suprema revocó la perpetua y ordenó un nuevo juicio para Clemente Vera acusado del crimen de las turistas francesas en Salta."
+    }
+   },
+   {
+    "subject": "Masacre de San Miguel del Monte (2019)",
+    "relation": "Detalla las condenas impuestas a los cuatro policías bonaerenses involucrados en la persecución fatal.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:04",
+     "quote": "Hubo grandes novedades en torno a la masacre de San Miguel del Monte ya que condenaron a prisión perpetua dos de los policías acusados."
+    }
+   },
+   {
+    "subject": "Robledo Puch (1972)",
+    "relation": "Menciona el rechazo a su pedido de excarcelación tras cumplir 51 años en prisión.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:05",
+     "quote": "Quien también sigue tras las rejas después de 51 años batiendo todos los récords es Robledo Puch."
+    }
+   },
+   {
+    "subject": "Gil Pereg (2019)",
+    "relation": "Describe el estado de salud físico y mental del condenado en Mendoza y su permanencia en el neuropsiquiátrico.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:38",
+     "quote": "Por otro lado Gil Pereg, el hombre gato, también permanecerá detenido pero no en una cárcel común."
+    }
+   },
+   {
+    "subject": "Crimen de Nora Dalmasso (2006)",
+    "relation": "Informa sobre la absolución de Marcelo Macarrón y una nueva tanda de pruebas de ADN pedidas por la fiscalía.",
+    "self_reference": true,
+    "evidence": {
+     "t": "07:11",
+     "quote": "Respecto al caso Nora Dalmasso, un fiscal pidió 200 nuevas pruebas de ADN."
+    }
+   },
+   {
+    "subject": "Muerte de Lily Süllös (2013)",
+    "relation": "Relata lo ocurrido con la casona familiar tras la muerte de la astróloga, incluyendo usurpaciones y la resolución sucesoria.",
+    "self_reference": true,
+    "evidence": {
+     "t": "08:43",
+     "quote": "Se conoció qué sucedió con la casa de Lily Süllös y la historia es de película."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Eduardo Casal",
+    "context": "Procurador general que recomendó rechazar la queja de la defensa de Nahir Galarza."
+   },
+   {
+    "name": "Julio César Grassi",
+    "context": "Sacerdote condenado por abuso sexual que solicitó libertad condicional."
+   },
+   {
+    "name": "Rubén Alberto de la Torre",
+    "context": "Exintegrante de la banda del robo al Banco Río de Acassuso."
+   },
+   {
+    "name": "Giselle Rímolo",
+    "context": "Falsa médica condenada que presuntamente volvió a atender pacientes tras salir de prisión."
+   },
+   {
+    "name": "Luis Ventura",
+    "context": "Periodista que difundió la noticia sobre el presente de Giselle Rímolo."
+   }
+  ]
+ }
+}

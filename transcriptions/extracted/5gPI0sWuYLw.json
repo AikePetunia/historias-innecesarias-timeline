@@ -1,0 +1,242 @@
+{
+ "meta": {
+  "video_id": "5gPI0sWuYLw",
+  "video_title": "Historias Innecesarias: Ivan Milat - El asesino de mochileros",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9c3307803bf6a206",
+  "transcript_words": 2873,
+  "seconds": 34.2,
+  "cost_usd_list": 0.1795484,
+  "input_tokens": 59573,
+  "output_tokens": 4275,
+  "extracted_at": "2026-11-26T19:30:10"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Ivan Milat, el asesino de mochileros del bosque de Belanglo",
+  "category": "crimen",
+  "summary": "Entre 1989 y 1992 desaparecieron en Nueva Gales del Sur siete jóvenes mochileros, australianos y extranjeros, que viajaban a dedo. Sus cuerpos aparecieron en 1992 y 1993 en el bosque estatal de Belanglo, con señales de tortura. Una fuerza policial especial cruzó datos y el testimonio de un británico que en 1990 había escapado de un conductor armado llevó hasta el obrero vial Ivan Milat.",
+  "start": {
+   "value": "1989-12-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:03",
+    "quote": "Salieron el 30 de diciembre de 1989 y nunca llegaron."
+   }
+  },
+  "end": {
+   "value": "1996-07-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "13:32",
+    "quote": "el 27 de julio de 1996, el jurado lo declaró culpable de los siete asesinatos"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Bosque estatal de Belanglo",
+    "region": "Nueva Gales del Sur",
+    "country": "Australia",
+    "main": true
+   },
+   {
+    "name": "Sydney",
+    "region": "Nueva Gales del Sur",
+    "country": "Australia",
+    "main": false
+   },
+   {
+    "name": "Kings Cross",
+    "region": "Nueva Gales del Sur",
+    "country": "Australia",
+    "main": false
+   },
+   {
+    "name": "Mittagong",
+    "region": "Nueva Gales del Sur",
+    "country": "Australia",
+    "main": false
+   },
+   {
+    "name": "Melbourne",
+    "region": "Victoria",
+    "country": "Australia",
+    "main": false
+   },
+   {
+    "name": "Albury",
+    "region": "Nueva Gales del Sur",
+    "country": "Australia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ivan Milat",
+    "role": "asesino serial condenado por los siete crímenes de mochileros",
+    "evidence": {
+     "t": "08:18",
+     "quote": "identificó, sin lugar a dudas, a Iván Milat"
+    }
+   },
+   {
+    "name": "Paul Onions",
+    "role": "mochilero británico que escapó de Milat en 1990 y lo identificó como testigo",
+    "evidence": {
+     "t": "06:47",
+     "quote": "esa notoriedad pública que el caso comenzó a tener sería clave para que Paul Onions hablara"
+    }
+   },
+   {
+    "name": "Joanne Berry",
+    "role": "conductora que rescató a Paul Onions y lo llevó a la comisaría",
+    "evidence": {
+     "t": "07:48",
+     "quote": "Se llamaba John Berry. Juntos fueron hasta la comisaría más cercana"
+    }
+   },
+   {
+    "name": "James Gibson",
+    "role": "víctima, mochilero australiano de 19 años",
+    "evidence": {
+     "t": "01:03",
+     "quote": "Los primeros en desaparecer fueron James Gibson y su amiga Débora Everist."
+    }
+   },
+   {
+    "name": "Deborah Everist",
+    "role": "víctima, mochilera australiana de 19 años",
+    "evidence": {
+     "t": "01:03",
+     "quote": "Los primeros en desaparecer fueron James Gibson y su amiga Débora Everist."
+    }
+   },
+   {
+    "name": "Simone Schmidl",
+    "role": "víctima, mochilera alemana de 21 años",
+    "evidence": {
+     "t": "01:35",
+     "quote": "desapareció Simone Smiddle, una mochilera alemana de 21 años"
+    }
+   },
+   {
+    "name": "Gabor Neugebauer",
+    "role": "víctima, mochilero alemán de 21 años",
+    "evidence": {
+     "t": "01:35",
+     "quote": "de alemanes Gabor Nebauer y Anja Habshit"
+    }
+   },
+   {
+    "name": "Anja Habschied",
+    "role": "víctima, mochilera alemana de 20 años, decapitada",
+    "evidence": {
+     "t": "01:35",
+     "quote": "de alemanes Gabor Nebauer y Anja Habshit"
+    }
+   },
+   {
+    "name": "Caroline Clarke",
+    "role": "víctima, mochilera británica, primer cuerpo hallado",
+    "evidence": {
+     "t": "02:07",
+     "quote": "las británicas Caroline Clark y John Walters también dejaron un hostel en King Cross"
+    }
+   },
+   {
+    "name": "Joanne Walters",
+    "role": "víctima, mochilera británica",
+    "evidence": {
+     "t": "02:07",
+     "quote": "las británicas Caroline Clark y John Walters también dejaron un hostel en King Cross"
+    }
+   },
+   {
+    "name": "Richard Milat",
+    "role": "hermano de Ivan, señalado por la defensa como posible implicado",
+    "evidence": {
+     "t": "16:05",
+     "quote": "otros miembros de la familia Milat podrían haber estado involucrados, en especial su hermano Richard"
+    }
+   },
+   {
+    "name": "Shirley Milat",
+    "role": "hermana de Ivan, señalada por su ex abogado como posible presente en un crimen",
+    "evidence": {
+     "t": "16:05",
+     "quote": "su hermana Shirley también podría haber estado presente en al menos uno de los crímenes"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Sins of the Brother (1998), de Mark Whittaker y Les Kennedy",
+    "evidence": {
+     "t": "16:37",
+     "quote": "El libro más completo sobre el caso es SS of the Brother, escrito por los periodistas Mark Whter y Les Kennedy"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Wolf Creek (2005)",
+    "evidence": {
+     "t": "16:37",
+     "quote": "en 2005 se estrenó Wolf Creek, una película de terror inspirada en el caso Milat"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Condenado a siete cadenas perpetuas consecutivas sin libertad condicional, más 18 años",
+    "evidence": {
+     "t": "13:32",
+     "quote": "fue condenado a siete cadenas perpetuas consecutivas sin posibilidad de libertad condicional"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Asesinato cometido por Matthew Milat en el bosque de Belanglo (2010)",
+    "relation": "El sobrino nieto de Ivan Milat mató con un hacha a un conocido en el mismo bosque y fue condenado a 43 años.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:05",
+     "quote": "su sobrino nieto Matthew Milat, de 17 años, llevó un conocido al mismo bosque"
+    }
+   },
+   {
+    "subject": "Ataque de Ivan Milat a dos mochileras (1971)",
+    "relation": "Antecedente: Milat secuestró y agredió sexualmente a dos autoestopistas y fue absuelto en 1974.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:49",
+     "quote": "El 7 de abril de 1971, Milat recogió a dos mochileras de 18 años"
+    }
+   },
+   {
+    "subject": "Desaparición de Peter Letcher (1987)",
+    "relation": "Caso revisado como posible víctima anterior de Milat por heridas similares.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:04",
+     "quote": "Uno fue el de Peter Lcher, de 18 años, desaparecido en 1987."
+    }
+   },
+   {
+    "subject": "Muerte de Diane Pennacchio (1991)",
+    "relation": "Caso revisado como posible víctima de Milat, sin prueba directa.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:34",
+     "quote": "Otro fue el de Dian Penacho, de 29, encontrada sin vida en un bosque en el 91."
+    }
+   }
+  ],
+  "doubts": "Nombres corregidos del subtitulado: \"Débora Everist\" → Deborah Everist, \"Simone Smiddle/Schmiddle\" → Simone Schmidl, \"Gabor Nebauer/Gabornusbauer\" → Gabor Neugebauer, \"Anja Habshit\" → Anja Habschied, \"Caroline Clark\" → Caroline Clarke, \"John Walters\" → Joanne Walters, \"John Berry\" → Joanne Berry, \"King Cross\" → Kings Cross, \"Mitacong\" → Mittagong, \"Barel\" → Bowral, \"Peter Lcher\" → Peter Letcher, \"Dian Penacho\" → Diane Pennacchio, \"SS of the Brother\" → Sins of the Brother, \"Mark Whter\" → Mark Whittaker. Como inicio tomé la primera desaparición (30/12/1989); el hallazgo que destapó el caso fue el 19/09/1992. Como cierre tomé la condena; Milat murió el 27/10/2019 sin confesar.",
+  "status": "resuelto",
+  "status_note": "Milat fue condenado en 1996 por los siete asesinatos y murió preso en 2019 sin confesar; se sospecha que hubo más víctimas.",
+  "mentioned_people": []
+ }
+}

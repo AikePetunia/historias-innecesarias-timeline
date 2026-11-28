@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "video_id": "wS74Qctk430",
+  "video_title": "Historias Innecesarias: Robo al Banco Macro Santa Fe",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "54f2f75b79b461dc",
+  "transcript_words": 2410,
+  "seconds": 22.6,
+  "cost_usd_list": null,
+  "input_tokens": 6114,
+  "output_tokens": 3028,
+  "extracted_at": "2026-11-26T20:24:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Robo al Banco Macro Santa Fe",
+  "category": "crimen",
+  "summary": "Una banda de boqueteros ingresó durante el fin de semana a una sucursal del Banco Macro en la ciudad de Santa Fe, reduciendo a los guardias y a fleteros para saquear decenas de cajas de seguridad. La investigación derivó en detenciones, torturas policiales a un vigilador inocente y condenas a parte de los autores, aunque el botín millonario nunca se recuperó y uno de los jefes continuó prófugo.",
+  "start": {
+   "value": "2012-09-08",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:32",
+    "quote": "Todo comenzó el sábado 8 de septiembre aproximadamente las 21 horas, cuando los ladrones a bordo de un Volkswagen Bora y de una Kangú Blanca ingresaron a la playa de estacionamiento."
+   }
+  },
+  "end": {
+   "value": "2021-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "11:19",
+    "quote": "A pesar de que la defensa de los supuestos asaltantes decía que las pruebas eran falsas, la Corte dejó firme la condena en abril de 2021."
+   }
+  },
+  "end_label": "condena firme",
+  "places": [
+   {
+    "name": "Banco Macro (Peatonal San Martín)",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Santo Tomé",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Misael Cerati",
+    "role": "guardia de seguridad del banco tomado como rehén, falsamente acusado y torturado por la policía",
+    "evidence": {
+     "t": "01:04",
+     "quote": "En paralelo en la planta baja y sin saber qué estaba ocurriendo arriba, el guardia Enrique Vanega le abría la puerta a Misael Serati, quien iba a revelarlo."
+    }
+   },
+   {
+    "name": "Enrique Vanegas",
+    "role": "guardia de seguridad del banco tomado como rehén",
+    "evidence": {
+     "t": "01:04",
+     "quote": "el guardia Enrique Vanega le abría la puerta a Misael Serati, quien iba a revelarlo."
+    }
+   },
+   {
+    "name": "Omar Odriozola",
+    "role": "comisario de la policía a cargo de la investigación",
+    "evidence": {
+     "t": "06:44",
+     "quote": "Mientras tanto, el comisario Maro Driozola decía que la causa estaba bien encaminada y que los asaltantes no dejaron huellas y trabajaron con la cara cubierta."
+    }
+   },
+   {
+    "name": "Héctor David Gómez",
+    "role": "asaltante condenado a 12 años de prisión",
+    "evidence": {
+     "t": "10:18",
+     "quote": "el 25 de noviembre de 2015 condenaron a los imputados Héctor David Gómez y Dante Alexis Gómez a la pena de 12 años de prisión."
+    }
+   },
+   {
+    "name": "Dante Alexis Gómez",
+    "role": "asaltante condenado a 12 años de prisión",
+    "evidence": {
+     "t": "10:18",
+     "quote": "condenaron a los imputados Héctor David Gómez y Dante Alexis Gómez a la pena de 12 años de prisión por robo ilícito y utilización de arma de fuego."
+    }
+   },
+   {
+    "name": "Darío Eduardo Gómez",
+    "role": "hermano de los asaltantes detenido y absuelto en el juicio",
+    "evidence": {
+     "t": "10:48",
+     "quote": "Darío Eduardo Gómez fue absuelto, ya que se pudo comprobar que ese mismo día se tiroteó con la policía en Córdoba."
+    }
+   },
+   {
+    "name": "Diego Agüero",
+    "role": "imputado en la causa que obtuvo prisión domiciliaria bajo fianza",
+    "evidence": {
+     "t": "10:48",
+     "quote": "Un cuarto involucrado, Diego Agüero, estuvo preso en Coronda durante 2 años. En 2013 obtuvo la prisión domiciliaria luego de pagar una fianza."
+    }
+   },
+   {
+    "name": "Víctor Hugo Suárez",
+    "role": "acusado de ser jefe u organizador de la banda que permaneció prófugo y se fugó tras ser recapturado",
+    "evidence": {
+     "t": "11:51",
+     "quote": "En 2022 capturaron a otro de los jefes de la banda, Víctor Hugo Suárez, que tenía pedido de captura desde el 18 de septiembre de 2012."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Robo al Banco Río de Acassuso (2006)",
+    "relation": "Los boqueteros dejaron un mensaje escrito en el polvillo que emuló la nota de despedida dejada en el robo al Banco Río de 2006.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:36",
+     "quote": "Dejaron en el lugar todas sus herramientas y un saludo escrito en el polvillo que al verlo rememora automáticamente al robo al banco río de Acasuzo ocurrido 6 años antes."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe 'Maro Driozola' en lugar de Omar Odriozola (jefe policial de Santa Fe). El apellido del guardia figura alternativamente como 'Vanega' y 'Vanegas', y su compañero como 'Misael Serati', 'Maciel Serati' y 'Mael Serati' (probablemente Cerati).",
+  "status": "resuelto",
+  "status_note": "La justicia condenó a 12 años de prisión a dos de los asaltantes y la Corte confirmó las penas en 2021, aunque el organizador Víctor Hugo Suárez volvió a fugarse en 2022 y el botín no apareció.",
+  "mentioned_people": []
+ }
+}

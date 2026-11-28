@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "video_id": "dDFzxb04Pbs",
+  "video_title": "Historias Innecesarias: Caso Ciro Castillo y Rosario Ponce",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6d7eefea7ee77343",
+  "transcript_words": 3709,
+  "seconds": 22.8,
+  "cost_usd_list": null,
+  "input_tokens": 7974,
+  "output_tokens": 2634,
+  "extracted_at": "2026-11-26T20:15:37"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Ciro Castillo y Rosario Ponce",
+  "category": "crimen",
+  "summary": "Durante una excursión por el agreste valle del Colca en Perú, dos estudiantes universitarios se extravían y solo la joven logra ser rescatada con vida semanas más tarde. Tras meses de intensas búsquedas y una fuerte presión mediática que sembró sospechas de homicidio sobre la sobreviviente, el hallazgo del cuerpo y los peritajes forenses confirmaron una caída accidental.",
+  "start": {
+   "value": "2011-03-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "31 de marzo de 2011, Arequipa, Perú, Ciro Castillo Rojo y Rosario Ponce emprendieron una caminata que cambiaría sus vidas para siempre."
+   }
+  },
+  "end": {
+   "value": "2013-09-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "19:28",
+    "quote": "El 27 de septiembre de ese año, la segunda sala de apelaciones de la Corte Superior de Justicia de Arequipa ratificó esta decisión archivando definitivamente el caso por el presunto delito de homicidio."
+   }
+  },
+  "end_label": "archivamiento definitivo",
+  "places": [
+   {
+    "name": "Valle del Colca",
+    "region": "Arequipa",
+    "country": "Perú",
+    "main": true
+   },
+   {
+    "name": "Lima",
+    "region": "Lima",
+    "country": "Perú",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ciro Castillo Rojo",
+    "role": "estudiante universitario desaparecido y fallecido en el valle del Colca",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Ciro Castillo Rojo y Rosario Ponce emprendieron una caminata que cambiaría sus vidas para siempre."
+    }
+   },
+   {
+    "name": "Rosario Ponce",
+    "role": "estudiante sobreviviente y denunciada penalmente por presunto homicidio",
+    "evidence": {
+     "t": "02:34",
+     "quote": "El 13 de abril, cuando estaban a punto de cumplirse ya dos semanas de la búsqueda, Rosario Ponce fue encontrada cerca del nevado Bombla en una quebrada."
+    }
+   },
+   {
+    "name": "Ciro Castillo Rojo Salas",
+    "role": "médico y padre de Ciro, impulsor de la búsqueda y denunciante contra Rosario Ponce",
+    "evidence": {
+     "t": "06:09",
+     "quote": "El padre de Ciro, cada vez más convencido de que Rosario ocultaba algo, inició acciones legales en julio acusándola de homicidio."
+    }
+   },
+   {
+    "name": "Rocío García Caballero",
+    "role": "madre de Ciro Castillo Rojo",
+    "evidence": {
+     "t": "14:19",
+     "quote": "Su madre, Rocío García Caballero, había mantenido la esperanza de encontrarlo con vida hasta el último momento."
+    }
+   },
+   {
+    "name": "Eloy Cacya",
+    "role": "guía de alta montaña y rescatista que localizó los restos de Ciro",
+    "evidence": {
+     "t": "06:09",
+     "quote": "un equipo de alta montaña liderado por el guía Loi Kagya hizo un descubrimiento crucial."
+    }
+   },
+   {
+    "name": "María del Rosario Lozada Sotomayor",
+    "role": "fiscal a cargo de la investigación penal sobre la muerte de Ciro",
+    "evidence": {
+     "t": "17:55",
+     "quote": "Este proceso judicial estuvo liderado por la fiscal María del Rosario Lozada Sotomayor, quien asumió el caso en septiembre de 2011."
+    }
+   },
+   {
+    "name": "Víctor Cabrera Córdoba",
+    "role": "expareja de Rosario Ponce, vinculado por rumores mediáticos al viaje",
+    "evidence": {
+     "t": "10:15",
+     "quote": "Víctor Cabrera Córdoba, expareja de Rosario Ponce, también habría acompañado a los jóvenes en su viaje al Colca."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Ciro, el ángel del Colca (2013)",
+    "evidence": {
+     "t": "19:28",
+     "quote": "También por estas fechas el caso fue llevado a la ficción [...] Ciro, el ángel del Colca."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Desaparición y muerte de Natacha de Crombrugghe (2022)",
+    "relation": "Turista belga desaparecida en el Valle del Colca cuyo cuerpo fue hallado meses después en la misma zona inhóspita.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:02",
+     "quote": "En 2022, Natasha de Crombr, una turista belga, desapareció mientras exploraba la zona. Su cuerpo fue encontrado 8 meses después."
+    }
+   },
+   {
+    "subject": "Muerte de Oliver Toledo Carlos (2011)",
+    "relation": "Peregrino perdido en Arequipa en cuyo operativo de búsqueda también participó el rescatista Eloy Cacya.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:02",
+     "quote": "Otros casos como el de Oliver Toledo Carlos, quien se perdió durante una peregrinación al santuario de la Virgen de Chapi [...] terminaron en tragedia."
+    }
+   },
+   {
+    "subject": "Desaparición de John Barrientos Sucasaca",
+    "relation": "Tragedia ocurrida en la misma región agreste de Arequipa donde intervino el rescatista Eloy Cacya.",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:02",
+     "quote": "y el de John Barriento su casa también terminaron en tragedia. Curiosamente, el guía Eloy Kaga, quien encontró los restos de Siro, estuvo involucrado en varios de estos rescates."
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma nombres y topónimos: 'Loi Kagya' / 'Eloy Kaga' es Eloy Cacya; 'nevado Bombla' / 'Bomboya' es el nevado Bomboya; 'Natasha de Crombr' es Natacha de Crombrugghe; 'John Barriento su casa' es John Barrientos Sucasaca.",
+  "status": "resuelto",
+  "status_note": "La justicia penal concluyó que la muerte se produjo por una caída accidental sin participación de terceros y archivó de forma definitiva la investigación por homicidio.",
+  "mentioned_people": [
+   {
+    "name": "Rochelle Jackson",
+    "context": "periodista e investigadora australiana interesada en publicar un libro testimonial con Rosario Ponce"
+   },
+   {
+    "name": "Raúl de la Torre",
+    "context": "periodista que entrevista al padre de Ciro durante su posterior postulación política en el Callao"
+   }
+  ]
+ }
+}

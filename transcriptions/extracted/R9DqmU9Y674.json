@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "video_id": "R9DqmU9Y674",
+  "video_title": "Historias Innecesarias: Pablo Garcia (\"El asesino de Maldonado\")",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "020f43383ef5bb82",
+  "transcript_words": 2804,
+  "seconds": 23.7,
+  "cost_usd_list": null,
+  "input_tokens": 6692,
+  "output_tokens": 3058,
+  "extracted_at": "2026-11-26T20:38:32"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los crímenes de Pablo García Cejas",
+  "category": "crimen",
+  "summary": "En 2015, un empleado rural de Maldonado, Uruguay, asesinó a golpes a su empleador en un cultivo de arándanos y logró desviar las sospechas iniciales. Semanas más tarde mató a una joven en unas cabañas de Rocha y posteriormente a la hermana de su primer jefe, quien presuntamente lo había contratado como sicario, antes de ser cercado y entregado por su propia familia.",
+  "start": {
+   "value": "2015-04-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:31",
+    "quote": "El jueves 2 de abril de 2015, Pablo se levantó como cada mañana, se subió a su moto y se fue rumbo al cultivo de arándanos."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "14:19",
+    "quote": "Pablo fue declarado culpable de los tres homicidios. Los cargos fueron homicidio con promesa remuneratoria, con brutal ferocidad y homicidio para procurarse impunidad."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Maldonado",
+    "region": "Maldonado",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Punta del Este",
+    "region": "Maldonado",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Punta del Diablo",
+    "region": "Rocha",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Pablo García Cejas",
+    "role": "autor material de tres homicidios",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Es la historia de Pablo García Cejas."
+    }
+   },
+   {
+    "name": "Alejandro von Graevenitz",
+    "role": "víctima, productor de arándanos y empleador de Pablo García",
+    "evidence": {
+     "t": "01:01",
+     "quote": "trabajaba hace bastante tiempo en un cultivo de arándanos en el kilómetro 106 de la ruta intervalnearia, cultivo que era propiedad de Alejandro Vongre Benit."
+    }
+   },
+   {
+    "name": "Claudia von Graevenitz",
+    "role": "instigadora del asesinato de su hermano Alejandro y tercera víctima fatal",
+    "evidence": {
+     "t": "12:45",
+     "quote": "Pablo confesó que Claudia lo contrató para asesinar a su hermano. Dijo que le ofreció $5,000 por matar a Alejandro y que él aceptó."
+    }
+   },
+   {
+    "name": "Koni Silva",
+    "role": "segunda víctima de homicidio",
+    "evidence": {
+     "t": "05:06",
+     "quote": "A comienzos de junio de 2015, Pablo viajó a Punta del [ __ ] con Coni Silva, una joven de 19 años."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtítulo autocensura la palabra 'Diablo' como '[ __ ]' al referirse al balneario Punta del Diablo en Rocha. El apellido de Alejandro y Claudia aparece fonetizado como 'Vongre Benit' o 'Bon Wnet', correspondiente a Alejandro y Claudia von Graevenitz. El nombre de Koni Silva aparece como 'Coni' en los subtítulos. El video no precisa la fecha exacta de la sentencia judicial.",
+  "status": "resuelto",
+  "status_note": "Pablo García Cejas confesó y fue declarado culpable por los tres homicidios especialmente agravados, enfrentando una pena de 30 años de prisión.",
+  "mentioned_people": []
+ }
+}

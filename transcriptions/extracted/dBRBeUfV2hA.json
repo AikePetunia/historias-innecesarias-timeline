@@ -1,0 +1,201 @@
+{
+ "meta": {
+  "video_id": "dBRBeUfV2hA",
+  "video_title": "Historias Innecesarias: Drones",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7894ea18af6e2c47",
+  "transcript_words": 4448,
+  "seconds": 35.9,
+  "cost_usd_list": 0.1745444,
+  "input_tokens": 19014,
+  "output_tokens": 3455,
+  "extracted_at": "2026-11-26T11:57:24"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Drones en la guerra de Ucrania",
+  "category": "historia",
+  "summary": "El video repasa cómo, desde la invasión rusa a Ucrania en 2022, los drones pasaron de ser juguetes a ser el arma central del conflicto. Recorre la carrera entre armas y contramedidas: el Bayraktar turco, los drones comerciales con granadas, los FPV kamikazes, los inhibidores, los drones de fibra óptica, las redes y escopetas, los interceptores y la guía con inteligencia artificial. También cuenta el costo humano: la zona de la muerte, la dronofobia, los ataques a civiles en Jersón y Guelendzhik y los voluntarios extranjeros, entre ellos tres argentinos muertos en Sumy.",
+  "start": {
+   "value": "2022-02",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:37",
+    "quote": "Febrero de 2022. Al cuarto día de la invasión rusa a Ucrania, había un tipo de vídeo que se repetía"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Ucrania",
+    "region": "",
+    "country": "Ucrania",
+    "main": true
+   },
+   {
+    "name": "Kursk",
+    "region": "Óblast de Kursk",
+    "country": "Rusia",
+    "main": false
+   },
+   {
+    "name": "Jersón",
+    "region": "Óblast de Jersón",
+    "country": "Ucrania",
+    "main": false
+   },
+   {
+    "name": "Guelendzhik",
+    "region": "Krai de Krasnodar",
+    "country": "Rusia",
+    "main": false
+   },
+   {
+    "name": "Región de Sumy",
+    "region": "Óblast de Sumy",
+    "country": "Ucrania",
+    "main": false
+   },
+   {
+    "name": "Kiev",
+    "region": "",
+    "country": "Ucrania",
+    "main": false
+   },
+   {
+    "name": "Mosul",
+    "region": "Nínive",
+    "country": "Irak",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Taras Borovok",
+    "role": "militar y productor musical ucraniano, autor de la canción «Bayraktar»",
+    "evidence": {
+     "t": "01:37",
+     "quote": "un militar y productor musical ucraniano llamado Taras Borovok se sentó y escribió una canción llamada simplemente Bayraktar"
+    }
+   },
+   {
+    "name": "José Adrián Gallardo",
+    "role": "voluntario argentino muerto en su primera misión en Sumy (53 años)",
+    "evidence": {
+     "t": "22:56",
+     "quote": "José Adrián Gallardo, de 53 años"
+    }
+   },
+   {
+    "name": "Mariano Franco",
+    "role": "voluntario argentino muerto en su primera misión en Sumy (47 años)",
+    "evidence": {
+     "t": "22:56",
+     "quote": "Mariano Franco, de 47"
+    }
+   },
+   {
+    "name": "Ariel Acho",
+    "role": "voluntario argentino muerto en su primera misión en Sumy (25 años)",
+    "evidence": {
+     "t": "22:56",
+     "quote": "y Ariel Acho, de 25. Ninguno tenía experiencia militar previa"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Bayraktar (Taras Borovok, 2022)",
+    "evidence": {
+     "t": "01:37",
+     "quote": "escribió una canción llamada simplemente Bayraktar, una especie de himno"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Ucrania compró el 60% de la producción mundial del dron DJI Mavic, según su primer ministro",
+    "evidence": {
+     "t": "03:07",
+     "quote": "Ucrania llegó a comprar, según su propio primer ministro, el 60% de la producción mundial del modelo más popular, el Mavic"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Dos soldados ucranianos pasaron 165 días sin relevo en la misma posición (Financial Times)",
+    "evidence": {
+     "t": "19:23",
+     "quote": "dos soldados que pasaron 165 días en la misma posición sin poder ser relevados"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Un robot terrestre recorrió 64 km solo para rescatar a un soldado atrapado 33 días tras las líneas rusas",
+    "evidence": {
+     "t": "20:23",
+     "quote": "fue rescatado por un robot terrestre con forma de ataúd blindado que recorrió 64 kilómetros por sí solo"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Batalla de Mosul (2017)",
+    "relation": "El Estado Islámico ya tiraba granadas desde drones comprados por internet, el antecedente de la táctica que se masificó en Ucrania",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:37",
+     "quote": "Ya se venía haciendo desde 2017 durante la batalla de Mosul en Irak"
+    }
+   },
+   {
+    "subject": "Batalla de Kursk (2024)",
+    "relation": "Fue donde Rusia desplegó por primera vez a gran escala los drones de fibra óptica",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:17",
+     "quote": "Rusia fue la que lo desplegó primero a gran escala, a mediados de 2024 en la batalla de Kursk"
+    }
+   },
+   {
+    "subject": "Guerra civil de Myanmar",
+    "relation": "La guerrilla copia los drones FPV y de fibra óptica desarrollados en Ucrania",
+    "self_reference": true,
+    "evidence": {
+     "t": "24:29",
+     "quote": "En Myanmar, conflicto que ya tiene un video en este canal, la guerrilla usa drones FPV y drones de fibra óptica"
+    }
+   },
+   {
+    "subject": "Guerra civil de Sudán",
+    "relation": "Uno de los bandos atacó con drones la sede del gobierno a 600 km del frente, siguiendo el modelo ucraniano",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:29",
+     "quote": "En Sudán, en plena guerra civil, un bando atacó con drones la sede del gobierno a 600 km del frente"
+    }
+   },
+   {
+    "subject": "Uso de drones por carteles mexicanos",
+    "relation": "Los carteles ya usan drones de detonación y mando por fibra óptica, tecnología probada en Ucrania",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:29",
+     "quote": "hasta los carteles mexicanos ya usan drones de detonación y sistemas de mando por fibra óptica"
+    }
+   }
+  ],
+  "doubts": "Al principio el video dice \"hace 3 años\" y al final \"hace apenas 4 años\". El apellido del compositor probablemente es Borovyk (Taras Borovok en el subtitulado). \"Gueldesic\" se interpretó como Guelendzhik, el balneario ruso sobre el Mar Negro. El apellido \"Ariel Acho\" puede estar deformado por el subtitulado. No se nombra al ministro de Defensa ruso que creó el centro Rubicón (sería Andréi Beloúsov) ni al primer ministro ucraniano. La fecha del 17 de agosto de 2026 para el ataque del enjambre con IA sale tal cual del video. No hay fecha para el ataque en Guelendzhik.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

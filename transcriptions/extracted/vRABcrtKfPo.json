@@ -1,0 +1,110 @@
+{
+ "meta": {
+  "video_id": "vRABcrtKfPo",
+  "video_title": "Historias Innecesarias: 30 habitantes y 1 asesino - El Crimen de Fago",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c935a7e0205b13fd",
+  "transcript_words": 3233,
+  "seconds": 24.7,
+  "cost_usd_list": null,
+  "input_tokens": 7316,
+  "output_tokens": 3032,
+  "extracted_at": "2026-11-26T20:13:15"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El crimen de Fago",
+  "category": "crimen",
+  "summary": "En un diminuto pueblo del Pirineo aragonés atravesado por severos conflictos de convivencia con su intendente, el alcalde Miguel Grima fue emboscado y asesinado a tiros en una ruta solitaria. La investigación policial y el posterior juicio culminaron con la condena de su principal rival vecinal, el guarda forestal Santiago Mainar.",
+  "start": {
+   "value": "2007-01-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:38",
+    "quote": "Y así llegamos al 12 de enero de 2007, día en el que Miguel Grima fue a Jaca, una ciudad ubicada a unos 70 km de fago."
+   }
+  },
+  "end": {
+   "value": "2010",
+   "precision": "año",
+   "evidence": {
+    "t": "14:48",
+    "quote": "La sentencia fue ratificada por el Tribunal Supremo un año después."
+   }
+  },
+  "end_label": "ratificación de la condena",
+  "places": [
+   {
+    "name": "Fago",
+    "region": "Aragón",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "Jaca",
+    "region": "Aragón",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Huesca",
+    "region": "Aragón",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Penal de El Dueso",
+    "region": "Cantabria",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Miguel José Grima",
+    "role": "alcalde de Fago y víctima del asesinato",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Miguel José Grima tenía 50 años, era veterinario, padre de tres hijos y desde 2004 ejercía como alcalde de FAGO por el Partido Popular."
+    }
+   },
+   {
+    "name": "Santiago Mainar",
+    "role": "guarda forestal y vecino de Fago condenado por el asesinato",
+    "evidence": {
+     "t": "02:04",
+     "quote": "Uno de los enfrentamientos más fuertes lo tuvo con Santiago Mainar, un guarda forestal que vivía en una casa propiedad del ayuntamiento, a pocos metros de la casa de Grima."
+    }
+   },
+   {
+    "name": "Iñaki Bidegain",
+    "role": "médico y testigo que se cruzó con el coche de la víctima tras el crimen",
+    "evidence": {
+     "t": "11:14",
+     "quote": "Además, a los días también declaró el médico Iñaki Videgain, que junto a su esposa y a una niña que cuidaban se cruzaron con el coche de grima en la carretera"
+    }
+   },
+   {
+    "name": "Miguel Ángel Molinero",
+    "role": "vecino y dueño del único bar de Fago enfrentado con el alcalde",
+    "evidence": {
+     "t": "05:36",
+     "quote": "A la llamada acudieron, por ejemplo, Miguel Ángel Molinero y su mujer Mónica, que regentan el único bar del pueblo."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El apellido del médico testigo figura transcripto como «Videgain», aunque en la prensa española suele escribirse «Bidegain».",
+  "status": "resuelto",
+  "status_note": "Santiago Mainar fue condenado en 2009 a 20 años y 9 meses de prisión, sentencia ratificada por el Tribunal Supremo en 2010.",
+  "mentioned_people": [
+   {
+    "name": "Mónica",
+    "context": "esposa de Miguel Ángel Molinero y encargada del bar del pueblo"
+   }
+  ]
+ }
+}

@@ -1,0 +1,91 @@
+---
+import ViewShell from "../layouts/ViewShell.astro";
+import "../styles/page.css";
+import SearchBar from "../components/SearchBar.astro";
+import { CATS, counts, stories, storyUrl } from "../lib/data";
+import { UNSOLVED as OPEN } from "../scripts/search.js";
+const UNSOLVED: Record<string, string> = OPEN;
+
+const dated = stories.filter((s) => s.start);
+const undated = stories.filter((s) => !s.start);
+---
+<ViewShell title="Todas las historias · Cronología de Historias Innecesarias" description="Listado de las historias del canal Historias Innecesarias ordenadas por la fecha en que pasaron." current="indice">
+  <div class="page indice">
+    <header class="story-head">
+      <h1>Todas las historias</h1>
+      <p class="place">{counts.included} de {counts.channel} videos, ordenados por la fecha de los hechos.</p>
+    </header>
+    <SearchBar />
+    <p class="place" id="no-results" role="status" hidden></p>
+    <ul class="list" id="dated">
+      {dated.map((s) => (
+        <li data-id={s.id} style={`--catc: var(--c-${s.cat})`}><a href={storyUrl(s)}>
+          <span class="y">{s.dateText}</span>
+          {s.ageRestricted ? <span class="age-ph"></span> : <img src={`https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`} alt="" loading="lazy" />}
+          <span>{s.ageRestricted ? <><b>Video con restricción de edad</b><small>Tocá para ver el aviso</small></> : <><b>{s.title}</b><small>{s.place}</small>{UNSOLVED[s.status ?? ""] && <><br /><em class="open-case">{UNSOLVED[s.status!]}</em></>}</>}</span>
+        </a></li>
+      ))}
+    </ul>
+    {undated.length > 0 && (
+      <section id="undated">
+        <h2>Sin fecha</h2>
+        <ul class="list">
+          {undated.map((s) => (
+            <li data-id={s.id} style={`--catc: var(--c-${s.cat})`}><a href={storyUrl(s)}>
+              <span class="y">s/f</span>
+              {s.ageRestricted ? <span class="age-ph"></span> : <img src={`https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`} alt="" loading="lazy" />}
+              <span>{s.ageRestricted ? <><b>Video con restricción de edad</b><small>Tocá para ver el aviso</small></> : <><b>{s.title}</b><small>{s.place}</small>{UNSOLVED[s.status ?? ""] && <><br /><em class="open-case">{UNSOLVED[s.status!]}</em></>}</>}</span>
+            </a></li>
+          ))}
+        </ul>
+      </section>
+    )}
+  </div>
+  <script type="application/json" id="cats-data" set:html={JSON.stringify(CATS)} />
+</ViewShell>
+
+<style is:global>
+  .indice { padding-block: 0 8px; gap: 20px; }
+  /* tiene que quedar por encima de la lista, también mientras dura la animación de entrada */
+  .page > .isearch { position: relative; z-index: 4; }
+
+  /* Línea del tiempo al costado: una raya continua y un punto del color del tema por historia. */
+  .indice .list { gap: 0; }
+  .indice .list li { position: relative; padding-left: 26px; }
+  .indice .list li::before { content: ""; position: absolute; left: 6px; top: 0; bottom: 0; width: 2px; background: var(--island-line); }
+  .indice .list li::after { content: ""; position: absolute; left: 1px; top: calc(50% - 6px); width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; background: var(--catc); border: 2px solid var(--bg); box-shadow: 0 0 0 1.5px var(--catc); }
+  .indice .list li:first-child::before { top: 50%; }
+  .indice .list li:last-child::before { bottom: 50%; }
+  .indice #undated li::before { background: none; border-left: 2px dashed var(--island-line); width: 0; }
+  .open-case { display: inline-block; margin-top: 3px; font-style: normal; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .03em; color: var(--c-crimen); border: 1.5px solid currentColor; border-radius: 4px; padding: 1px 5px; }
+  @media (max-width: 560px) { .indice .list li::after { top: 14px; } }
+</style>
+
+<script>
+  import { createSearch, syncQuery } from "../scripts/search.js";
+  type S = { id: string; start?: string | null; ageRestricted?: boolean };
+  let stories: S[] = [];
+  const ageOk = () => { try { return localStorage.getItem("hi-age-ok") === "1"; } catch { return false; } };
+  const rows = [...document.querySelectorAll<HTMLElement>("li[data-id]")];
+  function apply() {
+    const shown = new Set(stories.filter((s) => search.match(s)).map((s) => s.id));
+    for (const li of rows) li.hidden = !shown.has(li.dataset.id!);
+    for (const id of ["dated", "undated"]) {
+      const el = document.getElementById(id);
+      if (el) el.hidden = !el.querySelector("li:not([hidden])");
+    }
+  }
+  const search = createSearch({
+    cats: JSON.parse(document.getElementById("cats-data")!.textContent!),
+    censored: (s: S) => !!s.ageRestricted && !ageOk(),
+    onChange: () => { if (stories.length) { apply(); syncQuery(search.query); } },
+    onEnter: () => {},
+  });
+  fetch("/data/stories.json").then((r) => r.json()).then((data) => {
+    stories = data.stories;
+    search.init(data.stories, data.people || []);
+  }).catch(() => {
+    const el = document.getElementById("no-results")!;
+    el.hidden = false; el.textContent = "No se pudo cargar la búsqueda. Recargá la página.";
+  });
+</script>

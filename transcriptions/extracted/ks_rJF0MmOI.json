@@ -1,0 +1,150 @@
+{
+ "meta": {
+  "video_id": "ks_rJF0MmOI",
+  "video_title": "Historias Innecesarias: Caso Nora Dalmasso",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "bb96acb1fbbde5a6",
+  "transcript_words": 2599,
+  "seconds": 22.4,
+  "cost_usd_list": null,
+  "input_tokens": 6116,
+  "output_tokens": 2719,
+  "extracted_at": "2026-11-26T20:47:00"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Nora Dalmasso",
+  "category": "crimen",
+  "summary": "En noviembre de 2006, Nora Dalmasso fue hallada asesinada en su casa de un barrio cerrado de Río Cuarto. La investigación judicial y policial estuvo plagada de irregularidades, contaminación de la escena y un desfile de hipótesis contradictorias que derivaron en imputaciones fallidas.",
+  "start": {
+   "value": "2006-11-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:03",
+    "quote": "aproximadamente a las una y media de la mañana está siendo sábado 25 de noviembre nora sube a su auto e intercambio mensajes con su amante"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "13:59",
+    "quote": "en el caso de nora dalmasso no hubo ningún juicio y por lo tanto ninguna condena"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Río Cuarto",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Nora Dalmasso",
+    "role": "víctima de asesinato",
+    "evidence": {
+     "t": "00:00",
+     "quote": "hoy el caso de nora dalmasso empecemos nora dalmasso de 51 años trabajaba en un negocio familiar"
+    }
+   },
+   {
+    "name": "Marcelo Macarrón",
+    "role": "esposo de la víctima e imputado en la causa",
+    "evidence": {
+     "t": "00:32",
+     "quote": "estaba casada con el médico traumatólogo marcelo macarrón tenían dos hijos"
+    }
+   },
+   {
+    "name": "Javier Di Santo",
+    "role": "primer fiscal a cargo de la investigación",
+    "evidence": {
+     "t": "01:35",
+     "quote": "por la escena del crimen pasaron unas 25 o 27 personas el fiscal di santo familiares vecinos"
+    }
+   },
+   {
+    "name": "Gastón Zárate",
+    "role": "pintor acusado erróneamente del crimen y luego sobreseído",
+    "evidence": {
+     "t": "06:11",
+     "quote": "cuando tomaron declaración albañiles y pintores uno de ellos de apellido zárate pasó a ser principal sospechoso"
+    }
+   },
+   {
+    "name": "Gustavo Vidal Lascano",
+    "role": "fiscal general de Córdoba que renunció tras las irregularidades con Zárate",
+    "evidence": {
+     "t": "08:16",
+     "quote": "a raíz de eso renunció el fiscal general de córdoba gustavo vidal lascano"
+    }
+   },
+   {
+    "name": "Carlos Curiotti",
+    "role": "testigo que denunció aprietes policiales para incriminar a Zárate",
+    "evidence": {
+     "t": "08:16",
+     "quote": "el testimonio que según los investigadores se incrimina al pintor es el de un amigo carlos curiotti pero este testigo en cuestión tras supuestamente acusar a zárate denunció coacción y amenazas"
+    }
+   },
+   {
+    "name": "Facundo Macarrón",
+    "role": "hijo de la víctima que fue imputado y luego desvinculado",
+    "evidence": {
+     "t": "08:48",
+     "quote": "y todo empezó a apuntar al hijo un macarrón que como dije estudiaba en córdoba capital a facundo lo acusaron de manejar desde córdoba ir a su casa y violar y asesinar"
+    }
+   },
+   {
+    "name": "Daniel Miralles",
+    "role": "segundo fiscal de la causa",
+    "evidence": {
+     "t": "09:20",
+     "quote": "después de tener casi diez años la causa en sus manos y en no avanzar absolutamente nada abandonó el caso y lo toma el fiscal daniel mira les"
+    }
+   },
+   {
+    "name": "Luis Pizarro",
+    "role": "fiscal que imputó a Marcelo Macarrón como instigador del crimen",
+    "evidence": {
+     "t": "10:22",
+     "quote": "después de cierto tiempo y de algunos avances por parte de este fiscal lo desplazaron y aparece otro fiscal en escena pizarro que ahora propone que macarrón no fue el asesino sino que fue instigador"
+    }
+   },
+   {
+    "name": "Osvaldo Raffo",
+    "role": "médico legista y perito contratado por la defensa de Macarrón",
+    "evidence": {
+     "t": "11:54",
+     "quote": "macarrón por su parte desde un principio contrató al excelentísimo perito osvaldo raffo quien se va a decir que creía saber quién mató a nora"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Crimen de María Marta García Belsunce (2002)",
+    "relation": "Crimen en un barrio privado con deficiencias investigativas y fuerte tratamiento mediático con el que suele compararse el caso Dalmasso.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "hoy vamos a hablar de un caso que muchos suelen confundir con el caso de maría marta garcía belsunce caso que también expliqué en otro vídeo"
+    }
+   }
+  ],
+  "doubts": "El nombre del fiscal 'mira les' corresponde a Daniel Miralles. El nombre del fiscal Pizarro es Luis Pizarro, no mencionado en el audio pero deducible por el cargo.",
+  "status": "en_curso",
+  "status_note": "Al momento de publicación del video, el caso continuaba sin juicio oral y Marcelo Macarrón permanecía imputado como presunto instigador del crimen.",
+  "mentioned_people": [
+   {
+    "name": "Pablo Escobar",
+    "context": "nombrado de forma irónica por Macarrón al desestimar la hipótesis de supuestos sicarios colombianos"
+   }
+  ]
+ }
+}

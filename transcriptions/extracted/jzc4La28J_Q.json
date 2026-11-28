@@ -1,0 +1,92 @@
+{
+ "meta": {
+  "video_id": "jzc4La28J_Q",
+  "video_title": "Historias Innecesarias: El secuestro de Eloá Pimentel",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "40d67016cbf03f72",
+  "transcript_words": 1671,
+  "seconds": 12.5,
+  "cost_usd_list": null,
+  "input_tokens": 5000,
+  "output_tokens": 1459,
+  "extracted_at": "2026-11-26T20:16:31"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El secuestro de Eloá Pimentel",
+  "category": "crimen",
+  "summary": "En octubre de 2008, un joven armado tomó de rehenes a su expareja de 15 años y a sus amigos en San Pablo, desatando una crisis de cinco días televisada en vivo. La cuestionada intervención policial y el sensacionalismo de los medios culminaron en un trágico asalto táctico que conmocionó a Brasil.",
+  "start": {
+   "value": "2008-10-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Santo André Sao Paulo 13 de octubre de 2008 el oapi mentel de tan solo 15 años estaba en su casa con tres amigos de la escuela"
+   }
+  },
+  "end": {
+   "value": "2012",
+   "precision": "año",
+   "evidence": {
+    "t": "11:22",
+    "quote": "El proceso judicial comenzó en 2012 4 años después del crimen y se desarrolló bajo el atento ojo de los medios."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Santo André",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Eloá Pimentel",
+    "role": "víctima de secuestro y asesinato",
+    "evidence": {
+     "t": "00:00",
+     "quote": "el oapi mentel de tan solo 15 años estaba en su casa con tres amigos de la escuela"
+    }
+   },
+   {
+    "name": "Lindemberg Alves Fernandes",
+    "role": "secuestrador y asesino de Eloá",
+    "evidence": {
+     "t": "00:00",
+     "quote": "lindenberg Alves Fernández de 22 años el ex novio de loa nadie sospechaba del eterno Calvario que estaba a punto de iniciarse"
+    }
+   },
+   {
+    "name": "Nayara Silva",
+    "role": "amiga de Eloá, rehén y sobreviviente",
+    "evidence": {
+     "t": "01:30",
+     "quote": "dos de los amigos lograron escapar Pero eloa y su mejor amiga nayara Silva Quedaron como Rehenes"
+    }
+   },
+   {
+    "name": "Ana Cristina Pimentel",
+    "role": "madre de Eloá",
+    "evidence": {
+     "t": "00:30",
+     "quote": "pasaba tiempo con su familia Especialmente con su madre Ana Cristina"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción automática transcribe fonéticamente nombres propios en portugués ('el oapi mentel' por Eloá Pimentel, 'lindenberg Alves Fernández' por Lindemberg Alves Fernandes).",
+  "status": "resuelto",
+  "status_note": "Lindemberg Alves Fernandes fue condenado en 2012 a 98 años y 10 meses de prisión.",
+  "mentioned_people": [
+   {
+    "name": "Sônia Abrão",
+    "context": "conductora de televisión brasileña que entrevistó en vivo al secuestrador durante la toma de rehenes"
+   }
+  ]
+ }
+}

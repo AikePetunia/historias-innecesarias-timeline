@@ -1,0 +1,180 @@
+{
+ "meta": {
+  "video_id": "rTW-IAQxu9U",
+  "video_title": "Historias Innecesarias: Caso Jimena Hernandez",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "66804923889a8461",
+  "transcript_words": 2688,
+  "seconds": 21.1,
+  "cost_usd_list": null,
+  "input_tokens": 6150,
+  "output_tokens": 2775,
+  "extracted_at": "2026-11-26T20:41:20"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Jimena Hernández",
+  "category": "crimen",
+  "summary": "Una niña de once años es hallada muerta en el fondo de la piscina de su colegio religioso durante un torneo de natación. Pese a que inicialmente se intentó presentar el hecho como un ahogamiento accidental, posteriores peritajes revelaron que había sido víctima de abuso y sofocada antes de ser arrojada al agua.",
+  "start": {
+   "value": "1988-07-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "12 de julio de 1988 caballito buenos aires en el colegio santa unión de los sagrados corazones colegio religioso donde sólo asistían mujeres se estaba realizando una competencia de natación."
+   }
+  },
+  "end": {
+   "value": "2006",
+   "precision": "año",
+   "evidence": {
+    "t": "12:45",
+    "quote": "en 2006 la corte suprema rechazó un pedido para que el crimen de jiménez se considera imprescriptibles y por consecuencia quedó archivado para siempre."
+   }
+  },
+  "end_label": "archivo definitivo por prescripción",
+  "places": [
+   {
+    "name": "Colegio Santa Unión de los Sagrados Corazones, Caballito",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Justo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Luis",
+    "region": "San Luis",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jimena Hernández",
+    "role": "alumna de 11 años, víctima de abuso sexual y homicidio",
+    "evidence": {
+     "t": "01:00",
+     "quote": "norma monfardini fue su hija jimena hernández de 11 años cuando llegó no le encontró por ningún lugar."
+    }
+   },
+   {
+    "name": "Norma Monfardini",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "01:00",
+     "quote": "norma monfardini fue su hija jimena hernández de 11 años cuando llegó no le encontró por ningún lugar."
+    }
+   },
+   {
+    "name": "Jorge Hernández",
+    "role": "padre de la víctima e impulsor de la investigación",
+    "evidence": {
+     "t": "01:31",
+     "quote": "normal llamó por teléfono a su ex esposo el padre de jimena jorge hernández para contarle que la niña estaba perdida."
+    }
+   },
+   {
+    "name": "Luis Cevasco",
+    "role": "primer juez de la causa, cuestionado por archivar el caso como accidente y descuidar pruebas",
+    "evidence": {
+     "t": "02:03",
+     "quote": "el primero en pronunciarse respecto a esto después de una dudosa autopsia fue el juez louis se vasco que rápidamente dijo que jimena se había caído le da por accidente."
+    }
+   },
+   {
+    "name": "Omar Facciuto",
+    "role": "juez correccional que ordenó la segunda autopsia revelando el homicidio",
+    "evidence": {
+     "t": "06:09",
+     "quote": "el expediente fue a manos del juez correccional omar fast yuto que ordenó realizar una nueva autopsia al cuerpo de jimena."
+    }
+   },
+   {
+    "name": "Mauricio Zamudio",
+    "role": "juez que reabrió la causa penal en 1996",
+    "evidence": {
+     "t": "11:13",
+     "quote": "recién en 1996 jorge hernández logró que el juez de la causa a mauricio samudio reabra la investigación pero en tan solo un año se volvió a cerrar."
+    }
+   },
+   {
+    "name": "Oscar Bianchi",
+    "role": "profesor de gimnasia y principal sospechoso, luego sobreseído",
+    "evidence": {
+     "t": "10:43",
+     "quote": "el principal sospechoso en ese momento gimnasia oscar bianchi pero en total en toda la causa debe haber unos 10 imputados."
+    }
+   },
+   {
+    "name": "Pablo López",
+    "role": "sospechoso investigado que demostró su inocencia",
+    "evidence": {
+     "t": "12:14",
+     "quote": "más adelante se comenzó a vincular a este caso a pablo lópez el hijo del ex vocero presidencial josé ignacio lópez pero logró demostrar su inocencia."
+    }
+   },
+   {
+    "name": "Carlos Wiater",
+    "role": "abogado de Norma Monfardini que denunció penalmente a Jorge Hernández por calumnias",
+    "evidence": {
+     "t": "12:14",
+     "quote": "cuando jorge se peleó con él con carlos water él lo denunció por calumnias hecho que terminó con jorge arrestado por ese delito."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Nair Mostafá (1989)",
+    "relation": "Crimen infantil al año siguiente con patrones similares de negligencia judicial y encubrimiento institucional.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "fue uno de los primeros en demostrar un encubrimiento y una negligencia impresionante que al año siguiente en 1989 se repitió en el caso de nahir mostafa."
+    }
+   },
+   {
+    "subject": "Caso María Soledad Morales (1990)",
+    "relation": "Crimen posterior en el que también se intentó revictimizar a la víctima cuestionando su conducta sexual y hubo encubrimiento.",
+    "self_reference": true,
+    "evidence": {
+     "t": "08:42",
+     "quote": "se comenzó a decir como vimos en el vídeo de maría soledad morales hecho que sucedió dos años después que jimena había dado su consentimiento para tener relaciones sexuales."
+    }
+   },
+   {
+    "subject": "Operación Langostino (1988)",
+    "relation": "Gran secuestro de cocaína ocurrido el mismo día del crimen, que eclipsó mediáticamente el caso y que el padre vinculó con el móvil del asesinato.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "ese mismo día se había llevado a cabo el que se conoce como el primer gran golpe el narcotráfico en argentina el operativo langostino se habían secuestrado 587 kilos de cocaína."
+    }
+   }
+  ],
+  "doubts": "Los nombres propios deformados por la transcripción automática fueron corregidos a su ortografía habitual: Luis Cevasco ('louis se vasco'), Omar Facciuto ('omar fast yuto'), Mauricio Zamudio ('mauricio samudio'), Nair Mostafá ('nahir mostafa') y Carlos Wiater ('carlos water').",
+  "status": "impune",
+  "status_note": "La causa judicial prescribió y fue archivada de forma definitiva en 2006 sin condenados.",
+  "mentioned_people": [
+   {
+    "name": "José Ignacio López",
+    "context": "Ex vocero presidencial y padre de Pablo López."
+   },
+   {
+    "name": "César Mascetti",
+    "context": "Periodista televisivo que realizó la cobertura periodística en el colegio."
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "Conductora de televisión a la salida de cuyo programa fue detenido Jorge Hernández en 2002."
+   }
+  ]
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "meta": {
+  "video_id": "fn0RKURBCnQ",
+  "video_title": "Historias Innecesarias: Chapecoense",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "551ec787406a4cc9",
+  "transcript_words": 5632,
+  "seconds": 50.9,
+  "cost_usd_list": 0.24136839999999998,
+  "input_tokens": 21792,
+  "output_tokens": 5685,
+  "extracted_at": "2026-11-26T11:54:34"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La tragedia del Chapecoense: el vuelo de LaMia sin combustible",
+  "category": "catastrofe",
+  "summary": "El Chapecoense, un club modesto de Santa Catarina que había llegado a la final de la Copa Sudamericana 2016, viajó a Medellín en un chárter de la boliviana LaMia, una empresa precaria y con conexiones en la aviación estatal de Bolivia. El vuelo salió de Santa Cruz con el combustible justo, sin reserva ni aeropuerto alternativo, y la tripulación no paró a cargar. El video reconstruye el vuelo con las cajas negras y la radio, el rescate en un cerro de Antioquia, los homenajes y la causa judicial, que diez años después sigue sin condenas.",
+  "start": {
+   "value": "2016-11-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Son las 21:49 del lunes 28 de noviembre de 2016 cuando en la frecuencia de aproximación Medellín"
+   }
+  },
+  "end": {
+   "value": "2018-04-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "24:56",
+    "quote": "El informe final lo presentó la Aeronáutica el 27 de abril de 2018"
+   }
+  },
+  "end_label": "informe final de la Aerocivil colombiana",
+  "places": [
+   {
+    "name": "Cerro Gordo (hoy Cerro Chapecoense), La Unión",
+    "region": "Antioquia",
+    "country": "Colombia",
+    "main": true
+   },
+   {
+    "name": "Aeropuerto José María Córdova, Rionegro (Medellín)",
+    "region": "Antioquia",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Santa Cruz de la Sierra",
+    "region": "Santa Cruz",
+    "country": "Bolivia",
+    "main": false
+   },
+   {
+    "name": "Cobija",
+    "region": "Pando",
+    "country": "Bolivia",
+    "main": false
+   },
+   {
+    "name": "Chapecó (Arena Condá)",
+    "region": "Santa Catarina",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Curitiba",
+    "region": "Paraná",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Belo Horizonte",
+    "region": "Minas Gerais",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "San Pablo",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Estadio Nuevo Gasómetro",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Avellaneda",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Mérida",
+    "region": "Mérida",
+    "country": "Venezuela",
+    "main": false
+   },
+   {
+    "name": "Cochabamba",
+    "region": "Cochabamba",
+    "country": "Bolivia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Miguel Quiroga",
+    "role": "piloto del vuelo de LaMia y uno de los dueños de la empresa; murió en el accidente",
+    "evidence": {
+     "t": "04:38",
+     "quote": "el piloto del vuelo a Medellín, Miguel Quiroga, ex piloto de la Fuerza Aérea"
+    }
+   },
+   {
+    "name": "Gustavo Vargas Gamboa",
+    "role": "gerente general de LaMia, general retirado y ex piloto presidencial; detenido en diciembre de 2016 y acusado en 2020",
+    "evidence": {
+     "t": "04:38",
+     "quote": "El gerente general era Gustavo Vargas Gamboa"
+    }
+   },
+   {
+    "name": "Ricardo Albacete",
+    "role": "ex senador venezolano dueño de los aviones alquilados a LaMia; condenado en rebeldía en Florida",
+    "evidence": {
+     "t": "04:07",
+     "quote": "Los aviones eran de Ricardo Albacete, un ex senador venezolano"
+    }
+   },
+   {
+    "name": "Celia Castedo",
+    "role": "técnica de AASANA que recibió y observó el plan de vuelo; se refugió en Brasil y estuvo presa allí",
+    "evidence": {
+     "t": "10:46",
+     "quote": "La técnica que lo recibió, Celia Castedo, observó que las dos cifras eran iguales"
+    }
+   },
+   {
+    "name": "Erwin Tumiri",
+    "role": "técnico de aviación de LaMia, sobreviviente del accidente",
+    "evidence": {
+     "t": "10:16",
+     "quote": "Erwin Tumiri, un técnico de aviación de 25 años que viajaba a bordo"
+    }
+   },
+   {
+    "name": "Ximena Suárez",
+    "role": "tripulante de cabina de LaMia, sobreviviente",
+    "evidence": {
+     "t": "20:25",
+     "quote": "y a Ximena Suárez, la tripulante de cabina de Lamia"
+    }
+   },
+   {
+    "name": "Alan Ruschel",
+    "role": "lateral del Chapecoense, sobreviviente; único que volvió a jugar",
+    "evidence": {
+     "t": "20:25",
+     "quote": "sacaron con vida a dos jugadores, al lateral Alan Ruschel"
+    }
+   },
+   {
+    "name": "Jackson Follmann",
+    "role": "arquero suplente del Chapecoense, sobreviviente; luego embajador del club",
+    "evidence": {
+     "t": "20:25",
+     "quote": "y al arquero suplente Jackson Follmann"
+    }
+   },
+   {
+    "name": "Hélio Neto",
+    "role": "defensor central del Chapecoense, último sobreviviente rescatado",
+    "evidence": {
+     "t": "21:28",
+     "quote": "Era Helio Neto, defensa central del Chapecoense, el último en salir con vida"
+    }
+   },
+   {
+    "name": "Rafael Henzel",
+    "role": "narrador de una radio de Chapecó, único periodista sobreviviente",
+    "evidence": {
+     "t": "21:58",
+     "quote": "El periodista era Rafael Henzel, narrador de fútbol de una radio de Chapecó"
+    }
+   },
+   {
+    "name": "Danilo Padilha",
+    "role": "arquero titular del Chapecoense, figura de la Sudamericana; murió tras ser rescatado",
+    "evidence": {
+     "t": "02:03",
+     "quote": "El arquero, Danilo, de 31 años, les atajó cuatro de ocho a los argentinos"
+    }
+   },
+   {
+    "name": "Caio Júnior",
+    "role": "entrenador del Chapecoense, murió en el accidente",
+    "evidence": {
+     "t": "03:06",
+     "quote": "el entrenador, Caio Júnior, habló ante las cámaras"
+    }
+   },
+   {
+    "name": "Johan",
+    "role": "adolescente de 15 años, hijo de un campesino, que guió a los rescatistas",
+    "evidence": {
+     "t": "19:55",
+     "quote": "Johan de 15 años, el hijo de un campesino de la zona, había oído el impacto"
+    }
+   },
+   {
+    "name": "Marcos Angeleri",
+    "role": "jugador de San Lorenzo cuyo remate atajó Danilo en la semifinal",
+    "evidence": {
+     "t": "02:03",
+     "quote": "se jugaba el descuento cuando Marcos"
+    }
+   },
+   {
+    "name": "Fabricio Coloccini",
+    "role": "jugador de San Lorenzo que tuvo la última ocasión en la semifinal",
+    "evidence": {
+     "t": "02:34",
+     "quote": "Buscaba Coloccini, un desvío. Sobre la línea la sacaron"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Tente outra vez (Raul Seixas), interpretada en un concurso de canto de la TV brasileña",
+    "evidence": {
+     "t": "28:33",
+     "quote": "una de las canciones con las que compitió fue Tente otra vez de Raúl Seixas"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Vivir como si estuvieras de partida",
+    "evidence": {
+     "t": "29:03",
+     "quote": "escribió un libro que se llama Vivir como si estuvieras de partida"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La Conmebol declaró campeón de la Copa Sudamericana 2016 al Chapecoense y premió a Atlético Nacional por juego limpio",
+    "evidence": {
+     "t": "22:54",
+     "quote": "la Conmebol declaró campeón al Chapecoense y a Nacional le dio un"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Juez de Florida fijó en 2020 indemnizaciones por 844 millones de dólares en rebeldía",
+    "evidence": {
+     "t": "29:34",
+     "quote": "En 2020 un juez de Florida fijó indemnizaciones por 844 millones de dólares"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El Cerro Gordo de La Unión fue rebautizado Cerro Chapecoense",
+    "evidence": {
+     "t": "32:06",
+     "quote": "En la Unión le pusieron Cerro Chapecoense"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Brasil 3-0 Argentina en Belo Horizonte, eliminatorias (noviembre de 2016)",
+    "relation": "La selección argentina voló en el mismo avión de LaMia 18 días antes del accidente, con una autonomía casi igual a la duración del vuelo y un permiso de la ANAC que había tenido un dictamen técnico en contra",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:12",
+     "quote": "La selección nacional había llegado en ese avión y en la madrugada siguiente volvió en él a Buenos Aires"
+    }
+   },
+   {
+    "subject": "Chapecoense vs. Independiente, octavos de la Copa Sudamericana 2016",
+    "relation": "Serie que el Chapecoense ganó por penales con atajadas de Danilo en su camino a la final",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:32",
+     "quote": "En octavos le Independiente. Cero a cero en Avellaneda, cero a cero en Chapecó"
+    }
+   },
+   {
+    "subject": "Chapecoense vs. San Lorenzo, semifinal de la Copa Sudamericana 2016",
+    "relation": "Semifinal que clasificó al Chapecoense a la final por la que viajó; después San Lorenzo jugó con las camisetas que habían intercambiado",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:26",
+     "quote": "San Lorenzo salió a jugar un partido del torneo argentino con las camisetas que sus jugadores les habían cambiado"
+    }
+   },
+   {
+    "subject": "Accidente de autobús en Cochabamba (2021)",
+    "relation": "Erwin Tumiri, sobreviviente de LaMia, sobrevivió también a esa caída de un autobús a un barranco",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:03",
+     "quote": "Tumiri en 2021 viajaba en un autobús que cayó a un barranco en Cochabamba"
+    }
+   }
+  ],
+  "doubts": "En 29:03 la transcripción atribuye a Follmann la muerte por infarto en 2019 a los 45 años, pero por los datos parece referirse a Rafael Henzel; puede que falten palabras en el subtitulado. «Gênesis le escribió un libro» no se entiende: no queda claro quién es el autor ni de quién trata el libro. El apellido del arquero Danilo (Padilha) no aparece en el video y lo agregué yo. El hijo del gerente (jefe de registro de la DGAC) y el coronel que era socio de LaMia no aparecen con nombre. «Mirasol» probablemente sea Mirassol. «Bianca» y «Lima Maindia» son errores del subtitulado por los indicativos de radio (Avianca, Lima Mike India). El video da fechas de 2026: el amistoso con Nacional en septiembre y el descenso el 3 de noviembre. Como cierre puse el informe final de 2018 porque no hay sentencia judicial.",
+  "status": "en_curso",
+  "status_note": "Diez años después no hay ninguna sentencia penal en Bolivia: a fines de 2025 el juicio oral no había empezado. El fallo civil de Florida no se pagó y en Brasil se condenó al propio Chapecoense a indemnizar.",
+  "mentioned_people": [
+   {
+    "name": "Evo Morales",
+    "context": "presidente de Bolivia, voló en el mismo avión de LaMia en noviembre de 2016"
+   },
+   {
+    "name": "Gianni Infantino",
+    "context": "presidente de la FIFA, estuvo en el homenaje en la Arena Condá (el video no dice su nombre)"
+   },
+   {
+    "name": "Diego Aguirre",
+    "context": "entrenador de San Lorenzo en la semifinal"
+   },
+   {
+    "name": "Nicolás Tagliafico",
+    "context": "jugador de Independiente al que Danilo le atajó el último penal"
+   },
+   {
+    "name": "Raul Seixas",
+    "context": "autor de la canción que cantó Follmann en un concurso de TV"
+   }
+  ]
+ }
+}

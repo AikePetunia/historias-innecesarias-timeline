@@ -1,0 +1,449 @@
+{
+ "meta": {
+  "video_id": "80P1O90oKIs",
+  "video_title": "Historias Innecesarias: Ozempic",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "db736ef6686f5d6b",
+  "transcript_words": 6451,
+  "seconds": 70.5,
+  "cost_usd_list": 0.3115124,
+  "input_tokens": 24200,
+  "output_tokens": 8229,
+  "extracted_at": "2026-11-26T11:57:09"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Ozempic y 130 años de drogas para adelgazar",
+  "category": "ciencia",
+  "summary": "Desde la tiroides de oveja de 1893 hasta la semaglutida, el video repasa cada generación de fármacos para bajar de peso: el DNP, las anfetaminas, las Rainbow Pills, el Fen-Phen y la sibutramina, con sus promesas y sus víctimas. Después cuenta cómo nació el GLP-1, a partir de un pez y de un lagarto, hasta llegar a Ozempic y a Novo Nordisk. Cierra con el boom de 2022, la pelea de precios con Eli Lilly y el mercado negro de lapiceras falsas en Latinoamérica, donde Argentina es un caso aparte porque la molécula nunca tuvo patente.",
+  "start": {
+   "value": "2017",
+   "precision": "año",
+   "evidence": {
+    "t": "21:12",
+    "quote": "Esa es la semaglutida. Se aprobó en 2017 para diabetes con el nombre Ozempic."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Río de Janeiro",
+    "region": "Río de Janeiro",
+    "country": "Brasil",
+    "main": true
+   },
+   {
+    "name": "Brasilia",
+    "region": "Distrito Federal",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Massachusetts General Hospital, Boston",
+    "region": "Massachusetts",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Detroit",
+    "region": "Michigan",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Stanford",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Los Ángeles",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Oregon",
+    "region": "Oregon",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Copenhague",
+    "region": "Capital",
+    "country": "Dinamarca",
+    "main": false
+   },
+   {
+    "name": "Toronto",
+    "region": "Ontario",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Hospital de veteranos del Bronx, Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Santiago",
+    "region": "Región Metropolitana",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Capital Federal",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Paraguay",
+    "region": "",
+    "country": "Paraguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "James Jackson Putnam",
+    "role": "neurólogo del Massachusetts General Hospital; en 1893 publicó el primer registro de una droga para adelgazar (extracto de tiroides de oveja)",
+    "evidence": {
+     "t": "02:03",
+     "quote": "James Jackson Putnam es neurólogo del Massachusetts General Hospital y ese año publica un trabajo sobre el mixedema"
+    }
+   },
+   {
+    "name": "Dr. Barron",
+    "role": "colega de Putnam que probó el extracto de tiroides en cinco casos de obesidad",
+    "evidence": {
+     "t": "02:03",
+     "quote": "Un colega, un tal Dr. Barron, probó el extracto en cinco casos de corpulencia ordinaria."
+    }
+   },
+   {
+    "name": "Edward Hayes",
+    "role": "vendedor de Detroit que comercializó las tabletas Marmola desde 1907",
+    "evidence": {
+     "t": "02:35",
+     "quote": "un vendedor de Detroit llamado Edward Hayes empezó a comercializar unas tabletas que se llamaban Marmola"
+    }
+   },
+   {
+    "name": "Roger Perkins",
+    "role": "médico del Servicio de Salud Pública de EE.UU. que en 1919 estudió las intoxicaciones con DNP de los obreros de municiones",
+    "evidence": {
+     "t": "03:35",
+     "quote": "Un médico del servicio de salud pública de Estados Unidos, Roger Perkins,"
+    }
+   },
+   {
+    "name": "Maurice Tainter",
+    "role": "farmacólogo de Stanford que publicó en JAMA el uso de DNP para adelgazar en 1933",
+    "evidence": {
+     "t": "04:05",
+     "quote": "un farmacólogo de California llamado Maurice Tainter publicó en JAMA"
+    }
+   },
+   {
+    "name": "Eloise Parry",
+    "role": "víctima: joven británica de 21 años que murió en 2015 por tomar DNP comprado por internet",
+    "evidence": {
+     "t": "06:39",
+     "quote": "en 2015, Eloise Perry, de 21 años y con un trastorno alimentario desde los 17"
+    }
+   },
+   {
+    "name": "Bernard Rebelo",
+    "role": "vendedor del DNP que mató a Eloise Parry; condenado a 7 años por homicidio",
+    "evidence": {
+     "t": "07:09",
+     "quote": "El que le vendió las cápsulas se llamaba Bernard Rebello."
+    }
+   },
+   {
+    "name": "Russell Henry",
+    "role": "médico forense de Oregon que vinculó muertes de mujeres con las Rainbow Pills y lo publicó en JAMA en 1967",
+    "evidence": {
+     "t": "10:23",
+     "quote": "Ese médico era Russell Henry, médico forense de Oregon."
+    }
+   },
+   {
+    "name": "Cheryl Oliver",
+    "role": "víctima: estudiante de 19 años muerta por las Rainbow Pills",
+    "evidence": {
+     "t": "10:53",
+     "quote": "Uno de los casos que investigó era el de Cheryl Oliver, de 19 años"
+    }
+   },
+   {
+    "name": "Susanna McBee",
+    "role": "corresponsal de Life que investigó a los fat doctors y declaró en el Senado en 1968",
+    "evidence": {
+     "t": "11:25",
+     "quote": "Susana MacBee, corresponsal de la revista, era delgada y se dedicó durante 6 semanas a visitar a 10 fat doctors"
+    }
+   },
+   {
+    "name": "Mary Linnen",
+    "role": "víctima: mujer de 30 años muerta en 1997 por hipertensión pulmonar atribuida al Fen-Phen",
+    "evidence": {
+     "t": "13:57",
+     "quote": "Mary Linnen murió el 22 de febrero de 1997 a los 30 años."
+    }
+   },
+   {
+    "name": "Jorge Hané",
+    "role": "empresario que vendía por televisión Reduce Fat Fast en Latinoamérica",
+    "evidence": {
+     "t": "15:33",
+     "quote": "Un empresario llamado Jorge Ané empezó a vender por televisión unos comprimidos que se llamaban Reduce Fat Fast."
+    }
+   },
+   {
+    "name": "August Krogh",
+    "role": "premio Nobel danés y cofundador del Nordisk Insulin Laboratorium (origen de Novo Nordisk)",
+    "evidence": {
+     "t": "16:38",
+     "quote": "August Krogh, premio Nobel de Medicina por descubrir cómo funcionan"
+    }
+   },
+   {
+    "name": "Marie Krogh",
+    "role": "médica diabética, esposa de August Krogh, que lo convenció de ir a Toronto por la insulina",
+    "evidence": {
+     "t": "17:08",
+     "quote": "Krogh estaba de gira de conferencias por Estados Unidos y Marie lo convenció de desviarse a Toronto."
+    }
+   },
+   {
+    "name": "Hans Christian Hagedorn",
+    "role": "médico cofundador del Nordisk Insulin Laboratorium",
+    "evidence": {
+     "t": "17:08",
+     "quote": "un médico llamado Hans Christian"
+    }
+   },
+   {
+    "name": "August Kongsted",
+    "role": "farmacéutico cofundador del Nordisk Insulin Laboratorium",
+    "evidence": {
+     "t": "17:39",
+     "quote": "un farmacéutico llamado August Kongsted fundaron el Nordisk Insulin Laboratorium"
+    }
+   },
+   {
+    "name": "Joel Habener",
+    "role": "médico que descubrió la hormona GLP-1 estudiando el gen de un pez; premio Lasker 2024",
+    "evidence": {
+     "t": "18:09",
+     "quote": "A principios de los 80, un médico llamado Joel Habener quería estudiar una hormona del páncreas"
+    }
+   },
+   {
+    "name": "Svetlana Mojsov",
+    "role": "química que entendió la función del GLP-1; premio Lasker 2024",
+    "evidence": {
+     "t": "18:40",
+     "quote": "Una química del mismo laboratorio, Svetlana Mojsov, fue la que entendió qué hacía exactamente."
+    }
+   },
+   {
+    "name": "John Eng",
+    "role": "médico del hospital de veteranos del Bronx que descubrió en el veneno del monstruo de Gila la hormona que originó Byetta",
+    "evidence": {
+     "t": "19:41",
+     "quote": "John Eng, quien lo había descubierto, pagó los abogados de su bolsillo"
+    }
+   },
+   {
+    "name": "Lotte Bjerre Knudsen",
+    "role": "científica de Novo Nordisk que desarrolló la liraglutida y orientó el GLP-1 hacia la obesidad; premio Lasker 2024",
+    "evidence": {
+     "t": "20:11",
+     "quote": "Y acá entra en escena Lotte Knudsen, que trabajaba en Novo Nordisk haciendo enzimas para detergente de ropa"
+    }
+   },
+   {
+    "name": "Elon Musk",
+    "role": "su tuit de octubre de 2022 sobre Wegovy disparó el furor de la semaglutida",
+    "evidence": {
+     "t": "22:15",
+     "quote": "un usuario de Twitter le preguntó a Elon Musk cuál era su secreto para estar en forma"
+    }
+   },
+   {
+    "name": "Jaclyn Bjorklund",
+    "role": "una de las primeras demandantes contra Novo Nordisk por efectos de Ozempic",
+    "evidence": {
+     "t": "24:55",
+     "quote": "Una de las primeras en demandar a Novo fue Jacelyn Brooklund, que tomó Ozempic un año"
+    }
+   },
+   {
+    "name": "Bernie Sanders",
+    "role": "senador que presidió la audiencia de 2024 sobre el precio de Ozempic e interrogó al CEO de Novo",
+    "evidence": {
+     "t": "26:36",
+     "quote": "en una audiencia que presidía Bernie Sanders, quien leyó la lista precios país por país"
+    }
+   },
+   {
+    "name": "Donald Trump",
+    "role": "presidente de EE.UU. que anunció un acuerdo con Novo y Eli Lilly para bajar el precio de los GLP-1",
+    "evidence": {
+     "t": "27:06",
+     "quote": "Donald Trump anunció en la Oficina Oval un acuerdo con Novo y con Eli Lilly"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Premio Lasker 2024 para Joel Habener, Svetlana Mojsov y Lotte Bjerre Knudsen por los fármacos GLP-1",
+    "evidence": {
+     "t": "22:15",
+     "quote": "en 2024 el premio Lasker, que es la antesala del Nobel, fue para tres personas."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Tapa de la revista Life del 26 de enero de 1968 sobre las peligrosas píldoras de dieta (investigación de Susanna McBee)",
+    "evidence": {
+     "t": "11:25",
+     "quote": "La nota salió en tapa el 26 de enero de 1968 con un título que hablaba de las peligrosas píldoras de dieta"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "En septiembre de 2023 la capitalización de Novo Nordisk superó el PBI proyectado de Dinamarca",
+    "evidence": {
+     "t": "26:04",
+     "quote": "la capitalización de Novo Nordisk superaba el producto bruto proyectado de Dinamarca para todo el año."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Eli Lilly, primera farmacéutica de la historia en valer un billón de dólares (2025); Mounjaro, el medicamento más vendido del mundo",
+    "evidence": {
+     "t": "27:37",
+     "quote": "Lilly se convirtió en la primera farmacéutica de la historia en valer un billón de dólares,"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La patente de Ozempic en Canadá caducó porque Novo no pagó la tasa anual de 250 dólares canadienses",
+    "evidence": {
+     "t": "29:11",
+     "quote": "Alguien en Novo no pagó la tasa anual de mantenimiento de la patente, es decir, 250 dólares canadienses"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Elea lanzó en Argentina semaglutidas locales sin patente (oral en nov. 2024, inyectable aprobada en marzo 2025, y Obetide para obesidad)",
+    "evidence": {
+     "t": "32:45",
+     "quote": "Elea, uno de los laboratorios más grandes del país, que en noviembre de 2024 lanzó una semaglutida oral"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Tragedia del Elixir de Sulfanilamida de Massengill (1937)",
+    "relation": "Las más de 100 muertes provocaron la ley de 1938 que dio a la FDA poder para exigir pruebas de seguridad y prohibir el DNP",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:08",
+     "quote": "un laboratorio de Tennessee llamado Massengill puso a la venta un elixir de sulfanilamida"
+    }
+   },
+   {
+    "subject": "Muerte de Eloise Parry por DNP (2015)",
+    "relation": "Muestra que el DNP prohibido en 1938 se siguió vendiendo por internet y matando",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:39",
+     "quote": "en 2015, Eloise Perry, de 21 años y con un trastorno alimentario desde los 17"
+    }
+   },
+   {
+    "subject": "Escándalo de las Rainbow Pills y los fat doctors (1967-1968)",
+    "relation": "Generación anterior de píldoras para adelgazar con más de 60 muertes que llevó a la FDA a prohibir las combinaciones",
+    "self_reference": false,
+    "evidence": {
+     "t": "11:56",
+     "quote": "Ahí se atribuyó a las Rainbow Pills más de 60 muertes."
+    }
+   },
+   {
+    "subject": "Retiro del Fen-Phen y Redux (1997)",
+    "relation": "Antecesor inmediato de la sibutramina, que luego aparece dentro de lapiceras falsas de Ozempic",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:57",
+     "quote": "El 15 de septiembre de 1997, la FDA retiró del mercado la fenfluramina y Redux."
+    }
+   },
+   {
+    "subject": "Obetrol y el origen del Adderall",
+    "relation": "La píldora de dieta con metanfetamina de 1960 se reconvirtió después en el Adderall para el déficit de atención",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:26",
+     "quote": "rebautizó el producto y consiguió que la FDA lo aprobara para el déficit de atención. El nombre nuevo, Adderall."
+    }
+   },
+   {
+    "subject": "Descubrimiento de la insulina en Toronto (1922)",
+    "relation": "Con la licencia que le dieron los canadienses a Krogh se fundó el laboratorio que se convirtió en Novo Nordisk",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:08",
+     "quote": "Ese año en Toronto, un grupo de investigadores había logrado aislar la insulina"
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma varios nombres; los corregí así: \"Eloise Perry\" → Eloise Parry, \"Bernard Rebello\" → Bernard Rebelo, \"Susana MacBee\" → Susanna McBee, \"Jorge Ané\" → Jorge Hané, \"Jacelyn Brooklund\" → Jaclyn Bjorklund, \"Lotte Knudsen\" → Lotte Bjerre Knudsen y \"pez rate\" → pez rape (anglerfish). Elegí como fecha central la aprobación de Ozempic en 2017. Otra opción era el caso de la mujer brasileña con insulina reetiquetada (octubre de 2024). Hay incoherencias internas. Dice que Mary Linnen tenía 29 años y después que murió a los 30. Las Clarkotabs son de 1941, pero «ese mismo año» enlaza con un forense cuyos casos se publicaron en 1967. Reduce Fat Fast se habría vendido «20 años más» desde 1999 hasta 2016. El año de la ley de 1938 aparece precedido por «ese mismo 1937». La cifra del hashtag Ozempic quedó cortada en el subtitulado. El CEO de Novo que declaró ante el Senado (Lars Fruergaard Jørgensen, según conocimiento propio) no aparece nombrado.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Franklin D. Roosevelt",
+    "context": "presidente de EE.UU. que firmó la ley de 1938 que fortaleció a la FDA"
+   },
+   {
+    "name": "Richard Nixon",
+    "context": "presidente de EE.UU. que firmó la Ley de Sustancias Controladas en 1970"
+   },
+   {
+    "name": "Andy Warhol",
+    "context": "consumidor del Obetrol"
+   },
+   {
+    "name": "Jimmy Kimmel",
+    "context": "presentador de los Oscar 2023, que hizo bromas sobre Ozempic"
+   },
+   {
+    "name": "Oprah Winfrey",
+    "context": "contó en 2023 a People que tomaba la droga"
+   }
+  ]
+ }
+}

@@ -1,0 +1,222 @@
+{
+ "meta": {
+  "video_id": "Ds_4285beVQ",
+  "video_title": "Historias Innecesarias: Jose De Zer - La historia real",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3a85f09f4f2bdfb0",
+  "transcript_words": 8304,
+  "seconds": 55.5,
+  "cost_usd_list": null,
+  "input_tokens": 13385,
+  "output_tokens": 7814,
+  "extracted_at": "2026-11-26T20:20:55"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "José de Zer",
+  "category": "cultura",
+  "summary": "Biografía y trayectoria de José de Zer, el emblemático cronista de Nuevediario durante la década de 1980 en Argentina. Conquistó récords de audiencia mediante dramatizadas y extravagantes coberturas de ovnis y fenómenos paranormales en Capilla del Monte y La Plata. Tras el final del noticiero, sufrió un progresivo deterioro físico y cognitivo hasta su fallecimiento en 1997.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:34",
+    "quote": "Muchos aseguran que nació el 21 de febrero de 1941, pero en esta biografía lo que abunda es sobre todo la dualidad."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "51:02",
+    "quote": "Murió el 2 de abril de 1997 con tan solo 57 años."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Capilla del Monte",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "CABA",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José de Zer",
+    "role": "Periodista y movilero estrella de Nuevediario, célebre por sus coberturas de fenómenos paranormales",
+    "evidence": {
+     "t": "01:02",
+     "quote": "El reportero estrella de Nuevediario, el que había protagonizado picos televisivos de 50 puntos de rating haciendo algo muy concreto: salir a la caza de fenómenos paranormales."
+    }
+   },
+   {
+    "name": "Carlos Torres",
+    "role": "Camarógrafo histórico de José de Zer en Nuevediario",
+    "evidence": {
+     "t": "11:51",
+     "quote": "En ese viaje, mientras estaba sentado en un bar junto a su legendario camarógrafo Carlos 'Chango' Torres, De Zer reparó en la noticia local del día."
+    }
+   },
+   {
+    "name": "Alejandro Romay",
+    "role": "Dueño de Canal 9 que impulsó Nuevediario y costeó el funeral de De Zer",
+    "evidence": {
+     "t": "04:37",
+     "quote": "Se gestó cuando se unieron Alejandro Romay, el dueño de la emisora, y Horacio Larrosa, director de noticias."
+    }
+   },
+   {
+    "name": "Horacio Larrosa",
+    "role": "Director de noticias de Nuevediario en Canal 9",
+    "evidence": {
+     "t": "04:37",
+     "quote": "Se gestó cuando se unieron Alejandro Romay, el dueño de la emisora, y Horacio Larrosa, director de noticias."
+    }
+   },
+   {
+    "name": "Paula Kerzer",
+    "role": "Hija de José de Zer",
+    "evidence": {
+     "t": "47:20",
+     "quote": "En las propias palabras de Paula, extraídas de una charla que tuvo con los guionistas que me ayudaron en la elaboración de este informe..."
+    }
+   },
+   {
+    "name": "Víctor Sueiro",
+    "role": "Periodista y amigo íntimo de José de Zer",
+    "evidence": {
+     "t": "42:47",
+     "quote": "Tejió una excelente relación con otra persona de esa época también ligada a los eventos paranormales, el periodista Víctor Sueiro."
+    }
+   },
+   {
+    "name": "Ernesto Alais",
+    "role": "General del Ejército que convocó a De Zer a una reunión privada durante la rebelión carapintada",
+    "evidence": {
+     "t": "41:15",
+     "quote": "En la Semana Santa de 1987, el general Ernesto Alais [...] pidió hablar en privado con él."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "El hombre que amaba los platos voladores (2024)",
+    "evidence": {
+     "t": "52:03",
+     "quote": "En octubre de 2024, en Netflix y con un espectacular Leonardo Sbaraglia encarnando a José de Zer, se estrenó El hombre que amaba los platos voladores."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Desaparición de Cecilia Giubileo (1985)",
+    "relation": "José de Zer cubrió los primeros días del caso policial para Nuevediario y recibió amenazas de muerte.",
+    "self_reference": true,
+    "evidence": {
+     "t": "06:39",
+     "quote": "Fue por ejemplo el movilero encargado de cubrir los primeros días del perturbador caso de la desaparición de la doctora Cecilia Giubileo, tema que ya tendrá su respectivo video en el canal."
+    }
+   },
+   {
+    "subject": "Caso de Roberto Carmona",
+    "relation": "Asesino serial entrevistado en prisión por José de Zer para Nuevediario.",
+    "self_reference": true,
+    "evidence": {
+     "t": "08:14",
+     "quote": "Por estas épocas entrevistó a Roberto Carmona, asesino cuya historia ya se cuenta en un video pasado."
+    }
+   },
+   {
+    "subject": "Caso del Clan Puccio (1985)",
+    "relation": "De Zer cubrió la detención de los integrantes de la banda y entrevistó a Federico Puccio.",
+    "self_reference": true,
+    "evidence": {
+     "t": "08:14",
+     "quote": "Puccio, caso también ya tratado en el canal: 'Señor Federico Pipo...'"
+    }
+   },
+   {
+    "subject": "Rebelión carapintada de Semana Santa (1987)",
+    "relation": "De Zer cubrió el levantamiento militar para Nuevediario y fue convocado a solas por el general Alais para consultarle por el pozo de La Plata.",
+    "self_reference": false,
+    "evidence": {
+     "t": "41:15",
+     "quote": "En la Semana Santa de 1987 el general Ernesto Alais, quien tenía en ese momento la misión de poner fin al levantamiento militar conocido como la rebelión carapintada que encabezaba Aldo Rico, pidió hablar en privado con él."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática transcribe fonéticamente 'kerser' (Kerzer), 'jubileo' (Giubileo), 'hernesto alis' (Ernesto Alais) y 'suiro' (Sueiro). La fecha exacta de nacimiento de José de Zer es dudosa según el propio informe.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Mijaíl Gorbachov",
+    "context": "Líder soviético mencionado como marco histórico de los años 80."
+   },
+   {
+    "name": "Ricardo Darín",
+    "context": "Actor entrevistado por De Zer para Nuevediario en su época de los Galancitos."
+   },
+   {
+    "name": "Noemí Alan",
+    "context": "Actriz entrevistada por De Zer en Nuevediario."
+   },
+   {
+    "name": "Juan Carlos Altavista",
+    "context": "Actor popular por encarnar a Minguito, entrevistado por De Zer tras el regreso de la democracia."
+   },
+   {
+    "name": "Vinicius de Moraes",
+    "context": "Músico brasileño con quien De Zer afirmaba haber dialogado sobre fenómenos sobrenaturales en un viaje en barco."
+   },
+   {
+    "name": "Aldo Rico",
+    "context": "Líder militar de la sublevación carapintada de 1987 cubierta por De Zer."
+   },
+   {
+    "name": "Santo Biasati",
+    "context": "Periodista colega mencionado dentro del círculo de relaciones de De Zer."
+   },
+   {
+    "name": "Samuel Chiche Gelblung",
+    "context": "Periodista mencionado como allegado a De Zer."
+   },
+   {
+    "name": "Gerardo Sofovich",
+    "context": "Productor y conductor televisivo que formaba parte del círculo social de De Zer."
+   },
+   {
+    "name": "Alberto Olmedo",
+    "context": "Célebre humorista con quien De Zer compartía cenas y salidas."
+   },
+   {
+    "name": "Eduardo Duhalde",
+    "context": "Dirigente político bonaerense que invitaba a De Zer a sus festejos de cumpleaños."
+   },
+   {
+    "name": "Silvia Montanari",
+    "context": "Actriz vinculada sentimentalmente con De Zer en rumores de la farándula."
+   },
+   {
+    "name": "Leonardo Sbaraglia",
+    "context": "Actor que personificó a José de Zer en la película de Netflix de 2024."
+   }
+  ]
+ }
+}

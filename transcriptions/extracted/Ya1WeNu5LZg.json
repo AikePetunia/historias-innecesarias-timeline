@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "video_id": "Ya1WeNu5LZg",
+  "video_title": "Historias Innecesarias: La Hiena y El Karateca",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d27aa05a95e8d6ed",
+  "transcript_words": 3404,
+  "seconds": 28.4,
+  "cost_usd_list": null,
+  "input_tokens": 7687,
+  "output_tokens": 4087,
+  "extracted_at": "2026-11-26T20:29:18"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Cuádruple crimen de La Loma",
+  "category": "crimen",
+  "summary": "Entre la noche del 26 y la madrugada del 27 de noviembre de 2011, cuatro mujeres fueron brutalmente asesinadas en una vivienda del barrio La Loma en La Plata. La investigación judicial y los medios apuntaron inicialmente a la pareja de una de las víctimas debido a sus celos, hasta que el testimonio de una testigo casual y análisis de ADN revelaron la responsabilidad de un albañil del lugar.",
+  "start": {
+   "value": "2011-11-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "El 26 de noviembre de 2011, casi a las 12 de la noche, vecinos de Barbie, Rubén González y su esposa, escucharon ruidos extraños provenientes del PH5."
+   }
+  },
+  "end": {
+   "value": "2014-07-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "17:24",
+    "quote": "Finalmente, el 18 de julio de 2014, Martínez fue absuelto y Quiroga fue condenado por homicidio simple por el crimen de De Bártole y por tres homicidios agravados."
+   }
+  },
+  "end_label": "fallo",
+  "places": [
+   {
+    "name": "La Loma, La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Tolosa",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Osvaldo Martínez",
+    "role": "Pareja de Bárbara Santos, apodado «el Karateca», inicialmente acusado y detenido por el cuádruple crimen y luego absuelto en juicio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Bárbara, a quien le decían Barbie, estaba de novia hace 2 años con Osvaldo Aldito Martínez. Según sus allegados tenían una relación de idas y vueltas y con varias crisis."
+    }
+   },
+   {
+    "name": "Javier Quiroga",
+    "role": "Albañil del complejo apodado «la Hiena», autor material del cuádruple crimen condenado a reclusión perpetua",
+    "evidence": {
+     "t": "12:48",
+     "quote": "La noche del 26 de noviembre de 2011, Javier Layena Quiroga fue a visitar a Susana de Bártole, a quien ya conocía."
+    }
+   },
+   {
+    "name": "Bárbara Santos",
+    "role": "Víctima del cuádruple crimen, hija de Susana de Bártole y madre de Micaela Galle",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Micaela Galle, de 11 años, su madre Bárbara Santos, de 29 y su abuela Susana de Bártole de 63 vivían juntas en el PH5."
+    }
+   },
+   {
+    "name": "Susana de Bártole",
+    "role": "Víctima del cuádruple crimen, madre de Bárbara Santos y abuela de Micaela Galle",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Micaela Galle, de 11 años, su madre Bárbara Santos, de 29 y su abuela Susana de Bártole de 63 vivían juntas en el PH5."
+    }
+   },
+   {
+    "name": "Micaela Galle",
+    "role": "Víctima del cuádruple crimen, niña de 11 años hija de Bárbara Santos",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Micaela Galle, de 11 años, su madre Bárbara Santos, de 29 y su abuela Susana de Bártole de 63 vivían juntas en el PH5."
+    }
+   },
+   {
+    "name": "Marisol Pereira",
+    "role": "Víctima del cuádruple crimen, amiga de Bárbara Santos que llegó de visita al PH durante los hechos",
+    "evidence": {
+     "t": "02:03",
+     "quote": "En la vivienda había cuatro cuerpos, las tres mujeres que ahí vivían y además una mujer más, Marisol Pereira."
+    }
+   },
+   {
+    "name": "Álvaro Garganta",
+    "role": "Fiscal de instrucción que llevó adelante la investigación y acusó a Martínez",
+    "evidence": {
+     "t": "03:05",
+     "quote": "El fiscal Álvaro Garganta, el juez Guillermo Atensio, el periodismo y el abogado Fernando Burlando, que representaba a los familiares de las víctimas, aparecían en los noticieros casi todos los días."
+    }
+   },
+   {
+    "name": "Guillermo Atencio",
+    "role": "Juez de garantías de la causa",
+    "evidence": {
+     "t": "03:05",
+     "quote": "El fiscal Álvaro Garganta, el juez Guillermo Atensio, el periodismo y el abogado Fernando Burlando, que representaba a los familiares de las víctimas, aparecían en los noticieros casi todos los días."
+    }
+   },
+   {
+    "name": "Fernando Burlando",
+    "role": "Abogado querellante en representación de familiares de las víctimas",
+    "evidence": {
+     "t": "03:05",
+     "quote": "el abogado Fernando Burlando, que representaba a los familiares de las víctimas, aparecían en los noticieros casi todos los días."
+    }
+   },
+   {
+    "name": "Marcelo Tagliaferro",
+    "role": "Remisero que trasladó a Marisol Pereira y declaró falsamente haber visto a Martínez en la puerta para cobrar la recompensa",
+    "evidence": {
+     "t": "05:07",
+     "quote": "Así fue como el chóer Marcelo Tagliaferro, el hombre que trasladó a Marisol al PH, donde ocurrió la masacre, comenzó a dar declaraciones por todos los medios de comunicación."
+    }
+   },
+   {
+    "name": "Catalina Céspedes",
+    "role": "Testigo que escuchó la confesión de Quiroga en un supermercado y alertó a la familia de Micaela Galle",
+    "evidence": {
+     "t": "07:10",
+     "quote": "en la puerta del supermercado Bea del barrio de Tolosa, una señora llamada Catalina Cépedes escuchó la conversación entre dos hombres. Uno le dijo al otro, 'Me mandé una... Maté a la nena.'"
+    }
+   },
+   {
+    "name": "Daniel Galle",
+    "role": "Padre de Micaela Galle y querellante en la causa",
+    "evidence": {
+     "t": "07:40",
+     "quote": "Llegó a su casa y sin perder tiempo buscó en la guía telefónica y llamó a Daniel Galle, el padre que aún lloraba su pérdida."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "Javier Quiroga fue condenado a reclusión perpetua por los cuatro homicidios, mientras que Osvaldo Martínez fue absuelto por el tribunal oral.",
+  "mentioned_people": [
+   {
+    "name": "Marcelo Romero",
+    "context": "Fiscal ante quien Quiroga dio declaraciones tras intentar quitarse la vida en prisión."
+   },
+   {
+    "name": "Rodrigo Barrios",
+    "context": "Boxeador argentino por cuyo parecido físico apodaban «la Hiena» a Javier Quiroga."
+   }
+  ]
+ }
+}

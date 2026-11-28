@@ -1,0 +1,165 @@
+{
+ "meta": {
+  "video_id": "hmcUA4XRwok",
+  "video_title": "Historias Innecesarias: El Vuelo JK5022",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "deee58291ac80384",
+  "transcript_words": 2786,
+  "seconds": 31.9,
+  "cost_usd_list": 0.1670364,
+  "input_tokens": 59389,
+  "output_tokens": 3723,
+  "extracted_at": "2026-11-26T19:33:31"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El accidente del vuelo JK5022 de Spanair en Barajas",
+  "category": "catastrofe",
+  "summary": "Un MD-82 de Spanair que iba de Madrid a Gran Canaria se estrelló al despegar de Barajas en agosto de 2008: murieron 154 personas y sobrevivieron 18. Los flaps y slats estaban retraídos y la alarma de configuración no sonó. Antes, un mecánico había quitado un relé para resolver una falla en un sensor, y ese relé también alimentaba la alarma. El video cuenta el rescate, el informe oficial, el archivo de la causa penal, las indemnizaciones civiles y la larga pelea de la asociación de víctimas, que terminó en una comisión parlamentaria y en un día nacional de recuerdo.",
+  "start": {
+   "value": "2008-08-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 20 de agosto de 2008, a las 2:24 de la tarde, el vuelo JK5022 de Span Air despegó del aeropuerto de Barajas"
+   }
+  },
+  "end": {
+   "value": "2025",
+   "precision": "año",
+   "evidence": {
+    "t": "14:46",
+    "quote": "Un año después, el gobierno español instituyó oficialmente al 20 de agosto como día nacional de las víctimas de accidentes aéreos"
+   }
+  },
+  "end_label": "institución del Día Nacional de las Víctimas de Accidentes Aéreos",
+  "places": [
+   {
+    "name": "Aeropuerto de Madrid-Barajas",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "IFEMA (Feria de Madrid)",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Gran Canaria",
+    "region": "Canarias",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Rafael Vidal",
+    "role": "sobreviviente con quemaduras en más del 60% del cuerpo",
+    "evidence": {
+     "t": "04:34",
+     "quote": "Rafael Vidal, por ejemplo, sufrió quemaduras en más del 60% del cuerpo"
+    }
+   },
+   {
+    "name": "Ligia Palomino",
+    "role": "sobreviviente con fracturas múltiples y quemaduras graves",
+    "evidence": {
+     "t": "05:06",
+     "quote": "Liia Palomino tuvo fracturas múltiples y quemaduras graves."
+    }
+   },
+   {
+    "name": "Beatriz Reyes",
+    "role": "sobreviviente que se hizo un torniquete y salvó a dos menores",
+    "evidence": {
+     "t": "07:39",
+     "quote": "Beatriz Reyes, una de las sobrevivientes, dio su testimonio a la prensa."
+    }
+   },
+   {
+    "name": "Pilar Vera",
+    "role": "presidenta de la Asociación de Víctimas del Vuelo JK5022",
+    "evidence": {
+     "t": "12:45",
+     "quote": "Su presidenta, Pilar Vera, y otros familiares recorrieron el país"
+    }
+   },
+   {
+    "name": "Eugenio",
+    "role": "piloto del helicóptero de emergencias del SUMMA que esperaba autorización para volar",
+    "evidence": {
+     "t": "05:36",
+     "quote": "soy Eugenio otra vez, el piloto de Suma que te he llamado"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Monumento a las víctimas inaugurado en junio de 2011",
+    "evidence": {
+     "t": "08:41",
+     "quote": "Para junio de 2011 se inauguró un monumento a las víctimas."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Informe final de la CIAIAC (2011)",
+    "evidence": {
+     "t": "08:41",
+     "quote": "la Comisión de Investigación de Accidentes e incidentes de Aviación Civil publicó su informe final"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "53.726 firmas presentadas al Parlamento Europeo para pedir la revisión del informe (mayo de 2012)",
+    "evidence": {
+     "t": "13:15",
+     "quote": "En mayo de 2012, la asociación juntó 53,726 firmas para pedir al Parlamento Europeo la revisión del informe final"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Comisión de investigación del Congreso de los Diputados (aprobada en 2018, sesiones desde 2020, dictamen en 2022)",
+    "evidence": {
+     "t": "13:15",
+     "quote": "en 2018 lograron que el Congreso aprobara la creación de una comisión de investigación parlamentaria"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Fundación A20 para la seguridad aérea, creada por la asociación de víctimas (2024)",
+    "evidence": {
+     "t": "14:46",
+     "quote": "En 2024 creó la Fundación A20 para promover la seguridad aérea y los derechos de las víctimas."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Peor accidente aéreo en España en las dos décadas anteriores",
+    "evidence": {
+     "t": "01:31",
+     "quote": "la peor tragedia aérea en España de las últimas dos décadas"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Vuelo 255 de Northwest Airlines (Detroit, 1987)",
+    "relation": "Un avión del mismo modelo se estrelló por despegar mal configurado y con la alarma fallando, y después se reforzaron los chequeos previos al vuelo: el mismo patrón que el JK5022.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:39",
+     "quote": "ya en 1987 un avión idéntico de Northwest Airlines se había estrellado en Detroit por un error de configuración en el despegue"
+    }
+   }
+  ],
+  "doubts": "Correcciones del subtitulado: \"Span Air\"/\"Spanir\"/\"Espaner\" es Spanair; \"toast\"/\"tast\" es el sistema TOWS (alarma de configuración de despegue); \"slots\"/\"slaps\" son slats; \"Corean Air\" es Korean Air; \"Mapfred\" es Mapfre; \"Liia Palomino\" sería Ligia Palomino. A veces el número de vuelo aparece como \"JK 502\". La hora de despegue no coincide: 14:24 en la introducción y autorización a las 14:23 más adelante. La cifra de la condena a Mapfre en 2015 está deformada (\"5,000000es de euros\" frente a \"43,000ones reclamados\"; total \"29,000es\"); probablemente sean millones de euros. El nombre de la referencia de Detroit (vuelo 255 de Northwest, 1987) sale de conocimiento propio: el video solo dice Northwest Airlines, Detroit y 1987. Del piloto del helicóptero solo se da el nombre de pila, Eugenio. La fecha de cierre (2025) se deduce de \"un año después\" de 2024.",
+  "status": "impune",
+  "status_note": "El juez archivó la causa penal por falta de pruebas contra personas concretas y el Tribunal Supremo confirmó el cierre. Solo hubo condenas civiles a la aseguradora Mapfre, y según el video las responsabilidades penales siguen sin resolverse.",
+  "mentioned_people": []
+ }
+}

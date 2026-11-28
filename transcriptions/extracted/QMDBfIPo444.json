@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "video_id": "QMDBfIPo444",
+  "video_title": "Historias Innecesarias: Especies Exoticas Invasoras - ¿Hay que matar a Bambi?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0a987a0e64e36315",
+  "transcript_words": 6151,
+  "seconds": 19.9,
+  "cost_usd_list": null,
+  "input_tokens": 11078,
+  "output_tokens": 2518,
+  "extracted_at": "2026-11-26T20:37:09"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Especies exóticas invasoras",
+  "category": "ciencia",
+  "summary": "Análisis del impacto ecológico y económico provocado por la introducción antrópica de fauna exótica en diversos ecosistemas del mundo. Se examinan casos paradigmáticos como los conejos en Australia, las cabras en Galápagos, los castores y ciervos axis en Argentina, y los hipopótamos de Pablo Escobar en Colombia, junto con los dilemas éticos y metodológicos en torno a su control y erradicación.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:31",
+    "quote": "hoy vamos a conocer el problema de las especies exóticas invasoras del cual el único culpable somos nosotros."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "37:45",
+    "quote": "problemas que al menos hasta el momento de la publicación de este vídeo no tienen una solución."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Tierra del Fuego",
+    "region": "Tierra del Fuego",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Hacienda Nápoles",
+    "region": "Antioquia",
+    "country": "Colombia",
+    "main": false
+   },
+   {
+    "name": "Islas Galápagos",
+    "region": "Galápagos",
+    "country": "Ecuador",
+    "main": false
+   },
+   {
+    "name": "Australia",
+    "region": "Australia",
+    "country": "Australia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Thomas Austin",
+    "role": "colono que introdujo los conejos salvajes en Australia en 1859",
+    "evidence": {
+     "t": "03:05",
+     "quote": "fueron introducidos en 1859 por Thomas Austin quien importó 24 conejos salvajes de Inglaterra y los liberó para la caza deportiva."
+    }
+   },
+   {
+    "name": "Aarón de Anchorena",
+    "role": "estanciero que importó ciervos axis desde Uruguay a Argentina",
+    "evidence": {
+     "t": "09:45",
+     "quote": "en particular por Aarón Anchorena que envió desde Uruguay un lote de ejemplares a Benjamín Muñiz Barreto."
+    }
+   },
+   {
+    "name": "Benjamín Muñiz Barreto",
+    "role": "propietario rural que recibió ciervos axis en su estancia de Magdalena",
+    "evidence": {
+     "t": "09:45",
+     "quote": "envió desde Uruguay un lote de ejemplares a Benjamín Muñiz Barreto para su estancia en Monte Veloz en Magdalena Buenos Aires."
+    }
+   },
+   {
+    "name": "Fidel Anadón",
+    "role": "ministro de Marina argentino que promovió la compra e introducción de castores en 1946",
+    "evidence": {
+     "t": "12:54",
+     "quote": "el Ministerio de Marina de la República Argentina a cargo de Fidel Anadón contrató a Tom Lamb."
+    }
+   },
+   {
+    "name": "Tom Lamb",
+    "role": "aviador canadiense contratado para capturar y transportar castores a Tierra del Fuego",
+    "evidence": {
+     "t": "12:54",
+     "quote": "contrató a Tom Lamb, un piloto de avioneta de Canadá, para comprarle 50 castores que debía trasladar hasta Tierra del Fuego."
+    }
+   },
+   {
+    "name": "Karl Campbell",
+    "role": "experto internacional en erradicación de especies invasoras",
+    "evidence": {
+     "t": "21:37",
+     "quote": "cuatro expertos internacionales entre los que estaba Karl Campbell, que participó en la erradicación de cabras en las Islas Galápagos, sobrevolaron la isla."
+    }
+   },
+   {
+    "name": "Pablo Escobar Gaviria",
+    "role": "narcotraficante que ingresó hipopótamos ilegalmente para su zoológico privado",
+    "evidence": {
+     "t": "24:39",
+     "quote": "por pedido de quien supo ser uno de los mayores narcotraficantes del mundo, Pablo Emilio Escobar Gaviria."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Castores: La invasión del fin del mundo (2015)",
+    "evidence": {
+     "t": "23:39",
+     "quote": "te recomiendo ver el documental Castores: La invasión del fin del mundo, gratis en cine.ar y utilizado para realizar este video."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Podcast 'Los gigantes del lago' de Radio Ambulante",
+    "evidence": {
+     "t": "31:18",
+     "quote": "te invito a escuchar el podcast Los gigantes del lago de Radio Ambulante ya que de entrar en detalle este video sería interminable."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtítulo transcribe 'Tom lamp' por el piloto canadiense Tom Lamb, y 'Carly Campbell' por el biólogo Karl Campbell.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Jhonny Rivera",
+    "context": "mencionado en un spot oficial de recompensa por el Cartel de Medellín"
+   }
+  ]
+ }
+}

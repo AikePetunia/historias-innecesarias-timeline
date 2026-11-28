@@ -1,0 +1,38 @@
+/* Movimiento suave. Todo va detrás de "no-preference": con movimiento reducido no se anima nada.
+   Las entradas usan `translate` (no `transform`) para no pisar el centrado de los paneles flotantes.
+   Las líneas del lienzo se animan aparte, en timeline.js. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes hi-up { from { opacity: 0; translate: 0 8px; } }
+  @keyframes hi-down { from { opacity: 0; translate: 0 -6px; } }
+  @keyframes hi-side { from { opacity: 0; translate: 18px 0; } }
+  @keyframes hi-fade { from { opacity: 0; } }
+  @keyframes hi-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+  @keyframes hi-spin { from { opacity: 0; rotate: -60deg; scale: .6; } }
+
+  /* paneles que aparecen */
+  .panel:not([hidden]) { animation: hi-side .24s ease-out; }
+  .share-row:not([hidden]), .person-card:not([hidden]) { animation: hi-up .2s ease-out; }
+  details[open] > :not(summary) { animation: hi-down .2s ease-out; }
+  .page:not(.indice) > * { animation: hi-up .32s ease-out backwards; }
+  .page > :nth-child(3) { animation-delay: .05s; }
+  .page > :nth-child(n+4) { animation-delay: .1s; }
+
+  /* conexiones en el grafo y el subte: las continuas se trazan; las punteadas aparecen */
+  .vlinks path[pathLength] { stroke-dasharray: 1; animation: hi-draw 1.1s ease-in-out .2s both; }
+  .vlinks path:not([pathLength]) { animation: hi-fade .8s ease-out .4s both; }
+
+  /* respuesta al pasar el mouse y al tocar */
+  .btn, .chip, .viewnav a, .redes a, .ghost-btn, .video-btn, .cta, .channel, .row, .cards a, .people-grid a, .list a, .vzoom button, .theme-toggle, .brand-toggle {
+    transition: background-color .15s, border-color .15s, color .15s, translate .15s ease-out, scale .1s ease-out;
+  }
+  .redes a:hover, .channel:hover, .ghost-btn:hover, .video-btn:hover, .cta:hover, .cards a:hover, .people-grid a:hover { translate: 0 -2px; }
+  .btn:active, .chip:active, .redes a:active, .ghost-btn:active, .video-btn:active, .theme-toggle:active, .vzoom button:active { scale: .95; }
+  .list a:hover, .row:hover { translate: 3px 0; }
+  .theme-toggle.spun svg { animation: hi-spin .35s ease-out; }
+  details.rel > summary::after, details.conn > summary::after { transition: translate .15s; }
+  details.rel > summary:hover::after, details.conn > summary:hover::after { translate: 2px 0; }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 640px) {
+  .panel:not([hidden]) { animation-name: hi-up; }
+}

@@ -1,0 +1,129 @@
+{
+ "meta": {
+  "video_id": "R-2eCmOZE8g",
+  "video_title": "Historias Innecesarias: El día que el Río de la Plata se volvió negro",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ff7d9e5f3033fef3",
+  "transcript_words": 2482,
+  "seconds": 25.3,
+  "cost_usd_list": 0.172436,
+  "input_tokens": 14628,
+  "output_tokens": 2771,
+  "extracted_at": "2026-11-26T11:43:15"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El derrame de petróleo de Shell en Magdalena (1999)",
+  "category": "catastrofe",
+  "summary": "En enero de 1999 el tanquero Estrella Pampeana, que transportaba crudo para Shell, chocó con el carguero alemán Sea Paraná en el canal intermedio del Río de la Plata. Se derramaron más de 5 millones de litros de petróleo que llegaron a la costa de Magdalena y contaminaron humedales de la reserva Parque Costero del Sur. Shell manejó la limpieza con poca transparencia. La pesca y el turismo de la zona se hundieron. El municipio demandó a la empresa y el caso terminó en un acuerdo extrajudicial que se sometió a consulta popular.",
+  "start": {
+   "value": "1999-01-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "El 15 de enero de 1999, a las 5:30 de la mañana, dos buques coincidieron en una zona angosta del canal intermedio del Río de la Plata"
+   }
+  },
+  "end": {
+   "value": "2009",
+   "precision": "año",
+   "evidence": {
+    "t": "11:43",
+    "quote": "Un año después, en 2009, el municipio convocó una consulta popular no vinculante para decidir si aceptar o no aquel acuerdo."
+   }
+  },
+  "end_label": "consulta popular que aprobó el acuerdo extrajudicial con Shell",
+  "places": [
+   {
+    "name": "Magdalena",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Canal Intermedio del Río de la Plata (km 93)",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Punta Indio",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Arroyo El Pescado",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Reserva de Biosfera Parque Costero del Sur",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "La teoría del derrame (2024)",
+    "evidence": {
+     "t": "13:16",
+     "quote": "en 2024 se estrenó el documental La teoría del derrame."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Considerado el mayor derrame de petróleo en agua dulce del mundo",
+    "evidence": {
+     "t": "00:30",
+     "quote": "mayor derrame de petróleo en agua dulce del mundo quedó fuera del radar público"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Causa judicial 'Municipalidad de Magdalena c/ Shell y otros', iniciada en 2002",
+    "evidence": {
+     "t": "10:11",
+     "quote": "La causa se conoció como municipalidad de Magdalena contra Shell y otros"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Consulta popular de 2009: votó cerca del 25% del padrón y alrededor del 77% aprobó el convenio",
+    "evidence": {
+     "t": "12:14",
+     "quote": "baja alrededor del 25% del padrón, cerca del 77% de los votantes se pronunció a favor de aprobar el convenio."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Convenio Internacional sobre Responsabilidad Civil por Daños Causados por la Contaminación por Hidrocarburos",
+    "relation": "Argentina lo ratificó como consecuencia de este derrame, junto con el convenio de intervención en alta mar",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:16",
+     "quote": "el Convenio Internacional sobre responsabilidad civil por daños causados por la contaminación de hidrocarburos"
+    }
+   },
+   {
+    "subject": "Ala Plástica (grupo ambientalista)",
+    "relation": "Documentó el daño en costas y humedales y denunció en público cómo Shell manejaba la limpieza",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:39",
+     "quote": "El grupo ambiental Ala Plástica, que había documentado el impacto en las costas y humedales, denunció públicamente la situación"
+    }
+   }
+  ],
+  "doubts": "La hora del choque se contradice: el narrador dice 5:30 de la mañana y un noticiero de archivo dice pasadas las 14:30. El subtitulado deforma los nombres de los buques (\"Siiparaná\", \"CIA Paraná\", \"Estrella Pampián\"); corregí a Sea Paraná y Estrella Pampeana. El monto del acuerdo aparece como \"9,005 dólar\", claramente mal reconocido; por conocimiento propio serían unos US$ 9,5 millones, pero no lo confirma el video. El video describe a Shell como \"compañía argentina de petróleo\": es Shell CAPSA, filial de una multinacional. Otras correcciones: \"Mag\" es Magdalena, \"empresa YEL\" sería Shell, \"Doxur\" sería Dock Sud y \"Yanique\" sería yanqui. Para el cierre elegí la consulta de 2009; el acuerdo extrajudicial figura en 2008.",
+  "status": "impune",
+  "status_note": "Shell cerró el juicio civil con un acuerdo extrajudicial sin admitir responsabilidad, y más de 20 años después ningún directivo ni funcionario fue condenado.",
+  "mentioned_people": []
+ }
+}

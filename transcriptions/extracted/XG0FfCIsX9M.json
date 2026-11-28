@@ -1,0 +1,771 @@
+{
+ "meta": {
+  "video_id": "XG0FfCIsX9M",
+  "video_title": "Historias Innecesarias: Dictadura militar argentina",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "48187927fb123688",
+  "transcript_words": 9843,
+  "seconds": 86.1,
+  "cost_usd_list": 0.4579004,
+  "input_tokens": 76532,
+  "output_tokens": 11409,
+  "extracted_at": "2026-11-26T19:25:02"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La última dictadura militar argentina (1976-1983)",
+  "category": "historia",
+  "summary": "Repaso de la dictadura cívico-militar que derrocó a Isabel Perón el 24 de marzo de 1976. Empieza por la violencia política previa y recorre el aparato represivo de centros clandestinos, vuelos de la muerte y robo de bebés, el plan económico de Martínez de Hoz, la propaganda, la complicidad de la jerarquía eclesiástica, el Mundial 78 y Malvinas. Sigue con la vuelta a la democracia, el Juicio a las Juntas, las leyes de impunidad y los indultos, la reapertura de las causas y la búsqueda de nietos y desaparecidos que continúa hoy.",
+  "start": {
+   "value": "1976-03-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En la madrugada del 24 de marzo de 1976, quienes estaban escuchando la radio en Argentina escucharon como todas las transmisiones se interrumpieron"
+   }
+  },
+  "end": {
+   "value": "1983-10-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "47:14",
+    "quote": "El 30 de octubre de 1983, Raúl Alfonsín ganó las elecciones con el 51,7% de los votos."
+   }
+  },
+  "end_label": "elecciones y retorno de la democracia",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Escuela de Mecánica de la Armada (ESMA)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Club Atlético (centro clandestino)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "El Campito, Campo de Mayo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "El Vesubio",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Perla",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Plaza de Mayo / Casa Rosada",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Residencia de Olivos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Aeroparque",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Residencia El Messidor, junto al lago Nahuel Huapi",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Escuelita de Famaillá",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Escuelita de Bahía Blanca",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Villa Constitución",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Batallón de Arsenales 601, Monte Chingolo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Regimiento de Infantería de Monte 29",
+    "region": "Formosa",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "General Lavalle",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cutral Có",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Penal de Marcos Paz",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Santiago de Chile",
+    "region": "Región Metropolitana",
+    "country": "Chile",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Isabel Martínez de Perón",
+    "role": "presidenta constitucional derrocada y detenida por el golpe",
+    "evidence": {
+     "t": "10:52",
+     "quote": "Isabel Perón subió a un helicóptero en la residencia de Olivos. Le dijeron que iba a Casa Rosada, pero nunca llegó."
+    }
+   },
+   {
+    "name": "Jorge Rafael Videla",
+    "role": "comandante del Ejército, integrante de la primera Junta y presidente de facto (1976-1981), condenado en el Juicio a las Juntas",
+    "evidence": {
+     "t": "11:22",
+     "quote": "Jorge Rafael Videla, teniente general comandante general del ejército."
+    }
+   },
+   {
+    "name": "Emilio Eduardo Massera",
+    "role": "comandante de la Armada, integrante de la primera Junta, condenado a perpetua",
+    "evidence": {
+     "t": "11:54",
+     "quote": "Emilio Eduardo Macera, almirante comandante general de la Armada."
+    }
+   },
+   {
+    "name": "Orlando Ramón Agosti",
+    "role": "comandante de la Fuerza Aérea, integrante de la primera Junta, condenado en el Juicio a las Juntas",
+    "evidence": {
+     "t": "11:54",
+     "quote": "Orlando Ramón Agosti, brigadier general, comandante general de la Fuerza Aérea."
+    }
+   },
+   {
+    "name": "José López Rega",
+    "role": "ministro de Bienestar Social, jefe de la Triple A",
+    "evidence": {
+     "t": "07:18",
+     "quote": "operaba desde fines de 1973 bajo el mando de José López Rega,"
+    }
+   },
+   {
+    "name": "José Alfredo Martínez de Hoz",
+    "role": "ministro de Economía de la dictadura",
+    "evidence": {
+     "t": "23:41",
+     "quote": "José Alfredo Martínez de OS, apenas iniciada la dictadura, presentó su programa de recuperación"
+    }
+   },
+   {
+    "name": "Jaime Perriaux",
+    "role": "líder del grupo civil que diseñó el plan económico",
+    "evidence": {
+     "t": "24:43",
+     "quote": "conocido como el grupo Perrió, liderado por el abogado político Jaime Perrió."
+    }
+   },
+   {
+    "name": "Mariano Grondona",
+    "role": "periodista del grupo Perriaux, clave en el relato mediático de la dictadura",
+    "evidence": {
+     "t": "24:43",
+     "quote": "también frecuentaba el grupo Mariano Grondona, un periodista que tendría un protagonismo central"
+    }
+   },
+   {
+    "name": "Ricardo Arriazu",
+    "role": "economista, cocreador de la tablita cambiaria",
+    "evidence": {
+     "t": "40:07",
+     "quote": "junto a Ricardo Arriasu crearon la tablita."
+    }
+   },
+   {
+    "name": "Adolfo Tortolo",
+    "role": "vicario castrense y presidente de la Conferencia Episcopal, defensor de la tortura",
+    "evidence": {
+     "t": "27:44",
+     "quote": "estaba encabezado por monseñor Adolfo Tortolo"
+    }
+   },
+   {
+    "name": "Victorio Bonamín",
+    "role": "provicario castrense, colaborador de la represión",
+    "evidence": {
+     "t": "28:16",
+     "quote": "el obispo Victorio Bonamín, probicario castrense, durante más de dos décadas"
+    }
+   },
+   {
+    "name": "Antonio José Plaza",
+    "role": "arzobispo de La Plata y capellán de la Policía bonaerense que visitaba detenidos torturados",
+    "evidence": {
+     "t": "28:47",
+     "quote": "Monseñor Antonio Plaza, arzobispo de La Plata, tenía rango de comisario como capellán de la policía bonarense"
+    }
+   },
+   {
+    "name": "Emilio Teodoro Grasselli",
+    "role": "sacerdote que recibía a familias de desaparecidos y tenía vínculos con la ESMA",
+    "evidence": {
+     "t": "28:47",
+     "quote": "El padre Emilio Gracelli recibía a las familias que buscaban a sus desaparecidos."
+    }
+   },
+   {
+    "name": "Enrique Angelelli",
+    "role": "obispo de La Rioja asesinado por denunciar la represión",
+    "evidence": {
+     "t": "29:18",
+     "quote": "monseñor Enrique Angeleli, obispo de La Rioja, asesinado el 4 de agosto de 1976 por denunciar la represión"
+    }
+   },
+   {
+    "name": "Jaime de Nevares",
+    "role": "obispo de Neuquén que acompañó a los organismos de derechos humanos",
+    "evidence": {
+     "t": "29:18",
+     "quote": "Monseñor Jaime de Nevares, obispo de Neuken, que acompañó a los organismos de derechos humanos"
+    }
+   },
+   {
+    "name": "Azucena Villaflor de De Vincenti",
+    "role": "fundadora de Madres de Plaza de Mayo, impulsora del reclamo colectivo",
+    "evidence": {
+     "t": "31:19",
+     "quote": "A su cena, Villaflor de de Vincenti fue una de las primeras en proponer"
+    }
+   },
+   {
+    "name": "Alfredo Astiz",
+    "role": "marino de la ESMA infiltrado en Madres de Plaza de Mayo como 'Gustavo Niño', condenado a perpetua",
+    "evidence": {
+     "t": "34:55",
+     "quote": "El encargado de llevarlo a cabo se llamaba Alfredo Astis"
+    }
+   },
+   {
+    "name": "Jorge Eduardo Acosta",
+    "role": "'el Tigre', jefe del grupo de tareas de la ESMA, condenado a perpetua",
+    "evidence": {
+     "t": "34:55",
+     "quote": "capitán de corbeta, Jorge Eduardo el Tigre Acosta, quien estaba al mando de la esma."
+    }
+   },
+   {
+    "name": "Víctor Basterra",
+    "role": "detenido-desaparecido de la ESMA que sacó negativos con fotos de represores",
+    "evidence": {
+     "t": "37:05",
+     "quote": "Víctor Basterra, logró robar y sacar de ahí negativos de otros detenidos desaparecidos"
+    }
+   },
+   {
+    "name": "Roberto Eduardo Viola",
+    "role": "presidente de facto en 1981, sucesor de Videla, condenado a 17 años",
+    "evidence": {
+     "t": "44:44",
+     "quote": "Fue reemplazado por Roberto Eduardo Viola, quien tenía el sueño de mantenerse en ese cargo hasta el 85."
+    }
+   },
+   {
+    "name": "Leopoldo Fortunato Galtieri",
+    "role": "presidente de facto que lanzó la guerra de Malvinas",
+    "evidence": {
+     "t": "45:14",
+     "quote": "en su lugar quedó Leopoldo Fortunato Galtieri."
+    }
+   },
+   {
+    "name": "Reynaldo Bignone",
+    "role": "último presidente de facto, murió preso en 2018",
+    "evidence": {
+     "t": "46:14",
+     "quote": "El último presidente de facto de Argentina sería Reinaldo Viñone"
+    }
+   },
+   {
+    "name": "Domingo Cavallo",
+    "role": "presidente del Banco Central que impulsó la estatización de la deuda privada",
+    "evidence": {
+     "t": "46:14",
+     "quote": "un joven Domingo Cavalo asumió como titular del Banco Central"
+    }
+   },
+   {
+    "name": "Raúl Alfonsín",
+    "role": "presidente electo en 1983 que encabezó la transición democrática",
+    "evidence": {
+     "t": "47:14",
+     "quote": "Raúl Alfonsín ganó las elecciones con el 51,7% de los votos."
+    }
+   },
+   {
+    "name": "Ricardo Balbín",
+    "role": "dirigente radical al frente de la Multipartidaria",
+    "evidence": {
+     "t": "44:13",
+     "quote": "con Ricardo Valví a la cabeza, varios dirigentes de diversos partidos se reunieron"
+    }
+   },
+   {
+    "name": "Saúl Ubaldini",
+    "role": "líder de la CGT en la resistencia sindical",
+    "evidence": {
+     "t": "44:44",
+     "quote": "Saú Ubaldini se fortaleció como líder de la CGT."
+    }
+   },
+   {
+    "name": "Ramón Camps",
+    "role": "represor responsable de 29 centros clandestinos, indultado por Menem",
+    "evidence": {
+     "t": "53:01",
+     "quote": "represores como Ramón Cams, responsable de 29 centros clandestinos"
+    }
+   },
+   {
+    "name": "Carlos Guillermo Suárez Mason",
+    "role": "jefe militar responsable de desapariciones, indultado",
+    "evidence": {
+     "t": "53:01",
+     "quote": "Guillermo Suárez Mason, jefe militar a cargo de desapariciones forzadas"
+    }
+   },
+   {
+    "name": "Mario Eduardo Firmenich",
+    "role": "líder de Montoneros, indultado",
+    "evidence": {
+     "t": "53:01",
+     "quote": "hasta Mario Eduardo Firmenich, líder de Montoneros."
+    }
+   },
+   {
+    "name": "Graciela Romero",
+    "role": "desaparecida en Cutral Có, madre del nieto restituido en julio de 2025",
+    "evidence": {
+     "t": "55:06",
+     "quote": "era hijo de Gracila Romero y Raúl Metz, ambos secuestrados en Cutralcó en 1976."
+    }
+   },
+   {
+    "name": "Raúl Metz",
+    "role": "desaparecido en Cutral Có, padre del nieto restituido en julio de 2025",
+    "evidence": {
+     "t": "55:06",
+     "quote": "era hijo de Gracila Romero y Raúl Metz, ambos secuestrados en Cutralcó en 1976."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Nunca Más (CONADEP, 1984)",
+    "evidence": {
+     "t": "48:15",
+     "quote": "habían sido recopilados en el libro Nunca Más publicado en 1984."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "El juicio (Ulises de la Orden)",
+    "evidence": {
+     "t": "52:31",
+     "quote": "muchas fueron compiladas en la película El juicio de Ulises de la Orden."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Plata dulce (1982)",
+    "evidence": {
+     "t": "40:38",
+     "quote": "película titulada Justamente Plata dulce, estrenada en 1982."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Operación Masacre (Rodolfo Walsh)",
+    "evidence": {
+     "t": "04:08",
+     "quote": "episodio que Rodolfo Wolsh inmortalizó en operación Masacre."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Un elefante ocupa mucho espacio (prohibido por la dictadura)",
+    "evidence": {
+     "t": "29:48",
+     "quote": "prohibieron libros infantiles como Un elefante ocupa mucho espacio porque los animales del cuento hacían una huelga."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "El Principito (prohibido por la dictadura)",
+    "evidence": {
+     "t": "30:19",
+     "quote": "y prohibieron hasta el Principito."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Campaña 'Los argentinos somos derechos y humanos': 250.000 calcomanías",
+    "evidence": {
+     "t": "39:07",
+     "quote": "Los argentinos somos derechos y humanos."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "140 nietos restituidos por Abuelas de Plaza de Mayo; último caso en julio de 2025",
+    "evidence": {
+     "t": "54:34",
+     "quote": "Al día de hoy, las abuelas lograron recuperar a 140 nietos."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Más de 1100 represores condenados por lesa humanidad",
+    "evidence": {
+     "t": "53:33",
+     "quote": "Más de 1100 represores fueron condenados por crímenes de lesa humanidad"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Identificación de 12 restos hallados en La Perla (10 de marzo de 2026)",
+    "evidence": {
+     "t": "56:09",
+     "quote": "El 10 de marzo de 2026 se anunció la identificación de 12 restos hallados en excavaciones realizadas en La Perla"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "La Noche de los Lápices (1976)",
+    "relation": "Muestra la crueldad del plan represivo contra estudiantes secundarios, que se había iniciado antes del golpe.",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:51",
+     "quote": "El video de la noche de los lápices disponible en este canal sirve como síntesis del nivel"
+    }
+   },
+   {
+    "subject": "Guerra de Malvinas (1982)",
+    "relation": "Galtieri la lanzó para levantar a la dictadura en decadencia; la derrota precipitó su caída.",
+    "self_reference": true,
+    "evidence": {
+     "t": "45:14",
+     "quote": "La guerra de Malvinas. Si quieren venir, que vengan. Les presentaremos batalla. Sobre esto ya hay un video en el canal"
+    }
+   },
+   {
+    "subject": "Crisis de 2001 en Argentina",
+    "relation": "La deuda externa y la estatización de la deuda privada en la dictadura son antecedentes de esa crisis.",
+    "self_reference": true,
+    "evidence": {
+     "t": "46:44",
+     "quote": "Tema halado un poco más en profundidad en el video de la crisis del 2001"
+    }
+   },
+   {
+    "subject": "Fugas de represores condenados",
+    "relation": "Algunos represores condenados por crímenes de la dictadura se fugaron.",
+    "self_reference": true,
+    "evidence": {
+     "t": "58:12",
+     "quote": "otros sencillamente se fugaron, como ya hablamos en otro video de este canal."
+    }
+   },
+   {
+    "subject": "Secuestro y asesinato de Pedro Eugenio Aramburu (1970)",
+    "relation": "Aparición pública de Montoneros y punto de no retorno de la violencia que los militares usaron como justificación.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:37",
+     "quote": "La aparición pública de justamente Montoneros estuvo marcada en 1970 por el secuestro y ejecución del exdictador"
+    }
+   },
+   {
+    "subject": "Fusilamientos de José León Suárez (1956)",
+    "relation": "Represión de la Revolución Libertadora ordenada por Aramburu, motivo simbólico de su secuestro.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:08",
+     "quote": "ordenó el fusilamiento de militares y civiles peronistas en los basurales de José León Suárez en junio de 1956"
+    }
+   },
+   {
+    "subject": "Asesinato de José Ignacio Rucci (1973)",
+    "relation": "Atribuido a Montoneros, rompió la convivencia interna del peronismo antes del golpe.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:10",
+     "quote": "José Ignacio Ruchi, secretario general de la CGT y uno de los hombres más cercanos a Perón, fue acribillado a balazos"
+    }
+   },
+   {
+    "subject": "Acto del 1 de mayo de 1974 en Plaza de Mayo",
+    "relation": "Perón echó a Montoneros de la plaza; ruptura definitiva con la juventud peronista.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:12",
+     "quote": "la fractura más visible ocurrió el primero de mayo de 1974 cuando Perón convocó un acto multitudinario en Plaza de Mayo."
+    }
+   },
+   {
+    "subject": "Triple A (Alianza Anticomunista Argentina)",
+    "relation": "Persecución y exterminio de la izquierda en democracia, antecedente directo de la represión dictatorial.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:18",
+     "quote": "La Alianza Anticomunista Argentina, la tristemente célebre Triple A, operaba desde fines de 1973"
+    }
+   },
+   {
+    "subject": "Operación Primicia, ataque montonero en Formosa (1975)",
+    "relation": "Uno de los atentados que alimentaron la sensación de caos usada para justificar el golpe.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:20",
+     "quote": "El 5 de octubre de 1975, Montoneros llevó adelante la operación Primicia"
+    }
+   },
+   {
+    "subject": "Asalto del ERP a Monte Chingolo (1975)",
+    "relation": "Fracaso del ERP que dejó a la guerrilla muy debilitada antes del golpe.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:20",
+     "quote": "El AERP lanzó un asalto al batallón de Arsenales 601 en Monte Chingolo, pero fue un desastre"
+    }
+   },
+   {
+    "subject": "Plan Cóndor (1975)",
+    "relation": "Pacto represivo regional del que la dictadura argentina formó parte.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:31",
+     "quote": "El 25 de noviembre de 1975, reunidos en Santiago de Chile, militares que encabezarían los distintos golpes de estado"
+    }
+   },
+   {
+    "subject": "Secuestro de las fundadoras de Madres de Plaza de Mayo y las monjas francesas (Iglesia de la Santa Cruz, 1977)",
+    "relation": "Operativo de la ESMA en el que Astiz marcó a 12 personas que después fueron desaparecidas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "36:04",
+     "quote": "Actis marcó hacia 12 personas, incluidas las fundadoras de Madre de Plaza de Mayo, a dos monjas francesas y a siete activistas."
+    }
+   },
+   {
+    "subject": "Mundial de fútbol Argentina 1978",
+    "relation": "La dictadura lo usó para limpiar su imagen y respaldar la campaña antiargentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "38:05",
+     "quote": "entre el primero y el 25 de junio de 1978, la selección argentina encabezada por Mario Alberto Quempe se abrió paso"
+    }
+   },
+   {
+    "subject": "Conflicto del Beagle y Operación Soberanía (1978)",
+    "relation": "La dictadura casi llevó al país a una guerra con Chile, que se frenó por la mediación papal.",
+    "self_reference": false,
+    "evidence": {
+     "t": "39:37",
+     "quote": "un antiguo conflicto territorial por el canal Bigle llegó a su punto de máxima atención el 22 de diciembre de 1978"
+    }
+   },
+   {
+    "subject": "Visita de la CIDH a la Argentina (1979)",
+    "relation": "Reunió 5580 denuncias que confirmaron las violaciones a los derechos humanos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "41:39",
+     "quote": "Del 6 al 20 de septiembre de ese año, la Comisión Interamericana de Derechos Humanos envió una delegación"
+    }
+   },
+   {
+    "subject": "Juicio a las Juntas (1985)",
+    "relation": "Juicio civil en el que fueron condenados los comandantes de la dictadura.",
+    "self_reference": false,
+    "evidence": {
+     "t": "47:45",
+     "quote": "llegó el juicio a las juntas el 22 de abril de 1985."
+    }
+   },
+   {
+    "subject": "Levantamientos carapintadas",
+    "relation": "Mostraron la presión militar sobre el gobierno de Alfonsín después de la dictadura.",
+    "self_reference": false,
+    "evidence": {
+     "t": "47:14",
+     "quote": "Y eso quedó claro con los alzamientos carapintadas."
+    }
+   },
+   {
+    "subject": "Leyes de Punto Final y Obediencia Debida (1986-1987)",
+    "relation": "Frenaron los juicios contra los represores de la dictadura.",
+    "self_reference": false,
+    "evidence": {
+     "t": "52:31",
+     "quote": "Las leyes de punto final y obediencia de vida sancionadas en 1986 y 1987"
+    }
+   },
+   {
+    "subject": "Indultos de Carlos Menem (1989-1990)",
+    "relation": "Anularon las condenas del Juicio a las Juntas y liberaron a los represores.",
+    "self_reference": false,
+    "evidence": {
+     "t": "53:01",
+     "quote": "ya bajo la presidencia de Carlos Saúl Menem, llegaron los indultos"
+    }
+   },
+   {
+    "subject": "Fallo del 2x1 de la Corte Suprema (2017)",
+    "relation": "Intento de reducir penas a represores condenados, frenado por una marcha masiva.",
+    "self_reference": false,
+    "evidence": {
+     "t": "57:40",
+     "quote": "En mayo de 2017, la Corte Suprema resolvió aplicar el llamado 2 por un recorte de penas"
+    }
+   },
+   {
+    "subject": "Visita de diputados a represores presos (2024)",
+    "relation": "Un grupo de diputados visitó a condenados por la dictadura, entre ellos Astiz.",
+    "self_reference": false,
+    "evidence": {
+     "t": "58:12",
+     "quote": "En 2024, la visita de un grupo de diputados a represores presos, entre ellos Alfredo Astiz"
+    }
+   }
+  ],
+  "doubts": "El subtitulado deformó varios nombres y los corregí: Masera/Macera = Massera; Martínez de OS = Martínez de Hoz; Perrió = Perriaux; Gracelli = Grasselli; Viñone = Bignone; Valví = Balbín; Meidor = El Messidor; Arriasu = Arriazu; Ludar = Ítalo Luder. 'Mario Alberto Quempe' es Mario Alberto Kempes, pero el video dice que 'encabezaba' la selección, cuando el DT era César Luis Menotti. El video dice que el golpe en Uruguay fue 'el mismo año', pero fue en 1973. Puede que el subtitulado haya deformado los apellidos 'Romero' y 'Metz' de los padres del nieto restituido en 2025, y también el nombre de la empresa 'Lipson Sociedad Anónima'. Para el cierre tomé las elecciones de 1983; el video sigue con el Juicio a las Juntas (1985) y los juicios actuales. El fiscal de la frase 'Señores jueces, nunca más' (Julio César Strassera) no aparece nombrado en la transcripción.",
+  "status": "en_curso",
+  "status_note": "Hubo más de 1100 condenados por lesa humanidad y los juicios siguen abiertos, pero todavía se busca a desaparecidos y a unos 300 nietos.",
+  "mentioned_people": [
+   {
+    "name": "Juan Domingo Perón",
+    "context": "presidente cuya muerte en 1974 dejó el poder a Isabel y López Rega"
+   },
+   {
+    "name": "Héctor José Cámpora",
+    "context": "presidente en 1973 antes del regreso de Perón"
+   },
+   {
+    "name": "Pedro Eugenio Aramburu",
+    "context": "exdictador secuestrado y ejecutado por Montoneros en 1970"
+   },
+   {
+    "name": "José Ignacio Rucci",
+    "context": "secretario general de la CGT asesinado en 1973"
+   },
+   {
+    "name": "Hipólito Yrigoyen",
+    "context": "presidente derrocado en 1930"
+   },
+   {
+    "name": "José Félix Uriburu",
+    "context": "autor del golpe de 1930"
+   },
+   {
+    "name": "Juan Carlos Onganía",
+    "context": "dictador de 1966"
+   },
+   {
+    "name": "Rodolfo Walsh",
+    "context": "autor de Operación Masacre"
+   },
+   {
+    "name": "Augusto Pinochet",
+    "context": "dictador de Chile en la misma época"
+   },
+   {
+    "name": "Juan María Bordaberry",
+    "context": "gobernante de facto de Uruguay"
+   },
+   {
+    "name": "Alfredo Stroessner",
+    "context": "dictador de Paraguay"
+   },
+   {
+    "name": "Hugo Banzer Suárez",
+    "context": "dictador de Bolivia"
+   },
+   {
+    "name": "Humberto de Alencar Castelo Branco",
+    "context": "primer presidente de la dictadura brasileña"
+   },
+   {
+    "name": "Mario Alberto Kempes",
+    "context": "figura de la selección campeona del Mundial 78"
+   },
+   {
+    "name": "Juan Pablo II",
+    "context": "papa que medió en el conflicto del Beagle"
+   },
+   {
+    "name": "Antonio Samoré",
+    "context": "cardenal mediador en el conflicto del Beagle"
+   },
+   {
+    "name": "Ítalo Luder",
+    "context": "candidato peronista derrotado en 1983"
+   },
+   {
+    "name": "Carlos Saúl Menem",
+    "context": "presidente que firmó los indultos"
+   },
+   {
+    "name": "Néstor Kirchner",
+    "context": "presidente cuando se anularon las leyes de impunidad en 2003"
+   },
+   {
+    "name": "Ulises de la Orden",
+    "context": "director del documental El juicio"
+   }
+  ]
+ }
+}

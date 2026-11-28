@@ -1,0 +1,125 @@
+{
+ "meta": {
+  "video_id": "tkP8R1-QY-Y",
+  "video_title": "Historias Innecesarias: Hermanitos Ovejero - Misterio en Santiago del Estero",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9532c197ac52c05b",
+  "transcript_words": 810,
+  "seconds": 18.4,
+  "cost_usd_list": null,
+  "input_tokens": 3940,
+  "output_tokens": 2468,
+  "extracted_at": "2026-11-26T20:21:21"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La desaparición de los hermanitos Ovejero",
+  "category": "crimen",
+  "summary": "En octubre de 1993, dos niños salieron a jugar durante la siesta cerca de un canal en Santiago del Estero y nunca regresaron. A pesar de los rastrillajes y de varias hipótesis sobre un posible rapto, el caso quedó trunco y sin pistas claras.",
+  "start": {
+   "value": "1993-10-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "29 de octubre de 1993. Barrio John Kennedy, Santiago del Estero, Argentina. Los hermanitos Silvina Magalí y Mario Antonio Vejero, de 9 y 7 años respectivamente..."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "04:05",
+    "quote": "Hasta el momento de la publicación de este video, septiembre de 2024, no hay novedades sobre Silvina Magalí y Mario Antonio Bejero."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Barrio John Kennedy, Santiago del Estero",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Loreto",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Tucumán",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Silvina Magalí Ovejero",
+    "role": "víctima, niña de 9 años desaparecida",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Los hermanitos Silvina Magalí y Mario Antonio Vejero, de 9 y 7 años respectivamente, aprovecharon la calma de la siesta para salir a jugar."
+    }
+   },
+   {
+    "name": "Mario Antonio Ovejero",
+    "role": "víctima, niño de 7 años desaparecido",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Los hermanitos Silvina Magalí y Mario Antonio Vejero, de 9 y 7 años respectivamente, aprovecharon la calma de la siesta para salir a jugar."
+    }
+   },
+   {
+    "name": "Dalmira Vázquez",
+    "role": "madre de los hermanitos Ovejero",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Y en ese contexto es que Dalmira Vázquez, la madre de Silvina y Mario, se acostó a dormir."
+    }
+   },
+   {
+    "name": "Aníbal Aguirre",
+    "role": "juez de crimen de la causa",
+    "evidence": {
+     "t": "01:30",
+     "quote": "el entonces juez de crimen Aníbal Aguirre comenzó a profundizar en otras hipótesis, entre las que cobraba fuerza el rapto."
+    }
+   },
+   {
+    "name": "Cristo",
+    "role": "sospechoso interrogado, integrante de la comunidad gitana",
+    "evidence": {
+     "t": "02:32",
+     "quote": "El principal acusado fue un hombre de apellido Cristo, a quien le faltaba un brazo. Fue interrogado en varias ocasiones..."
+    }
+   },
+   {
+    "name": "Margarita Ovejero",
+    "role": "hermana de los niños desaparecidos que impulsó la búsqueda en redes sociales",
+    "evidence": {
+     "t": "04:05",
+     "quote": "En enero de 2021, una de las hermanas de los niños, Margarita, publicó su búsqueda en un grupo de Facebook destinado a buscar personas."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "El Santiagueñazo (1993)",
+    "relation": "El incendio del Palacio de Justicia durante la protesta destruyó todo el expediente judicial y los documentos del caso de los hermanitos Ovejero.",
+    "self_reference": true,
+    "evidence": {
+     "t": "03:04",
+     "quote": "se produjo un fuerte estallido social en la provincia, el Santiagueñazo, tema ya tratado en otro video del canal. Según el juez y los abogados de la causa, absolutamente todo lo relacionado al caso... se prendió fuego"
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deforma el apellido de los niños como 'Vejero' y 'Bejero', aunque corresponde a Ovejero.",
+  "status": "sin_resolver",
+  "status_note": "El paradero de los niños nunca se conoció y la causa quedó paralizada tras quemarse el expediente judicial en diciembre de 1993.",
+  "mentioned_people": []
+ }
+}

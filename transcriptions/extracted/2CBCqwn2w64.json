@@ -1,0 +1,235 @@
+{
+ "meta": {
+  "video_id": "2CBCqwn2w64",
+  "video_title": "Historias Innecesarias: El Clan Puccio - La historia COMPLETA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f8e0d28effc0d41a",
+  "transcript_words": 7003,
+  "seconds": 33.6,
+  "cost_usd_list": null,
+  "input_tokens": 11996,
+  "output_tokens": 4261,
+  "extracted_at": "2026-11-26T20:45:30"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El Clan Puccio",
+  "category": "crimen",
+  "summary": "Una familia tradicional de San Isidro liderada por Arquímedes Puccio conformó una banda delictiva dedicada al secuestro extorsivo de empresarios conocidos. Durante la década de 1980 mantuvieron a las víctimas cautivas en su propia vivienda familiar antes de asesinarlas, hasta que un operativo policial frustró su último secuestro.",
+  "start": {
+   "value": "1982-07-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:40",
+    "quote": "El jueves 22 de julio de 1982 ricardo se sube a su bmw w e iba en camino a almorzar con su familia pero en el camino por algún motivo se detuvo."
+   }
+  },
+  "end": {
+   "value": "1995",
+   "precision": "año",
+   "evidence": {
+    "t": "30:36",
+    "quote": "Alejandro Puccio fue condenado a cadena perpetua en 1995."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "San Isidro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "General Pico",
+    "region": "La Pampa",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Arquímedes Puccio",
+    "role": "líder de la banda y organizador de los secuestros extorsivos",
+    "evidence": {
+     "t": "03:06",
+     "quote": "Arquímedes Puccio estaba reunido con tres hombres."
+    }
+   },
+   {
+    "name": "Alejandro Puccio",
+    "role": "hijo de Arquímedes, rugbier y entregador de víctimas de su círculo social",
+    "evidence": {
+     "t": "05:10",
+     "quote": "Manookian era conocido de Alejandro Puccio y la novia de Alejandro Mónica era una gran amiga de la novia de Ricardo."
+    }
+   },
+   {
+    "name": "Daniel Puccio",
+    "role": "hijo de Arquímedes apodado Maguila e integrante del clan en el último secuestro",
+    "evidence": {
+     "t": "20:25",
+     "quote": "En 1985 Maguila Puccio vuelve a Buenos Aires después de recibir una carta de Arquímedes donde lo invitaba a formar parte del negocio familiar."
+    }
+   },
+   {
+    "name": "Guillermo Fernández Laborda",
+    "role": "miembro de la banda y ejecutor de los asesinatos",
+    "evidence": {
+     "t": "03:38",
+     "quote": "En segundo lugar Guillermo Fernández Laborda de 42 años que supo ser miembro del servicio de inteligencia de la fuerza aérea."
+    }
+   },
+   {
+    "name": "Rodolfo Victoriano Franco",
+    "role": "coronel retirado y miembro de la banda encargado del armamento",
+    "evidence": {
+     "t": "03:38",
+     "quote": "El coronel retirado Rodolfo Victoriano Franco de 76 años... Franco es muy útil para el plan de Arquímedes ya que puede conseguir armas para el grupo."
+    }
+   },
+   {
+    "name": "Roberto Díaz",
+    "role": "mecánico y miembro del clan secuestrador",
+    "evidence": {
+     "t": "04:09",
+     "quote": "Y por último Roberto Díaz de 44 años. Díaz era mecánico en la concesionaria de autos de Alberto Armando."
+    }
+   },
+   {
+    "name": "Ricardo Manoukian",
+    "role": "primera víctima, secuestrado y asesinado por el clan",
+    "evidence": {
+     "t": "04:40",
+     "quote": "Tenía en mente el nombre de la primera víctima: Ricardo Manoukian, dueño de la cadena de supermercados Tanti."
+    }
+   },
+   {
+    "name": "Eduardo Luis Aulet",
+    "role": "segunda víctima, ingeniero industrial secuestrado y asesinado",
+    "evidence": {
+     "t": "10:14",
+     "quote": "Llegó el turno del siguiente desafortunado: Eduardo Luis Aulet. Eduardo tiene 25 años, es ingeniero industrial."
+    }
+   },
+   {
+    "name": "Emilio Naum",
+    "role": "empresario asesinado al resistirse al intento de secuestro",
+    "evidence": {
+     "t": "15:19",
+     "quote": "Para junio de 1984 el clan ya tenía otra víctima en la mira: Emilio Naum, otro joven empresario."
+    }
+   },
+   {
+    "name": "Nélida Bollini de Prado",
+    "role": "empresaria secuestrada que fue rescatada con vida en el allanamiento",
+    "evidence": {
+     "t": "20:57",
+     "quote": "La nueva víctima propuesta por Díaz es Nélida Bollini de Prado, una mujer de 58 años dueña de dos de las concesionarias más grandes de Argentina."
+    }
+   },
+   {
+    "name": "Gustavo Contepomi",
+    "role": "entregador de Eduardo Aulet y testigo clave en la causa",
+    "evidence": {
+     "t": "10:44",
+     "quote": "Contepomi conocía a Puccio y fue quien le entregó al clan el nombre de Eduardo Aulet."
+    }
+   },
+   {
+    "name": "Epifanía Calvo",
+    "role": "esposa de Arquímedes Puccio que convivía en la casa donde se retenía a los secuestrados",
+    "evidence": {
+     "t": "27:33",
+     "quote": "La esposa de Arquímedes, Epifanía, y su hija Silvia fueron detenidas pero las liberaron al poco tiempo por falta de pruebas."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "El clan (2015)",
+    "evidence": {
+     "t": "38:50",
+     "quote": "La película llamada El clan fue dirigida por Pablo Trapero, Guillermo Francella hace el papel de Arquímedes."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Historia de un clan (2015)",
+    "evidence": {
+     "t": "38:50",
+     "quote": "Por otro lado la serie llamada Historia de un clan... fue dirigida por Sebastián Ortega."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "El clan Puccio (Rodolfo Palacios)",
+    "evidence": {
+     "t": "39:20",
+     "quote": "La serie fue hecha con asesoría de Rodolfo Palacios, autor del libro que fue base en este video."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Robos y homicidios de Carlos Robledo Puch",
+    "relation": "La primera víctima del clan Puccio era dueña de la misma cadena de supermercados Tanti donde Robledo Puch había robado y asesinado a un sereno en 1971.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:40",
+     "quote": "Es la misma cadena donde Robledo Puch y Jorge Ibáñez entraron a robar y donde asesinaron a un sereno en 1971."
+    }
+   },
+   {
+    "subject": "El robo del siglo al Banco Río de Acassuso (2006)",
+    "relation": "El ideólogo del robo al banco compartió celda con Arquímedes Puccio mientras cumplía condena.",
+    "self_reference": false,
+    "evidence": {
+     "t": "32:07",
+     "quote": "Hasta Fernando Araujo, el líder de la banda que llevó a cabo el robo del siglo, es decir el robo al banco Río de Acassuso, se cruzó con Arquímedes en una celda."
+    }
+   },
+   {
+    "subject": "Parricidio de los hermanos Schoklender (1981)",
+    "relation": "Sergio Schoklender compartió presidio con Arquímedes Puccio y conformaron un centro universitario carcelario.",
+    "self_reference": false,
+    "evidence": {
+     "t": "32:07",
+     "quote": "En la cárcel conoció a Sergio Schoklender y formaron un centro universitario."
+    }
+   }
+  ],
+  "doubts": "La esposa de la víctima Emilio Naum es nombrada primero como Elizabeth y minutos más tarde como Alicia.",
+  "status": "resuelto",
+  "status_note": "Arquímedes y Alejandro Puccio fueron condenados a prisión perpetua en 1995; otros miembros confesaron y las causas prescribieron para algunos imputados prófugos.",
+  "mentioned_people": [
+   {
+    "name": "Juan Domingo Perón",
+    "context": "presidente derrocado en el golpe de 1955 que provocó el pase a retiro de Franco"
+   },
+   {
+    "name": "Eduardo Emilio Massera",
+    "context": "miembro de la junta militar con quien la banda afirmaba falsamente que comerciaban los Prado"
+   },
+   {
+    "name": "Alberto Fernández",
+    "context": "abogado oficial sorteado para defender a Guillermo Fernández Laborda, posterior presidente de Argentina"
+   },
+   {
+    "name": "Facundo Pastor",
+    "context": "periodista que filmó a Arquímedes Puccio violando su régimen de arresto domiciliario"
+   },
+   {
+    "name": "Luis Valor",
+    "context": "asaltante de bancos y blindados que compartió prisión con Arquímedes Puccio"
+   },
+   {
+    "name": "Hugo Sosa Aguirre",
+    "context": "integrante de la superbanda preso junto a Arquímedes Puccio"
+   }
+  ]
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "meta": {
+  "video_id": "VRWM5BfJc1E",
+  "video_title": "Historias Innecesarias: Porteño Luzi - El enemigo público N1",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d6421ad38fbf22e1",
+  "transcript_words": 4205,
+  "seconds": 24.0,
+  "cost_usd_list": null,
+  "input_tokens": 8771,
+  "output_tokens": 2826,
+  "extracted_at": "2026-11-26T20:22:10"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Martín «el Porteño» Luzi: secuestros, fuga de Bouwer y recaptura",
+  "category": "crimen",
+  "summary": "Martín Ernesto Luzi lideró una banda dedicada a secuestros extorsivos de alto impacto en Córdoba y San Juan a comienzos de los 2000. Tras ser capturado, protagonizó una resonante fuga del penal de máxima seguridad de Bouwer antes de ser recapturado en La Rioja y condenado. Años más tarde, tras recibir la libertad condicional alegando haberse reformado, volvió a caer armado durante una tentativa de robo.",
+  "start": {
+   "value": "2002",
+   "precision": "año",
+   "evidence": {
+    "t": "01:32",
+    "quote": "El año 2002 marcó un punto de inflexión en su carrera criminal. En un contexto nacional donde los secuestros extorsivos estaban alcanzando niveles altísimos, Lucy vio una oportunidad de oro."
+   }
+  },
+  "end": {
+   "value": "2023-09-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "18:22",
+    "quote": "El 25 de septiembre de 2023, apenas 10 meses después de su liberación, Lucy volvió a caer."
+   }
+  },
+  "end_label": "recaptura",
+  "places": [
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cárcel de Bouwer",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Vinchina",
+    "region": "La Rioja",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Liniers",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Juan",
+    "region": "San Juan",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Martín Ernesto Luzi",
+    "role": "jefe de banda delictiva y secuestrador",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Martín Ernesto el porteño Lucy, un nombre que durante años hizo temblar a la provincia de Córdoba, secuestrador, ladrón y maestro del escape."
+    }
+   },
+   {
+    "name": "Federico Ariente",
+    "role": "víctima de secuestro extorsivo",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Uno de los casos más sonados fue el secuestro de Federico Ariente, hijo de un empresario metalúrgico de la provincia."
+    }
+   },
+   {
+    "name": "María del Carmen López",
+    "role": "víctima de secuestro extorsivo en San Juan",
+    "evidence": {
+     "t": "02:32",
+     "quote": "Él y su banda llevaron sus operaciones a San Juan, donde secuestraron a María del Carmen López."
+    }
+   },
+   {
+    "name": "Marcelo Dezotti",
+    "role": "productor agropecuario víctima de secuestro extorsivo en Oncativo",
+    "evidence": {
+     "t": "02:32",
+     "quote": "En 2003, el secuestro de Marcelo de Soti en Oncatibo, Córdoba, elevó aún más el perfil criminal de Lucy."
+    }
+   },
+   {
+    "name": "Gustavo Sosa",
+    "role": "recluso cómplice en la fuga de la cárcel de Bouwer",
+    "evidence": {
+     "t": "05:05",
+     "quote": "Luego, junto a sus secuaces Gustavo Sosa y Gustavo Sánchez simplemente caminaron hacia la salida."
+    }
+   },
+   {
+    "name": "Gustavo Sánchez",
+    "role": "recluso cómplice en la fuga de la cárcel de Bouwer",
+    "evidence": {
+     "t": "05:05",
+     "quote": "junto a sus secuaces Gustavo Sosa y Gustavo Sánchez simplemente caminaron hacia la salida."
+    }
+   },
+   {
+    "name": "Víctor Chiappero",
+    "role": "fiscal de instrucción que investigó la fuga del penal de Bouwer",
+    "evidence": {
+     "t": "05:37",
+     "quote": "El fiscal Víctor Chapero, encargado de investigar la fuga, declaró que las pocas imágenes internas daban la sensación de una burda puesta en escena."
+    }
+   },
+   {
+    "name": "Faustino Carrizo",
+    "role": "vecino de Vinchina que participó en la retención de Luzi durante su fuga",
+    "evidence": {
+     "t": "11:12",
+     "quote": "En Vinchina tienen a Machito Faustino Carrizo como un ídolo porque sin saberlo habría detenido el delincuente más peligroso de Córdoba."
+    }
+   },
+   {
+    "name": "Cristóbal Laje Ros",
+    "role": "juez de ejecución que le otorgó la libertad condicional en 2022",
+    "evidence": {
+     "t": "15:19",
+     "quote": "Un año después, en 2022, el juez Cristóbal Ler Ross le concedió la libertad condicional a pesar de los informes negativos."
+    }
+   },
+   {
+    "name": "Martín Berger",
+    "role": "fiscal que dictaminó en contra de otorgar la libertad condicional",
+    "evidence": {
+     "t": "15:19",
+     "quote": "y la oposición del fiscal Martín Berger."
+    }
+   },
+   {
+    "name": "Ernesto de Aragón",
+    "role": "fiscal interviniente tras la detención de 2023",
+    "evidence": {
+     "t": "20:24",
+     "quote": "El fiscal Ernesto de Aragón, encargado del caso, sospecha que el grupo de Lucy estuvo detrás de varios robos millonarios."
+    }
+   },
+   {
+    "name": "Sebastián Argañarás",
+    "role": "camionero detenido por error en el operativo de 2005 y posterior intendente de San Francisco del Chañar",
+    "evidence": {
+     "t": "22:27",
+     "quote": "es la de Sebastián Argañará, quien manejaba un camión con frutas y verduras junto a su tío en 2005, cuando fue detenido erróneamente en el mismo operativo en el que detuvieron al porteño Lucy."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Secuestro y asesinato de Axel Blumberg (2004)",
+    "relation": "Luzi replicó en Córdoba la ola delictiva de secuestros extorsivos que bandas como la del Oso Peralta ejecutaban en Buenos Aires.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:32",
+     "quote": "Mientras bandas notorias como la de Oso Peralta, responsable del asesinato Dxel Bloomberg o la de Pachu Peñaflor, sembraban el terror en Buenos Aires, Lucy decidió llevar esta modalidad delictiva a Córdoba."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe erróneamente los apellidos: «Lucy» por Luzi, «Bower» por Bouwer, «de Soti» por Dezotti, «Chapero» por Chiappero, «Ler Ross» por Laje Ros, y en los cómplices de 2023 figura «Jatim» / «Hati» por Jatib.",
+  "status": "en_curso",
+  "status_note": "Luzi fue condenado a 25 años unificados por sus secuestros, pero tras revocársele la libertad condicional en septiembre de 2023 espera un nuevo juicio por intento de robo calificado y portación ilegítima de armas.",
+  "mentioned_people": [
+   {
+    "name": "José Manuel de la Sota",
+    "context": "gobernador de Córdoba que relevó a las cúpulas penitenciaria y policial tras la fuga"
+   },
+   {
+    "name": "Martín «el Oso» Peralta",
+    "context": "líder de banda secuestradora en Buenos Aires, mencionado como referente de la modalidad delictiva"
+   },
+   {
+    "name": "Pachu Peñaflor",
+    "context": "jefe de banda de secuestros extorsivos en Buenos Aires mencionado como contexto de la época"
+   }
+  ]
+ }
+}

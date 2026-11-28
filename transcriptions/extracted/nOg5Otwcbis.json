@@ -1,0 +1,269 @@
+{
+ "meta": {
+  "video_id": "nOg5Otwcbis",
+  "video_title": "Historias Innecesarias: Loan Peña - Historia Completa",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1b61c236c4baa28d",
+  "transcript_words": 5945,
+  "seconds": 35.2,
+  "cost_usd_list": null,
+  "input_tokens": 10919,
+  "output_tokens": 4634,
+  "extracted_at": "2026-11-26T20:13:38"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La desaparición de Loan Peña",
+  "category": "crimen",
+  "summary": "En junio de 2024, un niño de cinco años desapareció tras un almuerzo familiar en un paraje rural de Corrientes. La investigación derivó en acusaciones cruzadas, sospechas de trata de personas y la detención de familiares, un comisario y funcionarios locales en medio de un intenso circo mediático.",
+  "start": {
+   "value": "2024-06-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Pero el 13 de junio de 2024, un niño de 5 años llamado Loan Danilo Peña desapareció sin dejar rastros después de almorzar en la casa de su abuela."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "31:20",
+    "quote": "A un año de la desaparición de Loan, todas las posibilidades parecen abiertas, casi como el primer día. El juicio quizás aclare las principales preguntas del caso"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "9 de Julio",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Paraje El Algarrobal",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Goya",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Resistencia",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Loan Danilo Peña",
+    "role": "víctima, niño de 5 años desaparecido",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Pero el 13 de junio de 2024, un niño de 5 años llamado Loan Danilo Peña desapareció sin dejar rastros después de almorzar en la casa de su abuela."
+    }
+   },
+   {
+    "name": "Catalina Peña",
+    "role": "abuela paterna de Loan",
+    "evidence": {
+     "t": "01:01",
+     "quote": "algunas fotos tomadas durante el almuerzo en la casa de Catalina, su abuela paterna."
+    }
+   },
+   {
+    "name": "Bernardino Antonio Benítez",
+    "role": "tío político de Loan, detenido e imputado",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Ramírez y Mapi eran amigos de Bernardino Antonio Benítez, tío político del niño. Los tres fueron los primeros en ser detenidos por la desaparición."
+    }
+   },
+   {
+    "name": "Daniel Ramírez",
+    "role": "amigo de la familia apodado «Fierrito», detenido e imputado",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Sentados frente a Loan y su papá estaban Daniel Fierrito Ramírez y su esposa Mónica del Carmen Millapi."
+    }
+   },
+   {
+    "name": "Mónica del Carmen Millapi",
+    "role": "esposa de Daniel Ramírez, detenida e imputada",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Sentados frente a Loan y su papá estaban Daniel Fierrito Ramírez y su esposa Mónica del Carmen Millapi."
+    }
+   },
+   {
+    "name": "María Victoria Caillaba",
+    "role": "exfuncionaria municipal de 9 de Julio, detenida e imputada",
+    "evidence": {
+     "t": "02:02",
+     "quote": "estaban María Victoria Caillaba, exfuncionaria municipal, y su marido, el ex capitán de la Armada, Carlos Pérez."
+    }
+   },
+   {
+    "name": "Carlos Pérez",
+    "role": "excapitán de la Armada, esposo de Caillaba, detenido e imputado",
+    "evidence": {
+     "t": "02:02",
+     "quote": "estaban María Victoria Caillaba, exfuncionaria municipal, y su marido, el ex capitán de la Armada, Carlos Pérez."
+    }
+   },
+   {
+    "name": "Walter Maciel",
+    "role": "comisario de 9 de Julio a cargo de la búsqueda inicial, detenido por encubrimiento",
+    "evidence": {
+     "t": "11:48",
+     "quote": "El día clave fue el 21 de junio cuando la justicia ordenó el arresto de no solo Caillaba y Pérez, sino que también del comisario Walter Maciel."
+    }
+   },
+   {
+    "name": "Hugo Ynsaurralde",
+    "role": "intendente de 9 de Julio",
+    "evidence": {
+     "t": "13:51",
+     "quote": "horas antes había hablado ante los medios el intendente local Hugo In Saurralde y dijo sentirse aterrado."
+    }
+   },
+   {
+    "name": "Juan Carlos Castillo",
+    "role": "fiscal provincial de Corrientes",
+    "evidence": {
+     "t": "10:15",
+     "quote": "Los fiscales de Corrientes, Juan Carlos Castillo y Guillermo Barry ordenaron la detención de Carlos Pérez y María Victoria Caillaba"
+    }
+   },
+   {
+    "name": "Guillermo Barry",
+    "role": "fiscal provincial de Corrientes",
+    "evidence": {
+     "t": "10:15",
+     "quote": "Los fiscales de Corrientes, Juan Carlos Castillo y Guillermo Barry ordenaron la detención de Carlos Pérez y María Victoria Caillaba"
+    }
+   },
+   {
+    "name": "Mariano de Guzmán",
+    "role": "fiscal federal de Goya",
+    "evidence": {
+     "t": "16:24",
+     "quote": "el 26 de junio, el caso quedó a cargo de la justicia federal con el fiscal federal de Goya, Mariano de Guzmán, a la cabeza."
+    }
+   },
+   {
+    "name": "Fernando Burlando",
+    "role": "abogado querellante inicial de la familia de Loan",
+    "evidence": {
+     "t": "17:57",
+     "quote": "Fernando burlando anunció que representaría a la familia de Loan, a lo que renunciaría tan solo dos meses después"
+    }
+   },
+   {
+    "name": "Miguel Ángel Pierri",
+    "role": "abogado defensor del comisario Walter Maciel",
+    "evidence": {
+     "t": "17:57",
+     "quote": "mientras que Miguel Ángel Pierre asumió la defensa del comisario Walter Maciel."
+    }
+   },
+   {
+    "name": "Laudelina Peña",
+    "role": "tía de Loan, detenida e imputada",
+    "evidence": {
+     "t": "24:40",
+     "quote": "Laudelina Peña, la tía de Loan. Y es que el 29 de junio, después de 15 días de silencio, ella junto a su entonces abogado José Kodasi fue a hacer una confesión"
+    }
+   },
+   {
+    "name": "José Codazzi",
+    "role": "abogado inicial de Laudelina Peña",
+    "evidence": {
+     "t": "24:40",
+     "quote": "ella junto a su entonces abogado José Kodasi fue a hacer una confesión que prometía cambiar completamente el rumbo de la causa"
+    }
+   },
+   {
+    "name": "Macarena Peña",
+    "role": "hija de Laudelina Peña y prima de Loan",
+    "evidence": {
+     "t": "26:45",
+     "quote": "una de las hijas de la Uelina, Macarena, prima de Loan, aseguró que su madre efectivamente había mentido al declararlo del accidente"
+    }
+   },
+   {
+    "name": "Nicolás Gabriel Soria",
+    "role": "falso agente apodado «el americano», detenido por entorpecer la investigación",
+    "evidence": {
+     "t": "27:46",
+     "quote": "había llegado a corrientes, entre decenas de periodistas y policías, un hombre llamado Nicolás Gabriel Soria."
+    }
+   },
+   {
+    "name": "Cristina Pozzer Penzo",
+    "role": "jueza federal de Goya",
+    "evidence": {
+     "t": "28:47",
+     "quote": "La jueza Cristina Poserpenso ordenó detener a 10 personas, entre ellos a Soria, por entorpecer la investigación"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Desaparición de Sofía Herrera (2008)",
+    "relation": "Inspiró el protocolo Alerta Sofía aplicado en el caso y resurgió mediáticamente al sospecharse falsamente si la hija de Carlos Pérez era Sofía.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:35",
+     "quote": "lleva el nombre de Sofía Herrera, la nena de 3 años que desapareció el 28 de septiembre de 2008 en un camping de la ciudad de Río Grande en Tierra del Fuego"
+    }
+   },
+   {
+    "subject": "Homicidio de Lucio Dupuy (2021)",
+    "relation": "Integrantes de una fundación bautizada en su memoria fueron procesados y detenidos por entorpecer la causa e incidir en testigos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "28:47",
+     "quote": "Algunos eran integrantes de la ONG Lucio Dupui en homenaje al nen asesinado por su madre y la pareja de ella"
+    }
+   }
+  ],
+  "doubts": "Nombres deformados por el subtitulado corregidos: 'Hugo In Saurralde' por Hugo Ynsaurralde, 'Miguel Ángel Pierre' por Miguel Ángel Pierri, 'José Kodasi' por José Codazzi, 'Cristina Poserpenso' por Cristina Pozzer Penzo, 'Elvas Pesot' por Selva Spessot.",
+  "status": "en_curso",
+  "status_note": "A un año del hecho, la causa fue elevada a juicio con siete personas detenidas e imputadas por la sustracción de Loan Peña, cuyo paradero continúa sin conocerse.",
+  "mentioned_people": [
+   {
+    "name": "Javier Milei",
+    "context": "presidente de la Nación reunido por los avances de la investigación"
+   },
+   {
+    "name": "Patricia Bullrich",
+    "context": "ministra de Seguridad de la Nación a cargo del operativo federal"
+   },
+   {
+    "name": "Tim Ballard",
+    "context": "activista estadounidense vinculado a organizaciones bajo sospecha"
+   },
+   {
+    "name": "Selva Spessot",
+    "context": "jueza de la Cámara Federal de Corrientes"
+   },
+   {
+    "name": "Ramón Luis González",
+    "context": "juez de la Cámara Federal de Corrientes"
+   },
+   {
+    "name": "Mirta Sotelo",
+    "context": "jueza de la Cámara Federal de Corrientes"
+   }
+  ]
+ }
+}

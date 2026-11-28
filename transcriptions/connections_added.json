@@ -1,0 +1,331 @@
+[
+ {
+  "a": "_3n54puJ-RI",
+  "b": "Z22oPkE9rmQ",
+  "kind": "contexto",
+  "title": "el mismo naufragio",
+  "origin": "deducida",
+  "why": "Charles Joughin, jefe de panaderos del Titanic, sobrevivió al hundimiento de 1912 que cuenta la otra historia.",
+  "evidence": []
+ },
+ {
+  "a": "_3n54puJ-RI",
+  "b": "zyaysOcaHFw",
+  "kind": "contexto",
+  "title": "el mismo naufragio",
+  "origin": "deducida",
+  "why": "Las dos cuentan el hundimiento del Titanic en 1912: una el desastre completo y la otra historias particulares de a bordo.",
+  "evidence": []
+ },
+ {
+  "a": "SagIuvaJKio",
+  "b": "jD0Uk5dZaJY",
+  "kind": "contexto",
+  "title": "el miedo después del 11-S",
+  "origin": "deducida",
+  "why": "La alarma por ántrax en la Argentina se dio en el clima que dejaron los atentados del 11 de septiembre y los ataques bioterroristas que los siguieron.",
+  "evidence": []
+ },
+ {
+  "a": "4_B98auIULs",
+  "b": "CR4CWIhMiUg",
+  "kind": "contexto",
+  "title": "nazis que se refugiaron en el país",
+  "origin": "deducida",
+  "why": "El caso del cuadro encontrado en Mar del Plata en 2025 es parte de la huida de nazis a la Argentina que repasa la otra historia.",
+  "evidence": []
+ },
+ {
+  "a": "XG0FfCIsX9M",
+  "b": "CArC7YtRwFs",
+  "kind": "contexto",
+  "title": "sobreviviente de la dictadura",
+  "origin": "deducida",
+  "why": "Julio López sobrevivió a la última dictadura y desapareció en 2006, después de declarar contra un represor de esa época.",
+  "evidence": []
+ },
+ {
+  "a": "j8KHEjrR7aQ",
+  "b": "d4c6F9b5DaE",
+  "kind": "contexto",
+  "title": "Colombia, noviembre de 1985",
+  "origin": "deducida",
+  "why": "La toma del Palacio de Justicia y la avalancha de Armero golpearon a Colombia con una semana de diferencia.",
+  "evidence": []
+ },
+ {
+  "a": "RSvZXltcUfc",
+  "b": "y9xwMcoZyoM",
+  "kind": "contexto",
+  "title": "el gobierno que salió de la crisis",
+  "origin": "deducida",
+  "why": "Kosteki y Santillán fueron asesinados en 2002, en una protesta durante el gobierno de Eduardo Duhalde surgido de la crisis; el caso forzó el adelantamiento de las elecciones.",
+  "evidence": []
+ },
+ {
+  "a": "jMCWYz5Hnd8",
+  "b": "0oYGLEiS1CU",
+  "kind": "persona",
+  "title": "el mismo forense",
+  "origin": "deducida",
+  "why": "El médico forense Osvaldo Raffo analizó la conducta de Francisco Laureana y años después intervino como perito en el caso de Nair Mostafá.",
+  "evidence": [
+   {
+    "in": "jMCWYz5Hnd8",
+    "quote": "específico atacaba solamente los miércoles y jueves a las 6 de la tarde osvaldo raffo a uno de los peritos"
+   },
+   {
+    "in": "0oYGLEiS1CU",
+    "quote": "el culpable es el barrendero otro que fue el mecánico dental para el perito oswaldo rafael la mataron entre dos personas hay quienes creen que en realidad el padre estuvo involucrado y hasta en muchos portales"
+   }
+  ]
+ },
+ {
+  "a": "0oYGLEiS1CU",
+  "b": "ks_rJF0MmOI",
+  "kind": "persona",
+  "title": "el mismo forense",
+  "origin": "deducida",
+  "why": "Osvaldo Raffo fue perito en el caso de Nair Mostafá y después trabajó para la defensa de Macarrón en el caso Dalmasso.",
+  "evidence": [
+   {
+    "in": "0oYGLEiS1CU",
+    "quote": "el culpable es el barrendero otro que fue el mecánico dental para el perito oswaldo rafael la mataron entre dos personas hay quienes creen que en realidad el padre estuvo involucrado y hasta en muchos portales"
+   },
+   {
+    "in": "ks_rJF0MmOI",
+    "quote": "raffo quien se va a decir que creía saber quién mató a nora pero lo decía por no tener pruebas sin embargo"
+   }
+  ]
+ },
+ {
+  "a": "UdR6h4IBJwY",
+  "b": "nOg5Otwcbis",
+  "kind": "persona",
+  "title": "los mismos abogados",
+  "origin": "deducida",
+  "why": "Fernando Burlando y Miguel Ángel Pierri actuaron en los dos casos.",
+  "evidence": [
+   {
+    "in": "UdR6h4IBJwY",
+    "quote": "penales importantes se sumaron al equipo de abogados de la familia de Cecilia Fernando burlando y Miguel Ángel pierry"
+   },
+   {
+    "in": "nOg5Otwcbis",
+    "quote": "teorías más y más extrañas. Algunos abogados mediáticos empezaron a entrar a escena. Fernando burlando anunció que representaría a la familia de Loan, a lo que renunciaría tan solo dos meses después, mientras que Miguel Ángel"
+   }
+  ]
+ },
+ {
+  "a": "JjjyvKAzNKg",
+  "b": "JkxCuBbtaSY",
+  "kind": "persona",
+  "title": "el mismo abogado de las familias",
+  "origin": "deducida",
+  "why": "Ciro Annicchiarico representó a las familias de las víctimas en las dos masacres policiales.",
+  "evidence": [
+   {
+    "in": "JjjyvKAzNKg",
+    "quote": "Ciro Anichao también jugó un papel clave en la causa y ambos fueron fundamentales para llevar a juicio a los policías responsables"
+   },
+   {
+    "in": "JkxCuBbtaSY",
+    "quote": "del remisero y de Claudio Díaz El Único sobreviviente ello junto a los abogados Ciro anichi arico y Gustavo rumano dufo lucharon incansablemente para obtener"
+   }
+  ]
+ },
+ {
+  "a": "PSKoMqRiSGs",
+  "b": "e21aLVxgIa4",
+  "kind": "persona",
+  "title": "el mismo juez",
+  "origin": "deducida",
+  "why": "José Luis Macchi, juez de Dolores, fue a inspeccionar la casa de General Madariaga y años después instruyó el caso Cabezas.",
+  "evidence": [
+   {
+    "in": "PSKoMqRiSGs",
+    "quote": "custodia policial a la casa. Luego tuvo que venir el juez de Dolores José Luis Machi, a revisar esa casa. Y por supuesto, los medios de comunicación comenzaron a enterarse de esto. Primero"
+   },
+   {
+    "in": "e21aLVxgIa4",
+    "quote": "Luis Machi y el comisario Víctor Fogelman se hicieron cargo de la investigación. Dato de color, el juez Machi fue quien estuvo"
+   }
+  ]
+ },
+ {
+  "a": "9XBWL1H3y_M",
+  "b": "Qg7GdmFuKu8",
+  "kind": "persona",
+  "title": "el mismo fiscal",
+  "origin": "deducida",
+  "why": "El fiscal Raúl Garzón investigó el acuartelamiento policial de 2013 y llevó la investigación inicial del Neonatal de Córdoba.",
+  "evidence": [
+   {
+    "in": "9XBWL1H3y_M",
+    "quote": "denunciar por su cuenta. La causa recayó en la Fiscalía de Raúl Garzón, que ordenó allanar el hospital en busca de historias clínicas, informes internos y registros de medicación. El ministerio, al enterarse"
+   },
+   {
+    "in": "Qg7GdmFuKu8",
+    "quote": "para quienes promovieran acuartelamientos. La investigación de lo ocurrido quedó en manos del fiscal Raúl Garzón, quien dictó la detención de 16 policías y de la esposa de un efectivo bajo"
+   }
+  ]
+ },
+ {
+  "a": "2CRx5VNXRjA",
+  "b": "hdDE6qYj2TU",
+  "kind": "persona",
+  "title": "el mismo juez federal",
+  "origin": "deducida",
+  "why": "Carlos Ferreiro Pella fue juez en el secuestro de Diego Peralta e investigó la fuga del penal de Ezeiza en la historia del «Banana».",
+  "evidence": [
+   {
+    "in": "2CRx5VNXRjA",
+    "quote": "por más porque son siete jueces lo que dijeron la mala investigación que hizo ferreiro pella la mala investigación que hicieron la brigada antisecuestro y yo no me voy a quedar con la semana en el"
+   },
+   {
+    "in": "hdDE6qYj2TU",
+    "quote": "penal de seis a Mauro Z. Muy buenos días. El juez federal Carlos Ferreiro Pella está investigando una fuga de presos del módulo uno del penal de Seisa. Ese plan de escape había sido liderado,"
+   }
+  ]
+ },
+ {
+  "a": "A0lPXbbEaQc",
+  "b": "ouhWSkbWCbo",
+  "kind": "persona",
+  "title": "el mismo abogado defensor",
+  "origin": "deducida",
+  "why": "Adrián Tenca defendió a Mangeri en el juicio por Ángeles Rawson y a Fernando Farré en el de Claudia Schaefer.",
+  "evidence": [
+   {
+    "in": "A0lPXbbEaQc",
+    "quote": "llevar adelante la familia de su ex defendido el nuevo defensor pasó a ser Adrián tenka y todo se comenzó a complejizar aún más para el portero y ahora es momento de retomar la información que"
+   },
+   {
+    "in": "ouhWSkbWCbo",
+    "quote": "que para muchos de ustedes les parecerá una cara conocida el empresario contrató a adrián tenca el"
+   }
+  ]
+ },
+ {
+  "a": "VO-EjujtenM",
+  "b": "nRlk07qeb20",
+  "kind": "persona",
+  "title": "el mismo juez",
+  "origin": "deducida",
+  "why": "El juez Alfredo Meade intervino en la causa Grassi y fue el primer juez de garantías del caso Candela.",
+  "evidence": [
+   {
+    "in": "VO-EjujtenM",
+    "quote": "y el apartamiento del juez de la causa el hasta entonces juez de garantías Alfredo meade se instaló la sensación de que todo había sido en vano además se solicitaba la investigación del fiscal que había"
+   },
+   {
+    "in": "nRlk07qeb20",
+    "quote": "sus víctimas y hasta cómo estaba mobl ese cuarto en aquel momento el juez Alfredo meade quien ya tenía conocimiento de las denuncias anteriores contra grassy fue a hacer una inspección a la fundación y dijo"
+   }
+  ]
+ },
+ {
+  "a": "acAxt2X0FHM",
+  "b": "XG0FfCIsX9M",
+  "kind": "persona",
+  "title": "del bombardeo a la Junta",
+  "origin": "deducida",
+  "why": "Orlando Agosti participó como oficial en el bombardeo de 1955 y en 1976 integró la primera Junta militar.",
+  "evidence": [
+   {
+    "in": "acAxt2X0FHM",
+    "quote": "Otros militares condenados, aunque brevemente fueron Alejandro Lance, los mayores de la Fuerza Aérea Orlando Agosti y Jorge Rojas Silveira, Arturo Rauson, Fortunato Giovanoni, Bautista Molina y Benjamín Andrés Menéndez junto con Bartolomé Gallo y José"
+   },
+   {
+    "in": "XG0FfCIsX9M",
+    "quote": "general comandante general del ejército. Emilio Eduardo Macera, almirante comandante general de la Armada. Orlando Ramón Agosti, brigadier general, comandante general de la Fuerza Aérea. Las tres fuerzas estaban actuando en conjunto para interrumpir el orden"
+   }
+  ]
+ },
+ {
+  "a": "HxJlr5td_14",
+  "b": "mFfajNERu5Y",
+  "kind": "persona",
+  "title": "el mismo abogado contra los videojuegos",
+  "origin": "deducida",
+  "why": "El abogado Jack Thompson demandó al GTA y también denunció a Los Sims 2.",
+  "evidence": [
+   {
+    "in": "HxJlr5td_14",
+    "quote": "abogado de Florida llamado Jack Thompson decía que el GTA era un peligro y ese año dos casos con víctimas reales habían terminado asociados al juego."
+   },
+   {
+    "in": "mFfajNERu5Y",
+    "quote": "sí le agregaban genitales y hasta podías verlos tener relaciones. De hecho, un abogado, Jack Thompson, luego de haber logrado que el GTA San Andreas reciba la"
+   }
+  ]
+ },
+ {
+  "a": "HDfHHIDMhgI",
+  "b": "HUR_LwnEasU",
+  "kind": "persona",
+  "title": "el mismo forense",
+  "origin": "deducida",
+  "why": "El forense Mariano Castex inspeccionó Carandiru con Amnistía Internacional y años después fue perito de la defensa de Horacio Conzi.",
+  "evidence": [
+   {
+    "in": "HDfHHIDMhgI",
+    "quote": "el 6 y el 16 de octubre con un patólogo forense argentino llamado Mariano Castex y pasaron más de 20 horas dentro. Su informe, publicado en abril de 1993,"
+   },
+   {
+    "in": "HUR_LwnEasU",
+    "quote": "les ganó Marc Gan ganó ganó antes nada más su perito de parte Mariano castex ya mencionado en el video del P Álvarez declaró que el empresario era un sujeto que delire y Construye un"
+   }
+  ]
+ },
+ {
+  "a": "vdZ4x-aaAFo",
+  "b": "ouhWSkbWCbo",
+  "kind": "persona",
+  "title": "compartieron pabellón",
+  "origin": "deducida",
+  "why": "En el penal de Campana, Rodrigo «La Hiena» Barrios compartió pabellón con Fernando Farré, el femicida de Claudia Schaefer.",
+  "evidence": [
+   {
+    "in": "ouhWSkbWCbo",
+    "quote": "ahí comparte pabellón entre otros con el sacerdote julio césar grassi y con el ex boxeador rodrigo la hiena barrios"
+   },
+   {
+    "in": "vdZ4x-aaAFo",
+    "quote": "en ese penal también se puede encontrar el sacerdote Julio César grassi y el asesino Fernando farré"
+   }
+  ]
+ },
+ {
+  "a": "Vmv5n_lcBCA",
+  "b": "UdR6h4IBJwY",
+  "kind": "persona",
+  "title": "Schoklender y Emerenciano",
+  "origin": "deducida",
+  "why": "Sergio Schoklender, uno de los hermanos del parricidio de 1981, fue décadas después aliado de la organización de Emerenciano Sena, suegro de Cecilia Strzyzowski, a través de la cooperativa Sueños Compartidos.",
+  "evidence": [
+   {
+    "in": "UdR6h4IBJwY",
+    "quote": "junto a las de la cooperativa Sueños compartidos de Sergio schoklender"
+   }
+  ]
+ },
+ {
+  "a": "rCDdAI5NtC0",
+  "b": "QmQLvqxA1Kk",
+  "kind": "contexto",
+  "title": "el descenso de Chascomús",
+  "origin": "deducida",
+  "why": "El anuncio de Francisco García de un descenso de ovnis en Chascomús, en 1973, es uno de los episodios de la historia de los ovnis en Latinoamérica.",
+  "evidence": [
+   {
+    "in": "QmQLvqxA1Kk",
+    "quote": "a lo ocurrido en 1973 en Chascomús, cuando Francisco García se presentó en el programa de televisión Teleshow"
+   },
+   {
+    "in": "rCDdAI5NtC0",
+    "quote": "Francisco García un uruguayo del cual no se tenía mucha información"
+   }
+  ]
+ }
+]

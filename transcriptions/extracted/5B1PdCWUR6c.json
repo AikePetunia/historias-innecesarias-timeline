@@ -1,0 +1,206 @@
+{
+ "meta": {
+  "video_id": "5B1PdCWUR6c",
+  "video_title": "Historias Innecesarias: REPRESORES en FUGA - Dictadura Civico-Militar Argentina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "aa155688e8d6d231",
+  "transcript_words": 3395,
+  "seconds": 27.4,
+  "cost_usd_list": null,
+  "input_tokens": 7549,
+  "output_tokens": 3602,
+  "extracted_at": "2026-11-26T20:26:25"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Represores prófugos de la dictadura militar argentina",
+  "category": "crimen",
+  "summary": "Panorama sobre los militares y miembros de fuerzas de seguridad procesados por crímenes de lesa humanidad cometidos durante la última dictadura argentina que se encuentran prófugos. El recorrido expone los mecanismos de evasión, las identidades falsas, las trabas internacionales para sus extradiciones y las sospechas de muertes fingidas.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:33",
+    "quote": "vamos a conocer algunos de los represores que aún no fueron encontrados y esperemos sigan buscando."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "20:03",
+    "quote": "Mientras tanto al menos por el momento los represores prófugos continúan siendo buscados."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Jorge Rafael Videla",
+    "role": "dictador y comandante del Ejército condenado por delitos de lesa humanidad",
+    "evidence": {
+     "t": "00:00",
+     "quote": "murió el dictador Jorge Rafael Videla a las 6:30 de la mañana en la cárcel común en el penal de Marcos Paz."
+    }
+   },
+   {
+    "name": "Carlos Ignacio Cialceta",
+    "role": "militar procesado capturado tras permanecer prófugo escondido en un placard",
+    "evidence": {
+     "t": "02:03",
+     "quote": "uno de los casos más conocidos de los últimos años fue el de Carlos Ignacio calca quien tenía orden de captura internacional."
+    }
+   },
+   {
+    "name": "Roberto Brunello",
+    "role": "represor prófugo durante ocho años capturado en Escobar",
+    "evidence": {
+     "t": "03:03",
+     "quote": "Roberto brunelo es otro acusado de crímenes de lesa humanidad contra 333 víctimas se fugó en 2013 tras ser llamado a declarar."
+    }
+   },
+   {
+    "name": "Miguel Ángel García Moreno",
+    "role": "represor prófugo acusado de crímenes en el centro clandestino La Escuelita",
+    "evidence": {
+     "t": "04:03",
+     "quote": "Miguel Ángel García Moreno acusado de dos homicidios calificados y el blanqueo de tres secuestrados en el centro de torturas clandestino la escuelita."
+    }
+   },
+   {
+    "name": "Fernando Federico Delgado",
+    "role": "integrante de la Concentración Nacional Universitaria prófugo por delitos de lesa humanidad",
+    "evidence": {
+     "t": "05:06",
+     "quote": "Fernando Federico Delgado exintegrante de la concentración nacional Universitaria buscado por delitos de lesa humanidad."
+    }
+   },
+   {
+    "name": "Franco Reverberi Boschi",
+    "role": "sacerdote católico imputado por crímenes de lesa humanidad cuya extradición fue rechazada en Italia",
+    "evidence": {
+     "t": "07:42",
+     "quote": "Franco reverberi boschi sacerdote acusado entre otros crímenes del asesinato del militante del herp José verón."
+    }
+   },
+   {
+    "name": "Gustavo Francisco Bueno",
+    "role": "exrepresor prófugo radicado en Brasil",
+    "evidence": {
+     "t": "08:44",
+     "quote": "Gustavo Francisco bueno es otro ejemplo de extradiciones frustradas."
+    }
+   },
+   {
+    "name": "Daniel Oscar Cherutti",
+    "role": "imputado por delitos de lesa humanidad localizado en Italia con pedido de extradición",
+    "evidence": {
+     "t": "10:15",
+     "quote": "Daniel Oscar cheruti acusado de por lo menos secuestrar a 108 personas torturar a 104 dar muerte a 19."
+    }
+   },
+   {
+    "name": "Luis Esteban Kyburg",
+    "role": "oficial naval prófugo en Alemania acusado de crímenes en la Base Naval Mar del Plata",
+    "evidence": {
+     "t": "12:18",
+     "quote": "Luis stevan kyur fue citado para una indagatoria en 2012 a raíz de varias causas de secuestros torturas y asesinatos cometidos en la base naval de mar del plata."
+    }
+   },
+   {
+    "name": "Jorge Raúl Vildosa",
+    "role": "capitán de navío prófugo sospechado de fraguar su fallecimiento en el exterior",
+    "evidence": {
+     "t": "13:19",
+     "quote": "Jorge Raúl vildosa es otro desde 2003 tenía pedido de captura nacional e internacional por delitos de lesa humanidad perpetrados en la escuela de mecánica de la armada."
+    }
+   },
+   {
+    "name": "Carlos Alberto Arroyo",
+    "role": "militar prófugo con presunto obituario en Paraguay",
+    "evidence": {
+     "t": "14:50",
+     "quote": "Carlos Alberto Arroyo quien tiene un particular parecido con el arquimed de pucho de franchela en la película el clan estaba detenido a punto de ser juzgado en Bahía Blanca."
+    }
+   },
+   {
+    "name": "Jorge Olivera",
+    "role": "represor que se fugó del Hospital Militar Central en 2013 y fue recapturado en 2017",
+    "evidence": {
+     "t": "16:54",
+     "quote": "creo que el caso que mejor ejemplifica esto es el de Jorge Olivera fue hallado culpable del secuestro y desaparición de la modelo y militante de montoneros María aneris."
+    }
+   },
+   {
+    "name": "Gustavo De Marchi",
+    "role": "represor prófugo tras escapar junto a Olivera en 2013",
+    "evidence": {
+     "t": "17:25",
+     "quote": "se escapó junto a otro ex represor Gustavo de marchi quien estaba condenado a 25 años de prisión se fugaron del hospital Militar."
+    }
+   },
+   {
+    "name": "Alberto Rey Pardellas",
+    "role": "represor enjuiciado en 2024 que justificó la apropiación de bebés",
+    "evidence": {
+     "t": "18:59",
+     "quote": "como es el caso de Alberto rey pardelas que a principios de marzo de 2024 mientras estaba siendo juzgado por delitos de de lesa humanidad cometidos en Bahía Blanca."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Desaparición y asesinato de Andrés Núñez (1990)",
+    "relation": "El expolicía Luis Ponce estuvo prófugo 22 años por este crimen y fue capturado en 2012 al ser confundido con el represor de la dictadura César Peralta.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:08",
+     "quote": "Ponce no había participado en la dictadura pero se había sido parte de la policía de los años 90 lo buscaban por haber formado parte de la banda de policías que torturó y asesinó a Andrés Núñez."
+    }
+   }
+  ],
+  "doubts": "Nombres corregidos respecto del subtitulado automático: Carlos Ignacio Cialceta figuraba como 'Carlos Ignacio calca', Reverberi Boschi como 'reverberi bosi', Luis Esteban Kyburg como 'Luis stevan kyur', y Rey Pardellas como 'rey pardelas'.",
+  "status": "en_curso",
+  "status_note": "Decenas de imputados por crímenes de lesa humanidad continúan prófugos con recompensas vigentes mientras los procesos judiciales prosiguen en los tribunales federales.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "presidente que otorgó el indulto a Jorge Rafael Videla en 1990"
+   },
+   {
+    "name": "Eduardo Duhalde",
+    "context": "presidente interino durante cuya gestión el represor prófugo García Moreno dirigió el RENAPER"
+   },
+   {
+    "name": "Carlo Nordio",
+    "context": "ministro de Justicia italiano que desestimó la extradición de Reverberi Boschi en 2024"
+   },
+   {
+    "name": "Alfredo Yabrán",
+    "context": "empresario mencionado en relación con mitos sobre fingir la propia muerte"
+   },
+   {
+    "name": "Palito Ortega",
+    "context": "músico que tocó en la fiesta de bodas de oro del represor en prisión domiciliaria Jorge Olivera"
+   },
+   {
+    "name": "Cecilia Pando",
+    "context": "activista vinculada a la defensa de militares condenados por delitos de lesa humanidad"
+   },
+   {
+    "name": "Eduardo 'Wado' de Pedro",
+    "context": "político mencionado por el represor Rey Pardellas durante su declaración indagatoria"
+   }
+  ]
+ }
+}

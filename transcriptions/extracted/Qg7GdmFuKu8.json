@@ -1,0 +1,187 @@
+{
+ "meta": {
+  "video_id": "Qg7GdmFuKu8",
+  "video_title": "Historias Innecesarias: Acuartelamiento Policial - Cordoba 2013",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a28fe32ab694ef2c",
+  "transcript_words": 3226,
+  "seconds": 40.0,
+  "cost_usd_list": 0.1902764,
+  "input_tokens": 60584,
+  "output_tokens": 4407,
+  "extracted_at": "2026-11-26T19:28:31"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Acuartelamiento policial y saqueos en Córdoba (2013)",
+  "category": "politica",
+  "summary": "En diciembre de 2013, policías de Córdoba se encerraron en sus cuarteles para pedir aumento de sueldo, y sus esposas bloquearon la salida de los patrulleros. Sin policía en la calle durante unas 35 horas, hubo saqueos en toda la ciudad, los vecinos armaron barricadas, y el resultado fue de muertos, heridos y comercios destruidos, hasta que el gobierno de De la Sota cerró un acuerdo salarial. El conflicto se contagió a otras provincias y dejó juicios a policías y un enfrentamiento político con el gobierno nacional.",
+  "start": {
+   "value": "2013-12-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "La madrugada del 3 de diciembre de 2013, Córdoba amaneció sin policías en las calles."
+   }
+  },
+  "end": {
+   "value": "2018",
+   "precision": "año",
+   "evidence": {
+    "t": "16:26",
+    "quote": "En 2018, tras años de instrucción, 52 efectivos fueron condenados con penas en suspenso."
+   }
+  },
+  "end_label": "condena de 52 policías con penas en suspenso",
+  "places": [
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Sede del Comando de Acción Preventiva (CAP), barrio Cerveceros, calle Rosario Vera Peñaloza",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Jefatura de Policía de Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Avenida Colón",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Avenida Fuerza Aérea",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Hospital de Urgencias",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Panamá",
+    "region": "",
+    "country": "Panamá",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José Manuel de la Sota",
+    "role": "gobernador de Córdoba; estaba de gira por Centroamérica al empezar el conflicto, volvió y negoció con los delegados policiales",
+    "evidence": {
+     "t": "05:08",
+     "quote": "El gobernador José Manuel de la Sota estaba fuera de la provincia en una gira por Centroamérica"
+    }
+   },
+   {
+    "name": "Alejandra Monteoliva",
+    "role": "ministra de Seguridad de Córdoba; intentó negociar con los delegados y renunció menos de una semana después",
+    "evidence": {
+     "t": "15:56",
+     "quote": "la ministra de Seguridad Provincial, Alejandra Monteoliva, presentó su renuncia"
+    }
+   },
+   {
+    "name": "Óscar González",
+    "role": "ministro de Gobierno de Córdoba; reconoció que no se midieron las consecuencias del acuartelamiento",
+    "evidence": {
+     "t": "15:56",
+     "quote": "el ministro de gobierno cordobés, Óscar González, admitió que no se midieron las consecuencias"
+    }
+   },
+   {
+    "name": "Raúl Garzón",
+    "role": "fiscal que investigó el acuartelamiento; ordenó detener a 16 policías y a la esposa de un efectivo",
+    "evidence": {
+     "t": "16:26",
+     "quote": "La investigación de lo ocurrido quedó en manos del fiscal Raúl Garzón"
+    }
+   },
+   {
+    "name": "Javier Rodríguez",
+    "role": "víctima: joven de 20 años muerto de un balazo 9 mm durante un saqueo, sin autor identificado",
+    "evidence": {
+     "t": "16:57",
+     "quote": "Javier Rodríguez, un joven de 20 años que recibió un impacto de una bala 9 mm durante un"
+    }
+   },
+   {
+    "name": "Sergio Berni",
+    "role": "funcionario del gobierno nacional; negó haber recibido pedidos de auxilio de Córdoba; Córdoba lo denunció y fue sobreseído en 2021",
+    "evidence": {
+     "t": "17:29",
+     "quote": "desde el gobierno nacional Sergio Berni y Jorge Capitanich respondían que jamás habían recibido ninguna llamada"
+    }
+   },
+   {
+    "name": "Jorge Capitanich",
+    "role": "funcionario del gobierno nacional; negó haber recibido pedidos de auxilio de Córdoba; Córdoba lo denunció y fue sobreseído en 2021",
+    "evidence": {
+     "t": "17:29",
+     "quote": "desde el gobierno nacional Sergio Berni y Jorge Capitanich respondían que jamás habían recibido ninguna llamada"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "El 4 de diciembre fue declarado en Córdoba 'Día del Reencuentro', jornada conmemorativa que se trata en las escuelas",
+    "evidence": {
+     "t": "19:01",
+     "quote": "En Córdoba, el 4 de diciembre fue declarado Día del Reencuentro"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Balance: dos muertos, más de 200 heridos, alrededor de 1000 comercios dañados y pérdidas por más de 400 millones de pesos",
+    "evidence": {
+     "t": "14:22",
+     "quote": "Dos muertos, más de 200 heridos, alrededor de 1000 comercios dañados y cientos de detenidos."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Narcoescándalo en la policía de Córdoba (2013)",
+    "relation": "Dos meses antes, el escándalo en la división antinarcóticos provocó la renuncia del jefe de policía y del ministro de Seguridad y dejó a la fuerza sin conducción estable al empezar el acuartelamiento.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "un escándalo por narcotráfico dentro de la división antinarcóticos había provocado la renuncia del jefe de policía y del ministro de seguridad"
+    }
+   },
+   {
+    "subject": "Ola de acuartelamientos policiales en Argentina (diciembre de 2013)",
+    "relation": "Consecuencia directa: horas después del acuerdo en Córdoba, la policía de Tucumán, Catamarca, Chaco, Entre Ríos, Corrientes y Misiones hizo reclamos casi idénticos (el llamado 'efecto contagio').",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:59",
+     "quote": "fuerzas policiales de Tucumán, Catamarca, Chaco, Entre Ríos, Corrientes y Misiones iniciaron reclamos casi idénticos"
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice que el básico debía pasar \"de 6,500 a 1,000\"; seguramente la cifra pedida era 13.000 (el doble), ya que después dice que exigían duplicar el sueldo básico. Las esposas habrían empezado a protestar el 18 de noviembre de 2013, según el testimonio de una de ellas. \"Gobierno policial\" (15:23) probablemente es \"gobierno provincial\". Hay contradicción en el balance de muertos: el informe de la madrugada dice \"un muerto\" y el balance final dice dos. El video no nombra al jefe de policía desplazado. Los cargos nacionales de Berni y Capitanich no los dice el video. Se eligió como cierre la condena de 2018, pero el video también cuenta el sobreseimiento de Berni y Capitanich en septiembre de 2021.",
+  "status": "resuelto",
+  "status_note": "En 2018 se condenó a 52 policías con penas en suspenso por el acuartelamiento, pero las muertes de esos días nunca se esclarecieron y los funcionarios nacionales denunciados fueron sobreseídos en 2021.",
+  "mentioned_people": [
+   {
+    "name": "Cristina Fernández de Kirchner",
+    "context": "presidenta de la Nación; De la Sota le pidió por Twitter que mandara Gendarmería"
+   }
+  ]
+ }
+}

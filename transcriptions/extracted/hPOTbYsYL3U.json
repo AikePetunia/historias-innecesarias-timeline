@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "video_id": "hPOTbYsYL3U",
+  "video_title": "El día que MCDONALDS hizo que DESPIDAN a TIM BURTON",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7f0c142e7fed66c0",
+  "transcript_words": 1291,
+  "seconds": 17.8,
+  "cost_usd_list": null,
+  "input_tokens": 4591,
+  "output_tokens": 2161,
+  "extracted_at": "2026-11-26T20:53:43"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La salida de Tim Burton de Batman tras la polémica con McDonald's",
+  "category": "cultura",
+  "summary": "Tras el rotundo éxito de Batman en 1989, Warner Bros. acordó una masiva promoción infantil con McDonald's para la secuela Batman Returns. Sin embargo, el tono oscuro y grotesco de la película enfureció a los padres, desatando un escándalo comercial que derivó en la desvinculación del director Tim Burton de la franquicia.",
+  "start": {
+   "value": "1992-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "03:03",
+    "quote": "La película se iba a estrenar en junio de 1992, pero ya desde febrero más o menos ya habían empezado a largar merchandising y promoción."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "06:06",
+    "quote": "Tim Borton quedó en el medio de todo este torbellino y Warner lo invitó cordialmente a que no haga ninguna otra película de Batman."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Los Ángeles",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Tim Burton",
+    "role": "director de Batman y Batman Returns",
+    "evidence": {
+     "t": "00:00",
+     "quote": "El éxito de las películas de superhéroes se debe en parte a la que hizo Tim Burton de Batman en el 1989."
+    }
+   },
+   {
+    "name": "Michael Keaton",
+    "role": "actor protagonista que interpretó a Batman",
+    "evidence": {
+     "t": "01:31",
+     "quote": "y finalmente eligió al actor Michael Keaton. Hoy en día, para la mayoría de los que nacimos después del 1990, la elección de Michael Keiton como Batman nos parece fantástica"
+    }
+   },
+   {
+    "name": "Danny DeVito",
+    "role": "actor que interpretó a El Pingüino",
+    "evidence": {
+     "t": "03:03",
+     "quote": "y esta vez en vez de Jack Nicholson como el Guasón estaba Dani de Vito como el pingüino."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Batman (1989)",
+    "evidence": {
+     "t": "02:01",
+     "quote": "se estrenó finalmente Batman y fue un éxito total. Recaudó en ese momento unos 251 millones de dólares"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Batman Returns (1992)",
+    "evidence": {
+     "t": "03:03",
+     "quote": "Y ahí comenzó a crearse Batman Returns, la segunda de Batman, también dirigida por Tim Burton."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Estreno de Batman (1989)",
+    "relation": "Su enorme éxito comercial y de venta de productos motivó a Warner a pactar la agresiva campaña de merchandising con McDonald's para la secuela.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "Después de mesejante éxito, Warner le dijo a Tim Borton, '¿Sabe qué, maestro? Tomá, haceme una segunda película de Batman y vamos a seguir juntándola en pala'"
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Adam West",
+    "context": "actor que encarnó a Batman en la serie clásica de televisión de los años sesenta"
+   },
+   {
+    "name": "Jack Nicholson",
+    "context": "actor que interpretó al Guasón en la entrega de 1989"
+   },
+   {
+    "name": "Ben Affleck",
+    "context": "actor cuya elección para el papel de Batman generó rechazo en los fanáticos años más tarde"
+   }
+  ]
+ }
+}

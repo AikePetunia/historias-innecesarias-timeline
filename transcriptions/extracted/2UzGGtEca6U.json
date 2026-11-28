@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "video_id": "2UzGGtEca6U",
+  "video_title": "Historias Innecesarias: Caso Nadia Caches",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e225c1ae32c166d3",
+  "transcript_words": 2690,
+  "seconds": 32.8,
+  "cost_usd_list": 0.1594004,
+  "input_tokens": 59012,
+  "output_tokens": 3492,
+  "extracted_at": "2026-11-26T11:43:48"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición y muerte de Nadia Cachés",
+  "category": "crimen",
+  "summary": "Nadia Cachés tenía 20 años y estudiaba Filosofía. Salió en bicicleta de Canelones, Uruguay, para visitar a una amiga en Santa Lucía y nunca volvió. La bicicleta y la mochila aparecieron cerca del arroyo Margat, pero la búsqueda no dio resultado. Hubo una gran movilización de vecinos y abundaron los rumores y las acusaciones cruzadas dentro de la familia. Casi un año y medio después aparecieron restos óseos en un campo junto a la ruta 11, y la causa sigue sin esclarecerse.",
+  "start": {
+   "value": "2010-12-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Sin embargo, el 13 de diciembre de 2010 todo cambió. Nadia salió en su bicicleta rumbo a Santa Lucía"
+   }
+  },
+  "end": {
+   "value": "2012-04-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "09:09",
+    "quote": "Dos días después, el 23 de abril, un análisis primario de ADN confirmó lo que muchos temían. Los restos encontrados eran de Nadia Cachés."
+   }
+  },
+  "end_label": "identificación de los restos por ADN",
+  "places": [
+   {
+    "name": "Canelones",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": true
+   },
+   {
+    "name": "Santa Lucía",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Arroyo Margat",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Ruta 11, kilómetro 90, cerca de Santa Lucía",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Plaza 18 de Julio de Canelones",
+    "region": "Canelones",
+    "country": "Uruguay",
+    "main": false
+   },
+   {
+    "name": "Instituto de Profesores Artigas",
+    "region": "Montevideo",
+    "country": "Uruguay",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Nadia Cachés",
+    "role": "víctima, joven de 20 años desaparecida y hallada muerta",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Nadia Cachés tenía 20 años y su vida transcurría entre el dibujo, la escritura, las artes marciales y el deporte."
+    }
+   },
+   {
+    "name": "Roberto Cachés",
+    "role": "padre de la víctima; hizo la denuncia y luego fue señalado públicamente por la madre y la opinión pública",
+    "evidence": {
+     "t": "00:30",
+     "quote": "su padre, Roberto llamó a una amiga para preguntarle"
+    }
+   },
+   {
+    "name": "María Noel Odriozola",
+    "role": "jueza del Juzgado Letrado Penal de 1.er turno de Canelones a cargo de la investigación inicial",
+    "evidence": {
+     "t": "10:11",
+     "quote": "La investigación del caso estuvo en manos de la jueza María Noel Odriozola, del juzgado letrado penal del primer turno de Canelones."
+    }
+   },
+   {
+    "name": "Alicia Chiapa",
+    "role": "fiscal del caso",
+    "evidence": {
+     "t": "10:11",
+     "quote": "con el acompañamiento de la fiscal Alicias Chiapac"
+    }
+   },
+   {
+    "name": "Luis Alberto Sobot",
+    "role": "juez a cargo de la causa desde septiembre de 2014 (código del proceso penal anterior)",
+    "evidence": {
+     "t": "12:42",
+     "quote": "En septiembre de 2014, la causa pasó a manos de Luis Alberto Sobot"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Página de Facebook y grupo «Buscando a Nadia», creados pocos días después de que apareciera la mochila",
+    "evidence": {
+     "t": "03:34",
+     "quote": "se creó la página de Facebook Buscando a Nadia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Entregaron 1639 firmas al Servicio de Paz y Justicia (SERPAJ) en la plaza 18 de Julio de Canelones",
+    "evidence": {
+     "t": "04:05",
+     "quote": "Ahí entregaron 1639 firmas a representantes de la organización Servicio de Paz y Justicia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Campaña «Precisamos testigos» del grupo Buscando a Nadia (octubre de 2011)",
+    "evidence": {
+     "t": "06:37",
+     "quote": "En octubre de 2011, el grupo Buscando a Nadia lanzó la campaña Precisamos testigos"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso del descuartizador de Santa Lucía (Canelones, Uruguay)",
+    "relation": "La madre de Nadia lo cita como un antecedente de la zona para no descartar que a su hija la hayan asesinado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:06",
+     "quote": "Acuérdese el caso del descuartizador este de Santa Lucía."
+    }
+   }
+  ],
+  "doubts": "El apellido podría escribirse «Caches» o «Cachés». El subtitulado dice «arroyo Marga»; probablemente sea el arroyo Margat. La fiscal aparece como «Alicias Chiapac» y no sé con certeza cómo se escribe su apellido. El juez aparece como «Luis Alberto Sobot» y como «Luis Obot»; la grafía no está confirmada. En [12:42] «nadie había sido vista» seguramente quiere decir «Nadia había sido vista». No se dice el nombre de la madre. El video habla de una gestión en el Parlamento en 2022, pero cierra con «a casi una década» de iniciada la investigación, lo que no coincide del todo. Además, los restos se hallaron el 21 de abril de 2012 y se sepultaron el 6 de mayo de 2012.",
+  "status": "en_curso",
+  "status_note": "La causa sigue abierta y bajo reserva, con una nueva línea de investigación. Se indagó a dos personas del entorno familiar, pero no se les probó ninguna conexión y no hay elementos incriminatorios fuertes contra nadie.",
+  "mentioned_people": []
+ }
+}

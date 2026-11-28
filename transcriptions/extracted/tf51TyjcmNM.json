@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "video_id": "tf51TyjcmNM",
+  "video_title": "Historias Innecesarias: Anne Hamilton Byrne / Familia Turpin",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "32495d2a7315fa86",
+  "transcript_words": 2340,
+  "seconds": 20.5,
+  "cost_usd_list": null,
+  "input_tokens": 5446,
+  "output_tokens": 1067,
+  "extracted_at": "2026-11-26T21:53:15"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Anne Hamilton-Byrne y la familia Turpin",
+  "category": "crimen",
+  "summary": "El video presenta dos casos de abuso y control familiar: la secta australiana de Anne Hamilton-Byrne, que sometió a niños a maltratos y aislamiento, y el encierro y maltrato de los trece hijos de David y Louise Turpin. En el segundo caso, los padres fueron sentenciados a prisión perpetua en 2019; los sobrevivientes de ambos casos afrontaron dificultades para reconstruir sus vidas.",
+  "start": {
+   "value": "1963",
+   "precision": "año",
+   "evidence": {
+    "t": "01:32",
+    "quote": "para el año 63 han funda su secta la familia"
+   }
+  },
+  "end": {
+   "value": "2019-04-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "14:47",
+    "quote": "el 20 de abril de 2019 se conoció la sentencia cadena perpetua"
+   }
+  },
+  "end_label": "sentencia",
+  "places": [
+   {
+    "name": "Melbourne",
+    "region": "Victoria",
+    "country": "Australia",
+    "main": true
+   },
+   {
+    "name": "Perris",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Anne Hamilton-Byrne",
+    "role": "líder de la secta australiana La Familia y responsable del control y maltrato de los niños",
+    "evidence": {
+     "t": "01:32",
+     "quote": "para el año 63 han funda su secta la familia"
+    }
+   },
+   {
+    "name": "Raynor Johnson",
+    "role": "profesor y miembro influyente que acercó a Hamilton-Byrne a personas de la alta sociedad australiana",
+    "evidence": {
+     "t": "01:02",
+     "quote": "conoció al profesor reinaldo johnson un físico"
+    }
+   },
+   {
+    "name": "David Turpin",
+    "role": "padre condenado por mantener cautivos y maltratar a sus hijos",
+    "evidence": {
+     "t": "14:47",
+     "quote": "se conoció la sentencia cadena perpetua"
+    }
+   },
+   {
+    "name": "Louise Turpin",
+    "role": "madre condenada por mantener cautivos y maltratar a sus hijos",
+    "evidence": {
+     "t": "14:47",
+     "quote": "se conoció la sentencia cadena perpetua"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "La Familia de Charles Manson",
+    "relation": "El video compara esa secta con la de Hamilton-Byrne y señala que, a diferencia de la de Manson, la australiana reunía a personas de la alta sociedad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:32",
+     "quote": "la secta de charles estaba conformada por jóvenes hippies ladean por gente de la más alta sociedad australiana"
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma varios nombres; se interpretan como Anne Hamilton-Byrne, Raynor Johnson y la familia Turpin. La transcripción no identifica por nombre a los hijos sobrevivientes ni especifica la fecha de la intervención policial en la propiedad de Hamilton-Byrne.",
+  "status": "resuelto",
+  "status_note": "En el caso Turpin, los padres recibieron cadena perpetua en abril de 2019. Hamilton-Byrne fue arrestada por fraude y recibió una sanción leve, pero el video no detalla una condena por los abusos a los niños.",
+  "mentioned_people": []
+ }
+}

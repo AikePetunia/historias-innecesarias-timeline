@@ -1,0 +1,220 @@
+{
+ "meta": {
+  "video_id": "D7IyArApq94",
+  "video_title": "Historias Innecesarias: ¡Oye, Arnold!",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9d62a12ddfea647f",
+  "transcript_words": 3800,
+  "seconds": 33.7,
+  "cost_usd_list": 0.17169639999999997,
+  "input_tokens": 17448,
+  "output_tokens": 3939,
+  "extracted_at": "2026-11-26T19:30:08"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El origen y el final de ¡Oye, Arnold!",
+  "category": "cultura",
+  "summary": "Repaso de la historia de Hey Arnold!: empezó como un personaje de plastilina de Craig Bartlett en cortos de fines de los 80 y llegó a ser una serie de Nickelodeon conocida por su tono melancólico y urbano. El video cuenta los conflictos entre el creador y el canal, que dejaron la historia sin terminar durante años, y cómo la nostalgia por los 90 hizo posible que, más de una década después, la trama de los padres de Arnold se cerrara en una película para televisión.",
+  "start": {
+   "value": "1996-10-07",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:01",
+    "quote": "El 7 de octubre de 1996, Nickelodeon estrenó oficialmente Hey Arnold."
+   }
+  },
+  "end": {
+   "value": "2017-11-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "21:27",
+    "quote": "Hey Arnold, la película de la selva, se estrenó el 24 de noviembre de 2017 en Estados Unidos."
+   }
+  },
+  "end_label": "estreno de la película de la selva, que cierra la historia",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Mendoza",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Craig Bartlett",
+    "role": "creador de Hey Arnold!, guionista y productor de la película de la selva",
+    "evidence": {
+     "t": "01:45",
+     "quote": "Quien moldeaba a Arnold era Craig Bartlet"
+    }
+   },
+   {
+    "name": "Matt Groening",
+    "role": "cuñado de Bartlett; lo ayudó a publicar las historietas de Arnold en Simpsons Illustrated",
+    "evidence": {
+     "t": "04:06",
+     "quote": "su cuñado era nada más y nada menos que Matt Grining"
+    }
+   },
+   {
+    "name": "Jim Lang",
+    "role": "compositor de la música jazz de la serie y de la película de la selva",
+    "evidence": {
+     "t": "09:45",
+     "quote": "el músico Jim Lang empezó a componer piezas originales para la serie"
+    }
+   },
+   {
+    "name": "Stu Livingston",
+    "role": "codirector de la película de la selva, ganador de un Emmy por el storyboard",
+    "evidence": {
+     "t": "22:28",
+     "quote": "la película ganó un emy por el storyboard del codirector St Livingstone"
+    }
+   },
+   {
+    "name": "Resin Filtro",
+    "role": "artista de Mendoza que pinta murales de Arnold, aprobados por Bartlett",
+    "evidence": {
+     "t": "23:30",
+     "quote": "Primero Resin Filtro, un artista mendo que colmó la ciudad de dibujos espectaculares de Arnold"
+    }
+   },
+   {
+    "name": "Constanza",
+    "role": "suscriptora que consiguió el contacto para la entrevista del canal con Bartlett",
+    "evidence": {
+     "t": "24:01",
+     "quote": "gracias a Constanza, una suscriptora, poder hablar con Craig"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Corto en plastilina 'Arnold Escapes from Church' (1988)",
+    "evidence": {
+     "t": "00:36",
+     "quote": "Su primera aparición fue en 1988 en un corto llamado Arnold escapa de la iglesia."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Corto en plastilina 'Arnold's Waltz' (1990)",
+    "evidence": {
+     "t": "02:16",
+     "quote": "realizó el segundo corto con el Arnold de plastilina, el bals de Arnold"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Corto 'Arnold Rides His Chair' (1991), incluido en Plaza Sésamo",
+    "evidence": {
+     "t": "03:34",
+     "quote": "publicó Arnold Monta su silla, que fue incluido en un episodio de Plaza Sésamo"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Historietas de Arnold en la revista Simpsons Illustrated (1991-1993)",
+    "evidence": {
+     "t": "04:36",
+     "quote": "Estas historietas se publicaron entre el 91 y el 93."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Hey Arnold! (1996-2004), 5 temporadas y 100 episodios",
+    "evidence": {
+     "t": "13:15",
+     "quote": "En cinco temporadas y 100 episodios, la serie exploró un rango de temas inusuales"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Hey Arnold!: The Movie (2002)",
+    "evidence": {
+     "t": "18:25",
+     "quote": "Oye, Arnold la película estrenada en 2002"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Hey Arnold!: The Jungle Movie (2017)",
+    "evidence": {
+     "t": "21:27",
+     "quote": "Hey Arnold, la película de la selva, se estrenó el 24 de noviembre de 2017"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Audiencia de estreno de la película de la selva: 1,63 millones de espectadores",
+    "evidence": {
+     "t": "21:27",
+     "quote": "tuvo una audiencia inicial de 1.63 millones de espectadores"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Premio Emmy 2018 por el storyboard de la película de la selva",
+    "evidence": {
+     "t": "22:28",
+     "quote": "en 2018, la película ganó un emy por el storyboard"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Rugrats (serie de Nickelodeon)",
+    "relation": "Bartlett fue guionista y editor de diálogos de Rugrats entre 1991 y 1993, justo antes de proponer Hey Arnold!.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:36",
+     "quote": "Craig trabajó en Rugrats como guionista y editor de diálogos"
+    }
+   },
+   {
+    "subject": "Pee-wee's Playhouse",
+    "relation": "Bartlett trabajó en esa serie infantil y dirigió el segmento de Penny, un antecedente de Arnold.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:45",
+     "quote": "había sido parte del equipo de Pewis's Playhouse"
+    }
+   },
+   {
+    "subject": "The Splat, bloque retro de Nickelodeon (2015)",
+    "relation": "La vuelta de la nostalgia por los 90 con este bloque llevó a que se aprobara la película de la selva.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:25",
+     "quote": "en 2015 lanzó oficialmente un bloque retro llamado The Splat"
+    }
+   }
+  ],
+  "doubts": "Correcciones del subtitulado: 'Pewis's Playhouse' es Pee-wee's Playhouse; 'Matt Grining' es Matt Groening; 'St Livingstone' es casi seguro Stu Livingston; 'Boras' parece ser Jorge Luis Borges. 'Resin Filtro' (artista de Mendoza) y 'L. Arnaldo' / 'los del Arnoldo' (podcast) no se pueden confirmar. El año 1991 del corto de Plaza Sésamo se deduce de 'al año siguiente' después de 1990. El video dice que la historia quedó trunca en 2002 (cuando se archivó la película de la selva), aunque el último episodio, 'El diario', salió el 8 de junio de 2004.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Jorge Luis Borges",
+    "context": "autor favorito de Bartlett, citado al hablar de Argentina"
+   }
+  ]
+ }
+}

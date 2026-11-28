@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "video_id": "CxKDlxijei8",
+  "video_title": "La ABUELA que se hizo MILLONARIA demandando a MCDONALDS",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "be8402b3d719b687",
+  "transcript_words": 1442,
+  "seconds": 17.8,
+  "cost_usd_list": null,
+  "input_tokens": 4726,
+  "output_tokens": 1946,
+  "extracted_at": "2026-11-26T20:42:55"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La demanda de Stella Liebeck contra McDonald's",
+  "category": "historia",
+  "summary": "Una mujer de 79 años sufre graves quemaduras al volcarse café servido a temperatura extrema en un local de McDonald's. Ante la negativa de la empresa a cubrir los gastos médicos, inicia una demanda judicial que se convirtió en un caso emblemático distorsionado por la opinión pública.",
+  "start": {
+   "value": "1992-02",
+   "precision": "mes",
+   "evidence": {
+    "t": "01:02",
+    "quote": "Esta señora es Stella Liebeck de 79 años, que en febrero de 1992 estaba justamente en un auto con su nieto quien iba manejando."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "06:06",
+    "quote": "Finalmente y después de varios idas y vueltas, ese monto inicial bajó a 640 [mil] dólares que fueron para Stella y finalmente McDonald's decidió bajar la temperatura del café."
+   }
+  },
+  "end_label": "fallo y acuerdo",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Houston",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Stella Liebeck",
+    "role": "demandante y víctima de quemaduras",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Esta señora es Stella Liebeck de 79 años que en febrero de 1992 estaba justamente en un auto con su nieto."
+    }
+   },
+   {
+    "name": "S. Reed Morgan",
+    "role": "abogado de Stella Liebeck",
+    "evidence": {
+     "t": "02:33",
+     "quote": "Contrató a un abogado llamado Reed Morgan de Houston, Texas."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Lindy Chamberlain (1980)",
+    "relation": "Se compara la deformación mediática y social del caso de Stella con la burla y tergiversación que sufrió Lindy Chamberlain tras la pérdida de su bebé.",
+    "self_reference": true,
+    "evidence": {
+     "t": "07:09",
+     "quote": "Algo muy similar a lo que vimos en el caso de Lindy Chamberlain y su hija secuestrada por un dingo: se hacían chistes, chistes, chistes y la verdad se iba cada vez deformando."
+    }
+   }
+  ],
+  "doubts": "La transcripción automática deforma el nombre de Stella Liebeck como 'este la nieve' y el del abogado S. Reed Morgan como 'wheat margáin'. Asimismo, en [06:06] se menciona por error '640 dólares' en lugar de 640.000 dólares.",
+  "status": "resuelto",
+  "status_note": "El jurado halló responsable a McDonald's otorgando indemnización y daños punitivos, concluyendo tras apelaciones en un acuerdo económico confidencial.",
+  "mentioned_people": []
+ }
+}

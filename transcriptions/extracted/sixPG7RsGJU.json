@@ -1,0 +1,131 @@
+{
+ "meta": {
+  "video_id": "sixPG7RsGJU",
+  "video_title": "El ROBO al BANCO CREDITO ARGENTINO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "43bd6266d2c7a7ab",
+  "transcript_words": 890,
+  "seconds": 17.7,
+  "cost_usd_list": null,
+  "input_tokens": 3903,
+  "output_tokens": 2194,
+  "extracted_at": "2026-11-26T20:50:20"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Robo al Banco Crédito Argentino",
+  "category": "crimen",
+  "summary": "Durante el primer fin de semana de 1997, una banda saqueó más de 160 cajas de seguridad de una sucursal del Banco Crédito Argentino mediante un túnel de 50 metros. Pese a que sonaron las alarmas, los empleados y la policía no pudieron acceder a la bóveda hasta el lunes, permitiendo que los ladrones escaparan con un millonario botín.",
+  "start": {
+   "value": "1997-01-04",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "el fin de semana del 4 y el 5 de enero era la noche del sábado cuando el portero del banco de crédito argentino comenzó a escuchar algunos ruidos"
+   }
+  },
+  "end": {
+   "value": "2000",
+   "precision": "año",
+   "evidence": {
+    "t": "02:32",
+    "quote": "recién en el año 2000 que es cuando comenzó el juicio se pudo detener a cuatro ladrones"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Banco de Crédito Argentino",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Jorge Pomponio",
+    "role": "asaltante condenado, exagente de inteligencia",
+    "evidence": {
+     "t": "02:32",
+     "quote": "los condenados fueron jorge pomponio ex agente de inteligencia en la época de la dictadura militar"
+    }
+   },
+   {
+    "name": "René Riviere",
+    "role": "asaltante condenado, informante de la DEA",
+    "evidence": {
+     "t": "02:32",
+     "quote": "rené riviere un supuesto informante de la dea"
+    }
+   },
+   {
+    "name": "Daniel García",
+    "role": "asaltante condenado",
+    "evidence": {
+     "t": "02:32",
+     "quote": "daniel garcía y antonio mandando maranda antonio mandar a don y los cuatro fueron condenados a ocho años de prisión"
+    }
+   },
+   {
+    "name": "Antonio Mandarano",
+    "role": "asaltante condenado",
+    "evidence": {
+     "t": "02:32",
+     "quote": "antonio mandando maranda antonio mandar a don y los cuatro fueron condenados a ocho años de prisión"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Robo al Banco Río de Acassuso (2006)",
+    "relation": "Citado como antecedente de robos boqueteros a cajas de seguridad bancarias en Argentina tratados en el canal.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "en este canal ya hay dos vídeos sobre robos a bancos uno relacionado al robo al banco río de acassuso el llamado robo del siglo ocurrido en el año 2006"
+    }
+   },
+   {
+    "subject": "Robo de Mario Fendrik al Banco Nación (1994)",
+    "relation": "Citado como antecedente de robos millonarios a entidades bancarias en el país.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "y otros sobre mario fendrik este tesorero del banco nación de santa fe que se afanó con unos dos millones y medio de pesos dólares en el 1994"
+    }
+   }
+  ],
+  "doubts": "El video no menciona la ubicación exacta de la sucursal bancaria (se ubicaba en Recoleta, CABA). El subtítulo y la locución dudan del apellido de Antonio Mandarano ('mandando maranda antonio mandar a don').",
+  "status": "resuelto",
+  "status_note": "Cuatro integrantes de la banda fueron juzgados y condenados en el año 2000 a ocho años de prisión, aunque al menos otros cuatro sospechosos y el autor intelectual bajo la identidad falsa de Luis Espejo no fueron identificados.",
+  "mentioned_people": [
+   {
+    "name": "Mario Fendrik",
+    "context": "tesorero del Banco Nación que robó dinero en 1994, mencionado como antecedente"
+   },
+   {
+    "name": "Carlos Fayt",
+    "context": "juez de la Corte Suprema, cliente damnificado por el robo a su caja de seguridad"
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "conductora de televisión, clienta damnificada con caja de seguridad en el banco"
+   },
+   {
+    "name": "Gerardo Sofovich",
+    "context": "productor teatral y televisivo, damnificado por el robo a las cajas de seguridad"
+   },
+   {
+    "name": "Hugo Sofovich",
+    "context": "guionista y director, damnificado por el robo a las cajas de seguridad junto a su hermano"
+   },
+   {
+    "name": "Mauro Viale",
+    "context": "periodista y conductor, damnificado con caja de seguridad en el banco"
+   }
+  ]
+ }
+}

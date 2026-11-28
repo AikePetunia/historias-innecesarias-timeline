@@ -1,0 +1,194 @@
+{
+ "meta": {
+  "video_id": "ojQFM2tP5j0",
+  "video_title": "Historias Innecesarias: Las 24 Horas de Las Malvinas (y el Fondo Patriotico)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f9578ff2649dec44",
+  "transcript_words": 9945,
+  "seconds": 28.0,
+  "cost_usd_list": null,
+  "input_tokens": 17159,
+  "output_tokens": 3392,
+  "extracted_at": "2026-11-26T20:15:14"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Las 24 Horas de Las Malvinas y el Fondo Patriótico",
+  "category": "historia",
+  "summary": "Durante la Guerra de Malvinas, la televisión pública argentina organizó un histórico teletón solidario de 24 horas conducido por Cacho Fontana y Pinky para recaudar fondos y bienes para las tropas. A pesar de la masiva respuesta de la sociedad civil y figuras públicas, el destino final de las millonarias donaciones quedó envuelto en sospechas de desvío y corrupción militar.",
+  "start": {
+   "value": "1982-05-08",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Sábado 8 de mayo de 1982. Argentina vivía días de tensión extrema. La guerra de Malvinas ya había comenzado hacía poco más de un mes"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:01",
+    "quote": "el destino final de los fondos recaudados, una suma millonaria que aún hoy genera polémica y dudas."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estudios de ATC (Argentina Televisora Color)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Estadio Luna Park",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Esquina de Corrientes y Florida",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Bahía Blanca",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Cacho Fontana",
+    "role": "Conductor del teletón televisivo solidario",
+    "evidence": {
+     "t": "02:36",
+     "quote": "Los elegidos para conducir este gran evento televisivo fueron nada menos que Cacho Fontana y Pinky, dos leyendas de los medios argentinos."
+    }
+   },
+   {
+    "name": "Lidia Elsa Satragno",
+    "role": "Conductora del teletón televisivo solidario",
+    "evidence": {
+     "t": "03:07",
+     "quote": "A su lado estaría Lidia Elsa Satracno, más conocida como Pinky, pionera en un medio que hasta entonces había estado dominado por hombres."
+    }
+   },
+   {
+    "name": "Amadeo Frúgoli",
+    "role": "Secretario de Desarrollo Social a cargo de coordinar el destino y logística de los fondos",
+    "evidence": {
+     "t": "1:01:55",
+     "quote": "Una de las figuras centrales en el manejo del dinero fue Amadeo Frugoli, entonces secretario de desarrollo social, quien estuvo a cargo de coordinar el destino de los fondos"
+    }
+   },
+   {
+    "name": "Manuel Solanet",
+    "role": "Exsecretario de Hacienda de la dictadura que sostuvo el destino del dinero recaudado",
+    "evidence": {
+     "t": "1:02:25",
+     "quote": "Actualmente, el ingeniero Manuel Solanet, que integró el gobierno militar durante 7 años, es el único exfuncionario de la dictadura que sostiene que el dinero sí se utilizó."
+    }
+   },
+   {
+    "name": "Leopoldo Fortunato Galtieri",
+    "role": "Presidente de facto firmante del decreto creador del Fondo Patriótico",
+    "evidence": {
+     "t": "1:02:25",
+     "quote": "El decreto que dio origen al fondo patriótico llevaba la firma de Leopoldo Galtieri y de su ministro de Economía, Roberto Aleman."
+    }
+   },
+   {
+    "name": "Roberto Alemann",
+    "role": "Ministro de Economía de la dictadura firmante del decreto del Fondo Patriótico",
+    "evidence": {
+     "t": "1:02:25",
+     "quote": "El decreto que dio origen al fondo patriótico llevaba la firma de Leopoldo Galtieri y de su ministro de Economía, Roberto Aleman."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Argentinos a vencer",
+    "evidence": {
+     "t": "06:10",
+     "quote": "Luego del saludo inicial comenzó a sonar la canción Argentinos a vencer mientras se veía a Pinky y a Cacho Fontá ingresar a un estudio repleto de gente."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Guerra de Malvinas (1982)",
+    "relation": "Conflicto bélico en cuyo contexto la dictadura militar promovió la creación del Fondo Patriótico y la transmisión maratónica de ATC.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:35",
+     "quote": "En este canal ya hemos hablado profundamente de las Islas Malvinas, por lo que si aún no viste ese video, es casi de carácter obligatorio hacerlo."
+    }
+   },
+   {
+    "subject": "Hundimiento del crucero ARA General Belgrano (1982)",
+    "relation": "Suceso bélico reciente sobre el cual participaron en el teletón familiares de desaparecidos y un sobreviviente rescatado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "40:45",
+     "quote": "la esposa de uno de los marinos desaparecidos por el hundimiento del ara general Belgrano donó el último regalo que este le había hecho"
+    }
+   }
+  ],
+  "doubts": "Nombres con errores en los subtítulos corregidos a su grafía habitual: Leopoldo Fortunato Galtieri ('Galeri'), Lidia Elsa Satragno ('Satracno'), Amadeo Frúgoli ('Frugoli'), Roberto Alemann ('Aleman') y Jorge Cyterszpiler ('Jorge Sitter Spieler').",
+  "status": "impune",
+  "status_note": "A más de cuatro décadas, el destino final de la mayoría de los fondos y objetos valiosos nunca fue rendido de manera transparente ni hubo condenas judiciales por las irregularidades.",
+  "mentioned_people": [
+   {
+    "name": "René Favaloro",
+    "context": "Médico que relató en la transmisión su viaje a las islas como invitado al juramento del gobernador."
+   },
+   {
+    "name": "Diego Armando Maradona",
+    "context": "Futbolista que donó 100 millones de pesos a través de su representante y se presentó luego con la selección nacional."
+   },
+   {
+    "name": "Susana Giménez",
+    "context": "Actriz que donó un premio personal y colaboró vendiendo flores en el estudio."
+   },
+   {
+    "name": "Ricardo Darín",
+    "context": "Actor que participó vendiendo flores en la puerta del canal para recaudar fondos."
+   },
+   {
+    "name": "Moria Casán",
+    "context": "Vedette que donó un auto Mercedes-Benz para ser subastado."
+   },
+   {
+    "name": "Alberto Olmedo",
+    "context": "Humorista que participó en el teletón durante la madrugada."
+   },
+   {
+    "name": "Jorge Porcel",
+    "context": "Actor y humorista que donó una pintura de su autoría para subasta."
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "Conductora que brindó su respaldo y ofreció su presencia en las islas."
+   },
+   {
+    "name": "Mario Benjamín Menéndez",
+    "context": "Gobernador militar de las Islas Malvinas durante la guerra."
+   },
+   {
+    "name": "Nicanor Costa Méndez",
+    "context": "Canciller de la dictadura militar que visitó el estudio de televisión."
+   },
+   {
+    "name": "Amalia Lacroze de Fortabat",
+    "context": "Empresaria cementera que se comprometió a donar cemento para las islas."
+   }
+  ]
+ }
+}

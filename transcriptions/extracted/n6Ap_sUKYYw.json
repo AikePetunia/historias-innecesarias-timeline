@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "video_id": "n6Ap_sUKYYw",
+  "video_title": "Historias Innecesarias: La VERDADERA historia de EL ANGEL (Robledo Puch)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ad71ad331ee91983",
+  "transcript_words": 8346,
+  "seconds": 21.9,
+  "cost_usd_list": null,
+  "input_tokens": 14829,
+  "output_tokens": 2797,
+  "extracted_at": "2026-11-26T20:52:29"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Carlos Eduardo Robledo Puch: El Ángel Negro",
+  "category": "crimen",
+  "summary": "A comienzos de la década de 1970, un joven de apariencia angelical cometió una sangrienta serie de robos, abusos y once asesinatos en la zona norte del conurbano bonaerense junto a dos cómplices. Tras ser capturado a los veinte años, fue sometido a juicio y se convirtió en el recluso que más tiempo ha permanecido en prisión en la historia argentina.",
+  "start": {
+   "value": "1971-03-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "11:15",
+    "quote": "El 15 de marzo de 1971 comienza la parte más sangrienta de la historia de Robledo. Junto a Jorge ya habían robado la recaudación de una discoteca..."
+   }
+  },
+  "end": {
+   "value": "1980-11-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "36:55",
+    "quote": "El 27 de noviembre de ese mismo año fue condenado. Se presentaron 36 cargos en su contra... La condena perpetua."
+   }
+  },
+  "end_label": "condena a prisión perpetua",
+  "places": [
+   {
+    "name": "Olivos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Vicente López",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Isidro",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Sierra Chica",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Eduardo Robledo Puch",
+    "role": "asesino en serie condenado a prisión perpetua",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Y así es como un 19 de enero de 1952 nacía su hijo Carlos Eduardo Robledo Puch, un nene pelirrojo y pálido como su madre."
+    }
+   },
+   {
+    "name": "Jorge Antonio Ibáñez",
+    "role": "primer cómplice en robos, abusos y homicidios",
+    "evidence": {
+     "t": "07:12",
+     "quote": "Pero en esa escuela, a los 18 años conoció a Jorge Antonio Iváñez. Jorge tenía 2 años menos que Robledo..."
+    }
+   },
+   {
+    "name": "Héctor Somoza",
+    "role": "segundo cómplice de robos y última víctima mortal de Robledo Puch",
+    "evidence": {
+     "t": "21:01",
+     "quote": "Héctor le dice que quiere formar parte de su banda y ahí nace la nueva dupla criminal."
+    }
+   },
+   {
+    "name": "Rodolfo Palacios",
+    "role": "periodista y autor del libro biográfico sobre Robledo Puch",
+    "evidence": {
+     "t": "00:31",
+     "quote": "La columna vertebral de todo este video es el libro El ángel negro de Rodolfo Palacios, un hombre que entrevistó a Robledo Puch a medida que iba escribiendo este libro."
+    }
+   },
+   {
+    "name": "Osvaldo Raffo",
+    "role": "médico legista y perito psiquiatra que examinó a Robledo Puch",
+    "evidence": {
+     "t": "43:03",
+     "quote": "pero al mismo tiempo le dijo al perito Osvaldo Rafo, que examinó unas 25 veces a Robledo, que había matado a más de 20 personas."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "El ángel negro (Rodolfo Palacios)",
+    "evidence": {
+     "t": "00:31",
+     "quote": "La columna vertebral de todo este video es el libro El ángel negro de Rodolfo Palacios..."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "El ángel (2018)",
+    "evidence": {
+     "t": "41:30",
+     "quote": "Cuando salió la película en 2018, a Robledo Puch no le gustó para nada. Dijo que eso era ciencia ficción y no su vida..."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Motín de Sierra Chica (1996)",
+    "relation": "Robledo Puch se encontraba alojado en el penal de Sierra Chica durante el sangriento motín.",
+    "self_reference": true,
+    "evidence": {
+     "t": "37:57",
+     "quote": "El 28 de marzo de 1981 fue trasladado al penal de Sierra Chica, donde pasó la mayor parte de su vida. Ahí hasta presenció el famoso motín del que ya hablamos en otro video."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "Carlos Robledo Puch fue condenado en 1980 a prisión perpetua por once homicidios y múltiples delitos, permaneciendo detenido desde 1972.",
+  "mentioned_people": [
+   {
+    "name": "Leopoldo Fortunato Galtieri",
+    "context": "presidente de facto a quien Robledo Puch envió una carta ofreciéndose para la Guerra de Malvinas"
+   },
+   {
+    "name": "Juan Domingo Perón",
+    "context": "expresidente argentino a quien Robledo Puch decía admirar y aspirar a suceder políticamente"
+   },
+   {
+    "name": "Cristina Fernández de Kirchner",
+    "context": "expresidenta mencionada por Robledo Puch en una declaración pericial"
+   },
+   {
+    "name": "Charles Manson",
+    "context": "criminal estadounidense citado para comparar el récord de años en prisión"
+   },
+   {
+    "name": "Leonardo DiCaprio",
+    "context": "actor que Robledo Puch sugirió para interpretar su papel en el cine"
+   },
+   {
+    "name": "Steven Spielberg",
+    "context": "director sugerido por Robledo Puch para llevar su vida al cine"
+   },
+   {
+    "name": "Martin Scorsese",
+    "context": "director mencionado por Robledo Puch como posible realizador de su película"
+   },
+   {
+    "name": "Quentin Tarantino",
+    "context": "director sugerido por Robledo Puch para dirigir su biopic"
+   }
+  ]
+ }
+}

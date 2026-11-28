@@ -1,0 +1,226 @@
+{
+ "meta": {
+  "video_id": "t7cHuuOkpJw",
+  "video_title": "Historias Innecesarias: Resistencia a los antibióticos",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "da4508980313d722",
+  "transcript_words": 4234,
+  "seconds": 36.9,
+  "cost_usd_list": 0.20727640000000003,
+  "input_tokens": 62989,
+  "output_tokens": 4295,
+  "extracted_at": "2026-11-26T19:23:53"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Resistencia a los antibióticos",
+  "category": "ciencia",
+  "summary": "El video explica qué son las bacterias, cómo los antibióticos transformaron la medicina desde la penicilina y por qué las superbacterias resistentes ya causan más de un millón de muertes al año. Repasa las causas: automedicación, recetas innecesarias, uso en ganadería, abuso durante el COVID y falta de interés de las farmacéuticas. También muestra las líneas de investigación nuevas, como CRISPR, inteligencia artificial y fagoterapia. Usa como hilo conductor el caso de Tom Patterson, un profesor de San Diego que se infectó con Acinetobacter baumannii durante unas vacaciones en Egipto.",
+  "start": {
+   "value": "2015-11",
+   "precision": "mes",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Noviembre de 2015, Río Nilo, Egipto. Un matrimonio de científicos de San Diego está de vacaciones"
+   }
+  },
+  "end": {
+   "value": "2016-08",
+   "precision": "mes",
+   "evidence": {
+    "t": "21:28",
+    "quote": "Para junio ya no había rastro de las bacterias en su cuerpo y en agosto se fue a su casa."
+   }
+  },
+  "end_label": "alta de Tom Patterson tras la fagoterapia",
+  "places": [
+   {
+    "name": "San Diego",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Río Nilo",
+    "region": "",
+    "country": "Egipto",
+    "main": false
+   },
+   {
+    "name": "Alemania",
+    "region": "",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Hospital General de Viena",
+    "region": "Viena",
+    "country": "Austria",
+    "main": false
+   },
+   {
+    "name": "Reno",
+    "region": "Nevada",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Cueva de hielo subterránea",
+    "region": "",
+    "country": "Rumania",
+    "main": false
+   },
+   {
+    "name": "Universidad de Harvard",
+    "region": "Massachusetts",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Tom Patterson",
+    "role": "profesor de psiquiatría infectado con Acinetobacter baumannii resistente, salvado con fagoterapia",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Tom Patterson, profesor de psiquiatría de 67 años, se va a dormir sintiéndose bien"
+    }
+   },
+   {
+    "name": "Steffanie Strathdee",
+    "role": "esposa de Patterson, epidemióloga que buscó bacteriófagos para salvarlo",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Los médicos le dicen a su esposa Stephanie, epidemióloga de enfermedades infecciosas, que se prepare"
+    }
+   },
+   {
+    "name": "Alexander Fleming",
+    "role": "descubridor de la penicilina, que advirtió sobre la resistencia en su discurso del Nobel",
+    "evidence": {
+     "t": "05:05",
+     "quote": "En septiembre de 1928, el bacteriólogo escocés Alexander Fleming volvió de vacaciones a su laboratorio"
+    }
+   },
+   {
+    "name": "Ignaz Semmelweis",
+    "role": "médico húngaro que propuso lavarse las manos para evitar la fiebre puerperal",
+    "evidence": {
+     "t": "04:34",
+     "quote": "un médico húngaro llamado Ignat Semelis notó que la tasa de mortalidad por fiebre puerperal"
+    }
+   },
+   {
+    "name": "Howard Florey",
+    "role": "purificó la penicilina y la llevó a producción industrial; Nobel 1945",
+    "evidence": {
+     "t": "05:35",
+     "quote": "Howard Flury y Ernest Boris Chain lograron purificarla y producir la escala industrial"
+    }
+   },
+   {
+    "name": "Ernst Boris Chain",
+    "role": "purificó la penicilina y la llevó a producción industrial; Nobel 1945",
+    "evidence": {
+     "t": "05:35",
+     "quote": "Howard Flury y Ernest Boris Chain lograron purificarla"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Premio Nobel de Medicina 1945 para Fleming, Florey y Chain por la penicilina",
+    "evidence": {
+     "t": "06:06",
+     "quote": "en 1945 los tres recibieron el premio Nobel de Medicina"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Estudio de The Lancet (2022): 1,27 millones de muertes atribuibles a la resistencia antimicrobiana en 2019",
+    "evidence": {
+     "t": "12:17",
+     "quote": "Solo en 2019, la resistencia antimicrobiana fue directamente responsable de 1,27 millones de muertes"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Lista de patógenos prioritarios de la OMS (2024)",
+    "evidence": {
+     "t": "13:17",
+     "quote": "En 2024, la Organización Mundial de la Salud publicó una lista actualizada de los patógenos más peligrosos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Creación en San Diego del primer centro de estudios de fagos de Norteamérica a partir del caso Patterson",
+    "evidence": {
+     "t": "21:28",
+     "quote": "llevó la creación de un centro de estudios de fagos en San Diego, que es el primero de su tipo Norteamérica"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Descubrimiento de la penicilina por Alexander Fleming (1928)",
+    "relation": "Es el origen de los antibióticos, y Fleming ya advirtió que las dosis insuficientes iban a generar bacterias resistentes",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:05",
+     "quote": "Pero lo que realmente cambió toda la historia fue un accidente."
+    }
+   },
+   {
+    "subject": "Ignaz Semmelweis y el lavado de manos en el Hospital General de Viena",
+    "relation": "Muestra cómo morían las parturientas por infecciones antes de que existieran los antibióticos",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:34",
+     "quote": "la tasa de mortalidad por fiebre puerperal en una de las salas de obtetricia del Hospital General de Viena"
+    }
+   },
+   {
+    "subject": "Paciente muerta en Reno por Klebsiella pneumoniae resistente (2016)",
+    "relation": "Ejemplo de una bacteria que resistió los 26 antibióticos disponibles en Estados Unidos",
+    "self_reference": false,
+    "evidence": {
+     "t": "13:47",
+     "quote": "En agosto de 2016, una mujer de unos 70 años ingresó a un hospital de en Reno"
+    }
+   },
+   {
+    "subject": "Pandemia de COVID-19",
+    "relation": "Durante la pandemia se recetaron antibióticos en forma masiva a internados, y eso aceleró la resistencia",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:42",
+     "quote": "todavía estamos viendo el efecto COVID-19"
+    }
+   },
+   {
+    "subject": "Primera Guerra Mundial",
+    "relation": "Murieron más soldados por heridas infectadas y gangrena gaseosa que por las heridas de combate",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:04",
+     "quote": "en la Primera Guerra Mundial murieron más soldados por infecciones que por las heridas de combate"
+    }
+   },
+   {
+    "subject": "Hallazgo de Psychrobacter SC65A.3 en una cueva de hielo de Rumania (2026)",
+    "relation": "Una bacteria de 5.000 años que ya era resistente a antibióticos modernos y que, a la vez, frenó a superbacterias",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:18",
+     "quote": "El 17 de febrero de 2026, científicos rumanos extrajeron un núcleo de hielo de 25 m de profundidad"
+    }
+   }
+  ],
+  "doubts": "El video solo dice «Stephanie»: el apellido Strathdee (Steffanie Strathdee) lo agregué por conocimiento propio. Correcciones del subtitulado: «Ignat Semelis» es Ignaz Semmelweis; «Howard Flury» es Howard Florey; «peninsicilium notatum» es Penicillium notatum; «Cicrobacter SC65A.3» probablemente sea Psychrobacter; «Keitruda» es Keytruda; «OMPIC» parece ser Ozempic; «clepsiela neumonie» es Klebsiella pneumoniae; «Lanset» es The Lancet. El hospital de Reno aparece deformado («Reno, oo, Nevada»). La cifra de 400.000 casos anuales de tuberculosis parece corresponder a los casos resistentes y no al total. La cueva rumana no tiene nombre en el video. La fecha de inicio y la de cierre corresponden al caso Patterson, que es el hilo del video; el tema en sí no tiene una fecha central.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

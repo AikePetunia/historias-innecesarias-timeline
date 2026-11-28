@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "video_id": "4Vo_9jyTm9M",
+  "video_title": "Historias Innecesarias: Dorangel Vargas - Comegente",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6f67fca89c19785d",
+  "transcript_words": 3590,
+  "seconds": 28.1,
+  "cost_usd_list": null,
+  "input_tokens": 7482,
+  "output_tokens": 3679,
+  "extracted_at": "2026-11-26T20:19:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Dorángel Vargas, el Comegente",
+  "category": "crimen",
+  "summary": "Entre 1995 y 1999, José Doráncel Vargas asesinó y devoró a un número indeterminado de personas en San Cristóbal, Venezuela. Tras el hallazgo de restos humanos en su precaria choza a orillas del río Torbes, fue arrestado y declarado inimputable por padecer esquizofrenia paranoide, quedando recluido de por vida en una comisaría policial por falta de instituciones psiquiátricas adecuadas.",
+  "start": {
+   "value": "1995-01-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:34",
+    "quote": "y así llegamos al 17 de enero de 1995 cuando Cruz Baltazar Moreno, un hombre indigente de 40 años, desapareció sin dejar rastro."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "10:42",
+    "quote": "basándose en este informe la jueza a cargo del caso declaró a Doráncel Vargas inimputable, ordenó que sea medicado de por vida."
+   }
+  },
+  "end_label": "declaración de inimputabilidad",
+  "places": [
+   {
+    "name": "San Cristóbal",
+    "region": "Táchira",
+    "country": "Venezuela",
+    "main": true
+   },
+   {
+    "name": "Peribeca",
+    "region": "Táchira",
+    "country": "Venezuela",
+    "main": false
+   },
+   {
+    "name": "El Vigía",
+    "region": "Mérida",
+    "country": "Venezuela",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José Doráncel Vargas",
+    "role": "asesino serial y caníbal declarado inimputable por esquizofrenia paranoide",
+    "evidence": {
+     "t": "00:00",
+     "quote": "José Doráncel Vargas, quien luego erróneamente sería popularmente conocido como Dorángel, nació el 14 de mayo de 1957."
+    }
+   },
+   {
+    "name": "Cruz Baltazar Moreno",
+    "role": "indigente asesinado y comido por Dorángel Vargas en 1995, primera víctima confirmada",
+    "evidence": {
+     "t": "01:34",
+     "quote": "el 17 de enero de 1995 cuando Cruz Baltazar Moreno, un hombre indigente de 40 años, desapareció sin dejar rastro."
+    }
+   },
+   {
+    "name": "Antonio López",
+    "role": "amigo de Cruz Baltazar Moreno que denunció su desaparición",
+    "evidence": {
+     "t": "01:34",
+     "quote": "Antonio López, un amigo, denunció su desaparición ante las autoridades."
+    }
+   },
+   {
+    "name": "Sinar Alvarado",
+    "role": "periodista y escritor, autor del libro de investigación 'Retrato de un caníbal'",
+    "evidence": {
+     "t": "12:44",
+     "quote": "En 2005 el escritor Sinar Alvarado publicó Retrato de un caníbal, una investigación minuciosa sobre este caso."
+    }
+   },
+   {
+    "name": "Lorena Arráiz",
+    "role": "periodista que entrevistó a Vargas en la cárcel en 2016",
+    "evidence": {
+     "t": "15:16",
+     "quote": "El 27 de noviembre de 2016 la periodista Lorena Arráiz le realizó una entrevista."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Retrato de un caníbal (2005)",
+    "evidence": {
+     "t": "12:44",
+     "quote": "En 2005 el escritor Sinar Alvarado publicó Retrato de un caníbal, una investigación minuciosa sobre este caso."
+    }
+   },
+   {
+    "type": "cancion",
+    "value": "El comegente (2014) de Vákala Omen",
+    "evidence": {
+     "t": "14:16",
+     "quote": "En 2014 el grupo musical Vákala Omen grabó el videoclip El comegente, narrando la crónica policial al estilo de Pedro Navaja."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Motín carcelario en Politáchira (2016)",
+    "relation": "Presos amotinados torturaron y asesinaron a policías e involucraron por la fuerza a Dorángel Vargas para descuartizar y cocinar los cuerpos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:46",
+     "quote": "En los calabozos de la policía del estado de Táchira... un grupo de presos lideró un motín... se dice que los cabecillas obligaron a Doráncel... a descuartizar los cuerpos."
+    }
+   }
+  ],
+  "doubts": "El nombre de la periodista que lo entrevistó en 2016 aparece en el subtítulo como 'Lorena ris', pero corresponde a Lorena Arráiz. El narrador aclara que su nombre legal es Doráncel con 'c', aunque trascendió universalmente como Dorángel. La jueza declaró su inimputabilidad tras la detención en 1999, pero no se menciona la fecha exacta de la sentencia.",
+  "status": "resuelto",
+  "status_note": "El autor confesó sus crímenes y la justicia lo declaró inimputable por esquizofrenia paranoide, disponiendo su custodia y medicación de por vida en dependencias policiales.",
+  "mentioned_people": [
+   {
+    "name": "Anthony Hopkins",
+    "context": "actor citado para desmentir paralelismos entre Vargas y su interpretación de Hannibal Lecter"
+   }
+  ]
+ }
+}

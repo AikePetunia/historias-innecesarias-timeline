@@ -1,0 +1,93 @@
+{
+ "meta": {
+  "video_id": "nnHUDHmMPso",
+  "video_title": "Las PEORES campañas publicitarias de COCA y PEPSI",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e68fcb0b8ea5e3c2",
+  "transcript_words": 2354,
+  "seconds": 19.4,
+  "cost_usd_list": null,
+  "input_tokens": 5841,
+  "output_tokens": 2237,
+  "extracted_at": "2026-11-26T20:54:20"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Las peores campañas publicitarias de Coca-Cola y Pepsi",
+  "category": "curiosidad",
+  "summary": "Recorrido por tres de los mayores fiascos de marketing en la historia de las gaseosas. Desde las latas defectuosas de Magican que desataron pánico en Estados Unidos, pasando por el reclamo judicial de un joven para obtener un avión de combate de Pepsi, hasta el catastrófico error del concurso de la tapa premiada en Filipinas que generó caos y víctimas fatales.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:03",
+    "quote": "a raíz de lo ocurrido con la fatídica buena palabra publicidad de cerveza brahma decidí buscar que otras empresas tuvieron problemas con alguna estrategia publicitaria"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "12:23",
+    "quote": "en fin no tengo nada más para contarles"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Filipinas",
+    "region": "",
+    "country": "Filipinas",
+    "main": false
+   },
+   {
+    "name": "Dávao",
+    "region": "Mindanao",
+    "country": "Filipinas",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Zachary Gordon",
+    "role": "niño hospitalizado tras beber de una lata defectuosa de la promoción Magican",
+    "evidence": {
+     "t": "02:39",
+     "quote": "El problema fue que un día un chico llamado Zachary Gordon quedó hospitalizado por tomar esta Coca-Cola infectada con el líquido incoloro."
+    }
+   },
+   {
+    "name": "John Leonard",
+    "role": "estudiante que demandó a Pepsi para exigir la entrega de un avión caza Harrier",
+    "evidence": {
+     "t": "04:42",
+     "quote": "este chico llamado John Leonard se dio cuenta de que efectivamente Pepsi estaba ofreciendo un avión caza Harrier por los 7 millones de puntos"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Polémica por publicidad de Cerveza Brahma (2020)",
+    "relation": "Controversia publicitaria reciente que motivó la realización del video sobre fracasos de marketing.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:03",
+     "quote": "a raíz de lo ocurrido con la fatídica buena palabra publicidad de cerveza brahma decidí buscar que otras empresas tuvieron problemas con alguna estrategia publicitaria"
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "meta": {
+  "video_id": "5-JEWW4zOZg",
+  "video_title": "Historias Innecesarias: ¿Culpable o Inocente? - Caso Corradini",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8aaac425622e9703",
+  "transcript_words": 4252,
+  "seconds": 25.0,
+  "cost_usd_list": null,
+  "input_tokens": 8333,
+  "output_tokens": 3338,
+  "extracted_at": "2026-11-26T20:21:46"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Corradini",
+  "category": "crimen",
+  "summary": "El panadero Héctor Corradini fue secuestrado en su casa y ejecutado a balazos en Córdoba tras planear denunciar la corrupción en la cooperadora policial. Tras años de desvíos en la investigación y un primer juicio donde los acusados resultaron absueltos, su viuda y un sicario fueron finalmente condenados a prisión perpetua.",
+  "start": {
+   "value": "1998-11-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:32",
+    "quote": "La noche del 16 de noviembre de 1998, dos hombres llegaron hasta el domicilio del panadero en el barrio Los Naranjos."
+   }
+  },
+  "end": {
+   "value": "2021-11",
+   "precision": "mes",
+   "evidence": {
+    "t": "20:33",
+    "quote": "En noviembre de 2021 la Corte declaró inadmisible un recurso de la defensa y dejó firme la sentencia."
+   }
+  },
+  "end_label": "fallo",
+  "places": [
+   {
+    "name": "Barrio Los Naranjos, Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Barrio Alto Alberdi, Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Héctor Corradini",
+    "role": "víctima del secuestro y asesinato, panadero y presidente de la cooperadora policial del precinto 36",
+    "evidence": {
+     "t": "00:00",
+     "quote": "las radios informaban en la primera mañana que el panadero Héctor Corradini, presidente de la cooperadora policial del precinto 36, había sido secuestrado"
+    }
+   },
+   {
+    "name": "Mercedes Brígida Segala",
+    "role": "esposa de la víctima y autora intelectual del crimen, condenada a prisión perpetua",
+    "evidence": {
+     "t": "17:26",
+     "quote": "por eso Segala fue condenada a prisión perpetua, considerada autora penalmente responsable del delito de homicidio calificado por el vínculo, por promesa remuneratoria y por codicia."
+    }
+   },
+   {
+    "name": "Víctor Hugo Quinteros",
+    "role": "sicario contratado y autor material del homicidio, conocido como Mandrake",
+    "evidence": {
+     "t": "17:26",
+     "quote": "Mandrake Quinteros también fue sentenciado a prisión perpetua con el agravante de alevosía por haber matado a Corradini cuando estaba indefenso"
+    }
+   },
+   {
+    "name": "Oscar Aguilar",
+    "role": "comisario del precinto 36 acusado de facilitar el arma reglamentaria y absuelto en el primer juicio",
+    "evidence": {
+     "t": "01:01",
+     "quote": "El blanco de sus acusaciones era el jefe del precinto 36, el comisario Oscar Aguilar, quien supuestamente recaudaba unos 5000 dólares al mes sin rendir cuentas."
+    }
+   },
+   {
+    "name": "Mario Onainty",
+    "role": "cabo del precinto 36 encargado del depósito del arma homicida, absuelto en el juicio",
+    "evidence": {
+     "t": "05:06",
+     "quote": "este hallazgo involucraba directamente a dos policías: el comisario Oscar Aguilar y el cabo Mario Onainty."
+    }
+   },
+   {
+    "name": "Liliana Sánchez",
+    "role": "primera fiscal del caso, apartada de la investigación en 2005",
+    "evidence": {
+     "t": "05:36",
+     "quote": "En 2005 una fuerte embestida logró apartar a la fiscal Sánchez del caso."
+    }
+   },
+   {
+    "name": "Maximiliano Hairabedian",
+    "role": "fiscal instructor que tomó el caso en 2005 e imputó a Mercedes Segala",
+    "evidence": {
+     "t": "05:36",
+     "quote": "Asumió entonces el fiscal Maximiliano Hairabedian, quien cambió el rumbo de la investigación luego de encontrar algunas contradicciones en el relato de Mercedes Brígida «Pirucha» Segala"
+    }
+   },
+   {
+    "name": "Luis Óscar Díaz",
+    "role": "expolicía exonerado, expareja de Segala e investigador privado acusado de desviar la causa",
+    "evidence": {
+     "t": "04:04",
+     "quote": "la viuda contrató a un investigador privado, Luis Óscar Díaz, un policía exonerado que para muchos desvió la investigación. Vale aclarar que este hombre también era pareja de Segala"
+    }
+   },
+   {
+    "name": "Yanina Corradini",
+    "role": "hija de la víctima y de Segala, testigo presencial del secuestro y querellante contra su madre",
+    "evidence": {
+     "t": "16:25",
+     "quote": "Yanina Corradini dijo sin dudar que Víctor Quinteros fue el hombre que entró a su casa luego de que su papá lo hiciera pasar"
+    }
+   },
+   {
+    "name": "Yamila Corradini",
+    "role": "hija menor de la víctima y querellante en la causa",
+    "evidence": {
+     "t": "11:14",
+     "quote": "Yamila Corradini, la hija menor, se mostró desconsolada con el fallo."
+    }
+   },
+   {
+    "name": "Blanca Arolfo",
+    "role": "madre de Héctor Corradini y querellante",
+    "evidence": {
+     "t": "21:04",
+     "quote": "presentado por las hijas del panadero y Segala, Yamila y Yanina Corradini, además de la madre de la víctima, Blanca Arolfo"
+    }
+   },
+   {
+    "name": "Carlos Nayi",
+    "role": "abogado querellante en representación de las hijas y la madre de Corradini",
+    "evidence": {
+     "t": "12:49",
+     "quote": "El fiscal de cámara Carlos Ferrer y el querellante Carlos Nayi presentaron recursos de casación."
+    }
+   },
+   {
+    "name": "Carlos Ferrer",
+    "role": "fiscal de cámara que apeló la absolución del primer juicio",
+    "evidence": {
+     "t": "12:49",
+     "quote": "El fiscal de cámara Carlos Ferrer y el querellante Carlos Nayi presentaron recursos de casación."
+    }
+   },
+   {
+    "name": "Miguel Ortiz Pellegrini",
+    "role": "abogado defensor de Mercedes Segala",
+    "evidence": {
+     "t": "22:38",
+     "quote": "La defensa de «Pirucha» por su parte sigue luchando; su abogado Miguel Ortiz Pellegrini cuestionó la lógica de la acusación"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Secuestro de empresario de Harley-Davidson",
+    "relation": "Juan Carlos Quinteros, hermano del sicario de Corradini, fue condenado por este hecho al mismo tiempo que se confirmaba la sentencia a su hermano.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:07",
+     "quote": "mientras se confirmaba la condena de Mandrake Quinteros, también condenaban a su hermano Juan Carlos por secuestrar a un empresario de la Harley Davidson."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma varios apellidos: 'calá' por Segala, '9y' por Onainty, 'air bedian' por Hairabedian y 'nasi' por Nayi.",
+  "status": "resuelto",
+  "status_note": "Mercedes Segala y el sicario Víctor Quinteros fueron condenados a prisión perpetua con sentencia firme en 2021, aunque la responsabilidad policial quedó absuelta.",
+  "mentioned_people": [
+   {
+    "name": "Alejandro Corradini",
+    "context": "padre de la víctima y fundador de la panadería familiar fallecido en 1998"
+   },
+   {
+    "name": "Oscar Corradini",
+    "context": "hermano de la víctima que halló el auto con el cadáver"
+   },
+   {
+    "name": "Juan Carlos Quinteros",
+    "context": "hermano del sicario condenado por secuestro extorsivo"
+   },
+   {
+    "name": "Sergio Leonardo Quinteros",
+    "context": "hermano del sicario condenado por amenazar al abogado Carlos Nayi y por narcotráfico"
+   }
+  ]
+ }
+}

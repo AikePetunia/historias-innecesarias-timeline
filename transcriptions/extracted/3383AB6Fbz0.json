@@ -1,0 +1,186 @@
+{
+ "meta": {
+  "video_id": "3383AB6Fbz0",
+  "video_title": "Historias Innecesarias: El ORIGEN de los ANTIVACUNAS (y el PELIGRO que representan)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "4e0120a45a4065a0",
+  "transcript_words": 3329,
+  "seconds": 36.5,
+  "cost_usd_list": null,
+  "input_tokens": 7018,
+  "output_tokens": 7064,
+  "extracted_at": "2026-11-26T20:54:01"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El origen del movimiento antivacunas",
+  "category": "ciencia",
+  "summary": "Análisis sobre el surgimiento de las posturas antivacunas a lo largo de la historia y el papel determinante del estudio fraudulento de Andrew Wakefield en 1998. También se examina el impacto de la desinformación en la salud pública mundial y la presencia de referentes del movimiento en Argentina.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:01",
+    "quote": "el movimiento anti vacunas prácticamente plantea que las vacunas son causantes de entre otras cosas el autismo y por esa razón hay cada vez más padres y madres que rechazan la idea de vacunar"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "17:26",
+    "quote": "suena muy loco que en pleno 2020 haya que explicar o hacer vídeos hablando de gente que no quiere vacunar a sus hijos pero la mejor forma de combatir tanta desinformación es con información"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Londres",
+    "region": "",
+    "country": "Reino Unido",
+    "main": true
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Andrew Wakefield",
+    "role": "Médico británico autor del estudio fraudulento publicado en 1998 que vinculó la vacuna triple viral con el autismo",
+    "evidence": {
+     "t": "02:34",
+     "quote": "la revista médica the lancet publicó una investigación del médico británico andrew wakefield en esta investigación él examinó a 12 chicos con autismo y aseguró junto a sus colaboradores que había una conexión"
+    }
+   },
+   {
+    "name": "Brian Deer",
+    "role": "Periodista de investigación británico que destapó el fraude científico y financiero de Andrew Wakefield",
+    "evidence": {
+     "t": "04:04",
+     "quote": "durante siete años el periodista brian der estuvo investigando a way field y a todo su movimiento anti vacunas y descubrió que wakefield había planificado absolutamente todo"
+    }
+   },
+   {
+    "name": "Richard Barr",
+    "role": "Abogado vinculado a sectores antivacunas que financió la investigación de Wakefield para demandar a farmacéuticas",
+    "evidence": {
+     "t": "05:06",
+     "quote": "wakefield ha estado en contacto con richard burt un abogado del movimiento anti vacunas que quería demandar a las farmacéuticas y que financiaba buena parte de los trabajos del médico"
+    }
+   },
+   {
+    "name": "Jenny McCarthy",
+    "role": "Actriz y celebridad estadounidense que promovió el movimiento antivacunas en su país",
+    "evidence": {
+     "t": "03:34",
+     "quote": "en eeuu a este movimiento fue impulsado por algunos famosos como benny mccarthy y sin carrey eso aumentó la desconfianza de la gente en las vacunas"
+    }
+   },
+   {
+    "name": "Jim Carrey",
+    "role": "Actor estadounidense que impulsó públicamente posturas contrarias a las vacunas",
+    "evidence": {
+     "t": "03:34",
+     "quote": "en eeuu a este movimiento fue impulsado por algunos famosos como benny mccarthy y sin carrey eso aumentó la desconfianza de la gente en las vacunas"
+    }
+   },
+   {
+    "name": "Paula Urroz",
+    "role": "Diputada nacional argentina que presentó un proyecto de ley para que la vacunación dejara de ser obligatoria",
+    "evidence": {
+     "t": "07:37",
+     "quote": "en nuestro querido país argentinas la diputada paula urroz presentó un proyecto de ley para que la vacunación ya no sea obligatoria sino que sea opcional"
+    }
+   },
+   {
+    "name": "Chinda Brandolino",
+    "role": "Médica homeópata argentina promotora de posturas antivacunas y de la denominada Nueva Medicina Germánica",
+    "evidence": {
+     "t": "11:47",
+     "quote": "la doctora china brandolino una médica homeópata antivacunas que recomienda cosas como la santa medicina germánica"
+    }
+   },
+   {
+    "name": "Ryke Geerd Hamer",
+    "role": "Médico alemán inhabilitado, creador de la pseudoterapia llamada Nueva Medicina Germánica",
+    "evidence": {
+     "t": "12:17",
+     "quote": "esta medicina es una terapia eficaz inventada por right hammer a quien por cierto se le retiró la licencia médica en el 86"
+    }
+   },
+   {
+    "name": "Gisela Barreto",
+    "role": "Conductora de televisión argentina que difundió discursos en contra de las vacunas en medios de comunicación",
+    "evidence": {
+     "t": "14:54",
+     "quote": "otra militante de los antivacunas en nuestro país es dice la barrita las vacunas aparecen y no las muestran como algo que nos curan y no sanan en realidad son parte de nuestra muerte"
+    }
+   },
+   {
+    "name": "Eduardo Yahbes",
+    "role": "Médico pediatra y homeópata argentino opositor a la vacunación obligatoria",
+    "evidence": {
+     "t": "15:56",
+     "quote": "también hay más médicos en contra de las vacunas en nuestro país como eduardo el acv"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Teorías conspirativas",
+    "relation": "El autor retoma los conceptos sobre el origen y propagación del pensamiento conspirativo en internet tratados en un video previo para explicar el auge antivacunas.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "en el anterior vídeo donde hablamos de teorías conspirativas aclara que la idea del vídeo no debiera intentar desmentir una teoría conspirativa"
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma varios nombres propios: «género» por Edward Jenner, «benny mccarthy» por Jenny McCarthy, «sin carrey» por Jim Carrey, «brian der» por Brian Deer, «richard burt» por Richard Barr, «sal y sabin» por Jonas Salk y Albert Sabin, «china brandolino» por Chinda Brandolino, «right hammer» por Ryke Geerd Hamer, «dice la barrita» por Gisela Barreto y «eduardo el acv» por Eduardo Yahbes.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Donald Trump",
+    "context": "Presidente de los Estados Unidos citado por haber expresado posturas antivacunas durante la campaña de 2016."
+   },
+   {
+    "name": "Hillary Clinton",
+    "context": "Candidata presidencial estadounidense en 2016 mencionada al hablar de la campaña de Donald Trump."
+   },
+   {
+    "name": "Barack Obama",
+    "context": "Expresidente de los Estados Unidos mencionado como blanco de noticias falsas sobre su origen."
+   },
+   {
+    "name": "Edward Jenner",
+    "context": "Médico inglés desarrollador de la primera vacuna contra la viruela hace más de un siglo y medio."
+   },
+   {
+    "name": "Jonas Salk",
+    "context": "Científico desarrollador de la vacuna inyectable contra la poliomielitis en 1955."
+   },
+   {
+    "name": "Albert Sabin",
+    "context": "Científico desarrollador de la vacuna oral contra la poliomielitis en 1961."
+   },
+   {
+    "name": "Amalia Granata",
+    "context": "Figura pública argentina mencionada por haber compartido en redes una noticia falsa sobre componentes de las vacunas."
+   }
+  ]
+ }
+}

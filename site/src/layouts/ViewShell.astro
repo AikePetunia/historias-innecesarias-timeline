@@ -1,0 +1,33 @@
+---
+import Base from "./Base.astro";
+import ViewNav from "../components/ViewNav.astro";
+import Logo from "../components/Logo.astro";
+import Brand from "../components/Brand.astro";
+import ThemeToggle from "../components/ThemeToggle.astro";
+import "../styles/views.css";
+
+interface Props { title: string; description: string; current: string; jsonld?: object | object[]; noindex?: boolean; miniData?: string; zoom?: boolean }
+const { title, description, current, jsonld, noindex, miniData, zoom = false } = Astro.props;
+---
+<Base title={title} description={description} jsonld={jsonld} noindex={noindex}>
+  <div class="vshell">
+    <header class="vbar">
+      <a class="home" href="/" title="Línea del tiempo"><Logo height={30} /></a>
+      <ViewNav current={current} />
+      <ThemeToggle />
+    </header>
+    <main class="vmain"><slot /></main>
+  </div>
+  <Brand />
+  {zoom && (
+    <div class="vzoom" role="toolbar" aria-label="Zoom">
+      <button type="button" data-zoom="in" aria-label="Acercar">+</button>
+      <button type="button" data-zoom="out" aria-label="Alejar">−</button>
+      <button type="button" data-zoom="fit" aria-label="Ver todo">⤢</button>
+    </div>
+  )}
+  {miniData && <script type="application/json" id="mini" set:html={miniData} />}
+  <script>
+    import "../scripts/viewcard.ts";
+  </script>
+</Base>

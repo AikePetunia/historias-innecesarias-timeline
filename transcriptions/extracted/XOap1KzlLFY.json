@@ -1,0 +1,211 @@
+{
+ "meta": {
+  "video_id": "XOap1KzlLFY",
+  "video_title": "Historias Innecesarias: Tragedia del Lago Nyos",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "998f27a18e4f0af3",
+  "transcript_words": 3271,
+  "seconds": 33.2,
+  "cost_usd_list": 0.1796044,
+  "input_tokens": 60455,
+  "output_tokens": 3925,
+  "extracted_at": "2026-11-26T19:23:46"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Tragedia del lago Nyos",
+  "category": "catastrofe",
+  "summary": "En 1986, el lago Nyos, en el noroeste de Camerún, liberó de golpe una enorme cantidad de dióxido de carbono que se había acumulado durante décadas en el fondo. La nube invisible bajó por los valles y asfixió a más de 1700 personas y a miles de animales de las aldeas cercanas. El video explica el fenómeno de la erupción límnica, el aviso previo del lago Monoun, los tubos que se instalaron para sacar el gas y el riesgo que hoy existe en el lago Kivu.",
+  "start": {
+   "value": "1986-08-21",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:36",
+    "quote": "Al anochecer del 21 de agosto de 1986, las aldeas que rodeaban el lago vivían su rutina habitual."
+   }
+  },
+  "end": {
+   "value": "2019",
+   "precision": "año",
+   "evidence": {
+    "t": "15:17",
+    "quote": "para 2019, los científicos que monitoreaban el lago determinaron que la desgasificación había alcanzado un estado esencialmente estable."
+   }
+  },
+  "end_label": "desgasificación del lago declarada estable",
+  "places": [
+   {
+    "name": "Lago Nyos",
+    "region": "Región del Noroeste",
+    "country": "Camerún",
+    "main": true
+   },
+   {
+    "name": "Aldea de Nyos",
+    "region": "Región del Noroeste",
+    "country": "Camerún",
+    "main": false
+   },
+   {
+    "name": "Cha",
+    "region": "Región del Noroeste",
+    "country": "Camerún",
+    "main": false
+   },
+   {
+    "name": "Subum",
+    "region": "Región del Noroeste",
+    "country": "Camerún",
+    "main": false
+   },
+   {
+    "name": "Fang",
+    "region": "Región del Noroeste",
+    "country": "Camerún",
+    "main": false
+   },
+   {
+    "name": "Lago Monoun",
+    "region": "Región del Oeste",
+    "country": "Camerún",
+    "main": false
+   },
+   {
+    "name": "Lago Kivu",
+    "region": "Grandes Lagos Africanos",
+    "country": "República Democrática del Congo / Ruanda",
+    "main": false
+   },
+   {
+    "name": "Goma",
+    "region": "Kivu del Norte",
+    "country": "República Democrática del Congo",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Joseph Nkwain",
+    "role": "sobreviviente de la aldea de Nyos; despertó tras 36 horas y salió en moto a pedir ayuda",
+    "evidence": {
+     "t": "08:38",
+     "quote": "Joseph Nkwain fue uno de ellos. Cuando despertó después de 36 horas pensó que se trataba de un sueño."
+    }
+   },
+   {
+    "name": "Ephraim Che",
+    "role": "sobreviviente; perdió a gran parte de su familia y se hizo cargo de siete sobrinos huérfanos",
+    "evidence": {
+     "t": "09:08",
+     "quote": "Ephraim Che vivía en una zona ligeramente más elevada y si bien sobrevivió perdió a gran parte de su familia extendida."
+    }
+   },
+   {
+    "name": "Haraldur Sigurdsson",
+    "role": "vulcanólogo que encabezó la investigación del lago Monoun en 1984",
+    "evidence": {
+     "t": "05:05",
+     "quote": "un equipo de vulcanólogos franceses, liderado por Haraldur Sigurdsson, investigó el lago Monoun"
+    }
+   },
+   {
+    "name": "Captula Zar (nombre dudoso)",
+    "role": "director de salud del Ministerio de Salud Pública de Camerún; encabezó el equipo de rescate",
+    "evidence": {
+     "t": "10:11",
+     "quote": "estaba liderado por Captula Zar, entonces director de salud del Ministerio de Salud Pública."
+    }
+   },
+   {
+    "name": "Michel Halbwachs",
+    "role": "ingeniero y físico francés que ideó los tubos de desgasificación del lago",
+    "evidence": {
+     "t": "14:14",
+     "quote": "la solución la ideó un ingeniero y físico francés llamado Michel Halbwachs"
+    }
+   },
+   {
+    "name": "Gregory Tanyileke",
+    "role": "científico camerunés que diseñó con Halbwachs el sistema de desgasificación",
+    "evidence": {
+     "t": "14:14",
+     "quote": "junto con su colega camerunés Gregory Tanyileke."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "1746 personas y 3500 cabezas de ganado muertas",
+    "evidence": {
+     "t": "08:07",
+     "quote": "1746 personas y 3500 cabezas de ganado murieron esa noche"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Primer tubo de desgasificación instalado en 2001; dos más en 2011",
+    "evidence": {
+     "t": "15:17",
+     "quote": "El primer tubo de desgasificación se instaló en 2001. En 2011, el propio Albax y su equipo franco-camerunés instalaron dos tubos adicionales"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "En la aldea de Nyos sobrevivieron 4 de más de 800 habitantes",
+    "evidence": {
+     "t": "08:38",
+     "quote": "de una población de más de 800 personas sobrevivieron cuatro"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Erupción límnica del lago Monoun (1984)",
+    "relation": "Dos años antes, una liberación de CO2 en ese lago mató a 37 personas; fue la primera vez que se documentó el fenómeno y anticipó lo que pasaría en Nyos",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:05",
+     "quote": "Ya el 15 de agosto de 1984 se había producido un aviso."
+    }
+   },
+   {
+    "subject": "Lago Kivu y el riesgo de erupción límnica",
+    "relation": "Tiene el mismo problema de gas acumulado que Nyos pero a una escala mucho mayor, con unos 2 millones de personas viviendo en sus orillas",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:48",
+     "quote": "Hay un lago en África que tiene el mismo problema, pero es 2,000 veces más grande. Se llama Lago Kivu."
+    }
+   },
+   {
+    "subject": "Erupción del volcán Nyiragongo (2002)",
+    "relation": "Ese volcán, junto al lago Kivu, podría disparar allí una liberación de gas como la de Nyos; en 2002 destruyó parte de Goma",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:49",
+     "quote": "Hizo erupción en 2002, destruyendo parte de la ciudad de Goma y matando a más de 100 personas."
+    }
+   },
+   {
+    "subject": "Proyecto KivuWatt (Ruanda)",
+    "relation": "Extrae metano del lago Kivu para reducir el riesgo de una erupción límnica como la de Nyos, aunque algunos científicos creen que podría provocarla",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:19",
+     "quote": "Ruanda tiene un proyecto activo, el KivuWatt, que extrae metano del fondo del lago para generar electricidad."
+    }
+   }
+  ],
+  "doubts": "En el primer párrafo el subtitulado se comió el año (\"21 de agosto de entre las montañas\"); el año 1986 sale de [05:36]. La hora del evento no coincide: a las 00:00 dice cerca de las 9 de la noche y a las 05:36, 9:30. El video presenta a Haraldur Sigurdsson al frente de vulcanólogos \"franceses\", pero es islandés (dato propio, no del video). No pude identificar el nombre \"Captula Zar\", el director de salud que encabezó el rescate, y probablemente esté deformado por el subtitulado. \"Albax\" y \"Juande\" son errores de subtitulado de Halbwachs y Yaundé. La aldea \"Cam\" probablemente sea Kam. Las regiones administrativas de los lugares no las dice el video: las agregué yo. El video menciona al presidente de Camerún sin nombrarlo; Paul Biya se agregó por conocimiento propio. Los números de CO2 liberado varían según la fuente que cita el video: entre 100.000 y 300.000 toneladas, y hasta más de 1,5 millones.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Paul Biya",
+    "context": "presidente de Camerún en 1986; mandó el equipo de rescate (el video no lo nombra)"
+   }
+  ]
+ }
+}

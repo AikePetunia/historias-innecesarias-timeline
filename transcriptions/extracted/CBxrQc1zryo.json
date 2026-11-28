@@ -1,0 +1,196 @@
+{
+ "meta": {
+  "video_id": "CBxrQc1zryo",
+  "video_title": "Historias Innecesarias: Maria Soledad Morales y los hijos del poder",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "025f085cadba0186",
+  "transcript_words": 4127,
+  "seconds": 25.3,
+  "cost_usd_list": null,
+  "input_tokens": 8144,
+  "output_tokens": 3399,
+  "extracted_at": "2026-11-26T20:43:55"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El femicidio de María Soledad Morales",
+  "category": "crimen",
+  "summary": "En septiembre de 1990, la adolescente María Soledad Morales fue violada y asesinada en Catamarca tras una fiesta estudiantil. Las sospechas apuntaron rápidamente a allegados al poder político provincial, desatando masivas marchas de silencio que provocaron la intervención federal de la provincia y un histórico proceso judicial.",
+  "start": {
+   "value": "1990-09-07",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:33",
+    "quote": "El 7 de septiembre de 1990 el curso de Soledad había organizado una fiesta para juntar fondos destinados a pagar el viaje de egresados."
+   }
+  },
+  "end": {
+   "value": "1998-02",
+   "precision": "mes",
+   "evidence": {
+    "t": "22:47",
+    "quote": "En febrero de 1998, siete años después del crimen, hay un veredicto: condenan a Guillermo Luque a 21 años de prisión por violación seguida de muerte y a Tula a 9 años."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Catamarca",
+    "region": "Catamarca",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "María Soledad Morales",
+    "role": "víctima de violación y asesinato",
+    "evidence": {
+     "t": "02:01",
+     "quote": "En un barrio de Catamarca vivía María Soledad Morales, de 17 años, que iba al colegio del Carmen y San José donde cursaba el último año."
+    }
+   },
+   {
+    "name": "Luis Tula",
+    "role": "entregador de la víctima y condenado como partícipe secundario",
+    "evidence": {
+     "t": "23:18",
+     "quote": "Condenan a Guillermo Luque a 21 años de prisión por violación seguida de muerte y a Tula a 9 años como partícipe secundario de la violación."
+    }
+   },
+   {
+    "name": "Guillermo Luque",
+    "role": "condenado por violación seguida de muerte",
+    "evidence": {
+     "t": "23:18",
+     "quote": "Condenan a Guillermo Luque a 21 años de prisión por violación seguida de muerte y a Tula a 9 años como partícipe secundario."
+    }
+   },
+   {
+    "name": "Martha Pelloni",
+    "role": "rectora del colegio y organizadora de las marchas del silencio",
+    "evidence": {
+     "t": "07:08",
+     "quote": "Las compañeras de Soledad así como también la rectora de su colegio, la monja Martha Pelloni, se pusieron la lucha y el reclamo de justicia al hombro instaurando de esa manera un estilo de reclamo."
+    }
+   },
+   {
+    "name": "Ramón Saadi",
+    "role": "gobernador de Catamarca durante el crimen y la intervención federal",
+    "evidence": {
+     "t": "01:30",
+     "quote": "La provincia era gobernada por Ramón Saadi, hijo de Vicente Leónides Saadi, quienes se podría decir que prácticamente eran los dueños de Catamarca."
+    }
+   },
+   {
+    "name": "Ángel Luque",
+    "role": "diputado nacional y padre del principal acusado",
+    "evidence": {
+     "t": "12:29",
+     "quote": "Ángel Luque fue expulsado de la Cámara de Diputados luego de haberle dicho al diario Clarín en abril de 1991 que si su hijo hubiese matado a María Soledad el cuerpo no habría aparecido."
+    }
+   },
+   {
+    "name": "Ada Morales",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "25:21",
+     "quote": "Declararon tanto Ada como Elías, padres de Soledad, y se esperaban las declaraciones del exgobernador."
+    }
+   },
+   {
+    "name": "Elías Morales",
+    "role": "padre de la víctima",
+    "evidence": {
+     "t": "03:33",
+     "quote": "El cadáver estaba tan irreconocible que su padre solo pudo reconocerlo por una cicatriz de unos tres centímetros que Soledad tenía en la muñeca."
+    }
+   },
+   {
+    "name": "Juan Carlos Sampayo",
+    "role": "juez del primer tribunal cuyo accionar provocó la anulación del juicio",
+    "evidence": {
+     "t": "19:14",
+     "quote": "Las cámaras de televisión captaron a uno de los jueces, Juan Carlos Sampayo, simpatizante del gobierno de Saadi, haciéndole un gesto intentando convencer a la jueza Azar."
+    }
+   },
+   {
+    "name": "María Alejandra Azar",
+    "role": "jueza del primer tribunal del juicio oral",
+    "evidence": {
+     "t": "19:14",
+     "quote": "Haciéndole un gesto intentando convencer a la jueza Azar, también simpatizante de Saadi, de su respuesta."
+    }
+   },
+   {
+    "name": "Luis Prol",
+    "role": "interventor federal de Catamarca",
+    "evidence": {
+     "t": "11:58",
+     "quote": "El interventor federal designado es el doctor Luis Prol, quien procederá a elegir a los funcionarios que lo acompañarán en su gestión."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "El caso María Soledad (1993)",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Otra parte del archivo fue extraído de la película El caso María Soledad, dirigida por Héctor Olivera de 1993."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "El crimen de Ramoncito González (2006)",
+    "relation": "La hermana Martha Pelloni intervino y encabezó reclamos de justicia en Corrientes tras haber liderado las marchas por María Soledad.",
+    "self_reference": true,
+    "evidence": {
+     "t": "25:52",
+     "quote": "Fue trasladada a Goya, Corrientes, donde también se puso al frente de algunos casos muy significativos, incluso algunos ya mencionados en este canal como por ejemplo el caso Ramoncito."
+    }
+   },
+   {
+    "subject": "Caso Jimena Hernández y Nair Mostafá",
+    "relation": "Sus casos fueron banderas conjuntas en marchas de silencio y solidaridad a nivel nacional inspiradas por el caso María Soledad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:59",
+     "quote": "En este caso el nombre que aglutinaba no era solamente el de María Soledad Morales sino también el de Jimena Hernández y Nair Mostafá."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "Guillermo Luque y Luis Tula fueron condenados en 1998, aunque la causa por encubrimiento prescribió en 2005 sin condenas a los funcionarios implicados.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Saúl Menem",
+    "context": "Presidente de la Nación que decretó la intervención federal de los tres poderes de Catamarca."
+   },
+   {
+    "name": "Vicente Leónides Saadi",
+    "context": "Histórico dirigente y exgobernador de Catamarca, padre de Ramón Saadi."
+   },
+   {
+    "name": "Arnoldo Aníbal Castillo",
+    "context": "Gobernador electo de Catamarca en 1991 por el opositor Frente Cívico y Social."
+   },
+   {
+    "name": "Héctor Olivera",
+    "context": "Director de la película de 1993 sobre el caso."
+   },
+   {
+    "name": "Miguel Ángel Ferreyra",
+    "context": "Jefe de policía provincial al momento del crimen e investigado por irregularidades."
+   },
+   {
+    "name": "José Jalil",
+    "context": "Intendente de la ciudad de Catamarca cuyos sobrinos fueron señalados como sospechosos."
+   }
+  ]
+ }
+}

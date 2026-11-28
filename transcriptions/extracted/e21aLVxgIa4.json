@@ -1,0 +1,251 @@
+{
+ "meta": {
+  "video_id": "e21aLVxgIa4",
+  "video_title": "Historias Innecesarias: Caso Cabezas - Alfredo Yabran - HISTORIA COMPLETA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "117d639becd2a8d9",
+  "transcript_words": 6927,
+  "seconds": 36.5,
+  "cost_usd_list": null,
+  "input_tokens": 12790,
+  "output_tokens": 4710,
+  "extracted_at": "2026-11-26T20:35:18"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El asesinato de José Luis Cabezas y el caso Yabrán",
+  "category": "crimen",
+  "summary": "Tras fotografiar por primera vez al poderoso y elusivo empresario Alfredo Yabrán en Pinamar, el reportero gráfico José Luis Cabezas comenzó a sufrir seguimientos y amenazas. En enero de 1997 fue secuestrado, asesinado y calcinado en un crimen coordinado entre la policía bonaerense y una banda delictiva local que desató un terremoto político e institucional en Argentina.",
+  "start": {
+   "value": "1997-01-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "14:36",
+    "quote": "El 25 de enero, Óscar Andreani, un empresario telepostal, cumplía años... Aproximadamente a las 4:30 de la mañana, José Luis salió de la mansión de Andreani."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "35:18",
+    "quote": "Meses más tarde, todos los policías involucrados fueron a juicio oral por el crimen de cabezas... Todos fueron condenados a cadena perpetua."
+   }
+  },
+  "end_label": "juicio",
+  "places": [
+   {
+    "name": "Pinamar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "General Juan Madariaga",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Aldea San Antonio",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "José Luis Cabezas",
+    "role": "víctima, reportero gráfico de la revista Noticias",
+    "evidence": {
+     "t": "05:45",
+     "quote": "Y acá es cuando entra en escena el otro protagonista de esta historia, José Luis Cabezas."
+    }
+   },
+   {
+    "name": "Alfredo Yabrán",
+    "role": "empresario postal señalado como autor intelectual del crimen",
+    "evidence": {
+     "t": "35:18",
+     "quote": "Para la justicia, el crimen de José Luis se dio de la siguiente forma. Alfredo Yabrán había sido el autor intelectual del asesinato."
+    }
+   },
+   {
+    "name": "Domingo Cavallo",
+    "role": "ministro de Economía que denunció públicamente a Yabrán y sus empresas",
+    "evidence": {
+     "t": "01:03",
+     "quote": "el entonces ministro de Economía de la Presidencia de Carlos Menem, Domingo Cavallo, realizó denuncias públicas sobre diferentes empresarios vinculados a como él las llamó mafias del poder."
+    }
+   },
+   {
+    "name": "Gabriel Michi",
+    "role": "periodista de la revista Noticias y compañero de Cabezas",
+    "evidence": {
+     "t": "07:54",
+     "quote": "A inicios de 1996... a José Luis Cabezas y a su colega y amigo Gabriel Michi les tocó cubrir la temporada en Pinamar."
+    }
+   },
+   {
+    "name": "Gustavo Prellezo",
+    "role": "oficial de la policía bonaerense y autor material del crimen",
+    "evidence": {
+     "t": "25:27",
+     "quote": "decían haber participado del homicidio de cabezas bajo las órdenes de un policía, el oficial Gustavo Prellezo."
+    }
+   },
+   {
+    "name": "Gregorio Ríos",
+    "role": "jefe de seguridad de Alfredo Yabrán e instigador",
+    "evidence": {
+     "t": "35:18",
+     "quote": "Gregorio Ríos, su jefe de custodia, instigó al policía Gustavo Prellezo."
+    }
+   },
+   {
+    "name": "Horacio Braga",
+    "role": "integrante de la banda Los Horneros partícipe del asesinato",
+    "evidence": {
+     "t": "25:27",
+     "quote": "La banda completa que se encargó del crimen de cabezas estaba formada por Horacio Braga, Sergio Gustavo González, José Luis Auge y Héctor Retana."
+    }
+   },
+   {
+    "name": "José Luis Auge",
+    "role": "integrante de la banda Los Horneros partícipe del secuestro",
+    "evidence": {
+     "t": "25:27",
+     "quote": "Héctor Miguel Retana y Luis Auge, miembros de la banda delictiva Los Horneros, decían haber participado del homicidio."
+    }
+   },
+   {
+    "name": "Sergio Gustavo González",
+    "role": "integrante de la banda Los Horneros partícipe del secuestro",
+    "evidence": {
+     "t": "25:27",
+     "quote": "La banda completa que se encargó del crimen de cabezas estaba formada por Horacio Braga, Sergio Gustavo González, José Luis Auge y Héctor Retana."
+    }
+   },
+   {
+    "name": "Héctor Retana",
+    "role": "integrante de la banda Los Horneros que confesó el crimen",
+    "evidence": {
+     "t": "26:59",
+     "quote": "Al día siguiente, Héctor Retana contó con lujo y detalles cómo fue el paso a paso del crimen."
+    }
+   },
+   {
+    "name": "Alberto Gómez",
+    "role": "comisario de Pinamar acusado de liberar la zona del crimen",
+    "evidence": {
+     "t": "26:28",
+     "quote": "el jefe de la comisaría de Pinamar, Alberto Gómez, quien ignoró el llamado, había liberado la zona para que Prellezo y los horneros puedan llevar a cabo el crimen."
+    }
+   },
+   {
+    "name": "Sergio Camarata",
+    "role": "oficial de la policía bonaerense implicado en la logística",
+    "evidence": {
+     "t": "25:27",
+     "quote": "se relacionaban con policías asesinos o corruptos de la Bonaerense como Gustavo Prellezo, Sergio Camarata y Aníbal Luna."
+    }
+   },
+   {
+    "name": "Aníbal Luna",
+    "role": "oficial de la policía bonaerense implicado en el seguimiento a Cabezas",
+    "evidence": {
+     "t": "38:55",
+     "quote": "Aníbal Luna, el oficial de la policía bonaerense que participó en la inteligencia y el seguimiento del fotógrafo."
+    }
+   },
+   {
+    "name": "José Luis Macchi",
+    "role": "juez de Dolores a cargo de la instrucción de la causa",
+    "evidence": {
+     "t": "16:40",
+     "quote": "El juzgado de Dolores a cargo de José Luis Macchi y el comisario Víctor Fogelman se hicieron cargo de la investigación."
+    }
+   },
+   {
+    "name": "Víctor Fogelman",
+    "role": "director de investigaciones de la Policía Bonaerense a cargo del caso",
+    "evidence": {
+     "t": "20:15",
+     "quote": "Toda esa brigada actuaba por órdenes del mencionado comisario Víctor Fogelman, el director de investigaciones de la policía bonaerense."
+    }
+   },
+   {
+    "name": "Margarita Di Tullio",
+    "role": "imputada erróneamente en el inicio de la causa como desvío de la investigación",
+    "evidence": {
+     "t": "24:25",
+     "quote": "detuvieron a Margarita Di Tullio, también conocida como Pepita la pistolera. Estuvo presa un par de días junto a su banda Los Pepitos, acusados del crimen de Cabezas."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "La argentinidad al palo de Bersuit Vergarabat",
+    "evidence": {
+     "t": "39:57",
+     "quote": "En la canción La argentinidad al palo de Bersuit Vergarabat se puede escuchar a uno de los canillitas referirse al tema."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Vidas robadas (2008)",
+    "evidence": {
+     "t": "40:31",
+     "quote": "Seguro recordás que Astor Monserrat, el antagonista de la ficción Vidas Robadas emitida en 2008, tuvo un final muy similar al de Alfredo Yabrán."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso de la casa embrujada de General Madariaga (1993)",
+    "relation": "Fue instruido por el mismo juez, José Luis Macchi, a cargo de la causa Cabezas.",
+    "self_reference": true,
+    "evidence": {
+     "t": "16:40",
+     "quote": "Dato de color, el juez Macchi fue quien estuvo a cargo en el caso de la casa embrujada de General Madariaga en 1993. Te invito a ver el video sobre ese caso si aún no lo viste."
+    }
+   }
+  ],
+  "doubts": "El video menciona que el juicio oral dictó condenas a prisión perpetua y luego cita hechos del año 2000, pero no precisa el día ni mes exactos de la sentencia judicial de primera instancia.",
+  "status": "resuelto",
+  "status_note": "La justicia condenó a prisión perpetua a los policías y miembros de la banda como ejecutores e instigadores, mientras que el presunto autor intelectual, Alfredo Yabrán, se suicidó antes de ser llevado a juicio.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "presidente de la Nación durante los hechos"
+   },
+   {
+    "name": "Eduardo Duhalde",
+    "context": "gobernador de la provincia de Buenos Aires"
+   },
+   {
+    "name": "Elías Jassán",
+    "context": "ministro de Justicia que debió renunciar por sus llamadas telefónicas con Yabrán"
+   },
+   {
+    "name": "Oscar Andreani",
+    "context": "empresario postal en cuya fiesta de cumpleaños estuvo Cabezas antes de ser secuestrado"
+   },
+   {
+    "name": "Lalo Mir",
+    "context": "conductor y periodista que realizó un recordado monólogo televisivo homenajeando a Cabezas"
+   },
+   {
+    "name": "Andrés Calamaro",
+    "context": "músico que modificó una letra aludiendo al suicidio y mito de Yabrán"
+   },
+   {
+    "name": "Carlos Alberto Solari",
+    "context": "músico invitado en un recital de Andrés Calamaro donde aludieron al fantasma de Yabrán"
+   }
+  ]
+ }
+}

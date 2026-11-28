@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "video_id": "QY4Vn4PoUGs",
+  "video_title": "Howard Hughes: El hombre que ODIABA a los GERMENES",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7c199e39c34c4c3d",
+  "transcript_words": 1678,
+  "seconds": 29.8,
+  "cost_usd_list": null,
+  "input_tokens": 4955,
+  "output_tokens": 3484,
+  "extracted_at": "2026-11-26T20:49:53"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Howard Hughes y su fobia extrema a los gérmenes",
+  "category": "historia",
+  "summary": "Narra la vida del multimillonario, magnate aeronáutico y productor cinematográfico Howard Hughes. Con un enorme éxito financiero inicial, su trastorno obsesivo-compulsivo y miedo patológico a los gérmenes lo condujeron a un aislamiento total y a una severa decadencia física y mental hasta su muerte.",
+  "start": {
+   "value": "1927",
+   "precision": "año",
+   "evidence": {
+    "t": "01:30",
+    "quote": "En 1927 y con tan sólo 22 años produjo su primera película hermanos de armas."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "07:13",
+    "quote": "En ese año el 5 de abril para ser más precisos empezó a agonizar [...] lamentablemente falleció en el aire entre las nubes."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Las Vegas",
+    "region": "Nevada",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Hollywood",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Houston",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Acapulco",
+    "region": "Guerrero",
+    "country": "México",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Howard Hughes",
+    "role": "empresario, productor de cine y aviador",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Él era Howard Hughes. En el 1900 su padre había patentado un sistema para extraer petróleo."
+    }
+   },
+   {
+    "name": "Jean Peters",
+    "role": "actriz y segunda esposa de Howard Hughes",
+    "evidence": {
+     "t": "04:35",
+     "quote": "En 1957 se casa con James Peters y el código de vestimenta para el casamiento era ir vestido como si fueses a cazar un pato."
+    }
+   },
+   {
+    "name": "Jean Harlow",
+    "role": "actriz promovida por Howard Hughes",
+    "evidence": {
+     "t": "02:30",
+     "quote": "Desde esa productora promociona y descubre actrices y actores fantásticos y super importantes como por ejemplo Sen Harlow."
+    }
+   },
+   {
+    "name": "Jane Russell",
+    "role": "actriz promovida por Howard Hughes",
+    "evidence": {
+     "t": "02:30",
+     "quote": "O Jane Russell. Dato curioso o mejor dicho fetichista y obsesivo: Howard inventó una especie de sostén o sujetador para las actrices."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Hermanos de armas (1927)",
+    "evidence": {
+     "t": "01:30",
+     "quote": "En 1927 y con tan sólo 22 años produjo su primera película hermanos de armas."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Scarface (1932)",
+    "evidence": {
+     "t": "02:30",
+     "quote": "Incluso fue productor de Scarface, la del 32 por supuesto, no de la nueva."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "El aviador (2004)",
+    "evidence": {
+     "t": "08:15",
+     "quote": "En 2004 se estrenó la película El aviador donde Leo DiCaprio hace el papel de Howard."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El reconocimiento de voz transcribió 'James Peters' en vez de Jean Peters, 'Sen Harlow' en vez de Jean Harlow, y 'hilton' en lugar de la ciudad de Houston.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Leonardo DiCaprio",
+    "context": "actor que interpretó a Howard Hughes en la película El aviador"
+   }
+  ]
+ }
+}

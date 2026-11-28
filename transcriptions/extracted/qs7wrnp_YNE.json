@@ -1,0 +1,107 @@
+{
+ "meta": {
+  "video_id": "qs7wrnp_YNE",
+  "video_title": "CARLOS KAISER: El ¿FUTBOLISTA? profesional",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "dbe7c48cfd5a9a0a",
+  "transcript_words": 1305,
+  "seconds": 19.9,
+  "cost_usd_list": null,
+  "input_tokens": 4395,
+  "output_tokens": 2263,
+  "extracted_at": "2026-11-26T20:46:32"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Carlos Kaiser: la farsa del futbolista profesional",
+  "category": "curiosidad",
+  "summary": "Carlos Henrique Raposo soñaba con la vida de lujos y fama de los deportistas de élite sin saber jugar al fútbol. Valiéndose de carisma, amigos influyentes y constantes lesiones fingidas, logró pasar dos décadas contratado por diversos clubes profesionales de América y Europa.",
+  "start": {
+   "value": "1986",
+   "precision": "año",
+   "evidence": {
+    "t": "00:32",
+    "quote": "Y así es como en 1986 se encuentra en un barco con Mauricio Oliveira Anastácio, un jugador del Botafogo."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Río de Janeiro",
+    "region": "Río de Janeiro",
+    "country": "Brasil",
+    "main": true
+   },
+   {
+    "name": "Puebla",
+    "region": "Puebla",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "El Paso",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Ajaccio",
+    "region": "Córcega",
+    "country": "Francia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Henrique Raposo",
+    "role": "Falso futbolista profesional conocido como «el Kaiser»",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Este es Carlos Enrique Raposo, un tipo brasilero que quería tener una vida típica de famoso."
+    }
+   },
+   {
+    "name": "Mauricio Oliveira Anastácio",
+    "role": "Futbolista de Botafogo que facilitó el ingreso de Raposo al club",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Se encuentra en un barco con Mauricio Oliveira Anastácio, un jugador del Botafogo [...] le pregunta a Mauricio si podía meterlo en el equipo."
+    }
+   },
+   {
+    "name": "Carlos Enrique",
+    "role": "Futbolista argentino de Independiente por quien Raposo se hacía pasar mediante fotos",
+    "evidence": {
+     "t": "01:34",
+     "quote": "Efectivamente en esa foto es Carlos Enrique [...] un Carlos Enrique que de verdad jugaba al fútbol, un jugador argentino a quien le decían el Loco."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Independiente campeón de la Copa Libertadores (1984)",
+    "relation": "Raposo aprovechaba la reciente consagración internacional de Independiente para asegurar falsamente que había integrado ese plantel.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:03",
+     "quote": "Carlos tenía la coartada perfecta: él decía que jugó en Independiente, club al cual en ese año le había ido bastante, bastante bien y había ganado la Copa Libertadores."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente 'el banco' por el club Bangu y 'lajas yo' por el club francés Gazélec Ajaccio. La consagración de Independiente en la Copa Libertadores ocurrió en 1984, aunque el video la sitúa vagamente cerca de 1986.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

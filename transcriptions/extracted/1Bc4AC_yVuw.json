@@ -1,0 +1,135 @@
+{
+ "meta": {
+  "video_id": "1Bc4AC_yVuw",
+  "video_title": "Historias Innecesarias: Soldado Carrasco - El último COLIMBA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9608127b1e9072cb",
+  "transcript_words": 2142,
+  "seconds": 19.7,
+  "cost_usd_list": null,
+  "input_tokens": 5590,
+  "output_tokens": 2584,
+  "extracted_at": "2026-11-26T20:38:45"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso del soldado Omar Carrasco",
+  "category": "crimen",
+  "summary": "Omar Carrasco se incorporó al Ejército Argentino para cumplir el servicio militar obligatorio en Zapala y a los pocos días fue brutalmente golpeado por superiores y compañeros. Tras semanas de ocultamiento oficial de su cuerpo y falsas acusaciones de deserción, el crimen desató un escándalo nacional que derivó en la abolición del servicio militar en el país.",
+  "start": {
+   "value": "1994-03-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:33",
+    "quote": "el 3 de marzo de 1994 por la mañana con 19 años de edad carrasco preparó su bolso y fue llevado por su padre rumbo al grupo de artillería 161 de zapala"
+   }
+  },
+  "end": {
+   "value": "2005-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "11:16",
+    "quote": "en junio de 2005 la causa por encubrimiento que podía derivar en condenas a los altos cargos militares prescribió"
+   }
+  },
+  "end_label": "prescripción de la causa por encubrimiento",
+  "places": [
+   {
+    "name": "Zapala (Grupo de Artillería 161)",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cutral Có",
+    "region": "Neuquén",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Omar Octavio Carrasco",
+    "role": "víctima, soldado conscripto",
+    "evidence": {
+     "t": "02:02",
+     "quote": "omar octavio y era llamado el servicio militar obligatorio omar vivía en cutral có en neuquén"
+    }
+   },
+   {
+    "name": "Ignacio Canevaro",
+    "role": "subteniente del Ejército condenado por la golpiza y muerte",
+    "evidence": {
+     "t": "04:05",
+     "quote": "lo cierto es que el subteniente canevaro le dio unos primeros golpes luego le dijo a los soldados christian suárez y víctor salazar que continuaran"
+    }
+   },
+   {
+    "name": "Cristian Suárez",
+    "role": "soldado conscripto condenado por golpear a Carrasco",
+    "evidence": {
+     "t": "04:05",
+     "quote": "luego le dijo a los soldados christian suárez y víctor salazar que continuaran"
+    }
+   },
+   {
+    "name": "Víctor Salazar",
+    "role": "soldado conscripto condenado por golpear a Carrasco",
+    "evidence": {
+     "t": "04:05",
+     "quote": "luego le dijo a los soldados christian suárez y víctor salazar que continuaran"
+    }
+   },
+   {
+    "name": "Francisco Carrasco",
+    "role": "padre de la víctima que denunció su desaparición",
+    "evidence": {
+     "t": "05:06",
+     "quote": "dos días después francisco carrasco decide denunciar la desaparición de su hijo"
+    }
+   },
+   {
+    "name": "Rodolfo Correa Belisle",
+    "role": "excapitán del Ejército que halló el cuerpo y declaró sobre el encubrimiento",
+    "evidence": {
+     "t": "06:37",
+     "quote": "rodolfo correa bélisle un ex capitán del ejército a quien se le encargó hacer el rastrillaje encontró el cadáver"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Libro publicado por Ignacio Canevaro tras salir en libertad",
+    "evidence": {
+     "t": "11:16",
+     "quote": "cuando canevaro salió en libertad escribió un libro donde acusaba a los médicos militares del hospital de ser los asesinos de omar carrasco"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtítulo transcribe 'omar octavio y era llamado' omitiendo el apellido Carrasco al inicio. El nombre de pila del subteniente Canevaro (Ignacio) no se menciona explícitamente en el relato sonoro, donde figura solo por su grado y apellido.",
+  "status": "resuelto",
+  "status_note": "En 1996 fueron condenados el subteniente Canevaro y dos conscriptos por la muerte, aunque en 2005 la causa secundaria contra altos mandos militares por encubrimiento prescribió.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Saúl Menem",
+    "context": "presidente argentino que derogó el servicio militar obligatorio mediante decreto en 1994"
+   },
+   {
+    "name": "Pablo Riccheri",
+    "context": "ministro de Guerra que impulsó la ley del servicio militar obligatorio en 1901"
+   },
+   {
+    "name": "Julio Argentino Roca",
+    "context": "presidente argentino bajo cuyo mandato se instauró el servicio militar obligatorio en 1901"
+   },
+   {
+    "name": "Sebastiana Carrasco",
+    "context": "madre de Omar Carrasco que acudió al cuartel buscando a su hijo"
+   }
+  ]
+ }
+}

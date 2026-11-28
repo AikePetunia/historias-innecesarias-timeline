@@ -1,0 +1,148 @@
+{
+ "meta": {
+  "video_id": "MYzrQBHe07I",
+  "video_title": "Historias Innecesarias: La Clota Lanzetta - El Rey de la Noche",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e6d726334feb58be",
+  "transcript_words": 1600,
+  "seconds": 17.4,
+  "cost_usd_list": null,
+  "input_tokens": 4893,
+  "output_tokens": 2236,
+  "extracted_at": "2026-11-26T20:37:09"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El asesinato de Clota Lanzetta",
+  "category": "crimen",
+  "summary": "Claudio «Clota» Lanzetta, emblemático relacionista público de la noche porteña de los años noventa, coordinó un encuentro en su departamento junto a un amigo y dos conocidos recientes. La cita derivó en una violenta entradera en la que Lanzetta fue maniatado y asesinado de un disparo en la cabeza al no recordar la clave de su tarjeta.",
+  "start": {
+   "value": "2001-10-28",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:38",
+    "quote": "Sin embargo, entre el sábado 27 de octubre de 2001 y las primeras horas del 28 todo cambiaría."
+   }
+  },
+  "end": {
+   "value": "2003-03-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:46",
+    "quote": "Años después, el 26 de marzo de 2003, los tres acusados [...] fueron condenados a entre 10 y 15 años de prisión."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Recoleta",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Las Cañitas",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "General Pacheco",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Claudio «Clota» Lanzetta",
+    "role": "víctima del asalto y asesinato; relacionista público y empresario de la noche",
+    "evidence": {
+     "t": "01:03",
+     "quote": "Otro empresario conocido de la noche y también amigo de Poli Armentano, Claudio Óscar Lanzetta, más conocido como la Clota Lanzetta."
+    }
+   },
+   {
+    "name": "Guga Pereyra",
+    "role": "amigo de Lanzetta, presente durante la cena y testigo del asalto",
+    "evidence": {
+     "t": "06:38",
+     "quote": "La Clota por su parte decidió invitar a uno de sus mejores amigos, Guga Pereyra."
+    }
+   },
+   {
+    "name": "Marcos Araujo",
+    "role": "condenado por el crimen",
+    "evidence": {
+     "t": "10:46",
+     "quote": "Los tres acusados, Marcos Araujo, Matías Elorza y Esteban Suárez, fueron condenados a entre 10 y 15 años de prisión."
+    }
+   },
+   {
+    "name": "Matías Elorza",
+    "role": "condenado por el crimen",
+    "evidence": {
+     "t": "10:46",
+     "quote": "Los tres acusados, Marcos Araujo, Matías Elorza y Esteban Suárez, fueron condenados a entre 10 y 15 años de prisión."
+    }
+   },
+   {
+    "name": "Esteban Suárez",
+    "role": "condenado por el crimen",
+    "evidence": {
+     "t": "10:46",
+     "quote": "Los tres acusados, Marcos Araujo, Matías Elorza y Esteban Suárez, fueron condenados a entre 10 y 15 años de prisión."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "La modelo (1997)",
+    "evidence": {
+     "t": "04:05",
+     "quote": "En 1997 lanzó «La modelo» y años después el videoclip oficial."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Asesinato de Poli Armentano (1994)",
+    "relation": "Armentano era amigo de Lanzetta y el otro gran referente de la noche porteña de los años noventa.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:03",
+     "quote": "Uno de esos reyes de la noche era, por ejemplo, Poli Armentano, quien fue asesinado se cree por un sicario [...] Si no viste el video que tengo publicado sobre su caso, te invito a verlo."
+    }
+   },
+   {
+    "subject": "Muerte de Carlos Menem Jr. (1995)",
+    "relation": "Menem Jr. era amigo de Lanzetta y frecuentaba los eventos de la noche porteña.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:34",
+     "quote": "Es más, la Clota era amigo del hijo del presidente Carlos Menem, Carlos Menem Junior, muerto en extrañas circunstancias en 1995 [...] también te invito a ver ese video si no lo viste."
+    }
+   }
+  ],
+  "doubts": "El subtitulado escribe «Lanceta» en lugar del apellido real «Lanzetta».",
+  "status": "resuelto",
+  "status_note": "Tres de los acusados fueron condenados en marzo de 2003 a penas de entre 10 y 15 años de prisión.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Menem",
+    "context": "Presidente argentino en los años noventa cuyo hijo era allegado a Lanzetta."
+   },
+   {
+    "name": "DJ Dero",
+    "context": "DJ y productor con quien Lanzetta grabó música electrónica a fines de los noventa."
+   },
+   {
+    "name": "Pappo",
+    "context": "Músico mencionado por su recordado cruce televisivo con DJ Dero sobre tocar instrumentos o pasar discos."
+   }
+  ]
+ }
+}

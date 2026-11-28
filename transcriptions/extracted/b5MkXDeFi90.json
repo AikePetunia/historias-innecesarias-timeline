@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "video_id": "b5MkXDeFi90",
+  "video_title": "Historias Innecesarias: Explosión Monte Grande - ¿OVNI, horno o meteorito?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "175579583e043567",
+  "transcript_words": 2784,
+  "seconds": 25.7,
+  "cost_usd_list": null,
+  "input_tokens": 6403,
+  "output_tokens": 3224,
+  "extracted_at": "2026-11-26T20:18:53"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Explosión de Monte Grande",
+  "category": "catastrofe",
+  "summary": "Una violenta explosión destruye varias viviendas y un comercio en Monte Grande, provocando la muerte de una vecina y dejando múltiples heridos. Ante la versión oficial de un accidente por una garrafa o un horno pizzero, surgen testimonios y sospechas que alimentan teorías sobre la caída de un meteorito o un ovni.",
+  "start": {
+   "value": "2011-09-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "26 de septiembre de 2011 2:10 de la madrugada montegrande Argentina una explosión de proporciones inimaginables sacudió el barrio El saizar"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "16:14",
+    "quote": "la causa judicial quedó estancada y las preguntas sin respuesta"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Monte Grande",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Silvia Espinosa",
+    "role": "víctima fatal de la explosión",
+    "evidence": {
+     "t": "01:02",
+     "quote": "La víctima fatal fue cicada como Silvia Espinosa de 43 años. La estructura de la casa se le vino encima mientras dormía."
+    }
+   },
+   {
+    "name": "Ricardo Casal",
+    "role": "ministro de Justicia y Seguridad de la provincia de Buenos Aires",
+    "evidence": {
+     "t": "04:37",
+     "quote": "Ricardo Casal, el ministro de justicia y seguridad de Buenos Aires por aquellos años, también habló con la prensa."
+    }
+   },
+   {
+    "name": "Andrea Pérez Simondini",
+    "role": "ufóloga, presidenta de la Comisión de Estudio del Fenómeno OVNI de la República Argentina (CEFORA)",
+    "evidence": {
+     "t": "06:09",
+     "quote": "Andrea Pérez Simondini, presidenta de la comisión de estudio del fenómeno ovni de la República Argentina, llegó al lugar alrededor de las 7:30 de la mañana."
+    }
+   },
+   {
+    "name": "Adrián Nicala",
+    "role": "ufólogo de Testimonio OVNI",
+    "evidence": {
+     "t": "05:07",
+     "quote": "Adrián Nicala de Testimonio OVNI declaró: no se trata de una explosión común sino de algo muy fuera de lo normal con un halo naranja."
+    }
+   },
+   {
+    "name": "Fernando Gray",
+    "role": "intendente del partido de Esteban Echeverría",
+    "evidence": {
+     "t": "09:46",
+     "quote": "un encuentro con el intendente Fernando Gray, quien supuestamente les dijo: ustedes nunca van a saber lo que pasó acá."
+    }
+   },
+   {
+    "name": "Luis Burgos",
+    "role": "ufólogo consultado por los medios",
+    "evidence": {
+     "t": "10:17",
+     "quote": "incluyendo al ufólogo Luis Burgos, quien comentó sarcásticamente: el horno pizzero es el ratón hocicudo de Monte Grande."
+    }
+   },
+   {
+    "name": "Fabián Orlando",
+    "role": "propietario de una de las casas destruidas",
+    "evidence": {
+     "t": "14:43",
+     "quote": "El dueño de la vivienda que dijo que sus garrafas estaban intactas, Fabián Orlando, nunca más volvió a ser visto."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Mutilaciones de ganado en Argentina (2002)",
+    "relation": "Se compara la hipótesis oficial del horno pizzero con la desacreditada atribución biológica al ratón hocicudo en el caso de mutilación de vacas en 2002.",
+    "self_reference": true,
+    "evidence": {
+     "t": "10:17",
+     "quote": "el horno picero es el ratón hocicudo de Monte Grande haciendo referencia a la explicación que se encontró para las mutilaciones de ganado ocurridas en 2002 tema que que ya fue tratado en otro video"
+    }
+   }
+  ],
+  "doubts": "En los minutos 09:16 y 13:12 el subtitulado parece truncar o deformar el nombre de un investigador ufológico ('de investigación ovni Aurora' / 'warc'). En el minuto 00:00 'El saizar' corresponde al barrio El Zaizar y 'Luis bernet' a la avenida Luis Vernet.",
+  "status": "sin_resolver",
+  "status_note": "La causa judicial quedó estancada sin esclarecer de forma concluyente el origen del siniestro ni despejar las contradicciones entre la versión oficial y los testigos.",
+  "mentioned_people": []
+ }
+}

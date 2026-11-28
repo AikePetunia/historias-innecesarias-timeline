@@ -1,0 +1,47 @@
+{
+ "meta": {
+  "video_id": "InKt1AFhkL0",
+  "video_title": "La AVISPA que convierte CUCARACHAS en ZOMBIES",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0e09750551bcc967",
+  "transcript_words": 344,
+  "seconds": 6.0,
+  "cost_usd_list": null,
+  "input_tokens": 3234,
+  "output_tokens": 527,
+  "extracted_at": "2026-11-26T20:54:40"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El ciclo reproductivo de la avispa esmeralda",
+  "category": "ciencia",
+  "summary": "Explicación biológica sobre el comportamiento parasitoide de la avispa esmeralda. El insecto inocula un veneno en el cerebro de las cucarachas que anula su voluntad, transformándolas en huéspedes vivos para alimentar a su larva.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "esta es la avispa de esmeralda y tiene una relación bastante particular con las cucarachas"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "01:33",
+    "quote": "sale del nido y va en búsqueda de otra cucaracha para continuar este ciclo bastante tenebroso"
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

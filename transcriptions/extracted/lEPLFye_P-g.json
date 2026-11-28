@@ -1,0 +1,207 @@
+{
+ "meta": {
+  "video_id": "lEPLFye_P-g",
+  "video_title": "Historias Innecesarias: Los Hermanos Menendez",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "79b782223a1b7989",
+  "transcript_words": 2983,
+  "seconds": 24.8,
+  "cost_usd_list": null,
+  "input_tokens": 6600,
+  "output_tokens": 3298,
+  "extracted_at": "2026-11-26T20:50:01"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los hermanos Menéndez",
+  "category": "crimen",
+  "summary": "En agosto de 1989, los hermanos Lyle y Erik Menéndez asesinaron a escopetazos a sus padres en su lujosa mansión de Beverly Hills. Tras meses de gastos extravagantes y una confesión ante su terapeuta, fueron detenidos y enfrentaron un mediático juicio donde alegaron haber sufrido años de abusos sexuales y maltrato.",
+  "start": {
+   "value": "1989-08-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:33",
+    "quote": "En la tarde del 20 de agosto de 1989, José y Kitty decidieron pasar el día viendo películas en su casa."
+   }
+  },
+  "end": {
+   "value": "1996-03-17",
+   "precision": "dia",
+   "evidence": {
+    "t": "09:19",
+    "quote": "pero recién el 17 de marzo de 1996, con un tercer y último jurado, se encontró a los hermanos culpables."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Beverly Hills",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Nueva Jersey",
+    "region": "Nueva Jersey",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "San Diego",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Lyle Menéndez",
+    "role": "hijo mayor del matrimonio y coautor de los asesinatos",
+    "evidence": {
+     "t": "01:03",
+     "quote": "tuvieron dos hijos, Lyle y Erik, quienes se llevaban 3 años de diferencia."
+    }
+   },
+   {
+    "name": "Erik Menéndez",
+    "role": "hijo menor del matrimonio y coautor de los asesinatos",
+    "evidence": {
+     "t": "01:03",
+     "quote": "tuvieron dos hijos, Lyle y Erik, quienes se llevaban 3 años de diferencia."
+    }
+   },
+   {
+    "name": "José Enrique Menéndez",
+    "role": "padre de los hermanos y víctima de homicidio",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Cuba, año 1960. Los padres de José Enrique Menéndez deciden mandar a su hijo de 16 años a Estados Unidos."
+    }
+   },
+   {
+    "name": "Mary Louise «Kitty» Menéndez",
+    "role": "madre de los hermanos y víctima de homicidio",
+    "evidence": {
+     "t": "00:31",
+     "quote": "se casó con Mary Louise, a quien le decían Kitty, y tuvieron dos hijos."
+    }
+   },
+   {
+    "name": "Jerome Oziel",
+    "role": "psicólogo de Erik Menéndez que grabó su confesión",
+    "evidence": {
+     "t": "07:06",
+     "quote": "durante ese lapso ambos hermanos fueron a sesiones de terapia con Jerome Oziel y esas sesiones iban a cambiar el rumbo de esta historia."
+    }
+   },
+   {
+    "name": "Andy Cano",
+    "role": "primo de los hermanos y testigo del juicio sobre los abusos",
+    "evidence": {
+     "t": "15:41",
+     "quote": "El primo de los Menéndez, Andy Cano, fue un testigo clave en los juicios. Él dijo que Erik a los 12 años le había confesado que su padre había abusado sexualmente de él."
+    }
+   },
+   {
+    "name": "Marcy Eisenberg",
+    "role": "secretaria de José Menéndez",
+    "evidence": {
+     "t": "05:03",
+     "quote": "sentado al lado de la secretaria de su padre, Marcy Eisenberg, le mostró sus mocasines."
+    }
+   },
+   {
+    "name": "Anna Eriksson",
+    "role": "primera esposa de Lyle Menéndez en prisión",
+    "evidence": {
+     "t": "18:38",
+     "quote": "Su primera esposa fue una exmodelo llamada Anna Eriksson."
+    }
+   },
+   {
+    "name": "Rebecca Sneed",
+    "role": "segunda esposa de Lyle Menéndez en prisión",
+    "evidence": {
+     "t": "18:38",
+     "quote": "y la segunda una abogada editora de revistas llamada Rebeca Snit."
+    }
+   },
+   {
+    "name": "Tammi Saccoman",
+    "role": "esposa de Erik Menéndez en prisión",
+    "evidence": {
+     "t": "18:38",
+     "quote": "Erik por su lado se casó con Tammy Sackman, una mujer con la que había intercambiado cartas durante 6 años."
+    }
+   },
+   {
+    "name": "Stephen Zerance",
+    "role": "escritor que halló a los hermanos en la tribuna de una tarjeta de la NBA",
+    "evidence": {
+     "t": "19:40",
+     "quote": "Stephen Serans, un escritor, decidió investigar en 2019 sobre esa parte de la historia."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Law & Order True Crime: The Menendez Murders (NBC, 2017)",
+    "evidence": {
+     "t": "18:38",
+     "quote": "una miniserie de 8 horas en la NBC."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Menendez: Blood Brothers (Lifetime, 2017)",
+    "evidence": {
+     "t": "18:38",
+     "quote": "una película en la cadena Lifetime."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Truth and Lies: The Menéndez Brothers (ABC, 2017)",
+    "evidence": {
+     "t": "18:38",
+     "quote": "Solo en 2017 se hizo un documental de 2 horas."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Carlos Robledo Puch",
+    "relation": "Se lo compara por el fenómeno mediático de criminales que reciben cartas de admiradoras estando presos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:07",
+     "quote": "como vimos pasar en otros criminales, de Charles Manson hasta Robledo Puch, comenzaron a tener muchas admiradoras."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'stepen serans' por Stephen Zerance, 'Rebeca snit' por Rebecca Sneed y 'Tammy sackman' por Tammi Saccoman.",
+  "status": "resuelto",
+  "status_note": "Ambos hermanos fueron condenados a cadena perpetua sin posibilidad de libertad condicional por el doble parricidio.",
+  "mentioned_people": [
+   {
+    "name": "Tim Burton",
+    "context": "Director de la película Batman que los hermanos fueron a ver al cine como coartada."
+   },
+   {
+    "name": "Elton John",
+    "context": "Músico británico que había vivido anteriormente en la mansión de Elm Drive."
+   },
+   {
+    "name": "Mark Jackson",
+    "context": "Jugador de los New York Knicks en cuyo cromo coleccionable aparecen de fondo los hermanos Menéndez."
+   },
+   {
+    "name": "Charles Manson",
+    "context": "Criminal mencionado por la fascinación y cartas de admiradoras recibidas en prisión."
+   }
+  ]
+ }
+}

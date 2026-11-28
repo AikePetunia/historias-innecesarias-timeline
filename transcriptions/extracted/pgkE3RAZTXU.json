@@ -1,0 +1,121 @@
+{
+ "meta": {
+  "video_id": "pgkE3RAZTXU",
+  "video_title": "Historias Innecesarias: El PACTO de Lilly Sullos",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7459a9e542c158fe",
+  "transcript_words": 3275,
+  "seconds": 21.4,
+  "cost_usd_list": null,
+  "input_tokens": 6949,
+  "output_tokens": 2523,
+  "extracted_at": "2026-11-26T20:31:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El pacto de Lilly Sullos",
+  "category": "crimen",
+  "summary": "La célebre astróloga Lilly Sullos y su hermano Luis fueron hallados muertos por impactos de bala en su vivienda de La Lucila. Un correo electrónico que Luis envió a una amiga antes de las detonaciones detalló la decisión de evitarle una vida de sufrimiento a su hermana tras un grave deterioro de salud. Las pericias policiales concluyeron que se trató de un homicidio seguido de suicidio acordado entre ambos.",
+  "start": {
+   "value": "2013-09-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "14:23",
+    "quote": "Y así fue como el domingo 15 de septiembre de 2013, entre las 9 y las 11 de la mañana, se escucharon dos detonaciones en la casa."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "17:29",
+    "quote": "La policía descartó la posibilidad de un hecho de inseguridad y se reforzó la hipótesis de un homicidio seguido de suicidio probablemente originado de un acuerdo entre los hermanos."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "La Lucila, Vicente López",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Banfield",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Budapest",
+    "region": "Budapest",
+    "country": "Hungría",
+    "main": false
+   },
+   {
+    "name": "El Remanso, Exaltación de la Cruz",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Lilly Sullos",
+    "role": "Astróloga mediática y víctima del hecho",
+    "evidence": {
+     "t": "00:32",
+     "quote": "Su verdadero nombre era Lenke Süllös y nació en Budapest, la capital de Hungría, el 27 de septiembre de 1928."
+    }
+   },
+   {
+    "name": "Luis Sullos",
+    "role": "Hermano y colaborador de Lilly Sullos, autor de los disparos y suicida",
+    "evidence": {
+     "t": "17:29",
+     "quote": "Luis tenía pólvora en sus manos, lo que llevó a los investigadores: primero ejecutó a su hermana y después se quitó la vida."
+    }
+   },
+   {
+    "name": "Anikó Szabó",
+    "role": "Amiga íntima de los hermanos Sullos y destinataria del correo de despedida",
+    "evidence": {
+     "t": "14:23",
+     "quote": "Anikó Szabó, amiga de Lilly y quien no pasaba más de dos días sin hablar con ella, iba a ir a tomar el té con los hermanos pero antes de salir revisó su casilla de correo."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Libro astrológico del amor",
+    "evidence": {
+     "t": "05:06",
+     "quote": "Más tarde llegaría su primer libro titulado Libro astrológico del amor, que llegó a publicarse en cinco ediciones diferentes."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Eutanasia",
+    "relation": "Se vincula el pacto de muerte de Lilly y Luis Sullos con el debate sobre el derecho a la eutanasia y la muerte digna.",
+    "self_reference": true,
+    "evidence": {
+     "t": "13:22",
+     "quote": "Si vieron el video de este canal sobre la eutanasia se imaginarán lo complejo de esa decisión."
+    }
+   }
+  ],
+  "doubts": "En 17:29 el subtitulado automático dice 'la hija de la astróloga Liliana', pero en 18:30 se afirma que 'ninguno de ellos tenía hijos'; históricamente se trataba de su ahijada Liliana Chelli.",
+  "status": "resuelto",
+  "status_note": "Las pericias determinaron que Luis Sullos disparó contra su hermana en el marco de un pacto suicida y luego se quitó la vida.",
+  "mentioned_people": [
+   {
+    "name": "Fabio Zerpa",
+    "context": "Parapsicólogo y ufólogo que aseguraba que los hermanos Sullos eran de origen extraterrestre."
+   }
+  ]
+ }
+}

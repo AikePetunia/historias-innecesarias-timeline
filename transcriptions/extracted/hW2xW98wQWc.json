@@ -1,0 +1,94 @@
+{
+ "meta": {
+  "video_id": "hW2xW98wQWc",
+  "video_title": "Historias Innecesarias: Ley de Etiquetado - ¿Que comemos?",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "22668896e4b84677",
+  "transcript_words": 3518,
+  "seconds": 21.3,
+  "cost_usd_list": null,
+  "input_tokens": 7223,
+  "output_tokens": 2492,
+  "extracted_at": "2026-11-26T20:39:06"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Ley de etiquetado frontal y alimentos ultraprocesados",
+  "category": "politica",
+  "summary": "Analiza la composición de los alimentos ultraprocesados y cómo la industria alimentaria replica tácticas de la tabacalera para fomentar el consumo excesivo de azúcares y grasas. Explica los distintos sistemas de advertencia nutricional y el debate por la implementación de la ley de sellos negros en Argentina.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "sean todos bienvenidos a una nueva edición de historias innecesarias cómo les va de más está decir que soy el menos indicado para hacer este vídeo"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "20:40",
+    "quote": "cualquier novedad en torno a la ley de etiquetado le estar actualizando en la caja de comentarios ya que es un tema bastante actual al momento de la publicación"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Chile",
+    "region": "",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Fredrick Stare",
+    "role": "nutricionista estadounidense cooptado por la industria azucarera en los años 70",
+    "evidence": {
+     "t": "10:53",
+     "quote": "la industria comenzó a presionar o mejor dicho a pagar a nutricionistas como frederick esther para que diga que el azúcar era un alimento seguro y barato"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Lobby y manipulación científica de las empresas tabacaleras",
+    "relation": "Se utiliza como precedente histórico para explicar cómo la industria del azúcar financió investigaciones sesgadas para ocultar riesgos a la salud pública.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:22",
+     "quote": "cuando se descubrió que este producto muy consumido generaba graves daños en la salud la industria financiero estudios sin veracidad científica para intentar manipular la ciencia"
+    }
+   },
+   {
+    "subject": "Ley de etiquetado de alimentos de Chile (2016)",
+    "relation": "Se toma como antecedente regional para demostrar la efectividad del sistema de sellos negros en la reducción de compra de bebidas azucaradas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "18:07",
+     "quote": "en el país vecino chile donde la ley de etiquetado comenzó a implementarse en 2016 hay un estudio reveló que entre 2015 y 2017 hubo una reducción de un 23 por ciento"
+    }
+   }
+  ],
+  "doubts": "El subtitulado transcribe erróneamente 'frederick esther' en referencia a Fredrick Stare, conocido nutricionista de la Universidad de Harvard vinculado al financiamiento de la Sugar Research Foundation en los años 70.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

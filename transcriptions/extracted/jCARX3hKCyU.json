@@ -1,0 +1,194 @@
+{
+ "meta": {
+  "video_id": "jCARX3hKCyU",
+  "video_title": "Historias Innecesarias: La HIENA HUMANA - Roberto Carmona",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8fade4c22e53e6e4",
+  "transcript_words": 8682,
+  "seconds": 41.3,
+  "cost_usd_list": null,
+  "input_tokens": 15134,
+  "output_tokens": 5432,
+  "extracted_at": "2026-11-26T20:23:17"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La Hiena Humana: Roberto Carmona",
+  "category": "crimen",
+  "summary": "La trayectoria criminal de Roberto Carmona abarca múltiples homicidios desde la década de 1980, tanto en libertad como dentro de distintas prisiones. Durante una polémica salida transitoria en diciembre de 2022, escapó de la custodia penitenciaria y asesinó a un taxista en Córdoba, hecho que derivó en su tercera condena a prisión perpetua.",
+  "start": {
+   "value": "1986-01-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:02",
+    "quote": "Ahí el 15 de enero de 1986, día que cumpliría 24 años y a tan solo 11 días de salir de la cárcel, Carmona comenzó a matar."
+   }
+  },
+  "end": {
+   "value": "2024-05-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "40:01",
+    "quote": "Finalmente, el 18 de mayo de 2024 se conoció la sentencia Cadena Perpetua, la tercera en su prontuario y su novena condena en total."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Villa Carlos Paz",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Toledo",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Presidencia Roque Sáenz Peña",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "General Pacheco",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Roberto José Carmona",
+    "role": "asesino múltiple condenado por cuatro homicidios",
+    "evidence": {
+     "t": "00:00",
+     "quote": "uno de los asesinos más peligrosos del país se subía a un taxi y se preparaba para cometer su cuarto homicidio."
+    }
+   },
+   {
+    "name": "Gabriela Ceppi",
+    "role": "primera víctima de secuestro y asesinato de Carmona en 1986",
+    "evidence": {
+     "t": "02:02",
+     "quote": "A bordo iban Gabriela Sepi, una joven de 16 años e hija de un conocido perito odontólogo y dos amigos."
+    }
+   },
+   {
+    "name": "Jesús Javier Bocalón",
+    "role": "taxista asesinado por Carmona durante su fuga en Córdoba",
+    "evidence": {
+     "t": "24:33",
+     "quote": "En paralelo, Jesús Javier Bocalón aprovecha el entretiempo del partido que ya iba 2 a 0 para realizar algunos viajes y ganar unos pesos."
+    }
+   },
+   {
+    "name": "Héctor Ceppi",
+    "role": "padre de Gabriela Ceppi",
+    "evidence": {
+     "t": "08:12",
+     "quote": "En paralelo, Héctor, el padre de Gabriela, también hablaba con la prensa."
+    }
+   },
+   {
+    "name": "Raúl Bocalón",
+    "role": "padre del taxista Javier Bocalón",
+    "evidence": {
+     "t": "32:48",
+     "quote": "A Raúl, padre del taxista, a quien en todo el juicio se refirió como el hombre, le dijo que lo entendía."
+    }
+   },
+   {
+    "name": "Héctor Vicente Bolea",
+    "role": "recluso asesinado por Carmona en el penal de San Martín en 1994",
+    "evidence": {
+     "t": "14:52",
+     "quote": "Por una disputa territorial en los pabellones. Asesinó a Héctor Vicente Bolea, apuñalándolo con un objeto que nunca fue encontrado."
+    }
+   },
+   {
+    "name": "Demetrio Pérez Araujo",
+    "role": "recluso asesinado por Carmona en la cárcel de Sáenz Peña en 1997",
+    "evidence": {
+     "t": "17:54",
+     "quote": "mata a otro compañero Demetrio Pérez Araujo, a quien le clava en el pecho un palo de escoba afilado en su punta."
+    }
+   },
+   {
+    "name": "Juan Cima",
+    "role": "juez de ejecución penal de Chaco que concedió las salidas transitorias a Carmona",
+    "evidence": {
+     "t": "21:27",
+     "quote": "el juez Juan Sima firmó una resolución que determinaba que cada 4 meses Carmona sería trasladado desde la granja hacia el barrio Las Violetas."
+    }
+   },
+   {
+    "name": "Ángela",
+    "role": "esposa de Carmona a quien visitaba durante las salidas transitorias",
+    "evidence": {
+     "t": "20:27",
+     "quote": "Tiempo después, Carmona se casa con ella dentro del penal."
+    }
+   },
+   {
+    "name": "María Celeste Ferreira",
+    "role": "jueza de control que liberó y modificó la imputación a los penitenciarios chaqueños",
+    "evidence": {
+     "t": "46:07",
+     "quote": "la jueza de control, María Celeste Ferreira resolvió bajarles la calificación penal a favorecimiento culposo de evasión... y liberar a los seis guardiacárceles detenidos."
+    }
+   },
+   {
+    "name": "Horacio Vázquez",
+    "role": "fiscal de instrucción que investigó la evasión de Carmona",
+    "evidence": {
+     "t": "46:07",
+     "quote": "Si bien el fiscal Horacio Vázquez había entendido que los penitenciarios le facilitaron la fuga a Carmona por alguna conveniencia propia."
+    }
+   },
+   {
+    "name": "Liliana Zárate Belletti",
+    "role": "jefa de la Policía de Córdoba al momento de la fuga",
+    "evidence": {
+     "t": "42:02",
+     "quote": "La jefa de la policía de esa provincia, Liliana Sartés Beletti, expresó en aquel entonces su disgusto con las autoridades de Chaco por no haber avisado."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Motín del penal de San Martín (2005)",
+    "relation": "Carmona estaba alojado allí y fue retirado por los guardias antes de la toma carcelaria; además, en el juicio de 2007 a los amotinados se usó una celda de seguridad que sirvió de antecedente a su cabina de vidrio en 2024.",
+    "self_reference": false,
+    "evidence": {
+     "t": "32:17",
+     "quote": "El único antecedente de algo así fue en diciembre de 2007, cuando los acusados por el motín en la cárcel de San Martín fueron juzgados en celdas de policarbonato."
+    }
+   }
+  ],
+  "doubts": "El apellido de la primera víctima aparece en los subtítulos como 'Sepi' o 'CPI', pero corresponde a Gabriela Ceppi. El apellido del juez Juan Cima figura fonéticamente como 'Sima', y la jueza sucesora es mencionada como 'duca' (Ligia Duka). La jefa de policía aparece como 'Liliana Sartés Beletti' por Liliana Zárate Belletti. Se toma el 15 de enero de 1986 como fecha de inicio por ser su primer homicidio, aunque la estructura narrativa también tiene como eje la fuga del 13 de diciembre de 2022.",
+  "status": "resuelto",
+  "status_note": "Roberto Carmona fue recapturado tras la fuga y condenado a prisión perpetua en mayo de 2024 por el crimen de Javier Bocalón.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Eduardo Robledo Puch",
+    "context": "mencionado en comparación por ser el preso con más años ininterrumpidos en prisión en Argentina y por el perfil de atacar a víctimas indefensas"
+   },
+   {
+    "name": "Mauro Szeta",
+    "context": "periodista policial que intenta entrevistar en la calle a la esposa de Roberto Carmona"
+   }
+  ]
+ }
+}

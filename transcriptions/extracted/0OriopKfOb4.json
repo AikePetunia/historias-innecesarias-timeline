@@ -1,0 +1,264 @@
+{
+ "meta": {
+  "video_id": "0OriopKfOb4",
+  "video_title": "Historias Innecesarias: Guerra civil (con ARMAS 3D) en Myanmar",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f24644a13e06be29",
+  "transcript_words": 4440,
+  "seconds": 49.1,
+  "cost_usd_list": 0.2615136,
+  "input_tokens": 63396,
+  "output_tokens": 5809,
+  "extracted_at": "2026-11-26T19:22:29"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Golpe de Estado de 2021 y guerra civil en Myanmar con armas impresas en 3D",
+  "category": "politica",
+  "summary": "Repaso de la historia de Myanmar, un país con decenas de guerrillas étnicas y décadas de dictadura militar, hasta el golpe de febrero de 2021 que volvió a detener a Aung San Suu Kyi. La represión de las protestas empujó a miles de jóvenes de la mayoría bamar a la jungla, donde se aliaron con las guerrillas étnicas y se armaron con fusiles impresos en 3D y drones caseros. El video sigue el conflicto hasta la ofensiva rebelde de 2023, el terremoto de 2025 y la llegada del jefe del ejército a la presidencia en 2026.",
+  "start": {
+   "value": "2021-02-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "08:11",
+    "quote": "El primero de febrero de 2021, mientras los generales detenían a Suchí en su residencia oficial"
+   }
+  },
+  "end": {
+   "value": "2026-04-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "27:12",
+    "quote": "El 3 de abril de 2026 fue elegido por el Colegio Electoral Presidencial y juró pocos días después."
+   }
+  },
+  "end_label": "Min Aung Hlaing elegido presidente (la guerra sigue)",
+  "places": [
+   {
+    "name": "Naypyidaw",
+    "region": "Territorio de la Unión de Naypyidaw",
+    "country": "Myanmar",
+    "main": true
+   },
+   {
+    "name": "Mandalay",
+    "region": "Mandalay",
+    "country": "Myanmar",
+    "main": false
+   },
+   {
+    "name": "Pazigyi",
+    "region": "Sagaing",
+    "country": "Myanmar",
+    "main": false
+   },
+   {
+    "name": "Lashio",
+    "region": "Shan",
+    "country": "Myanmar",
+    "main": false
+   },
+   {
+    "name": "Norte del estado Rakáin",
+    "region": "Rakáin",
+    "country": "Myanmar",
+    "main": false
+   },
+   {
+    "name": "Corte Internacional de Justicia, La Haya",
+    "region": "Holanda Meridional",
+    "country": "Países Bajos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Aung San Suu Kyi",
+    "role": "líder de la Liga Nacional para la Democracia y consejera de Estado, detenida en el golpe de 2021",
+    "evidence": {
+     "t": "08:41",
+     "quote": "Además de detener a Suchí otra vez, los militares detuvieron al presidente civil"
+    }
+   },
+   {
+    "name": "Min Aung Hlaing",
+    "role": "comandante en jefe del Tatmadaw, jefe del golpe de 2021 y luego presidente de Myanmar",
+    "evidence": {
+     "t": "09:12",
+     "quote": "todo el poder se concentraba en un señor llamado Min A Lin, quien era el comandante en jefe del Tatmadau"
+    }
+   },
+   {
+    "name": "Ne Win",
+    "role": "general que dio el golpe de 1962 e instaló la dictadura militar",
+    "evidence": {
+     "t": "02:03",
+     "quote": "en 1962, un general llamado Newin le dio un golpe de estado al gobierno civil"
+    }
+   },
+   {
+    "name": "Mya Thwe Thwe Khine",
+    "role": "manifestante de 19 años baleada en la cabeza, primera muerta documentada de la represión",
+    "evidence": {
+     "t": "11:22",
+     "quote": "una chica de 19 años llamada Mia Tet Tet Kain fue baleada en la cabeza por un policía"
+    }
+   },
+   {
+    "name": "Kyal Sin",
+    "role": "manifestante de 19 años asesinada por la policía en Mandalay con la remera 'Everything will be OK'",
+    "evidence": {
+     "t": "11:53",
+     "quote": "en Mandalay, otra chica de 19 años, Chalin, fue una marcha vestida con una remera negra"
+    }
+   },
+   {
+    "name": "JStark1809",
+    "role": "anarquista alemán-kurdo que publicó los planos del fusil imprimible FGC-9 usado por la resistencia",
+    "evidence": {
+     "t": "15:31",
+     "quote": "un anarquista alemán curdo que se hacía llamar J. Stark 1809 había publicado en internet gratis"
+    }
+   },
+   {
+    "name": "Phyo Zeya Thaw",
+    "role": "rapero y diputado de la LND ejecutado por la junta en julio de 2022",
+    "evidence": {
+     "t": "19:44",
+     "quote": "Uno de ellos era Piose Aitó, de 41 años, expionero del hip hop birmano"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Premio Nobel de la Paz 1991 otorgado a Aung San Suu Kyi",
+    "evidence": {
+     "t": "04:06",
+     "quote": "En 1991 le dieron el Premio Nobel de la Paz mientras estaba encerrada."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Los juegos del hambre: su saludo de tres dedos se volvió símbolo de la resistencia",
+    "evidence": {
+     "t": "10:14",
+     "quote": "El saludo de los juegos del hambre en Myanmar fue adoptado por una generación entera"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Fusil imprimible en 3D FGC-9 (Fuck Gun Control 9mm), publicado en 2020",
+    "evidence": {
+     "t": "15:31",
+     "quote": "Lo llamó FGC9. Las siglas son literalmente Fuck Gun Control 9 mm."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Video viral de una profesora de aerobics bailando mientras llegaban los convoyes del golpe",
+    "evidence": {
+     "t": "08:41",
+     "quote": "una profesora de aerobics estaba haciendo una rutina de baile que iba a dar la vuelta al mundo"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Levantamiento 8888 en Birmania (1988)",
+    "relation": "Represión militar anterior de la que surgió Suu Kyi como líder; en 2021 la sociedad se organizó de otra forma que en 1988",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "Lo llamaron el levantamiento del 888. La respuesta de los militares fue ametrallarlos."
+    }
+   },
+   {
+    "subject": "Golpe de Estado de Ne Win en Birmania (1962)",
+    "relation": "Origen de la dictadura militar que el golpe de 2021 restauró",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:03",
+     "quote": "instaló una dictadura militar y más allá de algunos efímeros intervalos, no soltaron el poder nunca más"
+    }
+   },
+   {
+    "subject": "Genocidio rohinyá (2017)",
+    "relation": "Suu Kyi defendió al ejército en La Haya: perdió prestigio en Occidente pero ganó popularidad interna y arrasó en las elecciones de 2020 que llevaron al golpe",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:38",
+     "quote": "En 2017 el ejército lanzó una limpieza étnica brutal contra la minoría Roinja"
+    }
+   },
+   {
+    "subject": "Ejecución de Phyo Zeya Thaw y otros tres presos políticos en Myanmar (2022)",
+    "relation": "Primeras ejecuciones políticas en décadas; terminaron de convencer a la población de sumarse a la lucha armada",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:44",
+     "quote": "Ejecutaron a cuatro presos políticos condenados a muerte en juicios cerrados."
+    }
+   },
+   {
+    "subject": "Masacre de Pazigyi (2023)",
+    "relation": "Bombardeo de la junta contra un acto de una Fuerza de Defensa Popular: el ataque aéreo más mortífero desde el golpe",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:14",
+     "quote": "El 11 de abril de 2023, en una aldea llamada Pasilli, en el centro del país"
+    }
+   },
+   {
+    "subject": "Operación 1027 de la Alianza de los Tres Hermanos (2023)",
+    "relation": "Ofensiva rebelde que hizo perder territorio al Tatmadaw por primera vez y llevó a la conscripción obligatoria",
+    "self_reference": false,
+    "evidence": {
+     "t": "21:52",
+     "quote": "Lo llamaron Operación 1027. La firmaron como alianza de los tres hermanos"
+    }
+   },
+   {
+    "subject": "Centros de estafa cibernética en la frontera Myanmar-China",
+    "relation": "China dejó avanzar a las guerrillas porque los aliados de la junta manejaban estos centros con chinos secuestrados",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:32",
+     "quote": "los aliados del ejército operaban enormes centros de estafa cibernética"
+    }
+   },
+   {
+    "subject": "Terremoto de Myanmar (28 de marzo de 2025)",
+    "relation": "La junta usó la ayuda humanitaria como propaganda, la bloqueó en zonas rebeldes y siguió bombardeando",
+    "self_reference": false,
+    "evidence": {
+     "t": "25:07",
+     "quote": "un terremoto de magnitud 7.7 7 sacudió el centro de Myanmar"
+    }
+   },
+   {
+    "subject": "Elecciones generales de Myanmar (2025-2026)",
+    "relation": "Elecciones sin oposición organizadas por la junta que abrieron el camino de Min Aung Hlaing a la presidencia",
+    "self_reference": false,
+    "evidence": {
+     "t": "26:09",
+     "quote": "en diciembre de 2025, el régimen organizó unas elecciones generales que se extendieron en tres tandas hasta enero de 2026"
+    }
+   }
+  ],
+  "doubts": "Nombres corregidos desde el subtitulado: \"Min A Lin/Mina Online\" = Min Aung Hlaing; \"Newin\" = Ne Win; \"Mia Tet Tet Kain\" = Mya Thwe Thwe Khine; \"Chalin\" = Kyal Sin (Angel); \"Piose Aitó\" = Phyo Zeya Thaw; \"Pasilli\" = Pazigyi (región de Sagaing, deducido); \"Layo, norte de Yan\" = Lashio, norte del estado Shan; \"los yan\" en los 50 = los shan; \"Partido de la Solidaridad y El Desarrollo Prilitar\" = Partido de la Unión, la Solidaridad y el Desarrollo (USDP, promilitar); \"Eld Whsel\" = Premio Elie Wiesel. El video no nombra a la profesora de aerobics (Khing Hnin Wai), al presidente civil detenido (Win Myint) ni al marido de Suu Kyi (Michael Aris). Falta la cifra del precio de los drones DJI (\"de 00\"). \"Otoño de 2023\" se refiere al otoño boreal. El cierre elegido (elección presidencial de 2026) es arbitrario: el conflicto sigue abierto; el 30/04/2026 Suu Kyi pasó a arresto domiciliario.",
+  "status": "impune",
+  "status_note": "Las masacres y ejecuciones se atribuyen a la junta militar, pero nadie fue juzgado y su jefe terminó como presidente mientras sigue la guerra.",
+  "mentioned_people": [
+   {
+    "name": "Aung San",
+    "context": "padre de Suu Kyi, héroe de la independencia y fundador del Tatmadaw"
+   },
+   {
+    "name": "Mahatma Gandhi",
+    "context": "Suu Kyi lo citaba en sus discursos"
+   }
+  ]
+ }
+}

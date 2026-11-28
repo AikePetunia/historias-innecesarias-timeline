@@ -1,0 +1,316 @@
+{
+ "meta": {
+  "video_id": "mwMCm1F_yyM",
+  "video_title": "Historias Innecesarias: DANA en Valencia",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0d2032cc90e4d1b4",
+  "transcript_words": 5620,
+  "seconds": 51.8,
+  "cost_usd_list": 0.24162839999999997,
+  "input_tokens": 21892,
+  "output_tokens": 5658,
+  "extracted_at": "2026-11-26T11:55:23"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "DANA en Valencia (2024)",
+  "category": "catastrofe",
+  "summary": "El 29 de octubre de 2024 una DANA descargó lluvias récord sobre las sierras del interior de Valencia. El barranco del Poyo y el río Magro se desbordaron y arrasaron los pueblos de L'Horta Sud, mientras la alerta a los celulares llegaba cuando el agua ya había entrado en las casas. El video repasa los antecedentes históricos de las riadas valencianas, el reparto de competencias entre la Generalitat y el gobierno central, dónde estaba el presidente Carlos Mazón esa tarde y la causa judicial y la crisis política que vinieron después.",
+  "start": {
+   "value": "2024-10-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Valencia, martes 29 de octubre de 2024."
+   }
+  },
+  "end": {
+   "value": "2025-11-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "26:58",
+    "quote": "Cinco días después, el 3 de noviembre, anunció su dimisión."
+   }
+  },
+  "end_label": "dimisión de Carlos Mazón",
+  "places": [
+   {
+    "name": "Paiporta",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "Valencia",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Barranco del Poyo",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Utiel",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Turís",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Chiva",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Catarroja",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Massanassa",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Picanya",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Torrent",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Silla, Albal y Alfafar",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Barrio de La Torre (Valencia)",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Restaurante El Ventorro (Valencia)",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Centro comercial Bonaire",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Residencia Savia (Paiporta)",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Puente de la Solidaridad (pasarela sobre el nuevo cauce del Turia)",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Mazón",
+    "role": "presidente de la Generalitat Valenciana (PP) durante la DANA; almorzó en El Ventorro esa tarde y dimitió un año después",
+    "evidence": {
+     "t": "05:39",
+     "quote": "El president de la Generalitat era Carlos Mazón, del Partido Popular"
+    }
+   },
+   {
+    "name": "Salomé Pradas",
+    "role": "consellera a cargo de emergencias de la Generalitat; investigada por homicidio y lesiones imprudentes",
+    "evidence": {
+     "t": "06:10",
+     "quote": "Mazón se la dio a Salomé Pradas, que hasta entonces llevaba medio ambiente."
+    }
+   },
+   {
+    "name": "Emilio Argüeso",
+    "role": "número dos de Pradas en emergencias; investigado por homicidio y lesiones imprudentes",
+    "evidence": {
+     "t": "06:10",
+     "quote": "Su número dos a cargo era Emilio Argüeso"
+    }
+   },
+   {
+    "name": "Maribel Vilaplana",
+    "role": "periodista y expresidenta de Canal 9 que almorzó con Mazón en El Ventorro; testigo en la causa",
+    "evidence": {
+     "t": "10:16",
+     "quote": "Un rato después llegó Maribel Vila Plana, periodista y expresidenta de Canal 9"
+    }
+   },
+   {
+    "name": "Pedro Sánchez",
+    "role": "presidente del gobierno de España; envió militares y no declaró la emergencia de interés nacional",
+    "evidence": {
+     "t": "19:30",
+     "quote": "Sánchez no lo hizo con el argumento de que la Generalitat conocía mejor el terreno"
+    }
+   },
+   {
+    "name": "Teresa Ribera",
+    "role": "ministra de la que dependían la Aemet y la Confederación Hidrográfica del Júcar; firmó en 2011 la aprobación ambiental de la obra del Poyo",
+    "evidence": {
+     "t": "22:55",
+     "quote": "Lo firmó Teresa Rivera, entonces secretaria de Estado de Cambio Climático."
+    }
+   },
+   {
+    "name": "Alberto Núñez Feijóo",
+    "role": "líder del PP; recibió mensajes de Mazón esa noche y reconoció ante la jueza que no fue informado en tiempo real",
+    "evidence": {
+     "t": "16:57",
+     "quote": "Mazón le había escrito a Alberto Núñez Feijóo, el líder de su partido."
+    }
+   },
+   {
+    "name": "Felipe VI",
+    "role": "rey de España; visitó Paiporta y fue recibido con barro e insultos",
+    "evidence": {
+     "t": "20:01",
+     "quote": "el rey se quedó conversando con vecinos que le gritaban a centímetros de la cara."
+    }
+   },
+   {
+    "name": "Rubén e Isaac",
+    "role": "víctimas, hermanos de 3 y 5 años arrastrados por el agua",
+    "evidence": {
+     "t": "13:23",
+     "quote": "arrastró a dos hermanos, Rubén e Isaac, de 3 y 5 años."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Al meu país la pluja no sap ploure (Raimon)",
+    "evidence": {
+     "t": "01:01",
+     "quote": "El cantautor valenciano Raimon tiene una canción que empieza así."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Récord nacional de lluvia: 185 l/m² en una hora en Turís (771 l/m² en el día)",
+    "evidence": {
+     "t": "11:19",
+     "quote": "cayeron 185 litros por metro cuadrado en una sola hora, récord nacional."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Récord de temperatura del Mediterráneo en el verano de 2024: 28,47 °C",
+    "evidence": {
+     "t": "02:03",
+     "quote": "Ese verano el Mediterráneo había batido su récord de temperatura, 28,47 grados centígrados"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Pasarela sobre el nuevo cauce del Turia rebautizada Puente de la Solidaridad (8 de noviembre de 2024)",
+    "evidence": {
+     "t": "18:58",
+     "quote": "El 8 de noviembre, el Ayuntamiento la rebautizó oficialmente como Puente de la Solidaridad."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "241 muertos oficiales: la inundación más mortífera en España desde la riada del Vallès de 1962",
+    "evidence": {
+     "t": "25:27",
+     "quote": "Hoy la cifra oficial es de 241 muertos"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Riada de Valencia (1957)",
+    "relation": "El desborde del Turia de 1957 dio origen al Plan Sur, que protegió a la capital pero no a los pueblos que cruza el barranco del Poyo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:33",
+     "quote": "el trauma moderno de la ciudad tiene una fecha concreta, 14 de octubre de 1957."
+    }
+   },
+   {
+    "subject": "Plan Sur de Valencia (desvío del Turia, años 60)",
+    "relation": "El nuevo cauce del Turia fue el destino previsto del canal del Poyo nunca construido y lo cruzaron los voluntarios por la pasarela.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:35",
+     "quote": "Se la llamó Plan Sur y consistió en algo tan simple de enunciar como difícil de hacer que es sacar el río de la ciudad."
+    }
+   },
+   {
+    "subject": "Primer ES-Alert en la Comunidad de Madrid (septiembre de 2023)",
+    "relation": "Las críticas por alarmista de esa primera alerta forman parte del clima de recelo a alertar antes de la DANA.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:40",
+     "quote": "La primera vez que se usó en una emergencia real fue en la Comunidad de Madrid en"
+    }
+   },
+   {
+    "subject": "Riada del Vallès (1962)",
+    "relation": "Fue la última inundación en España con más muertos que la DANA de 2024.",
+    "self_reference": false,
+    "evidence": {
+     "t": "25:27",
+     "quote": "Es la inundación con más muertos en España desde la riada del Vallés en 1962."
+    }
+   },
+   {
+    "subject": "Adelanto de las elecciones generales en España (2026)",
+    "relation": "La disolución del Parlamento cerró sin conclusiones la comisión del Congreso que investigaba la DANA.",
+    "self_reference": false,
+    "evidence": {
+     "t": "29:02",
+     "quote": "Sánchez adelantó las elecciones generales al 29 de noviembre, se disolvió el Parlamento y la comisión se cerró sin conclusiones."
+    }
+   }
+  ],
+  "doubts": "El subtitulado deforma \"barranco del Poyo\" en \"pollo\"/\"Pozo\", \"Mazón\" en \"Masón\", \"Cecopi\" en \"Secopi/Secop\" y \"Teresa Ribera\" en \"Rivera\". Para el año de la dimisión (3 de noviembre) se dedujo 2025 a partir de «el primer aniversario»; el video no lo dice explícitamente. Los horarios están mezclados entre 12 y 24 horas: «A las 2:15 conectó» sería 14:15, «las 20 de 28» sería 20:28 y «A las 20:10 23:25» está ilegible. La frase «el resto en pueblos donde esa misma tarde otra riada arrasó el casco antiguo» tiene un nombre que falta (posiblemente Letur, en Albacete). No queda claro en qué pueblo murieron los hermanos Rubén e Isaac (el contexto sugiere Torrent). Aparecen sin nombre la jueza de Catarroja, la delegada del Gobierno, el jefe de gabinete de Mazón y el sucesor de Mazón. «Suéter o darse y amarillo» no se entiende. El video da fechas de 2026 (chat conocido en junio de 2026, informe del Cedex en octubre de 2026, elecciones adelantadas al 29 de noviembre de 2026) que no se pudieron verificar.",
+  "status": "en_curso",
+  "status_note": "Pradas y Argüeso están investigados por homicidio y lesiones imprudentes y la instrucción se prorrogó hasta abril de 2027 sin juicio todavía. El TSJ valenciano se negó a investigar a Mazón, que está aforado.",
+  "mentioned_people": [
+   {
+    "name": "Raimon",
+    "context": "cantautor valenciano autor de la canción sobre la lluvia"
+   },
+   {
+    "name": "Antonio José Cavanilles",
+    "context": "botánico del siglo XVIII que describió el barranco"
+   },
+   {
+    "name": "Francisco Franco",
+    "context": "visitó Valencia tras la riada de 1957"
+   }
+  ]
+ }
+}

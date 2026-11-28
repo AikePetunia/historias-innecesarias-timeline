@@ -1,0 +1,196 @@
+{
+ "meta": {
+  "video_id": "X8aib_JM8EU",
+  "video_title": "Historias Innecesarias: El Carnicero de Giles - Luis Fernando Iribarren",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "27f9d4ff8010767f",
+  "transcript_words": 3854,
+  "seconds": 36.5,
+  "cost_usd_list": 0.1960444,
+  "input_tokens": 61845,
+  "output_tokens": 4191,
+  "extracted_at": "2026-11-26T19:32:59"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El Carnicero de Giles: Luis Fernando Iribarren",
+  "category": "crimen",
+  "summary": "A mediados de 1986, en un campo de San Andrés de Giles, Luis Fernando Iribarren mató a sus padres y a sus dos hermanos y les dijo a los vecinos que la familia se había ido a Paraguay. En 1995 mató a su tía enferma, y al confesar ese crimen reveló también la masacre de casi diez años antes. Lo condenaron a reclusión perpetua y en la cárcel se recibió de abogado. En 2024 aprovechó una salida para estudiar y se fugó, y lo volvieron a detener en Santiago del Estero.",
+  "start": {
+   "value": "1986",
+   "precision": "año",
+   "evidence": {
+    "t": "06:42",
+    "quote": "La verdad era que una noche, a mediados de 1986, Luis salió al campo a fumar"
+   }
+  },
+  "end": {
+   "value": "2024-09",
+   "precision": "aproximada",
+   "evidence": {
+    "t": "18:03",
+    "quote": "estuvo 10 días moviéndose por el país sin que nadie pudiera atraparlo"
+   }
+  },
+  "end_label": "recaptura tras la fuga",
+  "places": [
+   {
+    "name": "San Andrés de Giles",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Casa de la avenida Cámpora 1568, San Andrés de Giles",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Unidad 26, penal de Olmos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Plata (Universidad Nacional de La Plata)",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Florencio Varela",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ciudad de Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Santa Fe",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Villa Atamisqui",
+    "region": "Santiago del Estero",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Luis Fernando Iribarren",
+    "role": "asesino de sus padres, sus hermanos y su tía; condenado a perpetua y prófugo en 2024",
+    "evidence": {
+     "t": "00:30",
+     "quote": "entre los años 80 y 90 había asesinado a cinco familiares, incluyendo a sus padres y hermanos"
+    }
+   },
+   {
+    "name": "Luis Juan Iribarren",
+    "role": "padre del asesino, víctima de 1986",
+    "evidence": {
+     "t": "01:35",
+     "quote": "su marido, Luis Juan Iribarren, trabajaba en el campo"
+    }
+   },
+   {
+    "name": "Marta",
+    "role": "madre del asesino, directora de una escuela rural, víctima de 1986",
+    "evidence": {
+     "t": "01:35",
+     "quote": "Marta, su madre, era directora en una escuela rural"
+    }
+   },
+   {
+    "name": "Marcelo Iribarren",
+    "role": "hermano del asesino, 15 años, víctima de 1986",
+    "evidence": {
+     "t": "07:12",
+     "quote": "cuando hizo lo mismo con Marcelo, su hermano de 15"
+    }
+   },
+   {
+    "name": "María Cecilia Iribarren",
+    "role": "hermana menor del asesino, 9 años, víctima de 1986",
+    "evidence": {
+     "t": "07:12",
+     "quote": "Luis mató primero a su hermana menor, María Cecilia"
+    }
+   },
+   {
+    "name": "Alcira Iribarren",
+    "role": "tía del asesino, docente jubilada enferma de cáncer, asesinada en 1995",
+    "evidence": {
+     "t": "05:09",
+     "quote": "envuelto entre sábanas el cuerpo de Alcira"
+    }
+   },
+   {
+    "name": "Eduardo Costa",
+    "role": "juez ante quien Iribarren confesó los crímenes en 1995",
+    "evidence": {
+     "t": "05:09",
+     "quote": "fue trasladado ante el juez Eduardo Cost"
+    }
+   },
+   {
+    "name": "David Basile",
+    "role": "entrevistó a Iribarren para un documental semanas antes de la fuga",
+    "evidence": {
+     "t": "16:30",
+     "quote": "le brindó una entrevista a David Basile para un documental en desarrollo"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Canción de Los Fabulosos Cadillacs inspirada en Iribarren (2008)",
+    "evidence": {
+     "t": "11:51",
+     "quote": "en 2008, los fabulosos Cadilax publicaron una canción inspirada en él"
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental sobre el caso, en desarrollo, con entrevista de David Basile (2024)",
+    "evidence": {
+     "t": "16:30",
+     "quote": "una entrevista a David Basile para un documental en desarrollo relacionado a su caso"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Roberto Carmona, «la Hiena Humana»",
+    "relation": "Otro preso que se ganó beneficios de salida mostrando buena conducta, pero que, a diferencia de Iribarren, volvió a matar al fugarse.",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:05",
+     "quote": "Algo muy similar a lo que vimos en el caso de Roberto Carmona, en la llena humana"
+    }
+   },
+   {
+    "subject": "Crimen de Marito Salto en Quimilí, Santiago del Estero",
+    "relation": "Desde la cárcel, Iribarren subió un video donde opinaba sobre el descuartizamiento en este caso.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:55",
+     "quote": "Estaba opinando específicamente sobre Marito Salto, el niño asesinado en Quimilí"
+    }
+   }
+  ],
+  "doubts": "La fecha de la fuga no coincide: primero dice 29 de agosto de 2024 y después 28 de agosto de 2024. La fecha de la recaptura (septiembre de 2024) es un cálculo mío a partir de los «10 días» que estuvo prófugo; el video no la dice. Hay otra contradicción en 1995: el cuerpo de la tía aparece el 31/08/1995, se dice que las excavaciones en el campo duraron 3 meses y, aun así, se da el 1/09/1995 como fecha en que aparecieron los restos de la familia. El subtitulado escribe «juez Eduardo Cost»; podría ser Eduardo Costa. El nombre de la tía aparece como Elsira, Alsira y Alcira; puse Alcira. Su apellido, Iribarren, sale de que el entrevistado la llama hermana de su padre. El video no da el apellido de la madre, Marta. «Villa Tamiski» probablemente sea Villa Atamisqui. «Cpora 1568» es la avenida Cámpora. El video no nombra la canción de Los Fabulosos Cadillacs.",
+  "status": "resuelto",
+  "status_note": "Lo condenaron a reclusión perpetua el 21 de agosto de 2002. Tras la fuga de 2024 lo recapturaron y lo mandaron a una cárcel de máxima seguridad. Todavía se investiga cómo financió la fuga, y él sigue diciendo que es inocente.",
+  "mentioned_people": []
+ }
+}

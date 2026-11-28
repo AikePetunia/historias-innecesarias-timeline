@@ -1,0 +1,66 @@
+{
+ "meta": {
+  "video_id": "EebmLaD6e34",
+  "video_title": "Historias Innecesarias: Ritos de Iniciacion",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "83b9640a3e6999be",
+  "transcript_words": 1153,
+  "seconds": 9.6,
+  "cost_usd_list": null,
+  "input_tokens": 3965,
+  "output_tokens": 429,
+  "extracted_at": "2026-11-26T21:55:26"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Ritos de iniciación",
+  "category": "curiosidad",
+  "summary": "El video recorre ritos de paso de distintas culturas, desde pruebas físicas y modificaciones corporales hasta celebraciones de mayoría de edad. También presenta la fiesta de quince y el bar mitzvá como formas de transición a una nueva etapa.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "vamos a hablar sobre los ritos de iniciación o ritos de paso"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "05:06",
+    "quote": "espero que les haya gustado y hayan aprendido algo"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Isla de Pentecostés",
+    "region": "",
+    "country": "Vanuatu",
+    "main": false
+   },
+   {
+    "name": "Islas Mentawai",
+    "region": "",
+    "country": "Indonesia",
+    "main": false
+   },
+   {
+    "name": "Río Sepik",
+    "region": "",
+    "country": "Papúa Nueva Guinea",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción parece deformar varios nombres de pueblos y ritos: «burlaba» podría referirse a los habitantes de la isla de Pentecostés; «sepyc» parece ser Sepik; «khosa» podría ser xhosa, y «savini» no se identifica con seguridad. También hay términos irreconocibles para algunos ritos.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

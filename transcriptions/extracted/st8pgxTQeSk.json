@@ -1,0 +1,221 @@
+{
+ "meta": {
+  "video_id": "st8pgxTQeSk",
+  "video_title": "Historias Innecesarias: Masacre en el Banco Popular Financiero",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "76b507b5976f44ad",
+  "transcript_words": 1795,
+  "seconds": 24.2,
+  "cost_usd_list": null,
+  "input_tokens": 5161,
+  "output_tokens": 3241,
+  "extracted_at": "2026-11-26T20:19:09"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Masacre en el Banco Popular Financiero de Río Cuarto",
+  "category": "crimen",
+  "summary": "Un excabo de policía y un cómplice ingresaron a una sucursal bancaria donde el agente solía hacer adicionales. Tras reducir y encadenar a los empleados para cometer el robo, ejecutaron a balazos a siete trabajadores, sobreviviendo de forma milagrosa solo el gerente.",
+  "start": {
+   "value": "1987-09-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "16 de septiembre de 1987 río cu Córdoba en la icónica sucursal número dos del Banco Popular financiero"
+   }
+  },
+  "end": {
+   "value": "1989",
+   "precision": "año",
+   "evidence": {
+    "t": "03:34",
+    "quote": "en el juicio oral llevado a cabo dos años después fueron sentados en el banquillo de los acusados"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Río Cuarto",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Miguel Ángel Salinas",
+    "role": "excabo de policía y autor de los homicidios, condenado a prisión perpetua",
+    "evidence": {
+     "t": "00:00",
+     "quote": "El cabo Miguel Ángel Salinas quien meses atrás cumplía horas de trabajo adicional en el banco"
+    }
+   },
+   {
+    "name": "Francisco Nievas",
+    "role": "autor material del robo y la masacre, condenado a prisión perpetua",
+    "evidence": {
+     "t": "00:31",
+     "quote": "junto a él ingresó Francisco panchon nievas"
+    }
+   },
+   {
+    "name": "Roberto Vicente Denner",
+    "role": "gerente del banco y único sobreviviente de los disparos",
+    "evidence": {
+     "t": "01:01",
+     "quote": "el gerente Roberto Vicente dener recibió un tiro que le atravesó la cabeza Pero milagrosamente sobrevivió"
+    }
+   },
+   {
+    "name": "Jorge Garay",
+    "role": "empleado bancario asesinado",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Las víctimas de esta masacre fueron Jorge Garay de 44 años"
+    }
+   },
+   {
+    "name": "José Rubén Bianco",
+    "role": "empleado bancario asesinado",
+    "evidence": {
+     "t": "01:01",
+     "quote": "José Rubén bianco de 37"
+    }
+   },
+   {
+    "name": "Ángel Angelini",
+    "role": "jubilado encargado de limpieza del banco asesinado",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Ángel angelini de 68 quien era el jubilado encargado de la limpieza"
+    }
+   },
+   {
+    "name": "Alejandro Ángel Muscio",
+    "role": "empleado bancario asesinado",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Alejandro Ángel mucio de 26 el empleado más joven"
+    }
+   },
+   {
+    "name": "Víctor Meit",
+    "role": "empleado bancario asesinado",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Víctor Meet de 44"
+    }
+   },
+   {
+    "name": "Ricardo Ferreira",
+    "role": "empleado bancario asesinado",
+    "evidence": {
+     "t": "01:01",
+     "quote": "y Ricardo Ferreira de 29"
+    }
+   },
+   {
+    "name": "Guillermo Ireno Torres",
+    "role": "cabo de policía que descubrió los cuerpos de las víctimas",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Aproximadamente a las 7:40 de la mañana El cabo Guillermo ireno Torres junto a otro policía de apellido Gutiérrez llegaron al banco"
+    }
+   },
+   {
+    "name": "María Rosa Boni",
+    "role": "esposa de Salinas condenada por comprar las cadenas para inmovilizar a las víctimas",
+    "evidence": {
+     "t": "06:06",
+     "quote": "María Ros boni esposa de Salinas fue condenada a 5 años de cárcel por robo agravado"
+    }
+   },
+   {
+    "name": "Juan Carlos Lucero",
+    "role": "imputado llevado a juicio oral y absuelto",
+    "evidence": {
+     "t": "06:36",
+     "quote": "Juan Carlos garganta Lucero resultó absuelto"
+    }
+   },
+   {
+    "name": "Miguel Ángel Coy",
+    "role": "expolicía sospechoso sobreseído con falta de mérito",
+    "evidence": {
+     "t": "03:34",
+     "quote": "no fue llevado a juicio el expolicía Miguel Ángel Coy acusado por varios a quien la justicia dictó falta de mérito"
+    }
+   },
+   {
+    "name": "Daniel Lacase",
+    "role": "abogado defensor civil de las víctimas de la masacre",
+    "evidence": {
+     "t": "05:36",
+     "quote": "el mediático abogado Daniel lacase que en aquella época actuó como defensor civil de las víctimas de la masacre"
+    }
+   },
+   {
+    "name": "Carlos Enrique Barbero",
+    "role": "comisario denunciado por coaccionar a los imputados",
+    "evidence": {
+     "t": "05:36",
+     "quote": "el comisario Carlos Enrique barbero a quien nievas acusó primero de amenazarlo para que no vinculara a koi en el hecho"
+    }
+   },
+   {
+    "name": "Hugo Aspitia",
+    "role": "subcomisario represor involucrado en la investigación inicial",
+    "evidence": {
+     "t": "05:36",
+     "quote": "personajes controvertidos como el subcomisario Hugo aspitia denunciado por los organismos de Derechos Humanos"
+    }
+   },
+   {
+    "name": "Carlos Alberto Vicio",
+    "role": "perito balístico del caso",
+    "evidence": {
+     "t": "05:04",
+     "quote": "el testimonio del perito balística Carlos Alberto vicio fortaleció esta teoría sugiriendo que al menos una de las víctimas fue ultimada fuera de la oficina"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Banco chico, infierno grande (2021)",
+    "evidence": {
+     "t": "09:39",
+     "quote": "En 2021 el escritor Leonel yoda publicó un libro respecto a este caso titulado banco chico infierno grande."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Asesinato de Nora Dalmasso (2006)",
+    "relation": "Daniel Lacase, quien actuó como abogado de las víctimas de la masacre del banco, fue años después portavoz del viudo de Nora Dalmasso.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:36",
+     "quote": "años después sería conocido por todo el país por su intervención como portavoz del viudo de Nora dalmazo en el impune crimen del golf club"
+    }
+   }
+  ],
+  "doubts": "El nombre del autor del libro está transcrito fonéticamente como 'Leonel yoda' (Leonel Chioda). La ortografía de la víctima Meit/Meyet figura como 'Meet'.",
+  "status": "resuelto",
+  "status_note": "Miguel Ángel Salinas y Francisco Nievas fueron condenados a prisión perpetua y María Rosa Boni a 5 años de prisión, mientras Juan Carlos Lucero fue absuelto.",
+  "mentioned_people": [
+   {
+    "name": "Diego Armando Maradona",
+    "context": "Se nombra su casamiento en noviembre de 1989 como uno de los sucesos que eclipsó mediáticamente el fallo del juicio."
+   }
+  ]
+ }
+}

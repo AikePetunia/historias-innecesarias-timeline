@@ -1,0 +1,397 @@
+{
+ "meta": {
+  "video_id": "G2NDyFc6CFw",
+  "video_title": "Historias Innecesarias: Counter Strike",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "76b374f491518228",
+  "transcript_words": 4840,
+  "seconds": 59.6,
+  "cost_usd_list": 0.2446164,
+  "input_tokens": 19988,
+  "output_tokens": 6569,
+  "extracted_at": "2026-11-26T11:57:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Counter-Strike: del mod universitario al fenómeno de los cibers y los esports",
+  "category": "cultura",
+  "summary": "Repasa cómo Minh Le y Jess Cliffe hicieron Counter-Strike como mod de Half-Life sin conocerse en persona, y cómo Valve lo compró y lo usó para imponer Steam. Cuenta cómo en Argentina y Latinoamérica se difundió con copias piratas en los cibers y qué mapas y modos inventó la comunidad. Sigue con la prohibición del juego en Brasil, el crecimiento del juego profesional, el mercado especulativo de skins con sus escándalos de apuestas y el Major de Colonia 2026.",
+  "start": {
+   "value": "1999-06-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:20",
+    "quote": "El 19 de junio de 1999 subieron a internet la beta 1.0. Tenía nueve armas, cuatro mapas y un solo modo de juego"
+   }
+  },
+  "end": {
+   "value": "2026-06",
+   "precision": "mes",
+   "evidence": {
+    "t": "25:45",
+    "quote": "El último capítulo de esta historia, por ahora, se escribió en Colonia, Alemania, en junio de 2026."
+   }
+  },
+  "end_label": "Major de Colonia 2026",
+  "places": [
+   {
+    "name": "Microcentro porteño (cibercafés)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Valve (sede en el estado de Washington)",
+    "region": "Washington",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Universidad Simon Fraser",
+    "region": "Columbia Británica",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Vancouver",
+    "region": "Columbia Británica",
+    "country": "Canadá",
+    "main": false
+   },
+   {
+    "name": "Universidad de Virginia",
+    "region": "Virginia",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Belo Horizonte",
+    "region": "Minas Gerais",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Erfurt",
+    "region": "Turingia",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Dallas",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "París",
+    "region": "Île-de-France",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Copenhague",
+    "region": "Capital",
+    "country": "Dinamarca",
+    "main": false
+   },
+   {
+    "name": "Colonia",
+    "region": "Renania del Norte-Westfalia",
+    "country": "Alemania",
+    "main": false
+   },
+   {
+    "name": "Austin",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Minh Le",
+    "role": "Creador y programador de Counter-Strike (alias Gooseman)",
+    "evidence": {
+     "t": "03:49",
+     "quote": "En los foros de mods lo conocían por su alias, Gooseman"
+    }
+   },
+   {
+    "name": "Jess Cliffe",
+    "role": "Cocreador de Counter-Strike; manejó la web y la comunidad y grabó las voces de radio",
+    "evidence": {
+     "t": "04:19",
+     "quote": "Jess Cliffe, de 17 años, también nacido un 27 de junio, pero 4 años más tarde."
+    }
+   },
+   {
+    "name": "Gabe Newell",
+    "role": "Cofundador de Valve, que compró Counter-Strike",
+    "evidence": {
+     "t": "00:31",
+     "quote": "lugar donde trabajaba Gabe Newell, un programador que llevaba 13 años en la"
+    }
+   },
+   {
+    "name": "Mike Harrington",
+    "role": "Cofundador de Valve",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Newell y otro veterano de Microsoft, Mike Harrington, renunciaron y fundaron su propio estudio"
+    }
+   },
+   {
+    "name": "David Johnston",
+    "role": "Mapeador británico, autor de los mapas Dust y Dust 2",
+    "evidence": {
+     "t": "06:20",
+     "quote": "un colaborador británico de solo 16 años llamado David Johnston"
+    }
+   },
+   {
+    "name": "Charlie Royce",
+    "role": "Mapeador que descubrió por accidente el modo surf (2004)",
+    "evidence": {
+     "t": "16:01",
+     "quote": "En 2004 un mapeador llamado Charlie"
+    }
+   },
+   {
+    "name": "Carlos Alberto Simões de Tomaz",
+    "role": "Juez federal de Minas Gerais que prohibió Counter-Strike en Brasil (2007)",
+    "evidence": {
+     "t": "18:34",
+     "quote": "el juez federal Carlos Alberto Simões de Tomás firmó la sentencia"
+    }
+   },
+   {
+    "name": "Angel Muñoz",
+    "role": "Empresario fundador de la Cyberathlete Professional League (CPL) en Dallas",
+    "evidence": {
+     "t": "19:36",
+     "quote": "Un empresario llamado Ángel Muñoz había fundado en 1997 una liga"
+    }
+   },
+   {
+    "name": "Emil 'HeatoN' Christensen",
+    "role": "Estrella de Ninjas in Pyjamas, primera celebridad mundial del juego",
+    "evidence": {
+     "t": "20:07",
+     "quote": "su estrella, HeatoN, fue la primera celebridad mundial del juego"
+    }
+   },
+   {
+    "name": "Tommy 'Potti' Ingemarsson",
+    "role": "Jugador de Ninjas in Pyjamas campeón de la CPL 2001",
+    "evidence": {
+     "t": "20:37",
+     "quote": "Pott (el cerebro de aquel equipo campeón) suman $65.000"
+    }
+   },
+   {
+    "name": "Marcelo 'coldzera' David",
+    "role": "Jugador de Luminosity, autor de una jugada célebre en el Major de 2016",
+    "evidence": {
+     "t": "21:08",
+     "quote": "Coldzera hizo una de las jugadas más famosas de la historia del juego"
+    }
+   },
+   {
+    "name": "Lincoln 'fnx' Lau",
+    "role": "Suplente de MIBR campeón en París 2006 y luego campeón de Major con Luminosity",
+    "evidence": {
+     "t": "21:38",
+     "quote": "un desconocido llamado FNX, terminó siendo 10 años después campeón de Major con Luminosity"
+    }
+   },
+   {
+    "name": "Trevor 'TmarTn' Martin",
+    "role": "Youtuber dueño encubierto del sitio de apuestas CSGO Lotto",
+    "evidence": {
+     "t": "23:11",
+     "quote": "dos youtubers famosos, Tmartn y Syndicate, venían promocionando un sitio de apuestas"
+    }
+   },
+   {
+    "name": "Tom 'Syndicate' Cassell",
+    "role": "Youtuber dueño encubierto del sitio de apuestas CSGO Lotto",
+    "evidence": {
+     "t": "23:11",
+     "quote": "dos youtubers famosos, Tmartn y Syndicate"
+    }
+   },
+   {
+    "name": "Richard Lewis",
+    "role": "Periodista que destapó el arreglo de partido de iBuyPower",
+    "evidence": {
+     "t": "24:14",
+     "quote": "Un periodista, Richard Lewis, destapó este arreglo con mensajes filtrados"
+    }
+   },
+   {
+    "name": "Francisco 'Frankkaster' Postiglione",
+    "role": "Streamer fundador del club argentino 9z, cuartofinalista del Major 2026",
+    "evidence": {
+     "t": "26:17",
+     "quote": "9z, el club argentino fundado por el streamer Frankaster"
+    }
+   },
+   {
+    "name": "Papo MC",
+    "role": "Fundador del club Bestia, que no pudo jugar el Major de Austin por las visas",
+    "evidence": {
+     "t": "26:47",
+     "quote": "Bestia, el club de Papo MC, había clasificado al Major de Austin"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Half-Life vendió 500.000 copias en dos meses y más de 9 millones en total",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Vendió 500,000 en los primeros dos meses y con los años superaría las 9 millones."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Dust 2, el mapa más jugado de la historia del género",
+    "evidence": {
+     "t": "08:51",
+     "quote": "de Dust 2 terminó siendo el mapa más jugado de la historia del género"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Counter-Strike Malvinas (2013), mapa de una empresa de hosting rosarina; la noticia del ataque a sus servidores llegó a la BBC",
+    "evidence": {
+     "t": "17:02",
+     "quote": "empresa rosarina de hosting lanzó Counter-Strike Malvinas"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Prohibición judicial de Counter-Strike en Brasil (sentencia de 2007, ejecutada en 2008)",
+    "evidence": {
+     "t": "18:34",
+     "quote": "Counter-Strike estaba prohibido en todo Brasil, prohibida su venta, su distribución"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Venta de una AK con patrón azul perfecto por más de un millón de dólares (2024)",
+    "evidence": {
+     "t": "22:09",
+     "quote": "en 2024 apareció una AK con un patrón azul perfecto que se vendió por más de un millón de dólares"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Caso CSGO Lotto: primera denuncia de la FTC contra influencers individuales por publicidad encubierta",
+    "evidence": {
+     "t": "23:42",
+     "quote": "Fue la primera denuncia de la historia de este lugar contra influencers individuales por publicidad encubierta."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Récord de jugadores simultáneos de la saga con Counter-Strike 2 en 2025: 1,86 millones",
+    "evidence": {
+     "t": "25:45",
+     "quote": "en 2025, batió el récord de jugadores simultáneos de la saga. 1,86 millones."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Major de Colonia 2026: récord de audiencia de Counter-Strike con 2,75 millones de espectadores simultáneos en la final",
+    "evidence": {
+     "t": "26:47",
+     "quote": "2,75 millones de personas mirando la final al mismo tiempo."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Los Sims (videojuego)",
+    "relation": "Fue el único juego que vendió más que Counter-Strike en esos años",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:22",
+     "quote": "solo superado por Los Sims, juego que ya tiene un vídeo en este canal"
+    }
+   },
+   {
+    "subject": "Crisis argentina de 2001",
+    "relation": "Por el derrumbe económico casi nadie tenía computadora ni tarjeta en su casa, y eso hizo crecer los cibers donde se jugaba Counter-Strike pirata",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:27",
+     "quote": "Para fines de 2002, luego del derrumbe económico, el área metropolitana de Buenos Aires ya tenía unos 1350 cibercafés"
+    }
+   },
+   {
+    "subject": "Programa Conectar Igualdad (notebooks para estudiantes, 2010)",
+    "relation": "Las notebooks que se repartieron a estudiantes secundarios corrían Counter-Strike 1.6 y convirtieron las aulas en cibers",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:01",
+     "quote": "en Argentina desde 2010 se repartieron 5 millones de notebooks a estudiantes de colegios secundarios públicos"
+    }
+   },
+   {
+    "subject": "Lanzamiento de Steam (2003)",
+    "relation": "Valve obligó a jugar Counter-Strike 1.6 en Steam, y el juego fue el caballo de Troya con el que la plataforma se impuso",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:01",
+     "quote": "Counter-Strike fue el caballo de Troya con el que Steam entró en millones de computadoras"
+    }
+   },
+   {
+    "subject": "Masacre escolar de Erfurt (2002)",
+    "relation": "Los medios culparon falsamente a Counter-Strike y se abrió en Alemania un debate sobre los 'juegos asesinos'",
+    "self_reference": false,
+    "evidence": {
+     "t": "19:06",
+     "quote": "En Alemania, después de la masacre escolar de Erfurt en 2002, los medios repitieron durante semanas que el autor jugaba Counter-Strike"
+    }
+   },
+   {
+    "subject": "Arreglo de partido de iBuyPower (2014)",
+    "relation": "El principal equipo norteamericano vendió un partido a cambio de skins y sus jugadores fueron baneados de por vida",
+    "self_reference": false,
+    "evidence": {
+     "t": "24:14",
+     "quote": "iBuyPower, vendió un partido en 2014 por el equivalente a 10.000 dólares en skins"
+    }
+   },
+   {
+    "subject": "Compra de ESL y FACEIT por el fondo soberano de Arabia Saudita (2022)",
+    "relation": "Arabia Saudita compró a las empresas que organizan los torneos y en 2026 un equipo saudí ganó el Major",
+    "self_reference": false,
+    "evidence": {
+     "t": "25:45",
+     "quote": "el mismo país cuyo fondo soberano había comprado en 2022 por 1,500 millones de dólares a las dos empresas"
+    }
+   }
+  ],
+  "doubts": "\"Minh Le Lee en Vietnam\" se interpretó como \"Minh Le nació en Vietnam\". \"Pott\" sería Potti (Tommy Ingemarsson). \"Frankaster\" es Frankkaster. El apellido del juez brasileño se escribe Simões de Tomaz (el subtitulado dice \"Tomás\"). El nombre \"Charlie Royce\", quien descubrió el surf, no está verificado. Lo de \"un antibalas\" que traía la 1.6 sería el escudo táctico antibalas. \"Ataque informativo\" es un ataque informático (DDoS). El inicio del proyecto fue en enero de 1999; como fecha de inicio se tomó la publicación de la beta 1.0. Las dos empresas de torneos compradas por Arabia Saudita no se nombran en el video: se supone que son ESL y FACEIT. Los nombres completos de los jugadores y youtubers (HeatoN, coldzera, fnx, TmarTn, Syndicate, Frankkaster) salen de conocimiento propio; el video solo da los alias. Los datos de 2025 y 2026 (crash de skins, Major de Colonia ganado por Team Falcons, 9z en cuartos) son como los cuenta el video.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

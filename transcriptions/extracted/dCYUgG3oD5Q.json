@@ -1,0 +1,96 @@
+{
+ "meta": {
+  "video_id": "dCYUgG3oD5Q",
+  "video_title": "Historias Innecesarias: Islas, minas, tribus y cocaína",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "78e5a005cba9ff9e",
+  "transcript_words": 1385,
+  "seconds": 20.2,
+  "cost_usd_list": null,
+  "input_tokens": 4297,
+  "output_tokens": 1031,
+  "extracted_at": "2026-11-26T21:53:36"
+ },
+ "data": {
+  "kind": "sin_historia",
+  "title": "Islas, minas, tribus y cocaína",
+  "category": "curiosidad",
+  "summary": "Recopilación de historias sobre lugares insulares inusuales: una antigua ciudad minera japonesa, una comunidad indígena aislada y una localidad portuguesa transformada por un cargamento de cocaína. El episodio también menciona islas conocidas por sus serpientes y muñecas.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "En la edición de hoy vamos a adentrarnos en islas que por algún motivo son particulares."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "07:41",
+    "quote": "Espero que les haya gustado la historia innecesaria de hoy."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Hashima",
+    "region": "Nagasaki",
+    "country": "Japón",
+    "main": false
+   },
+   {
+    "name": "Isla Sentinel del Norte",
+    "region": "Islas Andamán y Nicobar",
+    "country": "India",
+    "main": false
+   },
+   {
+    "name": "Rabo de Peixe",
+    "region": "Azores",
+    "country": "Portugal",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Triloknath Pandit",
+    "role": "antropólogo que intentó acercarse a los sentineleses y estudiar a la tribu",
+    "evidence": {
+     "t": "03:35",
+     "quote": "El único que pudo acercarse fue Trilok [...] un antropólogo al que el gobierno le solicitó estudiarlos."
+    }
+   },
+   {
+    "name": "John Allen Chau",
+    "role": "misionero estadounidense muerto tras intentar evangelizar a los sentineleses",
+    "evidence": {
+     "t": "03:05",
+     "quote": "En el 2018 mataron a flechazos a un misionero cristiano estadounidense que fue intentar evangelizarlos."
+    }
+   },
+   {
+    "name": "Anthony Kim",
+    "role": "único detenido en la operación por el cargamento de cocaína en Rabo de Peixe",
+    "evidence": {
+     "t": "06:40",
+     "quote": "Detuvieron a Anthony Kim, único hombre dentro de este yate."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El video reúne varios casos y no establece un único hecho central fechable. El nombre del antropólogo y el del misionero no se distinguen con claridad en los subtítulos; se normalizaron como Triloknath Pandit y John Allen Chau. El nombre del detenido se transcribe como «Anthony Kim», pero podría estar deformado por el subtitulado.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Marco Polo",
+    "context": "Viajero que, según el relato, describió a los sentineleses en el siglo XIII."
+   }
+  ]
+ }
+}

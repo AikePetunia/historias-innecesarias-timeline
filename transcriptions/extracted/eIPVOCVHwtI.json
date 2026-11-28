@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "video_id": "eIPVOCVHwtI",
+  "video_title": "Historias Innecesarias: Cristian Quiroz",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a5511ac793f818db",
+  "transcript_words": 1738,
+  "seconds": 18.9,
+  "cost_usd_list": null,
+  "input_tokens": 5007,
+  "output_tokens": 2427,
+  "extracted_at": "2026-11-26T20:41:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La muerte de Cristian Quiroz",
+  "category": "crimen",
+  "summary": "Un niño de cinco años cayó en un pozo de agua de dieciocho metros de profundidad sin señalizar en San Nicolás. Tras un dramático e improvisado operativo de rescate de 33 horas que mantuvo en vilo al país, fue hallado sin vida.",
+  "start": {
+   "value": "1998-03-19",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:32",
+    "quote": "19 de marzo de 1998 cristian quiroz de 5 años volvía del jardín caminando con su mamá por la avenida moreno en san nicolás provincia de buenos aires"
+   }
+  },
+  "end": {
+   "value": "2001",
+   "precision": "año",
+   "evidence": {
+    "t": "08:44",
+    "quote": "finalmente en 2001 el juez de san nicolás edgar rodríguez condenó a tres hombres a penas de entre dos años y dos años y diez meses por delito de homicidio culposo"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "San Nicolás de los Arroyos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Cristian Quiroz",
+    "role": "víctima, niño de cinco años que cayó en el pozo",
+    "evidence": {
+     "t": "00:32",
+     "quote": "cristian quiroz de 5 años volvía del jardín caminando con su mamá por la avenida moreno en san nicolás [...] cristian piso una vieja chapa oxidada llena de barro chapa que cubría un pozo"
+    }
+   },
+   {
+    "name": "Sebastián Arata",
+    "role": "niño voluntario que descendió al pozo en el intento de rescate",
+    "evidence": {
+     "t": "03:37",
+     "quote": "uno de los más personas en una de las tantas personas que ingresaron al fondo del pozo donde cayó cristian fue el niño sebastián arata"
+    }
+   },
+   {
+    "name": "Juan Antonio Corral",
+    "role": "intendente de San Nicolás al momento del hecho",
+    "evidence": {
+     "t": "06:41",
+     "quote": "nadie se hacía cargo de lo que había pasado ni el exintendente ni el intendente de ese momento juan antonio corral"
+    }
+   },
+   {
+    "name": "Héctor Lezcano",
+    "role": "juez de instrucción que investigó el caso y recaratuló la causa a homicidio culposo",
+    "evidence": {
+     "t": "07:11",
+     "quote": "el encargado de investigar fue el juez héctor lescano que recaratuló la causa de muerte por accidente a homicidio culposo"
+    }
+   },
+   {
+    "name": "Bartolomé Llobet",
+    "role": "titular de Defensa Civil de la provincia de Buenos Aires",
+    "evidence": {
+     "t": "08:13",
+     "quote": "el titular de defensa civil de ese momento o bartolomé loved dijo que envió un fax ofreciendo los elementos necesarios para el rescate pero que no fueron llamados"
+    }
+   },
+   {
+    "name": "Edgar Rodríguez",
+    "role": "juez de San Nicolás que dictó las condenas en 2001",
+    "evidence": {
+     "t": "08:44",
+     "quote": "finalmente en 2001 el juez de san nicolás edgar rodríguez condenó a tres hombres a penas de entre dos años y dos años y diez meses"
+    }
+   },
+   {
+    "name": "Juan José Gómez",
+    "role": "ingeniero y funcionario municipal condenado por homicidio culposo",
+    "evidence": {
+     "t": "08:44",
+     "quote": "fueron juan josé gómez ingeniero y funcionario municipal miguel ángel pamplonés el presidente de top sa y claudio fabián actis un inspector municipal"
+    }
+   },
+   {
+    "name": "Miguel Ángel Pampliega",
+    "role": "presidente de la empresa contratista TOPSA condenado por homicidio culposo",
+    "evidence": {
+     "t": "08:44",
+     "quote": "miguel ángel pamplonés el presidente de top sa y claudio fabián actis un inspector municipal"
+    }
+   },
+   {
+    "name": "Claudio Fabián Actis",
+    "role": "inspector municipal condenado por homicidio culposo",
+    "evidence": {
+     "t": "08:44",
+     "quote": "miguel ángel pamplonés el presidente de top sa y claudio fabián actis un inspector municipal"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Atentado a la AMIA (1994)",
+    "relation": "Antecedente que ya había evidenciado la falta de un organismo y protocolo estatal especializado en rescate de víctimas en Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "07:42",
+     "quote": "además se reconfirmó lo que ya se había visto después del atentado a la amia en argentina no había un organismo especializado en el rescate de víctimas"
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe 'loved' en lugar del apellido Bartolomé Llobet, y 'pamplonés' en lugar de Miguel Ángel Pampliega. Asimismo, menciona la firma subcontratista como 'jorges', probablemente Georgetti o similar.",
+  "status": "resuelto",
+  "status_note": "En 2001, la justicia condenó a tres responsables (un empresario y dos funcionarios) a penas de prisión en suspenso por homicidio culposo.",
+  "mentioned_people": []
+ }
+}

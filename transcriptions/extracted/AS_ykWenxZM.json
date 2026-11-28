@@ -1,0 +1,127 @@
+{
+ "meta": {
+  "video_id": "AS_ykWenxZM",
+  "video_title": "Historias Innecesarias: Camaras de seguridad y desaparecidos",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "474d21eeae53f68c",
+  "transcript_words": 1646,
+  "seconds": 20.1,
+  "cost_usd_list": null,
+  "input_tokens": 4561,
+  "output_tokens": 1045,
+  "extracted_at": "2026-11-26T21:53:56"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desapariciones registradas por cámaras de seguridad",
+  "category": "otro",
+  "summary": "El video reúne tres casos sin resolver en los que las cámaras registraron algunos de los últimos movimientos conocidos de las personas: Peter Bergmann, Timothy Pitzen y María Cash. Las imágenes aportaron pistas, pero no permitieron aclarar quién era Bergmann, dónde está Pitzen ni qué ocurrió con Cash.",
+  "start": {
+   "value": "2009-12-12",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:03",
+    "quote": "El primer vídeo analizado de las cámaras es del 12 de diciembre del 2009."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Vamos a ver algunos casos que hasta el día de hoy no han sido resueltos."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Sligo",
+    "region": "Condado de Sligo",
+    "country": "Irlanda",
+    "main": true
+   },
+   {
+    "name": "Rockford",
+    "region": "Illinois",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Salta",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Salvador de Jujuy",
+    "region": "Jujuy",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Peter Bergmann",
+    "role": "hombre no identificado hallado muerto en Sligo",
+    "evidence": {
+     "t": "01:34",
+     "quote": "Pide una habitación bajo el nombre de Peter Bergmann."
+    }
+   },
+   {
+    "name": "Timothy Pitzen",
+    "role": "niño desaparecido en 2011",
+    "evidence": {
+     "t": "03:06",
+     "quote": "Desaparición en 2011 cuando tenía seis años."
+    }
+   },
+   {
+    "name": "Amy Fry-Pitzen",
+    "role": "madre de Timothy, quien lo retiró de la escuela y luego fue hallada muerta",
+    "evidence": {
+     "t": "03:06",
+     "quote": "Las imágenes de las cámaras de seguridad muestran a su madre, Amy Fry-Pitzen."
+    }
+   },
+   {
+    "name": "María Cash",
+    "role": "diseñadora argentina desaparecida durante un viaje hacia Jujuy",
+    "evidence": {
+     "t": "05:09",
+     "quote": "La diseñadora salió de su casa en Barracas, Buenos Aires, rumbo a Jujuy."
+    }
+   },
+   {
+    "name": "Juan Pablo Dehumor",
+    "role": "amigo de María Cash, quien la esperaba en Jujuy",
+    "evidence": {
+     "t": "05:09",
+     "quote": "Se iba a encontrar con un amigo, Juan Pablo Dehumor, quien le iba a dar casa y trabajo."
+    }
+   },
+   {
+    "name": "Federico Cash",
+    "role": "padre de María, quien investigaba su desaparición y murió en un choque mientras seguía una pista",
+    "evidence": {
+     "t": "08:14",
+     "quote": "El padre de María Cash realizaba una investigación por su cuenta y viajaba a diferentes provincias siguiendo pistas."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción parece deformar el apellido del amigo de María Cash como «Dehumor»; se conserva esa forma porque no queda clara la grafía correcta. También hay errores en fechas y topónimos del relato de María: se menciona un «lunes 4 de julio» y luego el miércoles 6 y el jueves 7, sin indicar el año de forma explícita en esos pasajes. La historia compila tres casos distintos; la fecha de inicio corresponde al primero, el caso de Peter Bergmann.",
+  "status": "sin_resolver",
+  "status_note": "Los tres casos seguían sin resolverse según el video: no se identificó a Peter Bergmann ni se supo qué ocurrió con Timothy Pitzen o María Cash.",
+  "mentioned_people": []
+ }
+}

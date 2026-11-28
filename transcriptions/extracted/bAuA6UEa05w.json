@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "video_id": "bAuA6UEa05w",
+  "video_title": "Historias Innecesarias: Juan Castro - Historia completa",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ace04e116146eb61",
+  "transcript_words": 3374,
+  "seconds": 72.5,
+  "cost_usd_list": null,
+  "input_tokens": 7055,
+  "output_tokens": 9371,
+  "extracted_at": "2026-11-26T20:36:05"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Juan Castro",
+  "category": "cultura",
+  "summary": "Repaso por la trayectoria de Juan Castro, periodista y conductor que transformó la televisión argentina con programas innovadores y comprometidos. La historia aborda su consagración en los medios, su lucha contra las adicciones y la trágica caída desde el balcón de su departamento que derivó en su muerte y en una histórica causa por negligencia médica.",
+  "start": {
+   "value": "2004-02-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "14:39",
+    "quote": "Al día siguiente el 26 de febrero juan fue a trabajar a la productora endemol [...] cerca de las 19 horas juan castro cayó sin reflejos desde el primer piso."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "19:15",
+    "quote": "se finalizó la investigación ya que los hermanos de juan castro decidieron llegar a un acuerdo para evitar el juicio oral y público los profesionales procesados prestarían servicios comunitarios."
+   }
+  },
+  "end_label": "acuerdo judicial",
+  "places": [
+   {
+    "name": "Departamento de Juan Castro",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Hospital Fernández",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Sanatorio Otamendi",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Clínica Psiquiátrica Santa Rosa",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Juan Castro",
+    "role": "periodista y conductor televisivo víctima de la caída",
+    "evidence": {
+     "t": "00:00",
+     "quote": "hoy vamos a conocer la historia de huang castro su vida sus trabajos y su extraño y triste final."
+    }
+   },
+   {
+    "name": "Luis Pavesio",
+    "role": "pareja de Juan Castro que autorizó su egreso médico",
+    "evidence": {
+     "t": "14:09",
+     "quote": "hasta ahora la teoría más aceptada al menos por su familia es que quien firmó su salida fue su pareja luis pavesio."
+    }
+   },
+   {
+    "name": "Rubén Lescano",
+    "role": "psiquiatra de Juan Castro imputado por mala praxis",
+    "evidence": {
+     "t": "18:45",
+     "quote": "rubén lescano era su polémico psiquiatra y en vez de internarlo decidió que lo mejor era que mantenga su trabajo."
+    }
+   },
+   {
+    "name": "Dr. González",
+    "role": "director de la clínica Santa Rosa imputado en la causa penal",
+    "evidence": {
+     "t": "18:15",
+     "quote": "son el psiquiatra del doctor lezcano y el director de la clínica santa rosa el doctor gonzález."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Crimen de Clota Lanceta (2001)",
+    "relation": "Clota Lanceta fue el relacionista público que ofició de intermediario para presentar a Juan Castro y Ricardo Fort en 1992.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:13",
+     "quote": "si no sabes quién es la clota lanceta ni nada sobre su crimen te recomiendo el vídeo que hice sobre su caso."
+    }
+   },
+   {
+    "subject": "Ricardo Fort",
+    "relation": "Mantuvo una relación sentimental de seis meses con Juan Castro durante 1992.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:13",
+     "quote": "así como también el de ricardo fort en aquel año 1992 ricardo fort y juan castro tuvieron una breve relación de unos seis intensos meses."
+    }
+   }
+  ],
+  "doubts": "Se fija el 26 de febrero de 2004 como fecha de inicio por ser el hecho central (la caída desde el balcón), aunque el video recorre previamente su biografía desde su nacimiento el 13 de enero de 1971. El video no precisa el año exacto en que se homologó el acuerdo judicial que cerró la causa contra los médicos, posterior al peritaje de 2008.",
+  "status": "resuelto",
+  "status_note": "Se determinó que la caída fue provocada por un delirio fatal agitado y la causa penal contra seis médicos por homicidio culposo concluyó con una indemnización económica y tareas comunitarias para evitar el juicio oral.",
+  "mentioned_people": [
+   {
+    "name": "Mario Pergolini",
+    "context": "conductor de Feedback en radio Rock & Pop donde Castro dio sus primeros pasos laborales"
+   },
+   {
+    "name": "Ari Paluch",
+    "context": "conductor de Feedback y compañero de conducción en Crema Americana"
+   },
+   {
+    "name": "Pato Galván",
+    "context": "co-conductor junto a Juan Castro en Crema Americana"
+   },
+   {
+    "name": "Ricky Martin",
+    "context": "cantante con quien Castro mantuvo un romance secreto a fines de los años 90"
+   }
+  ]
+ }
+}

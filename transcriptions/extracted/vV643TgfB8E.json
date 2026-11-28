@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "video_id": "vV643TgfB8E",
+  "video_title": "Una GASEOSA sabor MATE?! El PEOR error de COCA COLA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "d3ad844884120110",
+  "transcript_words": 1133,
+  "seconds": 14.7,
+  "cost_usd_list": null,
+  "input_tokens": 4175,
+  "output_tokens": 1610,
+  "extracted_at": "2026-11-26T20:48:56"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Nativa, el fracaso de la gaseosa sabor mate de Coca-Cola",
+  "category": "curiosidad",
+  "summary": "En 2003, la filial argentina de Coca-Cola invirtió más de un millón de dólares para desarrollar y comercializar Nativa, una gaseosa con sabor a yerba mate. A pesar de los estudios de mercado previos que prometían gran aceptación, el producto fue rechazado masivamente por los consumidores y terminó cancelado a solo ocho meses de su lanzamiento.",
+  "start": {
+   "value": "2003",
+   "precision": "año",
+   "evidence": {
+    "t": "01:31",
+    "quote": "en el año 2003 cocacola dijo ok está bien la gaseosa sabor mate no le funcionó a otras marcas [...] y ahí nació la gaseosa nativa"
+   }
+  },
+  "end": {
+   "value": "2003",
+   "precision": "aproximada",
+   "evidence": {
+    "t": "03:03",
+    "quote": "antes de que se cumpla un año del lanzamiento de nativa se canceló su elaboración más específicamente a los 8 meses de que se ha largado la campaña"
+   }
+  },
+  "end_label": "discontinuación del producto",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Gaseosa Ricky (1960)",
+    "relation": "Primer antecedente comercial fallido en Argentina de una gaseosa con sabor a yerba mate.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "así surgió en 1960 la gaseosa llamada ricky su nombre horrible que era gaseosa sabor mate de más está decir que fue un fracaso rotundo"
+    }
+   },
+   {
+    "subject": "Gaseosa Che Mate (2000)",
+    "relation": "Antecedente inmediato de intento y fracaso comercial de gaseosa sabor mate previo a la apuesta de Coca-Cola.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:00",
+     "quote": "en el año 2000 apareció che mate otra diosa sabor mate que tampoco tuvo éxito"
+    }
+   }
+  ],
+  "doubts": "El video no precisa el mes exacto del lanzamiento en 2003 ni de la cancelación a los ocho meses, por lo que el cierre podría haber ocurrido a fines de 2003 o principios de 2004.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

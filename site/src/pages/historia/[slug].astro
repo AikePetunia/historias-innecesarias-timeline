@@ -1,0 +1,189 @@
+---
+import Brand from "../../components/Brand.astro";
+import ThemeToggle from "../../components/ThemeToggle.astro";
+import Base from "../../layouts/Base.astro";
+import YouTube from "../../components/YouTube.astro";
+import "../../styles/page.css";
+import { stories, byId, CATS, REL, storyUrl, connectionsOf, type Story } from "../../lib/data";
+
+export function getStaticPaths() {
+  return stories.map((s) => ({ params: { slug: s.slug }, props: { story: s } }));
+}
+
+const { story: s } = Astro.props as { story: Story };
+const conns = connectionsOf(s.id);
+const extraFacts = s.facts.filter((f) => f.type !== "otro");
+const UNSOLVED: Record<string, string> = { sin_resolver: "Sin resolver", impune: "Impune", en_curso: "En curso" };
+const canonical = new URL(`/historia/${s.slug}/`, Astro.site ?? Astro.url).toString();
+const description = `${s.dateText ? s.dateText + ". " : ""}${s.summary}`.slice(0, 200);
+const iso = (d?: string | null) => (d && /^\d{4}(-\d{2}){0,2}$/.test(d) ? d : undefined);
+const dur = (n: number) => `PT${Math.floor(n / 60)}M${n % 60}S`;
+// Datos estructurados: el video y el hecho que narra. Nada para las de restricción de edad.
+const jsonld = s.ageRestricted ? undefined : [
+  {
+    "@context": "https://schema.org", "@type": "VideoObject",
+    name: s.videoTitle, description: s.summary,
+    thumbnailUrl: [`https://i.ytimg.com/vi/${s.id}/hqdefault.jpg`, `https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`],
+    embedUrl: `https://www.youtube-nocookie.com/embed/${s.id}`, url: `https://www.youtube.com/watch?v=${s.id}`,
+    ...(s.duration ? { duration: dur(s.duration) } : {}), inLanguage: "es",
+    author: { "@type": "Organization", name: "Historias Innecesarias", url: "https://www.youtube.com/channel/UCoGBPBXyq28cE4g2TaB6lRQ" },
+    about: {
+      "@type": "Event", name: s.title,
+      ...(iso(s.start) ? { startDate: iso(s.start) } : {}), ...(iso(s.end) ? { endDate: iso(s.end) } : {}),
+      ...(s.place ? { location: { "@type": "Place", name: [s.place, s.region, s.country].filter(Boolean).join(", ") } } : {}),
+    },
+    mentions: s.people.slice(0, 12).map((p) => ({ "@type": "Person", name: p.name, description: p.role })),
+  },
+  {
+    "@context": "https://schema.org", "@type": "BreadcrumbList",
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Línea del tiempo", item: new URL("/", Astro.site ?? Astro.url).toString() },
+      { "@type": "ListItem", position: 2, name: "Historias", item: new URL("/historias/", Astro.site ?? Astro.url).toString() },
+      { "@type": "ListItem", position: 3, name: s.title, item: canonical },
+    ],
+  },
+];
+---
+<Base title={s.ageRestricted ? "Video con restricción de edad · Cronología de Historias Innecesarias" : `${s.title} · Cronología de Historias Innecesarias`} description={s.ageRestricted ? "Video con restricción de edad." : description} image={s.ageRestricted ? undefined : `https://i.ytimg.com/vi/${s.id}/hqdefault.jpg`} noindex={s.ageRestricted} type="article" jsonld={jsonld}>
+  <main class={`page ${s.ageRestricted ? "age-locked" : ""}`} style={`--catc: var(--c-${s.cat})`}>
+    {s.ageRestricted && (
+      <section class="age-only">
+        <a class="back" href="/">← Volver a la línea del tiempo</a>
+        <b>Restricción de edad</b>
+        <p>El video contiene restricción de edad. Puede incluir: {(s.ageReasons ?? ["temas sensibles"]).join(", ")}.</p>
+        <button type="button" class="age-btn" data-age-one>Mostrar este video, soy mayor de 18</button>
+        <button type="button" class="link-btn" data-age-all>Mostrar todos los videos con restricción de edad</button>
+      </section>
+    )}
+    <nav class="topbar" aria-label="Navegación">
+      <a class="site" href="/">Historias Innecesarias, en el tiempo</a>
+      <span class="top-end"><a href={`/#${s.slug}`}>← Ver en la línea del tiempo</a><ThemeToggle /></span>
+    </nav>
+
+    <header class="story-head">
+      <div class="eyebrow">
+        <span class="cat">{CATS[s.cat] ?? s.cat}</span>
+        {s.bio && !s.ageRestricted && <span class="bio-tag">Biografía</span>}
+
+        <span class="when">{s.dateText || "Sin fecha"}</span>
+      </div>
+      <h1>{s.title}</h1>
+      {s.subtitle && s.subtitle !== s.title && <p class="subtitle">{s.subtitle}</p>}
+      {s.place && (
+        <p class="place">
+          <svg class="pin" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+          {s.flag} {[s.place, s.countryCode === "AR" ? s.region : "", s.country].filter((x, i, a) => x && !a.slice(0, i).some((y) => y && y.includes(x))).join(", ")}
+        </p>
+      )}
+    </header>
+
+    <YouTube id={s.id} title={s.videoTitle} />
+
+    {UNSOLVED[s.status] && (
+      <section class="justice">
+        <b>{UNSOLVED[s.status]}</b>
+        {s.statusNote && <span>{s.statusNote}</span>}
+        <span class="muted">Que no se olvide: compartí la historia.</span>
+      </section>
+    )}
+
+    <p class="lead">{s.summary}</p>
+
+    <div class="share">
+      <button type="button" class="share-btn" data-title={s.title} data-text={UNSOLVED[s.status] ? `Recordá este caso: ${s.title}` : s.title}>{UNSOLVED[s.status] ? "Compartir el caso" : "Compartir"}</button>
+      <a href={`https://wa.me/?text=${encodeURIComponent(s.title + " " + canonical)}`} target="_blank" rel="noopener">WhatsApp</a>
+      <a href={`https://x.com/intent/post?text=${encodeURIComponent(s.title)}&url=${encodeURIComponent(canonical)}`} target="_blank" rel="noopener">X</a>
+    </div>
+
+    {s.verify && (
+      <section>
+        <span class="flag">a verificar</span>
+        <p class="note">{s.verifyNote}</p>
+      </section>
+    )}
+
+    {s.endText && <p class="note">Desenlace: {s.endText}</p>}
+
+    {conns.length > 0 && (
+      <section>
+        <h2>Conexiones</h2>
+        {conns.map((c) => {
+          const other = byId[c.a === s.id ? c.b : c.a];
+          const dir = c.kind === "consecuencia" ? (c.a === s.id ? "Esta historia llevó a:" : "Viene de:") : "Con:";
+          return (
+            <details class="conn">
+              <summary>
+                <span class={`badge ${c.origin === "dicha" ? "" : "inferred"}`}>{REL[c.kind]}</span>
+                <h3>{c.title.charAt(0).toUpperCase() + c.title.slice(1)}</h3>
+                <small>{dir} {other.ageRestricted ? "Video con restricción de edad" : other.title}</small>
+              </summary>
+              <p>{c.why}</p>
+              {c.evidence.map((e) => (
+                <div class="quote"><p>«{e.quote}»</p><small>en «{byId[e.in]?.title}»</small></div>
+              ))}
+              <a class="other" href={storyUrl(other)}>
+                <img src={`https://i.ytimg.com/vi/${other.id}/mqdefault.jpg`} alt="" loading="lazy" />
+                <span><b>{other.title}</b><small>{other.dateText || "Sin fecha"}</small></span>
+              </a>
+            </details>
+          );
+        })}
+      </section>
+    )}
+
+    {s.people.length > 0 && (
+      <section>
+        <h2>Personas</h2>
+        <ul class="people">
+          {s.people.map((p) => <li><b>{p.name}</b><span>{p.role}</span></li>)}
+        </ul>
+      </section>
+    )}
+
+    {extraFacts.length > 0 && (
+      <section>
+        <h2>Datos</h2>
+        <ul>
+          {extraFacts.map((f) => <li>{f.value}</li>)}
+        </ul>
+      </section>
+    )}
+
+    <section>
+      <h2>Fuentes</h2>
+      <ul class="sources">
+        <li><a href={`https://www.youtube.com/watch?v=${s.id}`} target="_blank" rel="noopener">El video: {s.videoTitle}</a></li>
+        {s.sources.map((src) => <li><a href={src.url} target="_blank" rel="noopener">{src.site}</a> <small>{src.url.replace(/^https?:\/\/(www\.)?/, "").slice(0, 70)}</small></li>)}
+      </ul>
+      {s.sources.length === 0 && <p class="note">La descripción del video no lista fuentes.</p>}
+    </section>
+
+    <footer class="page-foot">
+      {!s.reviewed && <p>Datos extraídos automáticamente de la transcripción del video y todavía sin revisión humana.</p>}
+      <p>Proyecto hecho por fans, no oficial. El video y su contenido pertenecen a su creador. <a href="/acerca/">Más información</a>.</p>
+    </footer>
+  </main>
+  <Brand />
+  <script>
+    // Restricción de edad: censurado hasta confirmar. "Todos" queda guardado en el navegador.
+    const AGE_KEY = "hi-age-ok";
+    const unlock = (el: Element) => el.classList.remove("age-locked");
+    let ageAll = false;
+    try { ageAll = localStorage.getItem(AGE_KEY) === "1"; } catch { /* sin almacenamiento */ }
+    document.querySelectorAll(".age-locked").forEach((el) => {
+      if (ageAll) return unlock(el);
+      el.querySelector("[data-age-one]")?.addEventListener("click", () => unlock(el));
+      el.querySelector("[data-age-all]")?.addEventListener("click", () => {
+        try { localStorage.setItem(AGE_KEY, "1"); } catch { /* sin almacenamiento */ }
+        unlock(el);
+      });
+    });
+    document.querySelectorAll<HTMLButtonElement>(".share-btn").forEach((b) => {
+      b.addEventListener("click", async () => {
+        const data = { title: b.dataset.title, text: b.dataset.text, url: location.href };
+        if (navigator.share) { try { await navigator.share(data); return; } catch { /* cancelado */ } }
+        try { await navigator.clipboard.writeText(location.href); b.textContent = "Link copiado"; } catch { b.textContent = location.href; }
+      });
+    });
+  </script>
+</Base>

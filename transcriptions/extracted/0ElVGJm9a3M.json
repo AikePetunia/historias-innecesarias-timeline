@@ -1,0 +1,197 @@
+{
+ "meta": {
+  "video_id": "0ElVGJm9a3M",
+  "video_title": "Historias Innecesarias: TOMA de REHENES televisada - Asalto Banco del Progreso",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "064939511ee6f0ed",
+  "transcript_words": 2221,
+  "seconds": 23.2,
+  "cost_usd_list": null,
+  "input_tokens": 5687,
+  "output_tokens": 3179,
+  "extracted_at": "2026-11-26T20:27:09"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Toma de rehenes en el Banco del Progreso",
+  "category": "crimen",
+  "summary": "Un neurocirujano endeudado asalta disfrazado una sucursal bancaria en Santo Domingo y toma a empleadas como rehenes. La tensa situación se prolonga por más de doce horas y es televisada en directo, desembocando en un trágico tiroteo final con la policía.",
+  "start": {
+   "value": "1993-03-01",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Lunes primero de marzo de 1993 Santo Domingo capital de República Dominicana la sucursal de gascue del banco del Progreso ubicada sobre la Avenida Independencia abre sus puertas..."
+   }
+  },
+  "end": {
+   "value": "1993-03-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:49",
+    "quote": "Pasadas las 3:30 de la mañana finalmente la policía logró ingresar al banco dando así por finalizada la toma de Rehenes..."
+   }
+  },
+  "end_label": "asalto frustrado y muerte del asaltante",
+  "places": [
+   {
+    "name": "Sucursal Gascue del Banco del Progreso",
+    "region": "Distrito Nacional",
+    "country": "República Dominicana",
+    "main": true
+   },
+   {
+    "name": "Santo Domingo",
+    "region": "Distrito Nacional",
+    "country": "República Dominicana",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Cristóbal Eliseo Payano Rodríguez",
+    "role": "asaltante del banco y médico neurocirujano",
+    "evidence": {
+     "t": "10:49",
+     "quote": "Era el neurocirujano Cristóbal eliceo payano Rodríguez quien Trabajaba en un reconocido Centro Médico de la ciudad..."
+    }
+   },
+   {
+    "name": "Celeste Paulino",
+    "role": "asistente del banco tomada de rehén y asesinada en el desenlace",
+    "evidence": {
+     "t": "09:45",
+     "quote": "Y el otro en la cara de Celeste Paulino matándola al instante."
+    }
+   },
+   {
+    "name": "Gilda Suero de Arias",
+    "role": "gerenta del banco tomada como rehén",
+    "evidence": {
+     "t": "07:11",
+     "quote": "Freddy veras Goico habló en vivo durante su programa Punto final con la gerenta del banco Gilda suero de Arias..."
+    }
+   },
+   {
+    "name": "Uchi Lora",
+    "role": "periodista que intervino como mediador y rehén voluntario para conducir el auto de fuga",
+    "evidence": {
+     "t": "08:13",
+     "quote": "En este momento es cuando el periodista uchi Lora decide acercarse a la puerta con las llaves del coche para comenzar a negociar..."
+    }
+   },
+   {
+    "name": "Mario Peguero Hermida",
+    "role": "coronel de la policía dominicana a cargo de las negociaciones iniciales",
+    "evidence": {
+     "t": "02:02",
+     "quote": "Finalmente lograron comunicarse por teléfono y el coronel Mario peguero hermida intentó llegar a un acuerdo..."
+    }
+   },
+   {
+    "name": "Maribel Muñoz",
+    "role": "rehén rescatada por la policía tras salir a buscar las llaves del vehículo",
+    "evidence": {
+     "t": "03:02",
+     "quote": "Maribel Muñoz una de las Rehenes saldría del banco y se acercaría al auto de la gerente para poder recuperar la llave..."
+    }
+   },
+   {
+    "name": "Radamés Gómez Pepín",
+    "role": "periodista y director del diario El Nacional que intervino como negociador",
+    "evidence": {
+     "t": "03:32",
+     "quote": "El primero en aparecer fue un conocido periodista dominicano y director del diario El Nacional radamés Gómez pepín..."
+    }
+   },
+   {
+    "name": "Francisco Reus",
+    "role": "sacerdote episcopal que ofreció un salvoconducto y propuso canjearse por rehenes",
+    "evidence": {
+     "t": "04:34",
+     "quote": "Por la tarde llegó la segunda personalidad el padre Francisco Reus de la iglesia episcopal..."
+    }
+   },
+   {
+    "name": "Freddy Beras-Goico",
+    "role": "conductor de televisión y humorista que intentó mediar e intercambiarse por rehenes",
+    "evidence": {
+     "t": "05:07",
+     "quote": "Media hora después llegó un nuevo personaje Freddy veras Goico presentador de televisión y humorista dominicano..."
+    }
+   },
+   {
+    "name": "Rafael Corporán de los Santos",
+    "role": "alcalde del Distrito Nacional que intentó mediar en la toma",
+    "evidence": {
+     "t": "06:09",
+     "quote": "Quienes también intentaron negociar fueron el alcalde del distito nacional En ese entonces Rafael corporán de los santos..."
+    }
+   },
+   {
+    "name": "Francisco José Arnaiz",
+    "role": "monseñor católico que intentó canjearse por rehenes",
+    "evidence": {
+     "t": "06:09",
+     "quote": "Y el monseñor Francisco José arnais que también quería canjearse por reenes pero tampoco prosperó..."
+    }
+   },
+   {
+    "name": "Belkis Leonardo",
+    "role": "rehén liberada para comunicar las exigencias del asaltante",
+    "evidence": {
+     "t": "06:41",
+     "quote": "A las 9:30 de la noche el asaltante decidió liberar a una de las Rehenes Belkis Leonardo y le dio la tarea de decirle a las autoridades..."
+    }
+   },
+   {
+    "name": "María del Carmen Cabral",
+    "role": "empleada del banco tomada de rehén que escapó durante el tiroteo",
+    "evidence": {
+     "t": "08:44",
+     "quote": "Ellas eran la gerente del lugar Gilda suero de Arias la asistente Celeste Paulino y la empleada María del Carmen Cabral..."
+    }
+   },
+   {
+    "name": "Alejandrina Figueredo",
+    "role": "conserje del banco tomada como rehén y herida durante el tiroteo",
+    "evidence": {
+     "t": "08:44",
+     "quote": "Mientras que la conserge Alejandrina figueredo se quedó dentro del banco por órdenes del ladrón..."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Fuga o muerte (Uchi Lora)",
+    "evidence": {
+     "t": "11:51",
+     "quote": "Uchil Lora el periodista que lo logró negociar escribió el libro fuga o muerte basado en estos hechos..."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Masacre de Ramallo (1999)",
+    "relation": "Caso testigo argentino de fallos operacionales de las fuerzas de seguridad durante una toma de rehenes bancaria con desenlace mortal.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:22",
+     "quote": "El caso se usa como ejemplo de qué cosas no hacer en una toma de Rehenes algo muy similar a lo que ocurre en nuestro país Argentina con la masacre de ramayo."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe 'arnais' por Arnaiz y 'ramayo' por Ramallo. No se realizó autopsia al cuerpo de Celeste Paulino, dejando sin determinar judicialmente si la bala que la mató provenía del asaltante o de un francotirador policial.",
+  "status": "resuelto",
+  "status_note": "El secuestrador fue abatido en el lugar por la policía; la muerte de la rehén Celeste Paulino no tuvo culpables judiciales determinados por falta de autopsia.",
+  "mentioned_people": [
+   {
+    "name": "Joaquín Balaguer",
+    "context": "Presidente de la República Dominicana al momento del hecho, ofreció pasaporte y salvoconducto al asaltante."
+   }
+  ]
+ }
+}

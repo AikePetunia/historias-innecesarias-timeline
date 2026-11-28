@@ -1,0 +1,159 @@
+{
+ "meta": {
+  "video_id": "HP7ST5AuJ9Q",
+  "video_title": "Historias Innecesarias: Cuando las MONTAÑAS RUSAS fallan",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b5fc5d05af43179b",
+  "transcript_words": 2694,
+  "seconds": 21.7,
+  "cost_usd_list": null,
+  "input_tokens": 6300,
+  "output_tokens": 2510,
+  "extracted_at": "2026-11-26T20:27:31"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Cuando las montañas rusas fallan",
+  "category": "catastrofe",
+  "summary": "Recorrido por los orígenes y la evolución de las montañas rusas, centrado en los accidentes más graves y letales de su historia. A través de fallas mecánicas y negligencias en distintos parques del mundo, se expone cómo cada tragedia impulsó cambios en las normativas y controles de seguridad.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:31",
+    "quote": "Mucho antes de ser maravillas de la ingeniería que te revolean por el aire a velocidades inimaginables, las montañas rusas eran simplemente toboganes de madera."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "14:51",
+    "quote": "Como vemos, las medidas de seguridad fueron evolucionando para que estos accidentes sean cada vez menos probables."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Coney Island",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Battersea Park",
+    "region": "Londres",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Six Flags Over Texas",
+    "region": "Texas",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Marcus Thompson",
+    "role": "pionero e inversor en montañas rusas en Coney Island",
+    "evidence": {
+     "t": "01:32",
+     "quote": "En 1883 apareció Marcus Thompson, quien viajó hasta Coney Island donde quería invertir en un parque de diversión."
+    }
+   },
+   {
+    "name": "Philip Hinkle",
+    "role": "constructor pionero de montañas rusas con sistema de poleas",
+    "evidence": {
+     "t": "02:03",
+     "quote": "Al año siguiente, un californiano llamado Philip Hinkle construyó una superior a la de Thompson: tenía una polea que elevaba el tren hasta lo más alto."
+    }
+   },
+   {
+    "name": "Thomas Ward",
+    "role": "director de la atracción acusado por el accidente fatal de 1915",
+    "evidence": {
+     "t": "04:06",
+     "quote": "Thomas Ward, el director de la atracción, fue arrestado y acusado de homicidio, pero al final un jurado lo exoneró."
+    }
+   },
+   {
+    "name": "Clara Moles",
+    "role": "sobreviviente del accidente de 1915",
+    "evidence": {
+     "t": "04:06",
+     "quote": "Solo dos de los pasajeros sobrevivieron: Clara Moles y su hijo Edward de 4 años."
+    }
+   },
+   {
+    "name": "Frank Edge",
+    "role": "ingeniero inspector responsabilizado penalmente por la tragedia de Battersea Park de 1972",
+    "evidence": {
+     "t": "07:41",
+     "quote": "Se determinó que tanto el ingeniero Frank Edge, quien realizaba las inspecciones, como quien estaba a cargo de la atracción, James Hogan, eran responsables."
+    }
+   },
+   {
+    "name": "James Hogan",
+    "role": "encargado de la atracción Big Dipper responsabilizado por la tragedia de 1972",
+    "evidence": {
+     "t": "07:41",
+     "quote": "Como quien estaba a cargo de la atracción, James Hogan, eran responsables de la tragedia."
+    }
+   },
+   {
+    "name": "Julijonas Urbonas",
+    "role": "ingeniero y artista que conceptualizó la Euthanasia Coaster",
+    "evidence": {
+     "t": "10:15",
+     "quote": "En 2010, el ingeniero y artista Julijonas Urbonas diseñó una montaña rusa diseñada para literalmente matar a sus pasajeros."
+    }
+   },
+   {
+    "name": "Rosa Ayala Gaona Esparza",
+    "role": "víctima mortal en la atracción Texas Giant en 2013",
+    "evidence": {
+     "t": "12:16",
+     "quote": "El día del accidente, Rosa Ayala Gaona Esparza, una mujer de 52 años, abordó la montaña rusa."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Cierre y accidentes del Italpark",
+    "relation": "Caso previo cubierto por el canal sobre tragedias y fallas de seguridad en parques de diversiones.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "En este canal ya hemos hablado de parques de diversiones como en el video de Italpark y su maldición."
+    }
+   },
+   {
+    "subject": "Action Park",
+    "relation": "Caso previo cubierto por el canal sobre la falta de control y los peligros en parques recreativos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Y de parques acuáticos terriblemente peligrosos como en el de Action Park."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma 'Italpark' como 'Little Park' [00:00] y 'Battersea Park' como 'buttery Park' [06:07]. Además, el relato menciona que la montaña rusa Formula Rossa queda en Arabia Saudita [14:20], aunque en realidad está ubicada en Abu Dabi, Emiratos Árabes Unidos.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Catalina II de Rusia",
+    "context": "emperatriz rusa mencionada por impulsar toboganes trineo con ruedas en sus jardines imperiales"
+   },
+   {
+    "name": "Walt Disney",
+    "context": "empresario mencionado por revitalizar y transformar la seguridad e imagen de los parques de diversiones"
+   }
+  ]
+ }
+}

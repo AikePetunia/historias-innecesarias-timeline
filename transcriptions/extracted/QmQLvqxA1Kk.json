@@ -1,0 +1,932 @@
+{
+ "meta": {
+  "video_id": "QmQLvqxA1Kk",
+  "video_title": "Historias Innecesarias: OVNIS en Latinoamérica",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "603bc722a657addc",
+  "transcript_words": 9412,
+  "seconds": 115.2,
+  "cost_usd_list": 0.5246644,
+  "input_tokens": 75660,
+  "output_tokens": 15096,
+  "extracted_at": "2026-11-26T19:25:41"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "OVNIs en Latinoamérica",
+  "category": "curiosidad",
+  "summary": "Repaso de los casos OVNI más conocidos de América Latina, puestos al lado de la historia estadounidense: Roswell, el Proyecto Libro Azul y el AATIP. Recorre avistamientos, fotos, persecuciones de pilotos y supuestas abducciones en Argentina, Brasil, Chile, México, Costa Rica y Bolivia desde el siglo XIX hasta hoy. También cuenta cómo los medios y figuras como Zerpa, Maussan y Chiche Gelblung instalaron el tema, y presenta los programas oficiales de las fuerzas armadas de la región, que hoy logran explicar casi todos los casos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Roswell",
+    "region": "Nuevo México",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Copiapó",
+    "region": "Atacama",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Zacatecas",
+    "region": "Zacatecas",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Esquina de calles 25 y 56, La Plata",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Isla Trinidad",
+    "region": "Espírito Santo",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Córdoba",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Bahía Blanca",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Base Aeronaval Comandante Espora",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Trancas",
+    "region": "Tucumán",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Caleta Olivia",
+    "region": "Santa Cruz",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Museo OVNI, Victoria",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Lago de Cote",
+    "region": "Alajuela",
+    "country": "Costa Rica",
+    "main": false
+   },
+   {
+    "name": "Campo de Mayo",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Coyame",
+    "region": "Chihuahua",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Ruta 3, cerca de Villa Bordeu",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Constitución",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Altiplano (Putre)",
+    "region": "Arica y Parinacota",
+    "country": "Chile",
+    "main": false
+   },
+   {
+    "name": "Isla de Colares",
+    "region": "Pará",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Tarija",
+    "region": "Tarija",
+    "country": "Bolivia",
+    "main": false
+   },
+   {
+    "name": "Aguas Blancas",
+    "region": "Salta",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "La Dulce",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Venado Tuerto",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ruta 19 entre Arroyito y Tránsito",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Base Naval Puerto Belgrano",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ciudad de México",
+    "region": "Ciudad de México",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "Aeropuerto de Bariloche",
+    "region": "Río Negro",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Varginha",
+    "region": "Minas Gerais",
+    "country": "Brasil",
+    "main": false
+   },
+   {
+    "name": "Golfo de Campeche",
+    "region": "Campeche",
+    "country": "México",
+    "main": false
+   },
+   {
+    "name": "General Pico",
+    "region": "La Pampa",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Península Valdés",
+    "region": "Chubut",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Puerto Tirol",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "William Brazel",
+    "role": "granjero que encontró los restos del incidente de Roswell (1947)",
+    "evidence": {
+     "t": "00:00",
+     "quote": "un granjero llamado William Brazel sale a recorrer su campo después de una tormenta"
+    }
+   },
+   {
+    "name": "Kenneth Arnold",
+    "role": "piloto cuyo avistamiento sobre el monte Rainier (1947) dio origen a la expresión 'platillos voladores'",
+    "evidence": {
+     "t": "03:35",
+     "quote": "un piloto llamado Kenneth Arnold reportó haber"
+    }
+   },
+   {
+    "name": "José Árbol y Bonilla",
+    "role": "astrónomo que fotografió más de 400 objetos frente al sol en Zacatecas (1883)",
+    "evidence": {
+     "t": "03:04",
+     "quote": "el astrónomo José Arbolí Bonilla fotografió desde su observatorio más de 400 objetos oscuros"
+    }
+   },
+   {
+    "name": "Almiro Baraúna",
+    "role": "fotógrafo que tomó las fotos del OVNI de la isla Trinidad desde el buque Almirante Saldanha (1958)",
+    "evidence": {
+     "t": "05:39",
+     "quote": "un fotógrafo llamado Almiro Baraúna vio, a plena luz del día un objeto con forma de Saturno"
+    }
+   },
+   {
+    "name": "Juscelino Kubitschek",
+    "role": "presidente de Brasil que autorizó publicar las fotos de la isla Trinidad",
+    "evidence": {
+     "t": "06:10",
+     "quote": "Kubitschek, autorizó personalmente la publicación de las fotos un mes después"
+    }
+   },
+   {
+    "name": "Hugo Niotti",
+    "role": "capitán de la Fuerza Aérea Argentina que fotografió un objeto cónico en Córdoba (1960)",
+    "evidence": {
+     "t": "07:11",
+     "quote": "el capitán Hugo Niotti fotografió sobre la ruta un objeto cónico"
+    }
+   },
+   {
+    "name": "Miguel Tomé",
+    "role": "fotógrafo de La Nueva Provincia que fotografió un objeto luminoso sobre Bahía Blanca (1962)",
+    "evidence": {
+     "t": "07:42",
+     "quote": "el fotógrafo Miguel Tomé del diario La Nueva Provincia capturó la imagen de un objeto luminoso"
+    }
+   },
+   {
+    "name": "Yolié Moreno",
+    "role": "testigo del caso Trancas (1963), última testigo viva",
+    "evidence": {
+     "t": "08:13",
+     "quote": "las hermanas Argentina y Jolly Moreno, junto con Dora Martín Guzmán"
+    }
+   },
+   {
+    "name": "Argentina Moreno",
+    "role": "testigo del caso Trancas (1963)",
+    "evidence": {
+     "t": "08:13",
+     "quote": "las hermanas Argentina y Jolly Moreno"
+    }
+   },
+   {
+    "name": "Dora Martina Guzmán",
+    "role": "empleada de 15 años, testigo del caso Trancas (1963)",
+    "evidence": {
+     "t": "08:13",
+     "quote": "Dora Martín Guzmán, una empleada de apenas 15 años"
+    }
+   },
+   {
+    "name": "Roberto Banchs",
+    "role": "investigador que planteó que las maniobras militares podían explicar el caso Trancas",
+    "evidence": {
+     "t": "09:15",
+     "quote": "El investigador Roberto Banch, sin embargo, señaló que entre el 17 y el 26 de octubre"
+    }
+   },
+   {
+    "name": "Silvia Pérez Simondini",
+    "role": "testigo del avistamiento de Caleta Olivia (1967), fundadora de Visión OVNI, CEFORA y el Museo OVNI de Victoria",
+    "evidence": {
+     "t": "09:15",
+     "quote": "Silvia Pérez Simondini vio desde su casa en Caleta Olivia, Santa Cruz, un objeto"
+    }
+   },
+   {
+    "name": "Andrea Pérez Simondini",
+    "role": "hija de Silvia, cofundadora de Visión OVNI, CEFORA y el Museo OVNI",
+    "evidence": {
+     "t": "09:45",
+     "quote": "Junto con Andrea, su hija, fundó Visión Ovni en 1991"
+    }
+   },
+   {
+    "name": "Sergio Loaiza",
+    "role": "fotógrafo aéreo cuya cámara automática captó el OVNI del lago de Cote, Costa Rica (1971)",
+    "evidence": {
+     "t": "10:47",
+     "quote": "el fotógrafo aéreo Sergio Loaiza sobrevolaba el lago Cote a bordo de un bimotor"
+    }
+   },
+   {
+    "name": "Jacques Vallée",
+    "role": "astrofísico que analizó la foto del lago de Cote",
+    "evidence": {
+     "t": "11:17",
+     "quote": "La imagen fue analizada por el astrofísico Jacques Vallée y el ingeniero aeroespacial Richard Haines"
+    }
+   },
+   {
+    "name": "Richard Haines",
+    "role": "ingeniero aeroespacial, ex NASA, que analizó la foto del lago de Cote",
+    "evidence": {
+     "t": "11:17",
+     "quote": "el ingeniero aeroespacial Richard Haines, ex investigador de la NASA"
+    }
+   },
+   {
+    "name": "Ricardo Vílchez",
+    "role": "investigador costarricense que envió la foto del lago de Cote a Ground Saucer Watch",
+    "evidence": {
+     "t": "11:17",
+     "quote": "el investigador costarricense Ricardo"
+    }
+   },
+   {
+    "name": "Leslie Kean",
+    "role": "periodista que en The New Yorker destacó la foto del lago de Cote (2021)",
+    "evidence": {
+     "t": "11:47",
+     "quote": "la periodista Leslie Kean la destacó en un artículo en The New Yorker"
+    }
+   },
+   {
+    "name": "Ramón Héctor Flores",
+    "role": "piloto instructor de Gendarmería perseguido por un objeto en Campo de Mayo (1972)",
+    "evidence": {
+     "t": "12:47",
+     "quote": "el segundo comandante Ramón Héctor Flores, piloto instructor de Gendarmería Nacional"
+    }
+   },
+   {
+    "name": "Dionisio Llanca",
+    "role": "camionero que denunció una abducción en la ruta 3 cerca de Bahía Blanca (1973)",
+    "evidence": {
+     "t": "15:51",
+     "quote": "Dionisio Llanca, camionero de 25 años, transportaba materiales de construcción rumbo a Río Gallegos"
+    }
+   },
+   {
+    "name": "Fabio Zerpa",
+    "role": "ufólogo uruguayo-argentino; investigó el caso Llanca (Operación Bordeu) y documentó más de 3000 casos",
+    "evidence": {
+     "t": "31:14",
+     "quote": "tomando nota de absolutamente todo el fenómeno: Fabio Serpa. Uruguayo de"
+    }
+   },
+   {
+    "name": "Guillermo Roncoroni",
+    "role": "investigador que en 1977 acusó de fraude al caso Llanca",
+    "evidence": {
+     "t": "17:23",
+     "quote": "Guillermo Roncoroni publicó en 1977 un informe alegando fraude"
+    }
+   },
+   {
+    "name": "Carlos Alberto Díaz",
+    "role": "empleado ferroviario supuestamente teletransportado de Bahía Blanca a Buenos Aires (1975)",
+    "evidence": {
+     "t": "17:54",
+     "quote": "Carlos Alberto Díaz, empleado ferroviario de 28 años, terminó de trabajar como mozo"
+    }
+   },
+   {
+    "name": "Armando Valdés Garrido",
+    "role": "cabo del ejército chileno que desapareció 15 minutos en una patrulla (1977) y después negó haber sido abducido",
+    "evidence": {
+     "t": "19:25",
+     "quote": "el cabo Armando Valdés Garrido patrullaba junto a siete soldados"
+    }
+   },
+   {
+    "name": "Pedro Rosales",
+    "role": "soldado de la patrulla de Valdés que vio primero las luces",
+    "evidence": {
+     "t": "19:25",
+     "quote": "uno de ellos, Pedro Rosales, notó que había dos luces violetas"
+    }
+   },
+   {
+    "name": "Wellaide Cecim Carvalho",
+    "role": "médica de Colares que atendió a las víctimas del 'chupa chupa'",
+    "evidence": {
+     "t": "21:58",
+     "quote": "el consultorio de la doctora Wellaidese Sim Carvalho, la médica del pueblo"
+    }
+   },
+   {
+    "name": "Uyrangê Hollanda",
+    "role": "capitán de la Fuerza Aérea Brasileña al frente de la Operação Prato; murió en 1997",
+    "evidence": {
+     "t": "22:28",
+     "quote": "liderada por el capitán Uyrangê Bolívar Soares Nogueira de Holanda Lima"
+    }
+   },
+   {
+    "name": "Ademar José Gevaerd",
+    "role": "editor de la revista UFO que entrevistó a Hollanda (1997)",
+    "evidence": {
+     "t": "22:59",
+     "quote": "En 1997 contactó a"
+    }
+   },
+   {
+    "name": "Marco Antonio Petit",
+    "role": "investigador que participó de la entrevista filmada a Hollanda",
+    "evidence": {
+     "t": "23:31",
+     "quote": "junto al investigador Marco Antonio Petit"
+    }
+   },
+   {
+    "name": "Bob Pratt",
+    "role": "periodista estadounidense que investigó el fenómeno de Colares durante 18 años",
+    "evidence": {
+     "t": "24:02",
+     "quote": "El periodista estadounidense Bob Pratt investigó el fenómeno de forma independiente"
+    }
+   },
+   {
+    "name": "Robert Simons",
+    "role": "oficial de la Fuerza Aérea de EE.UU. enviado al sitio del impacto en Tarija (1978)",
+    "evidence": {
+     "t": "25:33",
+     "quote": "dos oficiales de la Fuerza Aérea de Estados Unidos, Robert Simons y John Hayes"
+    }
+   },
+   {
+    "name": "John Hayes",
+    "role": "oficial de la Fuerza Aérea de EE.UU. enviado al sitio del impacto en Tarija (1978)",
+    "evidence": {
+     "t": "25:33",
+     "quote": "Robert Simons y John Hayes"
+    }
+   },
+   {
+    "name": "Manuel Arias",
+    "role": "testigo del avistamiento en La Dulce, Necochea (1978)",
+    "evidence": {
+     "t": "26:34",
+     "quote": "en el campo del matrimonio Manuel Arias y Leonor Turiela de Arias"
+    }
+   },
+   {
+    "name": "Leonor Turiela de Arias",
+    "role": "testigo del avistamiento en La Dulce, Necochea (1978)",
+    "evidence": {
+     "t": "26:34",
+     "quote": "Manuel Arias y Leonor Turiela de Arias"
+    }
+   },
+   {
+    "name": "Juan Pérez",
+    "role": "gaucho de Venado Tuerto que denunció una abducción a los 12 años (1978)",
+    "evidence": {
+     "t": "27:04",
+     "quote": "el del gaucho Juan Pérez en Venado Tuerto, Santa Fe"
+    }
+   },
+   {
+    "name": "Severino Brunetto",
+    "role": "trabajador de EPEC, testigo de la supuesta teletransportación en la ruta 19 (1978)",
+    "evidence": {
+     "t": "29:11",
+     "quote": "tres trabajadores de Epec, Severino Brunetto, su hijo Daniel y Orlando Carrizo"
+    }
+   },
+   {
+    "name": "Daniel Brunetto",
+    "role": "trabajador de EPEC, testigo de la supuesta teletransportación en la ruta 19 (1978)",
+    "evidence": {
+     "t": "29:11",
+     "quote": "Severino Brunetto, su hijo Daniel"
+    }
+   },
+   {
+    "name": "Orlando Carrizo",
+    "role": "trabajador de EPEC y conductor durante la supuesta teletransportación en la ruta 19 (1978)",
+    "evidence": {
+     "t": "29:11",
+     "quote": "Carrizo hizo cambio de luces, como es costumbre"
+    }
+   },
+   {
+    "name": "Benito Peludero",
+    "role": "ingeniero jefe de la zona D de EPEC que pidió las declaraciones escritas",
+    "evidence": {
+     "t": "30:13",
+     "quote": "El ingeniero Benito Peludero, jefe de la delegación zona D de Epec"
+    }
+   },
+   {
+    "name": "Richard Hall",
+    "role": "investigador estadounidense que incluyó el caso EPEC en un libro",
+    "evidence": {
+     "t": "30:43",
+     "quote": "el investigador estadounidense Richard Hall lo incluyó en un libro sobre el tema"
+    }
+   },
+   {
+    "name": "Luis Burgos",
+    "role": "fundador de la Fundación Argentina de Ovnilogía (1984)",
+    "evidence": {
+     "t": "32:14",
+     "quote": "un investigador de La Plata llamado Luis Burgos fundó la Fundación Argentina de Ovnilogía"
+    }
+   },
+   {
+    "name": "Octávio Júlio Moreira Lima",
+    "role": "ministro de Aeronáutica de Brasil que ordenó interceptar los objetos en la 'noche oficial de los OVNIs' (1986)",
+    "evidence": {
+     "t": "33:15",
+     "quote": "bajo las órdenes del teniente general Octavio Julio Moreira Lima"
+    }
+   },
+   {
+    "name": "Ozires Silva",
+    "role": "fundador de Embraer y piloto que intentó acercarse a los objetos en 1986",
+    "evidence": {
+     "t": "33:46",
+     "quote": "Uno de los pilotos era el coronel Osiris Silva, fundador de Embraer"
+    }
+   },
+   {
+    "name": "Guillermo Arreguín",
+    "role": "camarógrafo que filmó objetos durante el eclipse de 1991 en Ciudad de México",
+    "evidence": {
+     "t": "34:46",
+     "quote": "Un camarógrafo llamado Guillermo Arreguín, que estaba grabando desde el balcón de su casa"
+    }
+   },
+   {
+    "name": "Jaime Maussan",
+    "role": "periodista mexicano que difundió los videos del eclipse y en 2023 presentó los supuestos cuerpos de Nazca ante el Congreso",
+    "evidence": {
+     "t": "35:16",
+     "quote": "El periodista Jaime Maussan empezó a recopilar esos videos"
+    }
+   },
+   {
+    "name": "Ray Santilli",
+    "role": "productor británico que vendió el video falso de la autopsia extraterrestre (1995)",
+    "evidence": {
+     "t": "36:17",
+     "quote": "un productor británico llamado Ray Santilli le vendió a más de 32 países un vídeo"
+    }
+   },
+   {
+    "name": "Samuel 'Chiche' Gelblung",
+    "role": "periodista que armó y desmintió en vivo una autopsia extraterrestre falsa en su programa Memoria",
+    "evidence": {
+     "t": "37:17",
+     "quote": "Entonces, Chiche decidió ir mucho más allá. Armó su propia autopsia falsa."
+    }
+   },
+   {
+    "name": "Jorge Polanco",
+    "role": "comandante del vuelo 674 de Aerolíneas Argentinas en el caso Bariloche (1995)",
+    "evidence": {
+     "t": "39:21",
+     "quote": "el comandante Jorge Polanco, con 18 años de experiencia en Aerolíneas Argentinas"
+    }
+   },
+   {
+    "name": "Carlos Atilio Dortona",
+    "role": "copiloto del vuelo 674, testigo en Bariloche",
+    "evidence": {
+     "t": "40:22",
+     "quote": "el copiloto Carlos Atilio D'Ortuna, el ingeniero Jorge Allende y el comandante Roberto Benavente"
+    }
+   },
+   {
+    "name": "Jorge Allende",
+    "role": "ingeniero de vuelo del 674, testigo en Bariloche",
+    "evidence": {
+     "t": "40:22",
+     "quote": "el ingeniero Jorge Allende"
+    }
+   },
+   {
+    "name": "Roberto Benavente",
+    "role": "comandante a bordo del vuelo 674, testigo en Bariloche",
+    "evidence": {
+     "t": "40:22",
+     "quote": "el comandante Roberto Benavente"
+    }
+   },
+   {
+    "name": "Rubén Cipuzak",
+    "role": "piloto de Gendarmería que confirmó el avistamiento de Bariloche",
+    "evidence": {
+     "t": "40:53",
+     "quote": "Los pilotos de gendarmería Rubén Cipuzak y Juan Domingo Gaitán confirmaron absolutamente todo"
+    }
+   },
+   {
+    "name": "Juan Domingo Gaitán",
+    "role": "piloto de Gendarmería que confirmó el avistamiento de Bariloche",
+    "evidence": {
+     "t": "40:53",
+     "quote": "Rubén Cipuzak y Juan Domingo Gaitán"
+    }
+   },
+   {
+    "name": "Liliane Silva",
+    "role": "testigo de la criatura de Varginha (1996)",
+    "evidence": {
+     "t": "43:07",
+     "quote": "las hermanas Lilian y Valkiria Silva y su amiga Katia Andrade"
+    }
+   },
+   {
+    "name": "Valquíria Silva",
+    "role": "testigo de la criatura de Varginha (1996)",
+    "evidence": {
+     "t": "43:07",
+     "quote": "las hermanas Lilian y Valkiria Silva"
+    }
+   },
+   {
+    "name": "Kátia Andrade",
+    "role": "testigo de la criatura de Varginha (1996)",
+    "evidence": {
+     "t": "43:07",
+     "quote": "su amiga Katia Andrade"
+    }
+   },
+   {
+    "name": "Marco Eli Chereze",
+    "role": "cabo de la policía militar que habría capturado a una criatura en Varginha y murió en 1996",
+    "evidence": {
+     "t": "43:37",
+     "quote": "El cabo de la policía militar Marco Eli Cherese, de 23 años"
+    }
+   },
+   {
+    "name": "Eric Lopes",
+    "role": "cabo compañero de Chereze, último miembro vivo del operativo",
+    "evidence": {
+     "t": "43:37",
+     "quote": "junto a su compañero, el cabo Eric López"
+    }
+   },
+   {
+    "name": "Luis Sergio Pucheta",
+    "role": "sargento de policía de General Pico que desapareció y reapareció a 30 km (2006)",
+    "evidence": {
+     "t": "45:10",
+     "quote": "el sargento Luis Sergio Pucheta de General Pico, La Pampa, patrullaba en moto"
+    }
+   },
+   {
+    "name": "David Grusch",
+    "role": "oficial de inteligencia que declaró ante el Congreso de EE.UU. sobre naves no humanas (2023)",
+    "evidence": {
+     "t": "47:14",
+     "quote": "el oficial de inteligencia David Grusch testificó ante el Congreso"
+    }
+   },
+   {
+    "name": "Mark Christopher Lee",
+    "role": "cineasta británico que anunció un supuesto discurso de Trump sobre inteligencia no humana",
+    "evidence": {
+     "t": "47:44",
+     "quote": "un cineasta británico llamado Mark Christopher Lee, exlíder de una banda"
+    }
+   },
+   {
+    "name": "Rubén Lianza",
+    "role": "comodoro, director del CIAE de la Fuerza Aérea Argentina",
+    "evidence": {
+     "t": "50:18",
+     "quote": "El comodoro Rubén Lianza, director del centro, lo resumió de esta manera"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Documental sobre el caso de Dionisio Llanca",
+    "evidence": {
+     "t": "17:54",
+     "quote": "Sobre su caso se realizó un documental."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documental sobre Juan Pérez, el gaucho de Venado Tuerto (2018)",
+    "evidence": {
+     "t": "28:40",
+     "quote": "En 2018 se estrenó un documental sobre su historia."
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Libro de Bob Pratt sobre el fenómeno de Colares (1996)",
+    "evidence": {
+     "t": "24:02",
+     "quote": "documentando más de 200 casos en un libro publicado en 1996"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "Libros de Noé Torres y Rubén Uriarte sobre el 'Roswell mexicano' de Coyame",
+    "evidence": {
+     "t": "15:21",
+     "quote": "Hay dos libros sobre el tema hechos por Noe Torres y Rubén Uriarte"
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Encuentros cercanos del tercer tipo (Spielberg), estrenada en Argentina en 1978, disparó denuncias en Necochea",
+    "evidence": {
+     "t": "26:04",
+     "quote": "se había estrenado en el"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Placa conmemorativa del primer avistamiento argentino en el Parque San Martín de La Plata (2017)",
+    "evidence": {
+     "t": "05:08",
+     "quote": "colocó una placa conmemorativa en el Parque San Martín como homenaje a aquel primer avistamiento"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Foto del lago de Cote votada entre las tres mejores fotos de OVNI de la historia",
+    "evidence": {
+     "t": "11:47",
+     "quote": "la foto del lago Cote fue votada como una de las tres mejores fotografías de un ovni de la historia"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Eclipse de 1991 en Ciudad de México, considerado el avistamiento OVNI más masivo de la historia",
+    "evidence": {
+     "t": "35:16",
+     "quote": "se lo considera el avistamiento ovni más masivo de la historia"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Tercer Milenio, programa de Jaime Maussan (desde 1997)",
+    "evidence": {
+     "t": "35:16",
+     "quote": "en 1997 creó el programa Tercer Milenio"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Programa de radio 'Más allá de la cuarta dimensión' de Fabio Zerpa (1966) y revista Cuarta Dimensión",
+    "evidence": {
+     "t": "31:44",
+     "quote": "En 1966 creó el programa de radio Más allá de la cuarta dimensión"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Autopsia extraterrestre de Santilli emitida por Telefe en Siglo 20 Cambalache; Chiche Gelblung emitió en Memoria (Canal 9) una autopsia falsa",
+    "evidence": {
+     "t": "36:47",
+     "quote": "lo terminó comprando la competencia, el canal Telefe, que lo transmitió en su programa Siglo 20 Cambalache"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Museo OVNI de Victoria, Entre Ríos, el único museo del fenómeno en Argentina",
+    "evidence": {
+     "t": "09:45",
+     "quote": "el Museo Ovni en Victoria, Entre Ríos, el único como museo dedicado al fenómeno en Argentina"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Desclasificación en Brasil de 893 reportes OVNI de 1952 a 2023",
+    "evidence": {
+     "t": "49:15",
+     "quote": "el Archivo Nacional desclasificó 893 reportes de incidentes ovni"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Incidente de Roswell (1947)",
+    "relation": "Desató un contagio mediático mundial: el primer avistamiento argentino, en La Plata, ocurrió cuatro días después.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:35",
+     "quote": "sucedió en La Plata cuatro días después de Roswell"
+    }
+   },
+   {
+    "subject": "Proyecto Libro Azul (1952-1969)",
+    "relation": "El programa estadounidense descartó como fraude las fotos de la isla Trinidad que la Armada brasileña había avalado.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:10",
+     "quote": "el Proyecto Libro Azul de Estados Unidos se apuró a descartarlo como fraude"
+    }
+   },
+   {
+    "subject": "Revelación del programa AATIP del Pentágono (2017)",
+    "relation": "EE.UU. reconoció investigar el tema décadas después de que los países latinoamericanos crearan sus programas oficiales.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:02",
+     "quote": "el New York Times reveló que el Pentágono había estado financiando en secreto un programa"
+    }
+   },
+   {
+    "subject": "Francisco García y el anuncio del descenso de OVNIs en Chascomús (1973)",
+    "relation": "Caso argentino de la ola OVNI de los 70 que el video saltea porque ya lo contó por separado.",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:45",
+     "quote": "lo ocurrido en 1973 en Chascomús, cuando Francisco García se"
+    }
+   },
+   {
+    "subject": "José de Zer, Capilla del Monte y el cerro Uritorco",
+    "relation": "Las coberturas de José de Zer instalaron el tema OVNI en la televisión argentina y multiplicaron los avistamientos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "32:44",
+     "quote": "lo que pasó con José de Zer, Capilla del Monte y el Cerro Uritorco"
+    }
+   },
+   {
+    "subject": "Audiencia de David Grusch ante el Congreso de EE.UU. (2023)",
+    "relation": "Parte de la reapertura oficial del tema en EE.UU., con afirmaciones nunca corroboradas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "47:14",
+     "quote": "testificó ante el Congreso que el gobierno tenía en su poder restos de naves no humanas"
+    }
+   },
+   {
+    "subject": "Momias de Nazca presentadas ante el Congreso mexicano (2023)",
+    "relation": "El episodio en el que Jaime Maussan perdió gran parte de su credibilidad como ufólogo.",
+    "self_reference": false,
+    "evidence": {
+     "t": "35:47",
+     "quote": "presentó ante el Congreso Mexicano unos supuestos cuerpos no humanos"
+    }
+   }
+  ],
+  "doubts": "Video recopilatorio sin un hecho central; por eso no se ponen fechas de inicio ni de cierre. Nombres corregidos desde el subtitulado: 'Jolly Moreno' → Yolié Moreno; 'Dora Martín Guzmán' → Dora Martina Guzmán; 'Roberto Banch' → Roberto Banchs; 'Fabio Serpa' → Fabio Zerpa; 'Rank' (00:17:23) → Dionisio Llanca; 'Villa Bordeau' → Villa Bordeu; 'José Arbolí Bonilla' → José Árbol y Bonilla; 'Wellaidese Sim Carvalho' → Wellaide Cecim Carvalho; 'Osiris Silva' → Ozires Silva; 'Sefora/SEFORA' → CEFORA; 'Ground Saucer Watch' sin cambio. Dudosos: 'Carlos Atilio D'Ortuna' (¿Dortona?), 'Rubén Cipuzak', 'Benito Peludero', 'Cerro El Zaire' en Tarija (¿Cerro El Taire?). El video habla del caso de Minas Gerais de 1996 sin nombrar la ciudad: es el caso Varginha, identificado por conocimiento propio. También es conocimiento propio ubicar al cabo Valdés en Putre y la isla Trinidad en Espírito Santo. Inconsistencias: dice 'un año después' para pasar de 1960 a 1962. En el caso EPEC el incidente es de diciembre de 1978, pero la declaración de Carrizo figura el 8 de enero de 1979 y 'tres días después del incidente' parece referirse a la publicación en La Prensa. El fragmento de 2018 sobre la nube de bario en el caso Flores está incompleto en el subtitulado. A las 29:11 hay un fragmento ilegible ('Cerro Via y Nidero. Cerro Viatauca').",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Barack Obama",
+    "context": "ex presidente de EE.UU. que dijo creer en los extraterrestres"
+   },
+   {
+    "name": "Cyrus Vance",
+    "context": "secretario de Estado de EE.UU.; su nombre figura en el telegrama sobre el caso Tarija"
+   },
+   {
+    "name": "Steven Spielberg",
+    "context": "director de Encuentros cercanos del tercer tipo"
+   },
+   {
+    "name": "Donald Trump",
+    "context": "presidente de EE.UU. que prometió desclasificar información OVNI"
+   },
+   {
+    "name": "Francisco García",
+    "context": "anunció en Teleshow un descenso de OVNIs en Chascomús (1973)"
+   },
+   {
+    "name": "José de Zer",
+    "context": "periodista que popularizó el tema OVNI en Capilla del Monte"
+   },
+   {
+    "name": "Noé Torres",
+    "context": "autor de libros sobre el 'Roswell mexicano'"
+   },
+   {
+    "name": "Rubén Uriarte",
+    "context": "autor de libros sobre el 'Roswell mexicano'"
+   }
+  ]
+ }
+}

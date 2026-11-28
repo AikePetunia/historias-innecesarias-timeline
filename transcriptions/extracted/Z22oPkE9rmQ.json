@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "video_id": "Z22oPkE9rmQ",
+  "video_title": "El WHISKY le SALVÓ la VIDA (TITANIC)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "017d7551811ed6a8",
+  "transcript_words": 1059,
+  "seconds": 12.5,
+  "cost_usd_list": null,
+  "input_tokens": 4111,
+  "output_tokens": 1330,
+  "extracted_at": "2026-11-26T20:49:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La supervivencia de Charles Joughin en el Titanic",
+  "category": "catastrofe",
+  "summary": "Durante el hundimiento del Titanic, el jefe de panaderos Charles Joughin consumió una gran cantidad de whisky antes de caer a las gélidas aguas del Atlántico. Su estado de embriaguez evitó que entrara en pánico y le permitió sobrevivir varias horas flotando en el mar helado hasta ser rescatado.",
+  "start": {
+   "value": "1912-04-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "en aquel fatídico 14 de abril de 1912 cuando el barco chocó contra el ice work"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Océano Atlántico",
+    "region": "",
+    "country": "Aguas internacionales",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Charles Joughin",
+    "role": "Jefe de panaderos del Titanic y sobreviviente",
+    "evidence": {
+     "t": "00:31",
+     "quote": "vamos a hablar sobre el cocinero del o mejor dicho panadero del titanic charles young"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Titanic (1997)",
+    "evidence": {
+     "t": "04:08",
+     "quote": "su historia incluso aparece en la increíble película hay una escena en la que está rose agarrada y en la popa [...] mira al costado y hace contacto visual unos segundos con un hombre de bigote"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Huérfanos y perros del Titanic",
+    "relation": "Caso previo del canal sobre otras historias particulares del mismo naufragio del Titanic.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "la vez pasada cuando hice el vídeo sobre los huérfanos y los perros del titanic"
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente el apellido del panadero como 'charles young', pero se trata del panadero histórico Charles Joughin.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

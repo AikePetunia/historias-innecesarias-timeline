@@ -1,0 +1,98 @@
+{
+ "meta": {
+  "video_id": "YaXLv7TkZhE",
+  "video_title": "Historias Innecesarias: Bitcoin",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "99eda5ef064b11cb",
+  "transcript_words": 4424,
+  "seconds": 18.0,
+  "cost_usd_list": null,
+  "input_tokens": 8868,
+  "output_tokens": 2037,
+  "extracted_at": "2026-11-26T20:34:55"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Bitcoin",
+  "category": "ciencia",
+  "summary": "Introducción accesible al funcionamiento de Bitcoin y la tecnología blockchain sin tecnicismos complejos. El video repasa sus orígenes tras la crisis de 2008, el concepto de descentralización, la minería y las precauciones necesarias ante la volatilidad y las estafas financieras.",
+  "start": {
+   "value": "2008",
+   "precision": "año",
+   "evidence": {
+    "t": "10:25",
+    "quote": "En ese año 2008, Satoshi Nakamoto publicó por primera vez su artículo sobre Bitcoin."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "26:17",
+    "quote": "Y recordemos que Bitcoin es un joven experimento, puede salir muy bien como puede salir muy mal."
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "Satoshi Nakamoto",
+    "role": "Seudónimo del creador de Bitcoin y autor del artículo fundacional de la criptomoneda",
+    "evidence": {
+     "t": "09:24",
+     "quote": "hasta que en 2008 un misterioso usuario nombrado Satoshi Nakamoto compartió con todo su creación a través de un blog, el código abierto de Bitcoin."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "The Big Short (2015)",
+    "evidence": {
+     "t": "10:25",
+     "quote": "No vamos a profundizar en esa crisis, pero si querés saber más, te recomiendo la película de Big Short"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Crisis financiera de 2008",
+    "relation": "Fue el contexto económico global en el que Satoshi Nakamoto presentó Bitcoin ante la pérdida de confianza en la banca tradicional",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:54",
+     "quote": "En ese año estallaba una crisis financiera global y la confianza en el sistema financiero tradicional comenzaba a debilitarse."
+    }
+   },
+   {
+    "subject": "Bloqueo financiero a WikiLeaks (2010)",
+    "relation": "Llevó a la organización a adoptar donaciones en Bitcoin tras el corte de servicios de Visa, Mastercard y PayPal",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:35",
+     "quote": "a partir de 2011, algunas organizaciones comenzaron a aceptar donaciones en bitcoins como Wikileaks después de que haya sido bloqueado por Visa, Mastercard y PayPal."
+    }
+   },
+   {
+    "subject": "Colapso y hackeo de Mt. Gox (2014)",
+    "relation": "Ejemplo de vulnerabilidad en plataformas centralizadas de intercambio donde se perdieron 850.000 bitcoins",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:40",
+     "quote": "Gox, que fue el exchange más grande e importante del mundo en su momento, informó en febrero de 2014 que habían sido hackeados y que les habían robado más de 850,000 bitcoins"
+    }
+   }
+  ],
+  "doubts": "El exchange Mt. Gox aparece transcripto en el subtitulado simplemente como 'Gox'.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Brad Pitt",
+    "context": "Actor mencionado en relación con la película recomendada The Big Short"
+   }
+  ]
+ }
+}

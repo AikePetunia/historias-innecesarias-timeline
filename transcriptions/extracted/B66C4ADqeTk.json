@@ -1,0 +1,109 @@
+{
+ "meta": {
+  "video_id": "B66C4ADqeTk",
+  "video_title": "Historias Innecesarias: Nelson Madafs, de la cárcel al infierno",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2a510ddd15fcb083",
+  "transcript_words": 1713,
+  "seconds": 24.2,
+  "cost_usd_list": null,
+  "input_tokens": 5243,
+  "output_tokens": 2719,
+  "extracted_at": "2026-11-26T20:15:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso Nelson Madaf",
+  "category": "crimen",
+  "summary": "Tras la desaparición de una adolescente en San Luis en 1989, la policía detuvo y torturó salvajemente al joven Nelson Madaf hasta arrancarle una falsa confesión de aborto seguido de muerte. Nueve años más tarde, la supuesta víctima apareció con vida en San Juan tras haberse fugado por problemas familiares, dejando al descubierto una brutal causa armada que destruyó la salud y la vida de un inocente.",
+  "start": {
+   "value": "1989-10-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 16 de octubre de 1989, Claudia Díaz, de 15 años, desapareció sin dejar rastro en San Luis, Argentina."
+   }
+  },
+  "end": {
+   "value": "2009",
+   "precision": "año",
+   "evidence": {
+    "t": "05:36",
+    "quote": "En 2009, tras un largo proceso legal, el Superior Tribunal ordenó al Estado indemnizarlo con 300,000"
+   }
+  },
+  "end_label": "fallo de indemnización",
+  "places": [
+   {
+    "name": "San Luis",
+    "region": "San Luis",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Caucete",
+    "region": "San Juan",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Nelson Madaf",
+    "role": "víctima de torturas policiales y falsa condena por un homicidio inexistente",
+    "evidence": {
+     "t": "01:31",
+     "quote": "enterado de la desaparición, Nelson Madaf se presentó en la casa de Nely y se ofreció ayudar a buscar a Claudia."
+    }
+   },
+   {
+    "name": "Claudia Díaz",
+    "role": "adolescente presuntamente asesinada que reapareció con vida nueve años después",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Claudia Díaz, de 15 años, desapareció sin dejar rastro en San Luis, Argentina."
+    }
+   },
+   {
+    "name": "Nelly Fernández",
+    "role": "madre de Claudia Díaz que denunció su desaparición y luego la localizó con vida",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Su madre, Nelly Fernández de Díaz había salido de casa a las 4:30 de la tarde"
+    }
+   },
+   {
+    "name": "Marina Isabel",
+    "role": "madre de la amiga de Claudia, falsamente detenida y acusada de practicar el supuesto aborto",
+    "evidence": {
+     "t": "03:32",
+     "quote": "Marina Isabel fue acusada de realizar el procedimiento, mientras que Miguel Ángel Chávez y María Laura también fueron detenidos"
+    }
+   },
+   {
+    "name": "Miguel Ángel Chávez",
+    "role": "pareja de Marina Isabel, falsamente detenido y acusado en la causa",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Marina Isabel, quien le había dado la tarea, y su pareja, Miguel Ángel Chávez."
+    }
+   },
+   {
+    "name": "María Laura",
+    "role": "compañera de escuela de Claudia, falsamente detenida e imputada en la causa",
+    "evidence": {
+     "t": "03:32",
+     "quote": "Miguel Ángel Chávez y María Laura también fueron detenidos acusados de participar."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción transcribe 'Causete' por Caucete y 'Río Vto' por Río Quinto. No se menciona condena penal a los policías torturadores.",
+  "status": "impune",
+  "status_note": "Claudia Díaz apareció viva en 1998 comprobando que el crimen nunca ocurrió, pero las torturas policiales, contagio de VIH y armado de la causa quedaron sin responsables penales condenados, recibiendo la víctima solo una indemnización civil parcial.",
+  "mentioned_people": []
+ }
+}

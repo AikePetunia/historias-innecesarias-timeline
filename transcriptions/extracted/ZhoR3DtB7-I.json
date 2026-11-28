@@ -1,0 +1,68 @@
+{
+ "meta": {
+  "video_id": "ZhoR3DtB7-I",
+  "video_title": "El LAGO que ESCUPE RESTOS HUMANOS",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8e89789d690eb58e",
+  "transcript_words": 1070,
+  "seconds": 17.6,
+  "cost_usd_list": null,
+  "input_tokens": 4083,
+  "output_tokens": 1917,
+  "extracted_at": "2026-11-26T20:53:29"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El misterio del lago Roopkund",
+  "category": "curiosidad",
+  "summary": "En el Himalaya, a miles de metros de altura, un lago congelado revela cientos de restos humanos cada vez que se produce el deshielo. Aunque durante décadas se creyó que correspondían a una misma tragedia o evento climático, diversos análisis científicos demostraron que los cuerpos provienen de épocas y poblaciones muy distantes entre sí.",
+  "start": {
+   "value": "1942",
+   "precision": "aproximada",
+   "evidence": {
+    "t": "00:30",
+    "quote": "El primer registro que hay de esto es aproximadamente del 1942 cuando un guardia forestal fue a la zona y se encontró con todo este escenario."
+   }
+  },
+  "end": {
+   "value": "2019-08",
+   "precision": "mes",
+   "evidence": {
+    "t": "04:04",
+    "quote": "En agosto del 2019 hace muy poquito una nueva expedición al lugar para buscar un poquito más de información porque la teoría de granizo no les terminaba de cerrar."
+   }
+  },
+  "end_label": "estudio genético",
+  "places": [
+   {
+    "name": "Lago Roopkund",
+    "region": "Himalaya",
+    "country": "India",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Rajá Jasdhawal",
+    "role": "rey legendario de Kannauj protagonista del mito local",
+    "evidence": {
+     "t": "03:03",
+     "quote": "Según una leyenda del lugar rajas daban que es el rey kangoo cano perdón canuhé es el rey acá no viajaba con su esposa embarazada y un montón de sirvientes con ellos."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción deforma 'Lago Roopkund' como 'rock punto' y al monarca del mito local 'Raja Jasdhawal de Kannauj' como 'rajas daban [...] rey kangoo cano canuhé'.",
+  "status": "sin_resolver",
+  "status_note": "Los análisis de 2019 descartaron que una sola catástrofe explicara las muertes, manteniendo abierta la incógnita sobre el origen de los cuerpos.",
+  "mentioned_people": [
+   {
+    "name": "Iván de Pineda",
+    "context": "Mencionado en el remate de despedida del video."
+   }
+  ]
+ }
+}

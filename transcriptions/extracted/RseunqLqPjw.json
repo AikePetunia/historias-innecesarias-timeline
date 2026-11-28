@@ -1,0 +1,79 @@
+{
+ "meta": {
+  "video_id": "RseunqLqPjw",
+  "video_title": "El Hannibal Lecter ARGENTINO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "0fbfd324ca3551ee",
+  "transcript_words": 1639,
+  "seconds": 21.0,
+  "cost_usd_list": null,
+  "input_tokens": 4806,
+  "output_tokens": 2469,
+  "extracted_at": "2026-11-26T20:53:01"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caníbal de Daireaux",
+  "category": "crimen",
+  "summary": "Durante una salida transitoria de prisión en 2008, Raúl Piñel asesinó salvajemente a su padre en su vivienda de Daireaux, descuartizó el cadáver y cocinó sus vísceras en una olla. El crimen, motivado por delirios místicos y rituales satánicos desarrollados durante su detención, fue descubierto a la mañana siguiente por un vecino. Tras su captura inmediata, la justicia lo declaró penalmente inimputable debido a un cuadro de esquizofrenia paranoide.",
+  "start": {
+   "value": "2008-06-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:05",
+    "quote": "un día el 29 de junio de 2008 para ser más exactos su madre fue a buscarlo a la pieza"
+   }
+  },
+  "end": {
+   "value": "2008",
+   "precision": "año",
+   "evidence": {
+    "t": "07:10",
+    "quote": "lo declararon inimputable y lo trasladaron a un neuropsiquiátrico en ese mismo año en el 2008"
+   }
+  },
+  "end_label": "declaración de inimputabilidad",
+  "places": [
+   {
+    "name": "Daireaux",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Raúl Piñel",
+    "role": "autor del homicidio y canibalismo",
+    "evidence": {
+     "t": "00:00",
+     "quote": "él es raúl pingel de 32 años vivían der ox estaba casado tenía dos hijos y era un hombre bastante particular"
+    }
+   },
+   {
+    "name": "Prudencio Piñel",
+    "role": "víctima y padre del homicida",
+    "evidence": {
+     "t": "05:37",
+     "quote": "había quedado en tomar mates con prudencio el papá de raúl"
+    }
+   },
+   {
+    "name": "José A. Vassallo",
+    "role": "perito forense de la causa",
+    "evidence": {
+     "t": "06:38",
+     "quote": "un perito tomando jose a vassallo dijo que raúl sufría síndrome delirante y que era paranoide demente y esquizofrénico"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción fonética deforma la localidad bonaerense de Daireaux como 'der ox' y el apellido Piñel como 'pingel'. Además, la frase 'un perito tomando jose a vassallo' parece transcribir erróneamente 'un perito llamado José A. Vassallo'.",
+  "status": "resuelto",
+  "status_note": "Raúl Piñel fue detenido en flagrancia y declarado inimputable por la justicia en 2008 debido a su estado mental, siendo internado en un neuropsiquiátrico.",
+  "mentioned_people": []
+ }
+}

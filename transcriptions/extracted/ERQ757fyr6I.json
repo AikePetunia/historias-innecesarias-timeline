@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "video_id": "ERQ757fyr6I",
+  "video_title": "HIRO ONODA - El SOLDADO que NO SABÍA que la GUERRA FINALIZÓ",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "74497b77bcccb439",
+  "transcript_words": 978,
+  "seconds": 22.5,
+  "cost_usd_list": null,
+  "input_tokens": 4072,
+  "output_tokens": 2673,
+  "extracted_at": "2026-11-26T20:47:39"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Hiro Onoda: el soldado japonés que se rindió casi 30 años después",
+  "category": "historia",
+  "summary": "Enviado a una isla en Filipinas durante la Segunda Guerra Mundial con órdenes estrictas de no rendirse, un oficial de inteligencia japonés permaneció escondido en la selva durante casi tres décadas creyendo que el conflicto bélico seguía activo. Tras desestimar folletos y mensajes familiares, fue finalmente contactado por un aventurero japonés que logró que su antiguo superior viajara a relevarlo de su misión.",
+  "start": {
+   "value": "1944-01-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:30",
+    "quote": "de 1944 está en plena segunda guerra mundial lo mandaron a una isla en filipinas su misión allí era evitar que lleguen los estadounidenses"
+   }
+  },
+  "end": {
+   "value": "1974",
+   "precision": "año",
+   "evidence": {
+    "t": "03:03",
+    "quote": "este oficial viajó hasta filipinas se encontró con onoda cara a cara y le entregó en mano un folleto impreso firmado por él mismo donde le decía que se rinda"
+   }
+  },
+  "end_label": "rendición",
+  "places": [
+   {
+    "name": "Isla de Lubang",
+    "region": "Mindoro Occidental",
+    "country": "Filipinas",
+    "main": true
+   },
+   {
+    "name": "Tokio",
+    "region": "Tokio",
+    "country": "Japón",
+    "main": false
+   },
+   {
+    "name": "Brasil",
+    "region": "Brasil",
+    "country": "Brasil",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Hiroo Onoda",
+    "role": "Oficial de inteligencia del ejército japonés que resistió en la selva",
+    "evidence": {
+     "t": "00:00",
+     "quote": "este es Hiro Onoda, nacido el 19 de marzo de 1922 en Japón... lo entrenaron como oficial de inteligencia."
+    }
+   },
+   {
+    "name": "Norio Suzuki",
+    "role": "Aventurero japonés que localizó a Onoda en la jungla",
+    "evidence": {
+     "t": "02:03",
+     "quote": "la historia cambia cuando aparece en escena un pibe llamado Norio Suzuki... que había dejado la carrera que estaba estudiando para dedicar su vida exclusivamente a encontrar tres cosas: a Onoda, a un panda y al yeti."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Biografía de Hiroo Onoda",
+    "evidence": {
+     "t": "03:35",
+     "quote": "Onoda volvió a Japón y fue un boom mediático, publicaron su biografía."
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Miniserie japonesa sobre Hiroo Onoda",
+    "evidence": {
+     "t": "03:35",
+     "quote": "se hicieron documentales y hasta una miniserie japonesa."
+    }
+   },
+   {
+    "type": "documental",
+    "value": "Documentales sobre Hiroo Onoda",
+    "evidence": {
+     "t": "03:35",
+     "quote": "publicaron su biografía, se hicieron documentales y hasta una miniserie japonesa."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Segunda Guerra Mundial",
+    "relation": "Conflicto en el marco del cual Onoda fue desplegado en Filipinas y cuya finalización en 1945 él consideró una falsificación enemiga.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "en plena segunda guerra mundial lo mandaron a una isla en filipinas su misión allí era evitar que lleguen los estadounidenses."
+    }
+   }
+  ],
+  "doubts": "El video no especifica el nombre de la isla filipina (históricamente Lubang), ni el nombre de pila del oficial al mando que viajó a relevarlo (Yoshimi Taniguchi), ni el del presidente de Filipinas que lo indultó (Ferdinand Marcos).",
+  "status": "resuelto",
+  "status_note": "A pesar de haber matado a varios pobladores locales durante sus años oculto, Onoda recibió un indulto del presidente filipino al momento de su rendición.",
+  "mentioned_people": []
+ }
+}

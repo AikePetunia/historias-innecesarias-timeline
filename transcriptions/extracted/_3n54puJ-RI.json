@@ -1,0 +1,265 @@
+{
+ "meta": {
+  "video_id": "_3n54puJ-RI",
+  "video_title": "Historias Innecesarias: El Titanic (ft. TeLoResumoAsiNomas)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "045ad5ae92cb86ea",
+  "transcript_words": 8402,
+  "seconds": 33.5,
+  "cost_usd_list": null,
+  "input_tokens": 14886,
+  "output_tokens": 4658,
+  "extracted_at": "2026-11-26T20:15:58"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El hundimiento del Titanic",
+  "category": "catastrofe",
+  "summary": "En abril de 1912, el transatlántico más grande y lujoso de su época colisionó contra un iceberg durante su viaje inaugural por el Atlántico Norte. La falta de botes salvavidas suficientes y las fallas en el protocolo de evacuación provocaron la muerte de cerca de 1500 personas.",
+  "start": {
+   "value": "1912-04-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "07:41",
+    "quote": "Y así llegamos al domingo 14 de abril. En ese entonces el Titanic se encontraba navegando por el Atlántico Norte."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "20:34",
+    "quote": "Finalmente, las dos investigaciones oficiales, es decir, la del Senado de los Estados Unidos y la de la Junta de Comercio Británica, concluyeron que no hubo un único culpable."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Océano Atlántico Norte",
+    "region": "",
+    "country": "",
+    "main": true
+   },
+   {
+    "name": "Southampton",
+    "region": "Hampshire",
+    "country": "Reino Unido",
+    "main": false
+   },
+   {
+    "name": "Belfast",
+    "region": "Irlanda del Norte",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Edward John Smith",
+    "role": "capitán del Titanic",
+    "evidence": {
+     "t": "04:36",
+     "quote": "A las 12 del mediodía con Edward John Smith en el timón, el Titanic zarpó."
+    }
+   },
+   {
+    "name": "Thomas Andrews",
+    "role": "diseñador e ingeniero principal del Titanic",
+    "evidence": {
+     "t": "02:03",
+     "quote": "El diseño estuvo a cargo de Thomas Andrew, un ingeniero que no solo detalle, sino que además iba a estar a bordo en el viaje inaugural."
+    }
+   },
+   {
+    "name": "Frederick Fleet",
+    "role": "vigía del Titanic que divisó el iceberg",
+    "evidence": {
+     "t": "08:11",
+     "quote": "el vigia Frederick Fleit divisió un gigantesco iceberg emergiendo de la oscuridad a unos 500 m de distancia."
+    }
+   },
+   {
+    "name": "William Murdoch",
+    "role": "primer oficial al mando del puente durante el impacto",
+    "evidence": {
+     "t": "08:42",
+     "quote": "En el puente de mando, el primer oficial William Murdotch reaccionó de inmediato. Ordenó girar bruscamente a Estribor."
+    }
+   },
+   {
+    "name": "J. Bruce Ismay",
+    "role": "presidente de la naviera White Star Line",
+    "evidence": {
+     "t": "20:34",
+     "quote": "ningún miembro de la White Starline fue enjuiciado, aunque su presidente, Bruce Smile, fue duramente criticado por abordar un bote salvavidas mientras otros morían."
+    }
+   },
+   {
+    "name": "Stanley Lord",
+    "role": "capitán del buque SS Californian",
+    "evidence": {
+     "t": "19:32",
+     "quote": "El capitán de ese barco, Stanley Lord, negó haber visto los llamados de auxilio, pero su reputación quedó arruinada."
+    }
+   },
+   {
+    "name": "Wallace Hartley",
+    "role": "director de la orquesta del Titanic",
+    "evidence": {
+     "t": "11:53",
+     "quote": "En este momento es cuando la orquesta del Titanic, dirigida por Wallas Hartley e integrada por ocho músicos, comenzó a tocar."
+    }
+   },
+   {
+    "name": "Joseph Bell",
+    "role": "ingeniero jefe de máquinas del Titanic",
+    "evidence": {
+     "t": "15:36",
+     "quote": "En la sala de máquinas, el ingeniero jefe Joseph Bell y su equipo seguían trabajando para mantener la electricidad encendida el mayor tiempo posible."
+    }
+   },
+   {
+    "name": "John Jacob Astor IV",
+    "role": "empresario y pasajero más rico a bordo",
+    "evidence": {
+     "t": "06:39",
+     "quote": "Ahí subieron varios pasajeros considerablemente importantes como John Jacob Astor I, quien sería el hombre más rico a bordo."
+    }
+   },
+   {
+    "name": "Benjamin Guggenheim",
+    "role": "magnate de la minería y pasajero de primera clase",
+    "evidence": {
+     "t": "06:39",
+     "quote": "y Benjamin Gagenheim, magnate estadounidense de la industria minera y metalúrgica, quien subió con la cantante Leontine Aart."
+    }
+   },
+   {
+    "name": "Violet Jessop",
+    "role": "camarera sobreviviente del Titanic y de sus dos barcos gemelos",
+    "evidence": {
+     "t": "25:37",
+     "quote": "sin dudas una de las historias más llamativas es la de Violet Jeso. Nacida en Argentina, específicamente en Bahía Blanca, pero criada en Inglaterra."
+    }
+   },
+   {
+    "name": "Edgar Samuel Andrew",
+    "role": "pasajero argentino fallecido en el naufragio",
+    "evidence": {
+     "t": "26:37",
+     "quote": "Otro argentino a bordo era Edgar Samuel Andrew, nacido en Río Cuarto, Córdoba."
+    }
+   },
+   {
+    "name": "Robert Ballard",
+    "role": "oceanógrafo que descubrió los restos del Titanic en 1985",
+    "evidence": {
+     "t": "31:24",
+     "quote": "Pero en 1985 el ocanógrafo Robert Bayard lideró una expedición que cambiaría esta historia."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Titanic (1997)",
+    "evidence": {
+     "t": "36:01",
+     "quote": "En este año, James Cameron, director obsesionado con la exploración submarina, estrenó su película Titanic."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Saved from the Titanic (1912)",
+    "evidence": {
+     "t": "38:33",
+     "quote": "Tan solo 29 días después del desastre, ni siquiera un mes, se estrenó Safe from the Titanic, protagonizada por Dony Gibson."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Titanic (1943)",
+    "evidence": {
+     "t": "39:34",
+     "quote": "En 1943 se estrenó otra producción alemana, aunque esta vez de propaganda nazi, que presenta una versión distorsionada de los eventos."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "A Night to Remember (1958)",
+    "evidence": {
+     "t": "42:13",
+     "quote": "En 1958 se estrenó a Kif to Remember basada en el libro de Walter Lord, aclamada por su precisión histórica."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "Raise the Titanic (1980)",
+    "evidence": {
+     "t": "43:22",
+     "quote": "Y un año después, en 1980, se estrenó Race the Titanic basada en la novela de Cliff Kzler."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Implosión del sumergible Titan (2023)",
+    "relation": "Sumergible comercial de OceanGate que implosionó al descender hacia los restos del Titanic.",
+    "self_reference": false,
+    "evidence": {
+     "t": "48:32",
+     "quote": "Y más de un siglo después del hundimiento, la empresa Ocean Gate, que ofrecía viajes turísticos al Titanic por $250,000, fue protagonista de una nueva tragedia."
+    }
+   },
+   {
+    "subject": "Hundimiento del HMHS Britannic (1916)",
+    "relation": "Barco gemelo del Titanic que se hundió tras colisionar con una mina durante la Primera Guerra Mundial.",
+    "self_reference": false,
+    "evidence": {
+     "t": "26:37",
+     "quote": "Años después, en 1916, fue reclutada como enfermera de la Cruz Roja y asignada al tercer barco gemelo del Titanic, el Britanic. Pero mientras navegaba, el barco chocó contra una mina y se hundió."
+    }
+   },
+   {
+    "subject": "Incendio y naufragio del vapor América (1871)",
+    "relation": "Naufragio fluvial previo del que había logrado sobrevivir el pasajero uruguayo Ramón Artagaveitia.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:04",
+     "quote": "Lo curioso es que años atrás había logrado sobrevivir al incendio y posterior naufragio del América. Después de esa experiencia, desarrolló un gran miedo a viajar en barco."
+    }
+   }
+  ],
+  "doubts": "Nombres fonéticamente deformados por el subtitulado automático: Cunard Line transcripto como 'Konardline', Thomas Andrews como 'Thomas Andrew', Bruce Ismay como 'Bruce Smile', Robert Ballard como 'Robert Bayard', Dorothy Gibson como 'Dony Gibson', Walter Lord / Clive Cussler como 'Cliff Kzler', y 'a Kif to Remember' en lugar de 'A Night to Remember'. No se detalla la fecha exacta del cierre de las investigaciones del Senado estadounidense y la Junta británica.",
+  "status": "impune",
+  "status_note": "Las comisiones investigadoras concluyeron que la catástrofe se debió a múltiples negligencias y errores, pero ninguna persona ni directivo de la White Star Line fue acusado penalmente.",
+  "mentioned_people": [
+   {
+    "name": "James Cameron",
+    "context": "Director de la película de 1997 sobre el naufragio."
+   },
+   {
+    "name": "J. P. Morgan",
+    "context": "Banquero y propietario de la naviera, objeto de teorías de conspiración por cancelar su viaje."
+   },
+   {
+    "name": "Joseph Goebbels",
+    "context": "Ministro nazi que ordenó la detención del director de la película alemana sobre el Titanic."
+   },
+   {
+    "name": "Stockton Rush",
+    "context": "Fundador de OceanGate fallecido en la implosión del submarino Titan."
+   },
+   {
+    "name": "Clive Palmer",
+    "context": "Multimillonario australiano que anunció proyectos para construir una réplica del Titanic."
+   },
+   {
+    "name": "Morgan Robertson",
+    "context": "Escritor cuya novela de 1898 describió un naufragio casi idéntico al del Titanic."
+   }
+  ]
+ }
+}

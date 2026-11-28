@@ -1,0 +1,203 @@
+{
+ "meta": {
+  "video_id": "SvoIFswooKA",
+  "video_title": "Historias Innecesarias: El ¿ACCIDENTE? de Carlos Menem Jr",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "370bb2a7f2171cd7",
+  "transcript_words": 2691,
+  "seconds": 32.6,
+  "cost_usd_list": null,
+  "input_tokens": 6626,
+  "output_tokens": 4190,
+  "extracted_at": "2026-11-26T20:55:23"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La muerte de Carlos Menem Jr.",
+  "category": "crimen",
+  "summary": "En marzo de 1995, el helicóptero piloteado por el hijo del presidente Carlos Menem cayó a tierra en un hecho caratulado oficialmente como accidente. Sin embargo, su madre y diversos sectores sostienen que se trató de un atentado motivado por pactos políticos oscuros, sospecha alimentada por peritajes contradictorios y la muerte en circunstancias sospechosas de numerosos testigos.",
+  "start": {
+   "value": "1995-03",
+   "precision": "mes",
+   "evidence": {
+    "t": "02:06",
+    "quote": "Ahora sí, marzo del año 1995, el país se estaba preparando para las elecciones y todo apuntaba a una reelección de Menem."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Ruta Nacional 9",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Menem Jr.",
+    "role": "víctima, piloto del helicóptero e hijo del presidente",
+    "evidence": {
+     "t": "03:07",
+     "quote": "Carlos Menem Jr., el hijo del presidente, estaba piloteando un helicóptero junto a otro famoso piloto argentino, Silvio Oltra, iban rumbo a Rosario."
+    }
+   },
+   {
+    "name": "Silvio Oltra",
+    "role": "víctima, piloto acompañante en el helicóptero",
+    "evidence": {
+     "t": "03:07",
+     "quote": "Carlos Menem Jr., de 26 años, y Silvio Oltra, murieron."
+    }
+   },
+   {
+    "name": "Carlos Saúl Menem",
+    "role": "presidente de la Nación y padre de la víctima",
+    "evidence": {
+     "t": "03:38",
+     "quote": "Desde ese momento, el presidente Menem dijo que fue un accidente."
+    }
+   },
+   {
+    "name": "Zulema Yoma",
+    "role": "madre de la víctima e impulsora de la hipótesis del atentado",
+    "evidence": {
+     "t": "05:14",
+     "quote": "Pero desde un principio la madre de la víctima, Zulema, insistía en que todo fue un atentado."
+    }
+   },
+   {
+    "name": "Carlos Villafuerte Ruzo",
+    "role": "juez federal a cargo de la causa judicial",
+    "evidence": {
+     "t": "10:46",
+     "quote": "Eso fue completamente desestimado por el juez de la causa, Carlos Villafuerte Ruzo."
+    }
+   },
+   {
+    "name": "Mario Aguilar Rizzi",
+    "role": "agente de inteligencia que advirtió sobre un posible atentado",
+    "evidence": {
+     "t": "05:44",
+     "quote": "En febrero de 1995, un agente de inteligencia llamado Mario Aguilar Rizzi envió una carta al ministro del Interior del gobierno de Menem, Carlos Corach."
+    }
+   },
+   {
+    "name": "Carlos Corach",
+    "role": "ministro del Interior que recibió la advertencia de inteligencia",
+    "evidence": {
+     "t": "05:44",
+     "quote": "envió una carta al ministro del Interior del gobierno de Menem, Carlos Corach."
+    }
+   },
+   {
+    "name": "Lorenzo Siri",
+    "role": "cuidador del campo donde cayó el helicóptero y testigo fallecido",
+    "evidence": {
+     "t": "07:46",
+     "quote": "Lorenzo Siri era el cuidador del campo donde cayó el helicóptero. Siri declaró que vio tres explosiones y la caída del helicóptero"
+    }
+   },
+   {
+    "name": "Miguel Lukow",
+    "role": "perito de la Fuerza Aérea que denunció irregularidades y fue asesinado",
+    "evidence": {
+     "t": "08:16",
+     "quote": "Miguel Lukow fue el perito designado por la Fuerza Aérea y fue el primero en llegar al lugar del accidente... Fue asesinado a balazos en la puerta de su casa."
+    }
+   },
+   {
+    "name": "Domingo Cavallo",
+    "role": "exministro de Economía que declaró sobre las hipótesis de la venganza siria",
+    "evidence": {
+     "t": "11:17",
+     "quote": "La misma teoría maneja el exministro de Economía, Domingo Cavallo, que incluso también relaciona a Yabrán con todo esto."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Atentado a la embajada de Israel en Argentina (1992)",
+    "relation": "Señalado por Zulema Yoma y exfuncionarios como parte de la misma cadena de ataques por compromisos internacionales incumplidos por Menem.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:46",
+     "quote": "Según Zulema, la muerte de su hijo fue el tercer atentado, es decir, que continuaba los dos atentados que mencioné al principio, la embajada de Israel y la AMIA."
+    }
+   },
+   {
+    "subject": "Atentado a la AMIA (1994)",
+    "relation": "Mencionado como antecedente vinculado y señalado en alertas previas de inteligencia antes de la caída del helicóptero.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:35",
+     "quote": "El caso AMIA es un tema que requiere un video completamente aparte, pero es importante para esta historia que sepas a qué me refiero cuando hablo de eso."
+    }
+   },
+   {
+    "subject": "Caída del helicóptero del Ejército en Palermo (1996)",
+    "relation": "Siniestro aéreo similar ocurrido un año después donde murieron testigos clave de la causa por contrabando de armas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:53",
+     "quote": "Lo particular de este caso es que en este accidente perdieron la vida varios e importantes testigos de la causa por la venta de armas a Ecuador y Croacia."
+    }
+   },
+   {
+    "subject": "Explosiones de Río Tercero (1995)",
+    "relation": "Hecho derivado del encubrimiento del contrabando de armas del gobierno menemista.",
+    "self_reference": true,
+    "evidence": {
+     "t": "15:25",
+     "quote": "Todo este tema resultó en las explosiones de Río Tercero en el año 1995... Pero esa también es historia para otro día y para otro video."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático deforma varios nombres propios: 'Suema' (Zulema Yoma), 'Lukou' (Miguel Lukow), 'Vasino' (Héctor Bassino), 'Jafé Salazad' y 'Afeselas' (Háfez al-Ásad), 'Yabrá' (Alfredo Yabrán) y 'Alcazar' (Monzer Al Kassar). La fecha exacta del hecho (15 de marzo de 1995) no está completa en el audio, que solo menciona 'marzo del año 1995'.",
+  "status": "sin_resolver",
+  "status_note": "A pesar de las diversas reaperturas y peritajes, la justicia no determinó con certeza definitiva si se trató de un accidente o de un atentado planificado.",
+  "mentioned_people": [
+   {
+    "name": "Háfez al-Ásad",
+    "context": "expresidente de Siria con quien Menem habría acordado provisión nuclear a cambio de fondos de campaña"
+   },
+   {
+    "name": "Alfredo Yabrán",
+    "context": "empresario mencionado por Domingo Cavallo como parte de los reclamos del régimen sirio"
+   },
+   {
+    "name": "Monzer Al Kassar",
+    "context": "traficante de armas sirio mencionado por Cavallo como operador en Argentina"
+   },
+   {
+    "name": "Muammar el Gadafi",
+    "context": "líder libio nombrado como parte de las teorías alternativas sobre el ataque"
+   },
+   {
+    "name": "Pablo Escobar",
+    "context": "narcotraficante colombiano mencionado en hipótesis alternativas sobre el crimen"
+   },
+   {
+    "name": "Zulema María Eva Menem",
+    "context": "hija de Carlos Menem, nombrada durante el discurso oficial del presidente"
+   }
+  ]
+ }
+}

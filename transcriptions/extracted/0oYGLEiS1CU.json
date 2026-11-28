@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "video_id": "0oYGLEiS1CU",
+  "video_title": "Historias Innecesarias: El caso Nair Mostafá",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "40107181eee2c503",
+  "transcript_words": 2268,
+  "seconds": 20.1,
+  "cost_usd_list": null,
+  "input_tokens": 5677,
+  "output_tokens": 2712,
+  "extracted_at": "2026-11-26T20:44:16"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso Nair Mostafá",
+  "category": "crimen",
+  "summary": "En vísperas del Año Nuevo de 1989, una niña de nueve años desapareció camino al club en Tres Arroyos. Ante la pasividad e inacción policial, la comunidad se movilizó para buscarla y halló su cuerpo abusado y asesinado en un descampado, lo que desató una violenta pueblada y una investigación plagada de irregularidades.",
+  "start": {
+   "value": "1989-12-31",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "Tarde del 31 de diciembre de 1989 en Tres Arroyos, Nair Mostafá de nueve años iba como cada siesta desde su casa hacia la pileta del club Huracán."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "12:21",
+    "quote": "Habiendo pasado más de 15 años desde el crimen, la causa terminó prescribiendo y, al menos hasta hoy en día, se desconoce al culpable."
+   }
+  },
+  "end_label": "prescripción de la causa",
+  "places": [
+   {
+    "name": "Tres Arroyos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Nair Mostafá",
+    "role": "víctima del abuso y homicidio",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Nair Mostafá de nueve años iba como cada siesta desde su casa hacia la pileta del club Huracán."
+    }
+   },
+   {
+    "name": "Liliana Fuentes",
+    "role": "madre de Nair Mostafá",
+    "evidence": {
+     "t": "01:01",
+     "quote": "Aproximadamente a las 6 de la tarde, Liliana Fuentes, la mamá de Nair Mostafá, comenzó a extrañarse."
+    }
+   },
+   {
+    "name": "Jacobo Pastochi",
+    "role": "pareja de la madre de Nair Mostafá",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Volvió a su casa y junto a su pareja Jacobo Pastochi decidieron preguntar por Nair a cada vecino puerta por puerta."
+    }
+   },
+   {
+    "name": "Evaristo Alonso",
+    "role": "periodista radial de Tres Arroyos que difundió la búsqueda",
+    "evidence": {
+     "t": "02:01",
+     "quote": "Decidió ir a la principal radio de la ciudad, más específicamente al programa de Evaristo Alonso para hacer pública la denuncia."
+    }
+   },
+   {
+    "name": "Carlos Busco",
+    "role": "comisario de la comisaría 1.ª de Tres Arroyos",
+    "evidence": {
+     "t": "02:01",
+     "quote": "El comisario Carlos Busco directamente no estaba, ya que se cree se había ido a festejar Año Nuevo."
+    }
+   },
+   {
+    "name": "Norberto Sosa",
+    "role": "subcomisario de la comisaría 1.ª de Tres Arroyos",
+    "evidence": {
+     "t": "02:32",
+     "quote": "El subcomisario Norberto Sosa por algún motivo simplemente no podía atenderla, ya que supuestamente estaba muy ocupado."
+    }
+   },
+   {
+    "name": "Jorge Carmelo Cuello",
+    "role": "barrendero que confesó falsamente el crimen debido a sus facultades mentales alteradas",
+    "evidence": {
+     "t": "08:14",
+     "quote": "En agosto de 1990, meses después del asesinato, apareció un barrendero llamado Jorge Carmelo... quien confesó haberla matado."
+    }
+   },
+   {
+    "name": "Leopoldo Velázquez",
+    "role": "juez de la causa",
+    "evidence": {
+     "t": "08:14",
+     "quote": "A los días, el juez del caso Leopoldo Velázquez dijo que se hicieron pericias psiquiátricas en Carmelo."
+    }
+   },
+   {
+    "name": "Jorge Alberto Maglia",
+    "role": "mecánico dental detenido como sospechoso del crimen",
+    "evidence": {
+     "t": "08:45",
+     "quote": "En septiembre de 1990 la policía detuvo a un mecánico dental de apellido Maglia que estaba acusado de haber secuestrado a dos nenas."
+    }
+   },
+   {
+    "name": "Osvaldo Raffo",
+    "role": "médico forense que intervino como perito",
+    "evidence": {
+     "t": "11:49",
+     "quote": "Para el perito Osvaldo Raffo la mataron entre dos personas."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado transcribe erróneamente varios nombres: 'nadie' y 'noir' en lugar de Nair; 'jorge carmelo que acudió' en lugar de Jorge Carmelo Cuello; 'oswaldo rafael' en lugar del conocido perito forense Osvaldo Raffo. La fecha de prescripción no se detalla en día/mes/año exactos, solo se señala que prescribió tras superar los 15 años.",
+  "status": "impune",
+  "status_note": "La causa judicial prescribió luego de más de quince años sin identificar ni condenar a los autores del crimen.",
+  "mentioned_people": [
+   {
+    "name": "Antonio Cafiero",
+    "context": "gobernador de la provincia de Buenos Aires al momento del hecho"
+   },
+   {
+    "name": "Carlos Menem",
+    "context": "presidente de la Nación que recibió a la madre de la víctima en la Quinta de Olivos"
+   }
+  ]
+ }
+}

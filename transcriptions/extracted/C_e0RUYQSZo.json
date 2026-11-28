@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "video_id": "C_e0RUYQSZo",
+  "video_title": "Historias Innecesarias: Peter Popoff",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6df0a26e78729e1d",
+  "transcript_words": 769,
+  "seconds": 19.0,
+  "cost_usd_list": null,
+  "input_tokens": 3514,
+  "output_tokens": 986,
+  "extracted_at": "2026-11-26T21:55:34"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Peter Popoff y sus curaciones fraudulentas",
+  "category": "crimen",
+  "summary": "Peter Popoff se hizo conocido por predicar curaciones milagrosas y pedir donaciones a sus seguidores. James Randi descubrió que Popoff recibía información sobre los asistentes por radio, y el video cuenta que siguió promocionando productos religiosos después de que el fraude se hiciera público.",
+  "start": {
+   "value": "1960",
+   "precision": "año",
+   "evidence": {
+    "t": "00:34",
+    "quote": "en 1960 Peter comenzó a hacer apariciones como predicador"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "04:08",
+    "quote": "al menos hasta el año 2018 seguía vendiendo y ofreciendo esta agua milagrosa"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "California",
+    "region": "California",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Berlín Oeste",
+    "region": "Berlín",
+    "country": "Alemania",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Peter Popoff",
+    "role": "predicador que ofrecía curaciones milagrosas y recibía información sobre los asistentes mediante un auricular",
+    "evidence": {
+     "t": "02:07",
+     "quote": "su esposa Elizabeth le pasaba información sobre los asistentes de las misas a Popoff"
+    }
+   },
+   {
+    "name": "James Randi",
+    "role": "ilusionista que investigó y expuso el fraude de Popoff",
+    "evidence": {
+     "t": "02:07",
+     "quote": "James Randi, un ilusionista que [...] se dedicó a desenmascarar charlatanes"
+    }
+   },
+   {
+    "name": "Elizabeth Popoff",
+    "role": "esposa de Peter Popoff; le transmitía información sobre los asistentes",
+    "evidence": {
+     "t": "02:07",
+     "quote": "en esa habitación estaba la esposa de Peter, Elizabeth"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado dice que Popoff «inició en Berlín Oeste en 1946», pero no queda claro si se refiere a su nacimiento; por eso no se toma como fecha de inicio de la historia. La transcripción parece deformar el nombre de Elizabeth como «Elisabeth».",
+  "status": "impune",
+  "status_note": "El video afirma que se reveló el fraude, pero no menciona condenas ni consecuencias judiciales.",
+  "mentioned_people": [
+   {
+    "name": "Johnny Carson",
+    "context": "El programa en el que James Randi reveló el fraude en televisión nacional."
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "meta": {
+  "video_id": "lFfUhZgcr-U",
+  "video_title": "Historias Innecesarias: Natascha Kampusch - 8 AÑOS en un SÓTANO",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1e7f7e3c724dbcb9",
+  "transcript_words": 1884,
+  "seconds": 17.3,
+  "cost_usd_list": null,
+  "input_tokens": 5475,
+  "output_tokens": 2352,
+  "extracted_at": "2026-11-26T20:16:48"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Secuestro de Natascha Kampusch",
+  "category": "crimen",
+  "summary": "A los diez años, Natascha Kampusch fue raptada de camino a la escuela por Wolfgang Přiklopil, quien la retuvo en un búnker subterráneo durante más de ocho años. Tras lograr escapar en un descuido de su secuestrador, debió afrontar el suicidio de este y una intensa e invasiva exposición ante los medios y la opinión pública.",
+  "start": {
+   "value": "1998-03-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:00",
+    "quote": "El 2 de marzo de 1998, como casi todas las mañanas, Natasha salió temprano de su casa rumbo a la escuela, llevando consigo su mochila roja."
+   }
+  },
+  "end": {
+   "value": "2006-08-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "05:40",
+    "quote": "El 23 de agosto de 2006, después de más de 8 años de cautiverio, Natasha Campush vio la oportunidad que durante años estuvo esperando."
+   }
+  },
+  "end_label": "escape de la víctima y suicidio del captor",
+  "places": [
+   {
+    "name": "Strasshof",
+    "region": "Baja Austria",
+    "country": "Austria",
+    "main": true
+   },
+   {
+    "name": "Viena",
+    "region": "Viena",
+    "country": "Austria",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Natascha Kampusch",
+    "role": "víctima de secuestro y cautiverio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "La infancia de Natasha Campuch se interrumpió en un abrir y cerrar de ojos. Una mañana cualquiera, mientras caminaba rumbo a la escuela, el mundo que conocía desapareció"
+    }
+   },
+   {
+    "name": "Wolfgang Přiklopil",
+    "role": "secuestrador y captor",
+    "evidence": {
+     "t": "01:31",
+     "quote": "Caminando hacia la parada del colectivo, Natasha fue interceptada por una furgoneta blanca conducida por Wolfgang Priclopil, un hombre de 35 años."
+    }
+   },
+   {
+    "name": "Brigitta Sirny",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Era una niña tímida que vivía en Biena, Austria, junto a su madre Brillita Cirnye."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "3096 días (2010)",
+    "evidence": {
+     "t": "10:20",
+     "quote": "En 2010, Natasha publicó su libro autobiográfico, 3096 días, en el que describían detalle su experiencia en el cautiverio."
+    }
+   },
+   {
+    "type": "pelicula",
+    "value": "3096 días",
+    "evidence": {
+     "t": "10:20",
+     "quote": "Más tarde, su historia fue adaptada al cine, lo que llevó su experiencia a una audiencia aún mayor."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "Los subtítulos automáticos transcriben fonéticamente los nombres y lugares: 'Natasha Campuch' (Natascha Kampusch), 'Wolfgang Priclopil' (Wolfgang Přiklopil), 'Brillita Cirnye' (Brigitta Sirny) y 'Strashof' (Strasshof an der Nordbahn).",
+  "status": "resuelto",
+  "status_note": "La víctima escapó por sus propios medios tras más de ocho años y el secuestrador se suicidó arrojándose a las vías de un tren.",
+  "mentioned_people": []
+ }
+}

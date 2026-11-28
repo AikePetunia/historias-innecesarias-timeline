@@ -1,0 +1,76 @@
+{
+ "meta": {
+  "video_id": "zaxsV5SwftM",
+  "video_title": "El zoológico de Jorge Cutini: Un nene, una osa y nueve balazos a un mono",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f4b2b65f07d8bacd",
+  "transcript_words": 1230,
+  "seconds": 21.7,
+  "cost_usd_list": null,
+  "input_tokens": 4394,
+  "output_tokens": 2671,
+  "extracted_at": "2026-11-26T20:53:11"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El ataque de la osa en el zoológico de Jorge Cutini",
+  "category": "crimen",
+  "summary": "Durante una excursión infantil al zoológico Mundo Animal, un niño de siete años intentó alimentar a una osa a través de una jaula sin protección adecuada y el animal le arrancó un brazo. El dueño del predio, el mediático veterinario Jorge Cutini, intentó deslindar su responsabilidad mientras las instalaciones operaban con graves irregularidades de seguridad y sin control estatal.",
+  "start": {
+   "value": "1988-10-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:00",
+    "quote": "18 de octubre de 1988 exactamente un año después de que se hace inaugurado el zoológico un grupo de 150 chicos fue de visita a este zoológico"
+   }
+  },
+  "end": {
+   "value": "2008",
+   "precision": "año",
+   "evidence": {
+    "t": "04:03",
+    "quote": "recién en el 2008 se determinó que hernán debía cobrar una indemnización de más o menos un millón de pesos en bonos"
+   }
+  },
+  "end_label": "fallo civil",
+  "places": [
+   {
+    "name": "Zoológico Mundo Animal",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Jorge Cutini",
+    "role": "veterinario y dueño del zoológico Mundo Animal",
+    "evidence": {
+     "t": "00:00",
+     "quote": "uno de esos malos ejemplos era el zoológico de jorge cuty ni llamado mundo animal jorge kutin era un veterinario bastante farandulero y mediático"
+    }
+   },
+   {
+    "name": "Hernán Bezo",
+    "role": "niño de siete años que sufrió la amputación de su brazo por el ataque de la osa",
+    "evidence": {
+     "t": "01:00",
+     "quote": "uno de esos chicos era hernán beso de siete años"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "En [01:00] se menciona el hecho el 18 de octubre de 1988, pero en [05:37] se alude al 8 de octubre de 1988. El subtítulo escribe el apellido del niño como 'beso'. La transcripción no especifica la localidad ni la provincia de Buenos Aires donde funcionaba el predio.",
+  "status": "impune",
+  "status_note": "La causa penal prescribió sin condenados a prisión, aunque la justicia civil condenó a Cutini, al Estado y a la organizadora del viaje a indemnizar a la víctima en 2008.",
+  "mentioned_people": [
+   {
+    "name": "Gerardo Sofovich",
+    "context": "conductor de televisión en cuyos programas Cutini exhibía animales exóticos"
+   }
+  ]
+ }
+}

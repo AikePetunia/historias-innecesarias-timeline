@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "video_id": "j_AKpUnAEhI",
+  "video_title": "Historias Innecesarias: La desaparición de la familia Pomar y los medios",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "928d59125b31b93b",
+  "transcript_words": 2471,
+  "seconds": 22.1,
+  "cost_usd_list": null,
+  "input_tokens": 5618,
+  "output_tokens": 1119,
+  "extracted_at": "2026-11-26T21:52:55"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La desaparición de la familia Pomar",
+  "category": "catastrofe",
+  "summary": "La familia Pomar desapareció mientras viajaba desde José Mármol hacia Pergamino y fue hallada 24 días después, tras un accidente en la ruta. La búsqueda fallida y la cobertura sensacionalista estuvieron marcadas por hipótesis infundadas y graves falencias policiales; las condenas a funcionarios fueron revocadas.",
+  "start": {
+   "value": "2009-11-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "14 de noviembre de 2009 la familia Pomar [...] salieron de su casa en José Mármol rumbo a Pergamino"
+   }
+  },
+  "end": {
+   "value": "2018-05",
+   "precision": "mes",
+   "evidence": {
+    "t": "11:18",
+    "quote": "en mayo del 2018 la Cámara de Apelaciones de Junín revocó [...] las únicas dos condenas"
+   }
+  },
+  "end_label": "Revocación de las condenas",
+  "places": [
+   {
+    "name": "José Mármol",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ruta Provincial 31",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Pergamino",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Luis Fernando Pomar",
+    "role": "integrante de la familia desaparecida y víctima del accidente",
+    "evidence": {
+     "t": "00:00",
+     "quote": "la familia Pomar conformada por Luis Fernando Pomar, Gabriela Viagrán y sus hijas"
+    }
+   },
+   {
+    "name": "Gabriela Viagrán",
+    "role": "integrante de la familia desaparecida y víctima del accidente",
+    "evidence": {
+     "t": "00:00",
+     "quote": "la familia Pomar conformada por Luis Fernando Pomar, Gabriela Viagrán y sus hijas"
+    }
+   },
+   {
+    "name": "Candelaria Pomar",
+    "role": "hija de Luis Fernando Pomar y Gabriela Viagrán, víctima del accidente",
+    "evidence": {
+     "t": "00:00",
+     "quote": "sus hijas de 3 y 6 años, Candelaria y Pilar"
+    }
+   },
+   {
+    "name": "Pilar Pomar",
+    "role": "hija de Luis Fernando Pomar y Gabriela Viagrán, víctima del accidente",
+    "evidence": {
+     "t": "00:00",
+     "quote": "sus hijas de 3 y 6 años, Candelaria y Pilar"
+    }
+   },
+   {
+    "name": "Casimiro Frutos",
+    "role": "testigo que avisó a la policía de haber visto un auto volcado en la ruta",
+    "evidence": {
+     "t": "08:13",
+     "quote": "un albañil que el 16 de noviembre estaba viajando en colectivo y vio [...] un auto rojo volcado"
+    }
+   },
+   {
+    "name": "Carlos Stornelli",
+    "role": "ministro de Seguridad de la provincia de Buenos Aires durante la búsqueda",
+    "evidence": {
+     "t": "04:37",
+     "quote": "el ministro de seguridad bonaerense de ese momento, Stornelli"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado dañado dificulta precisar algunos detalles del accidente. La transcripción menciona condenas a tres procesados en 2017 y luego habla de dos condenas revocadas en 2018; se mantiene la formulación de la revocación tal como aparece.",
+  "status": "impune",
+  "status_note": "Las condenas a funcionarios policiales fueron revocadas por la Cámara de Apelaciones de Junín en mayo de 2018.",
+  "mentioned_people": []
+ }
+}

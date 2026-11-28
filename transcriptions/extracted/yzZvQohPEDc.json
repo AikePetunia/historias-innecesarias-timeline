@@ -1,0 +1,205 @@
+{
+ "meta": {
+  "video_id": "yzZvQohPEDc",
+  "video_title": "Historias Innecesarias: Crimen de Puerto Hurraco - La masacre que conmocionó a España",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c03d97a4f7440b26",
+  "transcript_words": 4143,
+  "seconds": 23.2,
+  "cost_usd_list": null,
+  "input_tokens": 8272,
+  "output_tokens": 2974,
+  "extracted_at": "2026-11-26T20:22:06"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La masacre de Puerto Hurraco",
+  "category": "crimen",
+  "summary": "Una rivalidad de décadas entre dos familias extremeñas por disputas de tierras y un casamiento frustrado derivó en una sangrienta venganza. La noche de un caluroso domingo de verano, dos hermanos armados con escopetas abrieron fuego indiscriminadamente contra los habitantes del pequeño poblado.",
+  "start": {
+   "value": "1990-08-26",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "26 de agosto de 1990 Puerto urraco España el silencio y la calma de una típica noche de verano se quiebra con el estruendo de numerosos disparos."
+   }
+  },
+  "end": {
+   "value": "1994",
+   "precision": "año",
+   "evidence": {
+    "t": "16:00",
+    "quote": "El juicio por la masacre de Puerto urraco comenzó en enero de 1994."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Puerto Hurraco",
+    "region": "Extremadura",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "Monterrubio de la Serena",
+    "region": "Extremadura",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Castuera",
+    "region": "Extremadura",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Badajoz",
+    "region": "Extremadura",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Emilio Izquierdo",
+    "role": "autor material de la masacre",
+    "evidence": {
+     "t": "04:10",
+     "quote": "Y así es como Antonio y Emilio izquierdo hermanos de Jerónimo comenzaron a planear la venganza definitiva."
+    }
+   },
+   {
+    "name": "Antonio Izquierdo",
+    "role": "autor material de la masacre",
+    "evidence": {
+     "t": "04:10",
+     "quote": "Y así es como Antonio y Emilio izquierdo hermanos de Jerónimo comenzaron a planear la venganza definitiva."
+    }
+   },
+   {
+    "name": "Luciana Izquierdo",
+    "role": "hermana de los atacantes y señalada como instigadora",
+    "evidence": {
+     "t": "02:03",
+     "quote": "Amadeo había estado saliendo hacia tiempo con una de las hermanas izquierdo Luciana todo apuntaba que la familia se unirían en un matrimonio."
+    }
+   },
+   {
+    "name": "Ángela Izquierdo",
+    "role": "hermana de los atacantes y señalada como instigadora",
+    "evidence": {
+     "t": "04:10",
+     "quote": "Antonio y Emilio izquierdo le dijeron a sus hermanas Ángela y Luciana Con quienes vivían en una casa en monter Rubio de La Serena."
+    }
+   },
+   {
+    "name": "Jerónimo Izquierdo",
+    "role": "hermano mayor de los atacantes, asesino de Amadeo Cabanillas en 1967",
+    "evidence": {
+     "t": "02:03",
+     "quote": "su hermano mayor Jerónimo izquierdo decidió vengarse el 22 de enero de 1967 apuñaló hasta la muerte a Amadeo cabanillas."
+    }
+   },
+   {
+    "name": "Amadeo Cabanillas",
+    "role": "miembro de la familia rival asesinado en 1967",
+    "evidence": {
+     "t": "01:33",
+     "quote": "en ese año uno de los cabanillas Amadeo se sobrepasó con el arado de sus tierras y entró en una finca perteneciente a Manuel izquierdo."
+    }
+   },
+   {
+    "name": "Antonio Cabanillas",
+    "role": "hermano de Amadeo Cabanillas y blanco principal del ataque",
+    "evidence": {
+     "t": "03:06",
+     "quote": "los izquierdos apuntaban específicamente Antonio anillas hermano del fallecido Amadeo."
+    }
+   },
+   {
+    "name": "Manuel Cabanillas",
+    "role": "padre de las niñas asesinadas y víctima del tiroteo",
+    "evidence": {
+     "t": "05:12",
+     "quote": "los estruendos hicieron que Manuel cabanillas el padre de las niñas salga de la casa."
+    }
+   },
+   {
+    "name": "Casiano Rojas",
+    "role": "juez de instrucción de Castuera",
+    "evidence": {
+     "t": "11:50",
+     "quote": "En ese momento el juez casiano rojas inició el interrogatorio para conocer su participación en Los Terribles crímenes."
+    }
+   },
+   {
+    "name": "Blas Molina",
+    "role": "agente de la Guardia Civil que detuvo a Antonio Izquierdo",
+    "evidence": {
+     "t": "07:15",
+     "quote": "al amanecer del 27 de agosto tras unas 9 horas de búsqueda el agente Blas Molina vio salir de entre las malezas a un hombre con una escopeta."
+    }
+   },
+   {
+    "name": "Braulio Nogales",
+    "role": "alcalde pedáneo de Puerto Hurraco que intentó atacar al detenido",
+    "evidence": {
+     "t": "07:45",
+     "quote": "cuando estaban por subirlo al patrullero el alcalde de Puerto urraco Braulio Nogales intentó apuñalarlo pero fue detenido a tiempo."
+    }
+   },
+   {
+    "name": "José Gómez Romero",
+    "role": "psiquiatra forense que evaluó a los hermanos Izquierdo",
+    "evidence": {
+     "t": "16:30",
+     "quote": "el psiquiatra José Gómez Romero que tuvo cuatro sesiones de 8 horas con los Hermanos tanto por separado como juntos quedó impresionado por la falta de arrepentimiento."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "El séptimo día (2004)",
+    "evidence": {
+     "t": "22:38",
+     "quote": "también se realizó la película El séptimo día de Carlos aura."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Enfrentamiento entre vecinos por lindes y medianeras",
+    "relation": "Antecedente temático tratado en el canal sobre conflictos vecinales por límites de propiedades que escalaron en violencia.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:33",
+     "quote": "en este canal ya hemos hablado de un grave enfrentamiento entre vecinos por cuestiones de lindes y medianeras pero en el caso de los izquierdo y los cabanillas todo escalara a niveles inimaginables."
+    }
+   }
+  ],
+  "doubts": "El narrador atribuye erróneamente la película 'El crimen de Don Benito' de José Luis Cuerda y un supuesto libro de Javier Cercas a esta masacre, cuando en realidad se refiere a otro caso histórico español, mientras que 'El séptimo día' (2004) de Carlos Saura sí retrata los hechos de Puerto Hurraco.",
+  "status": "resuelto",
+  "status_note": "Emilio y Antonio Izquierdo fueron condenados en 1994 a penas que sumaron 684 años de prisión efectiva de casi 27 años por nueve asesinatos consumados.",
+  "mentioned_people": [
+   {
+    "name": "Felipe González",
+    "context": "presidente del gobierno español a quien las hermanas Izquierdo intentaron visitar en Madrid tras la matanza"
+   },
+   {
+    "name": "Carlos Saura",
+    "context": "director de cine de la película inspirada en la masacre, El séptimo día"
+   },
+   {
+    "name": "José Luis Cuerda",
+    "context": "director de cine mencionado al referirse a adaptaciones cinematográficas de crímenes rurales"
+   },
+   {
+    "name": "Javier Cercas",
+    "context": "escritor mencionado por error en relación con obras sobre crímenes reales"
+   }
+  ]
+ }
+}

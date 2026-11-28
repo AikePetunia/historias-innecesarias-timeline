@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "video_id": "l2bd_vfGPy8",
+  "video_title": "Historias Innecesarias: La desaparición de Bruno Gentiletti",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "433cf4e9a429ee14",
+  "transcript_words": 1833,
+  "seconds": 13.4,
+  "cost_usd_list": null,
+  "input_tokens": 5121,
+  "output_tokens": 1651,
+  "extracted_at": "2026-11-26T20:31:52"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La desaparición de Bruno Gentiletti",
+  "category": "crimen",
+  "summary": "Durante una tarde familiar en un balneario de Rosario, un niño de ocho años se alejó hacia los juegos y desapareció sin dejar rastro. La investigación inicial se concentró erróneamente en el río Paraná mientras se demoraron medidas clave, prolongando el misterio durante décadas.",
+  "start": {
+   "value": "1997-03-02",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "domingo 2 de marzo de 1997 faltaba tan solo un día para la vuelta a clases y la familia sentí lety conformada por marisa claudio y sus cinco hijos"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "07:44",
+    "quote": "en 2022 se publicó en el boletín oficial de información de que se brindará una recompensa de un millón y medio de pesos argentinos a quien brinde información certera que permita localizarlo"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Balneario La Florida, Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Las Rosas",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Bruno Alberto Gentiletti",
+    "role": "víctima de desaparición",
+    "evidence": {
+     "t": "08:15",
+     "quote": "brinden datos útiles que permitan dar con el paradero de bruno alberto send y lety"
+    }
+   },
+   {
+    "name": "Marisa",
+    "role": "madre de Bruno Gentiletti",
+    "evidence": {
+     "t": "03:39",
+     "quote": "marisa a la madre mientras tanto recorría todo el lugar ella sabía que era prácticamente imposible que uno se hubiera metido al agua"
+    }
+   },
+   {
+    "name": "Claudio Gentiletti",
+    "role": "padre de Bruno Gentiletti",
+    "evidence": {
+     "t": "01:03",
+     "quote": "claudio el padre se metió al agua junto a maria belen y martín los hijos mayores"
+    }
+   },
+   {
+    "name": "Edgardo Bistoletti",
+    "role": "juez a cargo del caso",
+    "evidence": {
+     "t": "04:41",
+     "quote": "recién el martes el juez edgardo bistoletti se enteró que el caso le correspondía a él"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso de la familia Pomar (2009)",
+    "relation": "Se cita como antecedente de cómo la opinión pública y los medios culpan a la propia familia cuando una desaparición no se resuelve de inmediato.",
+    "self_reference": true,
+    "evidence": {
+     "t": "06:42",
+     "quote": "casi automáticamente y como ya hemos visto en otros casos como el de la familia pomar todos los dedos comenzaron a apuntar ahí"
+    }
+   },
+   {
+    "subject": "Desaparición de Sofía Herrera (2008)",
+    "relation": "A raíz de su desaparición se creó el protocolo de Alerta Sofía para menores extraviados, protocolo inexistente cuando desapareció Bruno Gentiletti.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:47",
+     "quote": "recién en 2008 con la desaparición de sofía herrera se creó la alerta sofía un programa de alerta de emergencia ante casos de niños"
+    }
+   }
+  ],
+  "doubts": "El apellido de la familia aparece deformado en la transcripción automática como 'sentí lety' o 'send y lety', normalizado como Gentiletti.",
+  "status": "sin_resolver",
+  "status_note": "A más de dos décadas del hecho, el paradero de Bruno sigue siendo desconocido y la investigación continúa abierta.",
+  "mentioned_people": [
+   {
+    "name": "Sofía Herrera",
+    "context": "niña desaparecida en 2008 cuyo caso motivó la creación del sistema de emergencia 'Alerta Sofía'"
+   }
+  ]
+ }
+}

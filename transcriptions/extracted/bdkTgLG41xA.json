@@ -1,0 +1,263 @@
+{
+ "meta": {
+  "video_id": "bdkTgLG41xA",
+  "video_title": "Historias Innecesarias: Guerra Civil en Albania",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b225be8fff3d14da",
+  "transcript_words": 4762,
+  "seconds": 44.5,
+  "cost_usd_list": 0.2045564,
+  "input_tokens": 19848,
+  "output_tokens": 4622,
+  "extracted_at": "2026-11-26T11:59:28"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Guerra civil en Albania por el colapso de las pirámides financieras (1997)",
+  "category": "historia",
+  "summary": "Después de décadas de aislamiento bajo Enver Hoxha, la Albania poscomunista no tenía un sistema financiero sólido. Unas empresas que funcionaban como esquemas piramidales captaron los ahorros de dos tercios de la población, con el gobierno de Sali Berisha mirando para otro lado. Cuando las pirámides cayeron entre fines de 1996 y principios de 1997, estalló una rebelión: la gente saqueó los arsenales militares, el Estado perdió el control del sur y hubo que mandar una fuerza internacional. Las armas robadas terminaron alimentando la guerra de Kosovo.",
+  "start": {
+   "value": "1997-01-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:01",
+    "quote": "El 24 de enero estalla la rebelión abierta en una ciudad llamada Lushnje"
+   }
+  },
+  "end": {
+   "value": "1997-07-23",
+   "precision": "dia",
+   "evidence": {
+    "t": "22:05",
+    "quote": "sufrió la peor derrota de toda su historia y renunció a la presidencia el 23 de julio"
+   }
+  },
+  "end_label": "renuncia de Berisha tras la derrota electoral",
+  "places": [
+   {
+    "name": "Tirana",
+    "region": "Tirana",
+    "country": "Albania",
+    "main": true
+   },
+   {
+    "name": "Vlorë",
+    "region": "Vlorë",
+    "country": "Albania",
+    "main": false
+   },
+   {
+    "name": "Lushnjë",
+    "region": "Fier",
+    "country": "Albania",
+    "main": false
+   },
+   {
+    "name": "Bari",
+    "region": "Apulia",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Otranto",
+    "region": "Apulia",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Brindisi",
+    "region": "Apulia",
+    "country": "Italia",
+    "main": false
+   },
+   {
+    "name": "Isla de Sazan",
+    "region": "Vlorë",
+    "country": "Albania",
+    "main": false
+   },
+   {
+    "name": "Kosovo",
+    "region": "",
+    "country": "Kosovo",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Sali Berisha",
+    "role": "presidente de Albania durante la crisis de las pirámides; luego primer ministro (2005-2013)",
+    "evidence": {
+     "t": "05:42",
+     "quote": "aparece el hombre que va a ser el protagonista político de toda esta historia, Sali Berisha"
+    }
+   },
+   {
+    "name": "Maksude Kadëna (Sude)",
+    "role": "dueña de la pirámide Sude, la primera en dejar de pagar; condenada a 3 años y 4 meses",
+    "evidence": {
+     "t": "07:14",
+     "quote": "montada por una mujer, Maksude Kadena, a la que todos conocían como Sude"
+    }
+   },
+   {
+    "name": "Vehbi Alimuçaj",
+    "role": "fundador de Vefa Holdings, la pirámide más grande",
+    "evidence": {
+     "t": "06:43",
+     "quote": "Vefa Holdings, la más grande de todas, fundada por un tipo llamado Baby Alimucaj"
+    }
+   },
+   {
+    "name": "Bashkim Fino",
+    "role": "socialista, alcalde de una ciudad del sur, jefe del gobierno de reconciliación nacional",
+    "evidence": {
+     "t": "17:31",
+     "quote": "encabezado por un opositor, un socialista llamado Bashkim Fino"
+    }
+   },
+   {
+    "name": "Fatos Nano",
+    "role": "líder de la oposición socialista, preso por orden de Berisha, liberado y luego primer ministro",
+    "evidence": {
+     "t": "19:01",
+     "quote": "liberan a Fatos Nano, el líder de la oposición socialista"
+    }
+   },
+   {
+    "name": "Rexhep Meidani",
+    "role": "físico elegido presidente tras la renuncia de Berisha",
+    "evidence": {
+     "t": "22:05",
+     "quote": "una asamblea eligió en su lugar a un físico de perfil técnico, Rexhep Meidani"
+    }
+   },
+   {
+    "name": "Leka Zogu",
+    "role": "heredero al trono que impulsó el referéndum monárquico de 1997 y denunció fraude",
+    "evidence": {
+     "t": "22:05",
+     "quote": "su heredero, un señor llamado Leka Zogu, había vuelto al país en pleno caos para reclamar el trono"
+    }
+   },
+   {
+    "name": "Enver Hoxha",
+    "role": "dictador comunista que aisló al país y llenó Albania de búnkeres y arsenales",
+    "evidence": {
+     "t": "01:07",
+     "quote": "Albania estuvo gobernada por un solo hombre, Enver Hoxha"
+    }
+   },
+   {
+    "name": "Ramiz Alia",
+    "role": "sucesor de Hoxha que intentó una apertura limitada",
+    "evidence": {
+     "t": "04:10",
+     "quote": "Lo sucedió Ramiz Alia, que intentó aflojar un poco las riendas"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Operación Alba (1997): unos 7.000 soldados de ocho países europeos bajo mando italiano",
+    "evidence": {
+     "t": "20:32",
+     "quote": "se la llamó Operación Alba, amanecer en italiano"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Según el PNUD se robaron 656.000 armas de unos 1.300 depósitos militares",
+    "evidence": {
+     "t": "15:24",
+     "quote": "programa de Naciones Unidas para el desarrollo hablan de 656,000 armas robadas"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Alrededor de 2.000 muertos en los meses de caos",
+    "evidence": {
+     "t": "21:03",
+     "quote": "Se calcula que alrededor de 2,000 personas murieron en el caos"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Albania se declaró el primer estado oficialmente ateo del mundo en 1967",
+    "evidence": {
+     "t": "02:09",
+     "quote": "En 1967, Albania se declaró el primer estado oficialmente ateo del planeta"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Unos 170.000 búnkeres construidos durante la 'Bunkerización' (1967-mediados de los 80)",
+    "evidence": {
+     "t": "02:39",
+     "quote": "la cifra real es considerablemente más baja, alrededor de 170,000"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Hundimiento del Katër i Radës (28 de marzo de 1997)",
+    "relation": "Una corbeta italiana del bloqueo naval embistió un barco con refugiados que huían de la crisis y murieron unas 80 personas; ese mismo día la ONU aprobó enviar la fuerza internacional",
+    "self_reference": false,
+    "evidence": {
+     "t": "20:02",
+     "quote": "El 28 de marzo, un viejo barco albanés cargado con más de 100 refugiados comienza a navegar hacia Italia"
+    }
+   },
+   {
+    "subject": "Guerra de Kosovo (1998-1999)",
+    "relation": "Unas 100.000 armas saqueadas en Albania se contrabandearon al Ejército de Liberación de Kosovo y lo convirtieron en una insurgencia capaz de enfrentar al ejército yugoslavo",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:05",
+     "quote": "se contrabandeó unas 100.000. Esa avalancha de armas fue uno de los factores que transformó al Ejército de Liberación de Kosovo"
+    }
+   },
+   {
+    "subject": "Caso Cabezas (1997)",
+    "relation": "El video lo usa como referencia de lo que pasaba en Argentina al mismo tiempo, en marzo de 1997",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:31",
+     "quote": "Mientras en Argentina estábamos viendo el desarrollo del caso Cabezas"
+    }
+   },
+   {
+    "subject": "Protestas contra el proyecto turístico en la isla de Sazan (2026)",
+    "relation": "Protestas actuales en Tirana contra un megaproyecto que impulsa Jared Kushner; el video las pone como muestra de la corrupción que sigue frenando la entrada de Albania a la UE",
+    "self_reference": false,
+    "evidence": {
+     "t": "26:40",
+     "quote": "miles de personas salieron a las calles de Tirana noche tras noche contra un megaproyecto turístico de lujo en la isla de Sazan"
+    }
+   }
+  ],
+  "doubts": "El hecho central es un proceso: la primera pirámide (Sude) dejó de pagar el 19/11/1996, la rebelión abierta empezó el 24/01/1997 en Lushnjë y el pico llegó el 13/03/1997. Tomé como inicio el 24/01/1997. El fundador de Vefa aparece como 'Baby Alimucaj'; corregí a Vehbi Alimuçaj. 'Gallica' sería Gjallica. En la cifra de desempleados de 1992 falta el número ('casi y personas'). El video no nombra el barco hundido el 28/03/1997; por conocimiento propio es el Katër i Radës. Lushnjë figura como 'Lushnje'.",
+  "status": "resuelto",
+  "status_note": "Según el video, los dueños de las pirámides recibieron en general condenas firmes y varios líderes de bandas del sur, cadena perpetua. Berisha está siendo juzgado por una causa de corrupción posterior, todavía sin condena firme a junio de 2026.",
+  "mentioned_people": [
+   {
+    "name": "Mao Zedong",
+    "context": "líder de China, último aliado de Albania hasta 1978"
+   },
+   {
+    "name": "Edi Rama",
+    "context": "primer ministro de Albania contra el que protestó el partido de Berisha"
+   },
+   {
+    "name": "Jared Kushner",
+    "context": "impulsor del proyecto turístico en la isla de Sazan"
+   },
+   {
+    "name": "Donald Trump",
+    "context": "suegro de Jared Kushner"
+   }
+  ]
+ }
+}

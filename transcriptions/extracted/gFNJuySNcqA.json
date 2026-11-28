@@ -1,0 +1,174 @@
+{
+ "meta": {
+  "video_id": "gFNJuySNcqA",
+  "video_title": "Historias Innecesarias: El ULTIMO robo BOQUETERO a un BANCO (Banco Provincia 2011)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2fb6bb3b3d8e13c7",
+  "transcript_words": 1932,
+  "seconds": 23.1,
+  "cost_usd_list": null,
+  "input_tokens": 5624,
+  "output_tokens": 3068,
+  "extracted_at": "2026-11-26T20:35:41"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Robo boquetero al Banco Provincia de Belgrano",
+  "category": "crimen",
+  "summary": "A comienzos de 2011, una banda saqueó más de un centenar de cajas de seguridad del Banco Provincia en el barrio de Belgrano tras cavar un túnel de 30 metros desde un inmueble cercano. Tras un rápido análisis de cámaras de seguridad y comunicaciones, los miembros principales fueron arrestados y luego condenados por la Justicia.",
+  "start": {
+   "value": "2011-01-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:07",
+    "quote": "El 3 de enero de 2011 en pleno fin de semana post cambio de año fue el momento elegido por los ladrones para realizar el asalto."
+   }
+  },
+  "end": {
+   "value": "2012-10",
+   "precision": "mes",
+   "evidence": {
+    "t": "09:16",
+    "quote": "en febrero de 2012 el caso escaló a juicio oral, juicio que recién finalizó en octubre de ese mismo año. Finalmente, los dos presuntos líderes de la banda fueron condenados"
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Belgrano",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   }
+  ],
+  "people": [
+   {
+    "name": "Héctor Esteban Marín",
+    "role": "Líder de la banda de boqueteros condenado a prisión",
+    "evidence": {
+     "t": "09:16",
+     "quote": "los seis miembros identificados quedaron detenidos, Héctor Esteban Marín, Roberto Pesca Hernández, los líderes de la banda"
+    }
+   },
+   {
+    "name": "Roberto Pesca Hernández",
+    "role": "Líder de la banda de boqueteros condenado a prisión",
+    "evidence": {
+     "t": "09:16",
+     "quote": "Roberto Pesca Hernández, los líderes de la banda... Finalmente, los dos presuntos líderes de la banda fueron condenados a 6 años de prisión."
+    }
+   },
+   {
+    "name": "Silvia Süller",
+    "role": "Víctima a quien le saquearon pertenencias de su caja de seguridad",
+    "evidence": {
+     "t": "07:15",
+     "quote": "Dato de color, una de las víctimas de este robo fue la mediática Silvia Süller."
+    }
+   },
+   {
+    "name": "Gastón Maximiliano Marín",
+    "role": "Miembro de la banda condenado a prisión",
+    "evidence": {
+     "t": "09:46",
+     "quote": "Otros cuatro imputados, Raquel Nair, Gastón Maximiliano, Dora Iday y Juan Carlos Caviglia, fueron condenados a 3 años de cárcel."
+    }
+   },
+   {
+    "name": "Raquel Nair Puñales",
+    "role": "Miembro de la banda condenada a prisión",
+    "evidence": {
+     "t": "09:46",
+     "quote": "Otros cuatro imputados, Raquel Nair, Gastón Maximiliano, Dora Iday y Juan Carlos Caviglia, fueron condenados a 3 años de cárcel."
+    }
+   },
+   {
+    "name": "Dora Haydée Puleyo",
+    "role": "Miembro de la banda condenada a prisión",
+    "evidence": {
+     "t": "09:16",
+     "quote": "Gastón Maximiliano Marín, Dora I de Puleyo, Raquel Nair Puñales y Nélida Delia López."
+    }
+   },
+   {
+    "name": "Juan Carlos Caviglia",
+    "role": "Imputado condenado a prisión",
+    "evidence": {
+     "t": "09:46",
+     "quote": "Otros cuatro imputados, Raquel Nair, Gastón Maximiliano, Dora Iday y Juan Carlos Caviglia, fueron condenados a 3 años de cárcel."
+    }
+   },
+   {
+    "name": "Nélida Delia López",
+    "role": "Miembro de la banda detenida durante los allanamientos",
+    "evidence": {
+     "t": "09:16",
+     "quote": "Dora I de Puleyo, Raquel Nair Puñales y Nélida Delia López. Sin embargo, otros culpables seguían prófugos."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Robo al Banco Río de Acassuso (2006)",
+    "relation": "Hecho emblemático que provocó un endurecimiento de los sistemas de seguridad y alarmas en los bancos del país.",
+    "self_reference": true,
+    "evidence": {
+     "t": "02:02",
+     "quote": "el mítico robo al Banco Río de Acassuso. No hace falta detallar qué sucedió y en caso de que desconozcas completamente de qué estoy hablando, te invito a ver el video sobre ese caso."
+    }
+   },
+   {
+    "subject": "Robo al Banco Galicia de Plaza San Martín (1976)",
+    "relation": "Antecedente histórico que popularizó los asaltos con modalidad boquetera en Argentina.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:31",
+     "quote": "La modalidad de robar bancos haciendo boquetes se hizo bastante popular en nuestro país después del gran golpe al Banco Galicia de Plaza San Martín en 1976"
+    }
+   },
+   {
+    "subject": "Robo al Banco Mercantil Argentino (1992)",
+    "relation": "Antecedente de robo boquetero a cajas de seguridad cuyos perpetradores nunca fueron detenidos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:01",
+     "quote": "El 12 de octubre de 1992, una banda robó en el barrio porteño de Palermo el Banco Mercantil Argentino. Hicieron un boquete, entraron a la bóveda y saquearon"
+    }
+   },
+   {
+    "subject": "Robo al Banco de Crédito Argentino (1997)",
+    "relation": "Antecedente en Recoleta donde construyeron un túnel de 50 metros simulando un negocio de colchones.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:32",
+     "quote": "ladrones alquilaron un lugar para supuestamente poner un negocio de colchones y almohadas, pero en realidad estaban haciendo un túnel de 50 m de largo que iba directo al Banco de Crédito Argentino"
+    }
+   },
+   {
+    "subject": "Robo al Banco Provincia de Plaza Italia (2008)",
+    "relation": "Asalto previo perpetrado por los mismos líderes de la banda haciéndose pasar por no videntes.",
+    "self_reference": false,
+    "evidence": {
+     "t": "09:16",
+     "quote": "En ambos casos, la pena no solo correspondía al robo al Banco Provincia, sino también a uno que llevaron a cabo en 2008, cuando se disfrazaron de no videntes"
+    }
+   }
+  ],
+  "doubts": "Uno de los presuntos cabecillas es llamado 'Ramón Pesca Hernández' en 08:15 y luego 'Roberto Pesca Hernández' en 09:16. Asimismo, la acusada Dora Haydée Puleyo es transcripta fonéticamente como 'Dora I de Puleyo' y luego como 'Dora Iday'.",
+  "status": "resuelto",
+  "status_note": "Los cabecillas y partícipes principales fueron identificados, juzgados y condenados a prisión en octubre de 2012, aunque solo se recuperó una fracción del botín.",
+  "mentioned_people": [
+   {
+    "name": "Silvio Soldán",
+    "context": "Mencionado por Silvia Süller como la persona que le regaló una joya que guardaba en la caja robada."
+   },
+   {
+    "name": "Luis Valor",
+    "context": "Citado como referente histórico de la época de frecuentes asaltos a camiones blindados."
+   }
+  ]
+ }
+}

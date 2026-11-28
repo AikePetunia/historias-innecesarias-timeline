@@ -1,0 +1,255 @@
+{
+ "meta": {
+  "video_id": "METFodqdgA0",
+  "video_title": "Historias Innecesarias: M*nem y la FERRARI",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "09520058b8e4a5b9",
+  "transcript_words": 2020,
+  "seconds": 35.5,
+  "cost_usd_list": 0.16093639999999998,
+  "input_tokens": 57414,
+  "output_tokens": 4208,
+  "extracted_at": "2026-11-26T19:35:25"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Menem y la Ferrari 348 regalada",
+  "category": "politica",
+  "summary": "A comienzos de 1991, Carlos Menem fue manejando de Olivos a Pinamar, a unos 200 km/h, una Ferrari 348 que le había regalado un empresario italiano que competía por una licitación de autopista. La presión pública lo obligó a desprenderse del auto, que el Estado subastó. Después pasó por varios dueños, entre rifas, clasificados y empresarios, hasta su último titular conocido en 2015.",
+  "start": {
+   "value": "1991-01-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:32",
+    "quote": "Un 3 de enero de 1991 ocurrió un punto alto de una historia"
+   }
+  },
+  "end": {
+   "value": "2015",
+   "precision": "año",
+   "evidence": {
+    "t": "09:13",
+    "quote": "En 2015 fue comprada por Aldo Rochini, dueño de Extra gaz. Y después de eso, hermetismo total."
+   }
+  },
+  "end_label": "venta a su último dueño conocido",
+  "places": [
+   {
+    "name": "Pinamar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Quinta de Olivos",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Banco Ciudad (auditorio)",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Morón",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Chivilcoy",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "San Rafael",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ciudad Evita, La Matanza",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Autódromo de la Ciudad de Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Pilar",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Sanatorio Los Arcos",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Carlos Saúl Menem",
+    "role": "presidente de la Nación; recibió la Ferrari de regalo y la manejó a Pinamar",
+    "evidence": {
+     "t": "00:32",
+     "quote": "La Ferrari roja de Carlos Saúl Menem recorrió con él al volante"
+    }
+   },
+   {
+    "name": "Massimo Del Lago",
+    "role": "empresario italiano que regaló la Ferrari mientras competía por la licitación de una autopista en Morón",
+    "evidence": {
+     "t": "02:04",
+     "quote": "había sido un regalo de un empresario italiano llamado Máximo del Lago"
+    }
+   },
+   {
+    "name": "Jacinto Corrado",
+    "role": "ex técnico de Huracán de Chivilcoy; uno de los tres socios que compraron la Ferrari en la subasta",
+    "evidence": {
+     "t": "06:10",
+     "quote": "uno de los miembros de esta improvisada sociedad fue Jacinto Corrado, extécnico del club Huracán de Chivilcoy"
+    }
+   },
+   {
+    "name": "Jacobo Winograd",
+    "role": "segundo postor en la subasta de la Ferrari",
+    "evidence": {
+     "t": "06:10",
+     "quote": "fue el segundo postor, Jacobo Winograd"
+    }
+   },
+   {
+    "name": "Carlos Villalba",
+    "role": "ganador del sorteo del vino Pico de Oro; vendió la Ferrari por clasificados en 1996",
+    "evidence": {
+     "t": "07:41",
+     "quote": "se llamó Carlos Villalba y vivía en un monoblock de Ciudad de Vita en la Matanza"
+    }
+   },
+   {
+    "name": "Armio Simino",
+    "role": "empresario de origen italiano, dueño de la Ferrari entre 1996 y 2006",
+    "evidence": {
+     "t": "08:11",
+     "quote": "se la transfirió a Armio Simino, un empresario de origen italiano"
+    }
+   },
+   {
+    "name": "Michael Schumacher",
+    "role": "campeón de Fórmula 1 que manejó la Ferrari prestada por Simino en una exhibición",
+    "evidence": {
+     "t": "08:11",
+     "quote": "le prestó las llaves de su Ferrari a Schumacher"
+    }
+   },
+   {
+    "name": "Juan Napoli",
+    "role": "comprador de la Ferrari en 2006, luego presidente del Banco de Valores",
+    "evidence": {
+     "t": "09:13",
+     "quote": "Juan Napoli, quien sería presidente del Banco de Valores"
+    }
+   },
+   {
+    "name": "Héctor Méndez",
+    "role": "presidente de la Unión Industrial Argentina; dueño posterior de la Ferrari",
+    "evidence": {
+     "t": "09:13",
+     "quote": "pasó a Héctor Méndez, presidente de la Unión Industrial Argentina"
+    }
+   },
+   {
+    "name": "Aldo Rocchini",
+    "role": "dueño de Extragas; último titular conocido de la Ferrari (2015)",
+    "evidence": {
+     "t": "09:13",
+     "quote": "En 2015 fue comprada por Aldo Rochini, dueño de Extra gaz"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Ley 25.188 de Ética en el Ejercicio de la Función Pública",
+    "evidence": {
+     "t": "03:37",
+     "quote": "todo terminó en la sanción de la Ley 25,188 de ética en el ejercicio de la función pública"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Vendida en subasta estatal por US$135.000 más US$13.500 de comisión",
+    "evidence": {
+     "t": "05:08",
+     "quote": "abonó $135,000 por la Ferrari 348 TV"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Frase de Menem: «La mía es mía, me la donaron a mí»",
+    "evidence": {
+     "t": "03:06",
+     "quote": "La mía es mía, me la donaron a mí."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Contrabando de armas a Croacia y Ecuador",
+    "relation": "Causa por la que Menem fue condenado a 7 años, aunque no fue preso gracias a los fueros y las apelaciones; el video la cita para decir que murió impune.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:13",
+     "quote": "murió impune por la causa de contrabandos de armas a Croacia y Ecuador"
+    }
+   },
+   {
+    "subject": "Explosión de la Fábrica Militar de Río Tercero (1995)",
+    "relation": "Menem fue procesado como autor intelectual, pero nunca llegó al juicio oral.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:13",
+     "quote": "sin juicio por la voladura de Río Tercero, donde fue procesado como autor intelectual"
+    }
+   },
+   {
+    "subject": "Encubrimiento del atentado a la AMIA (1994)",
+    "relation": "Causa en la que Menem fue absuelto de forma polémica, otro caso de impunidad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:13",
+     "quote": "absuelto de forma polémica en el encubrimiento del atentado a la amia"
+    }
+   },
+   {
+    "subject": "Campaña de educación vial «Buenos Aires–Mar del Plata, 2 horas y media»",
+    "relation": "El video compara el viaje imprudente de Menem a Pinamar con el cálculo que ridiculizaba esa campaña.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:00",
+     "quote": "Buenos Aires Mar de Plata, 2 horas y media"
+    }
+   }
+  ],
+  "doubts": "El subtitulado dice «348 TV»: el modelo real es la Ferrari 348 TB (corregido en el título, no en las citas). Del Lago aparece como «Máximo»; el nombre italiano sería Massimo. «Armio Simino», «Garví» (bodega de San Rafael, vino Pico de Oro), «Aldo Rochini» y «Extra gaz» pueden estar deformados: se usó Rocchini/Extragas sin confirmarlo. El video da a entender que la Ley 25.188 salió como respuesta al caso, pero esa ley es de 1999, unos ocho años después (dato propio, no del video). Las fechas de la segunda subasta y de las ventas posteriores son aproximadas: «pasados 12 meses», «diciembre» sin año. La distancia que dice el subtitulado («356,m5») está deformada.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Zulema María Eva Menem (Zulemita)",
+    "context": "hija de Menem; publicó la foto de la torta con la Ferrari por sus 90 años"
+   }
+  ]
+ }
+}

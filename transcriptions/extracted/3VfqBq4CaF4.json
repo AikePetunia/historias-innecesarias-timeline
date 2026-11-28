@@ -1,0 +1,190 @@
+{
+ "meta": {
+  "video_id": "3VfqBq4CaF4",
+  "video_title": "Historias Innecesarias: Motín Penal San Martin (2005)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "63fe79ee68d6991d",
+  "transcript_words": 2341,
+  "seconds": 37.8,
+  "cost_usd_list": null,
+  "input_tokens": 5947,
+  "output_tokens": 4743,
+  "extracted_at": "2026-11-26T20:18:53"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Motín del penal de San Martín",
+  "category": "crimen",
+  "summary": "En febrero de 2005, los reclusos de la sobrepoblada penitenciaría de San Martín en Córdoba iniciaron una revuelta armada con toma de rehenes en reclamo por condiciones inhumanas. El conflicto escaló a tiroteos sangrientos y un intento de fuga en camión, dejando un saldo de ocho muertos antes de que la mediación de un capellán lograra la rendición.",
+  "start": {
+   "value": "2005-02-10",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "10 de febrero de 2005 Córdoba Argentina el aire estaba cargado de tensión en la cárcel de San Martín"
+   }
+  },
+  "end": {
+   "value": "2008-02",
+   "precision": "mes",
+   "evidence": {
+    "t": "09:52",
+    "quote": "en motín 3 en febrero de 2008 se juzgó a 59 presos identificados en grabaciones televisivas y fotos de prensa"
+   }
+  },
+  "end_label": "juicio",
+  "places": [
+   {
+    "name": "Cárcel de San Martín",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cruz del Eje",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Emilio Corso",
+    "role": "director del penal tomado como rehén",
+    "evidence": {
+     "t": "02:04",
+     "quote": "tomaron 25 Rehenes entre ellos se encontraban el director Emilio corso y el subdirector Francisco Ramón Toledo"
+    }
+   },
+   {
+    "name": "Francisco Ramón Toledo",
+    "role": "subdirector del penal tomado como rehén",
+    "evidence": {
+     "t": "02:04",
+     "quote": "entre ellos se encontraban el director Emilio corso y el subdirector Francisco Ramón Toledo"
+    }
+   },
+   {
+    "name": "Walter Montenegro",
+    "role": "guardia penitenciario tomado como rehén y exhibido herido en el techo",
+    "evidence": {
+     "t": "02:39",
+     "quote": "uno de los momentos de mayor tensión fue cuando los amotinados mostraron a Walter Montenegro un guardia cárcel tomado como rehén semidesnudo"
+    }
+   },
+   {
+    "name": "Andrés Abregú",
+    "role": "guardia penitenciario asesinado durante el intento de fuga en camión",
+    "evidence": {
+     "t": "05:44",
+     "quote": "El saldo fue trágico murieron El guardia Andrés abregú y los Cristian Alberto rojido"
+    }
+   },
+   {
+    "name": "Roberto Cogote",
+    "role": "policía asesinado de un disparo durante el motín",
+    "evidence": {
+     "t": "06:15",
+     "quote": "también perdieron la vida el policía Roberto cogote abatido por un disparo de fusil en la cabeza"
+    }
+   },
+   {
+    "name": "Hugo Olivo",
+    "role": "capellán que ofició de negociador para la entrega del penal",
+    "evidence": {
+     "t": "06:47",
+     "quote": "por la mañana del 11 de febrero el capellán Hugo olivo se sumó a las negociaciones logró recorrer dos veces el lugar hablar con los internos"
+    }
+   },
+   {
+    "name": "Graciela Lucientes de Funes",
+    "role": "directora del Servicio Penitenciario de Córdoba que renunció tras el motín",
+    "evidence": {
+     "t": "08:50",
+     "quote": "la única obligada renunci fue la directora del servicio penitenciario Graciela lucientes de Funes"
+    }
+   },
+   {
+    "name": "José Eusebio Villarroel",
+    "role": "recluso amotinado condenado a prisión perpetua por el homicidio del policía Cogote",
+    "evidence": {
+     "t": "09:21",
+     "quote": "en noviembre de 2007 José eusebio villarroel fue condenado a prisión perpetua por el asesinato del policía cogote"
+    }
+   },
+   {
+    "name": "Víctor Javier Luna",
+    "role": "recluso amotinado sentenciado a 17 años de prisión tras sobrevivir a la fuga en camión",
+    "evidence": {
+     "t": "09:21",
+     "quote": "Víctor Javier Luna Único sobreviviente de los cinco que iban en la cabina del camión fue sentenciado a 17 años"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Roberto Carmona",
+    "relation": "Estaba detenido en la cárcel de San Martín durante la revuelta y debió ser aislado de los demás internos por seguridad.",
+    "self_reference": true,
+    "evidence": {
+     "t": "04:11",
+     "quote": "también se encontraba ahí era Roberto Carmona la yena humana de quien ya hablamos en otro video"
+    }
+   },
+   {
+    "subject": "Motín de Sierra Chica (1996)",
+    "relation": "Citado como antecedente histórico relevante de motines carcelarios violentos y prolongados en la Argentina.",
+    "self_reference": true,
+    "evidence": {
+     "t": "13:27",
+     "quote": "En 1996 el penal bonaerense de sierra chica fue escenario de una revuelta que duró 9 días temas ya trat at ad en un antiguo video del Canal"
+    }
+   },
+   {
+    "subject": "Megacausa La Perla",
+    "relation": "Causa judicial por delitos de lesa humanidad en el marco de la cual la cárcel de San Martín fue inspeccionada en 2014.",
+    "self_reference": false,
+    "evidence": {
+     "t": "10:54",
+     "quote": "En 2014 la prisión de San Martín fue inspeccionada en torno a la megacausa la perla por crímenes de lesa humanidad."
+    }
+   }
+  ],
+  "doubts": "En [01:32] el subtítulo transcribe que la cárcel albergaba «casi 10000» internos frente a una capacidad de 800 a 900, pero luego en [08:20] Luis Juez declara que eran «1700 delincuentes», por lo que «10000» parece un error de reconocimiento de voz por «mil setecientos».",
+  "status": "resuelto",
+  "status_note": "Los amotinados fueron juzgados y condenados en tres procesos judiciales distintos entre 2007 y 2008, con penas de hasta prisión perpetua.",
+  "mentioned_people": [
+   {
+    "name": "Francesco Tamburini",
+    "context": "arquitecto que diseñó el edificio de la penitenciaría en 1887"
+   },
+   {
+    "name": "Carlos Gardel",
+    "context": "figura célebre mencionada como visitante o recluso histórico del penal"
+   },
+   {
+    "name": "José Gabriel del Rosario Brochero",
+    "context": "figura histórica vinculada al antiguo penal cuya obra se buscó preservar en el edificio"
+   },
+   {
+    "name": "José Manuel de la Sota",
+    "context": "gobernador de Córdoba al momento del motín"
+   },
+   {
+    "name": "Luis Juez",
+    "context": "intendente de la ciudad de Córdoba al momento del motín"
+   },
+   {
+    "name": "Carlos Alessandri",
+    "context": "secretario de Seguridad de Córdoba durante los sucesos"
+   },
+   {
+    "name": "Adriana Revol",
+    "context": "periodista que denunció las pésimas condiciones carcelarias en Córdoba"
+   }
+  ]
+ }
+}

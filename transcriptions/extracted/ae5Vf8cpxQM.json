@@ -1,0 +1,116 @@
+{
+ "meta": {
+  "video_id": "ae5Vf8cpxQM",
+  "video_title": "Historias Innecesarias: Estafas piramidales / Mercadeo Multinivel",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "81eb649b3ed1f18f",
+  "transcript_words": 2077,
+  "seconds": 17.6,
+  "cost_usd_list": null,
+  "input_tokens": 5080,
+  "output_tokens": 887,
+  "extracted_at": "2026-11-26T21:53:56"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Estafas piramidales y mercadeo multinivel",
+  "category": "curiosidad",
+  "summary": "El video explica cómo funcionan los esquemas Ponzi, las llamadas flores o telares de la abundancia y las empresas de mercadeo multinivel. Advierte que estos sistemas suelen depender del ingreso de nuevos participantes y analiza los riesgos para quienes compran productos o reclutan a otras personas.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "en la edición de hoy te voy a contar quiénes crearon este tipo de estafas"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "en la edición de hoy te voy a contar quiénes crearon este tipo de estafas"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Río de Janeiro",
+    "region": "Río de Janeiro",
+    "country": "Brasil",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Charles Ponzi",
+    "role": "Promotor del esquema fraudulento que dio nombre al esquema Ponzi",
+    "evidence": {
+     "t": "01:05",
+     "quote": "pedir plata a gente y prometerles que en tres meses le devolvería todo más un 50%"
+    }
+   },
+   {
+    "name": "Carl Rehnborg",
+    "role": "Empresario que desarrolló un modelo de venta directa y fundó Nutrilite",
+    "evidence": {
+     "t": "04:13",
+     "quote": "un señor llamado carl descubrió en china unas vitaminas que servían para adelgazar"
+    }
+   },
+   {
+    "name": "Rich DeVos",
+    "role": "Cofundador de Amway",
+    "evidence": {
+     "t": "05:16",
+     "quote": "rich devos mete en bolsa de socios y genera neutro y light"
+    }
+   },
+   {
+    "name": "Jay Van Andel",
+    "role": "Cofundador de Amway",
+    "evidence": {
+     "t": "05:16",
+     "quote": "estos dos tipos ya y rich armaron la asociación de lo que es este sistema puerta a puerta llamado amway"
+    }
+   },
+   {
+    "name": "Mark Hughes",
+    "role": "Fundador de Herbalife, interpelado por las críticas a las afirmaciones sobre sus productos",
+    "evidence": {
+     "t": "07:25",
+     "quote": "le pidieron a su fundador mark hughes que responde ante expertos"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El subtitulado de varios nombres está deformado. Se interpretan como Charles Ponzi, Carl Rehnborg, Rich DeVos y Jay Van Andel por el contexto; la transcripción no pronuncia claramente sus nombres completos. La cronología de Nutrilite y Amway aparece confusa en el audio.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Bill Gates",
+    "context": "Ejemplo humorístico de una persona que no necesitaría entrar en una flor de la abundancia."
+   },
+   {
+    "name": "Mark Zuckerberg",
+    "context": "Ejemplo humorístico de una persona que no necesitaría entrar en una flor de la abundancia."
+   }
+  ]
+ }
+}

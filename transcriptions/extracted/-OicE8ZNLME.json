@@ -1,0 +1,142 @@
+{
+ "meta": {
+  "video_id": "-OicE8ZNLME",
+  "video_title": "Historias Innecesarias: Pare de Sufrir...o no, mejor siga.",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "094f4fb099fefcd3",
+  "transcript_words": 3434,
+  "seconds": 28.2,
+  "cost_usd_list": null,
+  "input_tokens": 7088,
+  "output_tokens": 3180,
+  "extracted_at": "2026-11-26T20:50:48"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Negacionismo religioso y la Iglesia Universal en la pandemia",
+  "category": "cultura",
+  "summary": "Análisis sobre el impacto del fanatismo religioso y el oportunismo económico durante la pandemia de COVID-19. Se aborda la desobediencia sanitaria de pastores evangélicos en distintos países y se profundiza en el poderío financiero y político de la Iglesia Universal del Reino de Dios y sus vínculos con el gobierno de Jair Bolsonaro.",
+  "start": {
+   "value": "2020-04-05",
+   "precision": "dia",
+   "evidence": {
+    "t": "18:00",
+    "quote": "Este video fue grabado y guionado durante los primeros días de abril, pero esta parte la estoy grabando hoy domingo 5 de abril, el día que lo publico."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "18:00",
+    "quote": "Este video fue grabado y guionado durante los primeros días de abril."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "São Paulo",
+    "region": "São Paulo",
+    "country": "Brasil",
+    "main": true
+   },
+   {
+    "name": "Mea Shearim",
+    "region": "Jerusalén",
+    "country": "Israel",
+    "main": false
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Edir Macedo",
+    "role": "Fundador y líder de la Iglesia Universal del Reino de Dios",
+    "evidence": {
+     "t": "10:44",
+     "quote": "Pare de Sufrir fue fundada por Edir Macedo, uno de los hombres más poderosos de Brasil y es el pastor más rico del mundo."
+    }
+   },
+   {
+    "name": "Jair Bolsonaro",
+    "role": "Presidente de Brasil",
+    "evidence": {
+     "t": "08:40",
+     "quote": "Bolsonaro dijo y cito que el brasileño no se contagia de coronavirus porque bucea en alcantarillas y no le pasa nada."
+    }
+   },
+   {
+    "name": "Silas Malafaia",
+    "role": "Líder pentecostal brasileño de la Asamblea de Dios Victoria en Cristo",
+    "evidence": {
+     "t": "12:18",
+     "quote": "El pastor y líder de la Asamblea Pentecostal de la Victoria de Dios en Cristo, Silas Malafaia, un gran amigo de Bolsonaro, declaró que no va a cerrar sus iglesias."
+    }
+   },
+   {
+    "name": "Héctor Aníbal Giménez",
+    "role": "Pastor evangélico argentino",
+    "evidence": {
+     "t": "06:37",
+     "quote": "No podemos no nombrar al pastor Giménez, que quería vender unos frascos con alcohol en gel a mil pesos argentinos."
+    }
+   },
+   {
+    "name": "José Luis Cinalli",
+    "role": "Pastor evangélico argentino",
+    "evidence": {
+     "t": "07:08",
+     "quote": "El pastor evangélico José Luis Cinalli dijo que el coronavirus es la consecuencia de nuestra manera descarada de tratar a Dios."
+    }
+   },
+   {
+    "name": "Tony Spell",
+    "role": "Pastor evangélico de Luisiana",
+    "evidence": {
+     "t": "03:33",
+     "quote": "El pastor Tony Spell hizo absolutamente todo lo contrario: juntó a 1800 fieles en Luisiana mientras gritaba que Jesús iba a acabar con la pandemia."
+    }
+   },
+   {
+    "name": "Kenneth Copeland",
+    "role": "Televangelista estadounidense",
+    "evidence": {
+     "t": "05:06",
+     "quote": "Y si de estafadores hablamos no podemos no nombrar al telepredicador Kenneth Copeland... lo que Kenneth Copeland está haciendo es curar a las personas de coronavirus a través de la televisión."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Dictadura de Efraín Ríos Montt en Guatemala (1982-1983)",
+    "relation": "Se cita como antecedente histórico sobre el riesgo de líderes ultraconservadores de corte mesiánico que acceden a la presidencia.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:25",
+     "quote": "Tenemos el ejemplo de Ríos Montt, que dijo que Dios le encargó salvar al país con una biblia y un arma en la mano y así daba inicio a la dictadura en Guatemala."
+    }
+   }
+  ],
+  "doubts": "El video no relata un acontecimiento histórico puntual con fecha de cierre, sino que analiza un tema de actualidad en el contexto del inicio de la pandemia en abril de 2020.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Donald Trump",
+    "context": "Presidente de Estados Unidos mencionado por minimizar la pandemia."
+   },
+   {
+    "name": "Papa Francisco",
+    "context": "Máxima autoridad de la Iglesia católica mencionado por suspender misas presenciales."
+   }
+  ]
+ }
+}

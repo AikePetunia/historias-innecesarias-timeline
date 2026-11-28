@@ -1,0 +1,184 @@
+{
+ "meta": {
+  "video_id": "cL686tl_7WE",
+  "video_title": "Historias Innecesarias: El Pelado Britez - Tragedia en Misiones",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b239514150da8f29",
+  "transcript_words": 1997,
+  "seconds": 28.4,
+  "cost_usd_list": null,
+  "input_tokens": 5630,
+  "output_tokens": 3479,
+  "extracted_at": "2026-11-26T20:14:55"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso del Pelado Brites",
+  "category": "crimen",
+  "summary": "En el pueblo misionero de El Alcázar, Jorge «El Pelado» Brites, de 11 años, murió al levantar una caja trampa con explosivos y metralla frente a la casa del médico local. Pese a que el profesional fue llevado a juicio como principal sospechoso de fabricarla, terminó absuelto por el beneficio de la duda y luego huyó a Perú, donde las autoridades negaron su extradición hasta la prescripción de la causa.",
+  "start": {
+   "value": "1998-10-15",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "El 15 de octubre de 1998 faltaban 3 días para el día de la madre."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "07:42",
+    "quote": "La causa quedó estancada y con el paso del tiempo prescribió."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "El Alcázar",
+    "region": "Misiones",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Eldorado",
+    "region": "Misiones",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Posadas",
+    "region": "Misiones",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Moyobamba",
+    "region": "San Martín",
+    "country": "Perú",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jorge Daniel Brites",
+    "role": "víctima, niño de 11 años muerto por la explosión de la bomba",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Jorge Daniel Brites, conocido por todos como El pelado, tenía solo 11 años. Vivía en el Alcázar, Misiones."
+    }
+   },
+   {
+    "name": "Jorge Antonio Brites",
+    "role": "padre de la víctima",
+    "evidence": {
+     "t": "00:31",
+     "quote": "El pelado le había pedido a su papá, Jorge Antonio Toto Brites, un billete de 2 pesos para comprarle un regalo."
+    }
+   },
+   {
+    "name": "Berta Esther Vollmer",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "00:31",
+     "quote": "Para comprarle un regalo a Berta Ster Bolmer. Su madre, Jorge Antonio, no dudó en dárselo."
+    }
+   },
+   {
+    "name": "Maximiliano Piris",
+    "role": "amigo de la víctima que caminaba junto a él y sobrevivió con heridas graves",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Aquella mañana decidió variar el recorrido junto a su amigo Maximiliano Pirz."
+    }
+   },
+   {
+    "name": "Hugo Fernando Salazar del Risco",
+    "role": "médico peruano, principal sospechoso e imputado por la bomba colocada frente a su casa",
+    "evidence": {
+     "t": "01:02",
+     "quote": "Estaba apoyada en la vereda, justo frente al portón de la casa del médico del pueblo, Hugo Fernando Salazar del Risco."
+    }
+   },
+   {
+    "name": "Héctor Acosta",
+    "role": "juez de instrucción que ordenó la detención de Salazar del Risco",
+    "evidence": {
+     "t": "05:08",
+     "quote": "La orden fue dictada por el entonces juez de instrucción, Héctor Acosta, aunque poco después debió abandonar la investigación tras ser recusado."
+    }
+   },
+   {
+    "name": "Rubén Lunge",
+    "role": "juez de instrucción que dictó la prisión preventiva del acusado",
+    "evidence": {
+     "t": "05:40",
+     "quote": "El caso pasó entonces a manos del juez Rubén Lune, quien dictó la prisión preventiva."
+    }
+   },
+   {
+    "name": "Liliana Mabel Picasso",
+    "role": "fiscal de juicio que pidió perpetua y apeló la absolución",
+    "evidence": {
+     "t": "06:11",
+     "quote": "La fiscal Liliana Mabel Picasso lideró la acusación convencida de que Salazar del Risco era culpable y pidiendo prisión perpetua."
+    }
+   },
+   {
+    "name": "Demetria González de Canteros",
+    "role": "jueza del Tribunal Penal 1 de Posadas que votó por la absolución",
+    "evidence": {
+     "t": "06:11",
+     "quote": "Fue rechazado por la jueza Demetria González de Canteros al considerar que el testigo no recordaba ni la fecha."
+    }
+   },
+   {
+    "name": "Ángel de Jesús Cardozo",
+    "role": "juez del Tribunal Penal 1 de Posadas que votó por la absolución",
+    "evidence": {
+     "t": "06:42",
+     "quote": "Mientras que la jueza González de Canteros y su colega Ángel de Jesús Cardoo votaron por absolver a Salazar del Risco bajo el beneficio de la duda."
+    }
+   },
+   {
+    "name": "Roque Martín González",
+    "role": "juez del Tribunal Penal 1 de Posadas que votó en disidencia pidiendo prisión perpetua",
+    "evidence": {
+     "t": "06:42",
+     "quote": "El juez Roque Martín González se mostró en disidencia, pidiendo la condena a prisión perpetua."
+    }
+   },
+   {
+    "name": "Juan Carlos Grevinski",
+    "role": "albañil que testificó sobre conversaciones con el acusado respecto a fabricar bombas",
+    "evidence": {
+     "t": "06:11",
+     "quote": "El testimonio de Juan Carlos Grevinski, un albañil que había asegurado que el médico le había hablado de cómo fabricar una bomba."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso de presunta mala praxis de Hugo Salazar del Risco en Puerto Libertad",
+    "relation": "Antecedente judicial del médico por la muerte de una niña de 11 años que aumentó las sospechas en su contra tras la explosión.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:37",
+     "quote": "Se sabía que había estado implicado en un caso de mala praxis en Puerto Libertad, donde fue acusado de negligencia tras la muerte de una niña de 11 años."
+    }
+   }
+  ],
+  "doubts": "Nombres transcriptos fonéticamente en los subtítulos automáticos corregidos por grafía habitual en noticias del caso: 'Berta Ster Bolmer' por Berta Esther Vollmer; 'Maximiliano Pirz' por Maximiliano Piris; 'Rubén Lune' por Rubén Lunge; 'Ángel de Jesús Cardoo' por Ángel de Jesús Cardozo. La fecha exacta de la prescripción de la causa no se especifica en el video.",
+  "status": "impune",
+  "status_note": "Salazar del Risco fue absuelto por la duda en 2000; aunque la corte provincial anuló el juicio en 2001, el acusado escapó a Perú, las solicitudes de extradición fueron rechazadas y la causa prescribió.",
+  "mentioned_people": [
+   {
+    "name": "Diego Armando Maradona",
+    "context": "ídolo futbolístico de Jorge Brites"
+   }
+  ]
+ }
+}

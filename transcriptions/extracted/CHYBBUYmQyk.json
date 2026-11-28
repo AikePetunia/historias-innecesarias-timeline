@@ -1,0 +1,99 @@
+{
+ "meta": {
+  "video_id": "CHYBBUYmQyk",
+  "video_title": "Los POLLOS ¿radioactivos? de MAZZORIN",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "dae0355e7b832f88",
+  "transcript_words": 983,
+  "seconds": 26.7,
+  "cost_usd_list": null,
+  "input_tokens": 4031,
+  "output_tokens": 3007,
+  "extracted_at": "2026-11-26T20:40:59"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Los pollos de Mazzorín",
+  "category": "politica",
+  "summary": "En 1986, el gobierno argentino decidió importar toneladas de pollo de Hungría para frenar el aumento de precios en el mercado local. Problemas de acopio y demoras llevaron al deterioro de parte de la mercadería, desatando una fuerte polémica política y un mito popular sobre su supuesta radiactividad.",
+  "start": {
+   "value": "1986",
+   "precision": "año",
+   "evidence": {
+    "t": "00:32",
+    "quote": "Año 1986, nos gobernaba Raúl Alfonsín, la inflación era un delirio y el secretario de comercio Ricardo Mazzorín decidió importar 38 mil 103 toneladas de pollo."
+   }
+  },
+  "end": {
+   "value": "1995",
+   "precision": "año",
+   "evidence": {
+    "t": "03:38",
+    "quote": "Recién en 1995, unos casi diez años después del inicio de todo este problema con los pollos, Mazzorín fue sobreseído por completo de todas las causas."
+   }
+  },
+  "end_label": "sobreseimiento",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cinturón Ecológico",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Cámara de Diputados de la Nación",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Ricardo Mazzorín",
+    "role": "Secretario de Comercio",
+    "evidence": {
+     "t": "00:32",
+     "quote": "el secretario de comercio ricardo más o jim decidió importar 38 mil 103 toneladas de polvo provenientes de hungría"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Escándalo de la leche adulterada (1991)",
+    "relation": "Caso de corrupción alimentaria estatal con el cual el público comparaba la historia de los pollos importados.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "cuando dice la historia necesaria de la leche adulterada de espadones y demás hechos de corrupción en relación a la comida en esos años reciben muchos mensajes"
+    }
+   },
+   {
+    "subject": "Accidente de Chernóbil (1986)",
+    "relation": "La catástrofe nuclear sirvió de base para el rumor social de que los pollos importados estaban contaminados con radiación.",
+    "self_reference": false,
+    "evidence": {
+     "t": "02:37",
+     "quote": "incluso había pulsos que había comprado más orina que irán radioactivos porque venían de chernóbil"
+    }
+   }
+  ],
+  "doubts": "El subtitulado distorsiona el apellido Mazzorín en varias ocasiones ('más o jim', 'maggiorini', 'más orina'). En 03:08 dice 'un diputado la monte', nombre deformado que no permite identificar con certeza al legislador. En 03:38 el narrador dice 'ricardo alfonsín' al aludir a las decisiones del gobierno de Raúl Alfonsín.",
+  "status": "resuelto",
+  "status_note": "Ricardo Mazzorín fue completamente sobreseído por la justicia penal en 1995.",
+  "mentioned_people": [
+   {
+    "name": "Raúl Alfonsín",
+    "context": "Presidente de la Nación argentina al momento de la importación y el escándalo."
+   }
+  ]
+ }
+}

@@ -1,0 +1,86 @@
+---
+// Página de una persona: las historias donde aparece, en orden, con su papel en cada una.
+import ViewShell from "../../layouts/ViewShell.astro";
+import StoryCard from "../../components/StoryCard.astro";
+import { people, byId, yearOf, personUrl, personInfo, whoIs } from "../../lib/views";
+
+export function getStaticPaths() {
+  return people.filter((p) => p.stories.filter((id) => byId[id]).length >= 2).map((p) => ({ params: { key: p.key }, props: { p } }));
+}
+const { p } = Astro.props as { p: (typeof people)[number] };
+const list = p.stories.map((id) => byId[id]).filter(Boolean).sort((a, b) => (yearOf(a.start) ?? 9999) - (yearOf(b.start) ?? 9999));
+const roleIn = (s: (typeof list)[number]) => {
+  const all = [...s.people, ...((s.mentioned as { key?: string; role?: string }[]) ?? [])] as { key?: string; role?: string }[];
+  return all.find((x) => x.key === p.key)?.role ?? "";
+};
+const visible = list.filter((s) => !s.ageRestricted);
+const canonical = new URL(personUrl(p.key), Astro.site ?? Astro.url).toString();
+const jsonld = {
+  "@context": "https://schema.org", "@type": "ProfilePage", url: canonical,
+  mainEntity: { "@type": "Person", name: p.name },
+  hasPart: visible.map((s) => ({ "@type": "VideoObject", name: s.videoTitle, url: `https://www.youtube.com/watch?v=${s.id}`, thumbnailUrl: `https://i.ytimg.com/vi/${s.id}/hqdefault.jpg` })),
+};
+// Si todas sus historias tienen restricción de edad, no se muestra nada que cuente de qué tratan.
+const info = visible.length ? personInfo(p.key) : undefined;
+const who = whoIs(p);
+const wikiUrl = info ? `https://es.wikipedia.org/wiki/${encodeURIComponent(info.page.replace(/ /g, "_"))}` : "";
+const years = visible.map((s) => s.dateText).filter(Boolean);
+---
+<ViewShell title={`${p.name} en Historias Innecesarias · ${list.length} historias`} description={`${p.name} aparece en ${list.length} historias del canal Historias Innecesarias${visible.length ? ": " + visible.slice(0, 3).map((s) => s.title).join(", ") : ""}.`} current="personas" jsonld={jsonld} noindex={!visible.length}>
+  <div class="vhead">
+    <p class="backrow"><a class="back" id="back" href="/personas/" data-key={p.key}><span aria-hidden="true">←</span> <span>Todas las personas</span></a></p>
+    <div class="phead">
+      {info?.src && (
+        <figure>
+          <img src={info.src} alt={`Foto de ${p.name}`} referrerpolicy="no-referrer" />
+          {!/^(public domain|cc0)/i.test(info.license) && (
+            <figcaption><a href={info.info} target="_blank" rel="noopener" title="Ver la foto y su licencia en Wikimedia Commons">© {info.author || "autor sin datos"} · {info.license || "ver licencia"}</a></figcaption>
+          )}
+        </figure>
+      )}
+      <div>
+        <h1>{p.name}</h1>
+        {who.text && <p class="who">{who.text}.</p>}
+        {who.text && <p class="src">{who.fromStory ? `Así aparece en «${who.fromStory}».` : "Descripción de Wikipedia."}</p>}
+      </div>
+    </div>
+    <p>Aparece en {list.length} historias{years.length > 1 ? `, de ${years[0]} a ${years[years.length - 1]}` : ""}. <a href={info ? wikiUrl : `https://es.wikipedia.org/wiki/Especial:Buscar?search=${encodeURIComponent(p.name)}`} target="_blank" rel="noopener">{info ? "Ver en Wikipedia" : "Buscar en Wikipedia"}</a> · <a href={`/?persona=${encodeURIComponent(p.key)}`}>Ver en la línea del tiempo</a></p>
+  </div>
+  {info?.extract && (
+    <section class="wiki">
+      <h2>En Wikipedia</h2>
+      <p>{info.extract}</p>
+      <p class="src"><a href={wikiUrl} target="_blank" rel="noopener">Seguir leyendo: {info.page}</a> · Texto de Wikipedia, licencia <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" target="_blank" rel="noopener">CC BY-SA 4.0</a></p>
+    </section>
+  )}
+  <h2 class="in">En el canal</h2>
+  <ul class="cards">
+    {list.map((s) => <StoryCard sheet s={s} extra={roleIn(s)} />)}
+  </ul>
+  <script>
+    // Si se llegó desde el grafo, el botón vuelve ahí, con la misma persona elegida.
+    if (new URLSearchParams(location.search).get("desde") === "grafo") {
+      const a = document.getElementById("back") as HTMLAnchorElement;
+      a.href = `/grafo/#personas/${a.dataset.key}`;
+      a.lastElementChild!.textContent = "Volver al grafo";
+    }
+  </script>
+</ViewShell>
+<style>
+  .vhead a { color: var(--link); }
+  .vhead .backrow { margin-bottom: 18px; }
+  .vhead a.back { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1.5px solid var(--island-line); border-radius: 999px; background: var(--island); color: var(--ink); font: 700 13px/1 var(--f-body); text-decoration: none; }
+  .vhead a.back:hover { border-color: var(--accent); }
+  .phead figcaption a { color: inherit; text-decoration: none; }
+  .phead figcaption a:hover { text-decoration: underline; }
+  .phead { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; margin-bottom: 10px; }
+  .phead figure { margin: 0; width: 170px; }
+  .phead img { width: 170px; height: 210px; object-fit: cover; object-position: 50% 20%; border: 1.5px solid var(--island-line); border-radius: 12px; }
+  .phead figcaption { font-size: 11px; line-height: 1.35; opacity: .7; margin-top: 4px; overflow-wrap: anywhere; }
+  .phead > div { flex: 1; min-width: 220px; }
+  .vhead .who { font-size: 17px; color: var(--ink); }
+  .vhead .src, .wiki .src { font-size: 12.5px; opacity: .7; }
+  .wiki, .in { max-width: 1200px; margin: 0 auto 18px; }
+  .wiki p { max-width: 75ch; line-height: 1.55; }
+  .wiki a { color: var(--link); }
+</style>

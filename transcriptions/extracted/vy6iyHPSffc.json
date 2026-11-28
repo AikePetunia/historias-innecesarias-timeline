@@ -1,0 +1,105 @@
+{
+ "meta": {
+  "video_id": "vy6iyHPSffc",
+  "video_title": "Historias Innecesarias: Hongos - Creadores de vida",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9e40bf9b2409c884",
+  "transcript_words": 4193,
+  "seconds": 14.5,
+  "cost_usd_list": null,
+  "input_tokens": 8868,
+  "output_tokens": 1680,
+  "extracted_at": "2026-11-26T20:28:24"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El reino de los hongos y su impacto en la vida",
+  "category": "ciencia",
+  "summary": "Un recorrido exhaustivo por la biología y evolución del reino fungi, desde la estructura subterránea del micelio hasta su papel indispensable en los ecosistemas terrestres. Se exploran sus diversas especies, tanto comestibles como mortales o parásitas, y los usos medicinales y terapéuticos que van desde la penicilina hasta el debate contemporáneo sobre la psilocibina.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "Están entre nosotros hace millones y millones de años. Hay de todos los colores, tamaños, formas."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "25:13",
+    "quote": "Los hongos son un reino increíble que recién empezamos a descubrir y que puede traernos muchos beneficios a futuro."
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "Alexander Fleming",
+    "role": "Científico que descubrió la penicilina a partir de esporas de hongo",
+    "evidence": {
+     "t": "17:07",
+     "quote": "En 1928, esporas de un hongo entraron por una ventana y cayeron en placas Petri que un tal Fleming tenía en un escritorio y eso dio inicio a la penicilina."
+    }
+   },
+   {
+    "name": "Christian Hendrik Persoon",
+    "role": "Micólogo pionero en la clasificación de los hongos",
+    "evidence": {
+     "t": "17:07",
+     "quote": "En el Renacimiento, naturalistas comenzaron a estudiar la biología y las propiedades de los hongos y a finales de 1700, Christian Hendrik Persoon y Elias Magnus Fries los clasificaron."
+    }
+   },
+   {
+    "name": "Elias Magnus Fries",
+    "role": "Micólogo pionero en la clasificación de los hongos",
+    "evidence": {
+     "t": "17:07",
+     "quote": "y a finales de 1700, Christian Hendrik Persoon y Elias Magnus Fries los clasificaron."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "The Last of Us",
+    "evidence": {
+     "t": "09:25",
+     "quote": "Y justamente en los hongos de la familia Cordyceps está basado The Last of Us."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Hormigas",
+    "relation": "Explica el comportamiento y la biología de las hormigas, mencionadas aquí por su relación simbiótica y parasitaria con diversas especies de hongos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "08:54",
+     "quote": "Y aprovecho para recomendarte este otro video que hice en torno a las hormigas."
+    }
+   },
+   {
+    "subject": "Drogas psicodélicas",
+    "relation": "Aborda en detalle la historia de las sustancias psicoactivas y el contexto de prohibición legal que afecta a compuestos como la psilocibina.",
+    "self_reference": true,
+    "evidence": {
+     "t": "19:41",
+     "quote": "De la psilocibina ya hablé en el video de drogas psicodélicas, pero hagamos un pequeño repaso."
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Pablo Escobar",
+    "context": "Mencionado en tono de broma para describir la forma en que unos recolectores rusos fraccionaban un hongo gigante."
+   }
+  ]
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "meta": {
+  "video_id": "Ys2PqqrXsvo",
+  "video_title": "Historias Innecesarias: Robando MILLONES a McDonalds...jugando MONOPOLY",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "3b8717f908488ed1",
+  "transcript_words": 2569,
+  "seconds": 31.3,
+  "cost_usd_list": null,
+  "input_tokens": 6197,
+  "output_tokens": 3766,
+  "extracted_at": "2026-11-26T20:35:54"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El fraude millonario al Monopoly de McDonald's",
+  "category": "crimen",
+  "summary": "Durante años, el jefe de seguridad de la empresa encargada de las promociones de McDonald's robó sistemáticamente los cupones con los premios mayores del juego Monopoly. Con la ayuda de cómplices vinculados a la mafia, distribuyó los boletos a cambio de dinero hasta que una denuncia anónima desató una investigación del FBI.",
+  "start": {
+   "value": "1995",
+   "precision": "aproximada",
+   "evidence": {
+    "t": "11:31",
+    "quote": "Aproximadamente desde 1995 que Jacobson se estaba dedicando pura y exclusivamente a robar todas las piezas de mayor valor del Monopoly de McDonald's."
+   }
+  },
+  "end": {
+   "value": "2006",
+   "precision": "año",
+   "evidence": {
+    "t": "18:24",
+    "quote": "Salió de la cárcel en 2006. Actualmente vive con su séptima esposa cerca de Atlanta y hasta el día de hoy paga 370 dólares mensuales para saldar la indemnización."
+   }
+  },
+  "end_label": "liberación de prisión",
+  "places": [
+   {
+    "name": "Estados Unidos",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Nueva York",
+    "region": "Nueva York",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Jerome Jacobson",
+    "role": "Encargado de seguridad de Simon Marketing y cerebro del esquema de robo de boletos",
+    "evidence": {
+     "t": "04:12",
+     "quote": "Todo eso era supervisado por la contadora de Dittler Brothers y por Jerome 'Jerry' Jacobson, el encargado de seguridad de Simon Marketing."
+    }
+   },
+   {
+    "name": "Jerry Colombo",
+    "role": "Miembro de la mafia de Nueva York e intermediario principal para distribuir los boletos premiados",
+    "evidence": {
+     "t": "09:57",
+     "quote": "Jerry Colombo formaba parte de una de las cinco familias que dirigían la mafia italiana en Nueva York, estaba a cargo de múltiples negocios."
+    }
+   },
+   {
+    "name": "Gloria Brown",
+    "role": "Falsa ganadora del premio de un millón de dólares interrogada por el FBI",
+    "evidence": {
+     "t": "09:24",
+     "quote": "Gloria Brown, otra persona que había ganado el millón de dólares diez años atrás, le dieron una foto de un McDonald's de otro estado y aseguró haber cambiado su premio ahí."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Atentados del 11 de septiembre de 2001",
+    "relation": "Ocurrieron apenas dos semanas después de los arrestos y acapararon la agenda mediática, quitando el caso de la atención pública.",
+    "self_reference": false,
+    "evidence": {
+     "t": "15:50",
+     "quote": "El atentado a las Torres Gemelas obviamente eclipsó el caso del robo a McDonald's y el público general perdió el rastro de Jacobson."
+    }
+   }
+  ],
+  "doubts": "El video menciona que el juicio se realizó en 2012 [16:20], pero a continuación indica que Jacobson salió de prisión en 2006 [18:24]; se trata de un error del narrador o de transcripción (el juicio federal ocurrió en realidad en 2002). Asimismo, la imprenta Dittler Brothers aparece deformada como 'dit riders' o 'dinero riders'.",
+  "status": "resuelto",
+  "status_note": "Jerome Jacobson y más de cincuenta implicados fueron procesados y condenados; Jacobson recibió una pena de prisión y una orden de restitución millonaria.",
+  "mentioned_people": []
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "meta": {
+  "video_id": "cdfslUt2nGg",
+  "video_title": "Historias Innecesarias: Martín del Río, el parricida de Vicente Lopez",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1b618aa469008530",
+  "transcript_words": 3146,
+  "seconds": 20.7,
+  "cost_usd_list": null,
+  "input_tokens": 6767,
+  "output_tokens": 2540,
+  "extracted_at": "2026-11-26T20:27:33"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El parricidio de Vicente López",
+  "category": "crimen",
+  "summary": "Un matrimonio adinerado es hallado asesinado a balazos dentro de su vehículo en el garaje de su casa en Vicente López. La empleada doméstica es detenida inicialmente por sospechas, pero el análisis de cámaras de seguridad y las deudas financieras terminan incriminando al hijo menor de las víctimas.",
+  "start": {
+   "value": "2022-08-24",
+   "precision": "dia",
+   "evidence": {
+    "t": "10:49",
+    "quote": "Según los fiscales ese mismo día entre las 5:30 y 6:30 de la tarde aproximadamente Martín fue caminando hasta la casa de sus padres y en base a un plan previamente diagramado ingresó."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "17:32",
+    "quote": "La fecha del debate aún no está estipulada, se estima que podría llevarse a cabo recién en 2025."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Vicente López",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Núñez",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Nordelta, Tigre",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Martín Santiago del Río",
+    "role": "hijo del matrimonio y principal acusado del parricidio",
+    "evidence": {
+     "t": "04:39",
+     "quote": "Sin embargo el 8 de septiembre fue detenido el hijo del matrimonio que fue asesinado."
+    }
+   },
+   {
+    "name": "José Enrique del Río",
+    "role": "víctima, padre del acusado",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Pensando que quizás los dueños del lugar José Enrique del Río y María Mercedes Alonso aún están durmiendo."
+    }
+   },
+   {
+    "name": "María Mercedes Alonso",
+    "role": "víctima, madre del acusado",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Pensando que quizás los dueños del lugar José Enrique del Río y María Mercedes Alonso aún están durmiendo."
+    }
+   },
+   {
+    "name": "María Ninfa Aquino",
+    "role": "empleada doméstica que halló los cuerpos, detenida y posteriormente sobreseída",
+    "evidence": {
+     "t": "02:03",
+     "quote": "A las pocas horas detuvieron a Ninfa Aquino. Martín el hijo del matrimonio reconoció que ella tenía una billetera roja que pertenecía a su madre."
+    }
+   },
+   {
+    "name": "Diego Enrique del Río",
+    "role": "hermano mayor del acusado y testigo en la causa",
+    "evidence": {
+     "t": "13:22",
+     "quote": "Días después declaró su hermano mayor Diego, lo volvió a reconocer en las cámaras, aseguró que lo estafó por 110.000 dólares y lo definió como un chamuyero."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Atentado a Cristina Fernández de Kirchner (2022)",
+    "relation": "El intento de magnicidio ocurrió días después del crimen y desvió la cobertura mediática que tenía el caso.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:39",
+     "quote": "La atención mediática que había sobre el caso se disipó ya que el país entero seguía minuto a minuto el intento de asesinato de Cristina Fernández de Kirchner."
+    }
+   }
+  ],
+  "doubts": "En el relato de apertura se dice 'miércoles 28 de agosto de 2022', pero el 28 de agosto fue domingo y más adelante el narrador ubica el día del crimen en el miércoles 24 de agosto de 2022.",
+  "status": "en_curso",
+  "status_note": "Martín del Río se encuentra con prisión preventiva a la espera del juicio oral por jurados.",
+  "mentioned_people": [
+   {
+    "name": "Cristina Fernández de Kirchner",
+    "context": "vicepresidenta argentina al momento del hecho, cuyo intento de asesinato desvió la atención de los medios"
+   },
+   {
+    "name": "Fernando Farré",
+    "context": "condenado alojado en la misma unidad penitenciaria que el acusado"
+   },
+   {
+    "name": "Horacio Conzi",
+    "context": "condenado alojado en la misma unidad penitenciaria que el acusado"
+   }
+  ]
+ }
+}

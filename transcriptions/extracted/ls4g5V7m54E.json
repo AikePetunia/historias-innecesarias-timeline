@@ -1,0 +1,173 @@
+{
+ "meta": {
+  "video_id": "ls4g5V7m54E",
+  "video_title": "Historias Innecesarias: Milivoje Pesic",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "9c0436cb9d92f5ce",
+  "transcript_words": 1538,
+  "seconds": 27.8,
+  "cost_usd_list": null,
+  "input_tokens": 4843,
+  "output_tokens": 3472,
+  "extracted_at": "2026-11-26T20:17:50"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Milivoje Pesic",
+  "category": "crimen",
+  "summary": "En 1978, un marinero yugoslavo fue falsamente acusado y condenado por el asesinato de una bailarina en un bar del puerto de Quequén. Años más tarde, los verdaderos autores confesaron el crimen tras caer detenidos por narcotráfico en España, lo que permitió su liberación.",
+  "start": {
+   "value": "1978-05-08",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "8 de mayo de 1978 necochea Argentina en la hu esqueria Elsa ubicada cerca del puerto de quequen la noche transcurría con normalidad"
+   }
+  },
+  "end": {
+   "value": "1983",
+   "precision": "año",
+   "evidence": {
+    "t": "06:41",
+    "quote": "a principios de 1983... el gobernador de la provincia de Buenos Aires Jorge aguado redujo la pena de pesca a la mitad y luego la conmutó por buena conducta"
+   }
+  },
+  "end_label": "conmutación de pena y liberación",
+  "places": [
+   {
+    "name": "Quequén",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Azul",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Sevilla",
+    "region": "Andalucía",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Milivoje Pesic",
+    "role": "marinero yugoslavo condenado erróneamente por el crimen",
+    "evidence": {
+     "t": "00:00",
+     "quote": "un joven Marinero yugoslavo de 23 años llamado milbo pesic observaba la escena"
+    }
+   },
+   {
+    "name": "Mirta Noemí Godoy",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "01:01",
+     "quote": "el cuerpo sin vida de Mirta Noemi Godoy la joven bailarina de 21 años yacía en el suelo había sido asesinada apuñaladas"
+    }
+   },
+   {
+    "name": "Rafaela Villavicencio",
+    "role": "encargada del local atacada y testigo en el juicio",
+    "evidence": {
+     "t": "01:01",
+     "quote": "a su lado Rafaela villavicencio de 42 años y encargada del local herida"
+    }
+   },
+   {
+    "name": "Hugo Trogu",
+    "role": "abogado defensor de Milivoje Pesic",
+    "evidence": {
+     "t": "02:35",
+     "quote": "Los periodistas fueron contactados Por Hugo trogu el abogado defensor de pesik"
+    }
+   },
+   {
+    "name": "Emilio Petcoff",
+    "role": "periodista de Clarín que investigó las irregularidades del caso",
+    "evidence": {
+     "t": "02:03",
+     "quote": "dos periodistas del Diario Clarín Emilio petkov y Enrique drech se interesaron en el caso"
+    }
+   },
+   {
+    "name": "Enrique Sdrech",
+    "role": "periodista de policiales de Clarín que investigó las irregularidades del caso",
+    "evidence": {
+     "t": "02:03",
+     "quote": "dos periodistas del Diario Clarín Emilio petkov y Enrique drech se interesaron en el caso"
+    }
+   },
+   {
+    "name": "Guillermo Vallejo",
+    "role": "juez que presidió el juicio oral y condenó a Pesic",
+    "evidence": {
+     "t": "03:35",
+     "quote": "El juicio oral presidido por el juez Guillermo Vallejo duró apenas cuatro audiencias"
+    }
+   },
+   {
+    "name": "Juan Bosski",
+    "role": "testigo checoslovaco que murió misteriosamente mientras declaraba",
+    "evidence": {
+     "t": "05:07",
+     "quote": "apareció un testigo clave Juan bosski un pescador checoslovaco que declaró haber escuchado la noche del crimen... sin embargo bosski murió sorpresivamente"
+    }
+   },
+   {
+    "name": "Carlos Alberto Farnos",
+    "role": "autor material confeso del homicidio de Mirta Godoy",
+    "evidence": {
+     "t": "06:41",
+     "quote": "se encontraban Carlos Alberto farnos y Juan hankel dos delincuentes de poca monta originarios de necochea"
+    }
+   },
+   {
+    "name": "Juan Hankel",
+    "role": "coautor confeso del homicidio de Mirta Godoy",
+    "evidence": {
+     "t": "06:41",
+     "quote": "se encontraban Carlos Alberto farnos y Juan hankel dos delincuentes de poca monta originarios de necochea"
+    }
+   },
+   {
+    "name": "Jorge Aguado",
+    "role": "gobernador de facto de Buenos Aires que conmutó la pena de Pesic",
+    "evidence": {
+     "t": "06:41",
+     "quote": "el gobernador de la provincia de Buenos Aires Jorge aguado redujo la pena de pesca a la mitad y luego la conmutó por buena conducta"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "Mi tango argentino (1984)",
+    "evidence": {
+     "t": "07:43",
+     "quote": "El propio pesik escribió sobre sus experiencias en en un libro titulado mi tango argentino publicado en yugoslavia en 1984"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtítulo contiene varias deformaciones fonéticas ('pesik'/'pesca' por Pesic, 'drech' por Sdrech, 'petkov' por Petcoff, 'seisa' por Ezeiza). Existe una contradicción en la narración: primero dice que tras su liberación en 1983 regresó inmediatamente a su país natal, pero luego menciona que abandonó el país desde Ezeiza en 1985.",
+  "status": "impune",
+  "status_note": "A pesar de que los verdaderos autores confesaron el homicidio en España, se fugaron antes de la extradición y nunca cumplieron condena por el crimen.",
+  "mentioned_people": [
+   {
+    "name": "Jerónimo Venegas",
+    "context": "sindicalista de quien Carlos Alberto Farnos fue guardaespaldas años más tarde"
+   },
+   {
+    "name": "Adolfo Aristarain",
+    "context": "director de cine que consideró adaptar la historia de Pesic"
+   }
+  ]
+ }
+}

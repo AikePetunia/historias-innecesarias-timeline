@@ -1,0 +1,161 @@
+{
+ "meta": {
+  "video_id": "a624u-CwsEE",
+  "video_title": "Historias Innecesarias: Caso Nahir Galarza - Fernando Pastorizzo",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "8b4aecfd2ab62727",
+  "transcript_words": 3553,
+  "seconds": 22.9,
+  "cost_usd_list": null,
+  "input_tokens": 7299,
+  "output_tokens": 3025,
+  "extracted_at": "2026-11-26T20:28:47"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Nahir Galarza - Fernando Pastorizzo",
+  "category": "crimen",
+  "summary": "En la madrugada del 29 de diciembre de 2017, Fernando Pastorizzo fue asesinado de dos disparos con el arma reglamentaria del padre policía de su pareja, Nahir Galarza. Tras confesar el crimen y cambiar varias veces su versión, la joven enfrentó un mediático juicio que la convirtió en la mujer más joven de Argentina condenada a prisión perpetua.",
+  "start": {
+   "value": "2017-12-29",
+   "precision": "dia",
+   "evidence": {
+    "t": "07:20",
+    "quote": "A las 5:15 de la mañana y a 50 metros de la casa de su abuela, Nahir le disparó por la espalda a Fernando."
+   }
+  },
+  "end": {
+   "value": "2018-07-03",
+   "precision": "dia",
+   "evidence": {
+    "t": "12:31",
+    "quote": "El 3 de julio de 2018, el tribunal oral de Gualeguaychú condenó a Nahir Galarza a prisión perpetua por el delito de homicidio agravado por el vínculo y el uso de arma de fuego."
+   }
+  },
+  "end_label": "condena a prisión perpetua",
+  "places": [
+   {
+    "name": "Gualeguaychú",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Paraná",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Nahir Galarza",
+    "role": "condenada a prisión perpetua por el homicidio de Fernando Pastorizzo",
+    "evidence": {
+     "t": "12:31",
+     "quote": "El 3 de julio de 2018, el tribunal oral de Gualeguaychú condenó a Nahir Galarza a prisión perpetua."
+    }
+   },
+   {
+    "name": "Fernando Pastorizzo",
+    "role": "víctima de homicidio",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Ese chico era Fernando Gabriel Pastorizzo, quien había nacido el 3 de enero de 1997 también en Entre Ríos."
+    }
+   },
+   {
+    "name": "Marcelo Galarza",
+    "role": "padre de Nahir, oficial de policía dueño del arma homicida y luego acusado por su hija",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Su padre, Marcelo Galarza, quien al momento de los hechos era oficial de policía."
+    }
+   },
+   {
+    "name": "Yamina Kroh",
+    "role": "madre de Nahir y exoficial de policía",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Él estaba en pareja con la ex oficial Yamina Kroh."
+    }
+   },
+   {
+    "name": "Sol Martínez",
+    "role": "amiga de Nahir que intervino en la discusión con Fernando en el boliche previa al crimen",
+    "evidence": {
+     "t": "02:31",
+     "quote": "Fue en este momento cuando Sol Martínez se metió para ayudar a su amiga y le pegó a Fernando."
+    }
+   },
+   {
+    "name": "Roberto Correa Massaferro",
+    "role": "remisero y testigo presencial que encontró a Fernando herido de muerte",
+    "evidence": {
+     "t": "07:50",
+     "quote": "Ese testigo era un remisero llamado Roberto Correa Massaferro de 45 años. Este hombre había visto toda la secuencia del homicidio."
+    }
+   },
+   {
+    "name": "Jorge Zonzini",
+    "role": "vocero y relacionista público contratado por la familia Galarza",
+    "evidence": {
+     "t": "10:58",
+     "quote": "Esta persona era Jorge Zonzini, quien en palabras más simples se hizo cargo de hablar a los medios y de intentar lavar la imagen de Nahir."
+    }
+   },
+   {
+    "name": "Soledad Yanina Lescano",
+    "role": "compañera de pabellón de Nahir en la cárcel de Paraná",
+    "evidence": {
+     "t": "15:03",
+     "quote": "Aparece junto a Soledad Yanina Lescano, acusada de haber participado del asesinato de su hijastra de dos años."
+    }
+   },
+   {
+    "name": "Matías Caudana",
+    "role": "pareja sentimental de Nahir durante su encarcelamiento en 2019",
+    "evidence": {
+     "t": "15:34",
+     "quote": "En 2019 comenzó una relación con Matías Caudana, un chico de 22 años que fue absuelto a fines de 2018."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "El silencio de Nahir (Jorge Zonzini)",
+    "evidence": {
+     "t": "12:00",
+     "quote": "Actualmente hay un libro de su autoría sobre el caso en cuestión llamado 'El silencio de Nahir'."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Cuádruple femicidio de Ricardo Barreda (1992)",
+    "relation": "Compara la imposibilidad de contrastar la reconstrucción de los hechos por existir únicamente el testimonio de la persona imputada.",
+    "self_reference": true,
+    "evidence": {
+     "t": "05:14",
+     "quote": "Así como en el video de Barreda dijimos que la única versión es la de él, en este caso la única versión es la de Nahir."
+    }
+   }
+  ],
+  "doubts": "El subtitulado automático transcribe erróneamente los apellidos Yamina Kroh como 'yamina Cross' y Jorge Zonzini como 'sonzini'.",
+  "status": "resuelto",
+  "status_note": "Nahir Galarza fue condenada a prisión perpetua en julio de 2018 por homicidio agravado, fallo ratificado por tribunales superiores de la provincia.",
+  "mentioned_people": [
+   {
+    "name": "Mariana Fabbiani",
+    "context": "conductora que entrevistó a Nahir Galarza en el penal"
+   },
+   {
+    "name": "David Guetta",
+    "context": "músico cuya canción utilizó Jorge Zonzini para musicalizar un video promocional de Nahir"
+   }
+  ]
+ }
+}

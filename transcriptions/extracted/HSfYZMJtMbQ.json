@@ -1,0 +1,72 @@
+{
+ "meta": {
+  "video_id": "HSfYZMJtMbQ",
+  "video_title": "Historias Innecesarias: Dee Dee & Gypsy",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "ceaf1e4d2675ee1e",
+  "transcript_words": 841,
+  "seconds": 16.7,
+  "cost_usd_list": null,
+  "input_tokens": 3570,
+  "output_tokens": 851,
+  "extracted_at": "2026-11-26T21:55:06"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El asesinato de Dee Dee Blanchard",
+  "category": "crimen",
+  "summary": "Gypsy Rose Blanchard, sometida durante años por su madre a tratamientos y enfermedades inventadas, participó en un plan para que su novio, Nicholas Godejohn, la asesinara. Gypsy se declaró culpable y recibió una condena, mientras que el juicio de Godejohn había comenzado cuando se publicó el video.",
+  "start": {
+   "value": "2015-07-14",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:01",
+    "quote": "un 14 de julio de 2015 [...] llegó la policía a la casa de diddy"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "04:10",
+    "quote": "espero que les haya gustado esta nueva edición de historias innecesarias"
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [
+   {
+    "name": "Dee Dee Blanchard",
+    "role": "madre de Gypsy Rose y víctima del asesinato",
+    "evidence": {
+     "t": "01:01",
+     "quote": "descubrieron a diddy muerta en su cama con 17 puñaladas en la espalda"
+    }
+   },
+   {
+    "name": "Gypsy Rose Blanchard",
+    "role": "hija de Dee Dee; instigadora y condenada por el asesinato",
+    "evidence": {
+     "t": "01:32",
+     "quote": "en junio de 2016 gypsy se declaró culpable por el asesinato de su madre"
+    }
+   },
+   {
+    "name": "Nicholas Godejohn",
+    "role": "novio de Gypsy y autor material del asesinato",
+    "evidence": {
+     "t": "03:07",
+     "quote": "confesó que llegó a la casa gypsy y eso le dio guantes y un cuchillo"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción sitúa el asesinato el 14 de julio de 2015, pero la fecha podría estar mal reconocida o ser un error del video; se conserva lo que dice el subtítulo. Los nombres «diddy», «chips y» y «gotzon» se interpretan como Dee Dee Blanchard, Gypsy Rose Blanchard y Nicholas Godejohn.",
+  "status": "en_curso",
+  "status_note": "Gypsy ya había sido condenada, pero el video dice que el juicio de Nicholas Godejohn comenzó en noviembre de 2018.",
+  "mentioned_people": []
+ }
+}

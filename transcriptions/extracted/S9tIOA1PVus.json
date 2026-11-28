@@ -1,0 +1,166 @@
+{
+ "meta": {
+  "video_id": "S9tIOA1PVus",
+  "video_title": "Historias Innecesarias: LA LOBOTOMIA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c00e55813e32ed4b",
+  "transcript_words": 2878,
+  "seconds": 30.5,
+  "cost_usd_list": null,
+  "input_tokens": 6723,
+  "output_tokens": 3777,
+  "extracted_at": "2026-11-26T20:18:20"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "La lobotomía",
+  "category": "ciencia",
+  "summary": "Repaso histórico del surgimiento y apogeo de la lobotomía como tratamiento psiquiátrico a mediados del siglo XX. Creada por António Egas Moniz y expandida agresivamente en Estados Unidos por Walter Freeman mediante la técnica transorbital, la práctica dejó secuelas irreversibles en miles de pacientes hasta su abandono con la llegada de los psicofármacos.",
+  "start": {
+   "value": "1935",
+   "precision": "año",
+   "evidence": {
+    "t": "02:36",
+    "quote": "y en 1935 entra en escena Antonio egas monis un médico portugués"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Washington D. C.",
+    "region": "",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Lisboa",
+    "region": "",
+    "country": "Portugal",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "António Egas Moniz",
+    "role": "médico neurólogo portugués, creador de la leucotomía prefrontal y premio Nobel de Medicina",
+    "evidence": {
+     "t": "03:06",
+     "quote": "munis comenzó a desarrollar la leucotomia prefrontal una técnica quirúrgica rudimentaria para cortar fibras nerviosas del lóbulo frontal"
+    }
+   },
+   {
+    "name": "Walter Freeman",
+    "role": "médico neurólogo y psiquiatra estadounidense que popularizó y masificó la lobotomía transorbital",
+    "evidence": {
+     "t": "05:08",
+     "quote": "Freeman quedó fascinado con el trabajo de monis y decidió comenzar a implementarlo"
+    }
+   },
+   {
+    "name": "James Watts",
+    "role": "neurocirujano estadounidense que colaboró con Walter Freeman en las primeras lobotomías",
+    "evidence": {
+     "t": "05:08",
+     "quote": "Freeman no podía operar por no tener licencia quirúrgica por eso se asoció con su colega y neurocirujano James wats"
+    }
+   },
+   {
+    "name": "Alice Hood Hammatt",
+    "role": "primera paciente sometida a una lobotomía en Estados Unidos",
+    "evidence": {
+     "t": "05:08",
+     "quote": "La primera paciente fue Alice hud hamat una amá de casa de 63 años"
+    }
+   },
+   {
+    "name": "Rosemary Kennedy",
+    "role": "víctima, hermana de John F. Kennedy, sometida a una lobotomía que le provocó discapacidad permanente",
+    "evidence": {
+     "t": "07:51",
+     "quote": "en 1941 cuando le fue practicada una lobotomía a Ros Kennedy la her Kennedy"
+    }
+   },
+   {
+    "name": "Amarro Fiamberti",
+    "role": "psiquiatra italiano precursor del método transorbital",
+    "evidence": {
+     "t": "09:23",
+     "quote": "estudios que estaba realizando el psiquiatra italiano amarro fiamberti él había desarrollado una técnica innovadora para Acceder al cerebro a través de la Cuenca ocular"
+    }
+   },
+   {
+    "name": "Sallie Ellen Ionesco",
+    "role": "primera paciente intervenida con la técnica de lobotomía transorbital por Walter Freeman",
+    "evidence": {
+     "t": "10:55",
+     "quote": "Freeman realizó su primera lobotomía transorbital en sali elen ionesco una ama de casa de 29 años"
+    }
+   },
+   {
+    "name": "Howard Dully",
+    "role": "víctima, niño lobotomizado a los 12 años a petición de su madrastra",
+    "evidence": {
+     "t": "16:03",
+     "quote": "en 1960 Howard doley de solo 12 años pasó a ser otro de los jóvenes pacientes sientes sometidos a una lobotomía transorbitaria por Freeman"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Premio Nobel de Medicina (1949)",
+    "evidence": {
+     "t": "14:01",
+     "quote": "En 1949 Antonio egas moniz recibió el premio Nobel de Medicina se la reconoció por su trabajo en el desarrollo de la leucotomia prefrontal."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Giselle Rímolo",
+    "relation": "Video recomendado al final como otro caso vinculado a malas prácticas y fraude médico",
+    "self_reference": true,
+    "evidence": {
+     "t": "19:36",
+     "quote": "te recomiendo el de Gisel rímolo o el de James Randy versus Uri G"
+    }
+   },
+   {
+    "subject": "James Randi contra Uri Geller",
+    "relation": "Video recomendado al final del canal sobre engaños y pseudociencia",
+    "self_reference": true,
+    "evidence": {
+     "t": "19:36",
+     "quote": "o el de James Randy versus Uri G"
+    }
+   }
+  ],
+  "doubts": "Subtitulado con faltas ortográficas en nombres propios corregidos según documentación histórica: António Egas Moniz, Walter Freeman, James Watts, Alice Hood Hammatt, Rosemary Kennedy, Sallie Ellen Ionesco, Amarro Fiamberti, Howard Dully, Giselle Rímolo y James Randi.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "John F. Kennedy",
+    "context": "Hermano de Rosemary Kennedy y futuro 35.° presidente de Estados Unidos"
+   },
+   {
+    "name": "John Fulton",
+    "context": "Fisiólogo cuyos experimentos de ablación en primates inspiraron a Egas Moniz"
+   },
+   {
+    "name": "Carlyle Jacobsen",
+    "context": "Investigador que experimentó con chimpancés junto a John Fulton"
+   }
+  ]
+ }
+}

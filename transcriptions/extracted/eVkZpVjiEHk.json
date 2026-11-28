@@ -1,0 +1,203 @@
+{
+ "meta": {
+  "video_id": "eVkZpVjiEHk",
+  "video_title": "Historias Innecesarias: La masacre de San Miguel del Monte",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "a8552fe64996efb7",
+  "transcript_words": 3571,
+  "seconds": 36.9,
+  "cost_usd_list": null,
+  "input_tokens": 7339,
+  "output_tokens": 5454,
+  "extracted_at": "2026-11-26T20:32:29"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La masacre de San Miguel del Monte",
+  "category": "crimen",
+  "summary": "Cuatro adolescentes y un joven murieron cuando el auto en el que paseaban chocó contra un acoplado mientras eran perseguidos y baleados por la policía bonaerense. Pese a los intentos de las fuerzas de seguridad y funcionarios municipales de ocultar los disparos y catalogar el hecho como un simple accidente vial, testimonios y grabaciones de cámaras de seguridad desarticularon la coartada oficial.",
+  "start": {
+   "value": "2019-05-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:09",
+    "quote": "cerca de la una de la madrugada varios vecinos escucharon ruidos extraños y un gran estruendo aníbal había perdido el control del fiat."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "21:53",
+    "quote": "la gente de san miguel del monte aún está a la espera del juicio que al momento de la publicación de este vídeo y habiendo pasado tres años del hecho aún no tiene fecha."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "San Miguel del Monte",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Florencio Varela",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Aníbal Suárez",
+    "role": "víctima fatal y conductor del Fiat 147",
+    "evidence": {
+     "t": "02:05",
+     "quote": "y por último estaban igual suárez de 22 años el mayor del grupo ya sea dos meses había comprado su primer auto."
+    }
+   },
+   {
+    "name": "Danilo Sansone",
+    "role": "víctima fatal, acompañante en el vehículo",
+    "evidence": {
+     "t": "01:33",
+     "quote": "gonzalo domínguez después de pedirle permiso a su madre susana salió con su amigo danilo sansone rumbo a la plaza alsina."
+    }
+   },
+   {
+    "name": "Gonzalo Domínguez",
+    "role": "víctima fatal, herido de bala en el glúteo",
+    "evidence": {
+     "t": "17:17",
+     "quote": "sumado a eso en la autopsia se confirmó que gonzalo tenía un balazo calibre 9 y metros incrustado en el glúteo."
+    }
+   },
+   {
+    "name": "Camila López",
+    "role": "víctima fatal",
+    "evidence": {
+     "t": "01:01",
+     "quote": "a unas cuadras de la plaza alsina vivía camila lópez esa noche su amiga rocío quagliarello se quedó a dormir en su casa."
+    }
+   },
+   {
+    "name": "Rocío Quagliarello",
+    "role": "única sobreviviente de la masacre",
+    "evidence": {
+     "t": "09:15",
+     "quote": "de esa madrugada sólo rocío había logrado sobrevivir estuvo internada en el hospital el cruce varela en un estado crítico de salud."
+    }
+   },
+   {
+    "name": "Alexis Rodríguez",
+    "role": "operador del centro de monitoreo que filtró el video del policía disparando",
+    "evidence": {
+     "t": "14:30",
+     "quote": "alexis trabajaba en el centro de monitoreo de la ciudad cuando sucedió el hecho la madrugada de la masacre."
+    }
+   },
+   {
+    "name": "Rodrigo Maciel",
+    "role": "testigo presencial que filmó instantes después del choque",
+    "evidence": {
+     "t": "05:10",
+     "quote": "rodrigo macías y la había salido de su casa y estaba caminando con dirección al centro de monte junto a un amigo."
+    }
+   },
+   {
+    "name": "Claudio Martínez",
+    "role": "secretario de Seguridad de San Miguel del Monte, imputado por encubrimiento",
+    "evidence": {
+     "t": "17:47",
+     "quote": "entre los que estaba el por entonces secretarios de seguridad de ese municipio claudio martínez este hombre quien suspendió alexis enfrentaba cargos por encubrimiento."
+    }
+   },
+   {
+    "name": "Mario Mistretta",
+    "role": "comisario que negó los disparos ante los familiares",
+    "evidence": {
+     "t": "10:48",
+     "quote": "el comisario mario mistretta que en el momento del hecho no estaba trabajando sitúa los padres de los jóvenes para explicarles lo que hasta ese instante entendían."
+    }
+   },
+   {
+    "name": "Rubén García",
+    "role": "policía bonaerense imputado por disparar desde el patrullero",
+    "evidence": {
+     "t": "18:19",
+     "quote": "rubén garcía este último se presume fue el tirador que sacó el cuerpo por la ventana del patrullero para dispararle al auto de los chicos."
+    }
+   },
+   {
+    "name": "Leonardo Ecilape",
+    "role": "policía bonaerense imputado por homicidio",
+    "evidence": {
+     "t": "18:19",
+     "quote": "los policías imputados fueron leonardo si la p manuel monreal mariano ibáñez y rubén garcía."
+    }
+   },
+   {
+    "name": "Manuel Monreal",
+    "role": "policía bonaerense imputado por homicidio",
+    "evidence": {
+     "t": "18:19",
+     "quote": "los policías imputados fueron leonardo si la p manuel monreal mariano ibáñez y rubén garcía."
+    }
+   },
+   {
+    "name": "Mariano Ibáñez",
+    "role": "policía bonaerense imputado por homicidio",
+    "evidence": {
+     "t": "18:19",
+     "quote": "los policías imputados fueron leonardo si la p manuel monreal mariano ibáñez y rubén garcía."
+    }
+   },
+   {
+    "name": "Silvia Pelosi",
+    "role": "jueza de garantías de La Plata que elevó la causa a juicio oral",
+    "evidence": {
+     "t": "17:47",
+     "quote": "así lo dispuso la jueza de garantías de la plata silvia pelosi quien rechazó los cargos de nulidad presentados por la defensa."
+    }
+   },
+   {
+    "name": "Sandra Mayol",
+    "role": "intendenta de San Miguel del Monte",
+    "evidence": {
+     "t": "10:48",
+     "quote": "a las familias no le interesaban los tres días de duelo que había decretado la intendenta sandra mayor."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Pistolas (en vivo por Ciro y los Persas con Wos)",
+    "evidence": {
+     "t": "21:22",
+     "quote": "uno de los ejemplos fue was en el tema pistolas junto a ciro y los persas de justicia para los más sagrados en el monte."
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtitulado automático transcribe deformados varios nombres: 'anibal suárez' aparece como 'estaban igual suárez'; 'leonardo si la p' corresponde al oficial Leonardo Ecilape; 'sandra mayor' a la intendenta Sandra Mayol; 'rodrigo macías y la' al testigo Rodrigo Maciel; y 'was' al cantante Wos.",
+  "status": "en_curso",
+  "status_note": "Al momento de publicación del video, 23 policías y exfuncionarios se encontraban imputados y enviados a juicio oral por homicidio y encubrimiento, aún a la espera de la fijación de la fecha de debate.",
+  "mentioned_people": [
+   {
+    "name": "Patricia Bullrich",
+    "context": "ministra de Seguridad de la Nación al momento de los hechos"
+   },
+   {
+    "name": "Cristian Ritondo",
+    "context": "ministro de Seguridad de la provincia de Buenos Aires que desafectó a comisarios"
+   },
+   {
+    "name": "Wos",
+    "context": "músico que pidió justicia por la masacre durante un concierto junto a Ciro y los Persas"
+   }
+  ]
+ }
+}

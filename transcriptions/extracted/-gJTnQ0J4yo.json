@@ -1,0 +1,407 @@
+{
+ "meta": {
+  "video_id": "-gJTnQ0J4yo",
+  "video_title": "Historias Innecesarias: Las chicas del radio",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "86f642979ec3c5d8",
+  "transcript_words": 4049,
+  "seconds": 62.4,
+  "cost_usd_list": 0.2409524,
+  "input_tokens": 18075,
+  "output_tokens": 7151,
+  "extracted_at": "2026-11-26T11:55:36"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Las chicas del radio: las pintoras de diales envenenadas en Nueva Jersey e Illinois",
+  "category": "historia",
+  "summary": "Durante la Primera Guerra Mundial, cientos de jóvenes trabajaron pintando relojes y diales con pintura luminosa de radio en Orange, Nueva Jersey. Les enseñaban a afinar el pincel con los labios, y con los años empezaron a enfermarse y a morir de lesiones en la mandíbula, anemias y tumores. La empresa ocultó los estudios que la comprometían. El video sigue la lucha judicial de las ex pintoras de Nueva Jersey y, después, de las de Ottawa, Illinois, y cuenta lo que esos casos dejaron en la salud laboral y en la protección contra la radiación.",
+  "start": {
+   "value": "1917-04",
+   "precision": "mes",
+   "evidence": {
+    "t": "03:12",
+    "quote": "Cuatro días después de la declaración de guerra, una chica de 18 años llamada Grace Fryer"
+   }
+  },
+  "end": {
+   "value": "1939-10",
+   "precision": "mes",
+   "evidence": {
+    "t": "15:23",
+    "quote": "En octubre de 1939 la Corte Suprema de Estados Unidos se negó a revisar el caso y el fallo quedó firme."
+   }
+  },
+  "end_label": "fallo firme tras el rechazo de la Corte Suprema de EE.UU. (caso de Catherine Wolfe Donohue)",
+  "places": [
+   {
+    "name": "Orange (estudio de pintado de diales de la United States Radium Corporation)",
+    "region": "Nueva Jersey",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Cementerio de Rosedale",
+    "region": "Nueva Jersey",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Ottawa (Radium Dial Company, en la vieja escuela secundaria)",
+    "region": "Illinois",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Laboratorio Nacional Argonne",
+    "region": "Illinois",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Academia de Ciencias de París",
+    "region": "Île-de-France",
+    "country": "Francia",
+    "main": false
+   },
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Amelia \"Mollie\" Maggia",
+    "role": "pintora de diales muerta en 1922; su certificado decía sífilis y la exhumaron en 1927 como prueba en la demanda",
+    "evidence": {
+     "t": "06:44",
+     "quote": "Molly murió el 12 de septiembre de 1922. Un médico escribió sífilis en el certificado"
+    }
+   },
+   {
+    "name": "Grace Fryer",
+    "role": "pintora de diales en Orange y principal demandante contra la United States Radium Corporation",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Él presentó la demanda de Grace, y enseguida se sumaron otras cuatro expintoras"
+    }
+   },
+   {
+    "name": "Katherine Schaub",
+    "role": "pintora de diales que entró a los 14 años; una de las cinco demandantes de Nueva Jersey",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Katherine Schaub, Edna Hussman y las dos hermanas de Molly"
+    }
+   },
+   {
+    "name": "Edna Hussman",
+    "role": "ex pintora de diales y una de las cinco demandantes de Nueva Jersey",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Katherine Schaub, Edna Hussman y las dos hermanas de Molly"
+    }
+   },
+   {
+    "name": "Quinta McDonald",
+    "role": "hermana de Mollie Maggia, demandante; la primera de las cinco en morir (1929)",
+    "evidence": {
+     "t": "18:56",
+     "quote": "la primera en morir fue Quinta McDonald en diciembre de 1929"
+    }
+   },
+   {
+    "name": "Albina Larice",
+    "role": "hermana mayor de Mollie Maggia, demandante; la última de las cinco en morir (1946)",
+    "evidence": {
+     "t": "18:56",
+     "quote": "la última fue Albina Larice, la mayor de"
+    }
+   },
+   {
+    "name": "Irene Rudolph",
+    "role": "pintora de diales muerta en 1923, prima de Katherine Schaub",
+    "evidence": {
+     "t": "06:44",
+     "quote": "Al año siguiente murió Irene Rudolph, prima de Katherine Schaub."
+    }
+   },
+   {
+    "name": "Hazel Kuser",
+    "role": "pintora de diales muerta con la mandíbula destruida y anemia",
+    "evidence": {
+     "t": "06:44",
+     "quote": "Después, Hazel Kucera, con la mandíbula destruida y una anemia que no respondía a nada."
+    }
+   },
+   {
+    "name": "Sabin von Sochocky",
+    "role": "creador de la pintura luminosa Undark y cofundador de la Radium Luminous Material Corporation; murió por el radio en 1928",
+    "evidence": {
+     "t": "12:20",
+     "quote": "murió Sabin Von Sochocky. Tenía 45 años y la causa fue una anemia plástica provocada por el radio"
+    }
+   },
+   {
+    "name": "George Willis",
+    "role": "médico cofundador de la Radium Luminous Material Corporation",
+    "evidence": {
+     "t": "02:42",
+     "quote": "Junto a otro médico, George Willis, fundó la Radium Luminous Material Corporation."
+    }
+   },
+   {
+    "name": "Arthur Roeder",
+    "role": "presidente de la United States Radium Corporation que rechazó y ocultó el informe de Harvard",
+    "evidence": {
+     "t": "07:15",
+     "quote": "la presidía un hombre llamado Arthur Roeder"
+    }
+   },
+   {
+    "name": "Cecil Drinker",
+    "role": "especialista de Harvard contratado por la empresa en 1924; su estudio señaló al radio",
+    "evidence": {
+     "t": "07:15",
+     "quote": "contrató a un especialista de Harvard llamado Cecil Drinker para que estudiara la fábrica"
+    }
+   },
+   {
+    "name": "Frederick Flinn",
+    "role": "profesor de higiene industrial de Columbia contratado por la empresa, que declaró sanas a las pintoras",
+    "evidence": {
+     "t": "08:15",
+     "quote": "la compañía contrató a su propio experto, Frederick Flynn"
+    }
+   },
+   {
+    "name": "Edwin Leman",
+    "role": "jefe de química de la empresa muerto en 1925; en su autopsia se encontró radio",
+    "evidence": {
+     "t": "08:15",
+     "quote": "murió el jefe de química de la propia compañía, Edwin Lehman"
+    }
+   },
+   {
+    "name": "Harrison Martland",
+    "role": "médico forense del condado de Essex que demostró el envenenamiento por radio",
+    "evidence": {
+     "t": "08:15",
+     "quote": "Harrison Martland, el médico forense del condado de Essex"
+    }
+   },
+   {
+    "name": "Sarah Maillefer",
+    "role": "pintora de diales, la primera en someterse a las pruebas de radiación de Martland; murió en 1925",
+    "evidence": {
+     "t": "08:46",
+     "quote": "La primera en someterse a una de estas pruebas fue Sarah Maillefer,"
+    }
+   },
+   {
+    "name": "Raymond Berry",
+    "role": "abogado de las cinco demandantes de Nueva Jersey",
+    "evidence": {
+     "t": "10:18",
+     "quote": "Raymond Berry, un abogado joven que aceptó cobrar solo si ganaban."
+    }
+   },
+   {
+    "name": "William Clark",
+    "role": "juez federal que medió el acuerdo de 1928 y tenía acciones de la United States Radium Corporation",
+    "evidence": {
+     "t": "12:20",
+     "quote": "William Clark tenía acciones de la United States Radium Corporation."
+    }
+   },
+   {
+    "name": "Walter Lippmann",
+    "role": "periodista del New York World que criticó la postergación del juicio",
+    "evidence": {
+     "t": "11:20",
+     "quote": "Walter Lippmann, uno de los periodistas más influyentes del país, escribió en el New York World"
+    }
+   },
+   {
+    "name": "Marie Curie",
+    "role": "descubridora del radio; habló públicamente del caso de las pintoras en 1928",
+    "evidence": {
+     "t": "11:50",
+     "quote": "Dijo que no existe absolutamente ningún medio para destruir la sustancia una vez que entra en el cuerpo humano."
+    }
+   },
+   {
+    "name": "Catherine Wolfe Donohue",
+    "role": "pintora de diales en Ottawa y demandante ante la Comisión Industrial de Illinois; murió en 1938",
+    "evidence": {
+     "t": "14:52",
+     "quote": "El 10 de febrero de 1938 Catherine Donohue declaró ante la Comisión Industrial de Illinois."
+    }
+   },
+   {
+    "name": "Peg Looney",
+    "role": "pintora de diales de Ottawa muerta en 1929; a la familia le dijeron que había sido difteria",
+    "evidence": {
+     "t": "13:51",
+     "quote": "Peg Looney había entrado a pintar a los 17 años."
+    }
+   },
+   {
+    "name": "Pearl Payne",
+    "role": "ex pintora de Ottawa que propuso formar la Sociedad de los Muertos Vivientes",
+    "evidence": {
+     "t": "14:52",
+     "quote": "Una de ellas, Pearl Payne, propuso formar una asociación."
+    }
+   },
+   {
+    "name": "Leonard Grossman",
+    "role": "abogado de Chicago que representó gratis a las pintoras de Ottawa",
+    "evidence": {
+     "t": "14:52",
+     "quote": "Lo tomó Leonard Grossman, un abogado de Chicago, sin cobrarles."
+    }
+   },
+   {
+    "name": "Charlotte Purcell",
+    "role": "ex pintora de Ottawa de la Sociedad de los Muertos Vivientes que perdió el brazo derecho",
+    "evidence": {
+     "t": "19:26",
+     "quote": "Charlotte Purcell, compañera de Catherine en la Sociedad de los Muertos Vivientes, perdió el brazo derecho en 1934"
+    }
+   },
+   {
+    "name": "Mae Keane",
+    "role": "pintora que se negó a meterse el pincel en la boca y sobrevivió hasta los 107 años",
+    "evidence": {
+     "t": "19:26",
+     "quote": "como May Keane, que entró a pintar diales en 1924"
+    }
+   },
+   {
+    "name": "Madeline Piller",
+    "role": "estudiante que impulsó la estatua de la pintora de diales en Ottawa (2011)",
+    "evidence": {
+     "t": "19:56",
+     "quote": "La impulsó Madeline Piller, una chica de la zona que conoció la historia cuando estaba en octavo grado"
+    }
+   },
+   {
+    "name": "Leonidas Marinelli",
+    "role": "físico nacido en Buenos Aires que impulsó desde los años 50 los estudios sobre las expuestas al radio",
+    "evidence": {
+     "t": "17:25",
+     "quote": "un físico nacido en Buenos Aires, Leonidas Marinelli, pionero en medir la radioactividad dentro del cuerpo"
+    }
+   },
+   {
+    "name": "Eben Byers",
+    "role": "industrial y golfista amateur que murió en 1932 por tomar Radithor, agua con radio",
+    "evidence": {
+     "t": "17:25",
+     "quote": "El caso más famoso fue el de Eben Byers, un industrial y ex campeón amateur de golf"
+    }
+   },
+   {
+    "name": "Kate Moore",
+    "role": "escritora cuya reconstrucción del caso usa el video como fuente",
+    "evidence": {
+     "t": "05:44",
+     "quote": "Según reconstruyó la escritora Kate Moore en 1918"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "The Radium Girls, de Kate Moore (libro en el que se basa parte del relato)",
+    "evidence": {
+     "t": "05:44",
+     "quote": "Según reconstruyó la escritora Kate Moore"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Estatua de bronce de una pintora de diales en Ottawa, Illinois (2011)",
+    "evidence": {
+     "t": "19:56",
+     "quote": "En 2011, en Ottawa, se inauguró una estatua de bronce de una pintora de diales."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Acuerdo de junio de 1928: 10.000 dólares por demandante, pensión de 600 dólares anuales y gastos médicos y legales, sin admisión de responsabilidad",
+    "evidence": {
+     "t": "11:50",
+     "quote": "10,000 dólares para cada una, una pensión de 600 dólares por año mientras vivieran"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Primer límite de radio en el cuerpo humano (0,1 microgramo), fijado en 1941 a partir de los casos de las pintoras",
+    "evidence": {
+     "t": "16:24",
+     "quote": "En 1941, un comité de expertos reunido en Washington fijó por primera vez un límite"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Aviso de Aguas Leres en la revista Caras y Caretas (25 de mayo de 1908) que promocionaba su radioactividad",
+    "evidence": {
+     "t": "01:40",
+     "quote": "El 25 de mayo de 1908, la revista Caras"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Descubrimiento del radio por Marie y Pierre Curie (1898)",
+    "relation": "El descubrimiento del elemento originó la moda de los productos con radio y la pintura luminosa que envenenó a las pintoras.",
+    "self_reference": false,
+    "evidence": {
+     "t": "01:10",
+     "quote": "Marie y Pierre Curie anunciaron en la Academia de Ciencias de París que habían encontrado un elemento nuevo"
+    }
+   },
+   {
+    "subject": "Proyecto Manhattan",
+    "relation": "Para fijar cuánto plutonio podía tener un trabajador en el cuerpo, los científicos adaptaron el límite de radio que había salido de los casos de las pintoras.",
+    "self_reference": false,
+    "evidence": {
+     "t": "16:54",
+     "quote": "el proyecto Manhattan, el programa secreto para construir la bomba atómica que empezó a trabajar con plutonio"
+    }
+   },
+   {
+    "subject": "Muerte de Eben Byers por Radithor (1932)",
+    "relation": "Ejemplo de que el radio se seguía vendiendo como remedio mientras las pintoras morían; el producto se fabricaba cerca del taller de Orange.",
+    "self_reference": false,
+    "evidence": {
+     "t": "17:55",
+     "quote": "Byers murió en marzo de 1932 sin buena parte de su mandíbula y lo enterraron en un ataúd forrado de plomo."
+    }
+   },
+   {
+    "subject": "Entrada de Estados Unidos en la Primera Guerra Mundial (1917)",
+    "relation": "La demanda militar de relojes y diales luminosos hizo que la empresa contratara a cientos de pintoras.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:12",
+     "quote": "El 6 de abril de 1917, Estados Unidos entró en la Primera Guerra Mundial"
+    }
+   }
+  ],
+  "doubts": "Sobre la fecha de inicio: el video arranca con la exhumación de Mollie Maggia (octubre de 1927), pero tomé como inicio abril de 1917, cuando Grace Fryer entra al taller. Dice que fue cuatro días después de la declaración de guerra, lo que daría el 10/04/1917 (cuenta mía). Nombres que el subtitulado deforma: 'Magia/Maya' es Maggia; 'Hazel Kucera' sería Hazel (Vincent) Kuser; 'Frederick Flynn' es Frederick Flinn; 'Edwin Lehman' sería Edwin Leman; 'Katherine Schwab' es Katherine Schaub; 'May Keane' es Mae Keane; 'Raditor' es Radithor; 'anemia plástica' es anemia aplásica; 'películas alfa' son partículas alfa; 'Argón' es Argonne. 'Aguas Leres' puede ser un nombre mal reconocido. La frase 'Kate Moore en 1918' mezcla la autora con el año del episodio: 1918 es cuando Von Sochocky pasa por el taller, no un dato sobre el libro. El video no nombra el libro de Kate Moore; el título 'The Radium Girls' lo pongo por conocimiento propio. La frase sobre Drinker y la publicación del informe está cortada en la transcripción. El intendente de Nueva York que tomaba agua con radio no aparece con nombre.",
+  "status": "resuelto",
+  "status_note": "En Nueva Jersey hubo un acuerdo extrajudicial en 1928, sin que la empresa admitiera responsabilidad. En Illinois, el fallo a favor de Catherine Donohue quedó firme en 1939, después de que ella muriera sin cobrar.",
+  "mentioned_people": [
+   {
+    "name": "Pierre Curie",
+    "context": "codescubridor del radio en 1898"
+   }
+  ]
+ }
+}

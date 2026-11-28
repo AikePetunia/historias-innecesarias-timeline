@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "video_id": "DQOlFsIrPMI",
+  "video_title": "Historias Innecesarias: La EPIDEMIA que provocó el ABANDONO de BUENOS AIRES (Fiebre Amarilla)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "75f271a13c2fda20",
+  "transcript_words": 2065,
+  "seconds": 21.1,
+  "cost_usd_list": null,
+  "input_tokens": 5453,
+  "output_tokens": 2708,
+  "extracted_at": "2026-11-26T20:39:46"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "La epidemia de fiebre amarilla en Buenos Aires de 1871",
+  "category": "catastrofe",
+  "summary": "A comienzos de 1871, tras un brote devastador en Corrientes, la fiebre amarilla golpeó con fuerza a Buenos Aires propagándose con rapidez en conventillos hacinados. El desconocimiento sobre la transmisión por mosquitos desató el pánico, provocando el éxodo masivo de la población y el abandono de las autoridades gubernamentales.",
+  "start": {
+   "value": "1871-01-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "02:05",
+    "quote": "Las tres primeras muertes por fiebre amarilla se detectaron un 27 de enero en dos conventillos de San Telmo."
+   }
+  },
+  "end": {
+   "value": "1871",
+   "precision": "año",
+   "evidence": {
+    "t": "08:08",
+    "quote": "Y de esa manera todo se fue disipando, más o menos en marzo de 1871 la ciudad comenzó a tener su actividad habitual."
+   }
+  },
+  "end_label": "normalización de actividades y fin de la epidemia",
+  "places": [
+   {
+    "name": "Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "San Telmo",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Corrientes",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Chacarita",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Domingo Faustino Sarmiento",
+    "role": "presidente de la Nación durante la epidemia",
+    "evidence": {
+     "t": "06:06",
+     "quote": "Y el 19 de marzo, muy pocos días después, el presidente de ese momento que era Sarmiento se alejó de la ciudad en el Ferrocarril Oeste."
+    }
+   },
+   {
+    "name": "José Roque Pérez",
+    "role": "presidente de la Comisión Popular de Salud Pública",
+    "evidence": {
+     "t": "05:36",
+     "quote": "El presidente era José Roque Pérez y de esa comisión formaron parte hasta incluso el expresidente Bartolomé Mitre."
+    }
+   },
+   {
+    "name": "Bartolomé Mitre",
+    "role": "expresidente e integrante de la Comisión Popular de Salud Pública",
+    "evidence": {
+     "t": "05:36",
+     "quote": "Y de esa comisión formaron parte hasta incluso el expresidente Bartolomé Mitre."
+    }
+   },
+   {
+    "name": "Igarzábal",
+    "role": "gobernador delegado de Corrientes tras la huida del mandatario titular",
+    "evidence": {
+     "t": "01:34",
+     "quote": "En su lugar quedó un gobernador delegado de apellido Igarzábal y un empleado."
+    }
+   },
+   {
+    "name": "Carlos Juan Finlay",
+    "role": "médico y científico cubano que descubrió la transmisión de la fiebre amarilla por mosquitos",
+    "evidence": {
+     "t": "08:38",
+     "quote": "Y respecto a la fiebre amarilla, recién en 1881 el cubano Carlos Finlay se dio cuenta de que en lugares donde no había mosquitos no había fiebre amarilla."
+    }
+   },
+   {
+    "name": "Max Theiler",
+    "role": "virólogo sudafricano desarrollador de la vacuna contra la fiebre amarilla",
+    "evidence": {
+     "t": "09:39",
+     "quote": "Su descubridor, Max Theiler, fue la primera persona en recibir un Premio Nobel por descubrir una vacuna."
+    }
+   },
+   {
+    "name": "Juan Manuel Blanes",
+    "role": "pintor uruguayo autor del cuadro sobre la epidemia",
+    "evidence": {
+     "t": "09:39",
+     "quote": "Inspiró al pintor uruguayo Juan Manuel Blanes para hacer la obra Un episodio de la fiebre amarilla en Buenos Aires."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Un episodio de la fiebre amarilla en Buenos Aires (1871)",
+    "evidence": {
+     "t": "09:39",
+     "quote": "Inspiró al pintor uruguayo Juan Manuel Blanes para hacer la obra Un episodio de la fiebre amarilla en Buenos Aires."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Epidemia de cólera en Buenos Aires",
+    "relation": "Fue un brote epidémico previo que golpeó a la ciudad antes de la llegada de la fiebre amarilla y motivó obras sanitarias posteriores.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:38",
+     "quote": "Cabe aclarar que antes de la epidemia de fiebre amarilla, Buenos Aires había sido azotada por una epidemia de cólera."
+    }
+   }
+  ],
+  "doubts": "El narrador incurre en un lapsus temporal en 08:08 al decir que 'más o menos en marzo de 1871 la ciudad comenzó a tener su actividad habitual', habiendo relatado instantes antes que el pico de muertes ocurrió en abril de 1871; la normalización ocurrió hacia mediados o fines de mayo/junio de ese año.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Tomás García",
+    "context": "persona que le despertó a Damián Kuc el interés por la historia durante una caminata por San Telmo"
+   }
+  ]
+ }
+}

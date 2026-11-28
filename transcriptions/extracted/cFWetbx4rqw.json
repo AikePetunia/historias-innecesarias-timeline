@@ -1,0 +1,285 @@
+{
+ "meta": {
+  "video_id": "cFWetbx4rqw",
+  "video_title": "Historias Innecesarias: Caso Ummo - Secta Edelweiss",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2aa1449ea551fae6",
+  "transcript_words": 4414,
+  "seconds": 49.5,
+  "cost_usd_list": 0.23884840000000002,
+  "input_tokens": 63633,
+  "output_tokens": 5616,
+  "extracted_at": "2026-11-26T19:30:58"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Ummo y la secta Edelweiss",
+  "category": "curiosidad",
+  "summary": "En la España franquista, un grupo de aficionados a lo esotérico que se reunía en un café de Madrid empezó a recibir llamadas y cartas a máquina de supuestos habitantes del planeta Ummo. Hubo además avistamientos de naves con el símbolo ummita. El fenómeno se extendió a otros países y tuvo una versión argentina: una clínica de Cañuelas con un ovni en el frente. En España también inspiró a Edelweiss, una secta de captación de menores que terminó en un juicio por abusos. Años después, un integrante del círculo original declaró ser el autor del montaje, aunque muchos creyentes no le creyeron.",
+  "start": {
+   "value": "1965",
+   "precision": "año",
+   "evidence": {
+    "t": "03:31",
+    "quote": "En 1965, Sesma comenzó a recibir llamadas telefónicas."
+   }
+  },
+  "end": {
+   "value": "1993",
+   "precision": "año",
+   "evidence": {
+    "t": "18:50",
+    "quote": "En 1993, González Arenas fue condenado por corrupción de menores a 168 años de prisión."
+   }
+  },
+  "end_label": "condena de González Arenas y confesión de Jordán Peña",
+  "places": [
+   {
+    "name": "Café bar La Ballena Alegre, calle Alcalá, Madrid",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "Aluche, Madrid",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "San José de Valderas",
+    "region": "Comunidad de Madrid",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Cañuelas",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Baradero",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Alicante",
+    "region": "Comunidad Valenciana",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Ibiza",
+    "region": "Islas Baleares",
+    "country": "España",
+    "main": false
+   },
+   {
+    "name": "Castilleja de la Cuesta",
+    "region": "Andalucía",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Fernando Sesma Manzano",
+    "role": "funcionario de correos y contactado que leía los mensajes en La Ballena Alegre; principal destinatario de las cartas ummitas",
+    "evidence": {
+     "t": "01:01",
+     "quote": "El núcleo de ese grupo era Fernando Sesma Manzano, funcionario de correos, esotérico, autodidacta"
+    }
+   },
+   {
+    "name": "José Luis Jordán Peña",
+    "role": "psicólogo que iba a La Ballena Alegre y en 1993 se declaró autor de las cartas y llamadas ummitas",
+    "evidence": {
+     "t": "22:27",
+     "quote": "declaró públicamente que él había sido el autor de la totalidad de las cartas sumitas"
+    }
+   },
+   {
+    "name": "Eduardo González Arenas",
+    "role": "exlegionario conocido como Edi, fundador y líder de la secta Edelweiss; condenado por corrupción de menores",
+    "evidence": {
+     "t": "15:17",
+     "quote": "fue fundado por Eduardo González Arenas, un ex legionario conocido como Edi"
+    }
+   },
+   {
+    "name": "Carlos Eduardo Jerez",
+    "role": "técnico en electrónica que fundó la clínica PICA en Cañuelas, presentada como sede argentina de los ummitas",
+    "evidence": {
+     "t": "11:45",
+     "quote": "Detrás del proyecto estaba Carlos Eduardo Jes, técnico en electrónica y radio, sin título médico"
+    }
+   },
+   {
+    "name": "Analerto Alcaraz",
+    "role": "inmunólogo contratado para atender en la clínica PICA",
+    "evidence": {
+     "t": "12:15",
+     "quote": "contrató a dos profesionales reales, el inmunólogo Analerto Alcaraz y el homeópata Eduardo Salatino"
+    }
+   },
+   {
+    "name": "Eduardo Salatino",
+    "role": "homeópata contratado para atender en la clínica PICA",
+    "evidence": {
+     "t": "12:15",
+     "quote": "el homeópata Eduardo Salatino, quienes atendían a los pacientes"
+    }
+   },
+   {
+    "name": "Antonio Ribera",
+    "role": "ufólogo autor de «El informe Ummo» que dio por buenas las fotos de San José de Valderas",
+    "evidence": {
+     "t": "07:41",
+     "quote": "como Antonio Rivera, un reconocido ufólogo que años atrás había dado un gran impulso al tema humo"
+    }
+   },
+   {
+    "name": "Manuel Carballal",
+    "role": "ufólogo que en 1996 recreó la foto del ovni de 1967 con un plato y una caña",
+    "evidence": {
+     "t": "23:59",
+     "quote": "ya en 1996 el ufólogo Manuel Carballal recreó la supuesta foto del OVNI del 67"
+    }
+   },
+   {
+    "name": "Rafael Farriols",
+    "role": "uno de los primeros receptores de cartas ummitas; en 2001 seguía defendiendo que eran reales",
+    "evidence": {
+     "t": "24:31",
+     "quote": "Farriols, uno de los primeros en recibir las supuestas cartas sumitas, seguía insistiendo en que todo era real"
+    }
+   },
+   {
+    "name": "José Luis Jordán Moreno",
+    "role": "supuesto hijo de Jordán Peña; gritó «Ummo existe» en el estreno del documental de Movistar",
+    "evidence": {
+     "t": "26:05",
+     "quote": "un hombre identificado como José Luis Jordán Moreno, supuesto hijo de Jordán Peña, gritó al público"
+    }
+   },
+   {
+    "name": "Juan Martín Garciga",
+    "role": "joven que había denunciado a González Arenas y lo degolló en 1998; pasó 17 años preso",
+    "evidence": {
+     "t": "21:25",
+     "quote": "Juan Martín Garciga, quien lo asesinó, pasó 17 años en prisión"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "documental",
+    "value": "Edelweiss (RTVE Play, 2021)",
+    "evidence": {
+     "t": "26:05",
+     "quote": "En septiembre de 2021, RTVE Play presentó Edelways, un documental"
+    }
+   },
+   {
+    "type": "serie",
+    "value": "Ummo: la España alienígena (Movistar, 2022)",
+    "evidence": {
+     "t": "26:05",
+     "quote": "un año más tarde Movistar estrenó humo la España alienígena"
+    }
+   },
+   {
+    "type": "libro",
+    "value": "El informe Ummo (Antonio Ribera)",
+    "evidence": {
+     "t": "07:41",
+     "quote": "publicando un libro, El informe humo"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Aterrizaje de Aluche (6 de febrero de 1966)",
+    "evidence": {
+     "t": "04:37",
+     "quote": "la madrugada del 6 de febrero de 1966, en un descampado del barrio madrileño de Luche"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Avistamiento de San José de Valderas (1 de junio de 1967)",
+    "evidence": {
+     "t": "06:38",
+     "quote": "la tarde del primero de junio de 1967, sobre los castillos de esa localidad madrileña"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Clínica PICA de Cañuelas, clausurada en abril de 1976",
+    "evidence": {
+     "t": "12:45",
+     "quote": "en abril de 1976, en plena dictadura militar, fue clausurado por la subsecretaría de salud pública"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Asesinato de Eduardo González Arenas (1 de septiembre de 1998)",
+    "evidence": {
+     "t": "20:53",
+     "quote": "el primero de septiembre de 1998 fue degollado por un joven que lo había denunciado"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "Muerte de José Luis Jordán Peña (9 de septiembre de 2014, Madrid)",
+    "evidence": {
+     "t": "23:59",
+     "quote": "falleció el 9 de septiembre de 2014 en Madrid"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Arresto de Carlos Eduardo Jerez por decreto de Videla (14 de diciembre de 1976)",
+    "relation": "La dictadura argentina ordenó por decreto detener al fundador de la filial ummita de Cañuelas, que según testigos salió al mes gracias a sus pacientes militares.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:45",
+     "quote": "el 14 de diciembre de 1976, el gobierno de facto, mediante el decreto S3216, firmado por Jorge Rafael Videla, ordenó su arresto formal"
+    }
+   },
+   {
+    "subject": "Claude Vorilhon (Raël)",
+    "relation": "Se lo cita como uno de los contactados de la misma época que, como Sesma, decían recibir mensajes extraterrestres.",
+    "self_reference": false,
+    "evidence": {
+     "t": "03:01",
+     "quote": "George Adamski en Estados Unidos, Eugenio Siraguza en Italia y Cloud Borilhon en Francia"
+    }
+   }
+  ],
+  "doubts": "Nombres corregidos por la mala transcripción: «Luche» = Aluche; «San José de Balderas» = San José de Valderas; «Antonio Rivera» = Antonio Ribera; «Cloud Borilhon» = Claude Vorilhon; «Eugenio Siraguza» = Eugenio Siragusa; «Edelways» = Edelweiss; «grupo GPA» probablemente es el GEPA francés; «Ibosou» sería Ibozoo Uu; «Saliano» de «Auco» queda tal cual. Hay nombres dudosos: «Carlos Eduardo Jes/Jerezes» (puse Jerez), «Analerto Alcaraz», «Juan Martín Garciga», «el gallego Scarre y Brea» y «López Guerrero». El video se contradice con la condena (168 o 165 años) y con el tiempo que cumplió preso (unos seis o siete años). En el video la fecha de inicio es 1965 (las primeras llamadas), aunque el primer hito con fecha exacta es el aterrizaje de Aluche (6/2/1966). La categoría mezcla un engaño ufológico (curiosidad) con un caso de abusos (crimen).",
+  "status": "resuelto",
+  "status_note": "En 1993 condenaron a González Arenas por corrupción de menores, aunque la mayoría de los demás condenados fueron indultados; él salió en libertad condicional en 1997 y lo mataron en 1998.",
+  "mentioned_people": [
+   {
+    "name": "Francisco Franco",
+    "context": "dictador de España cuando surgió el fenómeno"
+   },
+   {
+    "name": "Jorge Rafael Videla",
+    "context": "firmó el decreto que ordenó arrestar al fundador de la clínica PICA"
+   },
+   {
+    "name": "George Adamski",
+    "context": "contactado estadounidense de la misma época"
+   },
+   {
+    "name": "Eugenio Siragusa",
+    "context": "contactado italiano de la misma época"
+   }
+  ]
+ }
+}

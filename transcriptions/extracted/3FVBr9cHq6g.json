@@ -1,0 +1,151 @@
+{
+ "meta": {
+  "video_id": "3FVBr9cHq6g",
+  "video_title": "Historias Innecesarias: CUEVAS y CLAUSTROFOBIA",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "c602fb3ffa7ab9b9",
+  "transcript_words": 2465,
+  "seconds": 24.8,
+  "cost_usd_list": null,
+  "input_tokens": 6079,
+  "output_tokens": 3160,
+  "extracted_at": "2026-11-26T20:25:58"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Tragedias y accidentes en la espeleología",
+  "category": "catastrofe",
+  "summary": "Un recorrido por los peligros de la espeleología a través de algunos de los incidentes más trágicos de la historia subterránea. Explora cómo la desorientación, las inundaciones repentinas y los pasajes estrechos dejaron atrapados a exploradores en diversas partes del mundo.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "03:28",
+    "quote": "hoy en historias innecesarias Vamos a repasar algunos de esos trágicos y desesperantes hechos"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "15:17",
+    "quote": "los restos de John permanecen atrapados en las profundidades hasta el día de hoy"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Cueva Nutty Putty",
+    "region": "Utah",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Sand Cave",
+    "region": "Kentucky",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Cuevas de Sterkfontein",
+    "region": "Gauteng",
+    "country": "Sudáfrica",
+    "main": false
+   },
+   {
+    "name": "Cueva de Nam Talu",
+    "region": "Surat Thani",
+    "country": "Tailandia",
+    "main": false
+   },
+   {
+    "name": "Cuevas de Mossdale",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Floyd Collins",
+    "role": "espeleólogo atrapado y fallecido en Sand Cave en 1925",
+    "evidence": {
+     "t": "03:28",
+     "quote": "una de las historias más antiguas de accidentes en Cuevas es la de Floyd Colin"
+    }
+   },
+   {
+    "name": "William Burke Miller",
+    "role": "periodista que entrevistó a Floyd Collins durante su rescate",
+    "evidence": {
+     "t": "05:32",
+     "quote": "Un periodista incluso pudo llegar hasta Floyd para entrevistarlo dato de color ese periodista William burg Miller ganó un premio pulitzer"
+    }
+   },
+   {
+    "name": "Peter Verhulsel",
+    "role": "buzo fallecido en las cuevas de Sterkfontein en 1984",
+    "evidence": {
+     "t": "06:34",
+     "quote": "le sucedió a peter ver husel en 1984 Peter de 29 años Fue a bucear a las Cuevas sterk fontain en Sudáfrica"
+    }
+   },
+   {
+    "name": "John Edward Jones",
+    "role": "espeleólogo atrapado y fallecido en la cueva Nutty Putty en 2009",
+    "evidence": {
+     "t": "12:15",
+     "quote": "el de John Edward Jones en la cueva NY Party"
+    }
+   },
+   {
+    "name": "Josh Jones",
+    "role": "hermano de John Edward Jones presente durante el accidente en Nutty Putty",
+    "evidence": {
+     "t": "12:15",
+     "quote": "John de 26 años estaba de vacaciones con su hermano Josh y otros nueve amigos"
+    }
+   },
+   {
+    "name": "Susie Motola",
+    "role": "primera rescatista en llegar hasta John Edward Jones en Nutty Putty",
+    "evidence": {
+     "t": "13:46",
+     "quote": "la primera rescatista en llegar fue suszy motola quien habló brevemente con John"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Premio Pulitzer a William Burke Miller por su entrevista a Floyd Collins (1926)",
+    "evidence": {
+     "t": "05:32",
+     "quote": "ese periodista William burg Miller ganó un premio pulitzer por esa entrevista"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Juicio a Lorena Bobbitt (1994)",
+    "relation": "Se lo compara con el frenesí y circo mediático que rodeó el rescate de Floyd Collins en 1925",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:32",
+     "quote": "recibían a los turistas como si del juicio a Lorena bobit se tratase"
+    }
+   }
+  ],
+  "doubts": "Nombres y topónimos corregidos del subtitulado automático: Floyd Colin por Floyd Collins, William burg Miller por William Burke Miller, Peter ver husel por Peter Verhulsel, NY Party / nuti puti por Nutty Putty, suszy motola por Susie Motola, cueva de Uta por Utah, y cueva de pogon y por bahía/cueva Poganica.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Lorena Bobbitt",
+    "context": "Mencionada como analogía del circo mediático y comercial montado alrededor de una tragedia"
+   }
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "meta": {
+  "video_id": "SX-SVrO3bMc",
+  "video_title": "Historias Innecesarias: Fernanda Aguirre -  Miguel Angel Lencina",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f7f98a0b6ca93b2b",
+  "transcript_words": 2526,
+  "seconds": 21.8,
+  "cost_usd_list": null,
+  "input_tokens": 6041,
+  "output_tokens": 2765,
+  "extracted_at": "2026-11-26T20:33:43"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Fernanda Aguirre",
+  "category": "crimen",
+  "summary": "En julio de 2004, la adolescente Fernanda Aguirre fue interceptada y desaparecida en San Benito, Entre Ríos, durante una salida transitoria del recluso y femicida Miguel Ángel Lencina. A pesar del pago de un rescate exigido mediante llamadas extorsivas, la joven nunca regresó y el principal sospechoso apareció muerto en su celda días después de su detención.",
+  "start": {
+   "value": "2004-07-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:34",
+    "quote": "así es como la tarde del domingo 25 de julio de 2004... el destino de la encina se cruzaría con el de su próxima víctima Fernanda Aguirre."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "14:25",
+    "quote": "la causa sigue abierta y se sigue buscando Fernanda pero no hay líneas de investigación y las hipótesis continúan siendo las mismas dos de siempre."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "San Benito",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Paraná",
+    "region": "Entre Ríos",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Fernanda Aguirre",
+    "role": "víctima de secuestro y desaparición",
+    "evidence": {
+     "t": "03:34",
+     "quote": "Fernanda tenía 13 años y había salido a buscar claveles... mientras volvía a su casa fue interceptada y atacada por la encina."
+    }
+   },
+   {
+    "name": "Miguel Ángel Lencina",
+    "role": "asesino condenado con salidas transitorias y principal sospechoso de la desaparición",
+    "evidence": {
+     "t": "03:03",
+     "quote": "la encina fue a inicios de 2004 con salidas transitorias de la cárcel para ser más precisos salidas socio familiares por cuatro días otorgadas por el juez Daniel malatesta."
+    }
+   },
+   {
+    "name": "Mirta Chávez",
+    "role": "esposa de Lencina y condenada por el secuestro extorsivo",
+    "evidence": {
+     "t": "11:20",
+     "quote": "finalmente emirta Chávez fue condenada en 2007 a 17 años de prisión por ser coautóra material del secuestro y responsable de la extorsión."
+    }
+   },
+   {
+    "name": "María Inés Cabrol",
+    "role": "madre de Fernanda Aguirre",
+    "evidence": {
+     "t": "04:04",
+     "quote": "sus padres María Inés y Julio junto a vecinos amigos y otros familiares comenzaron a buscarla por todos lados."
+    }
+   },
+   {
+    "name": "Julio Aguirre",
+    "role": "padre de Fernanda Aguirre",
+    "evidence": {
+     "t": "04:04",
+     "quote": "sus padres María Inés y Julio junto a vecinos amigos y otros familiares comenzaron a buscarla por todos lados."
+    }
+   },
+   {
+    "name": "Daniel Malatesta",
+    "role": "juez de ejecución que otorgó salidas transitorias a Miguel Ángel Lencina",
+    "evidence": {
+     "t": "03:03",
+     "quote": "salidas socio familiares por cuatro días otorgadas por el juez Daniel malatesta."
+    }
+   },
+   {
+    "name": "Mirta Acuña",
+    "role": "defensora oficial de Miguel Ángel Lencina",
+    "evidence": {
+     "t": "09:47",
+     "quote": "la hipótesis que entonces barajó la defensora oficial Mirta Acuña daba a entender que la se habría matado cumpliendo un pacto suicida."
+    }
+   },
+   {
+    "name": "Ramona Navarro",
+    "role": "propietaria de prostíbulo detenida en relación a la hipótesis de trata",
+    "evidence": {
+     "t": "13:55",
+     "quote": "en 2015 detuvieron en misiones a Ramón a Navarro de 65 años propietaria de un prostíbulo que estaría involucrada en la causa."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso Axel Blumberg (2004)",
+    "relation": "Citado como contexto del auge de secuestros extorsivos en Argentina en 2004 al momento del rapto de Fernanda.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:34",
+     "quote": "con solo decir que poco tiempo atrás habían ocurrido resonantes casos similares como el de Axel bloomberg o el de Cristian Gerard."
+    }
+   },
+   {
+    "subject": "Secuestro de Cristian Schaerer (2003)",
+    "relation": "Mencionado como antecedente de secuestros extorsivos resonantes que alarmaban al país en ese período.",
+    "self_reference": false,
+    "evidence": {
+     "t": "04:34",
+     "quote": "con solo decir que poco tiempo atrás habían ocurrido resonantes casos similares como el de Axel bloomberg o el de Cristian Gerard."
+    }
+   },
+   {
+    "subject": "Femicidios de María Dolores Domínguez y Pamela Trepán de Fischer (1994)",
+    "relation": "Crímenes previos cometidos por Miguel Ángel Lencina por los cuales había sido condenado a 20 años de prisión.",
+    "self_reference": false,
+    "evidence": {
+     "t": "00:30",
+     "quote": "en Febrero de 1994 estranguló a María Dolores Domínguez... días después aparece el 14 de febrero de ese mismo año... fue encontrado el cuerpo sin vida de Pamela trepan de Fisher."
+    }
+   }
+  ],
+  "doubts": "El audio deforma los apellidos: pronuncia 'María Inés cabrón' por María Inés Cabrol (madre de la víctima) y 'Cristian Gerard' en referencia al secuestro de Cristian Schaerer. Asimismo, 'Pamela trepan de Fisher' corresponde a Pamela Trepán de Fischer.",
+  "status": "en_curso",
+  "status_note": "La causa judicial sigue formalmente abierta e investigando el paradero de Fernanda Aguirre, cuyo cuerpo nunca fue hallado.",
+  "mentioned_people": []
+ }
+}

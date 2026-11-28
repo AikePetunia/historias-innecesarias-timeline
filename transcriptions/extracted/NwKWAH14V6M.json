@@ -1,0 +1,185 @@
+{
+ "meta": {
+  "video_id": "NwKWAH14V6M",
+  "video_title": "Historias Innecesarias: Gusano Menocchio - El HOMBRE de las MIL CARAS",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "15da0d43fc916790",
+  "transcript_words": 2147,
+  "seconds": 25.9,
+  "cost_usd_list": null,
+  "input_tokens": 5853,
+  "output_tokens": 3338,
+  "extracted_at": "2026-11-26T20:55:06"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Luis Raúl «Gusano» Menocchio: El hombre de las mil caras",
+  "category": "crimen",
+  "summary": "Hijo de una familia acaudalada de Misiones, Luis Menocchio construyó una fachada empresarial en Paraguay vinculada a negocios turbios y lavado de dinero. Tras cometer un doble homicidio y alterar quirúrgicamente su rostro para eludir la captura, continuó su raid delictivo en Argentina cometiendo resonantes asesinatos.",
+  "start": {
+   "value": "2004-08-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:06",
+    "quote": "Dicen que con el tiempo el gusano menokio se comenzó a poner un poco más violento y todo eso se vio reflejado el 16 de agosto del 2004."
+   }
+  },
+  "end": {
+   "value": "2013",
+   "precision": "año",
+   "evidence": {
+    "t": "08:13",
+    "quote": "En el 2013 le dieron una segunda cadena perpetua, esta vez por el asesinato de Manuel Roso y Néida Bartolomé."
+   }
+  },
+  "end_label": "segunda condena a prisión perpetua",
+  "places": [
+   {
+    "name": "San Lorenzo",
+    "region": "Central",
+    "country": "Paraguay",
+    "main": false
+   },
+   {
+    "name": "Itatí",
+    "region": "Corrientes",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Juan José Castelli",
+    "region": "Chaco",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Posadas",
+    "region": "Misiones",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Luis Raúl Menocchio",
+    "role": "asesino condenado y estafador",
+    "evidence": {
+     "t": "00:00",
+     "quote": "La historia de Luis el gusano Menokio, también conocido como el hombre de las 1 caras."
+    }
+   },
+   {
+    "name": "Eduardo Maciel",
+    "role": "dueño de pub y víctima de homicidio en Paraguay",
+    "evidence": {
+     "t": "03:06",
+     "quote": "Esa madrugada Luis se fue un pap llamado Puerto Madero en Paraguay y estaba tomando algo con el dueño del lugar, Eduardo Maciel."
+    }
+   },
+   {
+    "name": "Graciela Méndez",
+    "role": "empleada de pub y víctima de homicidio en Paraguay",
+    "evidence": {
+     "t": "03:36",
+     "quote": "Unas horas después, el gusano Eduardo y una empleada del PAP llamada Graciela Méndez... se subieron a la camioneta del gusano Menokio."
+    }
+   },
+   {
+    "name": "Claudio Nozzi",
+    "role": "cineasta, productor de televisión y víctima de homicidio",
+    "evidence": {
+     "t": "05:09",
+     "quote": "El cineasta y productor de televisión Claudio Nozi apareció baleado en el río Paraná, frente a la costa de Itatí en Corrientes."
+    }
+   },
+   {
+    "name": "Manuel Roseo",
+    "role": "terrateniente chaqueño y víctima de homicidio",
+    "evidence": {
+     "t": "06:41",
+     "quote": "Manuel Roso, de 75 años, un terrateniente de Castel y Chaco, y su cuñada Noelia Bartolomé, aparecieron muertos después de ser torturados."
+    }
+   },
+   {
+    "name": "Nélida Bartolomé",
+    "role": "cuñada de Manuel Roseo y víctima de homicidio",
+    "evidence": {
+     "t": "08:13",
+     "quote": "esta vez por el asesinato de Manuel Roso y Néida Bartolomé."
+    }
+   },
+   {
+    "name": "Sergio Berg",
+    "role": "administrador de estancia, sobreviviente y testigo clave",
+    "evidence": {
+     "t": "06:41",
+     "quote": "Pero el administrador de la estancia donde habían sido asesinados, Sergio Berg, que también fue torturado, se salvó de morir. Al recuperarse, identificó casi al instante a Luis el gusano Menokio"
+    }
+   },
+   {
+    "name": "Ernesto González",
+    "role": "abogado defensor de Luis Menocchio",
+    "evidence": {
+     "t": "08:44",
+     "quote": "Ernesto González fue abogado defensor del gusano Menokio y en el 2015 fue asesinado por otro cliente al que defendía mientras desayunaba en una confitería."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso de la estancia La Fidelidad y crimen de Manuel Roseo",
+    "relation": "Crimen cometido por Menocchio que desató un conflicto por tierras y herencia que involucró a funcionarios del gobierno chaqueño.",
+    "self_reference": true,
+    "evidence": {
+     "t": "09:14",
+     "quote": "Ese caso requiere otro video aparte y es mucho más complejo porque al día de hoy sigue bastante inconcluso."
+    }
+   },
+   {
+    "subject": "Asesinato del abogado Ernesto González (2015)",
+    "relation": "Abogado defensor de Menocchio que fue acribillado por otro cliente mientras desayunaba en una confitería de Corrientes.",
+    "self_reference": false,
+    "evidence": {
+     "t": "08:44",
+     "quote": "Ernesto González fue abogado defensor del gusano Menokio y en el 2015 fue asesinado por otro cliente al que defendía mientras desayunaba en una confitería."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente nombres de víctimas y lugares: Claudio Nozzi como 'Nozi' y 'Noosi'; Manuel Roseo como 'Roso'; Nélida Bartolomé como 'Noelia' y 'Néida'; Menocchio como 'Menokio'; Juan José Castelli como 'Castel y Chaco'.",
+  "status": "resuelto",
+  "status_note": "Menocchio fue sentenciado a prisión perpetua en Argentina en 2012 por el homicidio de Claudio Nozzi y a una segunda perpetua en 2013 por el crimen de Manuel Roseo y Nélida Bartolomé, mientras que el caso de Paraguay quedó sin juzgar.",
+  "mentioned_people": [
+   {
+    "name": "Ted Bundy",
+    "context": "mencionado como ejemplo de asesino famoso al inicio del video"
+   },
+   {
+    "name": "John Wayne Gacy",
+    "context": "mencionado como 'John Wengis, el payaso Pogo' al inicio del video"
+   },
+   {
+    "name": "Jeffrey Dahmer",
+    "context": "mencionado como asesino serial famoso al inicio del video"
+   },
+   {
+    "name": "Cayetano Santos Godino",
+    "context": "mencionado por su apodo 'el petiso orejudo' como ejemplo de asesino célebre nacional"
+   },
+   {
+    "name": "Carlos Robledo Puch",
+    "context": "mencionado como 'Robledo P' como ejemplo de criminal nacional conocido"
+   },
+   {
+    "name": "Nicolás Repetto",
+    "context": "conductor televisivo mencionado entre los famosos que asistían a las fiestas de Menocchio en Paraguay"
+   },
+   {
+    "name": "Reina Reech",
+    "context": "celebridad mencionada como invitada a las fiestas de Menocchio en Paraguay"
+   }
+  ]
+ }
+}

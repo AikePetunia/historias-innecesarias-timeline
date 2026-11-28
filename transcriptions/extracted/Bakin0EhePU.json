@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "video_id": "Bakin0EhePU",
+  "video_title": "El VERDADERO John Snow",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "15d99c016b767ccd",
+  "transcript_words": 773,
+  "seconds": 23.1,
+  "cost_usd_list": null,
+  "input_tokens": 3777,
+  "output_tokens": 2557,
+  "extracted_at": "2026-11-26T20:55:07"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El verdadero John Snow y el brote de cólera en Londres",
+  "category": "ciencia",
+  "summary": "En el siglo XIX, Londres sufría graves problemas de salubridad y recurrentes epidemias causadas por la contaminación del río Támesis. El médico John Snow desafió la teoría médica imperante de los miasmas al descubrir que el cólera se transmitía por el consumo de agua contaminada con desechos cloacales. Aunque su hallazgo fue inicialmente desestimado, sentó las bases de la epidemiología e impulsó la construcción de la red moderna de alcantarillado.",
+  "start": {
+   "value": "1850",
+   "precision": "decada",
+   "evidence": {
+    "t": "02:33",
+    "quote": "Su trabajo fue rechazado en la década de 1850, pero sus estrategias para detectar y tratar los brotes se siguen usando en la actualidad."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Londres",
+    "region": "Inglaterra",
+    "country": "Reino Unido",
+    "main": true
+   },
+   {
+    "name": "Broad Street (Soho)",
+    "region": "Londres",
+    "country": "Reino Unido",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "John Snow",
+    "role": "médico que identificó la transmisión del cólera a través del agua contaminada",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Y acá aparece John Snow, un médico que había estudiado el cólera en poblaciones mineras."
+    }
+   },
+   {
+    "name": "Joseph Bazalgette",
+    "role": "ingeniero a cargo del diseño y construcción del sistema de alcantarillado de Londres",
+    "evidence": {
+     "t": "03:04",
+     "quote": "Llamaron el ingeniero Joseph Basal Goethe o algo medio similar a ese nombre que durante años presentó proyectos y planes para un nuevo sistema."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El nombre del ingeniero Joseph Bazalgette aparece deformado por el audio y la transcripción como 'basal goethe'. El año puntual del brote en Broad Street (1854) no se explicita en el relato, ubicándolo de forma general en la década de 1850.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

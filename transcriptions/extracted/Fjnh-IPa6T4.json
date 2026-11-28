@@ -1,0 +1,101 @@
+{
+ "meta": {
+  "video_id": "Fjnh-IPa6T4",
+  "video_title": "Historias Innecesarias: La Huerfana",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "2eb4b2753f4a15e1",
+  "transcript_words": 1043,
+  "seconds": 22.4,
+  "cost_usd_list": null,
+  "input_tokens": 3865,
+  "output_tokens": 1178,
+  "extracted_at": "2026-11-26T21:55:27"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso de Barbora Škrlová",
+  "category": "crimen",
+  "summary": "Barbora Škrlová, una mujer adulta que se hacía pasar por menor, fue acogida y adoptada por Klára y Kateřina Mauerová. En la casa de las hermanas, dos hijos de Klára fueron encerrados y sometidos a torturas; el caso salió a la luz en 2007 y las tres mujeres fueron condenadas.",
+  "start": {
+   "value": "2007-05-10",
+   "precision": "dia",
+   "evidence": {
+    "t": "03:32",
+    "quote": "Un 10 de mayo de 2007 un vecino de las hermanas instaló un monitor."
+   }
+  },
+  "end": {
+   "value": "2012-02-11",
+   "precision": "dia",
+   "evidence": {
+    "t": "04:33",
+    "quote": "El 11 de febrero de 2012 por buen comportamiento se le fue concedido."
+   }
+  },
+  "end_label": "libertad condicional de Barbora Škrlová",
+  "places": [
+   {
+    "name": "República Checa",
+    "region": "",
+    "country": "República Checa",
+    "main": true
+   },
+   {
+    "name": "Noruega",
+    "region": "",
+    "country": "Noruega",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Barbora Škrlová",
+    "role": "adulta que se hizo pasar por menor, fue adoptada por las hermanas y condenada por su participación en los crímenes",
+    "evidence": {
+     "t": "04:33",
+     "quote": "Finalmente fue enjuiciada por sus crímenes."
+    }
+   },
+   {
+    "name": "Klára Mauerová",
+    "role": "madre de los niños y condenada por torturarlos",
+    "evidence": {
+     "t": "02:31",
+     "quote": "Clara comenzó a ver a sus hijos con odio y aceptó una idea de Barbora."
+    }
+   },
+   {
+    "name": "Kateřina Mauerová",
+    "role": "hermana de Klára y condenada por su participación en el caso",
+    "evidence": {
+     "t": "04:02",
+     "quote": "Clara y Katrina fueron llevadas a juicio."
+    }
+   },
+   {
+    "name": "Jakub Mauer",
+    "role": "hijo de Klára y víctima de los abusos",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Tuvo dos hijos, Jakub y Ondřej."
+    }
+   },
+   {
+    "name": "Ondřej Mauer",
+    "role": "hijo de Klára y víctima de los abusos",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Tuvo dos hijos, Jakub y Ondřej."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción no indica la localidad exacta donde ocurrieron los hechos ni permite determinar cuál de los dos hijos sobrevivió. Los nombres de los hijos podrían tener apellidos distintos, que no se mencionan.",
+  "status": "resuelto",
+  "status_note": "Las hermanas recibieron condenas de diez años y Barbora Škrlová de cinco; ella obtuvo la libertad condicional en 2012.",
+  "mentioned_people": []
+ }
+}

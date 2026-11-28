@@ -1,0 +1,32 @@
+---
+// Botón claro/oscuro. Sin elección guardada se sigue el tema del sistema (ver el script de Base.astro).
+// El ícono muestra el tema al que se cambia: sol en oscuro, luna en claro. Los estilos están en tokens.css.
+interface Props { class?: string }
+const { class: cls } = Astro.props;
+---
+<button type="button" class:list={["theme-toggle", cls]} data-theme-toggle aria-label="Cambiar entre tema claro y oscuro" title="Cambiar tema">
+  <svg class="t-moon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.500 8.500 0 1 0 10.500 10.500z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+  <svg class="t-sun" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.200" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 2.500v2.500M12 19v2.500M2.500 12H5M19 12h2.500M5.300 5.300 7 7M17 17l1.700 1.700M18.700 5.300 17 7M7 17l-1.700 1.700" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+</button>
+<script>
+  const root = document.documentElement, system = matchMedia("(prefers-color-scheme: dark)");
+  const isDark = () => (root.dataset.theme ? root.dataset.theme === "dark" : system.matches);
+  const sync = () => {
+    const label = isDark() ? "Cambiar a tema claro" : "Cambiar a tema oscuro";
+    document.querySelectorAll<HTMLElement>("[data-theme-toggle]").forEach((b) => { b.setAttribute("aria-label", label); b.title = label; });
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", isDark() ? "#010024" : "#FFFFFF");
+  };
+  document.querySelectorAll<HTMLElement>("[data-theme-toggle]").forEach((b) => b.addEventListener("click", () => {
+    b.classList.add("spun"); // el giro del ícono es solo al tocar, no al cargar la página
+    root.dataset.theme = isDark() ? "light" : "dark";
+    try { localStorage.setItem("hi-theme", root.dataset.theme); } catch { /* sin almacenamiento */ }
+    sync();
+  }));
+  system.addEventListener("change", sync);
+  // al volver con "atrás" la página puede venir de la caché con el tema anterior
+  addEventListener("pageshow", () => {
+    try { const t = localStorage.getItem("hi-theme"); if (t === "light" || t === "dark") root.dataset.theme = t; } catch { /* sin almacenamiento */ }
+    sync();
+  });
+  sync();
+</script>

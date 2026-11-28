@@ -1,0 +1,115 @@
+{
+ "meta": {
+  "video_id": "T_f2DBWunIU",
+  "video_title": "Historias Innecesarias - Payaso Pogo (John Wayne Gacy)",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "7ba6c5ebe6b1364f",
+  "transcript_words": 1472,
+  "seconds": 25.4,
+  "cost_usd_list": null,
+  "input_tokens": 4390,
+  "output_tokens": 1339,
+  "extracted_at": "2026-11-26T21:54:34"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "John Wayne Gacy, el payaso Pogo",
+  "category": "crimen",
+  "summary": "John Wayne Gacy llevó una vida pública de empresario, dirigente local y payaso Pogo mientras atacaba y asesinaba a jóvenes. La desaparición de un adolescente y el hallazgo de cuerpos en su casa llevaron a su arresto y condena.",
+  "start": {
+   "value": "1978-12",
+   "precision": "mes",
+   "evidence": {
+    "t": "03:01",
+    "quote": "En diciembre del 78 un grupo de vecinos visitó [...] para pedirle que haga algo con el olor espantoso que salía de su casa."
+   }
+  },
+  "end": {
+   "value": "1980-03-13",
+   "precision": "dia",
+   "evidence": {
+    "t": "06:03",
+    "quote": "El 13 de marzo de 1980 [...] culpable por el homicidio de 33 adolescentes."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Chicago",
+    "region": "Illinois",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Las Vegas",
+    "region": "Nevada",
+    "country": "Estados Unidos",
+    "main": false
+   },
+   {
+    "name": "Iowa",
+    "region": "Iowa",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "John Wayne Gacy",
+    "role": "asesino serial y autor de los crímenes",
+    "evidence": {
+     "t": "06:03",
+     "quote": "Culpable por el homicidio de 33 adolescentes."
+    }
+   },
+   {
+    "name": "Edward Lynch",
+    "role": "joven al que Gacy intentó atacar sexualmente y que logró escapar",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Llevó a Edward Lynch a su casa [...] el joven se negó y solo lo atacó con un cuchillo."
+    }
+   },
+   {
+    "name": "Donald Borges",
+    "role": "menor que denunció a Gacy por los abusos",
+    "evidence": {
+     "t": "01:30",
+     "quote": "Donald [...] le contó las cosas que él hizo hacer; luego lo denunció a la policía."
+    }
+   },
+   {
+    "name": "Marilyn Myers",
+    "role": "primera esposa de Gacy",
+    "evidence": {
+     "t": "00:30",
+     "quote": "Se casó con Marilyn Myers."
+    }
+   },
+   {
+    "name": "Carol Hoff",
+    "role": "pareja de Gacy durante su etapa como payaso Pogo",
+    "evidence": {
+     "t": "02:00",
+     "quote": "Comenzó a convivir con Carol Croft, una antigua compañera del colegio."
+    }
+   },
+   {
+    "name": "Robert Piest",
+    "role": "adolescente cuya desaparición condujo a la investigación contra Gacy",
+    "evidence": {
+     "t": "03:01",
+     "quote": "Su hijo [...] hacía dos días que no llegaba a casa [...] había quedado en encontrarse con Gacy."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "La transcripción deforma varios nombres. Se interpreta «Carol Croft» como Carol Hoff y el adolescente desaparecido como Robert Piest; se menciona a este último con audio muy deteriorado. El video atribuye a Gacy 33 homicidios y dice que recibió 12 penas de muerte y 21 cadenas perpetuas.",
+  "status": "resuelto",
+  "status_note": "Gacy fue declarado culpable en 1980 y condenado a muerte; el video presenta los homicidios como esclarecidos.",
+  "mentioned_people": []
+ }
+}

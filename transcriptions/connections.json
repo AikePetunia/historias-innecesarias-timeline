@@ -1,0 +1,62 @@
+[
+ {
+  "a": "AEwM1LcVoB4",
+  "b": "SvoIFswooKA",
+  "kind": "persona",
+  "title": "el mismo juez",
+  "origin": "dicha",
+  "why": "Carlos Villafuerte Ruso fue el juez de la masacre de Ramallo y también de la causa por la muerte de Carlos Menem Jr, cuatro años antes.",
+  "evidence": [
+   {
+    "in": "AEwM1LcVoB4",
+    "quote": "El juez del caso, que también estaba fuera del banco, era Carlos Villafuerte Ruso. […] También fue el juez de esa causa, ocurrida en 1995."
+   }
+  ]
+ },
+ {
+  "a": "AEwM1LcVoB4",
+  "b": "6d29U4Ekrog",
+  "kind": "consecuencia",
+  "title": "Ramallo cambió cómo actúa la policía",
+  "origin": "dicha",
+  "why": "Después de que la policía matara a rehenes en Ramallo, la toma de rehenes de 2000 se manejó con otra prioridad: la orden fue que todos salieran con vida.",
+  "evidence": [
+   {
+    "in": "6d29U4Ekrog",
+    "quote": "La orden de Carlos Ruckauf, quien era el gobernador de Buenos Aires en ese entonces, era que todos salgan con vida. […] Meses antes de este hecho había ocurrido la masacre de Ramallo y es muy probable que a raíz de eso hayan cambiado la manera de afrontar estas situaciones."
+   }
+  ]
+ },
+ {
+  "a": "AEwM1LcVoB4",
+  "b": "WpYFuuj64hw",
+  "kind": "consecuencia",
+  "title": "el protocolo que aprovechó el robo",
+  "origin": "dicha",
+  "why": "Después de Ramallo, el protocolo pasó a priorizar la vida de los rehenes: la policía no entra hasta poder garantizar que nadie salga herido. La banda del Banco Río simuló una toma de rehenes justamente para ganar ese tiempo y escapar por un túnel.",
+  "evidence": [
+   {
+    "in": "AEwM1LcVoB4",
+    "quote": "Desde ese día se cambiaron todos los protocolos ante una toma de rehenes. […] Fernando Araujo, el líder del robo al Banco Río de Acassuso, dijo en una entrevista que sin ese desgraciado suceso no hubiésemos podido planear el asalto tal cual fue."
+   },
+   {
+    "in": "WpYFuuj64hw",
+    "quote": "La policía no ingresa hasta no saber que de un solo golpe pueden garantizar la seguridad de todos los rehenes. […] Desde ese día, por obvias razones, los procedimientos en tomas de rehenes se comenzaron a hacer de manera muy distinta."
+   }
+  ]
+ },
+ {
+  "a": "iyiz5uATsNA",
+  "b": "MC2OD3rUF3g",
+  "kind": "contexto",
+  "title": "1996, la Argentina de Hollywood",
+  "origin": "dicha",
+  "why": "Dos rodajes de Hollywood en Argentina con ocho meses de diferencia, con Menem como presidente. Madonna negoció el balcón de la Casa Rosada entre pintadas de «Fuera Madonna»; Brad Pitt llegó a Mendoza porque China había hecho echar la filmación de la India.",
+  "evidence": [
+   {
+    "in": "MC2OD3rUF3g",
+    "quote": "Gobernaba Carlos Menem, un peso valía un dólar y en enero de ese mismo año Madonna había aterrizado en Buenos Aires para filmar Evita. […] Ocho meses después llegaba otra estrella. Y esta vez no iba a ir a Buenos Aires, sino a un pueblo de alta montaña."
+   }
+  ]
+ }
+]

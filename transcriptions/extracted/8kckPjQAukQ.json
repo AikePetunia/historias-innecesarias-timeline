@@ -1,0 +1,147 @@
+{
+ "meta": {
+  "video_id": "8kckPjQAukQ",
+  "video_title": "Historias Innecesarias: El robo de Eliana Garelli",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "6b057c649670f295",
+  "transcript_words": 2620,
+  "seconds": 24.9,
+  "cost_usd_list": null,
+  "input_tokens": 6081,
+  "output_tokens": 2958,
+  "extracted_at": "2026-11-26T20:43:30"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El robo de Eliana Garelli",
+  "category": "crimen",
+  "summary": "En abril de 1993, una mujer disfrazada de médica robó a una beba recién nacida del Hospital Santojanni. El caso conmovió a los medios argentinos y movilizó una intensa búsqueda que culminó doce días después con el hallazgo de la niña y el suicidio de la secuestradora.",
+  "start": {
+   "value": "1993-04-25",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:01",
+    "quote": "25 de abril de 1993 elsa gladis morel casada con tomás garelli estaba en el hospital santojanni a punto de dar a luz a su hija eliana."
+   }
+  },
+  "end": {
+   "value": "1993-05-08",
+   "precision": "dia",
+   "evidence": {
+    "t": "08:17",
+    "quote": "al día siguiente dos patrulleros llegaron a la dirección que fabián había dado una casa de dos plantas obviamente con una orden."
+   }
+  },
+  "end_label": "rescate de la beba",
+  "places": [
+   {
+    "name": "Hospital Santojanni",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Bella Vista",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ingeniero Budge",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Eliana Garelli",
+    "role": "víctima, beba recién nacida secuestrada en el hospital",
+    "evidence": {
+     "t": "01:01",
+     "quote": "elsa gladis morel casada con tomás garelli estaba en el hospital santojanni a punto de dar a luz a su hija eliana."
+    }
+   },
+   {
+    "name": "Gladys Morel",
+    "role": "madre de la beba secuestrada",
+    "evidence": {
+     "t": "01:01",
+     "quote": "ocho horas del nacimiento se acercó una médica neonatóloga y le dijo a gladis que tenía que llevarse a liana para hacerlo unos estudios."
+    }
+   },
+   {
+    "name": "Tomás Garelli",
+    "role": "padre de la beba secuestrada",
+    "evidence": {
+     "t": "01:01",
+     "quote": "elsa gladis morel casada con tomás garelli estaba en el hospital santojanni."
+    }
+   },
+   {
+    "name": "María Rosa del Valle Díaz",
+    "role": "secuestradora de la beba que simuló un embarazo y se quitó la vida durante el allanamiento",
+    "evidence": {
+     "t": "02:36",
+     "quote": "había otra mujer llamada maría rosa del valle díaz que estaba a punto de cambiar el rumbo de su vida."
+    }
+   },
+   {
+    "name": "Horacio Bonis",
+    "role": "pareja de la secuestradora, engañado con el falso embarazo",
+    "evidence": {
+     "t": "03:06",
+     "quote": "a los años maría conocí a horacio bonis con quien se puso en pareja y a quien decidió ocultar le su decisión de ligarse las trompas."
+    }
+   },
+   {
+    "name": "Lidia Welter",
+    "role": "mujer detenida por error tras ser señalada erróneamente en una rueda de reconocimiento",
+    "evidence": {
+     "t": "06:44",
+     "quote": "esa denuncia llevó a detener a lidia welter a quien tres de cinco testigos lograron reconocer."
+    }
+   },
+   {
+    "name": "Bernardo Neustadt",
+    "role": "periodista y conductor televisivo que ofreció una recompensa en vivo por datos de la beba",
+    "evidence": {
+     "t": "06:14",
+     "quote": "incluso bernardo neustad o ofrecía en vivo una recompensa de 15 mil dólares por cualquier información que pueda dar con el paradero de liana."
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Apropiación de menores durante la última dictadura militar argentina",
+    "relation": "Señala el trasfondo social de psicosis y temor colectivo ante el robo sistemático de bebés en el país.",
+    "self_reference": false,
+    "evidence": {
+     "t": "05:10",
+     "quote": "recordemos que argentina venía de épocas muy oscuras y nefastas donde el robo de bebés era moneda corriente."
+    }
+   },
+   {
+    "subject": "Robo de un niño en el Hospital Santojanni (1987)",
+    "relation": "Antecedente previo de sustracción de un menor ocurrido en la misma institución de salud.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:02",
+     "quote": "incluso en 1987 también se robaron a un niño."
+    }
+   }
+  ],
+  "doubts": "El juez a cargo es transcripto como 'caravati', posiblemente una deformación por el juez Roberto Caravita. El joven que denunció el paradero de la beba es referido únicamente como 'Fabián'.",
+  "status": "resuelto",
+  "status_note": "La beba fue recuperada con vida doce días después del secuestro y la responsable material se quitó la vida antes de ser detenida.",
+  "mentioned_people": [
+   {
+    "name": "Fanny Mandelbaum",
+    "context": "periodista que entrevistó a Gladys Morel en 2019"
+   }
+  ]
+ }
+}

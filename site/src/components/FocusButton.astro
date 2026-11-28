@@ -1,0 +1,9 @@
+---
+// "Vista completa": deja solo el dibujo en pantalla (sin menú, encabezado ni botón del canal).
+import "../styles/stage.css";
+---
+<button type="button" class="focus-btn" data-focus aria-pressed="false" title="Vista completa">
+  <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path class="in" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/><path class="out" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg>
+  <span class="focus-label">Vista completa</span>
+</button>
+<script>import "../scripts/focus.ts";</script>

@@ -1,0 +1,230 @@
+{
+ "meta": {
+  "video_id": "VO-EjujtenM",
+  "video_title": "Historias Innecesarias: Caso Candela Sol Rodriguez",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "262d29fcf83fc1c5",
+  "transcript_words": 4790,
+  "seconds": 28.7,
+  "cost_usd_list": null,
+  "input_tokens": 9008,
+  "output_tokens": 4151,
+  "extracted_at": "2026-11-26T20:23:58"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Candela Sol Rodríguez",
+  "category": "crimen",
+  "summary": "En agosto de 2011, la niña de 11 años Candela Sol Rodríguez fue secuestrada en Villa Tesei y hallada asesinada nueve días después, desatando una masiva cobertura mediática. La investigación judicial estuvo plagada de irregularidades, nulidades y sospechas de complicidad policial. Tras un primer juicio en 2017 que dictó condenas a los coautores, un segundo debate oral en 2024 absolvió a los señalados como instigadores del crimen.",
+  "start": {
+   "value": "2011-08-22",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:30",
+    "quote": "era un 22 de agosto como cualquier otro a las 3:30 de la tarde a plena luz del día y a la vista de todos Candela desapareció"
+   }
+  },
+  "end": {
+   "value": "2024-05-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "27:23",
+    "quote": "el 30 de mayo la Corte Suprema dejó firme la condena de cadena perpetua Leonardo Jara cuya defensa había presentado un recurso para anular la sentencia"
+   }
+  },
+  "end_label": "fallo de la Corte Suprema",
+  "places": [
+   {
+    "name": "Villa Tesei, Hurlingham",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Morón",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Ituzaingó",
+    "region": "Buenos Aires",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Candela Sol Rodríguez",
+    "role": "víctima de secuestro y homicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "el caso de desaparición y posterior asesinato de Candela sol Rodríguez fue sin lugar a dudas uno de los hechos policiales más conmociones"
+    }
+   },
+   {
+    "name": "Carola Labrador",
+    "role": "madre de la víctima",
+    "evidence": {
+     "t": "01:30",
+     "quote": "Carola Labrador hizo la denuncia esa misma tarde en la comisaría segunda a partir de ese entonces la noticia de que había una nena posible secuestrada"
+    }
+   },
+   {
+    "name": "Alfredo Rodríguez",
+    "role": "padre de la víctima",
+    "evidence": {
+     "t": "05:03",
+     "quote": "El padre de Candela Alfredo Rodríguez en ese momento Estaba preso Desde hacía más de un año por un caso de piratería del asalto"
+    }
+   },
+   {
+    "name": "Hugo Elvio Bermúdez",
+    "role": "coautor condenado a prisión perpetua",
+    "evidence": {
+     "t": "20:16",
+     "quote": "la justicia de Morón dictó la prisión perpetua para Bermúdez y Jara y 4 años de prisión para Gómez a los primeros dos se lo condenó como coautores"
+    }
+   },
+   {
+    "name": "Leonardo Daniel Jara",
+    "role": "coautor condenado a prisión perpetua",
+    "evidence": {
+     "t": "20:46",
+     "quote": "condenar a Leonardo Daniel Jara a la pena de prisión perpetua accesorias legales y costas"
+    }
+   },
+   {
+    "name": "Fabián Gómez",
+    "role": "partícipe secundario condenado a 4 años de prisión",
+    "evidence": {
+     "t": "20:16",
+     "quote": "la justicia de Morón dictó la prisión perpetua para Bermúdez y Jara y 4 años de prisión para Gómez"
+    }
+   },
+   {
+    "name": "Gladis Cabrera",
+    "role": "dueña de la vivienda donde hallaron rastros de ADN de la víctima",
+    "evidence": {
+     "t": "12:02",
+     "quote": "La dueña de esa vivienda era una masajista y depiladora llamada Gladis Cabrera que fue detenida 5 días después"
+    }
+   },
+   {
+    "name": "Néstor Altamirano",
+    "role": "carpintero detenido y posteriormente absuelto",
+    "evidence": {
+     "t": "13:03",
+     "quote": "Los primeros detenidos fueron Néstor Altamirano un carpintero vinculado a Cabrera"
+    }
+   },
+   {
+    "name": "Héctor Horacio Moreira",
+    "role": "informante policial imputado y absuelto en el segundo juicio",
+    "evidence": {
+     "t": "25:52",
+     "quote": "pronunciar Benedicto absolutorio respecto de Sergio Fabián chazarreta Héctor Horacio Moreira y Miguel Ángel villalva"
+    }
+   },
+   {
+    "name": "Sergio Fabián Chazarreta",
+    "role": "policía bonaerense imputado y absuelto en el segundo juicio",
+    "evidence": {
+     "t": "25:52",
+     "quote": "pronunciar Benedicto absolutorio respecto de Sergio Fabián chazarreta Héctor Horacio Moreira y Miguel Ángel villalva"
+    }
+   },
+   {
+    "name": "Miguel Ángel Villalba",
+    "role": "acusado como autor intelectual y absuelto en el segundo juicio",
+    "evidence": {
+     "t": "22:20",
+     "quote": "mameluco villalba quien había querido ser intendente en 2010 llegó al juicio Ya estando preso sobre él pesaba una condena previa de 27 años"
+    }
+   },
+   {
+    "name": "Roberto Aníbal",
+    "role": "testigo protegido fallecido en una explosión en 2013",
+    "evidence": {
+     "t": "17:40",
+     "quote": "Roberto Aníbal había sufrido gravísimas quemaduras en el 80% de su cuerpo los vecinos denuncian que justo anoche no había custodia policial lo más extraño era que se trataba de un testigo"
+    }
+   },
+   {
+    "name": "Mario Ferrario",
+    "role": "fiscal de la causa que llevó los casos a juicio",
+    "evidence": {
+     "t": "18:43",
+     "quote": "en 2014 El fiscal ferrario pidió la elevación a juicio oral considerando que había pruebas suficientes para acusar formalmente a Bermúdez Jara Gómez"
+    }
+   },
+   {
+    "name": "Marcelo Tavolaro",
+    "role": "primer fiscal del caso apartado tras la nulidad",
+    "evidence": {
+     "t": "16:08",
+     "quote": "además se solicitaba la investigación del fiscal que había instruido la causa hasta ese momento Marcelo tavolaro"
+    }
+   },
+   {
+    "name": "Alfredo Meade",
+    "role": "primer juez de garantías del caso apartado de la causa",
+    "evidence": {
+     "t": "16:08",
+     "quote": "Con todos los detenidos liberados y el apartamiento del juez de la causa el hasta entonces juez de garantías Alfredo meade se instaló la sensación de que todo había sido en vano"
+    }
+   },
+   {
+    "name": "Federico Nieva Woodgate",
+    "role": "fiscal general de Morón sometido a jury de enjuiciamiento",
+    "evidence": {
+     "t": "17:09",
+     "quote": "e iniciar un juuri de enjuiciamiento para el juez meade el fiscal tavolaro y al fiscal general de Morón Federico nieva woodgate"
+    }
+   },
+   {
+    "name": "Alberto Espíndola",
+    "role": "detenido inicial cuya declaración involucró a otros sospechosos",
+    "evidence": {
+     "t": "13:03",
+     "quote": "y El albañil Alberto espíndola este último al declarar apuntó un verdulero de nombre Fabián Gómez y a un fletero llamado Guillermo López"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [
+   {
+    "subject": "Caso de la cocaína adulterada con carfentanilo (2022)",
+    "relation": "Causa penal paralela en la que Miguel Ángel 'Mameluco' Villalba fue procesado por la intoxicación y muerte de 24 personas en Buenos Aires.",
+    "self_reference": false,
+    "evidence": {
+     "t": "22:50",
+     "quote": "todo ocurrió en febrero de 2022 cuando 24 personas murieron por consumir droga que contenía carfentanilo un opioide aún más fuerte que el fentanilo y la heroína"
+    }
+   }
+  ],
+  "doubts": "",
+  "status": "resuelto",
+  "status_note": "Hugo Bermúdez y Leonardo Jara recibieron condenas a prisión perpetua confirmadas por la Corte Suprema, aunque los acusados de instigar el secuestro fueron absueltos en 2024.",
+  "mentioned_people": [
+   {
+    "name": "Daniel Scioli",
+    "context": "gobernador bonaerense presente en el hallazgo del cuerpo"
+   },
+   {
+    "name": "Ricardo Casal",
+    "context": "ministro de Justicia y Seguridad bonaerense al momento del hecho"
+   },
+   {
+    "name": "Aníbal Fernández",
+    "context": "jefe de Gabinete de Ministros de la Nación en 2011"
+   },
+   {
+    "name": "María Alejandra Romagnoli",
+    "context": "tía de Candela que había sido víctima de un secuestro extorsivo previo"
+   }
+  ]
+ }
+}

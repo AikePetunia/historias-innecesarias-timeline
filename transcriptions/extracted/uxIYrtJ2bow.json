@@ -1,0 +1,141 @@
+{
+ "meta": {
+  "video_id": "uxIYrtJ2bow",
+  "video_title": "Historias Innecesarias: Caso Paula Toledo",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "1ad11782a2a455dd",
+  "transcript_words": 2019,
+  "seconds": 29.7,
+  "cost_usd_list": null,
+  "input_tokens": 5469,
+  "output_tokens": 3757,
+  "extracted_at": "2026-11-26T20:36:35"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Caso Paula Toledo",
+  "category": "crimen",
+  "summary": "En octubre de 2003, una joven mendocina de 19 años fue engañada por un conocido y llevada a una casa abandonada donde fue abusada sexualmente y asesinada. Una cadena de graves negligencias policiales y judiciales destruyó pruebas clave y demoró casi dos décadas en conseguir una única condena.",
+  "start": {
+   "value": "2003-10-30",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:33",
+    "quote": "Jueves 30 de octubre de 2003 por la noche, El Sosneado, Mendoza, Silvia Noelia Paula Toledo, de 19 años, se encontraba en su casa."
+   }
+  },
+  "end": {
+   "value": "2021-02",
+   "precision": "mes",
+   "evidence": {
+    "t": "11:57",
+    "quote": "El juicio terminó recién en febrero de 2021 y más de 70 personas brindaron declaración testimonial."
+   }
+  },
+  "end_label": "condena a Marcos Graín",
+  "places": [
+   {
+    "name": "San Rafael",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Barrio El Sosneado",
+    "region": "Mendoza",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Silvia Noelia Paula Toledo",
+    "role": "víctima de abuso sexual y homicidio",
+    "evidence": {
+     "t": "00:33",
+     "quote": "Silvia Noelia Paula Toledo, de 19 años, se encontraba en su casa preparando unos trabajos prácticos para el colegio."
+    }
+   },
+   {
+    "name": "Marcos Federico Graín Osorio",
+    "role": "entregador de la víctima y único condenado como partícipe necesario",
+    "evidence": {
+     "t": "12:27",
+     "quote": "resolvió condenar a Marcos Graín a 11 años de prisión por haber sido partícipe necesario del delito de abuso sexual con acceso carnal agravado"
+    }
+   },
+   {
+    "name": "Víctor David Echegaray",
+    "role": "imputado absuelto por el beneficio de la duda",
+    "evidence": {
+     "t": "01:35",
+     "quote": "dejando a Paula sola con al menos unos cuatro hombres: Víctor David Echegaray, su hermano Alejandro Matías Echegaray, Andrés Rubén Maravilla e Iván Andrés Gauna."
+    }
+   },
+   {
+    "name": "Alejandro Matías Echegaray",
+    "role": "imputado absuelto por el beneficio de la duda",
+    "evidence": {
+     "t": "01:35",
+     "quote": "dejando a Paula sola con al menos unos cuatro hombres: Víctor David Echegaray, su hermano Alejandro Matías Echegaray, Andrés Rubén Maravilla e Iván Andrés Gauna."
+    }
+   },
+   {
+    "name": "Andrés Rubén Maravilla",
+    "role": "imputado sobreseído de culpa y cargo",
+    "evidence": {
+     "t": "06:50",
+     "quote": "sobreseyeron a Maravilla de culpa y cargo y absolvieron al resto de los acusados por el beneficio de la duda."
+    }
+   },
+   {
+    "name": "Iván Andrés Gauna",
+    "role": "imputado absuelto por el beneficio de la duda",
+    "evidence": {
+     "t": "01:35",
+     "quote": "dejando a Paula sola con al menos unos cuatro hombres: Víctor David Echegaray, su hermano Alejandro Matías Echegaray, Andrés Rubén Maravilla e Iván Andrés Gauna."
+    }
+   },
+   {
+    "name": "Francisco Talío",
+    "role": "médico forense que lavó el cuerpo y recolectó indebidamente las muestras",
+    "evidence": {
+     "t": "04:44",
+     "quote": "El doctor a cargo de la autopsia, Francisco Talío, no solo recolectó muy pocas muestras, sino que además lavó el cadáver antes de recolectar esas muestras."
+    }
+   },
+   {
+    "name": "Nuri Ribotta",
+    "role": "madre de Paula Toledo e impulsora de los reclamos de justicia",
+    "evidence": {
+     "t": "09:56",
+     "quote": "todas encabezadas por Nuri Ribotta, la madre de Paula, quien desde 2003 lucha incansablemente por conseguir justicia."
+    }
+   },
+   {
+    "name": "Norberto Jamsech",
+    "role": "fiscal del segundo juicio",
+    "evidence": {
+     "t": "09:24",
+     "quote": "El fiscal Norberto Jamsech, a pesar de haber admitido que Graín había sido el entregador de Paula, ni siquiera pidió una pena para Graín"
+    }
+   },
+   {
+    "name": "Pablo Peñasco",
+    "role": "fiscal del tercer juicio",
+    "evidence": {
+     "t": "10:57",
+     "quote": "el fiscal Pablo Peñasco había solicitado una pena de 25 años para Graín, es decir cadena perpetua, al considerarlo partícipe necesario"
+    }
+   }
+  ],
+  "facts": [],
+  "references": [],
+  "doubts": "El apellido del abogado querellante de la familia Toledo se corta como 'Guillermo y' en la transcripción automática (se trata de Guillermo Rubio, omitido en people). El nombre de la madre de la víctima figura como 'Nuri' y luego 'Nuni' en el subtítulo.",
+  "status": "resuelto",
+  "status_note": "En febrero de 2021 Marcos Graín fue condenado a 11 años de prisión como partícipe necesario, aunque los presuntos autores materiales quedaron absueltos definitivamente en juicios anteriores.",
+  "mentioned_people": []
+ }
+}

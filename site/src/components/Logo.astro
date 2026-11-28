@@ -1,0 +1,11 @@
+---
+// Logo del canal. Van las dos versiones y el CSS (tokens.css) muestra la que corresponde al tema:
+// en claro, "Innecesarias" pasa de blanco a azul noche para que se lea.
+interface Props { height?: number; alt?: string }
+const { height = 30, alt = "Historias Innecesarias" } = Astro.props;
+const width = Math.round(height * 890 / 298);
+---
+<span class="marca">
+  <img class="m-claro" src="/marca/logo-claro.avif" alt={alt} width={width} height={height} />
+  <img class="m-oscuro" src="/marca/logo.avif" alt={alt} width={width} height={height} />
+</span>

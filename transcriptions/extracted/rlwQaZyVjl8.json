@@ -1,0 +1,163 @@
+{
+ "meta": {
+  "video_id": "rlwQaZyVjl8",
+  "video_title": "Historias Innecesarias: El Ingeniero Santos",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b550a13651d4376c",
+  "transcript_words": 2907,
+  "seconds": 22.3,
+  "cost_usd_list": null,
+  "input_tokens": 6465,
+  "output_tokens": 2907,
+  "extracted_at": "2026-11-26T20:30:35"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El caso del ingeniero Santos",
+  "category": "crimen",
+  "summary": "En 1990, tras sufrir el robo del pasacasete de su auto en Villa Devoto, el ingeniero Horacio Santos persiguió a los dos asaltantes y los mató a tiros dentro de su vehículo. El hecho conmovió a la sociedad argentina e inauguró un intenso debate público y judicial sobre la legítima defensa y la justicia por mano propia.",
+  "start": {
+   "value": "1990-06-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:31",
+    "quote": "Sábado 16 de junio de 1990, víspera del Día del Padre en Argentina y faltaban tan solo unos minutos para el mediodía."
+   }
+  },
+  "end": {
+   "value": "1995",
+   "precision": "año",
+   "evidence": {
+    "t": "10:48",
+    "quote": "Ahí lo condenaron a 12 años de prisión por el homicidio simple reiterado de Aguirre y González. El abogado del ingeniero apeló el fallo y un año después consiguió que la cámara del crimen la revocara."
+   }
+  },
+  "end_label": "fallo judicial",
+  "places": [
+   {
+    "name": "Villa Devoto",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Villa del Parque",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Horacio Aníbal Santos",
+    "role": "ingeniero químico que persiguió y mató a los dos ladrones de su pasacasete",
+    "evidence": {
+     "t": "01:01",
+     "quote": "El ingeniero Horacio Aníbal Santos había matado a dos delincuentes."
+    }
+   },
+   {
+    "name": "Norma López",
+    "role": "esposa de Horacio Santos que lo acompañaba en el auto durante la persecución",
+    "evidence": {
+     "t": "14:57",
+     "quote": "La esposa del ingeniero, Norma López, dijo por aquellos días: tanto mi marido como yo estábamos preocupados por los robos."
+    }
+   },
+   {
+    "name": "Osvaldo Aguirre",
+    "role": "uno de los ladrones del pasacasete asesinado por Santos",
+    "evidence": {
+     "t": "02:35",
+     "quote": "En el otro coche estaba Osvaldo Aguirre de 29 años, a quien por el tamaño de sus orejas le decían el Topo."
+    }
+   },
+   {
+    "name": "Carlos González",
+    "role": "uno de los ladrones del pasacasete asesinado por Santos",
+    "evidence": {
+     "t": "03:05",
+     "quote": "Conoció a Carlos González a quien le decían el Pollo; a sus 31 años se encargaba de la carga y la descarga de la carne."
+    }
+   },
+   {
+    "name": "Luis Cevasco",
+    "role": "juez de instrucción inicial que ordenó la detención y pericias de Santos",
+    "evidence": {
+     "t": "06:08",
+     "quote": "El 21 de junio de ese mismo año, a cinco días del ataque, el juez de instrucción Luis Cevasco ordenó la detención de Santos."
+    }
+   },
+   {
+    "name": "Julio Sagasta",
+    "role": "juez que sobreseyó a Santos antes de que la Cámara revocara la resolución",
+    "evidence": {
+     "t": "07:43",
+     "quote": "El caso de ingeniero pasó a manos del juez Julio Sagasta quien se encargó de sobreseer a Santos."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "serie",
+    "value": "Sin condena",
+    "evidence": {
+     "t": "10:17",
+     "quote": "El caso fue reconstruido en el ciclo televisivo Sin condena, programa que recreaba semanalmente casos policiales resonantes de la historia argentina."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Cárcel de Caseros",
+    "relation": "Prisión donde estuvo alojado el ingeniero Santos durante su primera semana de detención tras el tiroteo.",
+    "self_reference": true,
+    "evidence": {
+     "t": "05:08",
+     "quote": "Estuvo una semana encerrado en la cárcel de Caseros, lugar del cual sí hay un video en este canal."
+    }
+   },
+   {
+    "subject": "Caso de Daniel Oyarzún (el carnicero de Zárate)",
+    "relation": "Caso contemporáneo de justicia por mano propia y jurados populares comparado con la controversia de Santos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:26",
+     "quote": "La decisión de encontrar culpables o inocentes recae sobre los juicios por jurados, tal cual pasó con el carnicero de Zárate Daniel Oyarzún."
+    }
+   },
+   {
+    "subject": "Caso del médico Lino Villar Cataldo",
+    "relation": "Caso posterior de legítima defensa juzgado por jurados populares, citado en paralelo a los debates sobre el caso Santos.",
+    "self_reference": false,
+    "evidence": {
+     "t": "14:26",
+     "quote": "La decisión de encontrar culpables o inocentes recae sobre los juicios por jurados, tal cual pasó con el carnicero de Zárate Daniel Oyarzún y el médico de San Martín Lino Villar Cataldo."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente 'Lino bizaarcataldo' por el médico Lino Villar Cataldo.",
+  "status": "resuelto",
+  "status_note": "Santos fue finalmente condenado por la Cámara del Crimen a tres años de prisión en suspenso bajo la carátula de exceso en la legítima defensa.",
+  "mentioned_people": [
+   {
+    "name": "Carlos Salvador Bilardo",
+    "context": "Director técnico de la selección argentina de fútbol durante el Mundial Italia 90, en momentos en que ocurrió el hecho."
+   },
+   {
+    "name": "Luis Luque",
+    "context": "Actor que interpretó al ingeniero Santos en el unitario televisivo Sin condena."
+   },
+   {
+    "name": "Carlos Menem",
+    "context": "Presidente de la Nación en ese momento, quien opinó públicamente respaldando la reacción de Santos."
+   },
+   {
+    "name": "Bernardo Neustadt",
+    "context": "Periodista y conductor televisivo que dedicó emisiones a defender la justicia por mano propia tras el caso."
+   }
+  ]
+ }
+}

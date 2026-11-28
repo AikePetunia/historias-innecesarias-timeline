@@ -1,0 +1,78 @@
+{
+ "meta": {
+  "video_id": "MKJqm1aWIm0",
+  "video_title": "El negocio de la muerte",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "f739de044197ef30",
+  "transcript_words": 3015,
+  "seconds": 18.7,
+  "cost_usd_list": null,
+  "input_tokens": 6514,
+  "output_tokens": 1945,
+  "extracted_at": "2026-11-26T20:52:40"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "El negocio de la muerte",
+  "category": "cultura",
+  "summary": "Un análisis crítico sobre los costos económicos y los ritos que rodean a la industria funeraria. El video repasa la historia de los velatorios y el embalsamamiento, desglosa los gastos que afrontan las familias ante una pérdida y explora alternativas ecológicas más accesibles.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "vamos a hablar sobre la muerte o mejor dicho sobre el negocio que hay atrás de una muerte"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:00",
+    "quote": "vamos a hablar sobre la muerte o mejor dicho sobre el negocio que hay atrás de una muerte"
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Argentina",
+    "region": "",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Cementerio de la Recoleta",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [],
+  "facts": [
+   {
+    "type": "pelicula",
+    "value": "Avatar (2009)",
+    "evidence": {
+     "t": "12:18",
+     "quote": "incluso uno de sus ataúdes apareció en la película 'avatar'"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Abraham Lincoln",
+    "context": "presidente estadounidense cuyo cadáver embalsamado recorrió el país tras su asesinato en 1865"
+   },
+   {
+    "name": "Mirtha Legrand",
+    "context": "presentadora de televisión argentina nombrada como chiste al publicitar un juego de mesa"
+   }
+  ]
+ }
+}

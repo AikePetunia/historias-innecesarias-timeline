@@ -1,0 +1,55 @@
+{
+ "meta": {
+  "video_id": "4yMRXbhr7tk",
+  "video_title": "Como tragar una espada",
+  "model": "claude-opus-5-5",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "b960d72ad32e6899",
+  "transcript_words": 284,
+  "seconds": 12.1,
+  "cost_usd_list": 0.0472004,
+  "input_tokens": 9301,
+  "output_tokens": 973,
+  "extracted_at": "2026-11-26T11:44:54"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Cómo se traga una espada",
+  "category": "curiosidad",
+  "summary": "Un video corto y en tono de humor sobre cómo hacen los tragasables. Algunos magos usan espadas retráctiles, pero otros la tragan de verdad. Para lograrlo inclinan la cabeza hacia atrás para alinear la boca con el esófago, relajan la garganta y los músculos que normalmente se contraen al tragar, y deslizan la hoja por el tubo digestivo, a veces hasta el estómago. El video está lleno de tomas falsas en las que el narrador se traba con los términos médicos.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:01",
+    "quote": "alguna vez te preguntaste cómo hace la gente que traga espadas"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [],
+  "people": [],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Tragar una espada implica la contracción de hasta 50 pares de músculos",
+    "evidence": {
+     "t": "01:36",
+     "quote": "este truco implica la contracción de hasta 50 pares de músculos"
+    }
+   }
+  ],
+  "references": [],
+  "doubts": "El subtitulado automático deforma varios términos: \"perífrasis\" es casi seguro \"peristalsis\"; \"se extiende el web\" probablemente es \"se extiende el cuello\"; \"esofágico superior\" es \"esfínter esofágico superior\"; \"gastro en tónica / estrés / estero sofá / extra dios\" son tomas falsas de \"unión gastroesofágica\". El dato de los 50 pares de músculos parece contradecir la explicación anterior, que dice que hay que relajar los músculos; el video no lo aclara. El cierre (\"hasta luego dios diciendo las tres faltas\") no se entiende.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": []
+ }
+}

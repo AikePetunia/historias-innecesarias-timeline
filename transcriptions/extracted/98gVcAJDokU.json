@@ -1,0 +1,117 @@
+{
+ "meta": {
+  "video_id": "98gVcAJDokU",
+  "video_title": "Historias Innecesarias: El \"JOKER\" de Aurora (James Holmes)",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "41f3dc37966a494b",
+  "transcript_words": 4167,
+  "seconds": 18.0,
+  "cost_usd_list": null,
+  "input_tokens": 8254,
+  "output_tokens": 2319,
+  "extracted_at": "2026-11-26T20:30:53"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Masacre de Aurora",
+  "category": "crimen",
+  "summary": "Durante el estreno de medianoche de la película The Dark Knight Rises, James Holmes irrumpió fuertemente armado en una sala de cine de Aurora, Colorado. Tras arrojar gas lacrimógeno, abrió fuego de manera indiscriminada matando a doce personas e hiriendo a decenas más antes de ser capturado en el estacionamiento.",
+  "start": {
+   "value": "2012-07-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "07:11",
+    "quote": "Aproximadamente a las doce y veinte AM del 20 de julio ya había comenzado la película."
+   }
+  },
+  "end": {
+   "value": "2015-07-16",
+   "precision": "dia",
+   "evidence": {
+    "t": "23:36",
+    "quote": "El 16 de julio el jurado declaró culpable de asesinato en primer grado a James Holmes."
+   }
+  },
+  "end_label": "condena",
+  "places": [
+   {
+    "name": "Cine Century Aurora 16",
+    "region": "Colorado",
+    "country": "Estados Unidos",
+    "main": true
+   },
+   {
+    "name": "Denver",
+    "region": "Colorado",
+    "country": "Estados Unidos",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "James Holmes",
+    "role": "autor de la masacre",
+    "evidence": {
+     "t": "00:00",
+     "quote": "James Holmes entró a un cine donde se proyectaba la nueva película de Batman y abrió fuego contra muchos inocentes."
+    }
+   },
+   {
+    "name": "Lynne Fenton",
+    "role": "psiquiatra universitaria de James Holmes",
+    "evidence": {
+     "t": "02:32",
+     "quote": "Estaba bajo tratamiento psiquiátrico conducido por la doctora Lynne Fenton, de quien se ha discutido su responsabilidad psiquiátrica en los hechos."
+    }
+   },
+   {
+    "name": "William Reid",
+    "role": "psiquiatra forense que evaluó a Holmes tras el ataque",
+    "evidence": {
+     "t": "22:01",
+     "quote": "El doctor William Reid explicó que James era un peligro para la sociedad porque él mismo había dicho que existía la posibilidad de volver a hacerlo."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "cancion",
+    "value": "Aurora (Hans Zimmer)",
+    "evidence": {
+     "t": "15:49",
+     "quote": "Hans Zimmer, el compositor que creó la banda sonora de la película de Batman, grabó una canción coral titulada Aurora en honor a las víctimas."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Masacre de la Escuela Secundaria de Columbine (1999)",
+    "relation": "Fue el tiroteo más mortífero en el estado de Colorado previo al ataque perpetrado por Holmes en Aurora.",
+    "self_reference": false,
+    "evidence": {
+     "t": "12:46",
+     "quote": "La masacre fue también el tiroteo más mortífero en Colorado desde la masacre de Columbine en el 20 de abril de 1999."
+    }
+   }
+  ],
+  "doubts": "La transcripción transcribe fonéticamente 'doctor alain fenton' en lugar de Lynne Fenton.",
+  "status": "resuelto",
+  "status_note": "James Holmes fue condenado a doce cadenas perpetuas consecutivas y miles de años de prisión sin derecho a libertad condicional.",
+  "mentioned_people": [
+   {
+    "name": "Barack Obama",
+    "context": "Presidente de Estados Unidos al momento de los hechos; viajó a Colorado para reunirse con sobrevivientes y familiares."
+   },
+   {
+    "name": "Christopher Nolan",
+    "context": "Director de la película The Dark Knight Rises, emitió un comunicado tras la masacre."
+   },
+   {
+    "name": "Christian Bale",
+    "context": "Actor protagonista que interpretaba a Batman; visitó a los heridos en el hospital."
+   }
+  ]
+ }
+}

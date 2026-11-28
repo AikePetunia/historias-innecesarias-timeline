@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "video_id": "KU3jMgkBv4I",
+  "video_title": "Historias Innecesarias: Caso Facundo Rivera Alegre - El Rubio del Pasaje",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "5268b10f34a8c153",
+  "transcript_words": 1928,
+  "seconds": 26.5,
+  "cost_usd_list": null,
+  "input_tokens": 5443,
+  "output_tokens": 3165,
+  "extracted_at": "2026-11-26T20:16:26"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Desaparición y crimen de Facundo Rivera Alegre",
+  "category": "crimen",
+  "summary": "En febrero de 2012, un joven cordobés conocido como 'El Rubio del Pasaje' desapareció tras asistir a un recital de cuarteto. Mientras la justicia sostuvo que fue asesinado en una disputa por drogas y condenó a dos sospechosos sin hallar el cuerpo, su familia denuncia violencia institucional y complicidad policial.",
+  "start": {
+   "value": "2012-02-18",
+   "precision": "dia",
+   "evidence": {
+    "t": "01:01",
+    "quote": "El 18 de febrero de 2012, Facundo salió con sus amigos a un baile de cuarteto en Córdoba capital, donde iba a tocar Damián Córdoba."
+   }
+  },
+  "end": {
+   "value": "2015-08",
+   "precision": "mes",
+   "evidence": {
+    "t": "06:08",
+    "quote": "En agosto de 2015, 3 años después de la desaparición de Facundo, se llevó a cabo el juicio por su muerte."
+   }
+  },
+  "end_label": "juicio",
+  "places": [
+   {
+    "name": "Córdoba capital",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": true
+   },
+   {
+    "name": "Barrio Maldonado",
+    "region": "Córdoba",
+    "country": "Argentina",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Facundo Rivera Alegre",
+    "role": "víctima de desaparición y homicidio",
+    "evidence": {
+     "t": "00:00",
+     "quote": "Facundo Rivera Aegre vivía en un pasaje del barrio Juniors en Córdoba capital. Era un joven de 19 años que vivía con su pareja y su hija"
+    }
+   },
+   {
+    "name": "Viviana Alegre",
+    "role": "madre de la víctima e impulsora de la búsqueda",
+    "evidence": {
+     "t": "01:32",
+     "quote": "Su ausencia fue rápidamente notada por su familia, especialmente por su madre Viviana Alegre, quien comenzó a buscarlo desesperadamente."
+    }
+   },
+   {
+    "name": "Pablo Rearte",
+    "role": "condenado por homicidio agravado",
+    "evidence": {
+     "t": "06:08",
+     "quote": "Ahí Pablo Rearte fue condenado a 12 años de prisión por homicidio agravado por el uso de arma de fuego y la participación de un menor."
+    }
+   },
+   {
+    "name": "Aldo Monje",
+    "role": "acusado por encubrimiento y absuelto en el juicio",
+    "evidence": {
+     "t": "06:38",
+     "quote": "Por su parte, Aldo Mon, acusado de encubrimiento agravado por la presunta cremación del cuerpo, fue absuelto por falta de pruebas."
+    }
+   },
+   {
+    "name": "Diego Albornoz",
+    "role": "fiscal del juicio",
+    "evidence": {
+     "t": "08:11",
+     "quote": "El fiscal Diego Albornó, por su parte, se mostró sorprendido por la reacción de la madre"
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Obra teatral: La ilusión del rubio",
+    "evidence": {
+     "t": "10:13",
+     "quote": "Por otro lado, también se llevó a cabo la obra de teatro La ilusión del rubio, que aborda la desaparición de Facundo"
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Caso Walter Bulazio (1991)",
+    "relation": "Se menciona como antecedente de violencia policial, detenciones por averiguación de antecedentes y estigmatización hacia jóvenes de barrios populares.",
+    "self_reference": true,
+    "evidence": {
+     "t": "01:01",
+     "quote": "criminalizaban a jóvenes como él, haciéndolos víctimas de un sistema que lo señalaba simplemente por su aspecto o lugar de origen. Algo ya hablado un poco más en profundidad en el video sobre el caso Walter Bulazio."
+    }
+   }
+  ],
+  "doubts": "El subtítulo transcribe fonéticamente varios nombres: 'Diego Albornó' por Diego Albornoz, 'Aldo Mon' por Aldo Monje, 'Juan Esquaretti' por Juan Schiaretti y 'Martín Yarlora' por Martín Llaryora.",
+  "status": "en_curso",
+  "status_note": "A pesar de que en 2015 se condenó a los hermanos Rearte, el cuerpo nunca se halló y en 2022 se abrió una nueva causa por encubrimiento agravado para investigar a policías y funcionarios.",
+  "mentioned_people": [
+   {
+    "name": "Damián Córdoba",
+    "context": "cantante de cuarteto en cuyo recital estuvo Facundo la noche en que desapareció"
+   },
+   {
+    "name": "José Manuel de la Sota",
+    "context": "gobernador de la provincia de Córdoba al momento de la desaparición"
+   },
+   {
+    "name": "Juan Schiaretti",
+    "context": "sucesor en la gobernación de Córdoba, denunciado por la familia por presunto encubrimiento"
+   },
+   {
+    "name": "Martín Llaryora",
+    "context": "funcionario político cordobés cuestionado por impulsar obras sobre la zona señalada de los hechos"
+   }
+  ]
+ }
+}

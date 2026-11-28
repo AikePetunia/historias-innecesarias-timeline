@@ -1,0 +1,120 @@
+{
+ "meta": {
+  "video_id": "XN9zmsx_5J8",
+  "video_title": "Historias Innecesarias: Vuelo Avianca 011",
+  "model": "gemini-3.8-flash",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "239bdfbc47becf6a",
+  "transcript_words": 1311,
+  "seconds": 19.4,
+  "cost_usd_list": null,
+  "input_tokens": 4670,
+  "output_tokens": 2396,
+  "extracted_at": "2026-11-26T20:15:15"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "El accidente del vuelo Avianca 011",
+  "category": "catastrofe",
+  "summary": "En noviembre de 1983, un Boeing 747 de Avianca que realizaba la ruta París-Bogotá se estrelló contra una colina durante su aproximación al aeropuerto de Madrid-Barajas. La tragedia, ocasionada por fallas de comunicación y errores de navegación de los pilotos, dejó un saldo de 181 muertos y transformó las regulaciones de seguridad aérea.",
+  "start": {
+   "value": "1983-11-27",
+   "precision": "dia",
+   "evidence": {
+    "t": "00:00",
+    "quote": "El 27 de noviembre de 1983, un Boeing 747 de Avianca, conocido como el Jumbo, no logró completar su trayecto hacia Bogotá."
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "",
+    "quote": ""
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Mejorada del Campo",
+    "region": "Madrid",
+    "country": "España",
+    "main": true
+   },
+   {
+    "name": "Aeropuerto de Barajas",
+    "region": "Madrid",
+    "country": "España",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Marta Traba",
+    "role": "Escritora y pasajera fallecida en el accidente",
+    "evidence": {
+     "t": "04:09",
+     "quote": "De hecho, un año después del accidente se publicó un inquietante relato escrito por Martha Trava, una de las pasajeras fallecidas, en el que describía un mal presentimiento antes de su viaje."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "libro",
+    "value": "En cualquier lugar",
+    "evidence": {
+     "t": "04:09",
+     "quote": "Su última novela, titulada En cualquier lugar parecía anticipar su propio destino. En la historia, el protagonista es un exiliado que aborda un avión sin saber que nunca llegará a su destino."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Accidente de Los Rodeos (1977)",
+    "relation": "Citado como antecedente de colisión catastrófica provocada por problemas de comunicación y condiciones climáticas adversas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:11",
+     "quote": "Se le sumó al de Tenerife de 1977 cuando dos aviones chocaron en la pista debido a problemas de comunicación y condiciones de niebla, ocasionando la muerte de 583 personas."
+    }
+   },
+   {
+    "subject": "Accidente del vuelo 191 de American Airlines en Chicago (1979)",
+    "relation": "Mencionado dentro de la seguidilla de siniestros aéreos masivos de la época que forzaron reformas en la industria.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:11",
+     "quote": "al de Chicago de 1979 con 273 muertos"
+    }
+   },
+   {
+    "subject": "Accidente del vuelo 90 de Air Florida (1982)",
+    "relation": "Citado como antecedente de accidentes aéreos vinculados al factor humano previos a las reformas de seguridad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "06:41",
+     "quote": "y al de Florida de 1982 donde fallecieron 78 personas. Estos casos, sumados a otros ocurrieron en los años posteriores, impulsaron avances significativos en lo que a seguridad te respecta."
+    }
+   },
+   {
+    "subject": "Atentado al vuelo Avianca 203 (1989)",
+    "relation": "Atentado con bomba perpetrado por el Cartel de Medellín contra otro vuelo de la misma compañía seis años después en esa misma fecha.",
+    "self_reference": true,
+    "evidence": {
+     "t": "07:11",
+     "quote": "6 años después, el 27 de noviembre de 1989, la aerolínea sufrió otro golpe cuando el vuelo Avianca 203 sufrió un atentado terrorista perpetrado por el cartel de Medellín [...] Pero este es tema para otro video."
+    }
+   }
+  ],
+  "doubts": "La escritora aparece transcripta como 'Martha Trava', corregida a 'Marta Traba'. En el minuto 03:38 se escucha un archivo radial que menciona 180 muertos y 12 supervivientes, pero el relato del narrador fija las cifras oficiales en 181 fallecidos y 11 sobrevivientes.",
+  "status": "resuelto",
+  "status_note": "El informe pericial de la investigación oficial concluyó que el choque contra el terreno se produjo por errores de altitud y navegación de la tripulación y fallas en la comunicación con la torre de control.",
+  "mentioned_people": [
+   {
+    "name": "Pablo Escobar",
+    "context": "Líder del Cartel de Medellín responsable del atentado al vuelo 203 de Avianca en 1989."
+   }
+  ]
+ }
+}
