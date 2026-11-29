@@ -16,6 +16,9 @@ python3 transcription-pipeline/build_site_data.py
 # ubicaciones de las historias nuevas: buscarlas, comprobarlas y volver a generar
 python3 transcription-pipeline/geocode.py
 python3 transcription-pipeline/verify_places.py
+# fuentes (de la descripción de cada video) y fotos de las personas
+python3 transcription-pipeline/fetch_descriptions.py
+python3 transcription-pipeline/fetch_photos.py --participantes
 python3 transcription-pipeline/build_site_data.py
 echo "$(date '+%F %T') · datos del sitio regenerados"
 

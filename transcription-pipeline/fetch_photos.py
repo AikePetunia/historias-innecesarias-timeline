@@ -15,13 +15,15 @@ UA = "historias-timeline/1.0"
 PARTICIPANTS = ROOT / "transcriptions" / "participant_photos.json"
 
 
-def api(host, **params):
+def api_all(host, **params):
+    """Como api(), pero devuelve también lo que falta pedir cuando la respuesta no entra en una sola."""
     url = f"https://{host}/w/api.php?" + urllib.parse.urlencode({**params, "action": "query", "format": "json", "formatversion": 2})
     for attempt in range(1, 7):
         time.sleep(2)
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=30) as r:
-                return json.load(r)["query"]
+                data = json.load(r)
+                return data["query"], data.get("continue", {})
         except urllib.error.HTTPError as err:
             if err.code not in (429, 503) or attempt == 6:
                 raise
@@ -29,6 +31,10 @@ def api(host, **params):
             wait = int(err.headers.get("Retry-After") or 0) or 30 * attempt
             print(f"  Wikipedia pide esperar: {wait} s", flush=True)
             time.sleep(min(wait, 300))
+
+
+def api(host, **params):
+    return api_all(host, **params)[0]
 
 
 def chunks(items, n):
@@ -100,23 +106,30 @@ def participants():
     candidates = [(key, cast[key][0], cast[key][1], c["title"], c) for key, c in queue.items() if key in cast]
     print(len(candidates), "candidatos; se comprueba el artículo de cada uno", flush=True)
     accepted = done.setdefault("unlicensed", {})  # confirmadas, a la espera de autor y licencia
-    for n, (key, name, others, title, page) in enumerate(candidates, 1):
-        # el artículo tiene que ser sobre esa persona (no sobre el caso ni sobre otra cosa con enlace)
-        if fold(name.split()[-1]) not in fold(title):
+    for n, group in enumerate(chunks(candidates, 20), 1):
+        # el texto de 20 artículos en una sola consulta, para no abusar de Wikipedia
+        texts, more = {}, {}
+        while True:
+            q, more = api_all("es.wikipedia.org", titles="|".join(sorted({c[3] for c in group})), prop="revisions",
+                              rvprop="content", rvslots="main", **more)
+            for page_data in q["pages"]:
+                if page_data.get("revisions"):
+                    texts[page_data["title"]] = fold(page_data["revisions"][0]["slots"]["main"]["content"])
+            if not more:
+                break
+        for key, name, others, title, page in group:
+            if title not in texts:
+                continue
+            # el artículo tiene que ser sobre esa persona (no sobre el caso ni sobre otra cosa con enlace)
+            if fold(name.split()[-1]) in fold(title):
+                proof = sorted(o for o in others if fold(o) in texts[title] and fold(o) not in fold(title) and fold(name) not in fold(o))
+                if proof:
+                    accepted[key] = {"name": name, "page": title, "desc": page.get("desc", ""),
+                                     "src": page["src"], "file": page["file"], "proof": proof[:3]}
             queue.pop(key, None)
-            continue
-        q = api("es.wikipedia.org", titles=title, prop="extracts", explaintext=1)
-        text = fold(q["pages"][0].get("extract", ""))
-        proof = sorted(o for o in others if fold(o) in text and fold(o) not in fold(title) and fold(name) not in fold(o))
-        if proof:
-            accepted[key] = {"name": name, "page": title, "desc": page.get("description", ""),
-                             "src": page["src"], "file": page["file"], "proof": proof[:3]}
-        queue.pop(key, None)
-        done["checked"] = sorted(set(done["checked"]) | {key})
-        if n % 10 == 0:
-            keep()
-        if n % 50 == 0:
-            print(f"  {n}/{len(candidates)} · {len(accepted)} confirmadas", flush=True)
+            done["checked"] = sorted(set(done["checked"]) | {key})
+        keep()
+        print(f"  {min(n * 20, len(candidates))}/{len(candidates)} · {len(accepted)} confirmadas", flush=True)
     meta = credits({v["file"] for v in accepted.values()})
     for key, v in accepted.items():
         if v["file"] in meta:  # sin datos de licencia no se muestra
@@ -125,7 +138,14 @@ def participants():
     for temp in ("searched", "candidates", "unlicensed"):
         done.pop(temp, None)
     PARTICIPANTS.write_text(json.dumps(done, ensure_ascii=False, indent=1), encoding="utf-8")
+    review = ROOT / "transcriptions" / "participant_photos_reviewed.json"
+    seen = json.loads(review.read_text(encoding="utf-8")) if review.exists() else {}
+    pending = sorted(set(done["found"]) - set(seen.get("approved", [])) - set(seen.get("rejected", {})))
     print(len(done["found"]), "caras confirmadas en total", flush=True)
+    if pending:
+        print(f"{len(pending)} sin revisar (no se publican): miralas y sumalas a approved o rejected en {review.name}")
+        for key in pending:
+            print(f"  {key}: {done['found'][key]['src']}")
 
 
 def main():

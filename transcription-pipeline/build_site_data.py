@@ -15,6 +15,7 @@ Salida:
 from __future__ import annotations
 
 import csv
+import functools
 import json
 import re
 import time
@@ -58,24 +59,61 @@ def flag(code: str | None) -> str:
     return "".join(chr(0x1F1E6 + ord(c) - 65) for c in code) if code and len(code) == 2 else ""
 
 
-# Links de la descripción que no son fuentes (redes, donaciones, el propio canal)
-NOT_SOURCES = ("cafecito.app", "paypal.", "instagram.com", "twitter.com", "x.com/", "tiktok.com", "facebook.com", "patreon.com",
-               "spotify.com", "discord.", "linktr.ee", "youtube.com/@", "youtube.com/c/", "youtube.com/channel", "twitch.tv", "mercadopago")
+# Links de la descripción que son del propio canal (donaciones, sus redes, sus shows): nunca son fuentes.
+OWN = ("cafecito.app", "paypal.", "patreon.com", "mercadopago", "damiankuc", "dkuc", "damikuc", "raco.crea", "racocrea",
+       "quierostandup", "youtube.com/channel/ucogbpbxyq28ce4g2tab6lrq", "historias.innecesarias", "historiasinnecesarias")
+# Publicidad que aparece en descripciones puntuales (referidos, auspiciantes, tiendas, formularios). Revisados a mano.
+ADS = ("brave.com/ped457", "paxful.com", "bit.ly/venex", "centroficinasrl.com", "poppularshop.com", "elgatoylacaja.com/tienda",
+       "abrecultura.com", "docs.google.com/forms", "peu.net/cuchillos", "//cine.ar")
+OWN += ADS
+# Sin un apartado de fuentes no se sabe para qué está cada link: además se descartan los de redes.
+NOT_SOURCES = OWN + ("instagram.com", "twitter.com", "x.com/", "tiktok.com", "facebook.com", "spotify.com", "discord.",
+                     "linktr.ee", "youtube.com/@", "youtube.com/c/", "youtube.com/channel", "twitch.tv")
 URL = re.compile(r"https?://[^\s)\]>\"']+")
+# «Fuentes:» solo en su renglón (no «Fuente logo: ...», que es el crédito de una tipografía)
+SOURCES_HEAD = re.compile(r"^[^\w\n]*(?:fuentes?(?: principales| consultadas| adicionales)?|bibliograf[ií]a|referencias)[^\w\n]*$", re.I | re.M)
+YOUTUBE_ID = re.compile(r"(?:youtu\.be/|youtube\.com/(?:watch\?(?:[^ ]*&)?v=|shorts/|embed/|live/))([\w-]{11})")
+
+
+def description_path(video_id: str):
+    return DATA / "descriptions" / f"{video_id}.txt"
+
+
+@functools.cache
+def description_titles() -> dict:
+    """Nombres con los que YouTube muestra los links a otros videos (transcription-pipeline/fetch_descriptions.py)."""
+    p = DATA / "description_titles.json"
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else {}
+
+
+@functools.cache
+def channel_videos() -> frozenset:
+    """Videos del canal de los que hay descripción."""
+    return frozenset(p.stem for p in (DATA / "descriptions").glob("*.txt"))
 
 
 def sources_of(video_id: str) -> list[dict]:
-    p = DATA / "descriptions" / f"{video_id}.txt"
+    p = description_path(video_id)
     if not p.exists():
         return []
+    text = p.read_text(encoding="utf-8", errors="replace")
+    head = SOURCES_HEAD.search(text)
+    skip = OWN if head else NOT_SOURCES
+    titles = description_titles().get(video_id, {})
     out, seen = [], set()
-    for url in URL.findall(p.read_text(encoding="utf-8", errors="replace")):
-        url = url.rstrip(".,;")
-        if any(x in url.lower() for x in NOT_SOURCES) or url in seen:
+    for url in URL.findall(text[head.end():] if head else text):
+        url = re.sub(r"[?&]ab_channel=[^&]*", "", url.rstrip(".,;:"))
+        video = YOUTUBE_ID.search(url)
+        key = video[1] if video else url.rstrip("/")
+        # fuera de un apartado de fuentes, un video del propio canal es un «mirá también»
+        promo = video and (video[1] == video_id or (not head and video[1] in channel_videos()))
+        if any(x in url.lower() for x in skip) or key in seen or len(url.split("/")) < 3 or promo:
             continue
-        seen.add(url)
-        host = re.sub(r"^www\.", "", url.split("/")[2])
-        out.append({"url": url, "site": host})
+        seen.add(key)
+        entry = {"url": url, "site": re.sub(r"^www\.", "", url.split("/")[2])}
+        if video and titles.get(video[1]):
+            entry["title"] = titles[video[1]]
+        out.append(entry)
     return out
 
 
@@ -211,7 +249,7 @@ def from_extracted(rec: dict, duration: int) -> dict | None:
         "status": d.get("status", "no_aplica"),
         "statusNote": d.get("status_note", ""),
         "mentioned": [{"name": p["name"], "role": p["context"]} for p in d.get("mentioned_people", [])],
-        "sources": sources_of(m["video_id"]),
+        "sources": sources_of(m["video_id"]), "sourcesRead": description_path(m["video_id"]).exists(),
         "cat": d["category"],
         "kind": d["kind"],
         "start": start["value"] if has_start else None,
@@ -256,7 +294,7 @@ def main() -> None:
         stories[vid] = {
             "id": vid, "title": literal_title(title), "subtitle": s["title"], "videoTitle": title, "cat": s["cat"], "kind": "hecho",
             "country": "Argentina", "countryCode": "AR", "flag": flag("AR"), "status": s.get("status", "no_aplica"),
-            "statusNote": s.get("statusNote", ""), "mentioned": [], "sources": sources_of(vid),
+            "statusNote": s.get("statusNote", ""), "mentioned": [], "sources": sources_of(vid), "sourcesRead": description_path(vid).exists(),
             "start": s.get("start"), "precision": s.get("precision", "dia"),
             "dateText": date_text(s.get("start", ""), s.get("precision", "dia")),
             "end": None, "endText": "", "place": s.get("place"), "region": s.get("region", ""),
@@ -380,8 +418,10 @@ def main() -> None:
     # Fotos y "quién es" de cada persona (transcription-pipeline/fetch_photos.py). Las imágenes se enlazan desde Wikimedia, no se alojan.
     # "todo": el artículo es de otra persona (se descarta entero); si no, solo se descarta la foto.
     wiki, bad = load("person_photos.json", {}), load("photos_rejected.json", {})
-    # quienes participan en una sola historia: solo las fotos confirmadas por otra persona de esa historia
-    wiki = {**load("participant_photos.json", {}).get("found", {}), **wiki}
+    # Quienes participan en una sola historia: además de la confirmación automática, la foto tiene que haber sido
+    # mirada y aprobada. La regla automática llegó a confirmar un dingo como la cara de una víctima.
+    approved = set(load("participant_photos_reviewed.json", {}).get("approved", []))
+    wiki = {**{k: v for k, v in load("participant_photos.json", {}).get("found", {}).items() if k in approved}, **wiki}
     info = {}
     for k, v in wiki.items():
         if bad.get(k, {}).get("todo"):

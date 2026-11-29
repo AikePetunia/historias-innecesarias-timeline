@@ -1,0 +1,30 @@
+Crea tu cuenta GRATIS en MercadoPago acá: https://www.mercadopago.com.ar/
+Hoy vamos a conocer la historia del CAPTCHA, ese "acertijo" (a veces complejo) que tenemos que resolver para, sencillamente, demostrarle a una computadora que no somos una de ellas.
+Que pasa cuando le enseñamos de más a las máquinas? Que pasará en el futuro? En que se convertira el CAPTCHA?
+
+Guión: Damian Kuc
+Fondo y logo: Tomás García
+Fuente logo: Ale Paul
+Música de intro: Julián Principe
+Edición: Fide Gasé - Felipe Salguero
+
+https://www.instagram.com/damiankuc
+https://twitter.com/damiankuc
+
+Fuentes:
+-https://www.microsiervos.com/archivo/tecnologia/evolucion-captchas-textos-algoritmos.html#:~:text=La%20primera%20versi%C3%B3n%20de%20un,Stop%20spam%2C%20read%20books%C2%BB.&text=La%20segunda%20versi%C3%B3n%20de%20Google,solo%20clic%2C%20adem%C3%A1s%20de%20cookies.
+-https://www.youtube.com/watch?v=lUTvB1O8eEg
+-https://www.cristianmonroy.com/2021/05/captchas-origen-evolucion-y-porque-son-tan-complicados.html
+-https://hipertextual.com/2017/10/historia-captcha-recaptcha-mejoraron-google
+-https://blog.hostdime.com.co/evolucion-captcha/
+-https://www.meneame.net/m/tecnolog%C3%ADa/evolucion-captchas-textos-ondulados-algoritmos-automaticos
+-https://www.bbc.com/mundo/noticias-47416400
+-https://elpais.com/tecnologia/2013/03/14/actualidad/1363250803_046565.html
+-https://www.infobae.com/sociedad/2019/12/20/quien-es-el-millonario-que-unio-los-captchas-con-game-of-thrones-y-bill-gates/
+-https://www.negociosyemprendimiento.org/2020/02/historia-luis-von-ahn-captcha-duolingo.html
+-https://www.eleconomista.es/emprendedores-innova/noticias/8188563/02/17/Humano-o-robot-El-guatemalteco-que-vendio-Recaptcha-a-Google-quiere-revolucionar-la-educacion-con-Duolingo.html
+-https://www.diarionorte.com/176426-captcha-el-desconocido-invento-latino
+-https://aprende.guatemala.com/cultura-guatemalteca/actualidad/historia-del-captcha-y-el-recaptcha/
+-https://www.tekcrispy.com/2019/11/10/conociendo-a-luis-von-ahn-guatemalteco-inventor-captcha/
+-https://www.microsiervos.com/archivo/tecnologia/evolucion-captchas-textos-algoritmos.html
+-https://www.microsiervos.com/archivo/internet/recaptcha-invisible-google.html

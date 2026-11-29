@@ -1,0 +1,496 @@
+{
+ "nota": "Solo se publican las de «approved», miradas una por una. Una foto nueva queda pendiente hasta que alguien la revise.",
+ "approved": [
+  "a-b-quintanilla",
+  "abdulaziz-al-omari",
+  "abel-lafleur",
+  "abigail-folger",
+  "adolf-dassler",
+  "adolfo-alsina",
+  "ahmed-al-haznawi",
+  "ahmed-al-nami",
+  "alan-alexander-milne",
+  "alberto-nunez-feijoo",
+  "alejandra-monteoliva",
+  "alejandro-toledo",
+  "alfonso-reyes-echandia",
+  "alfredo-castillo--ogcsumo6pcm",
+  "alfredo-urdaci",
+  "alois-hudal",
+  "alphonse-bertillon",
+  "amadeo-frugoli",
+  "amadeo-sabattini",
+  "americo-ghioldi",
+  "ana-frank",
+  "anabel-hernandez",
+  "anders-behring-breivik",
+  "andres-manuel-lopez-obrador",
+  "angel-maturino-resendiz",
+  "anibal-ibarra",
+  "anibal-olivieri",
+  "aniko-szabo",
+  "antonio-banderas",
+  "antonio-ribera",
+  "art-babbitt",
+  "asa-candler",
+  "august-krogh",
+  "aung-san-suu-kyi",
+  "bartolome-mitre",
+  "belisario-betancur",
+  "benjamin-andres-menendez",
+  "benjamin-gargiulo",
+  "benjamin-solari-parravicini",
+  "benjamin-victorica",
+  "benjamin-waterhouse-hawkins",
+  "bobby-beausoleil",
+  "boris-yeltsin",
+  "carl-koller",
+  "carles-porta",
+  "carlos-alderete",
+  "carlos-aldo-mujica",
+  "carlos-arturo-juarez",
+  "carlos-chagas",
+  "carlos-corach",
+  "carlos-garcia-lopez",
+  "carlos-guillermo-suarez-mason",
+  "carlos-juarez--mzstmtf-kgi",
+  "carlos-mazon",
+  "carolina-ache",
+  "cary-stayner",
+  "cesar-iturre",
+  "chris-perez--rqdcspflv7a",
+  "ciro-castillo-rojo",
+  "claudia-mijangos",
+  "craig-bartlett",
+  "cris-miro",
+  "d-b-cooper",
+  "dan-houser",
+  "danny-devito",
+  "david-lebon",
+  "david-thewlis",
+  "dick-cheney",
+  "douglas-macarthur",
+  "ed-gein",
+  "edir-macedo",
+  "edmund-hillary",
+  "eduard-limonov",
+  "eduard-roschmann",
+  "eduardo-camano",
+  "eduardo-lonardi",
+  "edward-drinker-cope",
+  "edward-john-smith",
+  "eli-cohen",
+  "emilio-argueso",
+  "enrique-angelelli",
+  "enrique-krauss",
+  "enver-hoxha",
+  "ernst-boris-chain",
+  "estanislao-zeballos",
+  "estela-de-carlotto",
+  "fatos-nano",
+  "fayez-banihammad",
+  "federico-moura",
+  "fernando-karadima",
+  "fernando-martin-lobo",
+  "florencia-de-la-v",
+  "francisco-bustillo",
+  "francisco-manrique",
+  "frank-fournier",
+  "gabe-newell",
+  "gabriele-amorth",
+  "george-washington",
+  "gideon-mantell",
+  "gro-harlem-brundtland",
+  "guillermo-cosio-vidaurri",
+  "gwyneth-paltrow",
+  "hamza-al-ghamdi",
+  "harold-holt",
+  "hassan-diab",
+  "hector-babenco",
+  "heinrich-harrer",
+  "henry-kissinger",
+  "hiroo-onoda",
+  "hisao-tani",
+  "horacio-cartes",
+  "howard-florey",
+  "howard-hughes",
+  "iris-chang",
+  "iwane-matsui",
+  "j-bruce-ismay",
+  "jackson-follmann",
+  "jacques-goudstikker",
+  "jacques-piccard",
+  "jaime-perriaux",
+  "jane-russell",
+  "jay-sebring",
+  "jean-harlow",
+  "jean-peters",
+  "jennifer-lopez--rqdcspflv7a",
+  "jens-stoltenberg",
+  "jess-cliffe",
+  "jim-carrey",
+  "jim-ross",
+  "joey-molland",
+  "john-jacob-astor-iv",
+  "john-mcewen",
+  "john-rabe",
+  "john-stith-pemberton",
+  "jorge-rojas-silveyra",
+  "jorge-sobisch",
+  "jose-luis-machinea",
+  "jose-luis-rodriguez-zapatero",
+  "jose-maria-aznar",
+  "jose-roque-perez",
+  "joseph-bazalgette",
+  "juan-baigorri-velar",
+  "juan-jesus-posadas-ocampo",
+  "juan-pablo-schiavi",
+  "juan-vucetich",
+  "juanito-belmonte",
+  "jules-rimet",
+  "julio-alak",
+  "julio-de-vido",
+  "justo-laguna",
+  "juvenal-habyarimana",
+  "kate-del-castillo",
+  "khalid-al-mihdhar",
+  "khalid-sheikh-mohammed",
+  "klaus-fuchs",
+  "leo-mattioli",
+  "leon-xiv",
+  "licio-gelli",
+  "lidia-elsa-satragno",
+  "lilly-tellez",
+  "lindy-chamberlain",
+  "lorraine-warren",
+  "lothar-hermann",
+  "luis-batlle-berres",
+  "luis-fernando-iribarren",
+  "luis-prol",
+  "luis-ventura",
+  "luis-vernet",
+  "luis-von-ahn",
+  "majed-moqed",
+  "manuel-blum",
+  "manuel-carballal",
+  "manuel-namuncura",
+  "marcos-angeleri",
+  "maria-celeste-arraras",
+  "maria-del-carmen-verdu",
+  "maria-eugenia-vidal",
+  "maria-gabriela-epumer",
+  "maria-rosa-yorio",
+  "mariano-rajoy",
+  "mario-amadeo",
+  "mario-eduardo-firmenich",
+  "marwan-al-shehhi",
+  "mary-anning",
+  "matt-groening",
+  "mercedes-sosa--qraaahuwtl4",
+  "michel-navratil",
+  "michel-temer",
+  "miguel-abuelo",
+  "miguel-angel-zavala-ortiz",
+  "miguel-etchecolatz",
+  "miguel-osvaldo-etchecolatz",
+  "mike-gibbins",
+  "mike-harrington",
+  "min-aung-hlaing",
+  "minh-le",
+  "minnie-vautrin",
+  "mohamed-atta",
+  "mohand-al-shehri",
+  "nancy-kerrigan",
+  "natascha-kampusch",
+  "nawaf-al-hazmi",
+  "nicolas-gallo",
+  "nito-mestre",
+  "oliver-stone",
+  "oscar-camilion",
+  "oscar-moro",
+  "othniel-charles-marsh",
+  "otto-frank",
+  "ottorino-barassi",
+  "pablo-bruera",
+  "patricio-aylwin",
+  "patricio-santos-fontanet",
+  "patrick-manson",
+  "patty-hearst",
+  "paul-kagame",
+  "pedro-aznar",
+  "pedro-sanchez--mwmcm1f-yym",
+  "pete-ham",
+  "peter-arnett",
+  "plinio-el-viejo",
+  "radovan-karadzic",
+  "rafael-caro-quintero",
+  "ramiz-alia",
+  "ramon-mestre",
+  "ramon-puerta",
+  "ramon-saadi",
+  "ramzi-yousef",
+  "ratko-mladic",
+  "raul-portal",
+  "ray-kroc",
+  "rexhep-meidani",
+  "ric-flair",
+  "ricardo-balbin",
+  "ricardo-jaime",
+  "richard-owen",
+  "robert-bakker",
+  "robert-f-kennedy-jr",
+  "roberto-canessa",
+  "roberto-eduardo-viola",
+  "roberto-rojas--lvypvumrxec",
+  "rod-stewart",
+  "romeo-dallaire",
+  "ronald-ross",
+  "roy-cohn",
+  "ruhollah-jomeini",
+  "ryan-white",
+  "saad-hariri",
+  "saeed-al-ghamdi",
+  "sali-berisha",
+  "salvador-mazza",
+  "sam-houser",
+  "samuel-shenton",
+  "satam-al-suqami",
+  "sean-penn",
+  "sergio-marchi",
+  "sharon-tate",
+  "simon-wiesenthal",
+  "susan-atkins",
+  "tarek-william-saab",
+  "teresa-de-calcuta",
+  "teresa-ribera",
+  "tex-watson",
+  "the-undertaker",
+  "thomas-andrews",
+  "timothy-mcveigh",
+  "tom-evans",
+  "tomas-zeron",
+  "tonya-harding",
+  "urbain-grandier",
+  "uri-geller",
+  "valentin-sayhueque",
+  "vicente-leonidas-saadi",
+  "victor-alderete",
+  "victor-basterra",
+  "victor-bugge",
+  "victor-koronelli",
+  "vincent-bugliosi",
+  "violet-jessop",
+  "wail-al-shehri",
+  "waleed-al-shehri",
+  "william-buckland",
+  "william-friedkin",
+  "william-peter-blatty",
+  "william-randolph-hearst",
+  "yasuhiko-asaka",
+  "yiya-murano",
+  "ziad-jarrah",
+  "zine-el-abidine-ben-ali"
+ ],
+ "rejected": {
+  "adolfo-de-jesus-constanzo": {
+   "name": "Adolfo de Jesús Constanzo",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "alberto-abad": {
+   "name": "Alberto Abad",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "angel-acebes": {
+   "name": "Ángel Acebes",
+   "motivo": "la cara se ve demasiado chica para reconocerla"
+  },
+  "anibal-gordon": {
+   "name": "Aníbal Gordon",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "avelino-porto": {
+   "name": "Avelino Porto",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "azaria-chamberlain": {
+   "name": "Azaria Chamberlain",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "baba-vanga": {
+   "name": "Baba Vanga",
+   "motivo": "estatua, busto o monumento"
+  },
+  "bashkim-fino": {
+   "name": "Bashkim Fino",
+   "motivo": "la cara se ve demasiado chica para reconocerla"
+  },
+  "carlos-alberto-telleldin": {
+   "name": "Carlos Alberto Telleldín",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "cecilia-giubileo": {
+   "name": "Cecilia Giubileo",
+   "motivo": "el artículo es sobre el caso: la foto puede ser de otra persona"
+  },
+  "charles-berlitz": {
+   "name": "Charles Berlitz",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "david-greenglass": {
+   "name": "David Greenglass",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "dionisio-diaz--lzl-93kyyky": {
+   "name": "Dionisio Díaz",
+   "motivo": "estatua, busto o monumento"
+  },
+  "don-walsh": {
+   "name": "Don Walsh",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "ethel-rosenberg": {
+   "name": "Ethel Rosenberg",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "fernando-parrado": {
+   "name": "Fernando Parrado",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "francisca-rojas--0avs5qob5le": {
+   "name": "Francisca Rojas",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "francisco-laureana": {
+   "name": "Francisco Laureana",
+   "motivo": "imagen sensible (parece un cadáver)"
+  },
+  "guillermo-maciel": {
+   "name": "Guillermo Maciel",
+   "motivo": "la cara se ve demasiado chica para reconocerla"
+  },
+  "guillermo-patricio-kelly": {
+   "name": "Guillermo Patricio Kelly",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "gypsy-rose-blanchard": {
+   "name": "Gypsy Rose Blanchard",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "hector-corradini": {
+   "name": "Héctor Corradini",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "john-enders": {
+   "name": "John Enders",
+   "motivo": "estatua, busto o monumento"
+  },
+  "jorge-julio-lopez": {
+   "name": "Jorge Julio López",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "julius-rosenberg": {
+   "name": "Julius Rosenberg",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "luis-maria-de-pablo-pardo": {
+   "name": "Luis María de Pablo Pardo",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "maria-clara-ciocchini": {
+   "name": "María Clara Ciocchini",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "maria-claudia-falcone": {
+   "name": "María Claudia Falcone",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "michael-chamberlain": {
+   "name": "Michael Chamberlain",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "michel-marcel-navratil": {
+   "name": "Michel Marcel Navratil",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "miguel-bru": {
+   "name": "Miguel Bru",
+   "motivo": "el artículo es sobre el caso: la foto puede ser de otra persona"
+  },
+  "miguel-fitzgerald": {
+   "name": "Miguel Fitzgerald",
+   "motivo": "la cara se ve demasiado chica para reconocerla"
+  },
+  "mohamed-bouazizi": {
+   "name": "Mohamed Bouazizi",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "nahir-galarza": {
+   "name": "Nahir Galarza",
+   "motivo": "el artículo es sobre el caso: la foto puede ser de otra persona"
+  },
+  "natalia-fraticelli": {
+   "name": "Natalia Fraticelli",
+   "motivo": "el artículo es sobre el caso: la foto puede ser de otra persona"
+  },
+  "omayra-sanchez--d4c6f9b5dae": {
+   "name": "Omayra Sánchez",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "oriel-briant": {
+   "name": "Oriel Briant",
+   "motivo": "el artículo es sobre el caso: la foto puede ser de otra persona"
+  },
+  "paulette-gebara-farah": {
+   "name": "Paulette Gebara Farah",
+   "motivo": "el artículo es sobre el caso: la foto puede ser de otra persona"
+  },
+  "pedro-de-mendoza": {
+   "name": "Pedro de Mendoza",
+   "motivo": "estatua, busto o monumento"
+  },
+  "plinio-el-joven": {
+   "name": "Plinio el Joven",
+   "motivo": "estatua, busto o monumento"
+  },
+  "robert-pershing-wadlow": {
+   "name": "Robert Pershing Wadlow",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "rosemary-kennedy": {
+   "name": "Rosemary Kennedy",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "salem-al-hazmi": {
+   "name": "Salem al-Hazmi",
+   "motivo": "la imagen no es de la persona (animal, paisaje, edificio, plano, cartel, auto, documento, huella o firma)"
+  },
+  "salome-pradas": {
+   "name": "Salomé Pradas",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "silvio-oltra": {
+   "name": "Silvio Oltra",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "steven-stayner": {
+   "name": "Steven Stayner",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "uriel-lozano": {
+   "name": "Uriel Lozano",
+   "motivo": "la cara se ve demasiado chica para reconocerla"
+  },
+  "victor-lustig": {
+   "name": "Victor Lustig",
+   "motivo": "hay más de una persona: el recorte podría mostrar a otra"
+  },
+  "walter-freeman": {
+   "name": "Walter Freeman",
+   "motivo": "con gorro y la cara tapada: no se puede confirmar que sea él"
+  },
+  "walter-kutschmann": {
+   "name": "Walter Kutschmann",
+   "motivo": "la cara se ve demasiado chica para reconocerla"
+  }
+ }
+}
