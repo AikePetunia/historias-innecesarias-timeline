@@ -275,3 +275,59 @@ details.rel[open] > summary { margin-bottom: 8px; }
 .legend[hidden] { display: none; }
 #panel:not([hidden]) ~ .legend { right: calc(min(460px, 100vw - 24px) + 24px); }
 @media (max-width: 1500px) { #panel:not([hidden]) ~ .legend { display: none; } }
+
+/* rótulo del año o la década en foco (lo ubica timeline.js, debajo de la barra de arriba) */
+.period { position: fixed; z-index: 3; transform: translateX(-50%); display: flex; align-items: center; gap: 4px; padding: 5px; white-space: nowrap; }
+.period[hidden] { display: none; }
+.period p { margin: 0; padding: 0 10px; display: grid; justify-items: center; line-height: 1.15; }
+.period p b { font: 800 19px/1.1 var(--f-display); font-variant-numeric: tabular-nums; }
+.period p small { font-size: 11.5px; color: var(--muted); }
+.period button { font: 700 13px/1 var(--f-body); font-variant-numeric: tabular-nums; color: var(--ink); background: none; border: 0; border-radius: 7px; padding: 10px 10px; cursor: pointer; }
+.period button:hover { background: var(--grid); }
+.period button:disabled { opacity: .3; cursor: default; }
+.period button:focus-visible { outline: 2px solid var(--accent); }
+.period .p-extra { border-left: 1px solid var(--island-line); border-radius: 0 7px 7px 0; }
+@media (max-width: 520px) { .period p { padding: 0 4px; } .period button { padding: 9px 7px; font-size: 12px; } .period p small { font-size: 10.5px; } }
+
+/* ——— panel ampliable ——— */
+.panel { --pw: min(460px, 100vw - 24px); width: calc(var(--pw)); }
+.pgrid { display: contents; }
+.pfaces { display: none; }
+.panel-handle { position: fixed; z-index: 4; top: 50%; right: calc(12px + min(460px, 100vw - 24px) - 1px); width: 26px; height: 66px; display: none; align-items: center; justify-content: center; padding: 0; color: var(--ink); background: var(--island); border: 1px solid var(--island-line); border-right: 0; border-radius: 12px 0 0 12px; cursor: pointer; box-shadow: -6px 6px 18px rgba(0,0,0,.16); transition: right .22s ease; }
+.panel-handle:hover { background: var(--accent); color: var(--on-accent); }
+.panel-handle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.panel-handle svg { transition: transform .22s; }
+.panel-handle[aria-pressed="true"] svg { transform: rotate(180deg); }
+#panel:not([hidden])[data-kind="story"] ~ .panel-handle { display: flex; }
+.panel { transition: width .22s ease; }
+.panel.wide { width: min(1180px, 100vw - 56px); z-index: 4; }
+#panel.wide ~ .panel-handle { right: calc(12px + min(1180px, 100vw - 56px) - 1px); }
+.panel.wide .pfaces { display: block; }
+@media (min-width: 900px) {
+  /* ampliado: a la izquierda la imagen y las acciones, a la derecha para leer */
+  .panel.wide { padding: 22px 26px; }
+  .panel.wide h2 { font-size: 30px; }
+  .panel.wide .pgrid { display: block; columns: 2; column-gap: 32px; }
+  .panel.wide .pgrid > * { break-inside: avoid; margin-bottom: 14px; }
+  .panel.wide .pgrid > .pfaces, .panel.wide .pgrid > .conn-list { break-inside: auto; }
+  .panel.wide .psum { font-size: 16px; line-height: 1.65; }
+}
+@media (max-width: 640px) {
+  /* en el celular el panel es una hoja desde abajo: ampliar la lleva a toda la pantalla */
+  .panel-handle { top: auto; right: 50%; bottom: calc(8px + 72vh - 1px); width: 66px; height: 24px; transform: translateX(50%); border: 1px solid var(--island-line); border-bottom: 0; border-radius: 12px 12px 0 0; }
+  .panel-handle svg { transform: rotate(90deg); }
+  .panel-handle[aria-pressed="true"] svg { transform: rotate(-90deg); }
+  #panel:not([hidden])[data-kind="story"] ~ .panel-handle { z-index: 5; }
+  .panel.wide { top: 34px; left: 8px; right: 8px; width: auto; max-height: none; z-index: 5; }
+  #panel.wide ~ .panel-handle { right: 50%; bottom: calc(100% - 35px); }
+}
+@media (prefers-reduced-motion: reduce) { .panel, .panel-handle, .panel-handle svg { transition: none; } }
+
+/* ——— aviso para el celular ——— */
+.phone-tip { position: fixed; z-index: 30; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 8px; padding: 16px; border: 1.5px solid var(--accent); box-shadow: 0 14px 44px rgba(0,0,0,.4); }
+.phone-tip[hidden] { display: none; }
+.phone-tip b { font: 800 17px/1.25 var(--f-display); }
+.phone-tip p { margin: 0; font-size: 14px; color: var(--muted); }
+.phone-tip div { display: flex; flex-wrap: wrap; gap: 8px; }
+.phone-tip a, .phone-tip button { flex: 1; min-width: 130px; text-align: center; font: 700 14px/1 var(--f-body); padding: 12px; border-radius: 9px; border: 1.5px solid var(--island-line); background: none; color: var(--ink); text-decoration: none; cursor: pointer; }
+.phone-tip .go { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }

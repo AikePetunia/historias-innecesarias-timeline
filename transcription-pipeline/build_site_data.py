@@ -79,6 +79,8 @@ def sources_of(video_id: str) -> list[dict]:
     return out
 
 
+from places import classify, geo_queries
+
 ACRONYMS = {"GTA", "DANA", "WD-40", "ONU", "FBI", "CIA", "KGB", "EEUU", "USA", "AFA", "YPF", "GEOF", "SIDE", "AMIA", "ESMA", "OVNI", "OVNIS", "DC-10", "NASA", "ISIS", "IRA", "ETA", "II", "III", "XX", "XIX", "TV", "DJ", "MH370"}
 
 
@@ -264,17 +266,22 @@ def main() -> None:
             "ageRestricted": vid in AGE_RESTRICTED,
         }
 
-    # Coordenadas (de transcription-pipeline/geocode.py): la más precisa que haya, y qué tan precisa es.
+    # Coordenadas (de geocode.py) y qué tan precisas son. Un punto solo cuenta como «lugar» o «zona» si
+    # verify_places.py comprobó su tipo, tamaño y país; sin esa comprobación no va al mapa.
     geo = json.loads((DATA / "geo.json").read_text(encoding="utf-8")) if (DATA / "geo.json").exists() else {}
-    region_fix = {"CABA": "Ciudad Autónoma de Buenos Aires"}
+    detail = json.loads((DATA / "geo_detail.json").read_text(encoding="utf-8")) if (DATA / "geo_detail.json").exists() else {}
+    # coincidencias revisadas a mano que ninguna regla detecta: {consulta: motivo}
+    rejected = json.loads((DATA / "geo_rejected.json").read_text(encoding="utf-8")) if (DATA / "geo_rejected.json").exists() else {}
     for s in stories.values():
-        place, region, country = (s.get("place") or "").strip(), region_fix.get(s.get("region") or "", s.get("region") or ""), (s.get("country") or "").strip()
         s["geo"] = None
-        for q, level in ((", ".join(x for x in (place, region, country) if x), "lugar"), (", ".join(x for x in (place, country) if x), "lugar"),
-                         (", ".join(x for x in (region, country) if x), "provincia"), (country, "pais")):
-            if q and geo.get(q):
-                if level == "lugar" and not place:
-                    level = "provincia" if region else "pais"
+        for q, level in geo_queries(s):
+            if level == "lugar":
+                found = None if q in rejected else detail.get(q)
+                checked = classify(found, s.get("countryCode", ""), s.get("place") or "")
+                if checked in ("lugar", "zona"):
+                    s["geo"] = [round(found["lat"], 4), round(found["lon"], 4), checked]
+                    break
+            elif geo.get(q):
                 s["geo"] = [round(geo[q][0], 4), round(geo[q][1], 4), level]
                 break
     for s in stories.values():  # duración del video, para los datos estructurados (SEO)
@@ -373,6 +380,8 @@ def main() -> None:
     # Fotos y "quién es" de cada persona (transcription-pipeline/fetch_photos.py). Las imágenes se enlazan desde Wikimedia, no se alojan.
     # "todo": el artículo es de otra persona (se descarta entero); si no, solo se descarta la foto.
     wiki, bad = load("person_photos.json", {}), load("photos_rejected.json", {})
+    # quienes participan en una sola historia: solo las fotos confirmadas por otra persona de esa historia
+    wiki = {**load("participant_photos.json", {}).get("found", {}), **wiki}
     info = {}
     for k, v in wiki.items():
         if bad.get(k, {}).get("todo"):

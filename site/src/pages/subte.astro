@@ -15,30 +15,66 @@ const zones = [...new Set(dated.map((s) => zoneOf(yearOf(s.start)!)))].sort((a, 
 const lines = Object.keys(CATS).map((k) => ({ k, list: dated.filter((s) => s.cat === k) })).filter((l) => l.list.length).sort((a, b) => b.list.length - a.list.length);
 const LETTERS = "ABCDEFGHIJ";
 
-const SP = 24, PAD = 34, LEFT = 190, TOP = 70, BAND = 150, LINE_Y = 118; // espaciado de estaciones, márgenes y alto de cada franja
+const SP = 24, PAD = 34, LEFT = 190; // espaciado de estaciones y márgenes
+const TOP = 6, LABEL = 142; // LABEL: aire arriba de cada línea para los nombres inclinados
+const LANE = 7, FIRST_LANE = 16; // separación entre carriles de combinaciones
 const zoneW: Record<string, number> = {}, zoneX: Record<string, number> = {};
 let x = LEFT;
 for (const z of zones) {
   const most = Math.max(...lines.map((l) => l.list.filter((s) => zoneOf(yearOf(s.start)!) === z).length));
   zoneW[z] = Math.max(90, most * SP + PAD * 2 - SP); zoneX[z] = x; x += zoneW[z];
 }
-const WIDTH = x + 60, HEIGHT = TOP + lines.length * BAND + 30;
+const WIDTH = x + 60;
 
 type St = { s: (typeof stories)[number]; x: number; y: number; line: number };
 const pos: Record<string, St> = {};
 lines.forEach((l, i) => {
-  const y = TOP + i * BAND + LINE_Y;
   for (const z of zones) {
     l.list.filter((s) => zoneOf(yearOf(s.start)!) === z).sort((a, b) => yearOf(a.start)! - yearOf(b.start)!)
-      .forEach((s, j) => (pos[s.id] = { s, x: zoneX[z] + PAD + j * SP, y, line: i }));
+      .forEach((s, j) => (pos[s.id] = { s, x: zoneX[z] + PAD + j * SP, y: 0, line: i }));
   }
 });
 const conns = keptConnections.filter((c) => pos[c.a] && pos[c.b]);
+
+// Cada combinación dentro de una misma línea tiene su carril: dos que se solapan nunca van a la misma profundidad.
+// Las cortas van pegadas a la línea y las largas más abajo.
+const laneOf = new Map<(typeof conns)[number], number>();
+const laneCount = lines.map((_, i) => {
+  const arcs = conns.filter((c) => pos[c.a].line === i && pos[c.b].line === i)
+    .map((c) => ({ c, lo: Math.min(pos[c.a].x, pos[c.b].x), hi: Math.max(pos[c.a].x, pos[c.b].x) }))
+    .sort((a, b) => a.hi - a.lo - (b.hi - b.lo) || a.lo - b.lo);
+  const lanes: { lo: number; hi: number }[][] = [];
+  for (const arc of arcs) {
+    // pueden compartir carril si como mucho se tocan en una estación
+    let n = lanes.findIndex((lane) => lane.every((o) => arc.hi <= o.lo || arc.lo >= o.hi));
+    if (n < 0) n = lanes.push([]) - 1;
+    lanes[n].push(arc);
+    laneOf.set(arc.c, n);
+  }
+  return lanes.length;
+});
+
+// cada franja es tan alta como lo necesiten sus carriles, así no pisan los nombres de la línea de abajo
+const band: { top: number; y: number; end: number }[] = [];
+let cursor = TOP;
+laneCount.forEach((n) => {
+  const y = cursor + LABEL, end = y + (n ? FIRST_LANE + (n - 1) * LANE + 18 : 22);
+  band.push({ top: cursor, y, end });
+  cursor = end;
+});
+for (const p of Object.values(pos)) p.y = band[p.line].y;
+const HEIGHT = cursor + 34; // aire abajo para la barra de desplazamiento
 const hub = new Set(conns.flatMap((c) => [c.a, c.b]));
 const short = (t: string) => (t.length > 30 ? t.slice(0, 29).trimEnd() + "…" : t);
 const dash: Record<string, string> = { consecuencia: "", persona: "7 5", contexto: "2 5" };
-const curve = (a: St, b: St) => {
-  if (a.line === b.line) { const h = Math.min(70, Math.abs(b.x - a.x) * 0.35 + 16); return `M${a.x} ${a.y} C${a.x} ${a.y + h} ${b.x} ${b.y + h} ${b.x} ${b.y}`; }
+const curve = (c: (typeof conns)[number]) => {
+  const a = pos[c.a], b = pos[c.b];
+  if (a.line === b.line) {
+    // baja a su carril, avanza derecho y vuelve a subir, con las esquinas redondeadas
+    const [l, r] = a.x <= b.x ? [a, b] : [b, a];
+    const d = FIRST_LANE + laneOf.get(c)! * LANE, k = Math.min(10, d, (r.x - l.x) / 2);
+    return `M${l.x} ${l.y}V${l.y + d - k}Q${l.x} ${l.y + d} ${l.x + k} ${l.y + d}H${r.x - k}Q${r.x} ${r.y + d} ${r.x} ${r.y + d - k}V${r.y}`;
+  }
   const my = (a.y + b.y) / 2;
   return `M${a.x} ${a.y} C${a.x} ${my} ${b.x} ${my} ${b.x} ${b.y}`;
 };
@@ -53,7 +89,12 @@ const used = dated.filter((s) => pos[s.id]);
       </div>
     </div>
     <div class="vsay">
-      <p><b>Cada tema es una línea y cada década, una zona.</b> Tocá una estación para ver su historia.</p>
+      <p><b>Cada tema es una línea y cada década, una zona.</b> Tocá una estación: se resaltan sus combinaciones.</p>
+      <span class="slegend">
+        <span><svg width="30" height="8"><path d="M1 4h28" stroke="var(--accent)" stroke-width="2.5"/></svg>{REL.consecuencia}</span>
+        <span><svg width="30" height="8"><path d="M1 4h28" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="7 5"/></svg>{REL.persona}</span>
+        <span><svg width="30" height="8"><path d="M1 4h28" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="2 5"/></svg>{REL.contexto}</span>
+      </span>
       <details>
         <summary>Cómo leerlo</summary>
         <p>Las estaciones grandes tienen combinación: una conexión con otra historia (la misma persona, una que llevó a la otra o el mismo momento). Hay {conns.length} combinaciones y {used.length} estaciones.</p>
@@ -61,37 +102,37 @@ const used = dated.filter((s) => pos[s.id]);
     </div>
     <p id="search-status" role="status" hidden></p>
   </div>
-  <div class="gwrap">
-    <div class="skey">
-      <span><svg width="30" height="8"><path d="M1 4h28" stroke="var(--accent)" stroke-width="2.5"/></svg>{REL.consecuencia}</span>
-      <span><svg width="30" height="8"><path d="M1 4h28" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="7 5"/></svg>{REL.persona}</span>
-      <span><svg width="30" height="8"><path d="M1 4h28" stroke="var(--accent)" stroke-width="2.5" stroke-dasharray="2 5"/></svg>{REL.contexto}</span>
-    </div>
+  <div class="gwrap" data-anchor>
     <FocusButton />
   <div class="vscroll">
+    <div class="vcontent">
+    <div class="saxis" data-axis aria-hidden="true">
+      {zones.map((z) => (
+        <span class={z === "pre" ? "pre" : undefined} style={`left:${(zoneX[z] / WIDTH) * 100}%; width:${(zoneW[z] / WIDTH) * 100}%`}><b class="long hand">{zoneLabel(z)}</b><b class="mid hand">{z === "pre" ? "<1900" : z}</b></span>
+      ))}
+    </div>
     <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} width={WIDTH} height={HEIGHT} data-k0="0.85" role="img" aria-label="Mapa de subte de las historias">
       {zones.map((z) => (
         <g>
-          <line x1={zoneX[z]} y1={30} x2={zoneX[z]} y2={HEIGHT - 10} stroke="var(--island-line)" stroke-dasharray="2 6" />
-          <text x={zoneX[z] + zoneW[z] / 2} y={24} text-anchor="middle" class="hand" font-size="15" font-weight="700">{zoneLabel(z)}</text>
+          <line x1={zoneX[z]} y1={0} x2={zoneX[z]} y2={HEIGHT - 10} stroke="var(--island-line)" stroke-dasharray="2 6" />
         </g>
       ))}
       {lines.map((l, i) => {
-        const ys = TOP + i * BAND;
+        const { top, y, end } = band[i];
         const xs = l.list.map((s) => pos[s.id].x);
         return (
           <g>
-            <rect x={0} y={ys + 6} width={WIDTH} height={BAND - 12} fill={COLORS[l.k]} opacity="0.045" />
-            <circle cx={36} cy={ys + LINE_Y} r={15} fill={COLORS[l.k]} />
-            <text x={36} y={ys + LINE_Y + 5} text-anchor="middle" font-size="15" font-weight="800" fill="var(--bg)" style="fill: var(--bg)">{LETTERS[i]}</text>
-            <text x={60} y={ys + LINE_Y - 4} font-size="14" font-weight="800">{CATS[l.k]}</text>
-            <text x={60} y={ys + LINE_Y + 14} font-size="12" class="muted">{l.list.length} estaciones</text>
-            <path d={`M${Math.min(...xs) - 14} ${ys + LINE_Y}H${Math.max(...xs) + 14}`} stroke={COLORS[l.k]} stroke-width="6" stroke-linecap="round" />
+            <rect x={0} y={top + 4} width={WIDTH} height={end - top - 8} fill={COLORS[l.k]} opacity="0.045" />
+            <circle cx={36} cy={y} r={15} fill={COLORS[l.k]} />
+            <text x={36} y={y + 5} text-anchor="middle" font-size="15" font-weight="800" fill="var(--bg)" style="fill: var(--bg)">{LETTERS[i]}</text>
+            <text x={60} y={y - 4} font-size="14" font-weight="800">{CATS[l.k]}</text>
+            <text x={60} y={y + 14} font-size="12" class="muted">{l.list.length} estaciones</text>
+            <path d={`M${Math.min(...xs) - 14} ${y}H${Math.max(...xs) + 14}`} stroke={COLORS[l.k]} stroke-width="6" stroke-linecap="round" />
           </g>
         );
       })}
-      <g class="vlinks" fill="none" stroke="var(--accent)" stroke-width="2.2" opacity="0.85">
-        {conns.map((c) => <path d={curve(pos[c.a], pos[c.b])} data-a={c.a} data-b={c.b} stroke-dasharray={dash[c.kind] || ""} pathLength={dash[c.kind] ? undefined : 1}>{!byId[c.a].ageRestricted && !byId[c.b].ageRestricted && <title>{c.title}: {c.why}</title>}</path>)}
+      <g class="vlinks slinks" fill="none" stroke="var(--accent)">
+        {conns.map((c) => <path d={curve(c)} data-a={c.a} data-b={c.b} stroke-dasharray={dash[c.kind] || ""} pathLength={dash[c.kind] ? undefined : 1}>{!byId[c.a].ageRestricted && !byId[c.b].ageRestricted && <title>{c.title}: {c.why}</title>}</path>)}
       </g>
       {Object.values(pos).map((p) => (
         <g data-sid={p.s.id} tabindex="0" role="button" aria-label={safeTitle(p.s)}>
@@ -101,6 +142,7 @@ const used = dated.filter((s) => pos[s.id]);
         </g>
       ))}
     </svg>
+    </div>
   </div>
   </div>
   <script type="application/json" id="cats-data" set:html={JSON.stringify(CATS)} />
@@ -110,6 +152,23 @@ const used = dated.filter((s) => pos[s.id]);
 </ViewShell>
 
 <style is:global>
-  .skey { position: absolute; z-index: 2; bottom: 10px; left: 10px; display: flex; flex-wrap: wrap; gap: 4px 12px; max-width: calc(100% - 20px); padding: 7px 10px; font-size: 12px; color: var(--muted); pointer-events: none; background: color-mix(in srgb, var(--island) 92%, transparent); border: 1px solid var(--island-line); border-radius: 8px; }
-  .skey span { display: inline-flex; align-items: center; gap: 6px; }
+  .slegend { display: inline-flex; flex-wrap: wrap; gap: 4px 14px; }
+  .slegend span { display: inline-flex; align-items: center; gap: 6px; }
+  /* combinaciones tranquilas hasta que se toca una estación */
+  .slinks path { stroke-width: 1.6; stroke-opacity: .55; }
+  .vscroll svg.linked [data-sid].me circle { fill: #FFD43B; }
+  /* años: quedan arriba aunque se baje, y acompañan al dibujo de costado y con el zoom */
+  /* tiene que medir lo mismo que el dibujo entero (no una pantalla): si no, la barra de años se va al bajar */
+  .vcontent { flex: none; align-self: flex-start; display: flex; flex-direction: column; justify-content: safe center; width: max-content; min-width: 100%; height: max-content; min-height: 100%; }
+  .vcontent > svg { margin: 0 auto; }
+  .saxis { position: sticky; top: 0; z-index: 1; flex: none; height: 34px; margin: 0 auto; background: var(--island); border-bottom: 1px solid var(--island-line); }
+  .saxis span { position: absolute; top: 0; bottom: 0; container-type: inline-size; overflow: hidden; border-left: 1px dashed var(--island-line); }
+  .saxis b { position: absolute; inset: 0; display: grid; place-items: center; font-size: 15px; white-space: nowrap; color: var(--ink); }
+  .saxis .mid { display: none; font-size: 12px; }
+  @container (max-width: 76px) { .saxis .long { display: none; } .saxis .mid { display: grid; } }
+  @container (max-width: 34px) { .saxis .mid { display: none; } }
+  /* "Antes de 1900" es más largo que un rango de años: pasa antes a la forma corta */
+  @container (max-width: 112px) { .saxis .pre .long { display: none; } .saxis .pre .mid { display: grid; } }
+  @container (max-width: 40px) { .saxis .pre .mid { display: none; } }
+  .gwrap[data-anchor] > .focus-btn { top: 44px; }
 </style>

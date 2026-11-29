@@ -1,0 +1,2224 @@
+{
+ "found": {},
+ "checked": [],
+ "searched": [
+  "abigail-barry",
+  "abigail-folger",
+  "abraham-bartlett",
+  "abraham-beame",
+  "addie-wadlow",
+  "adolf-dassler",
+  "adolfo-teodoro-alvarez",
+  "adolfo-tortolo",
+  "agustin-olivera",
+  "aidan-chamberlain",
+  "alain-scellier",
+  "alan-alexander-milne",
+  "alan-passaro",
+  "alan-stewart",
+  "albert-nufer",
+  "alberto-garganta",
+  "alberto-irazabal-irigoyen",
+  "alberto-julio-candioti",
+  "albina-larice",
+  "alcira-iribarren",
+  "aldo-bruschi",
+  "alejandro-angel-muscio",
+  "alejandro-bertolotti",
+  "alexander-akimov",
+  "alexander-haig",
+  "alexei-ananenko",
+  "alfonso-jacquin",
+  "alfonso-reyes-echandia",
+  "alfredo-astiz",
+  "alfredo-aubone",
+  "alfredo-fernandez--dfibssvbb-4",
+  "alfredo-galmarini",
+  "alfredo-geri",
+  "alfredo-lowenstein",
+  "alfredo-velez-mariconde",
+  "alice-hood-hammatt",
+  "allan-w-eckert",
+  "alphonse-bertillon",
+  "alvaro-protti",
+  "amadeo-frugoli",
+  "amadeo-sabattini",
+  "amarro-fiamberti",
+  "amelia-maggia",
+  "americo-di-vietro",
+  "americo-ghioldi",
+  "amin-al-hafiz",
+  "ana-valeria-schoklender",
+  "analerto-alcaraz",
+  "anatoli-alexandrov",
+  "anatoli-diatlov",
+  "andre-poisson",
+  "andrea-purgatori",
+  "andres-almarales",
+  "andrew-thornton",
+  "andy-mulvihill",
+  "anesia-kowalski",
+  "angel-angelini",
+  "angel-fulco",
+  "angel-garcia-menendez",
+  "angel-maturino-resendiz",
+  "angelica-romano",
+  "angelina-guskova",
+  "anibal-eugenio-vivo",
+  "anibal-gonzalez-higonet",
+  "anibal-gordon",
+  "anibal-olivieri",
+  "anibal-uset",
+  "ann-elizabeth-isham",
+  "ann-hodges",
+  "antonio-cobos",
+  "antonio-de-la-rua",
+  "antonio-egas-moniz",
+  "antonio-jose-plaza",
+  "antonio-lara",
+  "antonio-pisano",
+  "antonio-ribera",
+  "antonio-rivero",
+  "antonio-rivolta",
+  "antonio-suarez-zabala",
+  "antonio-troccoli",
+  "antonio-vizintin",
+  "argentino-auster",
+  "armin-dassler",
+  "arnoldo-stutz",
+  "art-babbitt",
+  "arthur-roeder",
+  "artur-korneyev",
+  "arturo-nogueira",
+  "augusta-gein",
+  "azaria-chamberlain",
+  "azucena-villaflor-de-de-vincenti",
+  "barnum-brown--ntzcckmei-s",
+  "bartolome-mitre",
+  "beatriz-abagge",
+  "bebe-kamin",
+  "belisario-betancur",
+  "benjamin-andres-menendez",
+  "benjamin-gargiulo",
+  "benjamin-guggenheim",
+  "benjamin-solari-parravicini",
+  "benjamin-tomas-solari",
+  "benjamin-waterhouse-hawkins",
+  "bernard-aulet",
+  "bernice-warden",
+  "bill-aucoin",
+  "billy-kimber",
+  "birdie-guy",
+  "bob-keeshan",
+  "bobby-beausoleil",
+  "bomi-bulsara",
+  "boris-baranov",
+  "boris-shcherbina",
+  "brian-hewitt",
+  "brian-ingram",
+  "brian-robson",
+  "cacho-fontana",
+  "captula-zar-nombre-dudoso",
+  "carlos-alberto-farnos",
+  "carlos-alberto-vicio",
+  "carlos-augusto-rodriguez-vera",
+  "carlos-benito-jauregui",
+  "carlos-davis--pgdzinb4woo",
+  "carlos-eduardo-jerez",
+  "carlos-enrique",
+  "carlos-enrique-barbero",
+  "carlos-fort",
+  "carlos-garay",
+  "carlos-garcia-lopez",
+  "carlos-guillermo-suarez-mason",
+  "carlos-gustavo-fontana",
+  "carlos-henrique-raposo",
+  "carlos-horacio-hidalgo",
+  "carlos-horacio-uran",
+  "carlos-jaime-garcia",
+  "carlos-maria-romero-pavon",
+  "carlos-miguel",
+  "carlos-novelli",
+  "carlos-paolillo",
+  "carlos-sanzol",
+  "carlos-soto",
+  "carlos-wiater",
+  "carlos-zunino",
+  "carmela-vitale",
+  "carmen-moreno--qraaahuwtl4",
+  "carol-hoff",
+  "carolyn-frederick",
+  "catherine-wolfe-donohue",
+  "cecil-drinker",
+  "cecilia-giubileo",
+  "cecilia-viberti",
+  "celina-cordeiro-abagge",
+  "cesarea-abuela-de-favaloro",
+  "charles-berlitz",
+  "charles-joughin",
+  "charles-taylor",
+  "charlotte-purcell",
+  "chiang-kai-shek",
+  "christopher-maier",
+  "christopher-robin-milne",
+  "christopher-scarver",
+  "claudia-benton",
+  "claudio-calabrese",
+  "claudio-daniel-troglia",
+  "claudio-de-acha",
+  "claudio-matos-rodriguez",
+  "cleo-mcvicker",
+  "clyde-pereyra--zo466fbggce",
+  "constantino-davidoff",
+  "cris-miro",
+  "cristina-guarin",
+  "cristina-silva--vmv5n-lcbca",
+  "d-b-cooper",
+  "daniel-lacase",
+  "daniel-munoz--qsp0nupsytc",
+  "daniel-puccio",
+  "daniel-racero",
+  "dante-lagurara",
+  "david-basile",
+  "david-bret",
+  "david-greenglass",
+  "david-jenkins",
+  "david-kellman",
+  "david-lebon",
+  "david-turpin",
+  "demetrio-perez-araujo",
+  "denise-briant",
+  "deodoro-roca",
+  "diana-de-gales",
+  "diogenes-zugarramurdi",
+  "dionisio-diaz--lzl-93kyyky",
+  "dionisio-gomez--skchfxjnvsc",
+  "dolores-tomasa-parravicini-noriega",
+  "domenico-fontana",
+  "domingo-flores--pdldlvpxz0",
+  "domingo-sabatino",
+  "domingo-troitino",
+  "donald-borges",
+  "douglas-macarthur",
+  "eben-byers",
+  "ed-gein",
+  "edgar-cayce",
+  "edgar-guzman-lopez",
+  "edgar-samuel-andrew",
+  "edgardo-esteban",
+  "edmond-navratil",
+  "edmund-hillary",
+  "edna-hussman",
+  "eduardo-costa",
+  "eduardo-de-valfierno",
+  "eduardo-faciolo",
+  "eduardo-falu",
+  "eduardo-gonzalez-arenas",
+  "eduardo-lonardi",
+  "eduardo-luis-aulet",
+  "eduardo-salatino",
+  "edward-drinker-cope",
+  "edward-galland",
+  "edward-john-smith",
+  "edward-lynch",
+  "edward-van-winkle-jones",
+  "edwin-leman",
+  "eli-cohen",
+  "elizabeth-morris",
+  "emilce-moler",
+  "emilia-ortiz--m-g7l8gej3y",
+  "emilio-naum",
+  "emilio-nielsen",
+  "emilio-petcoff",
+  "emilio-teodoro-grasselli",
+  "enrique-angelelli",
+  "enrique-camarena",
+  "enrique-garcia-moreno",
+  "enrique-lynch-arribalzaga",
+  "enrique-marquez-barajas",
+  "enrique-penjerek",
+  "enrique-sdrech",
+  "ephraim-che",
+  "epifania-calvo",
+  "ernesto-fonseca-carrillo",
+  "ernesto-lorenzo",
+  "esperanza-hernandez-mejia",
+  "esteban-pippo",
+  "esteban-viberti",
+  "esteban-virguez",
+  "estela-de-carlotto",
+  "ethel-rosenberg",
+  "eugene-hodges",
+  "eugene-mulvihill",
+  "evandro-ramos-caetano",
+  "federico-antonio-minicucci",
+  "federico-moura",
+  "federico-peralta-ramos",
+  "federico-pippo",
+  "felipe-fort",
+  "felix-sordo",
+  "fernando-blanco-gomez",
+  "fernando-centeno",
+  "fernando-parrado",
+  "fernando-sesma-manzano",
+  "florence-schaffner",
+  "florencia-de-la-v",
+  "florencio-eliseo-sanchez",
+  "francis-galton",
+  "francisca-rojas--0avs5qob5le",
+  "francisco-brualla",
+  "francisco-laureana",
+  "francisco-lopez-muntaner",
+  "francisco-manrique",
+  "francisco-merino",
+  "francisco-nievas",
+  "frank-fournier",
+  "frederick-fleet",
+  "frederick-flinn",
+  "gabriel-andrade",
+  "gabriela-ceppi",
+  "george-fitch",
+  "george-morber",
+  "george-washington",
+  "george-willis",
+  "george-x-sand",
+  "georges-cuvier",
+  "gerardo-vidal",
+  "gideon-mantell",
+  "giorgio-alessio",
+  "giuseppe-fiorelli",
+  "gonzalo-balderas",
+  "gordon-vette",
+  "grace-fryer",
+  "graciela-romero--xg0ffcisx9m",
+  "graeme-johnstone",
+  "greg-cassin",
+  "gregory-tanyileke",
+  "guenzel-aguachaval",
+  "guido-suller",
+  "guillermo-dominguez-matheu",
+  "guillermo-fernandez-laborda",
+  "guillermo-heredia",
+  "guillermo-ireno-torres",
+  "guillermo-patricio-kelly",
+  "guillermo-vallejo",
+  "gunther-lessing",
+  "gustavo-calotti",
+  "gustavo-contepomi",
+  "gustavo-mosquera",
+  "h-s-wong",
+  "hafez-al-assad",
+  "haraldur-sigurdsson",
+  "harold-holt",
+  "harold-mccluskey",
+  "harold-wadlow",
+  "harrison-martland",
+  "harry-colebourn",
+  "harry-gold",
+  "hazel-kuser",
+  "hector-ceppi",
+  "hector-gilberti",
+  "hector-hugo-di-pietro",
+  "hector-marcelo-heredia",
+  "hector-somoza",
+  "hector-vicente-bolea",
+  "henry-gein",
+  "henry-kissinger",
+  "hernan-bernasconi",
+  "hernan-bezo",
+  "hiroo-onoda",
+  "hisao-tani",
+  "horacio-luis-castillo",
+  "horacio-ungaro",
+  "horacio-vazquez--jcarx3hkcyu",
+  "horst-dassler",
+  "howard-dully",
+  "howard-hughes",
+  "hugo-aspitia",
+  "hugo-jimenez",
+  "hugo-sosa--emk1jr2jexm",
+  "hugo-trogu",
+  "humberto-bidoni",
+  "ida-raffaelli",
+  "ines-lancetti",
+  "irene-rudolph",
+  "iris-chang",
+  "irma-franco",
+  "irving-kaufman",
+  "isidro-rito-romero",
+  "ivan-ramirez-quintero",
+  "ivo-nutarelli",
+  "iwane-matsui",
+  "j-bruce-ismay",
+  "jacinda-ardern",
+  "jacobo-zabludovsky",
+  "jaime-de-nevares",
+  "jaime-far-suau",
+  "jaime-lamont-smart",
+  "jaime-perriaux",
+  "jaime-torrabadella",
+  "james-hydrick",
+  "james-watts",
+  "jane-russell",
+  "javier-methol",
+  "jay-sebring",
+  "jean-harlow",
+  "jean-louis-camerini",
+  "jean-marie-cayol",
+  "jean-peters",
+  "jean-pierre-saint-ours",
+  "jeremy-moore",
+  "jesse-anderson",
+  "jesse-owens",
+  "jesus-armando-arias-cabrales",
+  "jesus-javier-bocalon",
+  "jimena-hernandez",
+  "joaquin-phoenix",
+  "joe-blaney",
+  "joe-hession",
+  "joey-molland",
+  "johann-ludwig-casper",
+  "john-jacob-astor-iv",
+  "john-magee",
+  "john-mcewen",
+  "john-ostrom",
+  "john-rabe",
+  "john-snow",
+  "jorge-aguado",
+  "jorge-alfredo-bassi",
+  "jorge-alvarez--qraaahuwtl4",
+  "jorge-antonio-berges",
+  "jorge-antonio-ibanez",
+  "jorge-ben-jor",
+  "jorge-camarasa",
+  "jorge-cutini",
+  "jorge-diaz--pdldlvpxz0",
+  "jorge-eduardo-acosta",
+  "jorge-falcone",
+  "jorge-garay",
+  "jorge-hector-di-pasquale",
+  "jorge-hernandez",
+  "jorge-rodriguez-marquez",
+  "jorge-rojas-silveyra",
+  "jose-alberto-mensi",
+  "jose-alfredo-teruggi",
+  "jose-alvarez--uq0pulmrjnk",
+  "jose-bautista-barrientos",
+  "jose-bonaparte",
+  "jose-campos",
+  "jose-flores-sanchez",
+  "jose-francisco-suarez-mason",
+  "jose-lauriano-rocha",
+  "jose-luis-jordan-moreno",
+  "jose-luis-jordan-pena",
+  "jose-machado",
+  "jose-maria",
+  "jose-maria-castedo",
+  "jose-roque-perez",
+  "jose-ruben-bianco",
+  "josefa-ernaga",
+  "joseph-bazalgette",
+  "joseph-bell",
+  "joseph-mcvicker",
+  "joseph-nkwain",
+  "josephine-konvicka",
+  "joshua-slocum",
+  "juan-alberto-mino",
+  "juan-angel-pirker",
+  "juan-baigorri-velar",
+  "juan-bautista-favaloro",
+  "juan-bosski",
+  "juan-carlos-lucero",
+  "juan-chico",
+  "juan-cima",
+  "juan-diaz--lzl-93kyyky",
+  "juan-hankel",
+  "juan-jesus-posadas-ocampo",
+  "juan-jose-favaloro",
+  "juan-manuel-blanes",
+  "juan-martin-garciga",
+  "juan-miguel-wolk",
+  "juan-ramon-balmaceda",
+  "juan-vucetich",
+  "juanito-belmonte",
+  "julian-william-kent",
+  "julieta-dominguez-reyes",
+  "julieta-sandoval",
+  "julio-cesar-andrade",
+  "julio-cesar-ferradas",
+  "julio-desiderio-burlando",
+  "julio-pacheco",
+  "julius-rosenberg",
+  "kahlia-chamberlain",
+  "karen-sirnic",
+  "karl-decker",
+  "kate-del-castillo",
+  "kate-moore",
+  "katherine-schaub",
+  "katherine-taylor",
+  "kay-zufall",
+  "keith-amies",
+  "ken-kesey",
+  "kiko-chavez",
+  "kim-john-strader",
+  "klaus-fuchs",
+  "konerak-sinthasomphone",
+  "lalo-gonzalez--lzl-93kyyky",
+  "laura-damianovich-de-cerredo",
+  "laura-muzzio-de-villano",
+  "lawrence-david-kusche",
+  "leafie-mason",
+  "leandro-bossi",
+  "lena-davila",
+  "leno-labianca",
+  "leon-zimerman",
+  "leonard-grossman",
+  "leonid-toptunov",
+  "leonidas-marinelli",
+  "les-simpson",
+  "licio-gelli",
+  "lidia-elsa-satragno",
+  "liliana-zarate-belletti",
+  "linda-kasabian",
+  "lindy-chamberlain",
+  "lino-patalano",
+  "liudmila-ignatenko",
+  "louis-beroud",
+  "louise-turpin",
+  "lourdes-guerrero",
+  "lucio-berto",
+  "luis-alberto-valor",
+  "luis-batlle-berres",
+  "luis-de-la-fuente",
+  "luis-fernando-iribarren",
+  "luis-irazabal-lobo",
+  "luis-juan-iribarren",
+  "luis-maria-de-pablo-pardo",
+  "luis-otero-cifuentes",
+  "luis-ramos--lzl-93kyyky",
+  "luis-ventura",
+  "luis-vernet",
+  "luz-mary-portela",
+  "madeline-piller",
+  "mae-keane",
+  "mal-evans",
+  "manuel-carballal",
+  "manuel-cardoso",
+  "manuel-solanet",
+  "manuel-valderrama",
+  "manuela-kahaney",
+  "marcel-petiot",
+  "marcelino-cabrera--bqhrvct3660",
+  "marcelle-caretto",
+  "marcelo-gordon",
+  "marcelo-iribarren",
+  "marcelo-perez-del-castillo",
+  "margaret-hays",
+  "maria-antonia-delgado",
+  "maria-bjornstam",
+  "maria-cecilia-iribarren",
+  "maria-celeste-ferreira",
+  "maria-clara-ciocchini",
+  "maria-claudia-falcone",
+  "maria-del-carmen-melo",
+  "maria-gabriela-epumer",
+  "maria-gracia-roca",
+  "maria-lola-eudora-ceballos",
+  "maria-luisa-diaz",
+  "maria-mabel-sixti",
+  "maria-rosa-boni",
+  "maria-rosa-yorio",
+  "maria-trinidad-ramirez-poblano",
+  "marie-curie",
+  "marilyn-myers",
+  "marina-ramos--lzl-93kyyky",
+  "mario-amadeo",
+  "mario-eduardo-firmenich",
+  "mario-naldini",
+  "mario-nello-zurro",
+  "mario-neumann",
+  "mario-rodriguez--emk1jr2jexm",
+  "marisa-zoca-pedreira",
+  "marjorie-gillespie",
+  "mark-david-young",
+  "mark-mitchell",
+  "marta-ofelia-stutz",
+  "marta-traba",
+  "marty-balin",
+  "mary-anning",
+  "mary-hogan",
+  "mary-schweitzer",
+  "matthew-scott",
+  "maurice-cohen",
+  "maurice-mcdonald",
+  "maurice-williamson",
+  "mauricio-oliveira-anastacio",
+  "mauricio-schoklender",
+  "mauricio-zamudio",
+  "max-starkloff",
+  "max-theiler",
+  "melitona-enrique",
+  "melodie-nakachian",
+  "mercedes-sosa--qraaahuwtl4",
+  "meredith-hunter",
+  "michael-chamberlain",
+  "michael-meeropol",
+  "michael-white",
+  "michel-halbwachs",
+  "michel-marcel-navratil",
+  "michel-navratil",
+  "mick-jagger",
+  "miguel-abuelo",
+  "miguel-angel-coy",
+  "miguel-angel-salinas",
+  "miguel-angel-zavala-ortiz",
+  "miguel-cano",
+  "miguel-del-castillo",
+  "miguel-fitzgerald",
+  "miguel-garcia--qraaahuwtl4",
+  "miguel-osvaldo-etchecolatz",
+  "mike-gibbins",
+  "milivoje-pesic",
+  "minnie-vautrin",
+  "mirta-noemi-godoy",
+  "morrie-davis--t9lfqumjhqw",
+  "nadia-majald",
+  "nadine-etienne",
+  "natacha-josefa-weeks",
+  "nelida-bollini-de-prado",
+  "nelida-oneto-de-gianolli",
+  "nelly-fernandez--m-g7l8gej3y",
+  "nestor-blondi",
+  "nestor-celasco",
+  "nestor-noriega",
+  "nestor-romano",
+  "nikolai-fomin",
+  "nils-bejerot",
+  "nito-mestre",
+  "noah-mcvicker",
+  "norberto-oyarbide",
+  "norberto-pacula",
+  "norio-suzuki",
+  "norma-mirtha-penjerek",
+  "norma-monfardini",
+  "norman-larsen",
+  "norman-sirnic",
+  "numa-turcatti",
+  "omar-facciuto",
+  "omayra-sanchez--d4c6f9b5dae",
+  "oriel-briant",
+  "orlando-arrechea-ocoro",
+  "orlando-novelo",
+  "oscar-aredes",
+  "oscar-bianchi",
+  "oscar-lozano-gonzalez",
+  "oscar-moro",
+  "oscar-vicchi",
+  "osvaldo-marcineiro",
+  "othniel-charles-marsh",
+  "pablo-diaz--dfibssvbb-4",
+  "pablo-diaz-ramirez",
+  "pablo-lopez--rtw-iaqxu9u",
+  "pablo-schoklender",
+  "paola-papi",
+  "patricia-miranda",
+  "patricia-perea",
+  "patricio-pincheira-villalobos",
+  "patty-hearst",
+  "paulino-lavagno",
+  "pearl-payne",
+  "pedro-aznar",
+  "pedro-cahn",
+  "pedro-gomez--skchfxjnvsc",
+  "pedro-maidana",
+  "pedro-rodriguez-nicolas",
+  "pedro-romaniuk",
+  "pedro-tato-ruiz",
+  "pedro-valquinta",
+  "pedro-vecchio",
+  "peg-looney",
+  "pete-ham",
+  "peter-asher",
+  "peter-deantoni",
+  "peter-lynch",
+  "peter-mahon",
+  "peter-mulgrew",
+  "peter-neubauer",
+  "pierre-bayona",
+  "placido-domingo",
+  "plinio-el-joven",
+  "plinio-el-viejo",
+  "primo-carnera",
+  "quinta-mcdonald",
+  "rafael-caride-simon",
+  "rafael-caro-quintero",
+  "rafael-echavarren",
+  "rafael-farriols",
+  "rafaela-villavicencio",
+  "raffo-de-vidal",
+  "raja-jasdhawal",
+  "randolph-apperson-hearst",
+  "raul-bocalon",
+  "raul-horacio-barragan",
+  "raul-metz",
+  "ray-kroc",
+  "raymond-berry",
+  "raymond-nakachian",
+  "raymond-nakachian-jr",
+  "raymundo-gleyzer",
+  "raynor-johnson--tf51tyjcmnm",
+  "reagan-chamberlain",
+  "reg-spiers",
+  "rene-guarin",
+  "ricardo-arriazu",
+  "ricardo-balbin",
+  "ricardo-becerra",
+  "ricardo-eugenio-campoamor",
+  "ricardo-ferreira",
+  "ricardo-galvez",
+  "ricardo-manoukian",
+  "ricardo-mazzorin",
+  "ricardo-orona",
+  "ricardo-rave",
+  "richard-brookes",
+  "richard-davis--tjq1o0upkqg",
+  "richard-mcdonald",
+  "richard-owen",
+  "robert-bakker",
+  "robert-ballard",
+  "robert-brennan",
+  "robert-cox",
+  "robert-lehmann-nitsche",
+  "robert-manrique",
+  "robert-meeropol",
+  "robert-pershing-wadlow",
+  "robert-piest",
+  "robert-plot",
+  "robert-shafran",
+  "roberto-arganaraz",
+  "roberto-balmaceda",
+  "roberto-canessa",
+  "roberto-diaz--2cbcqwn2w64",
+  "roberto-eduardo-viola",
+  "roberto-jauregui",
+  "roberto-jose-carmona",
+  "roberto-marquevich",
+  "roberto-olivera",
+  "roberto-vicente-denner",
+  "rock-hudson",
+  "rod-stewart",
+  "rodolfo-achem",
+  "rodolfo-victoriano-franco",
+  "rodrigo-anfruns-papi",
+  "ron-chippindale",
+  "ron-griffiths",
+  "ronald-macrae",
+  "rosa-de-grosso",
+  "rosa-grilo",
+  "rosario-priore",
+  "rosemary-kennedy",
+  "rosemary-labianca",
+  "ross-johnson--t9lfqumjhqw",
+  "roy-chapman-andrews",
+  "roy-cohn",
+  "roy-harley",
+  "ruben-carolini",
+  "ruben-de-la-torre",
+  "ruben-piromalli",
+  "rudolf-dassler",
+  "ruhollah-jomeini",
+  "ruth-greenglass",
+  "ryan-white",
+  "sabin-von-sochocky",
+  "sallie-ellen-ionesco",
+  "sam-holt",
+  "samuel-toranzo-calderon",
+  "sandra-raggio",
+  "santiago-genoves",
+  "sarah-maillefer",
+  "sergio-catalan",
+  "sergio-marchi",
+  "sergio-rod",
+  "sharon-tate",
+  "sigurd-von-wurmb",
+  "stan-polley",
+  "stanley-lord",
+  "stephanie-kwolek",
+  "steven-hicks",
+  "steven-knight",
+  "steven-tuomi",
+  "susan-atkins",
+  "tang-shengzhi",
+  "tex-watson",
+  "therese-walsh",
+  "thomas-andrews",
+  "thomas-james-collins",
+  "tom-evans",
+  "toshiaki-mukai",
+  "tracy-edwards",
+  "troy-hurtubise",
+  "tsuyoshi-noda",
+  "tu-sam",
+  "uri-geller",
+  "valentina-de-andrade",
+  "valeri-bespalov",
+  "valeri-jodemchuk",
+  "valeri-legasov",
+  "vasili-ignatenko",
+  "vicente-leonidas-saadi",
+  "victor-alderete",
+  "victor-basterra",
+  "victor-lustig",
+  "victor-meit",
+  "victor-trivino",
+  "victorio-bonamin",
+  "viktor-briujanov",
+  "vincent-bugliosi",
+  "vincent-gaddis",
+  "vincenzo-perugia",
+  "violet-jessop",
+  "violeta-lo-re",
+  "vladimir-pikalov",
+  "volodimir-pravik",
+  "wallace-hartley",
+  "walter-freeman",
+  "walter-lippmann",
+  "walter-viader",
+  "waylon-jennings",
+  "wilfredo-rojas--zo466fbggce",
+  "william-buckland",
+  "william-clark",
+  "william-jacob-holland",
+  "william-m-bass",
+  "william-murdoch",
+  "william-randolph-hearst",
+  "william-scott",
+  "william-shy",
+  "willy-iturri",
+  "wilmer-krusen",
+  "wojciech-frykowski",
+  "xia-shuqin",
+  "xu-xing",
+  "yasuhiko-asaka",
+  "yves-chaudron",
+  "zunilda-niremperger"
+ ],
+ "candidates": {
+  "plinio-el-joven": {
+   "title": "Plinio el Joven",
+   "desc": "político y escritor romano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Como_-_Dome_-_Facade_-_Plinius_the_Elder.jpg/330px-Como_-_Dome_-_Facade_-_Plinius_the_Elder.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Como_-_Dome_-_Facade_-_Plinius_the_Elder.jpg"
+  },
+  "plinio-el-viejo": {
+   "title": "Plinio el Viejo",
+   "desc": "militar y científico romano (siglo I d. C.)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Plinyelder.jpg/330px-Plinyelder.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Plinyelder.jpg"
+  },
+  "domenico-fontana": {
+   "title": "Domenico Fontana",
+   "desc": "arquitecto italiano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Federico_Zuccari%2C_Ritratto_di_Domenico_Fontana.jpg/330px-Federico_Zuccari%2C_Ritratto_di_Domenico_Fontana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Federico_Zuccari,_Ritratto_di_Domenico_Fontana.jpg"
+  },
+  "giuseppe-fiorelli": {
+   "title": "Giuseppe Fiorelli",
+   "desc": "arqueólogo italiano",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/21/Giuseppe_Fiorelli.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Giuseppe_Fiorelli.jpg"
+  },
+  "george-washington": {
+   "title": "George Washington",
+   "desc": "militar, plantador esclavista y primer presidente de los Estados Unidos",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/330px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
+  },
+  "john-snow": {
+   "title": "John Snow",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/John_Snow.jpg/330px-John_Snow.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "John_Snow.jpg"
+  },
+  "joseph-bazalgette": {
+   "title": "Joseph Bazalgette",
+   "desc": "ingeniero británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Joseph_Bazalgette_by_Lock_%26_Whitfield.jpg/330px-Joseph_Bazalgette_by_Lock_%26_Whitfield.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Joseph_Bazalgette_by_Lock_&_Whitfield.jpg"
+  },
+  "benjamin-waterhouse-hawkins": {
+   "title": "Benjamin Waterhouse Hawkins",
+   "desc": "",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/de/Benjamin_Waterhouse_Hawkins.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Benjamin_Waterhouse_Hawkins.jpg"
+  },
+  "richard-owen": {
+   "title": "Richard Owen",
+   "desc": "biólogo, paleontólogo y anatomista comparativo inglés (1804–1892)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Richard-owen2.jpg/330px-Richard-owen2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Richard-owen2.jpg"
+  },
+  "robert-plot": {
+   "title": "Robert Plot",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Portrait_of_Robert_Plot_D_D_by_Sylvester_Harding.jpg/330px-Portrait_of_Robert_Plot_D_D_by_Sylvester_Harding.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Portrait_of_Robert_Plot_D_D_by_Sylvester_Harding.jpg"
+  },
+  "mary-anning": {
+   "title": "Mary Anning",
+   "desc": "paleontóloga, coleccionista y comerciante de fósiles británica",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mary_Anning_painting.jpg/330px-Mary_Anning_painting.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Mary_Anning_painting.jpg"
+  },
+  "william-buckland": {
+   "title": "William Buckland",
+   "desc": "prominente naturalista, geólogo y paleontólogo inglés que escribió la primera descripción completa de un dinosaurio",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/William_Buckland_by_Thomas_Phillips.jpg/330px-William_Buckland_by_Thomas_Phillips.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "William_Buckland_by_Thomas_Phillips.jpg"
+  },
+  "gideon-mantell": {
+   "title": "Gideon Mantell",
+   "desc": "obstetra, naturalista, geólogo y paleontólogo británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Gideonmantell.jpg/330px-Gideonmantell.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Gideonmantell.jpg"
+  },
+  "georges-cuvier": {
+   "title": "Georges Cuvier",
+   "desc": "naturalista, zoólogo y paleontólogo francés (1769–1832)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Georges_Cuvier_3.jpg/330px-Georges_Cuvier_3.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Georges_Cuvier_3.jpg"
+  },
+  "edward-drinker-cope": {
+   "title": "Edward Drinker Cope",
+   "desc": "paleontólogo y biólogo (1840–1897)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Edcope.jpg/330px-Edcope.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Edcope.jpg"
+  },
+  "othniel-charles-marsh": {
+   "title": "Othniel Charles Marsh",
+   "desc": "paleontólogo estadounidense (1831–1899)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/OthnielCharlesMarsh.jpg/330px-OthnielCharlesMarsh.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "OthnielCharlesMarsh.jpg"
+  },
+  "jose-bonaparte": {
+   "title": "José Bonaparte",
+   "desc": "político francés, rey de Nápoles (1806-1808) y de España (1808-1813)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Jos%C3%A9e_Flaugier_-_Portrait_of_King_Joseph_I_%28ca._1809%29_-_Google_Art_Project.jpg/330px-Jos%C3%A9e_Flaugier_-_Portrait_of_King_Joseph_I_%28ca._1809%29_-_Google_Art_Project.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Josée_Flaugier_-_Portrait_of_King_Joseph_I_(ca._1809)_-_Google_Art_Project.jpg"
+  },
+  "barnum-brown--ntzcckmei-s": {
+   "title": "Barnum Brown",
+   "desc": "paleontólogo estadounidense",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/9c/BarnumBrown_Student.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "BarnumBrown_Student.jpg"
+  },
+  "william-jacob-holland": {
+   "title": "William Jacob Holland",
+   "desc": "científico estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/William_Jacob_Holland.jpg/330px-William_Jacob_Holland.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "William_Jacob_Holland.jpg"
+  },
+  "robert-bakker": {
+   "title": "Robert Bakker",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Dr._Bob_Bakker.jpg/330px-Dr._Bob_Bakker.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Dr._Bob_Bakker.jpg"
+  },
+  "roy-chapman-andrews": {
+   "title": "Roy Chapman Andrews",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Roy_Chapman_Andrews_50488r.jpg/330px-Roy_Chapman_Andrews_50488r.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Roy_Chapman_Andrews_50488r.jpg"
+  },
+  "jose-roque-perez": {
+   "title": "José Roque Pérez",
+   "desc": "abogado argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Roque_P%C3%A9rez.JPG/330px-Roque_P%C3%A9rez.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Roque_Pérez.JPG"
+  },
+  "bartolome-mitre": {
+   "title": "Bartolomé Mitre",
+   "desc": "presidente de Argentina de 1861 hasta 1868",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mitre_sivori_mm.jpg/330px-Mitre_sivori_mm.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Mitre_sivori_mm.jpg"
+  },
+  "max-theiler": {
+   "title": "Max Theiler",
+   "desc": "",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Max_Theiler_nobel.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Max_Theiler_nobel.jpg"
+  },
+  "juan-manuel-blanes": {
+   "title": "Juan Manuel Blanes",
+   "desc": "artista uruguayo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Blanes.jpg/330px-Blanes.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Blanes.jpg"
+  },
+  "steven-knight": {
+   "title": "Steven Knight",
+   "desc": "guionista y director británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Steven_Knight-64548.jpg/330px-Steven_Knight-64548.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Steven_Knight-64548.jpg"
+  },
+  "juan-vucetich": {
+   "title": "Juan Vucetich",
+   "desc": "oficial de policía argentino nacido en Croacia, pionero en sistemas de clasificación de huellas dactilares",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Photo_of_Juan_Vucetich.jpg/330px-Photo_of_Juan_Vucetich.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Photo_of_Juan_Vucetich.jpg"
+  },
+  "francisca-rojas--0avs5qob5le": {
+   "title": "Francisca Rojas",
+   "desc": "",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Huella_pulgar_derecho_Fca_Rojas.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Huella_pulgar_derecho_Fca_Rojas.jpg"
+  },
+  "alphonse-bertillon": {
+   "title": "Alphonse Bertillon",
+   "desc": "policía y forense francés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Alphonse_Bertillon2.jpg/330px-Alphonse_Bertillon2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Alphonse_Bertillon2.jpg"
+  },
+  "francis-galton": {
+   "title": "Francis Galton",
+   "desc": "matemático, explorador, antropólogo, y polímata británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Sir_Francis_Galton%2C_1890s.jpg/330px-Sir_Francis_Galton%2C_1890s.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Sir_Francis_Galton,_1890s.jpg"
+  },
+  "vincenzo-perugia": {
+   "title": "Vincenzo Peruggia",
+   "desc": "artista y ladrón italiano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Vincenzo_peruggia.jpg/330px-Vincenzo_peruggia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Vincenzo_peruggia.jpg"
+  },
+  "louis-beroud": {
+   "title": "Louis Béroud",
+   "desc": "pintor francés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Louis_Beroud_photo.jpg/330px-Louis_Beroud_photo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Louis_Beroud_photo.jpg"
+  },
+  "karl-decker": {
+   "title": "Karl Decker (futbolista)",
+   "desc": "futbolista alemán",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Karl_Decker.jpg/330px-Karl_Decker.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Karl_Decker.jpg"
+  },
+  "edward-john-smith": {
+   "title": "Edward Smith",
+   "desc": "marino británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Edward_J._Smith.jpg/330px-Edward_J._Smith.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Edward_J._Smith.jpg"
+  },
+  "thomas-andrews": {
+   "title": "Thomas Andrews",
+   "desc": "empresario e ingeniero naval británico",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Thomas_Andrews_%C3%BCl.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Thomas_Andrews_ül.jpg"
+  },
+  "frederick-fleet": {
+   "title": "Frederick Fleet",
+   "desc": "marinero británico, superviviente del hundimiento del RMS Titanic",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/FrederickFleet.April1912.jpg/330px-FrederickFleet.April1912.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "FrederickFleet.April1912.jpg"
+  },
+  "william-murdoch": {
+   "title": "William Murdoch",
+   "desc": "ingeniero e inventor escocés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/William_Murdoch_%281754-1839%29.jpg/330px-William_Murdoch_%281754-1839%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "William_Murdoch_(1754-1839).jpg"
+  },
+  "j-bruce-ismay": {
+   "title": "J. Bruce Ismay",
+   "desc": "Empresario británico, presidente de la White Star Line y superviviente del naufragio del RMS Titanic",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/J._Bruce_Ismay.jpeg/330px-J._Bruce_Ismay.jpeg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "J._Bruce_Ismay.jpeg"
+  },
+  "stanley-lord": {
+   "title": "Stanley Lord",
+   "desc": "",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/da/Stanley_Lord.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Stanley_Lord.jpg"
+  },
+  "wallace-hartley": {
+   "title": "Wallace Hartley",
+   "desc": "violinista y director de orquesta británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Wallace_Henry_Harvey.jpg/330px-Wallace_Henry_Harvey.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Wallace_Henry_Harvey.jpg"
+  },
+  "joseph-bell": {
+   "title": "Joseph Bell",
+   "desc": "médico y profesor escocés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Joseph_Bell.jpg/330px-Joseph_Bell.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Joseph_Bell.jpg"
+  },
+  "john-jacob-astor-iv": {
+   "title": "John Jacob Astor IV",
+   "desc": "empresario estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/John_Jacob_Astor_IVb.jpg/330px-John_Jacob_Astor_IVb.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "John_Jacob_Astor_IVb.jpg"
+  },
+  "benjamin-guggenheim": {
+   "title": "Benjamin Guggenheim",
+   "desc": "emprendedor estadounidense",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ea/BGuggenheim.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "BGuggenheim.jpg"
+  },
+  "violet-jessop": {
+   "title": "Violet Jessop",
+   "desc": "camarera y enfermera argentina",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg/330px-Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Violet_Jessop_in_Voluntary_Aid_Detachment_Uniform.jpg"
+  },
+  "robert-ballard": {
+   "title": "Robert Ballard",
+   "desc": "exoficial de la Marina de los Estados Unidos, oceanógrafo y arqueólogo subacuático",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Dr_Robert_Ballard_-_Titanic_Drawing_Office_-_Belfast_31st_Octobe_%2824130072651%29.jpg/330px-Dr_Robert_Ballard_-_Titanic_Drawing_Office_-_Belfast_31st_Octobe_%2824130072651%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Dr_Robert_Ballard_-_Titanic_Drawing_Office_-_Belfast_31st_Octobe_(24130072651).jpg"
+  },
+  "michel-navratil": {
+   "title": "Michel Navratil",
+   "desc": "Víctima del naufragio del RMS Titanic",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Michel_Navratil_Sr.jpg/330px-Michel_Navratil_Sr.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Michel_Navratil_Sr.jpg"
+  },
+  "michel-marcel-navratil": {
+   "title": "Michel Marcel Navratil",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Navratil3.jpg/330px-Navratil3.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Navratil3.jpg"
+  },
+  "ann-elizabeth-isham": {
+   "title": "Ann Isham",
+   "desc": "",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ann_Elizabeth_Isham.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Ann_Elizabeth_Isham.jpg"
+  },
+  "alan-alexander-milne": {
+   "title": "A. A. Milne",
+   "desc": "escritor británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/A_a_milne.jpg/330px-A_a_milne.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "A_a_milne.jpg"
+  },
+  "raymond-berry": {
+   "title": "Raymond Berry",
+   "desc": "jugador estadounidense de fútbol americano",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Berry_1961_Topps.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Berry_1961_Topps.jpg"
+  },
+  "william-clark": {
+   "title": "William Clark",
+   "desc": "militar, gobernador territorial, y explorador estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/William_Clark-Charles_Willson_Peale.jpg/330px-William_Clark-Charles_Willson_Peale.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "William_Clark-Charles_Willson_Peale.jpg"
+  },
+  "walter-lippmann": {
+   "title": "Walter Lippmann",
+   "desc": "Periodista estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Walter_Lippmann_1914.jpg/330px-Walter_Lippmann_1914.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Walter_Lippmann_1914.jpg"
+  },
+  "marie-curie": {
+   "title": "Marie Curie",
+   "desc": "física y química polaca nacionalizada francesa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Marie_Curie_%281900%29.jpg/330px-Marie_Curie_%281900%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Marie_Curie_(1900).jpg"
+  },
+  "eben-byers": {
+   "title": "Eben Byers",
+   "desc": "golfista estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Golfer_Eben_M._Byers.jpg/330px-Golfer_Eben_M._Byers.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Golfer_Eben_M._Byers.jpg"
+  },
+  "robert-pershing-wadlow": {
+   "title": "Robert Wadlow",
+   "desc": "hombre más alto de la historia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Robert_Wadlow_postcard.jpg/330px-Robert_Wadlow_postcard.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Robert_Wadlow_postcard.jpg"
+  },
+  "primo-carnera": {
+   "title": "Primo Carnera",
+   "desc": "boxeador italiano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Primo_Carnera_1933c.jpg/330px-Primo_Carnera_1933c.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Primo_Carnera_1933c.jpg"
+  },
+  "enrique-lynch-arribalzaga": {
+   "title": "Enrique Lynch Arribálzaga",
+   "desc": "político, escritor y naturalista argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Enrique_Arribalzaga.jpg/330px-Enrique_Arribalzaga.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Enrique_Arribalzaga.jpg"
+  },
+  "robert-lehmann-nitsche": {
+   "title": "Roberto Lehmann Nitsche",
+   "desc": "antropólogo alemán",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Roberto_Lehmann-Nietsche.jpg/330px-Roberto_Lehmann-Nietsche.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Roberto_Lehmann-Nietsche.jpg"
+  },
+  "victor-lustig": {
+   "title": "Victor Lustig",
+   "desc": "estafador checo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Victor_Lustig.jpg/330px-Victor_Lustig.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Victor_Lustig.jpg"
+  },
+  "howard-hughes": {
+   "title": "Howard Hughes",
+   "desc": "aviador, ingeniero, empresario industrial y productor de cine estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Howard-Hughes-1938.jpg/330px-Howard-Hughes-1938.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Howard-Hughes-1938.jpg"
+  },
+  "jean-peters": {
+   "title": "Jean Peters",
+   "desc": "actriz estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Jean_Peters_-_1951.jpg/330px-Jean_Peters_-_1951.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jean_Peters_-_1951.jpg"
+  },
+  "jean-harlow": {
+   "title": "Jean Harlow",
+   "desc": "actriz estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Harlow-publicity.jpg/330px-Harlow-publicity.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Harlow-publicity.jpg"
+  },
+  "jane-russell": {
+   "title": "Jane Russell",
+   "desc": "actriz estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Jane_Russell_%281945%29.jpg/330px-Jane_Russell_%281945%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jane_Russell_(1945).jpg"
+  },
+  "dionisio-diaz--lzl-93kyyky": {
+   "title": "Dionisio Díaz",
+   "desc": "niño héroe civil uruguayo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/DionisioDetalle.jpg/330px-DionisioDetalle.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "DionisioDetalle.jpg"
+  },
+  "luis-ramos--lzl-93kyyky": {
+   "title": "Luis Ramos",
+   "desc": "futbolista hondureño",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Ramos_Colon_Luis_Arcangel.jpg/330px-Ramos_Colon_Luis_Arcangel.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Ramos_Colon_Luis_Arcangel.jpg"
+  },
+  "antonio-pisano": {
+   "title": "Pisanello",
+   "desc": "pintor italiano del Renacimiento (c. 1395-c. 1455)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Antonio_marescotti%2C_pisanello.JPG/330px-Antonio_marescotti%2C_pisanello.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Antonio_marescotti,_pisanello.JPG"
+  },
+  "benjamin-solari-parravicini": {
+   "title": "Benjamín Solari Parravicini",
+   "desc": "artista argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Solari_Parravicini.jpg/330px-Solari_Parravicini.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Solari_Parravicini.jpg"
+  },
+  "antonio-egas-moniz": {
+   "title": "António Egas Moniz",
+   "desc": "psiquiatra y neurocirujano portugués",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Moniz.jpg/330px-Moniz.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Moniz.jpg"
+  },
+  "walter-freeman": {
+   "title": "Walter Freeman",
+   "desc": "neurólogo estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Walter_Jackson_Freeman_II.jpg/330px-Walter_Jackson_Freeman_II.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Walter_Jackson_Freeman_II.jpg"
+  },
+  "rosemary-kennedy": {
+   "title": "Rosemary Kennedy",
+   "desc": "hermana de John F. Kennedy",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/TheKennedyFamily1.jpg/330px-TheKennedyFamily1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "TheKennedyFamily1.jpg"
+  },
+  "john-rabe": {
+   "title": "John Rabe",
+   "desc": "comerciante y diplomático alemán",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/John_Rabe.jpeg/330px-John_Rabe.jpeg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "John_Rabe.jpeg"
+  },
+  "minnie-vautrin": {
+   "title": "Minnie Vautrin",
+   "desc": "misionera estadounidense",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Minnie_Vautrin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Minnie_Vautrin.jpg"
+  },
+  "john-magee": {
+   "title": "John Magee",
+   "desc": "",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a0/John_Magee_%281984%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "John_Magee_(1984).jpg"
+  },
+  "iwane-matsui": {
+   "title": "Iwane Matsui",
+   "desc": "oficial japonés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Iwane_Matsui_General_c1933.png/330px-Iwane_Matsui_General_c1933.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Iwane_Matsui_General_c1933.png"
+  },
+  "yasuhiko-asaka": {
+   "title": "Príncipe Yasuhiko Asaka",
+   "desc": "militar, genocida y político japonés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/HIH_Prince_Asaka_Yasuhiko.jpg/330px-HIH_Prince_Asaka_Yasuhiko.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "HIH_Prince_Asaka_Yasuhiko.jpg"
+  },
+  "chiang-kai-shek": {
+   "title": "Chiang Kai-shek",
+   "desc": "1.er Presidente de la República de China (1887–1975)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Jiang_Jieshi2.jpg/330px-Jiang_Jieshi2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jiang_Jieshi2.jpg"
+  },
+  "hisao-tani": {
+   "title": "Hisao Tani",
+   "desc": "criminal de guerra japonés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Lieutenant-General_Hisao_Tani_%28cropped%29.jpg/330px-Lieutenant-General_Hisao_Tani_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Lieutenant-General_Hisao_Tani_(cropped).jpg"
+  },
+  "douglas-macarthur": {
+   "title": "Douglas MacArthur",
+   "desc": "militar estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/MacArthur%282%29.jpg/330px-MacArthur%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "MacArthur(2).jpg"
+  },
+  "iris-chang": {
+   "title": "Iris Chang",
+   "desc": "historiadora estadounidense (1968–2004)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Portrait_photograph_of_Iris_Chang_from_the_1985_edition_of_the_U_and_I_yearbook_of_the_University_Laboratory_High_School_%28Urbana%2C_Illinois%29.jpg/330px-Portrait_photograph_of_Iris_Chang_from_the_1985_edition_of_the_U_and_I_yearbook_of_the_University_Laboratory_High_School_%28Urbana%2C_Illinois%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Portrait_photograph_of_Iris_Chang_from_the_1985_edition_of_the_U_and_I_yearbook_of_the_University_Laboratory_High_School_(Urbana,_Illinois).jpg"
+  },
+  "juan-baigorri-velar": {
+   "title": "Juan Baigorri Velar",
+   "desc": "ingeniero argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Juan_Baigorri_Velar.jpg/330px-Juan_Baigorri_Velar.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Juan_Baigorri_Velar.jpg"
+  },
+  "amadeo-sabattini": {
+   "title": "Amadeo Sabattini",
+   "desc": "político argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Sabattini.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Sabattini.jpg"
+  },
+  "deodoro-roca": {
+   "title": "Deodoro Roca",
+   "desc": "abogado argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Deodoro_Roca.jpg/330px-Deodoro_Roca.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Deodoro_Roca.jpg"
+  },
+  "antonio-de-la-rua": {
+   "title": "Antonio de la Rúa",
+   "desc": "abogado argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Antonio_de_la_R%C3%BAa.jpg/330px-Antonio_de_la_R%C3%BAa.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Antonio_de_la_Rúa.jpg"
+  },
+  "art-babbitt": {
+   "title": "Art Babbitt",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Art_Babbitt_Passport_Photo.jpg/330px-Art_Babbitt_Passport_Photo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Art_Babbitt_Passport_Photo.jpg"
+  },
+  "hiroo-onoda": {
+   "title": "Hirō Onoda",
+   "desc": "militar japonés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Hiroo_Onoda_young.jpg/330px-Hiroo_Onoda_young.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Hiroo_Onoda_young.jpg"
+  },
+  "norio-suzuki": {
+   "title": "Norio Suzuki",
+   "desc": "futbolista japonés",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Norio_Suzuki_2007.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Norio_Suzuki_2007.jpg"
+  },
+  "charles-berlitz": {
+   "title": "Charles Berlitz",
+   "desc": "lingüista estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Berlitzlasheras.jpg/330px-Berlitzlasheras.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Berlitzlasheras.jpg"
+  },
+  "lawrence-david-kusche": {
+   "title": "Larry Kusche",
+   "desc": "escritor estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Larry_Kusche_-_1975_Author_Photo.jpg/330px-Larry_Kusche_-_1975_Author_Photo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Larry_Kusche_-_1975_Author_Photo.jpg"
+  },
+  "joshua-slocum": {
+   "title": "Joshua Slocum",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Joshua_Slocum_cph.3b46344.jpg/330px-Joshua_Slocum_cph.3b46344.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Joshua_Slocum_cph.3b46344.jpg"
+  },
+  "edgar-cayce": {
+   "title": "Edgar Cayce",
+   "desc": "supuesto clarividente y psíquico estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Cayce_1910.jpg/330px-Cayce_1910.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Cayce_1910.jpg"
+  },
+  "adolf-dassler": {
+   "title": "Adolf Dassler",
+   "desc": "empresario alemán",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Adi_dassler_young.jpg/330px-Adi_dassler_young.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Adi_dassler_young.jpg"
+  },
+  "jesse-owens": {
+   "title": "Jesse Owens",
+   "desc": "atleta estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Jesse_Owens_1936.jpg/330px-Jesse_Owens_1936.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jesse_Owens_1936.jpg"
+  },
+  "julius-rosenberg": {
+   "title": "Ethel y Julius Rosenberg",
+   "desc": "matrimonio estadounidense condenado por espionaje",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Julius_and_Ethel_Rosenberg_NYWTS.jpg/330px-Julius_and_Ethel_Rosenberg_NYWTS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Julius_and_Ethel_Rosenberg_NYWTS.jpg"
+  },
+  "ethel-rosenberg": {
+   "title": "Ethel y Julius Rosenberg",
+   "desc": "matrimonio estadounidense condenado por espionaje",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Julius_and_Ethel_Rosenberg_NYWTS.jpg/330px-Julius_and_Ethel_Rosenberg_NYWTS.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Julius_and_Ethel_Rosenberg_NYWTS.jpg"
+  },
+  "david-greenglass": {
+   "title": "David Greenglass",
+   "desc": "maquinista estadounidense y espía atómico de la Unión Soviética",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/David_Greenglass_mugshot.png/330px-David_Greenglass_mugshot.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "David_Greenglass_mugshot.png"
+  },
+  "klaus-fuchs": {
+   "title": "Klaus Fuchs",
+   "desc": "físico teórico y espía atómico alemán",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Klaus_Fuchs_-_police_photograph.jpg/330px-Klaus_Fuchs_-_police_photograph.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Klaus_Fuchs_-_police_photograph.jpg"
+  },
+  "roy-cohn": {
+   "title": "Roy Cohn",
+   "desc": "abogado estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Roy_Cohn%2C_political_aide_%28cropped%29.jpg/330px-Roy_Cohn%2C_political_aide_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Roy_Cohn,_political_aide_(cropped).jpg"
+  },
+  "ray-kroc": {
+   "title": "Ray Kroc",
+   "desc": "empresario estadounidense . americano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Ray_Kroc_1976.jpg/330px-Ray_Kroc_1976.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Ray_Kroc_1976.jpg"
+  },
+  "ann-hodges": {
+   "title": "Meteorito Sylacauga",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Sylacauga_meteorite%2C_Smithsonian_Natural_History_Museum.jpg/330px-Sylacauga_meteorite%2C_Smithsonian_Natural_History_Museum.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Sylacauga_meteorite,_Smithsonian_Natural_History_Museum.jpg"
+  },
+  "anibal-olivieri": {
+   "title": "Aníbal Olivieri",
+   "desc": "militar argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/An%C3%ADbal_Olivieri.jpg/330px-An%C3%ADbal_Olivieri.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Aníbal_Olivieri.jpg"
+  },
+  "benjamin-gargiulo": {
+   "title": "Benjamín Gargiulo",
+   "desc": "militar argentino (f. 1955)",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/53/Almirante_Benjam%C3%ADn_Gargiulo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Almirante_Benjamín_Gargiulo.jpg"
+  },
+  "miguel-angel-zavala-ortiz": {
+   "title": "Miguel Ángel Zavala Ortiz",
+   "desc": "diplomático, abogado y político argentino (1905-1982)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Zavala_Ortis.JPG/330px-Zavala_Ortis.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Zavala_Ortis.JPG"
+  },
+  "eduardo-lonardi": {
+   "title": "Eduardo Lonardi",
+   "desc": "presidente de facto de Argentina",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/EduardoLonardi.jpg/330px-EduardoLonardi.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "EduardoLonardi.jpg"
+  },
+  "francisco-manrique": {
+   "title": "Francisco Manrique",
+   "desc": "político argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Francisco_Manrique.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Francisco_Manrique.png"
+  },
+  "luis-batlle-berres": {
+   "title": "Luis Batlle Berres",
+   "desc": "27.º Presidente de la República Oriental del Uruguay",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Lbberres23.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Lbberres23.jpg"
+  },
+  "benjamin-andres-menendez": {
+   "title": "Benjamín Menéndez",
+   "desc": "militar argentino (1885-1975)",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f0/General_Benjam%C3%ADn_Men%C3%A9ndez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "General_Benjamín_Menéndez.jpg"
+  },
+  "americo-ghioldi": {
+   "title": "Américo Ghioldi",
+   "desc": "político y maestro argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Am%C3%A9rico_Ghioldi_en_1963.jpg/330px-Am%C3%A9rico_Ghioldi_en_1963.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Américo_Ghioldi_en_1963.jpg"
+  },
+  "mario-amadeo": {
+   "title": "Mario Amadeo",
+   "desc": "escritor, diplomático y político argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Marioamadeo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Marioamadeo.jpg"
+  },
+  "luis-maria-de-pablo-pardo": {
+   "title": "Luis María de Pablo Pardo",
+   "desc": "político argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Jura_Luis_Mar%C3%ADa_de_Pablo_Pardo_como_ministro_del_interior.jpg/330px-Jura_Luis_Mar%C3%ADa_de_Pablo_Pardo_como_ministro_del_interior.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jura_Luis_María_de_Pablo_Pardo_como_ministro_del_interior.jpg"
+  },
+  "jorge-rojas-silveyra": {
+   "title": "Jorge Rojas Silveyra",
+   "desc": "militar argentino (1915-2007)",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Jorge_Rojas_Silveyra.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Jorge_Rojas_Silveyra.jpg"
+  },
+  "bob-keeshan": {
+   "title": "Bob Keeshan",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/WIKI_BOB_KEESHAN_1.jpg/330px-WIKI_BOB_KEESHAN_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "WIKI_BOB_KEESHAN_1.jpg"
+  },
+  "ed-gein": {
+   "title": "Ed Gein",
+   "desc": "asesino y ladrón de tumbas estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ed-Gein.jpeg/330px-Ed-Gein.jpeg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Ed-Gein.jpeg"
+  },
+  "eli-cohen": {
+   "title": "Eli Cohen",
+   "desc": "espía israelí",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/EliCohen.jpg/330px-EliCohen.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "EliCohen.jpg"
+  },
+  "amin-al-hafiz": {
+   "title": "Amin al-Hafiz",
+   "desc": "",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/42/Amin_al-Hafiz.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Amin_al-Hafiz.jpg"
+  },
+  "emilia-ortiz--m-g7l8gej3y": {
+   "title": "Emilia Ortiz",
+   "desc": "artista mexicana",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Emilia.png/330px-Emilia.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Emilia.png"
+  },
+  "pete-ham": {
+   "title": "Pete Ham",
+   "desc": "músico, cantante y compositor británico",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Pete_ham.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Pete_ham.jpg"
+  },
+  "tom-evans": {
+   "title": "Tom Evans",
+   "desc": "músico británico",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Tom_Evans_Badfinger_ad_1970.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Tom_Evans_Badfinger_ad_1970.jpg"
+  },
+  "joey-molland": {
+   "title": "Joey Molland",
+   "desc": "músico británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Joey_molland-1547296158.jpg/330px-Joey_molland-1547296158.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Joey_molland-1547296158.jpg"
+  },
+  "mike-gibbins": {
+   "title": "Mike Gibbins",
+   "desc": "músico británico",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Mike_gibbins.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Mike_gibbins.jpg"
+  },
+  "mal-evans": {
+   "title": "Mal Evans",
+   "desc": "Ingeniero telefónico, Road Manager, Asistente Personal, Productor Discográfico",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/4/49/220x330.webp?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "220x330.webp"
+  },
+  "peter-asher": {
+   "title": "Peter Asher",
+   "desc": "cantante, músico y productor discográfico británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Asher.jpg/330px-Asher.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Asher.jpg"
+  },
+  "antonio-ribera": {
+   "title": "Antonio Ribera",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Antonio_Ribera_i_Jord%C3%A0.JPG/330px-Antonio_Ribera_i_Jord%C3%A0.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Antonio_Ribera_i_Jordà.JPG"
+  },
+  "manuel-carballal": {
+   "title": "Manuel Carballal",
+   "desc": "investigador",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Manuel_Carballal.jpg/330px-Manuel_Carballal.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Manuel_Carballal.jpg"
+  },
+  "cris-miro": {
+   "title": "Cris Miró",
+   "desc": "actriz, bailarina y vedette argentina",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Cris_Mir%C3%B3_1998_3_crop.jpg/330px-Cris_Mir%C3%B3_1998_3_crop.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Cris_Miró_1998_3_crop.jpg"
+  },
+  "juanito-belmonte": {
+   "title": "Juanito Belmonte",
+   "desc": "actor argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Juanito_Belmonte.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Juanito_Belmonte.jpg"
+  },
+  "florencia-de-la-v": {
+   "title": "Florencia de la V",
+   "desc": "actriz, comediante y presentadora argentina",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Florencia_de_la_V_%282012%29.jpg/330px-Florencia_de_la_V_%282012%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Florencia_de_la_V_(2012).jpg"
+  },
+  "adolfo-teodoro-alvarez": {
+   "title": "Adolfo Álvarez",
+   "desc": "militar argentino (1919-2012)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Firma_Adolfo_Teodoro_Alvarez.jpg/330px-Firma_Adolfo_Teodoro_Alvarez.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Firma_Adolfo_Teodoro_Alvarez.jpg"
+  },
+  "victor-alderete": {
+   "title": "Víctor Alderete",
+   "desc": "político argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d7/V%C3%ADctor_Alderete_%28cropped%29_02.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Víctor_Alderete_(cropped)_02.jpg"
+  },
+  "eduardo-falu": {
+   "title": "Eduardo Falú",
+   "desc": "músico argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Eduardo_falu_en_canal13.jpg/330px-Eduardo_falu_en_canal13.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Eduardo_falu_en_canal13.jpg"
+  },
+  "harold-holt": {
+   "title": "Harold Holt",
+   "desc": "político de Australia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/HaroldHolt.jpg/330px-HaroldHolt.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "HaroldHolt.jpg"
+  },
+  "john-mcewen": {
+   "title": "John McEwen",
+   "desc": "político australiano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/John_McEwen_1950_%28cropped%29.jpg/330px-John_McEwen_1950_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "John_McEwen_1950_(cropped).jpg"
+  },
+  "sam-holt": {
+   "title": "Donald E. Westlake",
+   "desc": "novelista estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Donald_Westlake.jpg/330px-Donald_Westlake.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Donald_Westlake.jpg"
+  },
+  "luis-ventura": {
+   "title": "Luis Ventura",
+   "desc": "periodista, presentador de televisión y dirigente deportivo argentino-brasileño, presidente de APTRA",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Luis_Ventura%2C_anfitri%C3%B3n_de_los_Premios_Mart%C3%ADn_Fierro_Federal_-_Auditorio_%C3%81ngel_Bustelo%2C_Mendoza%2C_Argentina_%28s%C3%A1bado_8_de_junio_de_2024%29.jpg/330px-Luis_Ventura%2C_anfitri%C3%B3n_de_los_Premios_Mart%C3%ADn_Fierro_Federal_-_Auditorio_%C3%81ngel_Bustelo%2C_Mendoza%2C_Argentina_%28s%C3%A1bado_8_de_junio_de_2024%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Luis_Ventura,_anfitrión_de_los_Premios_Martín_Fierro_Federal_-_Auditorio_Ángel_Bustelo,_Mendoza,_Argentina_(sábado_8_de_junio_de_2024).jpg"
+  },
+  "joaquin-phoenix": {
+   "title": "Joaquin Phoenix",
+   "desc": "actor estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Joaquin_Phoenix-64908_%28cropped%29.jpg/330px-Joaquin_Phoenix-64908_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Joaquin_Phoenix-64908_(cropped).jpg"
+  },
+  "sharon-tate": {
+   "title": "Sharon Tate",
+   "desc": "actriz y modelo estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Sharon_Tate_in_1968.jpg/330px-Sharon_Tate_in_1968.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Sharon_Tate_in_1968.jpg"
+  },
+  "jay-sebring": {
+   "title": "Jay Sebring",
+   "desc": "peluquero estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Jay_Sebring.png/330px-Jay_Sebring.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jay_Sebring.png"
+  },
+  "abigail-folger": {
+   "title": "Abigail Folger",
+   "desc": "heredera y voluntaria estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Abigail_Folger.png/330px-Abigail_Folger.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Abigail_Folger.png"
+  },
+  "tex-watson": {
+   "title": "Tex Watson",
+   "desc": "criminal estadounidense, miembro de la Familia Manson",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Tex_Watson.jpg/330px-Tex_Watson.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Tex_Watson.jpg"
+  },
+  "susan-atkins": {
+   "title": "Susan Atkins",
+   "desc": "criminal estadounidense",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/86/Susan_Atkins_Los_Angeles_Times_January_26_1971A.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Susan_Atkins_Los_Angeles_Times_January_26_1971A.png"
+  },
+  "vincent-bugliosi": {
+   "title": "Vincent Bugliosi",
+   "desc": "abogado estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Vincent_Bugliosi_in_2009.jpg/330px-Vincent_Bugliosi_in_2009.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Vincent_Bugliosi_in_2009.jpg"
+  },
+  "bobby-beausoleil": {
+   "title": "Bobby Beausoleil",
+   "desc": "criminal estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Bobby_Beausoleil.png/330px-Bobby_Beausoleil.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Bobby_Beausoleil.png"
+  },
+  "mick-jagger": {
+   "title": "Mick Jagger",
+   "desc": "músico británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg/330px-RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg"
+  },
+  "marty-balin": {
+   "title": "Marty Balin",
+   "desc": "cantante estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Marty_Balin.jpg/330px-Marty_Balin.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Marty_Balin.jpg"
+  },
+  "ken-kesey": {
+   "title": "Ken Kesey",
+   "desc": "escritor estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Ken_Kesey_in_Pasadena_in_1974_from_The_Big_T_1974_%28page_45_crop%29.jpg/330px-Ken_Kesey_in_Pasadena_in_1974_from_The_Big_T_1974_%28page_45_crop%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Ken_Kesey_in_Pasadena_in_1974_from_The_Big_T_1974_(page_45_crop).jpg"
+  },
+  "stephanie-kwolek": {
+   "title": "Stephanie Kwolek",
+   "desc": "química estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Stephanie_Kwolek_1986.TIF/lossy-page1-330px-Stephanie_Kwolek_1986.TIF.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Stephanie_Kwolek_1986.TIF"
+  },
+  "lindy-chamberlain": {
+   "title": "Lindy Chamberlain",
+   "desc": "australiano condenada injustamente por asesinato",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Lindy_Chamberlain_1986_face_photo.jpg/330px-Lindy_Chamberlain_1986_face_photo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Lindy_Chamberlain_1986_face_photo.jpg"
+  },
+  "michael-chamberlain": {
+   "title": "Muerte de Azaria Chamberlain",
+   "desc": "ataque fatal de un dingo en Australia en 1980",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dingo2.jpg/330px-Dingo2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Dingo2.jpg"
+  },
+  "azaria-chamberlain": {
+   "title": "Muerte de Azaria Chamberlain",
+   "desc": "ataque fatal de un dingo en Australia en 1980",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Dingo2.jpg/330px-Dingo2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Dingo2.jpg"
+  },
+  "elizabeth-morris": {
+   "title": "Elizabeth Morris",
+   "desc": "cantante chilena",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Elizabeth_Morris_-_SCD_Bellavista.jpg/330px-Elizabeth_Morris_-_SCD_Bellavista.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Elizabeth_Morris_-_SCD_Bellavista.jpg"
+  },
+  "d-b-cooper": {
+   "title": "D. B. Cooper",
+   "desc": "criminal estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/CompositeB-FBI-1973.jpg/330px-CompositeB-FBI-1973.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "CompositeB-FBI-1973.jpg"
+  },
+  "fernando-parrado": {
+   "title": "Fernando Parrado",
+   "desc": "exjugador de rugby, empresario, presentador y productor uruguayo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Viven5.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Viven5.jpg"
+  },
+  "roberto-canessa": {
+   "title": "Roberto Canessa",
+   "desc": "jugador de rugby uruguayo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Roberto_Canessa_2010.jpg/330px-Roberto_Canessa_2010.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Roberto_Canessa_2010.jpg"
+  },
+  "uri-geller": {
+   "title": "Uri Geller",
+   "desc": "ilusionista y escritor israelí",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Uri_Geller_in_Russia.jpg/330px-Uri_Geller_in_Russia.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Uri_Geller_in_Russia.jpg"
+  },
+  "santiago-genoves": {
+   "title": "Santiago Genovés",
+   "desc": "antropólogo mexicano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Homenaje_en_el_Ateneo_Espa%C3%B1ol_de_M%C3%A9xico._19_de_enero_de_1994.jpg/330px-Homenaje_en_el_Ateneo_Espa%C3%B1ol_de_M%C3%A9xico._19_de_enero_de_1994.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Homenaje_en_el_Ateneo_Español_de_México._19_de_enero_de_1994.jpg"
+  },
+  "patty-hearst": {
+   "title": "Patty Hearst",
+   "desc": "actriz y criminal estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Patti_Hearst1.jpg/330px-Patti_Hearst1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Patti_Hearst1.jpg"
+  },
+  "william-randolph-hearst": {
+   "title": "William Randolph Hearst",
+   "desc": "periodista estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/WilliamRandolphHearst.jpg/330px-WilliamRandolphHearst.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "WilliamRandolphHearst.jpg"
+  },
+  "francisco-laureana": {
+   "title": "Francisco Antonio Laureana",
+   "desc": "Asesino en serie argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/14/Antonio_Laureana.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Antonio_Laureana.jpg"
+  },
+  "jaime-perriaux": {
+   "title": "Jaime Perriaux",
+   "desc": "político argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Jaime_Perriaux.jpg/330px-Jaime_Perriaux.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jaime_Perriaux.jpg"
+  },
+  "enrique-angelelli": {
+   "title": "Enrique Angelelli",
+   "desc": "obispo católico argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Enrique_Angelelli_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Enrique_Angelelli_(cropped).jpg"
+  },
+  "azucena-villaflor-de-de-vincenti": {
+   "title": "Azucena Villaflor",
+   "desc": "activista social argentina (1924-1977)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Azucena_Villaflor_de_De_Vincenti.jpg/330px-Azucena_Villaflor_de_De_Vincenti.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Azucena_Villaflor_de_De_Vincenti.jpg"
+  },
+  "victor-basterra": {
+   "title": "Víctor Basterra",
+   "desc": "fotógrafo argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Entrega_de_Diploma_de_Honor_al_Valor_a_V%C3%ADctor_Melchor_Basterra_-_01.jpg/330px-Entrega_de_Diploma_de_Honor_al_Valor_a_V%C3%ADctor_Melchor_Basterra_-_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Entrega_de_Diploma_de_Honor_al_Valor_a_Víctor_Melchor_Basterra_-_01.jpg"
+  },
+  "roberto-eduardo-viola": {
+   "title": "Roberto Eduardo Viola",
+   "desc": "presidente de facto de Argentina",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Roberto_Viola_con_banda_presidencial.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Roberto_Viola_con_banda_presidencial.jpg"
+  },
+  "ricardo-balbin": {
+   "title": "Ricardo Balbín",
+   "desc": "político argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Ricardo_Balb%C3%ADn.jpg/330px-Ricardo_Balb%C3%ADn.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Ricardo_Balbín.jpg"
+  },
+  "carlos-guillermo-suarez-mason": {
+   "title": "Carlos Guillermo Suárez Mason",
+   "desc": "militar y dirigente argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Su%C3%A1rez_Mason.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Suárez_Mason.png"
+  },
+  "mario-eduardo-firmenich": {
+   "title": "Mario Firmenich",
+   "desc": "economista y exguerrillero argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Mario_Eduardo_Firmenich_%28cropped%29.png/330px-Mario_Eduardo_Firmenich_%28cropped%29.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Mario_Eduardo_Firmenich_(cropped).png"
+  },
+  "graciela-romero--xg0ffcisx9m": {
+   "title": "Graciela Romero",
+   "desc": "periodista chilena",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Tot%C3%B3_Romero.jpg/330px-Tot%C3%B3_Romero.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Totó_Romero.jpg"
+  },
+  "maria-clara-ciocchini": {
+   "title": "María Clara Ciocchini",
+   "desc": "estudiante detenida desaparecida durante la dictadura de Argentina de 1976-1983",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Escuela_Secundaria_26_Maria_Clara_Ciocchini_01.jpg/330px-Escuela_Secundaria_26_Maria_Clara_Ciocchini_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Escuela_Secundaria_26_Maria_Clara_Ciocchini_01.jpg"
+  },
+  "maria-claudia-falcone": {
+   "title": "María Claudia Falcone",
+   "desc": "estudiante detenida-desaparecida argentina",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Calificaciones_del_Legajo_de_Maria_Claudia_Falcone%2C_sobreviviente_de_la_denominada_Noche_de_los_L%C3%A1pices.jpg/330px-Calificaciones_del_Legajo_de_Maria_Claudia_Falcone%2C_sobreviviente_de_la_denominada_Noche_de_los_L%C3%A1pices.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Calificaciones_del_Legajo_de_Maria_Claudia_Falcone,_sobreviviente_de_la_denominada_Noche_de_los_Lápices.jpg"
+  },
+  "miguel-osvaldo-etchecolatz": {
+   "title": "Miguel Etchecolatz",
+   "desc": "policía argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/82/Miguel_Etchecolatz.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Miguel_Etchecolatz.png"
+  },
+  "estela-de-carlotto": {
+   "title": "Estela de Carlotto",
+   "desc": "activista argentina",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Estela_de_Carlotto_%282015%29_%28cropped%29.jpg/330px-Estela_de_Carlotto_%282015%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Estela_de_Carlotto_(2015)_(cropped).jpg"
+  },
+  "johann-ludwig-casper": {
+   "title": "Johann Ludwig Casper",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Johann_Ludwig_Casper.tif/lossy-page1-330px-Johann_Ludwig_Casper.tif.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Johann_Ludwig_Casper.tif"
+  },
+  "rod-stewart": {
+   "title": "Rod Stewart",
+   "desc": "cantante y compositor británico",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Rod_Stewart_86.jpg/330px-Rod_Stewart_86.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Rod_Stewart_86.jpg"
+  },
+  "jorge-ben-jor": {
+   "title": "Jorge Ben Jor",
+   "desc": "músico brasileño",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Jorge_Ben_Jor_at_Live_Earth.jpg/330px-Jorge_Ben_Jor_at_Live_Earth.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jorge_Ben_Jor_at_Live_Earth.jpg"
+  },
+  "edmund-hillary": {
+   "title": "Edmund Hillary",
+   "desc": "montañista, piloto y explorador neozelandés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg/330px-Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Edmund_Hillary,_c._1953,_autograph_removed.jpg"
+  },
+  "jacinda-ardern": {
+   "title": "Jacinda Ardern",
+   "desc": "política neozelandesa",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Jacinda_Ardern_August_2022_%28cropped%29.jpg/330px-Jacinda_Ardern_August_2022_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jacinda_Ardern_August_2022_(cropped).jpg"
+  },
+  "anibal-gordon": {
+   "title": "Aníbal Gordon",
+   "desc": "criminal argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6c/An%C3%ADbal_Gordon.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Aníbal_Gordon.JPG"
+  },
+  "guillermo-patricio-kelly": {
+   "title": "Guillermo Kelly",
+   "desc": "político argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Guillermo_patricio_kelly.jpg/330px-Guillermo_patricio_kelly.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Guillermo_patricio_kelly.jpg"
+  },
+  "norberto-oyarbide": {
+   "title": "Norberto Oyarbide",
+   "desc": "juez y abogado argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Norberto_Oyarbide.jpg/330px-Norberto_Oyarbide.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Norberto_Oyarbide.jpg"
+  },
+  "antonio-troccoli": {
+   "title": "Antonio Tróccoli",
+   "desc": "abogado y político argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Antonio_Troccoli.jpg/330px-Antonio_Troccoli.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Antonio_Troccoli.jpg"
+  },
+  "bill-aucoin": {
+   "title": "Bill Aucoin",
+   "desc": "gerente de bandas estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Bill_Aucoin_2008.jpg/330px-Bill_Aucoin_2008.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Bill_Aucoin_2008.jpg"
+  },
+  "roberto-jauregui": {
+   "title": "Roberto Jáuregui",
+   "desc": "periodista, actor y activista por los derechos humanos",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Ilustraci%C3%B3n_Roberto_Jauregui-_Ilustradora_Maia_Debowicz.jpg/330px-Ilustraci%C3%B3n_Roberto_Jauregui-_Ilustradora_Maia_Debowicz.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Ilustración_Roberto_Jauregui-_Ilustradora_Maia_Debowicz.jpg"
+  },
+  "rock-hudson": {
+   "title": "Rock Hudson",
+   "desc": "actor estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Rock_Hudson_in_1954.jpg/330px-Rock_Hudson_in_1954.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Rock_Hudson_in_1954.jpg"
+  },
+  "diana-de-gales": {
+   "title": "Diana de Gales",
+   "desc": "miembro de la familia real británica y princesa de Gales",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Diana%2C_Princess_of_Wales_1997_%282%29.jpg/330px-Diana%2C_Princess_of_Wales_1997_%282%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Diana,_Princess_of_Wales_1997_(2).jpg"
+  },
+  "federico-moura": {
+   "title": "Federico Moura",
+   "desc": "cantante, compositor y músico argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Federico_Moura.png/330px-Federico_Moura.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Federico_Moura.png"
+  },
+  "miguel-abuelo": {
+   "title": "Miguel Abuelo",
+   "desc": "cantante y músico argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/MiguelAbuelolgrmsg.jpg/330px-MiguelAbuelolgrmsg.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "MiguelAbuelolgrmsg.jpg"
+  },
+  "ryan-white": {
+   "title": "Ryan White",
+   "desc": "portavoz del SIDA estadounidense",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ryan_White.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Ryan_White.jpg"
+  },
+  "alexander-haig": {
+   "title": "Alexander Haig",
+   "desc": "militar y político estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Alexander_Haig_Official_Portrait.jpg/330px-Alexander_Haig_Official_Portrait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Alexander_Haig_Official_Portrait.jpg"
+  },
+  "miguel-fitzgerald": {
+   "title": "Miguel Fitzgerald",
+   "desc": "aviador argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/d/d2/MiguelLFitzergersald.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "MiguelLFitzergersald.jpg"
+  },
+  "luis-vernet": {
+   "title": "Luis Vernet",
+   "desc": "primer gobernador-comandante argentino de las Islas Malvinas",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Vernet_Luis_Portrait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Vernet_Luis_Portrait.jpg"
+  },
+  "edgardo-esteban": {
+   "title": "Edgardo Esteban",
+   "desc": "periodista argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Edgardo_Esteban.jpg/330px-Edgardo_Esteban.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Edgardo_Esteban.jpg"
+  },
+  "cacho-fontana": {
+   "title": "Cacho Fontana",
+   "desc": "locutor argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Jorge_Fontana.JPG/330px-Jorge_Fontana.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jorge_Fontana.JPG"
+  },
+  "lidia-elsa-satragno": {
+   "title": "Lidia Satragno",
+   "desc": "actriz argentina",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/6/68/Lidia_Satragno.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Lidia_Satragno.jpg"
+  },
+  "amadeo-frugoli": {
+   "title": "Amadeo Frúgoli",
+   "desc": "político argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/76/Amadeo_Ricardo_Fr%C3%BAgoli.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Amadeo_Ricardo_Frúgoli.jpg"
+  },
+  "roberto-diaz--2cbcqwn2w64": {
+   "title": "Roberto Díaz",
+   "desc": "músico estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Roberto_D%C3%ADaz_performs_on_the_Library%27s_1690_%22Tuscan-Medici%22_viola_by_Antonio_Stradivari_during_a_concert_celebrating_the_viola%27s_acquisition_by_the_Library_of_Congress%2C_May_14%2C_2025_-_1.jpg/330px-thumbnail.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Roberto_Díaz_performs_on_the_Library's_1690_\"Tuscan-Medici\"_viola_by_Antonio_Stradivari_during_a_concert_celebrating_the_viola's_acquisition_by_the_Library_of_Congress,_May_14,_2025_-_1.jpg"
+  },
+  "sergio-marchi": {
+   "title": "Sergio Marchi",
+   "desc": "periodista argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Sergio_Marchi_en_su_estudio.jpg/330px-Sergio_Marchi_en_su_estudio.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Sergio_Marchi_en_su_estudio.jpg"
+  },
+  "nito-mestre": {
+   "title": "Nito Mestre",
+   "desc": "músico argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Nito_Mestre.jpg/330px-Nito_Mestre.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Nito_Mestre.jpg"
+  },
+  "maria-rosa-yorio": {
+   "title": "María Rosa Yorio",
+   "desc": "cantante argentina",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/7/71/Mar%C3%ADaRosaYorio-EI-nov79.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "MaríaRosaYorio-EI-nov79.jpg"
+  },
+  "raymundo-gleyzer": {
+   "title": "Raymundo Gleyzer",
+   "desc": "cineasta y activista argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Desaparecidos.png/330px-Desaparecidos.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Desaparecidos.png"
+  },
+  "david-lebon": {
+   "title": "David Lebón",
+   "desc": "músico argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/David_Leb%C3%B3n_%282013%29.jpg/330px-David_Leb%C3%B3n_%282013%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "David_Lebón_(2013).jpg"
+  },
+  "oscar-moro": {
+   "title": "Oscar Moro",
+   "desc": "músico argentino",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Oscar_Moro_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Oscar_Moro_(cropped).jpg"
+  },
+  "pedro-aznar": {
+   "title": "Pedro Aznar",
+   "desc": "músico argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Pedro_Aznar%2C_2018_%28cropped%29.jpg/330px-Pedro_Aznar%2C_2018_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Pedro_Aznar,_2018_(cropped).jpg"
+  },
+  "carlos-garcia-lopez": {
+   "title": "Carlos Alberto García López",
+   "desc": "cantante argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/El_Negro_Garc%C3%ADa_L%C3%B3pez_2012.jpg/330px-El_Negro_Garc%C3%ADa_L%C3%B3pez_2012.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "El_Negro_García_López_2012.jpg"
+  },
+  "federico-peralta-ramos": {
+   "title": "Federico Peralta Ramos",
+   "desc": "artista argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Federico_Manuel_Peralta_Ramos._Cuidado_con_la_pintura%2C_1971.jpg/330px-Federico_Manuel_Peralta_Ramos._Cuidado_con_la_pintura%2C_1971.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Federico_Manuel_Peralta_Ramos._Cuidado_con_la_pintura,_1971.jpg"
+  },
+  "mercedes-sosa--qraaahuwtl4": {
+   "title": "Mercedes Sosa",
+   "desc": "cantante argentina",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Mercedes_Sosa%2C_by_Annemarie_Heinrich.jpg/330px-Mercedes_Sosa%2C_by_Annemarie_Heinrich.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Mercedes_Sosa,_by_Annemarie_Heinrich.jpg"
+  },
+  "maria-gabriela-epumer": {
+   "title": "María Gabriela Epumer",
+   "desc": "cantante, compositora y música argentina",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/8/83/Maria_gabriela_epumer_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Maria_gabriela_epumer_1.jpg"
+  },
+  "henry-kissinger": {
+   "title": "Henry Kissinger",
+   "desc": "diplomático y político estadounidense",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Henry_A._Kissinger%2C_U.S._Secretary_of_State%2C_1973-1977.jpg/330px-Henry_A._Kissinger%2C_U.S._Secretary_of_State%2C_1973-1977.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Henry_A._Kissinger,_U.S._Secretary_of_State,_1973-1977.jpg"
+  },
+  "hafez-al-assad": {
+   "title": "Háfez al-Ásad",
+   "desc": "Dictador sirio",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Hafez_al-Assad_official_portrait.jpg/330px-Hafez_al-Assad_official_portrait.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Hafez_al-Assad_official_portrait.jpg"
+  },
+  "ruhollah-jomeini": {
+   "title": "Ruhollah Jomeini",
+   "desc": "ayatolá y 1.º líder supremo de Irán entre 1979 y 1989",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Ruhollah_Khomeini_by_Jamaran_1.jpg/330px-Ruhollah_Khomeini_by_Jamaran_1.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Ruhollah_Khomeini_by_Jamaran_1.jpg"
+  },
+  "oriel-briant": {
+   "title": "Asesinato de Oriel Briant",
+   "desc": "profesora argentina víctima de femicidio en La Plata, Argentina",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/9/98/Oriel_Briant.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Oriel_Briant.JPG"
+  },
+  "cecilia-giubileo": {
+   "title": "Desaparición de Cecilia Giubileo",
+   "desc": "caso de desaparición en Luján, provincia de Buenos Aires, Argentina",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Cecilia_Giubileo.jpg/330px-Cecilia_Giubileo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Cecilia_Giubileo.jpg"
+  },
+  "waylon-jennings": {
+   "title": "Waylon Jennings",
+   "desc": "cantante americano de música country (1937-2002)",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Waylon_Jennings_in_1976.jpg/330px-Waylon_Jennings_in_1976.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Waylon_Jennings_in_1976.jpg"
+  },
+  "lourdes-guerrero": {
+   "title": "Lourdes Guerrero",
+   "desc": "actriz y presentadora de televisión mexicana",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/REGIS_1985_12-1_Lulu.jpg/330px-REGIS_1985_12-1_Lulu.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "REGIS_1985_12-1_Lulu.jpg"
+  },
+  "jacobo-zabludovsky": {
+   "title": "Jacobo Zabludovsky",
+   "desc": "periodista mexicano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jacobo_Zabludovsky_Kravesky.jpg/330px-Jacobo_Zabludovsky_Kravesky.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jacobo_Zabludovsky_Kravesky.jpg"
+  },
+  "placido-domingo": {
+   "title": "Plácido Domingo",
+   "desc": "Tenor operístico y director de orquesta español",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Concierto_de_Pl%C3%A1cido_Domingo_con_motivo_del_A%C3%B1o_Jubilar_Mariano_%287-06-2019%29_01.jpg/330px-Concierto_de_Pl%C3%A1cido_Domingo_con_motivo_del_A%C3%B1o_Jubilar_Mariano_%287-06-2019%29_01.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Concierto_de_Plácido_Domingo_con_motivo_del_Año_Jubilar_Mariano_(7-06-2019)_01.jpg"
+  },
+  "belisario-betancur": {
+   "title": "Belisario Betancur",
+   "desc": "34.º presidente de la República de Colombia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Belisario_Betancur_1985.jpg/330px-Belisario_Betancur_1985.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Belisario_Betancur_1985.jpg"
+  },
+  "alfonso-reyes-echandia": {
+   "title": "Alfonso Reyes Echandía",
+   "desc": "jurista colombiano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Alfonso_Reyes_Echand%C3%ADa.png/330px-Alfonso_Reyes_Echand%C3%ADa.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Alfonso_Reyes_Echandía.png"
+  },
+  "omayra-sanchez--d4c6f9b5dae": {
+   "title": "Omayra Sánchez",
+   "desc": "víctima de una erupción volcánica en Colombia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Armerotragedy2.png/330px-Armerotragedy2.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Armerotragedy2.png"
+  },
+  "frank-fournier": {
+   "title": "Frank Fournier",
+   "desc": "fotógrafo francés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Frank_Fournier.jpg/330px-Frank_Fournier.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Frank_Fournier.jpg"
+  },
+  "angel-maturino-resendiz": {
+   "title": "Ángel Maturino Reséndiz",
+   "desc": "",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a9/%C3%81ngel_Res%C3%A9ndiz.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Ángel_Reséndiz.jpg"
+  },
+  "michael-white": {
+   "title": "Michael White",
+   "desc": "jugador de snooker galés",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Michael_White_PHC_2016-2.jpg/330px-Michael_White_PHC_2016-2.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Michael_White_PHC_2016-2.jpg"
+  },
+  "luis-fernando-iribarren": {
+   "title": "Luis Fernando Iribarren",
+   "desc": "asesino en masa argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Luis_Fernando_Iribarren.jpg/330px-Luis_Fernando_Iribarren.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Luis_Fernando_Iribarren.jpg"
+  },
+  "horacio-vazquez--jcarx3hkcyu": {
+   "title": "Horacio Vásquez",
+   "desc": "militar y político dominicano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Horacio_V%C3%A1zquez_1924.jpg/330px-Horacio_V%C3%A1zquez_1924.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Horacio_Vázquez_1924.jpg"
+  },
+  "valeri-jodemchuk": {
+   "title": "Valeri Jodemchuk",
+   "desc": "trabajador soviético primera víctima de la radiación emitida por la explosión del reactor 4 en Chernóbil",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Valery_Hodemchuk.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Valery_Hodemchuk.jpg"
+  },
+  "vasili-ignatenko": {
+   "title": "Vasili Ignatenko",
+   "desc": "Bombero involucrado con El Accidente de Chernobyl",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/000_Brahin_11.JPG/330px-000_Brahin_11.JPG?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "000_Brahin_11.JPG"
+  },
+  "boris-shcherbina": {
+   "title": "Borís Shcherbina",
+   "desc": "político soviético",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Dom-gil-sherbina-tyumen-1_%28cropped%29.jpg/330px-Dom-gil-sherbina-tyumen-1_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Dom-gil-sherbina-tyumen-1_(cropped).jpg"
+  },
+  "valeri-legasov": {
+   "title": "Valeri Legásov",
+   "desc": "químico nuclear soviético, jefe de la comisión que investigó el desastre de Chernóbil",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Valery_Legasov_%E2%80%94_IAEA_02790039_%285612537521%29.jpg/330px-Valery_Legasov_%E2%80%94_IAEA_02790039_%285612537521%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Valery_Legasov_—_IAEA_02790039_(5612537521).jpg"
+  },
+  "vladimir-pikalov": {
+   "title": "Vladímir Pikálov",
+   "desc": "",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/15/Vladimir_Pikalov_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Vladimir_Pikalov_(cropped).jpg"
+  },
+  "carlos-zunino": {
+   "title": "Carlos Zunino",
+   "desc": "futbolista uruguayo",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Carlos_Zunino%2C_Estadio%2C_1953-02-28_%28511%29_%28cropped%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Carlos_Zunino,_Estadio,_1953-02-28_(511)_(cropped).jpg"
+  },
+  "licio-gelli": {
+   "title": "Licio Gelli",
+   "desc": "financiero italiano involucrado en varios escándalos de alto perfil en Italia",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Licio_Gelli_in_paramenti.jpg/330px-Licio_Gelli_in_paramenti.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Licio_Gelli_in_paramenti.jpg"
+  },
+  "vicente-leonidas-saadi": {
+   "title": "Vicente Saadi",
+   "desc": "político argentino",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Vicente_Saadi.jpg/330px-Vicente_Saadi.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Vicente_Saadi.jpg"
+  },
+  "ricardo-ferreira": {
+   "title": "Ricardo Ferreira",
+   "desc": "futbolista portugués",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Shahter-Braga_%289%29.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Shahter-Braga_(9).jpg"
+  },
+  "jean-pierre-saint-ours": {
+   "title": "Jean-Pierre Saint-Ours",
+   "desc": "artista suizo",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Jean-Pierre_Saint-Ours_-_Gericht_%C3%BCber_die_Neugeborenen_Spartas_-_2358_-_Bavarian_State_Painting_Collections.jpg/330px-Jean-Pierre_Saint-Ours_-_Gericht_%C3%BCber_die_Neugeborenen_Spartas_-_2358_-_Bavarian_State_Painting_Collections.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Jean-Pierre_Saint-Ours_-_Gericht_über_die_Neugeborenen_Spartas_-_2358_-_Bavarian_State_Painting_Collections.jpg"
+  },
+  "andrea-purgatori": {
+   "title": "Andrea Purgatori",
+   "desc": "periodista y escritor italiano",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/1/13/Andrea_Purgatori.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Andrea_Purgatori.jpg"
+  },
+  "rafael-caro-quintero": {
+   "title": "Rafael Caro Quintero",
+   "desc": "narcotraficante mexicano",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Rafael_Caro_Quintero.jpg/330px-Rafael_Caro_Quintero.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Rafael_Caro_Quintero.jpg"
+  },
+  "juan-jesus-posadas-ocampo": {
+   "title": "Juan Jesús Posadas Ocampo",
+   "desc": "religioso, obispo y cardenal católico mexicano",
+   "src": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Cardenal_Juan_Jes%C3%BAs_Posadas_Ocampo.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+   "file": "Cardenal_Juan_Jesús_Posadas_Ocampo.jpg"
+  },
+  "kate-del-castillo": {
+   "title": "Kate del Castillo",
+   "desc": "actriz mexicana",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Kate_del_Castillo_july_2017_3.png/330px-Kate_del_Castillo_july_2017_3.png?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Kate_del_Castillo_july_2017_3.png"
+  }
+ }
+}

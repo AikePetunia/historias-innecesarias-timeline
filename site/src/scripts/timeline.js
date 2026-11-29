@@ -1,5 +1,6 @@
 import rough from "roughjs";
 import { createSearch, syncQuery, toYear, UNSOLVED, placeKey } from "./search.js";
+import { shareHTML, bindShare, sourcesHTML, facesHTML } from "./story-bits.js";
 
 const CATS = {
   crimen: "Crimen", catastrofe: "Catástrofe", politica: "Política", cultura: "Cultura", deporte: "Deporte",
@@ -128,16 +129,18 @@ let reserve = { top: 84, bottom: 118 };
 function measureReserve() {
   const tops = [...document.querySelectorAll(".searchbox, .tools, .viewnav")].map(e => e.getBoundingClientRect()).filter(r => r.height && r.top < H / 2);
   const bots = [...document.querySelectorAll(".tools, .hint, .brand")].map(e => e.getBoundingClientRect()).filter(r => r.height && r.top > H / 2);
-  reserve = {
-    top: Math.max(0, ...tops.map(r => r.bottom)) + 12,
-    bottom: H - Math.min(H, ...bots.map(r => r.top)) + 12,
-  };
+  let top = Math.max(0, ...tops.map(r => r.bottom));
+  // el rótulo del año o la década en foco va debajo de la barra de arriba
+  const tag = document.getElementById("period");
+  if (tag && !tag.hidden) { tag.style.top = `${top + 8}px`; top += 8 + tag.offsetHeight; }
+  reserve = { top: top + 12, bottom: H - Math.min(H, ...bots.map(r => r.top)) + 12 };
 }
 function resize() {
   dpr = window.devicePixelRatio || 1;
   W = canvas.clientWidth; H = canvas.clientHeight;
   canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
   measureReserve();
+  if (period && !selected) { chip.style.left = `${usableW() / 2}px`; cancelAnimationFrame(anim); Object.assign(view, periodView()); }
   draw();
 }
 
@@ -175,7 +178,8 @@ const ZONE_GAP = 64, COL_GAP = 14;
 function undatedList() {
   const pri = selected ? new Set([selected, ...relatedSet(selected)]) : new Set(), f = filtering();
   const order = Object.keys(CATS);
-  return STORIES.filter(s => !s.start && (pri.has(s.id) || !f || matchFilters(s)))
+  // con una historia elegida, de la zona solo quedan ella o las que se conectan con ella
+  return STORIES.filter(s => !s.start && (selected ? pri.has(s.id) : !f || matchFilters(s)))
     .sort((a, b) => order.indexOf(a.cat) - order.indexOf(b.cat) || a.title.localeCompare(b.title));
 }
 function zoneGrid(cs, n) {
@@ -197,7 +201,7 @@ function zoneItems(cs) {
   const g = zoneGrid(cs, list.length), ay = axisY(), x0 = sx(NOW) + ZONE_GAP;
   const items = list.map((s, i) => {
     const lane = g.lanes[i % g.lanes.length], left = x0 + Math.floor(i / g.lanes.length) * (cs.w + COL_GAP);
-    return { s, nodate: true, left, x: left + cs.w / 2, above: lane.above,
+    return { s, cs, nodate: true, left, x: left + cs.w / 2, above: lane.above,
       y: lane.above ? ay - 56 - lane.k * g.step - cs.h : ay + 56 + lane.k * g.step };
   });
   return { items, width: g.width, count: list.length };
@@ -209,71 +213,242 @@ function drawZoneAxis(zone, ay) {
   ctx.textAlign = "left"; ctx.fillStyle = colors.ink; ctx.textBaseline = "bottom";
   ctx.font = `700 16px "Shantell Sans", cursive`;
   const x = Math.max(x0, Math.min(16, x0 + zone.width - 260)); // el título acompaña mientras se recorre la zona
-  ctx.fillText(`Sin fecha · ${zone.count}`, x, ay - 10);
+  ctx.fillText(selected ? "Sin fecha" : `Sin fecha · ${zone.count}`, x, ay - 10);
   ctx.font = `400 13px "Shantell Sans", cursive`; ctx.fillStyle = colors.muted; ctx.textBaseline = "top";
   ctx.fillText("temas y repasos sin un hecho fechado", x, ay + 10);
   hits.push({ zone: true, x, y: ay - 34, w: 150, h: 60 });
 }
-// Lleva la vista a la zona (o a una de sus tarjetas).
+// Lleva la vista a la zona (o a una de sus tarjetas). Al elegir una, se acerca igual que con cualquier otra historia.
 function showUndated(id) {
-  const cs = cardSize(), list = undatedList();
+  dropPeriod();
+  const list = undatedList();
   if (!list.length) return;
+  const ppy = id ? Math.max(view.ppy, FOCUS_PPY) : view.ppy, cs = cardSize(ppy);
   const g = zoneGrid(cs, list.length), i = id ? list.findIndex(s => s.id === id) : -1;
   const px = ZONE_GAP + (i < 0 ? 0 : Math.floor(i / g.lanes.length) * (cs.w + COL_GAP) + cs.w / 2);
-  flyTo({ start: v(NOW) + (px - usableW() * (i < 0 ? 0.12 : 0.5)) / view.ppy, ppy: view.ppy, offY: 0 });
+  flyTo({ start: v(NOW) + (px - usableW() * (i < 0 ? 0.12 : 0.5)) / ppy, ppy, offY: 0 });
 }
 
-function layout() {
-  const cs = cardSize(), gap = 14, ay = axisY(), step = cs.h + cs.gy;
-  // espacio libre: arriba queda la búsqueda; abajo, el título y la ayuda
-  const room = (space, reserve) => Math.max(1, Math.floor((space - 56 - reserve + cs.gy) / step));
-  const maxUp = room(ay, reserve.top), maxDown = room(H - ay, reserve.bottom);
+/* ---------- Foco en un año o una década ---------- */
+// En foco se ve ese tramo entero y solo sus historias; lo de antes y lo de después queda velado a los costados.
+let period = null, periodAt = 0; // { a, b, kind: "year" | "decade", parent, back }
+const yearIn = (y, p) => y >= p.a && y < p.b;
+const inPeriod = (s, p = period) => !!s.start && yearIn(toYear(s.start), p);
+const periodStories = (p = period) => STORIES.filter(s => inPeriod(s, p) && (!filtering() || matchFilters(s)))
+  .sort((x, y) => toYear(x.start) - toYear(y.start));
+const periodName = p => p.kind === "year" ? String(p.a) : `${p.a}–${p.b - 1}`;
+const periodPad = () => W < 640 ? 14 : 92; // franja de cada lado donde asoma el tiempo vecino
+function periodView() {
+  const ppy = (usableW() - periodPad() * 2) / (v(period.b) - v(period.a));
+  return { start: v(period.a) - periodPad() / ppy, ppy, offY: 0 };
+}
+const fitPeriod = (animate = true) => flyTo(periodView(), animate);
+/** El tramo vecino (del mismo tamaño) que tenga historias, hacia adelante (1) o hacia atrás (-1). */
+function neighbour(dir, p = period) {
+  const size = p.b - p.a;
+  const starts = [...new Set(STORIES.filter(s => s.start && (!filtering() || matchFilters(s))).map(s => bucketOf(toYear(s.start), size)))].sort((x, y) => x - y);
+  const a = dir > 0 ? starts.find(x => x > p.a) : starts.reverse().find(x => x < p.a);
+  return a === undefined ? null : { a, b: a + size };
+}
+function enterPeriod(a, b, { list = false } = {}) {
+  const kind = b - a > 1 ? "decade" : "year";
+  const parent = kind !== "year" ? null : period?.kind === "decade" && yearIn(a, period) ? period : period?.parent && yearIn(a, period.parent) ? period.parent : null;
+  const back = period?.back ?? { ...view };
+  period = { a, b, kind, parent, back }; periodAt = performance.now(); selected = null;
+  hideHint();
+  if (list) openList();
+  else { panel.hidden = true; periodChanged(); fitPeriod(); }
+  try { history.replaceState(null, "", location.pathname + location.search); } catch {}
+}
+function stepPeriod(dir) {
+  const next = neighbour(dir);
+  if (next) enterPeriod(next.a, next.b, { list: !panel.hidden }); else fitPeriod();
+}
+/** Salir del foco: vuelve a la década de la que se entró o a la vista que había antes. */
+function leavePeriod() {
+  if (!period) return;
+  const { parent, back } = period;
+  panel.hidden = true; selected = null;
+  if (parent) { period = { ...parent, back }; periodAt = performance.now(); periodChanged(); fitPeriod(); }
+  else { period = null; periodChanged(); flyTo(back); }
+}
+/** Dejar el foco sin mover la vista: la persona pasó a moverse libremente. */
+function dropPeriod() {
+  if (!period) return;
+  period = null; periodChanged(); redraw();
+}
+const chip = document.getElementById("period");
+function periodChanged() {
+  chip.hidden = !period || !!selected;
+  if (!chip.hidden) {
+    const n = periodStories().length;
+    chip.querySelector("b").textContent = periodName(period);
+    chip.querySelector("small").textContent = `${n} ${n === 1 ? "historia" : "historias"}${filtering() ? " con los filtros" : ""}`;
+    for (const [id, dir] of [["p-prev", -1], ["p-next", 1]]) {
+      const b = document.getElementById(id), to = neighbour(dir);
+      b.disabled = !to; b.querySelector("span").textContent = to ? periodName({ ...to, kind: period.kind }) : "";
+    }
+    document.getElementById("p-list").hidden = !panel.hidden;
+  }
+  measureReserve();
+  // se centra sobre la parte que el panel no tapa
+  chip.style.left = `${usableW() / 2}px`;
+}
+/** Lista del tramo en el panel lateral. */
+function openList(list = periodStories()) {
+  openGroup(list, periodName(period));
+  periodChanged();
+  fitPeriod();
+}
+
+/* ---------- Reparto de tarjetas ---------- */
+const GAP_X = 14;
+const KNEE = 56; // hasta acá la guía baja derecha; recién después se inclina hacia su punto en el eje
+function lanesFor(cs, ay, extra = 0) {
+  const room = (space, reserved) => Math.max(1, Math.floor((space - KNEE - reserved + cs.gy) / (cs.h + cs.gy)));
+  return { up: room(ay, reserve.top), down: room(H - ay - extra, reserve.bottom) };
+}
+/**
+ * Reparte en carriles arriba y abajo del eje. La guía de cada tarjeta baja derecha hasta el primer carril y ahí se
+ * inclina: una tarjeta solo se coloca si esa bajada no pasa por detrás de otra y si conserva el orden de los puntos
+ * del eje. Así ninguna guía atraviesa una tarjeta ni se cruza con otra.
+ */
+function lanePlace(items, { cs, ay, pri, blocked = [], bounds = null, lower = 0 }) {
+  const { up, down } = lanesFor(cs, ay, lower), step = cs.h + cs.gy;
+  const lanes = [];
+  for (let k = 0; k < Math.max(up, down); k++) {
+    if (k < up) lanes.push({ above: true, k, occ: blocked.map(r => [...r]) }); // las barras ocupan arriba
+    if (k < down) lanes.push({ above: false, k, occ: [] });
+  }
+  const sides = { true: [], false: [] };
+  const clean = (it, lane, left) => {
+    const right = left + cs.w, cx = left + cs.w / 2;
+    return sides[lane.above].every(p =>
+      (it.x - p.x) * (cx - p.cx) >= 0
+      && (lane.k <= p.k || cx < p.left - 3 || cx > p.right + 3)
+      && (p.k <= lane.k || p.cx < left - 3 || p.cx > right + 3));
+  };
+  const rank = i => pri.has(i.s.id) ? 0 : 1;
+  const order = [0, 1].flatMap(r => items.filter(i => rank(i) === r));
+  const placed = [], overflow = [];
+  const shifts = (W < 640 ? [0, 0.55, -0.55] : [0, 0.55, -0.55, 1.1, -1.1]).map(k => k * (cs.w + GAP_X));
+  for (const it of order) {
+    let lane = null, left = 0;
+    // primero en su lugar; si no hay carril libre, se corre un poco al costado
+    for (const d of shifts) {
+      left = it.x + d - cs.w / 2;
+      if (bounds) left = Math.max(bounds[0], Math.min(bounds[1] - cs.w, left));
+      const right = left + cs.w;
+      lane = lanes.find(l => !l.occ.some(([a, b]) => left < b + GAP_X && right > a - GAP_X) && clean(it, l, left));
+      if (lane) break;
+    }
+    if (!lane) { overflow.push(it); continue; }
+    lane.occ.push([left, left + cs.w]);
+    sides[lane.above].push({ x: it.x, cx: left + cs.w / 2, left, right: left + cs.w, k: lane.k });
+    const off = lane.above ? 0 : lower;
+    Object.assign(it, { cs, above: lane.above, left, more: null, knee: ay + (lane.above ? -KNEE : KNEE + off),
+      y: lane.above ? ay - KNEE - lane.k * step - cs.h : ay + KNEE + off + lane.k * step });
+    placed.push(it);
+  }
+  return { placed, overflow };
+}
+
+/** Posiciones sin encimarse (separadas al menos `sep`), en orden y lo más cerca posible de las pedidas. */
+function spread(wanted, sep, min, max) {
+  const blocks = [];
+  wanted.forEach((x, i) => {
+    let b = { sum: x - i * sep, n: 1 };
+    while (blocks.length && blocks.at(-1).sum / blocks.at(-1).n >= b.sum / b.n) { const a = blocks.pop(); b = { sum: a.sum + b.sum, n: a.n + b.n }; }
+    blocks.push(b);
+  });
+  const top = max - (wanted.length - 1) * sep;
+  let i = 0;
+  return blocks.flatMap(b => Array.from({ length: b.n }, () => Math.max(min, Math.min(top, b.sum / b.n)) + sep * i++));
+}
+
+/**
+ * Un año en foco: entran todas sus historias, sin barras ni «+N». Se elige la tarjeta más grande con la que entren,
+ * en uno o dos carriles por lado alternados (la guía de la de atrás baja por el hueco entre dos de adelante).
+ * Si ni así entran (pantallas angostas), van en grilla por orden de fecha, sin guías.
+ */
+function yearLayout(ay) {
+  const list = periodStories(), n = list.length;
+  // se calcula para el tamaño final del tramo y, mientras dura el acercamiento, se estira junto con él
+  const pad = periodPad(), final = usableW() - pad * 2, now = sx(period.b) - sx(period.a);
+  const at = x => sx(period.a) + (x / final) * now;
+  const target = s => (v(toYear(s.start)) - v(period.a)) / (v(period.b) - v(period.a)) * final;
+  const sizes = [cardSize(100), cardSize(30), cardSize(10)];
+  for (const cs of sizes) {
+    const lanes = lanesFor(cs, ay), G = 18;
+    const plan = side => {
+      const count = side.list.length;
+      if (!count) return true;
+      for (let rows = 1; rows <= Math.min(2, side.rows); rows++) {
+        const sep = (cs.w + G) / rows;
+        if (cs.w + (count - 1) * sep <= final) { side.sep = sep; side.k = rows; return true; }
+      }
+      return false;
+    };
+    const top = { above: true, rows: lanes.up, list: [] }, bottom = { above: false, rows: lanes.down, list: [] };
+    list.forEach((s, i) => (i % 2 ? bottom : top).list.push(s));
+    if (!plan(top) || !plan(bottom)) continue;
+    const items = [top, bottom].flatMap(side => {
+      if (!side.list.length) return [];
+      const xs = spread(side.list.map(target), side.sep, cs.w / 2, final - cs.w / 2);
+      return side.list.map((s, i) => {
+        const k = i % side.k, mid = at(xs[i]);
+        return { s, cs, x: sx(toYear(s.start)), above: side.above, left: mid - cs.w / 2, more: null, knee: ay + (side.above ? -KNEE : KNEE),
+          y: side.above ? ay - KNEE - k * (cs.h + cs.gy) - cs.h : ay + KNEE + k * (cs.h + cs.gy) };
+      });
+    });
+    return { items, groups: [], span: 1, hidden: 0 };
+  }
+  const cs = sizes[2], lanes = lanesFor(cs, ay), slots = [];
+  for (let k = lanes.up - 1; k >= 0; k--) slots.push({ y: ay - KNEE - k * (cs.h + cs.gy) - cs.h, above: true });
+  for (let k = 0; k < lanes.down; k++) slots.push({ y: ay + KNEE + k * (cs.h + cs.gy), above: false });
+  const cols = Math.max(1, Math.floor((final + 8) / (cs.w + 8))), rows = Math.max(slots.length, Math.ceil(n / cols));
+  for (let k = slots.length; k < rows; k++) slots.push({ y: slots.at(-1).y + cs.h + 8, above: false });
+  const used = Math.ceil(n / cols), first = Math.max(0, Math.min(lanes.up - Math.ceil(used / 2), slots.length - used));
+  const width = cols * cs.w + (cols - 1) * 8, x0 = (final - width) / 2;
+  const items = list.map((s, i) => {
+    const slot = slots[first + Math.floor(i / cols)];
+    return { s, cs, x: sx(toYear(s.start)), above: slot.above, left: at(x0 + (i % cols) * (cs.w + 8) + cs.w / 2) - cs.w / 2, y: slot.y, more: null, noPin: true };
+  });
+  return { items, groups: [], span: 1, hidden: 0 };
+}
+
+function layout(spanBelow) {
+  const ay = axisY();
   const pri = selected ? new Set([selected, ...relatedSet(selected)]) : new Set();
   // con filtros o búsqueda, lo que no coincide sale del dibujo: así el filtro despeja de verdad
   const f = filtering();
-  const all = STORIES.filter(s => s.start && (pri.has(s.id) || !f || matchFilters(s)))
-    .map(s => ({ s, x: sx(toYear(s.start)) })).sort((a, b) => a.x - b.x);
-  const span = bucketSpan();
-  const place = (items, blocked = []) => {
-    const lanes = [];
-    for (let k = 0; k < Math.max(maxUp, maxDown); k++) {
-      if (k < maxUp) lanes.push({ above: true, k, occ: blocked.map(r => [...r]) }); // las barras ocupan arriba
-      if (k < maxDown) lanes.push({ above: false, k, occ: [] });
-    }
-    const rank = i => pri.has(i.s.id) ? 0 : 1;
-    const order = [0, 1].flatMap(r => items.filter(i => rank(i) === r));
-    const placed = [], overflow = [];
-    const shifts = (W < 640 ? [0, 0.55, -0.55] : [0, 0.55, -0.55, 1.1, -1.1]).map(k => k * (cs.w + gap));
-    for (const it of order) {
-      let lane = null, left = 0, right = 0;
-      // primero en su lugar; si no hay carril libre, se corre un poco al costado (el pin queda en diagonal)
-      for (const d of shifts) {
-        left = it.x + d - cs.w / 2; right = left + cs.w;
-        lane = lanes.find(l => !l.occ.some(([a, b]) => left < b + gap && right > a - gap));
-        if (lane) break;
-      }
-      if (!lane) { overflow.push(it); continue; }
-      lane.occ.push([left, right]);
-      it.above = lane.above;
-      it.y = lane.above ? ay - 56 - lane.k * step - cs.h : ay + 56 + lane.k * step;
-      it.left = left; it.more = null;
-      placed.push(it);
-    }
-    return { placed, overflow };
-  };
+  const dated = list => list.map(s => ({ s, x: sx(toYear(s.start)) })).sort((a, b) => a.x - b.x);
+  // Con una historia elegida solo quedan ella y las conectadas: nada pasa por detrás de sus líneas.
+  if (selected) {
+    const items = dated(STORIES.filter(s => s.start && pri.has(s.id)));
+    const cs = W >= 900 && H >= 640 ? cardSize(100) : cardSize(30);
+    const { placed, overflow } = lanePlace(items, { cs, ay, pri, lower: spanBelow ? 34 : 0 });
+    // las que no entren igual se ven en el panel
+    return { cs, items: placed, groups: [], span: 1, hidden: overflow.length };
+  }
+  if (period?.kind === "year") return { cs: cardSize(), ...yearLayout(ay) };
+  const cs = cardSize();
+  const all = dated(STORIES.filter(s => s.start && (!f || matchFilters(s)) && (!period || inPeriod(s))));
+  const span = period ? 1 : bucketSpan();
+  const bounds = period ? [sx(period.a) + 2, sx(period.b) - 2] : null;
   // 1) se intenta poner todo; 2) los tramos donde algo no entró se agrupan en una barra; 3) se reparte de nuevo
-  let { placed, overflow } = place(all);
-  const dense = new Set(overflow.filter(o => !pri.has(o.s.id)).map(o => bucketOf(toYear(o.s.start), span)));
+  let { placed, overflow } = lanePlace(all, { cs, ay, pri, bounds });
+  const dense = new Set(overflow.map(o => bucketOf(toYear(o.s.start), span)));
   const groups = [];
   if (dense.size) {
     const byB = new Map();
     for (const it of all) {
       const b = bucketOf(toYear(it.s.start), span);
-      if (dense.has(b) && !pri.has(it.s.id)) (byB.get(b) || byB.set(b, []).get(b)).push(it.s);
+      if (dense.has(b)) (byB.get(b) || byB.set(b, []).get(b)).push(it.s);
     }
     for (const [b, list] of byB) groups.push({ a: b, b: b + span, list, x0: sx(b), x1: sx(b + span) });
-    ({ placed, overflow } = place(all.filter(it => pri.has(it.s.id) || !dense.has(bucketOf(toYear(it.s.start), span))),
-      groups.map(g => { const c = (g.x0 + g.x1) / 2, w = Math.max(10, Math.min(56, g.x1 - g.x0 - 8)); return [c - w / 2 - 6, c + w / 2 + 6]; })));
+    ({ placed, overflow } = lanePlace(all.filter(it => !dense.has(bucketOf(toYear(it.s.start), span))), { cs, ay, pri, bounds,
+      blocked: groups.map(g => { const c = (g.x0 + g.x1) / 2, w = Math.max(10, Math.min(56, g.x1 - g.x0 - 8)); return [c - w / 2 - 6, c + w / 2 + 6]; }) }));
   }
   for (const o of overflow) {
     let best = null;
@@ -328,6 +503,11 @@ function clampText(text, maxW, font, maxLines) {
     lines[maxLines - 1] = last.trimEnd() + "…";
   }
   return lines.slice(0, maxLines);
+}
+
+function dayLabel(s) {
+  const [, m, d] = String(s.start).split("-").map(Number);
+  return m ? [s.precision === "dia" && d, MONTHS[m - 1]].filter(Boolean).join(" ") : "";
 }
 
 function draw() {
@@ -387,9 +567,13 @@ function draw() {
     ctx.fillText(lab, x, ay + 14);
   }
 
-  const { cs, items, groups, span } = layout();
-  const zone = zoneItems(cs);
-  drawZoneAxis(zone, ay);
+  // Cuánto se extiende la historia elegida: hasta su cierre o, con la causa abierta, hasta hoy.
+  const chosen = selected && byId[selected];
+  const open = !!chosen && !chosen.end && !!UNSOLVED[chosen.status];
+  const spanTo = chosen?.start && (chosen.end || open) ? (open ? NOW : Math.min(NOW, toYear(chosen.end))) : null;
+  const { items, groups, span } = layout(spanTo !== null);
+  const zone = period && !selected ? { items: [], width: 0, count: 0 } : zoneItems(cardSize());
+  if (zone.count) drawZoneAxis(zone, ay);
   items.push(...zone.items);
   const maxN = Math.max(1, ...groups.map(g => g.list.length));
   for (const g of groups) drawGroup(g, ay, maxN, span);
@@ -397,26 +581,21 @@ function draw() {
   const vis = s => matchFilters(s) && (!rel || s.id === selected || rel.has(s.id));
   const posOf = Object.fromEntries(items.map(i => [i.s.id, i]));
 
-  // Duración (del hecho al desenlace): solo para la historia elegida, se dibuja de izquierda a derecha
-  const selIt = selected && posOf[selected];
-  // Sin fecha de cierre pero con la causa abierta: línea punteada hasta hoy, sin inventar un final.
-  const open = selIt && !selIt.s.end && !!UNSOLVED[selIt.s.status];
-  if (selIt && !selIt.nodate && (selIt.s.end || open)) {
-    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const k = !spanAnim || reduce ? 1 : Math.min(1, (performance.now() - spanAnim) / 700);
-    const e = 1 - Math.pow(1 - k, 3);
-    const x0 = selIt.x, x1 = sx(open ? NOW : Math.min(NOW, toYear(selIt.s.end))), xe = x0 + (x1 - x0) * e, sy = ay + 38; // debajo de los años
-    const col = colors.cat[selIt.s.cat];
-    rc.line(x0, ay + 7, x0, sy, { stroke: col, strokeWidth: 1.2, roughness: 0.2, seed: hash(selIt.s.id + "drop") });
-    rc.line(x0, sy, xe, sy, { stroke: col, strokeWidth: 2, ...(open ? { strokeLineDash: [8, 6] } : {}), roughness: 0.3, seed: hash(selIt.s.id + "span") });
-    if (k >= 1) {
-      rc.line(x1, sy - 5, x1, sy + 5, { stroke: col, strokeWidth: 2, roughness: 0.2, seed: hash(selIt.s.id + "end") });
-      ctx.font = `600 13px "Shantell Sans", cursive`; ctx.fillStyle = col; ctx.textAlign = "center"; ctx.textBaseline = "top";
-      const label = open ? `${UNSOLVED[selIt.s.status].toLowerCase()}: el video no cuenta un cierre` : selIt.s.endText || endDate(selIt.s);
-      const half = ctx.measureText(label).width / 2; // que no se salga de la pantalla ni quede debajo del panel
-      ctx.fillText(label, Math.max(half + 8, Math.min(usableW() - half - 8, (open ? (x0 + x1) / 2 : x1))), sy + 8);
-    } else redraw();
+  // Con una historia elegida, del resto queda solo un punto tenue en el eje, para no perder la referencia.
+  if (selected) {
+    for (const s of STORIES) {
+      if (!s.start || posOf[s.id] || (filtering() && !matchFilters(s))) continue;
+      const x = sx(toYear(s.start));
+      if (x < -8 || x > W + 8) continue;
+      ctx.globalAlpha = 0.3; ctx.fillStyle = colors.cat[s.cat];
+      ctx.beginPath(); ctx.arc(x, ay, 3.5, 0, Math.PI * 2); ctx.fill();
+      ctx.globalAlpha = 1;
+    }
   }
+
+  // Duración (del hecho al desenlace) de la historia elegida: crece de izquierda a derecha y queda fluyendo.
+  const selIt = selected && posOf[selected];
+  if (selIt && !selIt.nodate && spanTo !== null) drawSpan(selIt, spanTo, open, ay);
 
   // Conexiones sin historia elegida. Solo se dibuja lo que se puede seguir con la vista:
   // con las dos puntas en pantalla, el arco entero; con una sola, un tramo corto que sale hacia ese lado;
@@ -454,20 +633,25 @@ function draw() {
     }
   }
 
+  // en foco, las tarjetas aparecen cuando el acercamiento ya casi terminó
+  const fade = period && !selected ? progress(periodAt, 280, 300) : 1;
+  if (fade < 1) redraw();
   // Primero todas las guías al eje, del color de su tarjeta; las tarjetas van encima y ninguna línea las cruza.
   for (const it of items) {
-    if (it.nodate || it.left > W + 20 || it.left + cs.w < -20) continue;
-    ctx.globalAlpha = vis(it.s) ? 0.85 : 0.15;
-    rc.line(it.left + cs.w / 2, it.above ? it.y + cs.h : it.y, it.x, ay + (it.above ? -6 : 6),
-      { stroke: colors.cat[it.s.cat], strokeWidth: 1.3, roughness: 0.4, seed: hash(it.s.id + "pin") });
+    const cs = it.cs;
+    if (it.nodate || it.noPin || it.left > W + 20 || it.left + cs.w < -20) continue;
+    ctx.globalAlpha = (vis(it.s) ? 0.85 : 0.15) * fade;
+    const cx = it.left + cs.w / 2, edge = it.above ? it.y + cs.h : it.y;
+    rc.linearPath([[cx, edge], [cx, it.knee], [it.x, ay + (it.above ? -6 : 6)]],
+      { stroke: colors.cat[it.s.cat], strokeWidth: 1.3, roughness: 0.3, seed: hash(it.s.id + "pin") });
     ctx.globalAlpha = 1;
   }
 
   // Tarjetas
   for (const it of items) {
-    const s = it.s, cx = it.left + cs.w / 2, col = colors.cat[s.cat];
+    const s = it.s, cs = it.cs, col = colors.cat[s.cat];
     if (it.left > W + 20 || it.left + cs.w < -20) { continue; }
-    ctx.globalAlpha = vis(s) ? 1 : 0.15;
+    ctx.globalAlpha = (vis(s) ? 1 : 0.15) * fade;
     const top = it.y;
     // punto en el eje (las de la zona "Sin fecha" no tienen)
     if (!it.nodate) rc.circle(it.x, ay, 13, { stroke: colors.ink, strokeWidth: 1.4, fill: col, fillStyle: "solid", roughness: 0.5, seed: hash(s.id + "dot") });
@@ -513,7 +697,9 @@ function draw() {
     // año como badge arriba a la izquierda de la miniatura
     {
       const yr = (s.dateText.match(/\d+(?!.*\d)/) || [""])[0]; // el último número del texto es el año
-      const lab = cs.full && s.dateText.length <= 14 ? s.dateText : yr;
+      let lab = cs.full && s.dateText.length <= 14 ? s.dateText : yr;
+      // dentro de un año en foco el año ya se sabe: dice el día y el mes (o nada, si no se saben)
+      if (period?.kind === "year" && !selected && !it.nodate) lab = dayLabel(s);
       if (lab) {
         ctx.font = `700 ${cs.mini ? 12 : cs.full ? 14 : 13}px "Shantell Sans", cursive`;
         const bw = ctx.measureText(lab).width + 10, bh = cs.mini ? 17 : 20;
@@ -627,11 +813,69 @@ function draw() {
     });
   }
 
+  if (period && !selected) { drawVeil(ay); return; }
+
   // Indicadores fuera de pantalla
+  if (selected) return;
   const left = items.filter(i => !i.nodate && i.x < 0 && vis(i.s)).length, right = items.filter(i => !i.nodate && i.x > W && vis(i.s)).length;
   ctx.font = `400 16px "Shantell Sans", cursive`; ctx.fillStyle = colors.muted; ctx.textBaseline = "top";
   if (left) { ctx.textAlign = "left"; ctx.fillText(`← ${left} más`, 16, ay + 32); }
   if (right) { ctx.textAlign = "right"; ctx.fillText(`${right} más →`, W - 16, ay + 32); }
+}
+
+/** Lo de antes y lo de después del tramo en foco: velado, más a medida que se aleja, y con hacia dónde va el tiempo. */
+function drawVeil(ay) {
+  const edges = [[sx(period.a), 0, -1], [sx(period.b), usableW(), 1]];
+  for (const [at, end, dir] of edges) {
+    const far = dir < 0 ? 0 : W;
+    if ((far - at) * dir <= 0) continue;
+    const g = ctx.createLinearGradient(at, 0, end, 0);
+    g.addColorStop(0, alpha(colors.bg, 0.45)); g.addColorStop(1, alpha(colors.bg, 0.94));
+    ctx.fillStyle = g; ctx.fillRect(Math.min(at, far), 0, Math.abs(far - at), H);
+    ctx.save(); ctx.strokeStyle = alpha(colors.muted, 0.55); ctx.lineWidth = 1.5; ctx.setLineDash([5, 7]);
+    ctx.beginPath(); ctx.moveTo(at, reserve.top); ctx.lineTo(at, H - reserve.bottom); ctx.stroke(); ctx.restore();
+    const to = neighbour(dir);
+    if (!to || periodPad() < 60) continue;
+    const x = at + dir * periodPad() / 2, y = ay - 26;
+    ctx.fillStyle = colors.ink; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.font = `700 22px "Shantell Sans", cursive`; ctx.fillText(dir < 0 ? "←" : "→", x, y - 20);
+    ctx.font = `700 ${period.kind === "year" ? 15 : 12}px "Shantell Sans", cursive`; ctx.fillText(periodName({ ...to, kind: period.kind }), x, y);
+    ctx.font = `400 12px "Shantell Sans", cursive`; ctx.fillStyle = colors.muted; ctx.fillText(dir < 0 ? "antes" : "después", x, y - 40);
+    hits.push({ step: dir, x: x - periodPad() / 2, y: y - 52, w: periodPad(), h: 66 });
+  }
+}
+
+/** Raya de duración: banda y línea gruesa con flecha, del hecho a su cierre. */
+let flowTimer = 0;
+function drawSpan(it, to, open, ay) {
+  const s = it.s, col = colors.cat[s.cat];
+  const e = progress(spanAnim, 900);
+  const x0 = it.x, x1 = sx(to), xe = x0 + (x1 - x0) * e, y = ay + 40; // debajo de los años
+  ctx.fillStyle = alpha(col, 0.2); ctx.fillRect(x0, y - 9, xe - x0, 18);
+  const drop = x => rc.line(x, ay + 7, x, y + 9, { stroke: col, strokeWidth: 1.8, roughness: 0.2, seed: hash(s.id + "drop") });
+  drop(x0);
+  rc.line(x0, y, xe, y, { stroke: col, strokeWidth: 5, ...(open ? { strokeLineDash: [12, 7] } : {}), roughness: 0.25, seed: hash(s.id + "span") });
+  if (xe - x0 > 18) {
+    ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(xe + 3, y); ctx.lineTo(xe - 14, y - 10); ctx.lineTo(xe - 14, y + 10); ctx.closePath(); ctx.fill();
+  }
+  if (e < 1) { redraw(); return; }
+  drop(x1);
+  rc.circle(x1, ay, 15, { stroke: col, strokeWidth: 2.6, roughness: 0.4, seed: hash(s.id + "endring") });
+  if (!STILL.matches && x1 - x0 > 30) {
+    // marcas que viajan del comienzo al final; unas 30 veces por segundo y solo mientras la historia está elegida
+    ctx.save(); ctx.strokeStyle = colors.ink; ctx.globalAlpha = 0.85; ctx.lineWidth = 2; ctx.lineCap = "round";
+    ctx.setLineDash([9, 31]); ctx.lineDashOffset = -((performance.now() / 22) % 40);
+    ctx.beginPath(); ctx.moveTo(x0 + 4, y); ctx.lineTo(x1 - 18, y); ctx.stroke(); ctx.restore();
+    if (!flowTimer) flowTimer = setTimeout(() => { flowTimer = 0; redraw(); }, 33);
+  }
+  const years = Math.floor(to) - Math.floor(toYear(s.start));
+  const what = open ? `${UNSOLVED[s.status].toLowerCase()}: el video no cuenta un cierre` : s.endText || endDate(s);
+  const label = years >= 1 ? `${years.toLocaleString("es-AR")} ${years === 1 ? "año" : "años"} · ${what}` : what;
+  ctx.font = `700 14px "Shantell Sans", cursive`; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+  const w = ctx.measureText(label).width + 18;
+  // centrada en el tramo visible, sin salirse de la pantalla ni quedar debajo del panel
+  const mid = (Math.max(0, x0) + Math.min(usableW(), x1)) / 2, lx = Math.max(w / 2 + 8, Math.min(usableW() - w / 2 - 8, mid));
+  pill(label, lx, y + 25, col);
 }
 
 let raf = 0;
@@ -650,6 +894,7 @@ function showPerf() {
 const MAX_PPY = 3000;
 let MIN_PPY = 2;
 const PANEL_W = 460;
+const FOCUS_PPY = 48; // acercamiento mínimo al tocar una historia (desde 45 las tarjetas se ven completas)
 const usableW = () => (!panel.hidden && W > 760) ? W - PANEL_W - 12 : W;
 const vv = y => v(y);
 function clampView(v = view) {
@@ -665,9 +910,19 @@ function clampView(v = view) {
   return v;
 }
 function zoomAt(factor, cx) {
+  dropPeriod();
+  // La zona «Sin fecha» no está a escala de tiempo (sus columnas miden lo que una tarjeta): sobre ella, el zoom
+  // se ancla en la columna que está bajo el cursor y no en un año, para que no se escape.
+  const zx = sx(NOW) + ZONE_GAP, n = undatedList().length;
+  let col = null;
+  if (n && cx > zx) { const cs = cardSize(); col = (cx - zx) / (cs.w + COL_GAP) * zoneGrid(cs, n).lanes.length; }
   const year = view.start + cx / view.ppy;
   view.ppy = Math.min(MAX_PPY, Math.max(MIN_PPY, view.ppy * factor));
   view.start = year - cx / view.ppy;
+  if (col !== null) {
+    const cs = cardSize(), px = ZONE_GAP + col / zoneGrid(cs, n).lanes.length * (cs.w + COL_GAP);
+    view.start = v(NOW) - (cx - px) / view.ppy;
+  }
   clampView();
   redraw();
 }
@@ -698,11 +953,6 @@ function flyTo(target, animate = true) {
   };
   anim = requestAnimationFrame(step);
 }
-function fitNetwork(id) {
-  const ids = [id, ...relatedSet(id)];
-  const ys = ids.map(i => byId[i]).filter(s => s && s.start).map(s => toYear(s.start));
-  fitYears(Math.min(...ys), Math.max(...ys));
-}
 function fitYears(a, b) {
   a = v(a); b = v(b);
   const usable = usableW();
@@ -716,9 +966,14 @@ function focusStory(id) {
   if (!s) return;
   select(id); // abre el panel primero, así el encuadre deja libre su espacio
   if (!s.start) { showUndated(id); return; }
-  const related = [...relatedSet(id)].map(i => byId[i]).filter(r => r && r.start);
-  if (related.length) { fitNetwork(id); return; }
-  const ppy = Math.max(view.ppy, 60), x = v(toYear(s.start));
+  const years = [s, ...[...relatedSet(id)].map(i => byId[i])].filter(r => r && r.start).map(r => toYear(r.start));
+  // si la historia se extiende varios años, entra todo: del hecho hasta su cierre (o hasta hoy si sigue abierta)
+  const end = s.end ? Math.min(NOW, toYear(s.end)) : UNSOLVED[s.status] ? NOW : null;
+  if (end !== null && Math.floor(end) > Math.floor(toYear(s.start))) years.push(end);
+  if (years.length > 1) { fitYears(Math.min(...years), Math.max(...years)); return; }
+  if (period && inPeriod(s)) { fitPeriod(); return; } // en foco, se queda en su año
+  dropPeriod();
+  const ppy = Math.max(view.ppy, FOCUS_PPY), x = v(toYear(s.start));
   const cx = usableW() / 2;
   flyTo({ start: x - cx / ppy, ppy, offY: 0 });
 }
@@ -734,9 +989,24 @@ function bindRows() {
   panel.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => focusStory(b.dataset.go)));
   panel.querySelector(".close")?.addEventListener("click", closePanel);
 }
+/* ---------- Panel ampliado ---------- */
+// Se abre angosto a la derecha y se puede ampliar. Una historia sin fecha ni conexiones no tiene nada que mostrar
+// en la línea, así que ahí se abre ampliado. Si la persona lo cambia, se respeta lo que eligió.
+let wideChoice = null;
+const handle = document.getElementById("panel-wide");
+function setWide(on) {
+  panel.classList.toggle("wide", on);
+  handle.setAttribute("aria-pressed", String(on));
+  handle.title = handle.ariaLabel = on ? "Achicar el panel" : "Ampliar el panel";
+}
+handle.onclick = () => { wideChoice = !panel.classList.contains("wide"); setWide(wideChoice); };
+let facesLoad = null;
+const loadFaces = () => (facesLoad ||= fetch("/data/faces.json").then(r => r.json()).catch(() => { facesLoad = null; return {}; }));
+
 function select(id) {
   if (selected !== id) spanAnim = performance.now();
   selected = id;
+  periodChanged();
   try { history.replaceState(null, "", "#" + byId[id].slug); } catch {}
   const s = byId[id];
   const conns = edgesOf(id).sort((x, y) => REL[y.kind].rank - REL[x.kind].rank);
@@ -755,6 +1025,8 @@ function select(id) {
     </details>`;
   };
   panel.style.setProperty("--catc", `var(--c-${s.cat})`);
+  setWide(wideChoice ?? (!s.start && !conns.length));
+  panel.dataset.kind = "story"; panel.dataset.story = id;
   if (censored(s)) {
     panel.innerHTML = `
       <button class="btn close" aria-label="Cerrar">✕</button>
@@ -776,55 +1048,49 @@ function select(id) {
   const tag = (p, i) => `<button class="tag person" data-person="${i}" title="${esc(p.role)}">${esc(p.name)}${p.count > 1 ? `<span class="n">${p.count}</span>` : ""}</button>`;
   const ppl = s.people.map((p, i) => tag(p, i)).join("");
   const mentions = (s.mentioned || []).map((p, i) => tag(p, s.people.length + i)).join("");
-  const shareText = UNSOLVED[s.status] ? `Recordá este caso: ${s.title}` : s.title;
+  const url = location.origin + storyUrl(s);
   panel.innerHTML = `
     <button class="btn close" aria-label="Cerrar">✕</button>
     <h2>${esc(s.title)}</h2>
     ${s.subtitle && s.subtitle !== s.title ? `<p class="subtitle">${esc(s.subtitle)}</p>` : ""}
     <p class="meta"><span class="cat-dot"></span> ${CATS[s.cat]}${s.bio ? ' <span class="bio-tag">Biografía</span>' : ""}${s.place ? ` <span class="sep-dot">·</span> ${PIN} ${s.flag ? s.flag + " " : ""}${esc(placeLabel(s))}` : ""}</p>
     ${spanHTML(s)}
+    <div class="pgrid">
     <div class="media">
       <img src="${thumb(s.id)}" alt="Miniatura del video ${esc(s.title)}">
       <span class="date-chip">${s.start ? esc(s.dateText) : "Sin fecha"}</span>
       ${s.film ? `<span class="film-chip">CINE</span>` : ""}
     </div>
-    ${UNSOLVED[s.status] ? `<div class="justice">
-      <b>${UNSOLVED[s.status]}</b>${s.statusNote ? `<span>${esc(s.statusNote)}</span>` : ""}
-      <span class="muted">Que no se olvide: compartí la historia.</span>
-    </div>` : ""}
-    <p>${esc(s.summary)}</p>
+    <p class="psum">${esc(s.summary)}</p>
     ${s.film ? `<p class="film">Llevada al cine: <b>${esc(s.film)}</b></p>` : ""}
     ${s.verify ? `<span class="flag">a verificar</span><p class="muted">${esc(s.verifyNote || "Sin transcripción todavía.")}</p>` : ""}
     <div class="actions">
       <a class="video-btn" href="${yt(s.id)}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.7 15V9l5.8 3-5.8 3z"/></svg>Video</a>
       <a class="ghost-btn" href="${storyUrl(s)}">Ver detalles</a>
-      <button class="ghost-btn" id="share">${UNSOLVED[s.status] ? "Compartir el caso" : "Compartir"}</button>
     </div>
-    <div class="share-row" id="share-row" hidden>
-      <a href="https://wa.me/?text=${encodeURIComponent(shareText + " " + location.origin + storyUrl(s))}" target="_blank" rel="noopener">WhatsApp</a>
-      <a href="https://x.com/intent/post?text=${encodeURIComponent(shareText)}&url=${encodeURIComponent(location.origin + storyUrl(s))}" target="_blank" rel="noopener">X</a>
-      <button class="link-btn" id="copy-link">Copiar link</button>
-    </div>
+    ${shareHTML(s, url)}
+    <div class="pfaces"></div>
     ${allPeople.length ? `<details class="people-toggle"><summary>Personas (${allPeople.length})</summary>
       ${ppl ? `<div class="tags">${ppl}</div>` : ""}
       ${mentions ? `<span class="muted small">Mencionadas de pasada</span><div class="tags">${mentions}</div>` : ""}
       <div class="person-card" id="person-card" hidden></div></details>` : ""}
-    <details class="people-toggle"><summary>Fuentes (${(s.sources || []).length + 1})</summary>
-      <ul class="sources">
-        <li><a href="${yt(s.id)}" target="_blank" rel="noopener">El video, en YouTube</a></li>
-        ${(s.sources || []).map(src => `<li><a href="${esc(src.url)}" target="_blank" rel="noopener">${esc(src.site)}</a></li>`).join("")}
-      </ul>
-      ${(s.sources || []).length ? "" : `<span class="muted small">La descripción del video no lista fuentes.</span>`}
+    <details class="people-toggle sources-toggle"><summary>Fuentes (${(s.sources || []).length + 1})</summary>
+      ${sourcesHTML(s)}
     </details>
-    ${conns.length ? `<div class="conn-list"><h3>Conexiones (${conns.length})</h3>${conns.map(relHTML).join("")}</div>` : ""}`;
-  const url = location.origin + storyUrl(s);
-  panel.querySelector("#share").onclick = async () => {
-    if (navigator.share) { try { await navigator.share({ title: s.title, text: shareText, url }); return; } catch { /* cancelado */ } }
-    panel.querySelector("#share-row").hidden = false;
-  };
-  panel.querySelector("#copy-link").onclick = async e => {
-    try { await navigator.clipboard.writeText(url); e.target.textContent = "Link copiado"; } catch { e.target.textContent = url; }
-  };
+    ${conns.length ? `<div class="conn-list"><h3>Conexiones (${conns.length})</h3>${conns.map(relHTML).join("")}</div>` : ""}
+    </div>`;
+  bindShare(panel);
+  loadFaces().then(faces => {
+    const box = panel.querySelector(".pfaces");
+    if (!box || panel.dataset.story !== id) return; // ya se abrió otra
+    box.innerHTML = facesHTML(s, faces);
+    box.querySelectorAll("[data-face]").forEach(b => b.onclick = () => {
+      const i = +b.dataset.face, list = panel.querySelector("[data-person]")?.closest("details");
+      if (list) list.open = true;
+      const tagButton = panel.querySelector(`[data-person="${i}"]`);
+      if (tagButton) { showPerson(s, allPeople[i], tagButton); panel.querySelector("#person-card").scrollIntoView({ block: "nearest", behavior: "smooth" }); }
+    });
+  });
   panel.querySelectorAll("[data-person]").forEach(b => b.onclick = () => showPerson(s, allPeople[+b.dataset.person], b));
   panel.hidden = false;
   bindRows();
@@ -848,26 +1114,29 @@ function showPerson(s, p, btn) {
   card.hidden = false;
   card.querySelectorAll("[data-go]").forEach(b => b.addEventListener("click", () => focusStory(b.dataset.go)));
   card.querySelector("#filter-person")?.addEventListener("click", () => {
-    closePanel(); search.setPerson(p.key);
+    dropPeriod(); closePanel(); search.setPerson(p.key);
     const ys = entry.stories.map(id => toYear(byId[id]?.start)).filter(Boolean);
     if (ys.length) fitYears(Math.min(...ys), Math.max(...ys)); else showUndated();
   });
 }
-function openGroup(g) {
+function openGroup(group, title) {
   selected = null;
-  const list = [...g.list].sort((a, b) => toYear(a.start) - toYear(b.start));
-  const label = g.b - g.a >= 1 ? String(g.a) : `${MONTHS[Math.round((g.a % 1) * 12)]} ${Math.floor(g.a)}`;
+  setWide(false); panel.dataset.kind = "list"; delete panel.dataset.story;
+  const list = [...group].sort((a, b) => toYear(a.start) - toYear(b.start));
   panel.innerHTML = `
     <button class="btn close" aria-label="Cerrar">✕</button>
-    <h2>${label}</h2>
-    <p class="muted">${list.length} historias${filtering() ? " con los filtros puestos" : ""}.</p>
+    <h2>${title}</h2>
+    <p class="muted">${list.length} ${list.length === 1 ? "historia" : "historias"}${filtering() ? " con los filtros puestos" : ""}.</p>
     <div class="index">${list.map(rowHTML).join("")}</div>`;
   panel.hidden = false;
   bindRows();
   redraw();
 }
 function closePanel() {
-  panel.hidden = true; selected = null; redraw(); canvas.focus();
+  panel.hidden = true; selected = null; canvas.focus();
+  periodChanged();
+  if (period) fitPeriod(); // al cerrar se vuelve al año o la década en foco
+  redraw();
   try { history.replaceState(null, "", location.pathname + location.search); } catch {}
 }
 
@@ -883,6 +1152,7 @@ canvas.addEventListener("pointerdown", e => {
   if (pointers.size === 1) drag = { x: e.clientX, y: e.clientY, start: view.start, offY: view.offY, moved: false };
   if (pointers.size === 2) {
     const [a, b] = [...pointers.values()];
+    dropPeriod();
     pinch = { d: Math.hypot(a.x - b.x, a.y - b.y), ppy: view.ppy, cx: (a.x + b.x) / 2 };
     drag = null;
   }
@@ -915,10 +1185,18 @@ function endPointer(e) {
   if (pointers.size < 2) pinch = null;
   if (drag && !drag.moved && e.type === "pointerup") {
     const h = [...hits].reverse().find(h => e.clientX >= h.x && e.clientX <= h.x + h.w && e.clientY >= h.y && e.clientY <= h.y + h.h);
-    // barra de década: acerca. Barra de año o mes: las historias comparten fecha, acercar no las separa, así que se listan.
     if (h && h.zone) showUndated();
-    else if (h && h.group && h.span < 10) openGroup(h.group);
-    else if (h && h.more) fitYears(h.a, h.b); else if (h) focusStory(h.id); else if (!panel.hidden) closePanel();
+    else if (h && h.step) stepPeriod(h.step);
+    // barra de década: foco en la década. Barra de año o de mes: foco en ese año, con su lista al costado
+    else if (h && h.group && h.span >= 10) enterPeriod(h.group.a, h.group.a + 10);
+    else if (h && h.group) { const y = Math.floor(h.group.a + 1e-6); enterPeriod(y, y + 1, { list: W > 760 }); }
+    else if (h && h.more) { const y = Math.floor(h.a); if (period) enterPeriod(y, y + 1, { list: W > 760 }); else fitYears(h.a, h.b); }
+    else if (h) focusStory(h.id);
+    else if (!panel.hidden) closePanel();
+  } else if (drag && drag.moved && period && !selected) {
+    // en foco, arrastrar de costado pasa al tramo vecino; un arrastre corto vuelve a acomodar el actual
+    const dx = e.clientX - drag.x;
+    if (e.type === "pointerup" && Math.abs(dx) > Math.min(110, W * 0.22)) stepPeriod(dx < 0 ? 1 : -1); else fitPeriod();
   }
   drag = null; canvas.classList.remove("dragging");
 }
@@ -927,29 +1205,43 @@ canvas.addEventListener("pointercancel", endPointer);
 canvas.addEventListener("wheel", e => {
   e.preventDefault();
   hideHint();
-  if (e.shiftKey || Math.abs(e.deltaX) > Math.abs(e.deltaY)) {
-    view.start += (e.deltaX || e.deltaY) / view.ppy; clampView(); redraw();
+  // algunos navegadores informan la rueda en líneas y no en píxeles; además se limita cada aviso, para que un
+  // giro brusco no salte de golpe
+  const unit = e.deltaMode === 1 ? 33 : e.deltaMode === 2 ? H : 1;
+  const dy = e.deltaY * unit, dx = e.deltaX * unit;
+  if (e.shiftKey || Math.abs(dx) > Math.abs(dy)) {
+    dropPeriod();
+    view.start += (dx || dy) / view.ppy; clampView(); redraw();
   } else {
-    zoomAt(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0018)), e.clientX);
+    const limit = e.ctrlKey ? 30 : 80;
+    zoomAt(Math.exp(-Math.max(-limit, Math.min(limit, dy)) * (e.ctrlKey ? 0.008 : 0.0014)), e.clientX);
   }
 }, { passive: false });
 canvas.addEventListener("keydown", e => {
   const k = e.key;
   if (k === "+" || k === "=") zoomAt(1.25, W / 2);
   else if (k === "-") zoomAt(0.8, W / 2);
+  else if (period && !selected && (k === "ArrowLeft" || k === "ArrowRight")) stepPeriod(k === "ArrowLeft" ? -1 : 1);
   else if (k === "ArrowLeft") { view.start -= 80 / view.ppy; clampView(); redraw(); }
   else if (k === "ArrowRight") { view.start += 80 / view.ppy; clampView(); redraw(); }
   else if (k === "ArrowUp") { view.offY += 60; redraw(); }
   else if (k === "ArrowDown") { view.offY -= 60; redraw(); }
-  else if (k === "Escape") closePanel();
   else return;
   e.preventDefault();
 });
-document.addEventListener("keydown", e => { if (e.key === "Escape" && !panel.hidden) closePanel(); });
+// Esc: primero cierra el panel; después sale del foco
+document.addEventListener("keydown", e => {
+  if (e.key !== "Escape" || e.target.id === "search") return;
+  if (!panel.hidden) closePanel(); else if (period) leavePeriod();
+});
 
 document.getElementById("zoom-in").onclick = () => zoomAt(1.4, W / 2);
 document.getElementById("zoom-out").onclick = () => zoomAt(1 / 1.4, W / 2);
-document.getElementById("fit").onclick = () => fitAll();
+document.getElementById("fit").onclick = () => { if (!panel.hidden) { panel.hidden = true; selected = null; } dropPeriod(); fitAll(); };
+document.getElementById("p-prev").onclick = () => stepPeriod(-1);
+document.getElementById("p-next").onclick = () => stepPeriod(1);
+document.getElementById("p-list").onclick = () => openList();
+document.getElementById("p-close").onclick = () => leavePeriod();
 const placeLabel = s => [s.place, s.countryCode === "AR" ? s.region : "", s.country].filter((x, i, a) => x && !a.slice(0, i).some(y => y && y.includes(x))).join(", ");
 function endDate(s) {
   const [y, m, d] = String(s.end).split("-");
@@ -981,8 +1273,9 @@ const LEGEND = () => `<fieldset><legend>Conexiones</legend>
 const search = createSearch({
   cats: CATS, censored,
   extra: { html: LEGEND, bind: el => { el.querySelector("#show-links").onchange = e => { showLinks = e.target.checked; document.getElementById("legend").hidden = !showLinks; redraw(); }; } },
-  onChange: () => { const t0 = performance.now(); if (STORIES.length) syncQuery(search.query); redraw(); perf.filter = performance.now() - t0; },
+  onChange: () => { const t0 = performance.now(); if (STORIES.length) syncQuery(search.query); if (period) periodChanged(); redraw(); perf.filter = performance.now() - t0; },
   onEnter: list => {
+    dropPeriod();
     const dated = list.filter(s => s.start), ys = dated.map(s => toYear(s.start));
     if (list.length === 1) focusStory(list[0].id);
     else if (ys.length) fitYears(Math.min(...ys), Math.max(...ys));
@@ -995,8 +1288,6 @@ const themeChange = () => { readColors(); redraw(); };
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", themeChange);
 new MutationObserver(themeChange).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
 new ResizeObserver(resize).observe(canvas);
-// al entrar o salir de vista completa cambia cuánto tapan los paneles
-document.addEventListener("hi:focus", resize);
 
 async function boot() {
   readColors();
@@ -1022,6 +1313,10 @@ async function boot() {
   }
   openFromHash();
   window.addEventListener("hashchange", openFromHash);
+  // con ?debug se puede mirar desde afuera qué hay dibujado (para las pruebas automáticas)
+  if (new URLSearchParams(location.search).has("debug")) {
+    window.__tl = { get view() { return view; }, get hits() { return hits; }, get selected() { return selected; }, get stories() { return STORIES; }, sx: y => sx(y), axisY: () => axisY(), get period() { return period; }, focus: (a, b) => enterPeriod(a, b), go: focusStory, years: (a, b) => fitYears(a, b), at: (ppy, year) => flyTo({ start: v(year) - W / 2 / ppy, ppy, offY: 0 }, false) };
+  }
   document.fonts?.load("700 18px \"Shantell Sans\"").then(redraw).catch(() => {});
   document.fonts?.ready.then(redraw);
 }

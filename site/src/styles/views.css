@@ -112,4 +112,17 @@ svg.searching [data-sid] { opacity: .14; }
 svg.searching [data-sid].hit { opacity: 1; }
 svg.searching [data-sid].hit circle:last-of-type { stroke: var(--ink); stroke-width: 4; }
 svg.searching .vlinks path:not(.hit) { stroke-opacity: .08; }
-.vcard.m-list { height: auto; }
+
+/* combinaciones de la historia tocada. Van con más peso que las reglas de búsqueda, así se ven aun filtrando. */
+.vlinks.drawn path { animation: none; }
+.vscroll [data-sid], .vscroll .vlinks path { transition: opacity .18s, stroke-opacity .18s; }
+.vscroll svg.linked .vlinks path:not(.rel) { stroke-opacity: .06; }
+.vscroll svg.linked .vlinks path.rel { stroke-opacity: 1; stroke-width: 4; }
+.vscroll svg.linked [data-sid] { opacity: .3; }
+.vscroll svg.linked [data-sid].rel { opacity: 1; }
+.vscroll svg.linked [data-sid].rel circle:last-of-type { stroke: var(--ink); stroke-width: 4; }
+/* ámbar: se distingue sobre fondo claro y oscuro (el amarillo de --sel casi no se veía en claro) */
+.vscroll svg.linked [data-sid].me circle:last-of-type { stroke: #E08600; stroke-width: 6; }
+.vscroll svg.linked [data-sid].rel text { font-weight: 800; opacity: 1; }
+/* barra de desplazamiento fina y con fondo propio, para que no se confunda con las líneas */
+.vscroll { scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--muted) 60%, transparent) var(--island); }

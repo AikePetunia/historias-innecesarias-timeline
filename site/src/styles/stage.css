@@ -1,7 +1,7 @@
 /* Grafo y Subte: el dibujo ocupa lo que queda de la pantalla, así no hace falta scrollear la página para centrarlo
    (la rueda sobre el dibujo mueve el dibujo, no la página). */
-body:has(.gwrap) .vshell { height: 100vh; height: 100dvh; min-height: 540px; grid-template-rows: auto minmax(0, 1fr); }
-body:has(.gwrap) .vmain { display: flex; flex-direction: column; min-height: 0; padding: 8px 10px 74px; }
+body:has(.gwrap:not([hidden])) .vshell { height: 100vh; height: 100dvh; min-height: 540px; grid-template-rows: auto minmax(0, 1fr); }
+body:has(.gwrap:not([hidden])) .vmain { display: flex; flex-direction: column; min-height: 0; padding: 8px 10px 74px; }
 .vmain > .vcompact { flex: none; width: 100%; max-width: 1200px; margin: 0 auto 8px; }
 .vrow { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
 .vhead .vrow h1 { margin: 0; font-size: 1.5rem; }
@@ -29,10 +29,8 @@ body:has(.gwrap) .vmain { display: flex; flex-direction: column; min-height: 0; 
 /* --- vista completa --- */
 html.focus-view :is(.vbar, .brand) { display: none; }
 html.focus-view body { overflow: hidden; }
-html.focus-view body:has(.gwrap) .vshell { min-height: 0; grid-template-rows: minmax(0, 1fr); }
-html.focus-view body:has(.gwrap) .vmain { padding: 8px; }
+html.focus-view body:has(.gwrap:not([hidden])) .vshell { min-height: 0; grid-template-rows: minmax(0, 1fr); }
+html.focus-view body:has(.gwrap:not([hidden])) .vmain { padding: 8px; }
 html.focus-view .vcompact :is(h1, .vsay) { display: none; }
-/* mapa */
-html.focus-view .map-root { position: fixed; inset: 0; z-index: 22; margin: 0; border: 0; border-radius: 0; height: 100vh !important; height: 100dvh !important; }
 /* línea del tiempo: quedan el dibujo, los botones de zoom y el panel de la historia elegida */
 html.focus-view body:has(#board) :is(.searchbox, .viewnav, .filters, .legend, .hint) { display: none; }

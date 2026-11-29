@@ -1,0 +1,3044 @@
+{
+"Pompeya, Italia": {
+"lat": 40.7517375,
+"lon": 14.4905636,
+"type": "locality",
+"bbox": [
+40.7417375,
+40.7617375,
+14.4805636,
+14.5005636
+],
+"cc": "it",
+"name": "Pompeya, Masseria Curato, Pompeya, Nápoles, Campania, 80045, Italia"
+},
+"Campos de Virginia, Estados Unidos": {
+"lat": 36.8312162,
+"lon": -76.2606018,
+"type": "residential",
+"bbox": [
+36.830687,
+36.8317508,
+-76.260857,
+-76.260336
+],
+"cc": "us",
+"name": "Campos Place, Campostella Heights, Norfolk, Virginia, 23523, Estados Unidos de América"
+},
+"Londres, Reino Unido": {
+"lat": 51.5074456,
+"lon": -0.1277653,
+"type": "city",
+"bbox": [
+51.2867601,
+51.6918741,
+-0.5103751,
+0.3340155
+],
+"cc": "gb",
+"name": "Gran Londres, Inglaterra, Reino Unido"
+},
+"Crystal Palace Park, Londres, Reino Unido": {
+"lat": 51.4213878,
+"lon": -0.0700428,
+"type": "park",
+"bbox": [
+51.4167703,
+51.426201,
+-0.078264,
+-0.0616089
+],
+"cc": "gb",
+"name": "Crystal Palace Park, Crystal Palace, London Borough of Bromley, Gran Londres, Inglaterra, SE20 8DT, Reino Unido"
+},
+"Birmingham, Inglaterra": {
+"lat": 52.4948994,
+"lon": -1.8518439,
+"type": "city",
+"bbox": [
+52.381053,
+52.6087058,
+-2.0336486,
+-1.7288417
+],
+"cc": "gb",
+"name": "Birmingham, West Midlands, Inglaterra, Reino Unido"
+},
+"Necochea, Provincia de Buenos Aires, Argentina": {
+"lat": -38.5545494,
+"lon": -58.7392624,
+"type": "town",
+"bbox": [
+-38.6131281,
+-38.5183453,
+-58.826799,
+-58.6967488
+],
+"cc": "ar",
+"name": "Necochea, Partido de Necochea, Buenos Aires, Argentina"
+},
+"Museo del Louvre, París, Francia": {
+"lat": 48.8611473,
+"lon": 2.3380277,
+"type": "tourism",
+"bbox": [
+48.8593816,
+48.8629132,
+2.3317162,
+2.3400113
+],
+"cc": "fr",
+"name": "Museo del Louvre, Calle de Rivoli, Saint-Germain-l'Auxerrois, Paris 1er Arrondissement, París, Isla de Francia, Francia metropolitana, 75001, Francia"
+},
+"Zoológico de Londres, Reino Unido": {
+"lat": 51.5348056,
+"lon": -0.1548066,
+"type": "tourism",
+"bbox": [
+51.5331637,
+51.5374405,
+-0.1594074,
+-0.151067
+],
+"cc": "gb",
+"name": "Zoológico de Londres, The Broad Walk, Primrose Hill, Chalk Farm, Camden, Gran Londres, Inglaterra, NW1 4RY, Reino Unido"
+},
+"Alton, Estados Unidos": {
+"lat": 38.8908583,
+"lon": -90.1843091,
+"type": "town",
+"bbox": [
+38.863383,
+38.937463,
+-90.20901,
+-90.0881533
+],
+"cc": "us",
+"name": "Alton, Madison County, Illinois, 62002, Estados Unidos de América"
+},
+"Filadelfia, Estados Unidos": {
+"lat": 39.9527237,
+"lon": -75.1635262,
+"type": "city",
+"bbox": [
+39.867005,
+40.1379593,
+-75.280266,
+-74.9558314
+],
+"cc": "us",
+"name": "Filadelfia, Condado de Filadelfia, Pensilvania, Estados Unidos de América"
+},
+"París, Francia": {
+"lat": 48.8588897,
+"lon": 2.320041,
+"type": "suburb",
+"bbox": [
+48.8155755,
+48.902156,
+2.224122,
+2.4697602
+],
+"cc": "fr",
+"name": "París, Isla de Francia, Francia metropolitana, Francia"
+},
+"Las Vegas, Estados Unidos": {
+"lat": 36.1674263,
+"lon": -115.1484131,
+"type": "city",
+"bbox": [
+36.129554,
+36.401481,
+-115.406575,
+-115.062066
+],
+"cc": "us",
+"name": "Las Vegas, Clark, Nevada, Estados Unidos de América"
+},
+"El Oro, Uruguay": {
+"lat": -33.0530967,
+"lon": -54.1551315,
+"type": "hamlet",
+"bbox": [
+-33.0567028,
+-33.0484561,
+-54.1595386,
+-54.1496362
+],
+"cc": "uy",
+"name": "Mendizábal, Treinta y Tres, 33000, Uruguay"
+},
+"Washington D. C., Estados Unidos": {
+"lat": 38.8950982,
+"lon": -77.0363849,
+"type": "city",
+"bbox": [
+38.7916303,
+38.995968,
+-77.1197949,
+-76.909366
+],
+"cc": "us",
+"name": "Washington, Distrito de Columbia, Estados Unidos de América"
+},
+"Nankín (Nanjing), China": {
+"lat": 32.0438284,
+"lon": 118.7788631,
+"type": "city",
+"bbox": [
+31.2267477,
+32.615778,
+118.3345905,
+119.2395068
+],
+"cc": "cn",
+"name": "Nankín, Jiangsu, China"
+},
+"Villa Luro, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6362602,
+"lon": -58.5020915,
+"type": "railway",
+"bbox": [
+-34.6412602,
+-34.6312602,
+-58.5070915,
+-58.4970915
+],
+"cc": "ar",
+"name": "Villa Luro, Autopista Perito Moreno, Villa Luro, Buenos Aires, Comuna 10, Ciudad Autónoma de Buenos Aires, C1407DZG, Argentina"
+},
+"Estudios Disney, Estados Unidos": {
+"lat": 34.1646485,
+"lon": -118.2908428,
+"type": "amenity",
+"bbox": [
+34.1642018,
+34.1650804,
+-118.2913746,
+-118.2902631
+],
+"cc": "us",
+"name": "Disney Television Animation, 811, Sonora Avenue, Grand Central Creative Campus, Glendale, Condado de Los Ángeles, California, 91201, Estados Unidos de América"
+},
+"Isla de Lubang, Filipinas": {
+"lat": 13.7672016,
+"lon": 120.1950352,
+"type": "island",
+"bbox": [
+13.6702761,
+13.8644859,
+120.0762939,
+120.2955669
+],
+"cc": "ph",
+"name": "Isla de Lúbang, Mindoro Occidental, Mimaropa, Filipinas"
+},
+"Herzogenaurach, Alemania": {
+"lat": 49.5738171,
+"lon": 10.8926968,
+"type": "city",
+"bbox": [
+49.5347847,
+49.6128793,
+10.81027,
+10.9376794
+],
+"cc": "de",
+"name": "Herzogenaurach, Landkreis Erlangen-Höchstadt, Baviera, 91074, Alemania"
+},
+"Obelisco de Buenos Aires, avenida 9 de Julio, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6055966,
+"lon": -58.3819123,
+"type": "amenity",
+"bbox": [
+-34.6056466,
+-34.6055466,
+-58.3819623,
+-58.3818623
+],
+"cc": "ar",
+"name": "Terminal de Combis Obelisco, Avenida 9 de Julio, Microcentro, San Nicolás, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1033AAB, Argentina"
+},
+"Miramar, Provincia de Buenos Aires, Argentina": {
+"lat": -38.2704349,
+"lon": -57.8387997,
+"type": "town",
+"bbox": [
+-38.2876599,
+-38.2187815,
+-57.8772292,
+-57.7763513
+],
+"cc": "ar",
+"name": "Miramar, Partido de General Alvarado, Buenos Aires, Argentina"
+},
+"Sylacauga, Estados Unidos": {
+"lat": 33.170482,
+"lon": -86.2514099,
+"type": "town",
+"bbox": [
+33.1062333,
+33.2763073,
+-86.357694,
+-86.189367
+],
+"cc": "us",
+"name": "Sylacauga, Talladega County, Alabama, 35149, Estados Unidos de América"
+},
+"Plaza de Mayo, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6084453,
+"lon": -58.3721787,
+"type": "park",
+"bbox": [
+-34.6089457,
+-34.6079049,
+-58.3733548,
+-58.3710019
+],
+"cc": "ar",
+"name": "Plaza de Mayo, Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, Argentina"
+},
+"Plainfield, Estados Unidos": {
+"lat": 41.6086711,
+"lon": -88.2054345,
+"type": "town",
+"bbox": [
+41.5692291,
+41.6801928,
+-88.302387,
+-88.1631809
+],
+"cc": "us",
+"name": "Plainfield, Plainfield Township, Will County, Illinois, Estados Unidos de América"
+},
+"California, Estados Unidos": {
+"lat": 36.7014631,
+"lon": -118.755997,
+"type": "state",
+"bbox": [
+32.5295236,
+42.009499,
+-124.482003,
+-114.1307816
+],
+"cc": "us",
+"name": "California, Estados Unidos de América"
+},
+"Damasco, Siria": {
+"lat": 33.5130695,
+"lon": 36.3095814,
+"type": "city",
+"bbox": [
+33.3530695,
+33.6730695,
+36.1495814,
+36.4695814
+],
+"cc": "sy",
+"name": "Damasco, بلدية دمشق القديمة, ناحية دمشق, منطقة دمشق, Gobernación de Damasco, Siria"
+},
+"Flores, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6290748,
+"lon": -58.4634771,
+"type": "railway",
+"bbox": [
+-34.6340748,
+-34.6240748,
+-58.4684771,
+-58.4584771
+],
+"cc": "ar",
+"name": "San José de Flores, Avenida Rivadavia, Flores, Buenos Aires, Comuna 7, Ciudad Autónoma de Buenos Aires, C1406GLZ, Argentina"
+},
+"Cândido Godói, Brasil": {
+"lat": -27.951509,
+"lon": -54.751722,
+"type": "municipality",
+"bbox": [
+-28.0132591,
+-27.837573,
+-54.8314485,
+-54.6157622
+],
+"cc": "br",
+"name": "Cândido Godói, Río Grande del Sur, Región Sur, 98970-000, Brasil"
+},
+"Melbourne, Australia": {
+"lat": -37.8142454,
+"lon": 144.9631732,
+"type": "city",
+"bbox": [
+-38.49937,
+-37.369693,
+144.44405,
+146.1925
+],
+"cc": "au",
+"name": "Melbourne, Victoria, Australia"
+},
+"Lomas del Mirador, Provincia de Buenos Aires, Argentina": {
+"lat": -34.663145,
+"lon": -58.5288492,
+"type": "town",
+"bbox": [
+-34.6796356,
+-34.6516559,
+-58.5503809,
+-58.5130406
+],
+"cc": "ar",
+"name": "Lomas del Mirador, Partido de La Matanza, Buenos Aires, Argentina"
+},
+"Swansea, Reino Unido": {
+"lat": 51.6195955,
+"lon": -3.9459248,
+"type": "city",
+"bbox": [
+51.4595955,
+51.7795955,
+-4.1059248,
+-3.7859248
+],
+"cc": "gb",
+"name": "Swansea, Gales, SA1 3BN, Reino Unido"
+},
+"Cordillera de Talamanca, Costa Rica": {
+"lat": 9.5001103,
+"lon": -83.6001807,
+"type": "mountain_range",
+"bbox": [
+9.5000603,
+9.5001603,
+-83.6002307,
+-83.6001307
+],
+"cc": "cr",
+"name": "Cordillera de Talamanca, Rivas, Pérez Zeledón, San José, 11904, Costa Rica"
+},
+"Cleveland Clinic, Cleveland, Estados Unidos": {
+"lat": 41.502172,
+"lon": -81.6198195,
+"type": "amenity",
+"bbox": [
+41.4982634,
+41.5065587,
+-81.626882,
+-81.612568
+],
+"cc": "us",
+"name": "Cleveland Clinic, 9500, Euclid Avenue, University Circle, Cleveland, Cuyahoga County, Ohio, 44195, Estados Unidos de América"
+},
+"Pilar, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4570918,
+"lon": -58.9141609,
+"type": "town",
+"bbox": [
+-34.484786,
+-34.4303377,
+-58.9403415,
+-58.8542529
+],
+"cc": "ar",
+"name": "Pilar, Partido del Pilar, Buenos Aires, Argentina"
+},
+"Los Ángeles, Estados Unidos": {
+"lat": 34.0536923,
+"lon": -118.2427676,
+"type": "city",
+"bbox": [
+33.659541,
+34.337306,
+-118.6681798,
+-118.1552983
+],
+"cc": "us",
+"name": "Los Ángeles, Condado de Los Ángeles, California, Estados Unidos de América"
+},
+"Detroit, Estados Unidos": {
+"lat": 42.3315509,
+"lon": -83.0466403,
+"type": "city",
+"bbox": [
+42.255192,
+42.4503959,
+-83.287959,
+-82.9104391
+],
+"cc": "us",
+"name": "Detroit, Condado de Wayne, Míchigan, Estados Unidos de América"
+},
+"Olivos, Provincia de Buenos Aires, Argentina": {
+"lat": -34.5110708,
+"lon": -58.4901197,
+"type": "suburb",
+"bbox": [
+-34.5285165,
+-34.4977635,
+-58.5256034,
+-58.4706446
+],
+"cc": "ar",
+"name": "Olivos, Partido de Vicente López, Buenos Aires, Argentina"
+},
+"Colonia Portales, Ciudad de México, México": {
+"lat": 19.3616941,
+"lon": -99.1489143,
+"type": "neighbourhood",
+"bbox": [
+19.3516941,
+19.3716941,
+-99.1589143,
+-99.1389143
+],
+"cc": "mx",
+"name": "Colonia Portales Sur, Ciudad de México, Benito Juárez, Ciudad de México, 03300, México"
+},
+"Cordillera de los Andes, Argentina": {
+"lat": -31.5044276,
+"lon": -68.4865712,
+"type": "residential",
+"bbox": [
+-31.5044771,
+-31.5043781,
+-68.4868971,
+-68.4862454
+],
+"cc": "ar",
+"name": "Cordillera de los Andes, Barrio Los Conductores 1, Colonia Richet Zapata, Santa Lucía, San Juan, J5400FPT, Argentina"
+},
+"Laguna de Chascomús, Provincia de Buenos Aires, Argentina": {
+"lat": -35.5915773,
+"lon": -58.0257146,
+"type": "water",
+"bbox": [
+-35.6301477,
+-35.5530095,
+-58.0667032,
+-57.9773238
+],
+"cc": "ar",
+"name": "Laguna de Chascomús, Chascomús, Partido de Chascomús, Buenos Aires, Argentina"
+},
+"San Isidro, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4739792,
+"lon": -58.5264866,
+"type": "town",
+"bbox": [
+-34.4989542,
+-34.4486603,
+-58.5643747,
+-58.4957709
+],
+"cc": "ar",
+"name": "San Isidro, Partido de San Isidro, Buenos Aires, 1642, Argentina"
+},
+"La Plata, Provincia de Buenos Aires, Argentina": {
+"lat": -34.9206797,
+"lon": -57.9537638,
+"type": "city",
+"bbox": [
+-34.9539303,
+-34.8875541,
+-57.9940849,
+-57.9131216
+],
+"cc": "ar",
+"name": "La Plata, Partido de La Plata, Buenos Aires, Argentina"
+},
+"Nueva York, Estados Unidos": {
+"lat": 40.7127281,
+"lon": -74.0060152,
+"type": "city",
+"bbox": [
+40.476578,
+40.91763,
+-74.258843,
+-73.700233
+],
+"cc": "us",
+"name": "Nueva York, Estados Unidos de América"
+},
+"Milwaukee, Estados Unidos": {
+"lat": 43.0386475,
+"lon": -87.9090751,
+"type": "city",
+"bbox": [
+42.920816,
+43.1949437,
+-88.0710611,
+-87.8627124
+],
+"cc": "us",
+"name": "Milwaukee, Milwaukee County, Wisconsin, Estados Unidos de América"
+},
+"Vernon, Estados Unidos": {
+"lat": 37.8639924,
+"lon": -94.3800151,
+"type": "county",
+"bbox": [
+37.6393835,
+38.0600203,
+-94.617966,
+-94.0583095
+],
+"cc": "us",
+"name": "Vernon County, Misuri, Estados Unidos de América"
+},
+"Concordia, Entre Ríos, Argentina": {
+"lat": -31.3401914,
+"lon": -58.0263642,
+"type": "municipality",
+"bbox": [
+-31.4564703,
+-31.2255642,
+-58.1510605,
+-57.9382715
+],
+"cc": "ar",
+"name": "Concordia, Distrito Suburbios, Departamento Concordia, Entre Ríos, Argentina"
+},
+"Quequén, Provincia de Buenos Aires, Argentina": {
+"lat": -38.5553375,
+"lon": -58.7162217,
+"type": "town",
+"bbox": [
+-38.5825779,
+-38.5244389,
+-58.730397,
+-58.6615996
+],
+"cc": "ar",
+"name": "Quequén, Partido de Necochea, Buenos Aires, 7631, Argentina"
+},
+"Chicago, Estados Unidos": {
+"lat": 41.8755616,
+"lon": -87.6244212,
+"type": "city",
+"bbox": [
+41.644531,
+42.0230529,
+-87.9400876,
+-87.5241243
+],
+"cc": "us",
+"name": "Chicago, South Chicago Township, Cook County, Illinois, Estados Unidos de América"
+},
+"Providencia, Santiago, Chile": {
+"lat": -33.4809671,
+"lon": -70.7454568,
+"type": "residential",
+"bbox": [
+-33.4813303,
+-33.480598,
+-70.7457388,
+-70.7451674
+],
+"cc": "cl",
+"name": "Providencia, Villa Los Álamos de Maipú, Barrio Longitudinal, Maipú, Santiago, Provincia de Santiago, Región Metropolitana de Santiago, 8320000, Chile"
+},
+"Sullivan County Community College, Estados Unidos": {
+"lat": 41.7123136,
+"lon": -74.6284937,
+"type": "amenity",
+"bbox": [
+41.7122636,
+41.7123636,
+-74.6285437,
+-74.6284437
+],
+"cc": "us",
+"name": "Sullivan County Community College, Laurel Avenue, South Fallsburg, Town of Fallsburg, Sullivan County, Nueva York, 12733, Estados Unidos de América"
+},
+"Museo Nacional de Bellas Artes, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.5839152,
+"lon": -58.3929152,
+"type": "tourism",
+"bbox": [
+-34.584172,
+-34.5836785,
+-58.3933318,
+-58.3924372
+],
+"cc": "ar",
+"name": "Museo Nacional de Bellas Artes, 1473, Avenida Del Libertador, La Isla, Barrio Norte, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, C1425AAA, Argentina"
+},
+"Belgrano, CABA, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.612958,
+"lon": -58.3776468,
+"type": "railway",
+"bbox": [
+-34.617958,
+-34.607958,
+-58.3826468,
+-58.3726468
+],
+"cc": "ar",
+"name": "Belgrano, Piedras, Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, 1095, Argentina"
+},
+"Islas Malvinas, Islas del Atlántico Sur, Argentina": {
+"lat": -51.6592851,
+"lon": -58.1006758,
+"type": "historic",
+"bbox": [
+-51.6593351,
+-51.6592351,
+-58.1007258,
+-58.1006258
+],
+"cc": "fk",
+"name": "Crash Site of CH-47 Chinook helicopter (Argentina), Murrel Bridge west, Mount Kent, Tierra del Fuego, Islas Malvinas"
+},
+"Beirut, Líbano": {
+"lat": 33.8892265,
+"lon": 35.5025585,
+"type": "harbour",
+"bbox": [
+33.8623309,
+33.9161128,
+35.466807,
+35.542581
+],
+"cc": "lb",
+"name": "Beirut, البسطة التحتا, باشورة, Gobernación de Beirut, Líbano"
+},
+"Mejorada del Campo, España": {
+"lat": 40.3971902,
+"lon": -3.4896253,
+"type": "town",
+"bbox": [
+40.3778226,
+40.4216452,
+-3.5093148,
+-3.4396305
+],
+"cc": "es",
+"name": "Mejorada del Campo, Comunidad de Madrid, 28840, España"
+},
+"North Bay, Canadá": {
+"lat": 46.3092115,
+"lon": -79.4607617,
+"type": "city",
+"bbox": [
+46.2271579,
+46.4469659,
+-79.5000047,
+-79.2569831
+],
+"cc": "ca",
+"name": "North Bay, Nipissing District, Northeastern Ontario, Ontario, Canadá"
+},
+"City Bell, Provincia de Buenos Aires, Argentina": {
+"lat": -34.8657439,
+"lon": -58.0420871,
+"type": "railway",
+"bbox": [
+-34.8707439,
+-34.8607439,
+-58.0470871,
+-58.0370871
+],
+"cc": "ar",
+"name": "City Bell, Acceso a Estacion desde Savoia, Savoia, Partido de La Plata, Buenos Aires, 1896, Argentina"
+},
+"Kentucky, Estados Unidos": {
+"lat": 37.5726028,
+"lon": -85.1551411,
+"type": "state",
+"bbox": [
+36.497118,
+39.1477997,
+-89.571509,
+-81.9645413
+],
+"cc": "us",
+"name": "Kentucky, Estados Unidos de América"
+},
+"Ciudad de México, México": {
+"lat": 19.3207722,
+"lon": -99.1514677,
+"type": "state",
+"bbox": [
+19.0487187,
+19.5927573,
+-99.3649242,
+-98.9403028
+],
+"cc": "mx",
+"name": "Ciudad de México, México"
+},
+"Armero, Colombia": {
+"lat": 5.0301119,
+"lon": -74.8835029,
+"type": "town",
+"bbox": [
+4.8843514,
+5.1492724,
+-75.015883,
+-74.7074604
+],
+"cc": "co",
+"name": "Armero, Norte, Tolima, RAP (Especial) Central, Colombia"
+},
+"Texas, Estados Unidos": {
+"lat": 31.2638905,
+"lon": -98.5456116,
+"type": "state",
+"bbox": [
+25.83706,
+36.5004529,
+-106.6458459,
+-93.5078217
+],
+"cc": "us",
+"name": "Texas, Estados Unidos de América"
+},
+"San Andrés de Giles, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4423682,
+"lon": -59.4475148,
+"type": "town",
+"bbox": [
+-34.4823682,
+-34.4023682,
+-59.4875148,
+-59.4075148
+],
+"cc": "ar",
+"name": "San Andrés de Giles, Partido de San Andrés de Giles, Buenos Aires, 6720, Argentina"
+},
+"Río de Janeiro, Brasil": {
+"lat": -22.9110137,
+"lon": -43.2093727,
+"type": "district",
+"bbox": [
+-23.0827051,
+-22.7460878,
+-43.796252,
+-43.0990811
+],
+"cc": "br",
+"name": "Río de Janeiro, Región Sudeste, Brasil"
+},
+"Prípiat, Ucrania": {
+"lat": 51.4059655,
+"lon": 30.0573963,
+"type": "town",
+"bbox": [
+51.3944578,
+51.4160295,
+30.0275554,
+30.0827357
+],
+"cc": "ua",
+"name": "Prípiat, Вишгородський район, Óblast de Kyiv, Ucrania"
+},
+"Lago Nyos, Camerún": {
+"lat": 6.4378791,
+"lon": 10.2981815,
+"type": "lake",
+"bbox": [
+6.4300632,
+6.4459873,
+10.2920759,
+10.3039312
+],
+"cc": "cm",
+"name": "Lago Nyos, Nyos, Zhoa, Menchum, Región del Noroeste, Camerún"
+},
+"Cementerio de la Chacarita, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.5910547,
+"lon": -58.4583031,
+"type": "cemetery",
+"bbox": [
+-34.5963216,
+-34.585787,
+-58.4653222,
+-58.4528405
+],
+"cc": "ar",
+"name": "Cementerio de la Chacarita, Chacarita, Buenos Aires, Distrito Audiovisual, Comuna 15, Ciudad Autónoma de Buenos Aires, C1416DJE, Argentina"
+},
+"Ingeniero Budge, Provincia de Buenos Aires, Argentina": {
+"lat": -34.7185365,
+"lon": -58.4624341,
+"type": "town",
+"bbox": [
+-34.7323917,
+-34.7051421,
+-58.4711021,
+-58.4441499
+],
+"cc": "ar",
+"name": "Ingeniero Budge, Partido de Lomas de Zamora, Buenos Aires, Argentina"
+},
+"Río Cuarto, Córdoba, Argentina": {
+"lat": -33.1237585,
+"lon": -64.3489782,
+"type": "city",
+"bbox": [
+-33.1667311,
+-33.0776007,
+-64.4169203,
+-64.3110187
+],
+"cc": "ar",
+"name": "Río Cuarto, Municipio de Río Cuarto, Pedanía Río Cuarto, Departamento Río Cuarto, Córdoba, X5800, Argentina"
+},
+"Estepona, España": {
+"lat": 36.4268068,
+"lon": -5.1468484,
+"type": "town",
+"bbox": [
+36.3861294,
+36.5357829,
+-5.2196719,
+-5.0049214
+],
+"cc": "es",
+"name": "Estepona, Costa del Sol Occidental, Málaga, Andalucía, España"
+},
+"Base aérea de Ramstein, Alemania": {
+"lat": 49.441426,
+"lon": 7.6012401,
+"type": "aeroway",
+"bbox": [
+49.4209779,
+49.4618243,
+7.5675428,
+7.6325554
+],
+"cc": "de",
+"name": "Base Aérea de Ramstein, Ehemalige Reichsautobahn, Ramstein, Ramstein-Miesenbach, Landkreis Kaiserslautern, Renania-Palatinado, 66877, Alemania"
+},
+"Gran Buenos Aires, Provincia de Buenos Aires, Argentina": {
+"lat": -34.6784814,
+"lon": -58.5624459,
+"type": "shop",
+"bbox": [
+-34.6785314,
+-34.6784314,
+-58.5624959,
+-58.5623959
+],
+"cc": "ar",
+"name": "La Gran Buenos Aires, Monseñor José Marcón, San Justo, Partido de La Matanza, Buenos Aires, 1754, Argentina"
+},
+"Culiacán, México": {
+"lat": 24.7978965,
+"lon": -107.393395,
+"type": "city",
+"bbox": [
+24.6378965,
+24.9578965,
+-107.553395,
+-107.233395
+],
+"cc": "mx",
+"name": "Culiacán, Culiacán Rosales, Culiacán, Sinaloa, 80220, México"
+},
+"Estadio Hillsborough, Sheffield, Reino Unido": {
+"lat": 53.411379,
+"lon": -1.5006311,
+"type": "leisure",
+"bbox": [
+53.4104906,
+53.4123387,
+-1.5023295,
+-1.4986291
+],
+"cc": "gb",
+"name": "Hillsborough Stadium, Penistone Road North, Middlewood, Hillsborough, Sheffield, South Yorkshire, Inglaterra, S6 1SW, Reino Unido"
+},
+"Querétaro, México": {
+"lat": 20.8052225,
+"lon": -99.8837376,
+"type": "state",
+"bbox": [
+20.0150182,
+21.6700054,
+-100.5965357,
+-99.0430799
+],
+"cc": "mx",
+"name": "Querétaro, México"
+},
+"Beverly Hills, Estados Unidos": {
+"lat": 34.0696501,
+"lon": -118.3963062,
+"type": "town",
+"bbox": [
+34.0526685,
+34.112456,
+-118.427073,
+-118.3715358
+],
+"cc": "us",
+"name": "Beverly Hills, Condado de Los Ángeles, California, Estados Unidos de América"
+},
+"Tres Arroyos, Provincia de Buenos Aires, Argentina": {
+"lat": -38.3770014,
+"lon": -60.2755685,
+"type": "town",
+"bbox": [
+-38.4248413,
+-38.3291701,
+-60.3541031,
+-60.2323264
+],
+"cc": "ar",
+"name": "Tres Arroyos, Partido de Tres Arroyos, Buenos Aires, B7500, Argentina"
+},
+"Congreso de la Nación, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6104826,
+"lon": -58.3910696,
+"type": "amenity",
+"bbox": [
+-34.6105326,
+-34.6104326,
+-58.3911196,
+-58.3910196
+],
+"cc": "ar",
+"name": "Biblioteca del Congreso de la Nación (BCN), 1750, Hipólito Yrigoyen, Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, C1089AAH, Argentina"
+},
+"Villa Devoto, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6009939,
+"lon": -58.5155164,
+"type": "suburb",
+"bbox": [
+-34.6202068,
+-34.5813481,
+-58.5293003,
+-58.4970443
+],
+"cc": "ar",
+"name": "Villa Devoto, Buenos Aires, Comuna 11, Ciudad Autónoma de Buenos Aires, Argentina"
+},
+"Puerto Hurraco, España": {
+"lat": 38.6387967,
+"lon": -5.5388256,
+"type": "hamlet",
+"bbox": [
+38.6378842,
+38.6428664,
+-5.5401223,
+-5.5359028
+],
+"cc": "es",
+"name": "Puerto Hurraco, Benquerencia de la Serena, Badajoz, Extremadura, España"
+},
+"Tlacote, México": {
+"lat": 20.5869696,
+"lon": -100.4124902,
+"type": "building",
+"bbox": [
+20.5867591,
+20.58718,
+-100.4126193,
+-100.412361
+],
+"cc": "mx",
+"name": "Tlacote, Avenida 5 de Febrero, Santiago, Delegación Felipe Carrillo Puerto, Santiago de Querétaro, Municipio de Querétaro, Querétaro, 76010, México"
+},
+"Pinamar, Provincia de Buenos Aires, Argentina": {
+"lat": -37.1099492,
+"lon": -56.8539007,
+"type": "town",
+"bbox": [
+-37.1499492,
+-37.0699492,
+-56.8939007,
+-56.8139007
+],
+"cc": "ar",
+"name": "Pinamar, Partido de Pinamar, Buenos Aires, 7167, Argentina"
+},
+"Mar del Plata, Provincia de Buenos Aires, Argentina": {
+"lat": -37.9976168,
+"lon": -57.5482079,
+"type": "city",
+"bbox": [
+-38.1271439,
+-37.9039649,
+-57.6591066,
+-57.5177864
+],
+"cc": "ar",
+"name": "Mar del Plata, Partido de General Pueyrredón, Buenos Aires, Argentina"
+},
+"Comisaría 35 (Núñez), Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.5512113,
+"lon": -58.4633785,
+"type": "amenity",
+"bbox": [
+-34.5513705,
+-34.551052,
+-58.4636109,
+-58.463146
+],
+"cc": "ar",
+"name": "Comisaría Vecinal 13-B, 3145, Cuba, Núñez, Buenos Aires, Comuna 13, Ciudad Autónoma de Buenos Aires, C1429AAD, Argentina"
+},
+"Antofagasta, Chile": {
+"lat": -23.6463741,
+"lon": -70.3980033,
+"type": "city",
+"bbox": [
+-25.3985453,
+-23.0583169,
+-70.6286037,
+-68.0670324
+],
+"cc": "cl",
+"name": "Antofagasta, Provincia de Antofagasta, Región de Antofagasta, Chile"
+},
+"San Miguel de Tucumán, Tucumán, Argentina": {
+"lat": -26.8303703,
+"lon": -65.2038133,
+"type": "city",
+"bbox": [
+-26.9103413,
+-26.7838099,
+-65.2749039,
+-65.158694
+],
+"cc": "ar",
+"name": "San Miguel de Tucumán, Departamento Capital, Tucumán, T4000, Argentina"
+},
+"Carrasco, Montevideo, Uruguay": {
+"lat": -34.8855774,
+"lon": -56.0581498,
+"type": "suburb",
+"bbox": [
+-34.9055774,
+-34.8655774,
+-56.0781498,
+-56.0381498
+],
+"cc": "uy",
+"name": "Carrasco, Montevideo, 11500, Uruguay"
+},
+"Sarajevo, Bosnia y Herzegovina": {
+"lat": 43.8570713,
+"lon": 18.4126147,
+"type": "city",
+"bbox": [
+43.8209096,
+43.89974,
+18.2609843,
+18.4666283
+],
+"cc": "ba",
+"name": "Sarajevo, Mjesna zajednica Trg oslobođenja-Centar, Općina Centar, Grad Sarajevo, Kanton Sarajevo, Federación de Bosnia y Herzegovina, 71000, Bosnia y Herzegovina"
+},
+"Olot, España": {
+"lat": 42.1822177,
+"lon": 2.4890211,
+"type": "town",
+"bbox": [
+42.1497411,
+42.2053184,
+2.4463803,
+2.5490865
+],
+"cc": "es",
+"name": "Olot, Garrotxa, Gerona, Cataluña, España"
+},
+"Estadio River Plate, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.5825297,
+"lon": -58.3990538,
+"type": "historic",
+"bbox": [
+-34.5825797,
+-34.5824797,
+-58.3991038,
+-58.3990038
+],
+"cc": "ar",
+"name": "Solar Estadio River Plate (1923-1937), Ciclovía del Libertador, Palermo Norte, Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, C1425DCO, Argentina"
+},
+"Rosario, Santa Fe, Argentina": {
+"lat": -32.9593609,
+"lon": -60.6617024,
+"type": "city",
+"bbox": [
+-33.0348662,
+-32.8696461,
+-60.7832623,
+-60.6116695
+],
+"cc": "ar",
+"name": "Rosario, Municipio de Rosario, Gran Rosario, Departamento Rosario, Santa Fe, S2000, Argentina"
+},
+"General Madariaga, Provincia de Buenos Aires, Argentina": {
+"lat": -36.9952343,
+"lon": -57.1369265,
+"type": "town",
+"bbox": [
+-37.0352343,
+-36.9552343,
+-57.1769265,
+-57.0969265
+],
+"cc": "ar",
+"name": "General Juan Madariaga, Partido de General Madariaga, Buenos Aires, 7163, Argentina"
+},
+"Caesars Palace, Las Vegas, Estados Unidos": {
+"lat": 36.1166277,
+"lon": -115.1767568,
+"type": "amenity",
+"bbox": [
+36.1150138,
+36.1182357,
+-115.1794537,
+-115.1738522
+],
+"cc": "us",
+"name": "Caesars Palace Hotel and Casino, 3570, Jay Sarno Way, Las Vegas, Clark, Nevada, 89109, Estados Unidos de América"
+},
+"Hospital Santojanni, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6486894,
+"lon": -58.5150399,
+"type": "amenity",
+"bbox": [
+-34.6496561,
+-34.6478435,
+-58.5162078,
+-58.514008
+],
+"cc": "ar",
+"name": "Hospital Santojanni, 950, Pilar, Liniers, Buenos Aires, Comuna 9, Ciudad Autónoma de Buenos Aires, C1440DYA, Argentina"
+},
+"Manassas, Estados Unidos": {
+"lat": 38.7509488,
+"lon": -77.4752667,
+"type": "city",
+"bbox": [
+38.706106,
+38.7811645,
+-77.5265024,
+-77.4477072
+],
+"cc": "us",
+"name": "Manassas, Virginia, Estados Unidos de América"
+},
+"Big Bayou Canot, Estados Unidos": {
+"lat": 30.8426058,
+"lon": -87.9954215,
+"type": "river",
+"bbox": [
+30.8083762,
+30.8689544,
+-88.0062154,
+-87.9838625
+],
+"cc": "us",
+"name": "Big Bayou Canot, Mobile County Commission District 1, Creola, Mobile County, Alabama, Estados Unidos de América"
+},
+"Avellaneda, Provincia de Buenos Aires, Argentina": {
+"lat": -34.6648394,
+"lon": -58.3628061,
+"type": "city",
+"bbox": [
+-34.6800295,
+-34.6482654,
+-58.3782112,
+-58.3441146
+],
+"cc": "ar",
+"name": "Avellaneda, Partido de Avellaneda, Buenos Aires, 1870, Argentina"
+},
+"Barrio John Kennedy, Santiago del Estero, Santiago del Estero, Argentina": {
+"lat": -27.8030556,
+"lon": -64.2921783,
+"type": "neighbourhood",
+"bbox": [
+-27.8081757,
+-27.7983365,
+-64.2998436,
+-64.2860942
+],
+"cc": "ar",
+"name": "Barrio John Kennedy, Barrio Autonomía, Santiago del Estero, Municipio de Santiago del Estero, Departamento Juan Francisco Borges, Santiago del Estero, G4200, Argentina"
+},
+"Wilde, Provincia de Buenos Aires, Argentina": {
+"lat": -34.6984264,
+"lon": -58.314592,
+"type": "town",
+"bbox": [
+-34.7269698,
+-34.6701967,
+-58.3474958,
+-58.2798455
+],
+"cc": "ar",
+"name": "Wilde, Partido de Avellaneda, Buenos Aires, 1875, Argentina"
+},
+"Kigali, Ruanda": {
+"lat": -1.9534357,
+"lon": 30.1140089,
+"type": "city",
+"bbox": [
+-2.0798215,
+-1.7795809,
+29.9795259,
+30.2798704
+],
+"cc": "rw",
+"name": "Kigali, Ruanda"
+},
+"Memphis, Estados Unidos": {
+"lat": 35.146026,
+"lon": -90.0517786,
+"type": "city",
+"bbox": [
+34.9941528,
+35.263879,
+-90.308366,
+-89.637089
+],
+"cc": "us",
+"name": "Memphis, Shelby County, West Tennessee, Tennessee, Estados Unidos de América"
+},
+"San Cristóbal, Venezuela": {
+"lat": 7.7756663,
+"lon": -72.2214154,
+"type": "city",
+"bbox": [
+7.6156663,
+7.9356663,
+-72.3814154,
+-72.0614154
+],
+"cc": "ve",
+"name": "San Cristóbal, Parroquia Pedro María Morantes, Municipio San Cristóbal, Estado Táchira, 5001, Venezuela"
+},
+"San Nicolás, Provincia de Buenos Aires, Argentina": {
+"lat": -33.3277089,
+"lon": -60.2165909,
+"type": "city",
+"bbox": [
+-33.4100768,
+-33.2858771,
+-60.2776695,
+-60.1659877
+],
+"cc": "ar",
+"name": "San Nicolás de los Arroyos, Partido de San Nicolás, Buenos Aires, Argentina"
+},
+"Río Tercero, Córdoba, Argentina": {
+"lat": -32.1767655,
+"lon": -64.1129881,
+"type": "town",
+"bbox": [
+-32.1957249,
+-32.143067,
+-64.1736017,
+-64.0742064
+],
+"cc": "ar",
+"name": "Río Tercero, Municipio de Río Tercero, Pedanía Salto, Departamento Tercero Arriba, Córdoba, X5850, Argentina"
+},
+"Plano, Estados Unidos": {
+"lat": 33.0136764,
+"lon": -96.6925096,
+"type": "city",
+"bbox": [
+32.9970517,
+33.125204,
+-96.8599747,
+-96.6129244
+],
+"cc": "us",
+"name": "Plano, Collin County, Texas, Estados Unidos de América"
+},
+"Microcentro, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6016774,
+"lon": -58.3759305,
+"type": "quarter",
+"bbox": [
+-34.6116774,
+-34.5916774,
+-58.3859305,
+-58.3659305
+],
+"cc": "ar",
+"name": "Microcentro, San Nicolás, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, 1005, Argentina"
+},
+"Lambaré, Paraguay": {
+"lat": -25.3455354,
+"lon": -57.6261456,
+"type": "city",
+"bbox": [
+-25.3901007,
+-25.3125378,
+-57.6429976,
+-57.5861729
+],
+"cc": "py",
+"name": "Lambaré, Departamento de Central, Región Oriental, Paraguay"
+},
+"Uspallata, Mendoza, Argentina": {
+"lat": -32.5967996,
+"lon": -69.3384164,
+"type": "village",
+"bbox": [
+-32.610148,
+-32.5835792,
+-69.3504245,
+-69.3347799
+],
+"cc": "ar",
+"name": "Uspallata, Distrito Uspallata, Departamento Las Heras, Mendoza, Argentina"
+},
+"Tirana, Albania": {
+"lat": 41.3283781,
+"lon": 19.8179825,
+"type": "city",
+"bbox": [
+41.2955352,
+41.365853,
+19.7547343,
+19.876438
+],
+"cc": "al",
+"name": "Tirana, Bashkia Tiranë, Condado de Tirana, 1001-1028, Albania"
+},
+"Balneario La Florida, Rosario, Santa Fe, Argentina": {
+"lat": -32.8824879,
+"lon": -60.6872188,
+"type": "beach",
+"bbox": [
+-32.8843389,
+-32.8807822,
+-60.6878503,
+-60.6864371
+],
+"cc": "ar",
+"name": "La Florida, Celedonio Escalada, Distrito Norte, Rosario, Municipio de Rosario, Gran Rosario, Departamento Rosario, Santa Fe, S2000, Argentina"
+},
+"San Antonio, Estados Unidos": {
+"lat": 29.4246002,
+"lon": -98.4951405,
+"type": "city",
+"bbox": [
+29.1862572,
+29.7309623,
+-98.8131865,
+-98.2230029
+],
+"cc": "us",
+"name": "San Antonio, Bexar County, Texas, Estados Unidos de América"
+},
+"El Nihuil, San Rafael, Mendoza, Argentina": {
+"lat": -34.6245928,
+"lon": -68.3533826,
+"type": "shop",
+"bbox": [
+-34.6246428,
+-34.6245428,
+-68.3534326,
+-68.3533326
+],
+"cc": "ar",
+"name": "El Nihuil, Avenida Ingeniero Ballofet, BARRIO AMSA EL CERRITO, San Rafael, Departamento San Rafael, Mendoza, M5600, Argentina"
+},
+"Dundee, Reino Unido": {
+"lat": 56.4605938,
+"lon": -2.97019,
+"type": "city",
+"bbox": [
+56.3005938,
+56.6205938,
+-3.13019,
+-2.81019
+],
+"cc": "gb",
+"name": "Dundee, Dundee City, Escocia, DD1 1SA, Reino Unido"
+},
+"Cipolletti, Río Negro, Argentina": {
+"lat": -38.931342,
+"lon": -67.9905921,
+"type": "city",
+"bbox": [
+-39.9297475,
+-38.8627893,
+-69.5071882,
+-67.9404905
+],
+"cc": "ar",
+"name": "Municipio de Cipolletti, Departamento General Roca, Río Negro, R8324, Argentina"
+},
+"Ferrocarril Midland, barrio Libertad, Merlo, Provincia de Buenos Aires, Argentina": {
+"lat": -34.6895719,
+"lon": -58.6871427,
+"type": "leisure",
+"bbox": [
+-34.690403,
+-34.6888328,
+-58.6880689,
+-58.686085
+],
+"cc": "ar",
+"name": "Club Atlético Ferrocarril Midland, Amerigo Vespucio, Helvecia, Libertad, Partido de Merlo, Buenos Aires, 1716, Argentina"
+},
+"Strasshof, Austria": {
+"lat": 48.3189487,
+"lon": 16.6429437,
+"type": "town",
+"bbox": [
+48.2954444,
+48.3381175,
+16.6029547,
+16.6836379
+],
+"cc": "at",
+"name": "Strasshof an der Nordbahn, Bezirk Gänserndorf, Baja Austria, 2231, Austria"
+},
+"San Nicolás de los Arroyos, Provincia de Buenos Aires, Argentina": {
+"lat": -33.3277089,
+"lon": -60.2165909,
+"type": "city",
+"bbox": [
+-33.4100768,
+-33.2858771,
+-60.2776695,
+-60.1659877
+],
+"cc": "ar",
+"name": "San Nicolás de los Arroyos, Partido de San Nicolás, Buenos Aires, Argentina"
+},
+"El Alcázar, Misiones, Argentina": {
+"lat": -26.7165421,
+"lon": -54.8134672,
+"type": "village",
+"bbox": [
+-27.0524482,
+-26.6495193,
+-54.8790697,
+-54.6598675
+],
+"cc": "ar",
+"name": "Municipio de El Alcázar, Departamento Libertador General San Martín, Misiones, Argentina"
+},
+"Monflanquin, Francia": {
+"lat": 44.5326023,
+"lon": 0.7681055,
+"type": "village",
+"bbox": [
+44.4487636,
+44.5717605,
+0.6952421,
+0.8225655
+],
+"cc": "fr",
+"name": "Monflanquin, Villeneuve-sur-Lot, Lot y Garona, Nueva Aquitania, Francia metropolitana, 47150, Francia"
+},
+"Magdalena, Provincia de Buenos Aires, Argentina": {
+"lat": -35.0806403,
+"lon": -57.5177485,
+"type": "town",
+"bbox": [
+-35.1206403,
+-35.0406403,
+-57.5577485,
+-57.4777485
+],
+"cc": "ar",
+"name": "Magdalena, Partido de Magdalena, Buenos Aires, B1913, Argentina"
+},
+"Villa Ramallo, Provincia de Buenos Aires, Argentina": {
+"lat": -33.4984846,
+"lon": -60.0647854,
+"type": "town",
+"bbox": [
+-33.5384846,
+-33.4584846,
+-60.1047854,
+-60.0247854
+],
+"cc": "ar",
+"name": "Villa Ramallo, Partido de Ramallo, Buenos Aires, 2914, Argentina"
+},
+"Oakland, Estados Unidos": {
+"lat": 37.8044557,
+"lon": -122.271356,
+"type": "city",
+"bbox": [
+37.6301063,
+37.8854257,
+-122.3558935,
+-122.1144203
+],
+"cc": "us",
+"name": "Oakland, Condado de Alameda, California, Estados Unidos de América"
+},
+"Las Varillas, Córdoba, Argentina": {
+"lat": -31.874029,
+"lon": -62.7160986,
+"type": "town",
+"bbox": [
+-31.903565,
+-31.8256849,
+-62.7531016,
+-62.6777624
+],
+"cc": "ar",
+"name": "Municipio de Las Varillas, Pedanía Sacanta, Departamento San Justo, Córdoba, X2400, Argentina"
+},
+"Rufino, Santa Fe, Argentina": {
+"lat": -34.2617313,
+"lon": -62.7110819,
+"type": "town",
+"bbox": [
+-34.3863745,
+-33.9431994,
+-62.8840813,
+-62.4712234
+],
+"cc": "ar",
+"name": "Municipio de Rufino, Departamento General López, Santa Fe, Argentina"
+},
+"Ridgefield, Estados Unidos": {
+"lat": 41.2814842,
+"lon": -73.4981792,
+"type": "town",
+"bbox": [
+41.2371377,
+41.377409,
+-73.551401,
+-73.4381912
+],
+"cc": "us",
+"name": "Ridgefield, Western Connecticut Planning Region, Connecticut, 06877, Estados Unidos de América"
+},
+"Autopista Buenos Aires - La Plata, Provincia de Buenos Aires, Argentina": {
+"lat": -34.6627627,
+"lon": -58.3457832,
+"type": "motorway",
+"bbox": [
+-34.6657192,
+-34.660092,
+-58.3484448,
+-58.3434493
+],
+"cc": "ar",
+"name": "Autopista Doctor Ricardo Balbín, Dock Sud, Partido de Avellaneda, Buenos Aires, 1871, Argentina"
+},
+"Posadas, Misiones, Argentina": {
+"lat": -27.3664824,
+"lon": -55.894295,
+"type": "city",
+"bbox": [
+-27.5824123,
+-27.3242585,
+-56.0585754,
+-55.8395485
+],
+"cc": "ar",
+"name": "Municipio de Posadas, Departamento Capital, Misiones, Argentina"
+},
+"World Trade Center, Manhattan, Estados Unidos": {
+"lat": 40.7119004,
+"lon": -74.012527,
+"type": "railway",
+"bbox": [
+40.7069004,
+40.7169004,
+-74.017527,
+-74.007527
+],
+"cc": "us",
+"name": "World Trade Center, Fulton Street, Battery Park City, Manhattan Community Board 1, Manhattan, Condado de Nueva York, Nueva York, 10048, Estados Unidos de América"
+},
+"Parque Patricios, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6384945,
+"lon": -58.4063149,
+"type": "railway",
+"bbox": [
+-34.6434945,
+-34.6334945,
+-58.4113149,
+-58.4013149
+],
+"cc": "ar",
+"name": "Parque Patricios, Monteagudo, Parque Patricios, Buenos Aires, Distrito Tecnológico, Comuna 4, Ciudad Autónoma de Buenos Aires, C1437EYD, Argentina"
+},
+"Recoleta, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.587358,
+"lon": -58.39157,
+"type": "suburb",
+"bbox": [
+-34.5997731,
+-34.5671838,
+-58.4159885,
+-58.3620551
+],
+"cc": "ar",
+"name": "Recoleta, Buenos Aires, Comuna 2, Ciudad Autónoma de Buenos Aires, Argentina"
+},
+"Floresta, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6323692,
+"lon": -58.4808865,
+"type": "railway",
+"bbox": [
+-34.6373692,
+-34.6273692,
+-58.4858865,
+-58.4758865
+],
+"cc": "ar",
+"name": "Floresta, Yerbal, Floresta, Buenos Aires, Comuna 10, Ciudad Autónoma de Buenos Aires, C1407DYG, Argentina"
+},
+"Estación Avellaneda, Provincia de Buenos Aires, Argentina": {
+"lat": -34.6742532,
+"lon": -58.3624844,
+"type": "building",
+"bbox": [
+-34.6743738,
+-34.6741327,
+-58.3626654,
+-58.3623033
+],
+"cc": "ar",
+"name": "Avellaneda (FCPBA), Coronel Lacarra, Barrio Güemes, Crucecita, Avellaneda, Partido de Avellaneda, Buenos Aires, 1870, Argentina"
+},
+"El Jagüel, Provincia de Buenos Aires, Argentina": {
+"lat": -34.8332467,
+"lon": -58.4961352,
+"type": "railway",
+"bbox": [
+-34.8382467,
+-34.8282467,
+-58.5011352,
+-58.4911352
+],
+"cc": "ar",
+"name": "El Jagüel, Fray Luis Beltran, El Jagüel, Partido de Esteban Echeverría, Buenos Aires, B1842AHV, Argentina"
+},
+"San Cristóbal, CABA, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6240603,
+"lon": -58.4023896,
+"type": "suburb",
+"bbox": [
+-34.6303511,
+-34.618148,
+-58.4125381,
+-58.3911702
+],
+"cc": "ar",
+"name": "San Cristóbal, Buenos Aires, Comuna 3, Ciudad Autónoma de Buenos Aires, Argentina"
+},
+"Hurlingham, Provincia de Buenos Aires, Argentina": {
+"lat": -34.5933423,
+"lon": -58.6378405,
+"type": "town",
+"bbox": [
+-34.6124855,
+-34.5688168,
+-58.6616581,
+-58.6164103
+],
+"cc": "ar",
+"name": "Hurlingham, Partido de Hurlingham, Buenos Aires, Argentina"
+},
+"Crucecita, Avellaneda, Provincia de Buenos Aires, Argentina": {
+"lat": -34.6708377,
+"lon": -58.3560289,
+"type": "suburb",
+"bbox": [
+-34.6908377,
+-34.6508377,
+-58.3760289,
+-58.3360289
+],
+"cc": "ar",
+"name": "Crucecita, Avellaneda, Partido de Avellaneda, Buenos Aires, 1870, Argentina"
+},
+"Carmel Country Club, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4380784,
+"lon": -58.9341462,
+"type": "residential",
+"bbox": [
+-34.4433793,
+-34.427272,
+-58.9422765,
+-58.928464
+],
+"cc": "ar",
+"name": "Carmel Country Club, Champagnat, Partido del Pilar, Buenos Aires, Argentina"
+},
+"Béccar, San Isidro, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4685201,
+"lon": -58.5105957,
+"type": "shop",
+"bbox": [
+-34.4685614,
+-34.4684788,
+-58.5106502,
+-58.5105412
+],
+"cc": "ar",
+"name": "Beccar, 9 de Julio, Carreras, San Isidro, Partido de San Isidro, Buenos Aires, 1642, Argentina"
+},
+"La Dársena, Santiago del Estero, Argentina": {
+"lat": -27.6976632,
+"lon": -64.2881768,
+"type": "village",
+"bbox": [
+-27.7176632,
+-27.6776632,
+-64.3081768,
+-64.2681768
+],
+"cc": "ar",
+"name": "La Dársena, Comisión de Fomento de La Dársena, Departamento Banda, Santiago del Estero, G4300, Argentina"
+},
+"San Pedro, Jujuy, Argentina": {
+"lat": -24.2689397,
+"lon": -65.2208582,
+"type": "residential",
+"bbox": [
+-24.2695179,
+-24.2683076,
+-65.2234737,
+-65.218231
+],
+"cc": "ar",
+"name": "San Pedro (ex calle El Fuerte), Las Tipas, Municipio de Palpalá, Departamento Palpalá, Jujuy, Y4613ATN, Argentina"
+},
+"San Rafael, Mendoza, Argentina": {
+"lat": -34.6126025,
+"lon": -68.330514,
+"type": "city",
+"bbox": [
+-34.6728808,
+-34.5897974,
+-68.3970319,
+-68.2796831
+],
+"cc": "ar",
+"name": "Distrito Ciudad de San Rafael, Departamento San Rafael, Mendoza, Argentina"
+},
+"Madrid, España": {
+"lat": 40.416782,
+"lon": -3.703507,
+"type": "city",
+"bbox": [
+40.3119774,
+40.6437293,
+-3.8889539,
+-3.5183264
+],
+"cc": "es",
+"name": "Madrid, Comunidad de Madrid, España"
+},
+"Moreno, Provincia de Buenos Aires, Argentina": {
+"lat": -34.6396556,
+"lon": -58.7898326,
+"type": "city",
+"bbox": [
+-34.6850999,
+-34.5881424,
+-58.8311825,
+-58.7567541
+],
+"cc": "ar",
+"name": "Moreno, Partido de Moreno, Buenos Aires, Argentina"
+},
+"San Benito, Entre Ríos, Argentina": {
+"lat": -31.7815004,
+"lon": -60.4375463,
+"type": "village",
+"bbox": [
+-31.8399639,
+-31.7645276,
+-60.4619157,
+-60.3619764
+],
+"cc": "ar",
+"name": "San Benito, Distrito Sauce, Departamento Paraná, Entre Ríos, 3107, Argentina"
+},
+"Itatí, Corrientes, Argentina": {
+"lat": -27.2690228,
+"lon": -58.242766,
+"type": "village",
+"bbox": [
+-27.4443741,
+-27.2614512,
+-58.362039,
+-57.7416623
+],
+"cc": "ar",
+"name": "Municipio de Itatí, Departamento Itatí, Corrientes, W3414, Argentina"
+},
+"Nueva Pompeya, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6526296,
+"lon": -58.4147098,
+"type": "suburb",
+"bbox": [
+-34.6623015,
+-34.6380798,
+-58.4349471,
+-58.4007995
+],
+"cc": "ar",
+"name": "Nueva Pompeya, Buenos Aires, Distrito Tecnológico, Comuna 4, Ciudad Autónoma de Buenos Aires, Argentina"
+},
+"Cárcel de San Martín, Córdoba, Argentina": {
+"lat": -31.3904064,
+"lon": -64.1980237,
+"type": "building",
+"bbox": [
+-31.3908942,
+-31.3899064,
+-64.1985972,
+-64.1974308
+],
+"cc": "ar",
+"name": "ex Cárcel Barrio San Martín, Soldado Ruiz, San Martín, Córdoba, Municipio de Córdoba, Pedanía Capital, Departamento Capital, Córdoba, X5000, Argentina"
+},
+"Fortaleza, Brasil": {
+"lat": -3.7932167,
+"lon": -38.5280359,
+"type": "municipality",
+"bbox": [
+-3.8945441,
+-3.6921047,
+-38.6379029,
+-38.4013259
+],
+"cc": "br",
+"name": "Fortaleza, Ceará, Región Nordeste, Brasil"
+},
+"Ferrugem, Brasil": {
+"lat": -7.8683433,
+"lon": -46.2132333,
+"type": "hamlet",
+"bbox": [
+-7.8883433,
+-7.8483433,
+-46.2332333,
+-46.1932333
+],
+"cc": "br",
+"name": "Ferrugem, Balsas, Maranhão, Región Nordeste, Brasil"
+},
+"Mercedes, Corrientes, Argentina": {
+"lat": -29.1835645,
+"lon": -58.0799951,
+"type": "town",
+"bbox": [
+-29.7442594,
+-28.5009955,
+-58.3558961,
+-57.1653758
+],
+"cc": "ar",
+"name": "Municipio de Mercedes, Departamento Mercedes, Corrientes, Argentina"
+},
+"Tortuguitas, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4705116,
+"lon": -58.7587082,
+"type": "city",
+"bbox": [
+-34.4983596,
+-34.4540428,
+-58.7847145,
+-58.7070796
+],
+"cc": "ar",
+"name": "Tortuguitas, Partido de Malvinas Argentinas, Buenos Aires, 1667, Argentina"
+},
+"Gualeguay, Entre Ríos, Argentina": {
+"lat": -33.1504259,
+"lon": -59.3106789,
+"type": "town",
+"bbox": [
+-33.2311093,
+-33.0956456,
+-59.3810958,
+-59.2513405
+],
+"cc": "ar",
+"name": "Gualeguay, Distrito Cuchilla, Departamento Gualeguay, Entre Ríos, E2840, Argentina"
+},
+"Vicente López, Provincia de Buenos Aires, Argentina": {
+"lat": -34.525763,
+"lon": -58.4748977,
+"type": "suburb",
+"bbox": [
+-34.5383388,
+-34.5113325,
+-58.4867059,
+-58.459509
+],
+"cc": "ar",
+"name": "Vicente López, Partido de Vicente López, Buenos Aires, Argentina"
+},
+"Fago, España": {
+"lat": 42.7286671,
+"lon": -0.8823711,
+"type": "city",
+"bbox": [
+42.6899886,
+42.7689823,
+-0.9224633,
+-0.8494145
+],
+"cc": "es",
+"name": "Fago, La Jacetania, Huesca, Aragón, 22729, España"
+},
+"Harlingen, Estados Unidos": {
+"lat": 26.1907543,
+"lon": -97.6960599,
+"type": "city",
+"bbox": [
+26.057123,
+26.279894,
+-97.796356,
+-97.615781
+],
+"cc": "us",
+"name": "Harlingen, Condado de Cameron, Texas, 78550, Estados Unidos de América"
+},
+"Arroyito, Ruta Nacional 22, Neuquén, Argentina": {
+"lat": -39.0674022,
+"lon": -68.5650867,
+"type": "highway",
+"bbox": [
+-39.0674522,
+-39.0673522,
+-68.5651367,
+-68.5650367
+],
+"cc": "ar",
+"name": "Arroyito, Ruta Nacional 22, Arroyito, Municipio de Senillosa, Departamento Confluencia, Neuquén, Argentina"
+},
+"Barrio Parque, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.5778295,
+"lon": -58.4009058,
+"type": "neighbourhood",
+"bbox": [
+-34.5878295,
+-34.5678295,
+-58.4109058,
+-58.3909058
+],
+"cc": "ar",
+"name": "Barrio Parque, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, C1425CLA, Argentina"
+},
+"Ministerio de Economía de Chubut, Rawson, Chubut, Argentina": {
+"lat": -43.3023048,
+"lon": -65.0957299,
+"type": "building",
+"bbox": [
+-43.3025782,
+-43.3018169,
+-65.0963492,
+-65.0953283
+],
+"cc": "ar",
+"name": "Ministerio de Economía Provincia del Chubut, Avenida 25 de Mayo, Chacra 31, Área 14, Rawson, Municipio de Rawson, Departamento Rawson, Chubut, U9103, Argentina"
+},
+"Colonia Guerrero, Ciudad de México, México": {
+"lat": 19.4442773,
+"lon": -99.1429883,
+"type": "neighbourhood",
+"bbox": [
+19.4361016,
+19.4524455,
+-99.149168,
+-99.1347496
+],
+"cc": "mx",
+"name": "Guerrero, Tlatelolco, Ciudad de México, Cuauhtémoc, Ciudad de México, 06300, México"
+},
+"Daireaux, Provincia de Buenos Aires, Argentina": {
+"lat": -36.6034232,
+"lon": -61.7477079,
+"type": "town",
+"bbox": [
+-36.6241396,
+-36.5547719,
+-61.809806,
+-61.6897408
+],
+"cc": "ar",
+"name": "Daireaux, Partido de Daireaux, Buenos Aires, 6555, Argentina"
+},
+"Aeropuerto de Madrid-Barajas, España": {
+"lat": 40.4651971,
+"lon": -3.5695855,
+"type": "shop",
+"bbox": [
+40.4651099,
+40.4652926,
+-3.5697669,
+-3.5693958
+],
+"cc": "es",
+"name": "El Market Espana, T2 walkway, Aeropuerto, Barajas, Madrid, Comunidad de Madrid, 28042, España"
+},
+"Santo André, Brasil": {
+"lat": -23.6533509,
+"lon": -46.5279039,
+"type": "city",
+"bbox": [
+-23.8158052,
+-23.6056577,
+-46.5673015,
+-46.2786211
+],
+"cc": "br",
+"name": "Santo André, San Pablo, Región Sudeste, Brasil"
+},
+"Stamford, Estados Unidos": {
+"lat": 41.0534302,
+"lon": -73.5387341,
+"type": "city",
+"bbox": [
+40.9645138,
+41.179929,
+-73.6339806,
+-73.4954009
+],
+"cc": "us",
+"name": "Stamford, Western Connecticut Planning Region, Connecticut, Estados Unidos de América"
+},
+"Buceo, Montevideo, Uruguay": {
+"lat": -34.8978004,
+"lon": -56.1286576,
+"type": "suburb",
+"bbox": [
+-34.9178004,
+-34.8778004,
+-56.1486576,
+-56.1086576
+],
+"cc": "uy",
+"name": "Buceo, Montevideo, 11600, Uruguay"
+},
+"Barrio Aires Puros, Uruguay": {
+"lat": -34.8525292,
+"lon": -56.1892142,
+"type": "suburb",
+"bbox": [
+-34.8725292,
+-34.8325292,
+-56.2092142,
+-56.1692142
+],
+"cc": "uy",
+"name": "Aires Puros, Montevideo, 11700, Uruguay"
+},
+"Ruta Provincial 31, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4067598,
+"lon": -59.8147293,
+"type": "construction",
+"bbox": [
+-34.4071561,
+-34.4063636,
+-59.8148443,
+-59.8146144
+],
+"cc": "ar",
+"name": "Ruta Provincial 31, Carmen de Areco, Partido de Carmen de Areco, Buenos Aires, B6725, Argentina"
+},
+"Sligo, Irlanda": {
+"lat": 54.2720696,
+"lon": -8.4751357,
+"type": "town",
+"bbox": [
+54.249064,
+54.2889857,
+-8.5441688,
+-8.4420222
+],
+"cc": "ie",
+"name": "Sligo, Sligo Municipal Borough District, County Sligo, Connacht, Irlanda"
+},
+"Benavídez, Provincia de Buenos Aires, Argentina": {
+"lat": -34.409311,
+"lon": -58.68455,
+"type": "railway",
+"bbox": [
+-34.414311,
+-34.404311,
+-58.68955,
+-58.67955
+],
+"cc": "ar",
+"name": "Benavídez, Deán Funes, Benavídez, Partido de Tigre, Buenos Aires, B1621, Argentina"
+},
+"Canelones, Uruguay": {
+"lat": -34.6222482,
+"lon": -55.9903797,
+"type": "state",
+"bbox": [
+-34.8796424,
+-34.2070242,
+-56.4939557,
+-55.3932161
+],
+"cc": "uy",
+"name": "Canelones, Uruguay"
+},
+"Belgrano, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.612958,
+"lon": -58.3776468,
+"type": "railway",
+"bbox": [
+-34.617958,
+-34.607958,
+-58.3826468,
+-58.3726468
+],
+"cc": "ar",
+"name": "Belgrano, Piedras, Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, 1095, Argentina"
+},
+"Banco Galicia (Avenida Roque Sáenz Peña 865), Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6052167,
+"lon": -58.3784157,
+"type": "amenity",
+"bbox": [
+-34.6052667,
+-34.6051667,
+-58.3784657,
+-58.3783657
+],
+"cc": "ar",
+"name": "Galicia, Avenida Presidente Roque Sáenz Peña, Microcentro, San Nicolás, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, 1035, Argentina"
+},
+"Valle del Colca, Perú": {
+"lat": -15.5945964,
+"lon": -72.048777,
+"type": "valley",
+"bbox": [
+-15.6193275,
+-15.5697539,
+-72.1252834,
+-71.996478
+],
+"cc": "pe",
+"name": "Valle del Colca, Cabanaconde, Caylloma, Arequipa, 04665, Perú"
+},
+"Quebrada de San Lorenzo, Salta, Argentina": {
+"lat": -24.7215972,
+"lon": -65.5102237,
+"type": "nature_reserve",
+"bbox": [
+-24.7216472,
+-24.7215472,
+-65.5102737,
+-65.5101737
+],
+"cc": "ar",
+"name": "Quebrada San Lorenzo, Club de Campo Los Zarzos, Municipio de San Lorenzo, Capital, Salta, A4401, Argentina"
+},
+"Villa Tesei, Hurlingham, Provincia de Buenos Aires, Argentina": {
+"lat": -34.6207685,
+"lon": -58.638432,
+"type": "town",
+"bbox": [
+-34.6324307,
+-34.6041719,
+-58.665812,
+-58.6179293
+],
+"cc": "ar",
+"name": "Villa Tesei, Partido de Hurlingham, Buenos Aires, 1688, Argentina"
+},
+"Monte Grande, Provincia de Buenos Aires, Argentina": {
+"lat": -34.8192731,
+"lon": -58.4664257,
+"type": "city",
+"bbox": [
+-34.9010855,
+-34.779566,
+-58.5143075,
+-58.4130215
+],
+"cc": "ar",
+"name": "Monte Grande, Partido de Esteban Echeverría, Buenos Aires, Argentina"
+},
+"La Loma, La Plata, Provincia de Buenos Aires, Argentina": {
+"lat": -34.9112655,
+"lon": -57.9690983,
+"type": "neighbourhood",
+"bbox": [
+-34.9212655,
+-34.9012655,
+-57.9790983,
+-57.9590983
+],
+"cc": "ar",
+"name": "La Loma, La Plata, Partido de La Plata, Buenos Aires, 1900, Argentina"
+},
+"Quitilipi, Chaco, Argentina": {
+"lat": -26.870771,
+"lon": -60.2150144,
+"type": "town",
+"bbox": [
+-27.096647,
+-26.3037364,
+-60.4126484,
+-60.0015849
+],
+"cc": "ar",
+"name": "Municipio de Quitilipi, Departamento Quitilipi, Chaco, 3530, Argentina"
+},
+"Córdoba capital, Córdoba, Argentina": {
+"lat": -31.3586923,
+"lon": -64.2459576,
+"type": "amenity",
+"bbox": [
+-31.3589466,
+-31.3584399,
+-64.2462738,
+-64.2456609
+],
+"cc": "ar",
+"name": "Templo Mormones Córdoba, José Luis Gay Lussac, Villa Belgrano, Córdoba, Municipio de Córdoba, Pedanía Capital, Departamento Capital, Córdoba, X5021, Argentina"
+},
+"Montevideo, Uruguay": {
+"lat": -34.9058916,
+"lon": -56.1913095,
+"type": "city",
+"bbox": [
+-34.938056,
+-34.7018526,
+-56.4313997,
+-56.017202
+],
+"cc": "uy",
+"name": "Montevideo, Uruguay"
+},
+"Coronel Suárez, Provincia de Buenos Aires, Argentina": {
+"lat": -37.4585755,
+"lon": -61.9329038,
+"type": "town",
+"bbox": [
+-37.485458,
+-37.4250631,
+-61.9753388,
+-61.8720819
+],
+"cc": "ar",
+"name": "Coronel Suárez, Cuartel I, Partido de Coronel Suárez, Buenos Aires, B7540, Argentina"
+},
+"Palermo, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.5803362,
+"lon": -58.4245236,
+"type": "suburb",
+"bbox": [
+-34.5978556,
+-34.5509349,
+-58.4490952,
+-58.3928657
+],
+"cc": "ar",
+"name": "Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, Argentina"
+},
+"Calle Salta 2141, Rosario, Argentina": {
+"lat": -24.876527,
+"lon": -65.5653127,
+"type": "residential",
+"bbox": [
+-24.8780008,
+-24.8750696,
+-65.5666622,
+-65.5639943
+],
+"cc": "ar",
+"name": "Calle Las Calandrias, Bº Villa Lola, La Merced del Encon, Municipio de Campo Quijano, Rosario de Lerma, Salta, Argentina"
+},
+"La Lucila, Vicente López, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4981589,
+"lon": -58.4870085,
+"type": "suburb",
+"bbox": [
+-34.5063409,
+-34.4897551,
+-58.4976306,
+-58.4765209
+],
+"cc": "ar",
+"name": "La Lucila, Partido de Vicente López, Buenos Aires, Argentina"
+},
+"Iguala, México": {
+"lat": 18.3466358,
+"lon": -99.5376944,
+"type": "city",
+"bbox": [
+18.1866358,
+18.5066358,
+-99.6976944,
+-99.3776944
+],
+"cc": "mx",
+"name": "Iguala, Iguala de la Independencia, Guerrero, 40000, México"
+},
+"Edificio Camino Real, Venezuela": {
+"lat": 10.5036993,
+"lon": -66.833089,
+"type": "building",
+"bbox": [
+10.5034898,
+10.5039088,
+-66.8332122,
+-66.8329658
+],
+"cc": "ve",
+"name": "Edificio Camino Real, 8.ª Transversal de Los Dos Caminos, Sector Sebucán, Los Dos Caminos, Los Chorros, Caracas, Parroquia Leoncio Martínez, Municipio Sucre, Distrito Metropolitano de Caracas, Estado Miranda, 1071, Venezuela"
+},
+"Brazo Oriental, Montevideo, Uruguay": {
+"lat": -34.8635403,
+"lon": -56.1802334,
+"type": "suburb",
+"bbox": [
+-34.8835403,
+-34.8435403,
+-56.2002334,
+-56.1602334
+],
+"cc": "uy",
+"name": "Brazo Oriental, Montevideo, 11700, Uruguay"
+},
+"Maldonado, Uruguay": {
+"lat": -34.9087162,
+"lon": -54.9582718,
+"type": "city",
+"bbox": [
+-34.9329876,
+-34.8535423,
+-55.0138864,
+-54.8722997
+],
+"cc": "uy",
+"name": "Maldonado, 20000, Uruguay"
+},
+"Country Martindale, Pilar, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4745616,
+"lon": -58.8683045,
+"type": "residential",
+"bbox": [
+-34.48374,
+-34.4653299,
+-58.885029,
+-58.8549117
+],
+"cc": "ar",
+"name": "Martindale Country Club, Presidente Derqui, Partido del Pilar, Buenos Aires, Argentina"
+},
+"San Diego, Estados Unidos": {
+"lat": 32.7157062,
+"lon": -117.1638284,
+"type": "city",
+"bbox": [
+32.5347979,
+33.114194,
+-117.3098161,
+-116.9057417
+],
+"cc": "us",
+"name": "San Diego, San Diego County, California, Estados Unidos de América"
+},
+"General Alvear, Provincia de Buenos Aires, Argentina": {
+"lat": -36.0218215,
+"lon": -60.0144513,
+"type": "village",
+"bbox": [
+-36.0344547,
+-36.0098047,
+-60.0303896,
+-59.9997396
+],
+"cc": "ar",
+"name": "General Alvear, Partido de General Alvear, Buenos Aires, Argentina"
+},
+"Costa Salguero, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.5707386,
+"lon": -58.3955661,
+"type": "retail",
+"bbox": [
+-34.5721499,
+-34.56864,
+-58.3988426,
+-58.3931896
+],
+"cc": "ar",
+"name": "Costa Salguero, Palermo, Buenos Aires, Comuna 14, Ciudad Autónoma de Buenos Aires, Argentina"
+},
+"Quimilí, Santiago del Estero, Argentina": {
+"lat": -27.6446881,
+"lon": -62.4174351,
+"type": "town",
+"bbox": [
+-27.6846881,
+-27.6046881,
+-62.4574351,
+-62.3774351
+],
+"cc": "ar",
+"name": "Quimilí, Municipio de Quimilí, Departamento Moreno, Santiago del Estero, G3740, Argentina"
+},
+"Mocoa, Colombia": {
+"lat": 1.1466295,
+"lon": -76.6482327,
+"type": "town",
+"bbox": [
+0.8646692,
+1.4678152,
+-76.9224595,
+-76.4094212
+],
+"cc": "co",
+"name": "Mocoa, Putumayo, RAP Amazonía, 860001, Colombia"
+},
+"Papagayos, San Luis, Argentina": {
+"lat": -32.6750204,
+"lon": -64.9888849,
+"type": "village",
+"bbox": [
+-32.6950204,
+-32.6550204,
+-65.0088849,
+-64.9688849
+],
+"cc": "ar",
+"name": "Papagayos, Comisión Municipal de Papagayos, Chacabuco, San Luis, Argentina"
+},
+"Lomas de Zamora, Provincia de Buenos Aires, Argentina": {
+"lat": -34.7572582,
+"lon": -58.4026638,
+"type": "city",
+"bbox": [
+-34.7815928,
+-34.7414542,
+-58.4359471,
+-58.3786626
+],
+"cc": "ar",
+"name": "Lomas de Zamora, Partido de Lomas de Zamora, Buenos Aires, Argentina"
+},
+"Mar Argentino, Provincia de Buenos Aires, Argentina": {
+"lat": -34.3975181,
+"lon": -58.7082882,
+"type": "residential",
+"bbox": [
+-34.3991312,
+-34.3958905,
+-58.7094392,
+-58.7070441
+],
+"cc": "ar",
+"name": "Mar Argentino, La Mascota, Benavídez, Partido de Tigre, Buenos Aires, 1621, Argentina"
+},
+"Gualeguaychú, Entre Ríos, Argentina": {
+"lat": -33.0078908,
+"lon": -58.5109859,
+"type": "city",
+"bbox": [
+-33.074417,
+-32.9738618,
+-58.6249531,
+-58.4316043
+],
+"cc": "ar",
+"name": "Gualeguaychú, Distrito Costa Uruguay Sur, Departamento Gualeguaychú, Entre Ríos, Argentina"
+},
+"Asunción, Paraguay": {
+"lat": -25.2800459,
+"lon": -57.6343814,
+"type": "region",
+"bbox": [
+-25.3811854,
+-25.2188299,
+-57.6736249,
+-57.5249286
+],
+"cc": "py",
+"name": "Asunción, Región Oriental, Paraguay"
+},
+"Penal de Libertad, Uruguay": {
+"lat": -34.6372253,
+"lon": -56.6470694,
+"type": "amenity",
+"bbox": [
+-34.6397435,
+-34.6355658,
+-56.6490607,
+-56.6449045
+],
+"cc": "uy",
+"name": "Penal de Libertad, Camino al Penal, San José, 80100, Uruguay"
+},
+"Guaymallén, Mendoza, Argentina": {
+"lat": -32.9000655,
+"lon": -68.7875327,
+"type": "city",
+"bbox": [
+-32.9703743,
+-32.8296917,
+-68.8390958,
+-68.6369694
+],
+"cc": "ar",
+"name": "Departamento Guaymallén, Mendoza, Argentina"
+},
+"Caballito, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6205897,
+"lon": -58.4413922,
+"type": "railway",
+"bbox": [
+-34.6255897,
+-34.6155897,
+-58.4463922,
+-58.4363922
+],
+"cc": "ar",
+"name": "Primera Junta, Avenida Rivadavia, Caballito, Buenos Aires, Comuna 6, Ciudad Autónoma de Buenos Aires, C1424CEJ, Argentina"
+},
+"San Miguel del Monte, Provincia de Buenos Aires, Argentina": {
+"lat": -35.4410152,
+"lon": -58.8035154,
+"type": "town",
+"bbox": [
+-35.4619994,
+-35.4201551,
+-58.8294629,
+-58.7966109
+],
+"cc": "ar",
+"name": "San Miguel del Monte, Partido de Monte, Buenos Aires, Argentina"
+},
+"Ramallo, Provincia de Buenos Aires, Argentina": {
+"lat": -33.4849394,
+"lon": -60.0044551,
+"type": "town",
+"bbox": [
+-33.5249394,
+-33.4449394,
+-60.0444551,
+-59.9644551
+],
+"cc": "ar",
+"name": "Ramallo, Partido de Ramallo, Buenos Aires, B2914, Argentina"
+},
+"Parque Nacional El Impenetrable, Chaco, Argentina": {
+"lat": -25.0029715,
+"lon": -61.0990626,
+"type": "protected_area",
+"bbox": [
+-25.2631012,
+-24.7428962,
+-61.3781143,
+-60.8202119
+],
+"cc": "ar",
+"name": "Parque Nacional El Impenetrable, Departamento General Güemes, Chaco, Argentina"
+},
+"San Fernando, Provincia de Buenos Aires, Argentina": {
+"lat": -34.4471919,
+"lon": -58.5701505,
+"type": "town",
+"bbox": [
+-34.4731334,
+-34.4242294,
+-58.604057,
+-58.5354617
+],
+"cc": "ar",
+"name": "San Fernando, Partido de San Fernando, Buenos Aires, Argentina"
+},
+"Blaine, Estados Unidos": {
+"lat": 35.8970899,
+"lon": -98.4225961,
+"type": "county",
+"bbox": [
+35.5513425,
+36.1656651,
+-98.6367118,
+-98.2072329
+],
+"cc": "us",
+"name": "Blaine County, Oklahoma, Estados Unidos de América"
+},
+"São Paulo, Brasil": {
+"lat": -1.2043218,
+"lon": -47.1583944,
+"type": "suburb",
+"bbox": [
+-1.2243218,
+-1.1843218,
+-47.1783944,
+-47.1383944
+],
+"cc": "br",
+"name": "São Paulo, Capanema, Pará, Región Norte, 68700-540, Brasil"
+},
+"Naypyidaw, Myanmar": {
+"lat": 19.7753289,
+"lon": 96.1032552,
+"type": "city",
+"bbox": [
+19.6153289,
+19.9353289,
+95.9432552,
+96.2632552
+],
+"cc": "mm",
+"name": "Naipyidó, ဇမ္ဗူသီရိမြို့နယ်, ပျဉ်းမနားခရိုင်, Territorio de la Unión de Naipyidó, 15011, Birmania"
+},
+"Barrio Los Boulevares, Córdoba, Córdoba, Argentina": {
+"lat": -31.3398892,
+"lon": -64.2170109,
+"type": "suburb",
+"bbox": [
+-31.3598892,
+-31.3198892,
+-64.2370109,
+-64.1970109
+],
+"cc": "ar",
+"name": "Los Boulevares, Córdoba, Municipio de Córdoba, Pedanía Capital, Departamento Capital, Córdoba, X5022, Argentina"
+},
+"Hospital Materno Neonatal Ministro Dr. Ramón Carrillo, Córdoba, Argentina": {
+"lat": -31.3697403,
+"lon": -64.2135211,
+"type": "amenity",
+"bbox": [
+-31.3716938,
+-31.3683776,
+-64.214691,
+-64.2123146
+],
+"cc": "ar",
+"name": "Hospital Materno Neonatal, 2898, Manuel Cardeñosa, Alto Verde, Córdoba, Municipio de Córdoba, Pedanía Capital, Departamento Capital, Córdoba, 5864, Argentina"
+},
+"Resistencia, Chaco, Argentina": {
+"lat": -27.6048829,
+"lon": -59.1932003,
+"type": "municipality",
+"bbox": [
+-27.8733586,
+-27.335963,
+-59.4054824,
+-58.8787618
+],
+"cc": "ar",
+"name": "Municipio de Resistencia, Departamento San Fernando, Chaco, Argentina"
+},
+"San Pedro, Provincia de Buenos Aires, Argentina": {
+"lat": -33.6758085,
+"lon": -59.6627189,
+"type": "town",
+"bbox": [
+-33.7068781,
+-33.6649195,
+-59.6897758,
+-59.6449878
+],
+"cc": "ar",
+"name": "San Pedro, Partido de San Pedro, Buenos Aires, Argentina"
+},
+"9 de Julio, Corrientes, Argentina": {
+"lat": -28.8408048,
+"lon": -58.8300517,
+"type": "village",
+"bbox": [
+-28.9246645,
+-28.7610575,
+-58.9897573,
+-58.7228648
+],
+"cc": "ar",
+"name": "Municipio de Nueve de Julio, Departamento San Roque, Corrientes, Argentina"
+},
+"Paiporta, España": {
+"lat": 39.4279722,
+"lon": -0.4184254,
+"type": "town",
+"bbox": [
+39.4128411,
+39.4366953,
+-0.4259009,
+-0.4016963
+],
+"cc": "es",
+"name": "Paiporta, L'Horta Sud, Valencia, Comunidad Valenciana, 46200, España"
+},
+"Bombay, India": {
+"lat": 19.054999,
+"lon": 72.8692035,
+"type": "city",
+"bbox": [
+18.894999,
+19.214999,
+72.7092035,
+73.0292035
+],
+"cc": "in",
+"name": "Bombay, Mumbai Suburban District, Maharastra, 400051, India"
+},
+"Oregón, Estados Unidos": {
+"lat": 43.9792797,
+"lon": -120.737257,
+"type": "state",
+"bbox": [
+41.9926032,
+46.2923965,
+-124.703541,
+-116.4631465
+],
+"cc": "us",
+"name": "Oregón, Estados Unidos de América"
+},
+"Universidad Nacional del Nordeste, Corrientes, Argentina": {
+"lat": -27.4628716,
+"lon": -58.7846284,
+"type": "tertiary",
+"bbox": [
+-27.4643833,
+-27.4613368,
+-58.7849472,
+-58.7842162
+],
+"cc": "ar",
+"name": "U.N.N.E., Victor Colas, Corrientes, Departamento Capital, Corrientes, 3400, Argentina"
+},
+"Capilla del Monte, Córdoba, Argentina": {
+"lat": -30.8572075,
+"lon": -64.5263199,
+"type": "town",
+"bbox": [
+-30.8891815,
+-30.8425711,
+-64.5514687,
+-64.4983517
+],
+"cc": "ar",
+"name": "Capilla del Monte, Municipio de Capilla del Monte, Pedanía Dolores, Departamento Punilla, Córdoba, X5166, Argentina"
+},
+"Coney Island, Estados Unidos": {
+"lat": 40.5765081,
+"lon": -73.9929419,
+"type": "quarter",
+"bbox": [
+40.571417,
+40.5830258,
+-74.0066615,
+-73.980794
+],
+"cc": "us",
+"name": "Coney Island, Brooklyn, Kings County, Nueva York, 11224, Estados Unidos de América"
+},
+"Isla del Giglio, Italia": {
+"lat": 42.353166,
+"lon": 10.8964294,
+"type": "island",
+"bbox": [
+42.3165652,
+42.3897861,
+10.8644751,
+10.9318306
+],
+"cc": "it",
+"name": "Isla de Giglio, Giglio Castello, Isla de Giglio, Grosseto, Toscana, 58012, Italia"
+},
+"Torre Eiffel, París, Francia": {
+"lat": 48.8582599,
+"lon": 2.2945006,
+"type": "man_made",
+"bbox": [
+48.8574753,
+48.8590453,
+2.2933119,
+2.2956897
+],
+"cc": "fr",
+"name": "Torre Eiffel, 5, Avenue Anatole France, Quartier du Gros-Caillou, Paris 7e Arrondissement, París, Isla de Francia, Francia metropolitana, 75007, Francia"
+},
+"Colón, Provincia de Buenos Aires, Argentina": {
+"lat": -33.8969428,
+"lon": -61.0993135,
+"type": "town",
+"bbox": [
+-33.9239131,
+-33.8728862,
+-61.1284468,
+-61.0772831
+],
+"cc": "ar",
+"name": "Colón, Partido de Colón, Buenos Aires, Argentina"
+},
+"Cataluña, España": {
+"lat": 41.8523094,
+"lon": 1.5745043,
+"type": "state",
+"bbox": [
+40.5229822,
+42.861442,
+0.1594133,
+3.3222508
+],
+"cc": "es",
+"name": "Cataluña, España"
+},
+"Roswell, Estados Unidos": {
+"lat": 33.3943282,
+"lon": -104.5229518,
+"type": "city",
+"bbox": [
+33.2800996,
+33.459725,
+-104.586274,
+-104.475357
+],
+"cc": "us",
+"name": "Roswell, Chaves County, Nuevo México, Estados Unidos de América"
+},
+"Oregon, Estados Unidos": {
+"lat": 43.9792797,
+"lon": -120.737257,
+"type": "state",
+"bbox": [
+41.9926032,
+46.2923965,
+-124.703541,
+-116.4631465
+],
+"cc": "us",
+"name": "Oregón, Estados Unidos de América"
+},
+"Basilea, Suiza": {
+"lat": 47.5581077,
+"lon": 7.5878261,
+"type": "city",
+"bbox": [
+47.5192971,
+47.5899018,
+7.5546595,
+7.6341484
+],
+"cc": "ch",
+"name": "Basilea, Basilea-Ciudad, Suiza"
+},
+"Hashima, Japón": {
+"lat": 32.6276879,
+"lon": 129.7382578,
+"type": "place",
+"bbox": [
+32.6256688,
+32.6297107,
+129.7362631,
+129.7400484
+],
+"cc": "jp",
+"name": "端島, 見学通路, Nagasaki, Prefectura de Nagasaki, 850-8685, Japón"
+},
+"Georgia, Estados Unidos": {
+"lat": 32.3293809,
+"lon": -83.1137366,
+"type": "state",
+"bbox": [
+30.3556558,
+35.0006769,
+-85.605165,
+-80.751429
+],
+"cc": "us",
+"name": "Georgia, Estados Unidos de América"
+},
+"Chatsworth, Reino Unido": {
+"lat": 53.2275873,
+"lon": -1.6113902,
+"type": "building",
+"bbox": [
+53.2269307,
+53.2285046,
+-1.6123672,
+-1.6112451
+],
+"cc": "gb",
+"name": "Chatsworth House, Broadwalk, Chatsworth CP, Derbyshire Dales, Derbyshire, East Midlands, Inglaterra, DE45 1PP, Reino Unido"
+},
+"Inglaterra, Reino Unido": {
+"lat": 52.5310214,
+"lon": -1.2649062,
+"type": "state",
+"bbox": [
+49.674,
+55.917,
+-6.7047494,
+2.0919117
+],
+"cc": "gb",
+"name": "Inglaterra, Reino Unido"
+},
+"Sierras Grandes, Córdoba, Argentina": {
+"lat": -32.2713676,
+"lon": -64.7626597,
+"type": "hill",
+"bbox": [
+-33.2083875,
+-31.3340646,
+-65.1030922,
+-64.3202305
+],
+"cc": "ar",
+"name": "Sierras Grandes, Córdoba, Argentina"
+},
+"Montserrat, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6115595,
+"lon": -58.3841265,
+"type": "suburb",
+"bbox": [
+-34.618148,
+-34.6062689,
+-58.3919583,
+-58.3667938
+],
+"cc": "ar",
+"name": "Monserrat, Buenos Aires, Comuna 1, Ciudad Autónoma de Buenos Aires, Argentina"
+},
+"Vaticano, Ciudad del Vaticano": {
+"lat": 41.9034912,
+"lon": 12.4528349,
+"type": "suburb",
+"bbox": [
+41.8834912,
+41.9234912,
+12.4328349,
+12.4728349
+],
+"cc": "va",
+"name": "Ciudad del Vaticano, 00120, Ciudad del Vaticano"
+},
+"Trevignano Romano, Italia": {
+"lat": 42.1559258,
+"lon": 12.2461954,
+"type": "village",
+"bbox": [
+42.1211001,
+42.1829019,
+12.1923932,
+12.310675
+],
+"cc": "it",
+"name": "Trevignano Romano, Roma Capitale, Lacio, 00069, Italia"
+},
+"Cárcel de Caseros, Parque Patricios, Ciudad Autónoma de Buenos Aires, Argentina": {
+"lat": -34.6344043,
+"lon": -58.3945619,
+"type": "building",
+"bbox": [
+-34.6349695,
+-34.6338338,
+-58.3951296,
+-58.3939959
+],
+"cc": "ar",
+"name": "Antigua Cárcel de Caseros, Pichincha, Parque Patricios, Buenos Aires, Comuna 4, Ciudad Autónoma de Buenos Aires, C1264AAN, Argentina"
+}
+}

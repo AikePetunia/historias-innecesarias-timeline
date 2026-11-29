@@ -28,6 +28,51 @@ const card = document.createElement("div");
 card.className = "vcard"; card.setAttribute("hidden", ""); card.setAttribute("role", "dialog");
 document.body.appendChild(card);
 
+// Subte: la ventana va pegada a su estación, así se ve de cuál es. Se prueba debajo de sus combinaciones,
+// arriba y a cada costado, y se elige el primer lugar donde no tape nada de lo resaltado.
+function nextToStation(id: string, w: number, h: number) {
+  const stage = document.querySelector<HTMLElement>(".gwrap[data-anchor]");
+  const dot = stage?.querySelector(`[data-sid="${id}"] circle`);
+  if (!stage || !dot) return null;
+  const c = dot.getBoundingClientRect(), box = stage.getBoundingClientRect();
+  const ceiling = (stage.querySelector("[data-axis]")?.getBoundingClientRect().bottom ?? box.top) + 6;
+  const floor = Math.min(innerHeight, box.bottom) - 8;
+  const tools = document.querySelector(".vzoom")?.getBoundingClientRect();
+  // puntos de sus combinaciones dentro de la misma línea (las que llevan un tramo recto), en pantalla
+  const points: [number, number][] = [];
+  let lowest = c.bottom;
+  for (const path of stage.querySelectorAll<SVGPathElement>(".vlinks path.rel")) {
+    if (!path.getAttribute("d")!.includes("H")) continue;
+    lowest = Math.max(lowest, path.getBoundingClientRect().bottom);
+    const length = path.getTotalLength(), m = path.getScreenCTM()!;
+    for (let i = 0; i <= 120; i++) {
+      const q = path.getPointAtLength((length * i) / 120);
+      points.push([m.a * q.x + m.e, m.d * q.y + m.f]);
+    }
+  }
+  // las estaciones unidas, con sus nombres
+  const names = [...stage.querySelectorAll("[data-sid].rel:not(.me)")].map((g) => g.getBoundingClientRect());
+
+  const clampX = (n: number) => Math.max(box.left + 8, Math.min(box.right - w - 8, n));
+  // que no tape los botones de zoom: si los pisa, se corre a la izquierda
+  const clearTools = (left: number, top: number) => (tools && left + w > tools.left - 8 && top + h > tools.top - 4 && top < tools.bottom + 4 ? tools.left - w - 8 : left);
+  const clampY = (n: number) => Math.max(ceiling, Math.min(floor - h, n));
+  const centered = clampX(c.left + c.width / 2 - w / 2), middle = clampY(c.top + c.height / 2 - h / 2);
+  const places = [
+    { left: centered, top: lowest + 14, fits: lowest + 14 + h <= floor }, // debajo
+    { left: centered, top: c.top - 16 - h, fits: c.top - 16 - h >= ceiling }, // arriba
+    { left: c.right + 24, top: middle, fits: c.right + 24 + w <= box.right - 8 }, // a la derecha
+    { left: c.left - 24 - w, top: middle, fits: c.left - 24 - w >= box.left + 8 }, // a la izquierda
+  ].filter((p) => p.fits).map((p) => {
+    const left = clearTools(p.left, p.top);
+    const covered = points.filter(([px, py]) => px > left && px < left + w && py > p.top && py < p.top + h).length
+      + 40 * names.filter((r) => r.left < left + w && r.right > left && r.top < p.top + h && r.bottom > p.top).length;
+    return { left, top: p.top, covered };
+  });
+  if (!places.length) return { left: clearTools(centered, middle), top: middle };
+  return places.reduce((best, p) => (p.covered < best.covered ? p : best));
+}
+
 function show(id: string, x: number, y: number) {
   const m = minis[id];
   if (!m) return;
@@ -47,30 +92,53 @@ function show(id: string, x: number, y: number) {
   const small = innerWidth < 640;
   // en escritorio va pegada a la página (se mueve con ella); en el celular es una hoja abajo
   card.style.position = small ? "fixed" : "absolute";
-  card.style.left = small ? "12px" : Math.min(innerWidth - w - 12, Math.max(12, x + 14)) + "px";
-  card.style.top = small ? "auto" : Math.min(innerHeight - h - 12, Math.max(12, y - h / 2)) + scrollY + "px";
+  const anchored = small ? null : nextToStation(id, w, h);
+  const left = anchored ? anchored.left : Math.min(innerWidth - w - 12, Math.max(12, x + 14));
+  const top = anchored ? anchored.top : Math.min(innerHeight - h - 12, Math.max(12, y - h / 2));
+  card.style.left = small ? "12px" : left + "px";
+  card.style.top = small ? "auto" : top + scrollY + "px";
   openedAt = scrollY;
   card.style.bottom = small ? "calc(12px + env(safe-area-inset-bottom, 0px))" : "auto";
-  card.querySelector<HTMLButtonElement>(".x")!.onclick = () => fadeOut(card);
+  card.querySelector<HTMLButtonElement>(".x")!.onclick = () => { fadeOut(card); light(null); };
   card.querySelector<HTMLButtonElement>("[data-one]")?.addEventListener("click", () => { revealed.add(id); applyAge(); show(id, x, y); });
   card.querySelector<HTMLButtonElement>("[data-all]")?.addEventListener("click", () => {
     ageAll = true; try { localStorage.setItem(AGE_KEY, "1"); } catch { /* */ } applyAge(); show(id, x, y);
   });
 }
 
-// Para vistas que dibujan en canvas (el mapa): abren la tarjeta llamando a esta función.
-(window as unknown as { hiShowCard: typeof show }).hiShowCard = show;
+// Combinaciones de la historia tocada (subte y grafo de conexiones): se resaltan sus líneas y las historias que une.
+// No depende de la ventana: queda aunque se desplace el dibujo para seguir una línea.
+const drawings = [...document.querySelectorAll<SVGSVGElement>(".vscroll svg")].filter((svg) => svg.querySelector(".vlinks [data-a]")).map((svg) => ({
+  svg, paths: [...svg.querySelectorAll<SVGPathElement>(".vlinks path[data-a]")], nodes: [...svg.querySelectorAll<SVGElement>("[data-sid]")],
+}));
+// después del trazado inicial se apagan las animaciones: reordenar una línea las volvería a disparar
+const drawn = () => document.querySelectorAll(".vlinks").forEach((g) => g.classList.add("drawn"));
+setTimeout(drawn, 1600);
+function light(id: string | null) {
+  for (const { svg, paths, nodes } of drawings) {
+    const mine = id && !svg.closest<HTMLElement>(".vscroll")!.hidden ? paths.filter((p) => p.dataset.a === id || p.dataset.b === id) : [];
+    const ends = new Set(mine.flatMap((p) => [p.dataset.a!, p.dataset.b!]));
+    if (mine.length) drawn();
+    svg.classList.toggle("linked", mine.length > 0);
+    for (const p of paths) p.classList.toggle("rel", mine.includes(p));
+    for (const p of mine) p.parentNode!.appendChild(p); // por encima del resto
+    for (const n of nodes) { n.classList.toggle("rel", ends.has(n.dataset.sid!)); n.classList.toggle("me", ends.size > 0 && n.dataset.sid === id); }
+  }
+}
+
 document.addEventListener("click", (e) => {
   const t = e.target as Element;
-  if (card.contains(t) || t.closest(".map-root")) return; // el mapa maneja sus propios clicks
+  if (card.contains(t)) return;
   const el = t.closest<HTMLElement | SVGElement>("[data-sid]");
+  // tocar una historia resalta lo suyo; tocar el fondo del dibujo lo apaga
+  if (t.closest(".vscroll")) light((el as HTMLElement | null)?.dataset.sid ?? null);
   if (el && minis[(el as HTMLElement).dataset.sid!]) { e.preventDefault(); show((el as HTMLElement).dataset.sid!, (e as MouseEvent).clientX, (e as MouseEvent).clientY); }
   else fadeOut(card);
 });
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") fadeOut(card);
+  if (e.key === "Escape") { fadeOut(card); light(null); }
   const el = (e.target as Element).closest?.<HTMLElement>("[data-sid]");
-  if (el && minis[el.dataset.sid!] && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); const r = el.getBoundingClientRect(); show(el.dataset.sid!, r.right, r.top + r.height / 2); }
+  if (el && minis[el.dataset.sid!] && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); light(el.dataset.sid!); const r = el.getBoundingClientRect(); show(el.dataset.sid!, r.right, r.top + r.height / 2); }
 });
 
 // Si se desplaza el dibujo, o la página en el celular, la ventana ya no señala nada: se cierra.
@@ -87,21 +155,26 @@ document.querySelectorAll<HTMLElement>(".vscroll").forEach((scroller) => {
   const svg = scroller.querySelector<SVGSVGElement>("svg");
   if (!svg) return;
   const W0 = svg.viewBox.baseVal.width, H0 = svg.viewBox.baseVal.height;
+  const axis = scroller.querySelector<HTMLElement>("[data-axis]"); // barra fija arriba (los años del subte)
   let k = 1, goal = 1, frame = 0, ready = false;
   let anchor = { wx: 0, wy: 0, px: 0, py: 0 }; // punto del dibujo (w) que tiene que quedar en ese punto del recuadro (p)
-  const fitK = () => Math.min(1, scroller.clientWidth / W0, scroller.clientHeight / H0);
+  const fitK = () => Math.min(1, scroller.clientWidth / W0, (scroller.clientHeight - (axis?.offsetHeight ?? 0)) / H0);
   const clamp = (n: number) => Math.max(fitK(), Math.min(MAX_K, n));
-  const size = () => { svg.setAttribute("width", String(W0 * k)); svg.setAttribute("height", String(H0 * k)); };
-  // margen que deja el centrado cuando el dibujo es más chico que el recuadro (un SVG no tiene offsetLeft)
-  const margin = (view: number, drawing: number) => Math.max(0, (view - drawing) / 2);
+  const size = () => {
+    svg.setAttribute("width", String(W0 * k)); svg.setAttribute("height", String(H0 * k));
+    if (axis) axis.style.width = `${W0 * k}px`;
+  };
   const hold = (px: number, py: number) => {
     const r = svg.getBoundingClientRect(), b = scroller.getBoundingClientRect();
     anchor = { px, py, wx: (b.left + scroller.clientLeft + px - r.left) / k, wy: (b.top + scroller.clientTop + py - r.top) / k };
   };
   const set = (next: number) => {
     k = next; size();
-    scroller.scrollLeft = anchor.wx * k + margin(scroller.clientWidth, W0 * k) - anchor.px;
-    scroller.scrollTop = anchor.wy * k + margin(scroller.clientHeight, H0 * k) - anchor.py;
+    // dónde quedó el dibujo dentro del recuadro (centrado, y debajo de la barra de años si la hay)
+    const r = svg.getBoundingClientRect(), b = scroller.getBoundingClientRect();
+    const left = r.left - b.left - scroller.clientLeft + scroller.scrollLeft, top = r.top - b.top - scroller.clientTop + scroller.scrollTop;
+    scroller.scrollLeft = anchor.wx * k + left - anchor.px;
+    scroller.scrollTop = anchor.wy * k + top - anchor.py;
   };
   const step = () => {
     let next = k * Math.pow(goal / k, 0.28);

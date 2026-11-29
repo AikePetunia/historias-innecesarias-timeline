@@ -5,7 +5,6 @@ import data from "../data/stories.json";
 import ViewNav from "../components/ViewNav.astro";
 import Brand from "../components/Brand.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
-import FocusButton from "../components/FocusButton.astro";
 import "../styles/views.css";
 
 const { counts } = data;
@@ -39,7 +38,6 @@ const jsonld = [
     <button class="btn icon" id="zoom-in" aria-label="Acercar" title="Acercar"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
     <button class="btn" id="fit" title="Ver todo"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span class="lbl">Ver todo</span></button>
     <span class="sep"></span>
-    <FocusButton />
     <ThemeToggle class="btn icon" />
   </div>
 
@@ -62,6 +60,27 @@ const jsonld = [
   <div class="hint" id="hint">arrastrá para moverte · rueda o pellizco para hacer zoom · tocá una miniatura</div>
 
   <aside class="panel" id="panel" hidden aria-live="polite"></aside>
+  <button type="button" class="panel-handle" id="panel-wide" aria-pressed="false" aria-label="Ampliar el panel" title="Ampliar el panel">
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+
+  <!-- En el celular, en vertical, se recorre mejor el Índice (la misma línea de tiempo, de arriba hacia abajo). -->
+  <div class="island phone-tip" id="phone-tip" role="dialog" aria-labelledby="phone-tip-title" hidden>
+    <b id="phone-tip-title">En el celular se lee mejor el Índice</b>
+    <p>Es la misma línea de tiempo, de arriba hacia abajo, con salto por décadas.</p>
+    <div>
+      <a class="go" href="/historias/" id="phone-tip-go">Ir al Índice</a>
+      <button type="button" id="phone-tip-stay">Seguir en la línea</button>
+    </div>
+  </div>
+
+  <div class="island period" id="period" role="group" aria-label="Tramo en foco" hidden>
+    <button type="button" id="p-prev" title="Anterior">‹ <span></span></button>
+    <p aria-live="polite"><b></b><small></small></p>
+    <button type="button" id="p-next" title="Siguiente"><span></span> ›</button>
+    <button type="button" id="p-list" class="p-extra">Lista</button>
+    <button type="button" id="p-close" class="p-extra" aria-label="Salir del foco" title="Salir (Esc)">✕</button>
+  </div>
 
   <div class="island legend" id="legend" aria-label="Tipos de conexión">
   <div><svg width="34" height="10" aria-hidden="true"><line x1="1" y1="5" x2="29" y2="5" stroke="var(--accent)" stroke-width="3"></line><path d="M25 1 L32 5 L25 9" fill="none" stroke="var(--accent)" stroke-width="2"></path></svg>Una llevó a la otra</div>
@@ -75,5 +94,22 @@ const jsonld = [
 
   <script>
     import "../scripts/timeline.js";
+  </script>
+
+  <script>
+    // Solo en pantallas angostas con pantalla táctil, una vez, y nunca si se llegó a una historia puntual.
+    const KEY = "hi-linea-aviso";
+    const tip = document.getElementById("phone-tip")!;
+    let seen = false;
+    try { seen = localStorage.getItem(KEY) === "1"; } catch { /* sin almacenamiento */ }
+    if (!seen && !location.hash && matchMedia("(max-width: 700px) and (pointer: coarse)").matches) {
+      tip.hidden = false;
+      const done = () => { try { localStorage.setItem(KEY, "1"); } catch { /* sin almacenamiento */ } };
+      const go = document.getElementById("phone-tip-go") as HTMLAnchorElement;
+      const q = new URLSearchParams(location.search).get("q");
+      if (q) go.href += "?q=" + encodeURIComponent(q);
+      go.addEventListener("click", done);
+      document.getElementById("phone-tip-stay")!.addEventListener("click", () => { done(); tip.hidden = true; });
+    }
   </script>
 </Base>

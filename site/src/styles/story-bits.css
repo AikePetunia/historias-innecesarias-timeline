@@ -1,0 +1,38 @@
+/* Compartir, fuentes y caras: igual en el panel de la línea y en la página de cada historia. */
+.sharebox { display: grid; gap: 8px; padding: 12px; border: 1.5px solid var(--island-line); border-radius: 12px; }
+.sharebox.is-open { border-color: var(--c-crimen); background: color-mix(in srgb, var(--c-crimen) 9%, transparent); }
+.sharebox p { margin: 0; }
+.sh-head { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.sh-head b { font: 800 14px/1.2 var(--f-display); }
+.is-open .sh-head, .is-open .sh-head b { color: var(--c-crimen); text-transform: uppercase; letter-spacing: .03em; }
+.sh-why { font-size: 13.5px; line-height: 1.45; }
+.sh-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.sharebox .sh-btn { display: inline-flex; align-items: center; gap: 7px; font: 700 13px/1 var(--f-body); color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 999px; padding: 8px 12px; cursor: pointer; text-decoration: none; }
+.sharebox .sh-btn[hidden] { display: none; }
+.sharebox .sh-btn:hover { border-color: var(--ink); }
+.sharebox .sh-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+/* el color de cada red va en el ícono; el texto queda con el del tema, para que se lea en claro y en oscuro */
+.sh-whatsapp svg { color: #1fa855; }
+.sh-facebook svg { color: #1877f2; }
+.sh-telegram svg { color: #2a9fd8; }
+@media (max-width: 400px) { .sharebox .sh-btn { padding: 9px 10px; } .sharebox .sh-whatsapp, .sharebox .sh-x { flex: 1; justify-content: center; } }
+
+.sources small { color: var(--muted); font-size: 12px; }
+.sources li { overflow-wrap: anywhere; }
+.src-note { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+
+.facesbox { display: grid; gap: 8px; }
+.facesbox h3 { margin: 0; font: 800 17px/1.2 var(--f-display); }
+.facesbox > ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; }
+.facesbox button { all: unset; box-sizing: border-box; width: 100%; height: 100%; display: grid; justify-items: center; align-content: start; gap: 4px; padding: 10px 6px; text-align: center; border: 1.5px solid var(--island-line); border-radius: 12px; cursor: pointer; }
+.facesbox button:hover { border-color: var(--accent); }
+.facesbox button:focus-visible { outline: 2px solid var(--accent); }
+.fc { position: relative; width: 78px; height: 78px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; border: 1.5px solid var(--island-line); }
+.fc i { font: 700 20px var(--f-hand); font-style: normal; opacity: .55; }
+.facesbox .fc img { position: absolute; inset: 0; width: 100%; height: 100%; aspect-ratio: auto; object-fit: cover; object-position: 50% 20%; border: 0; border-radius: 0; }
+.facesbox b { font-size: 12.5px; line-height: 1.25; }
+.facesbox small { font-size: 11px; line-height: 1.3; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+.fc-rest { margin: 0; font-size: 12px; color: var(--muted); }
+.fc-credits { font-size: 11.5px; color: var(--muted); }
+.fc-credits summary { cursor: pointer; }
+.fc-credits ul { margin: 6px 0 0; padding-left: 16px; display: grid; gap: 3px; }

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27",
+ "generated": "2026-11-29",
  "counts": {
   "channel": 478,
   "membersOnly": 13,
@@ -86,7 +86,7 @@
    "geo": [
     40.7517,
     14.4906,
-    "lugar"
+    "zona"
    ],
    "duration": 926,
    "ageReasons": [],
@@ -142,9 +142,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    36.8312,
-    -76.2606,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 323,
    "ageReasons": [],
@@ -197,7 +197,7 @@
    "geo": [
     51.5074,
     -0.1278,
-    "lugar"
+    "zona"
    ],
    "duration": 261,
    "ageReasons": [],
@@ -519,9 +519,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 700,
    "ageReasons": [],
@@ -586,7 +586,7 @@
    "geo": [
     52.4949,
     -1.8518,
-    "lugar"
+    "zona"
    ],
    "duration": 467,
    "ageReasons": [],
@@ -675,7 +675,7 @@
    "geo": [
     -38.5545,
     -58.7393,
-    "lugar"
+    "zona"
    ],
    "duration": 708,
    "ageReasons": [],
@@ -1428,7 +1428,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 1279,
    "ageReasons": [],
@@ -1506,7 +1506,7 @@
    "geo": [
     38.8909,
     -90.1843,
-    "lugar"
+    "zona"
    ],
    "duration": 410,
    "ageReasons": [],
@@ -1566,7 +1566,7 @@
    "geo": [
     39.9527,
     -75.1635,
-    "lugar"
+    "zona"
    ],
    "duration": 408,
    "ageReasons": [],
@@ -1782,9 +1782,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    48.8535,
-    2.3484,
-    "lugar"
+    48.8589,
+    2.32,
+    "zona"
    ],
    "duration": 351,
    "ageReasons": [],
@@ -1869,7 +1869,7 @@
    "geo": [
     36.1674,
     -115.1484,
-    "lugar"
+    "zona"
    ],
    "duration": 540,
    "ageReasons": [],
@@ -1990,9 +1990,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -33.0531,
-    -54.1551,
-    "lugar"
+    -32.8756,
+    -56.0202,
+    "pais"
    ],
    "duration": 534,
    "ageReasons": [],
@@ -2259,9 +2259,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 2764,
    "ageReasons": [],
@@ -2374,7 +2374,7 @@
    "geo": [
     38.8951,
     -77.0364,
-    "lugar"
+    "zona"
    ],
    "duration": 1193,
    "ageReasons": [],
@@ -2559,7 +2559,7 @@
    "geo": [
     32.0438,
     118.7789,
-    "lugar"
+    "zona"
    ],
    "duration": 2229,
    "ageReasons": [],
@@ -2623,9 +2623,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6363,
-    -58.5021,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 353,
    "ageReasons": [],
@@ -2893,9 +2893,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    48.8535,
-    2.3484,
-    "lugar"
+    48.8589,
+    2.32,
+    "zona"
    ],
    "duration": 304,
    "ageReasons": [],
@@ -2961,9 +2961,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    34.1646,
-    -118.2908,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 272,
    "ageReasons": [],
@@ -3017,7 +3017,7 @@
    "geo": [
     22.3511,
     78.6677,
-    "provincia"
+    "pais"
    ],
    "duration": 333,
    "ageReasons": [],
@@ -3080,11 +3080,7 @@
    "doubts": "La transcripción automática escribe 'Richard' en lugar de Richter, 'Aldo brusi' por Aldo Bruschi, 'ran' por Orán y 'Talavera del esto' por Talavera del Esteco.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -31.5371,
-    -68.5252,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 775,
    "ageReasons": [],
    "slug": "terremoto-san-juan-1944",
@@ -3149,7 +3145,7 @@
    "geo": [
     13.7672,
     120.195,
-    "lugar"
+    "zona"
    ],
    "duration": 311,
    "ageReasons": [],
@@ -3420,7 +3416,7 @@
    "geo": [
     49.5738,
     10.8927,
-    "lugar"
+    "zona"
    ],
    "duration": 424,
    "ageReasons": [],
@@ -3576,7 +3572,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 645,
    "ageReasons": [],
@@ -3732,9 +3728,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 296,
    "ageReasons": [],
@@ -3804,9 +3800,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 618,
    "ageReasons": [],
@@ -3876,7 +3872,7 @@
    "geo": [
     -38.2704,
     -57.8388,
-    "lugar"
+    "zona"
    ],
    "duration": 264,
    "ageReasons": [],
@@ -3948,7 +3944,7 @@
    "geo": [
     33.1705,
     -86.2514,
-    "lugar"
+    "zona"
    ],
    "duration": 273,
    "ageReasons": [],
@@ -4285,9 +4281,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 368,
    "ageReasons": [],
@@ -4379,7 +4375,7 @@
    "geo": [
     41.6087,
     -88.2054,
-    "lugar"
+    "zona"
    ],
    "duration": 432,
    "ageReasons": [],
@@ -4423,11 +4419,7 @@
    "doubts": "",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    25.7017,
-    -99.2363,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 278,
    "ageReasons": [],
    "slug": "el-fatal-resultado-de-declararle-la-guerra-a-los-gorriones",
@@ -4490,9 +4482,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    36.7015,
-    -118.756,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 300,
    "ageReasons": [],
@@ -4577,7 +4569,7 @@
    "geo": [
     33.5131,
     36.3096,
-    "lugar"
+    "zona"
    ],
    "duration": 545,
    "ageReasons": [
@@ -4685,9 +4677,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6291,
-    -58.4635,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1009,
    "ageReasons": [],
@@ -4740,7 +4732,7 @@
    "geo": [
     -27.9515,
     -54.7517,
-    "lugar"
+    "zona"
    ],
    "duration": 359,
    "ageReasons": [],
@@ -4805,7 +4797,7 @@
    "geo": [
     -37.8142,
     144.9632,
-    "lugar"
+    "zona"
    ],
    "duration": 979,
    "ageReasons": [],
@@ -4883,7 +4875,7 @@
    "geo": [
     -34.6631,
     -58.5288,
-    "lugar"
+    "zona"
    ],
    "duration": 456,
    "ageReasons": [],
@@ -4936,7 +4928,7 @@
    "geo": [
     -37.8142,
     144.9632,
-    "lugar"
+    "zona"
    ],
    "duration": 362,
    "ageReasons": [],
@@ -5085,7 +5077,7 @@
    "geo": [
     51.6196,
     -3.9459,
-    "lugar"
+    "zona"
    ],
    "duration": 624,
    "ageReasons": [],
@@ -5250,7 +5242,7 @@
    "geo": [
     39.3261,
     -4.838,
-    "provincia"
+    "pais"
    ],
    "duration": 1668,
    "ageReasons": [],
@@ -5379,9 +5371,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1584,
    "ageReasons": [],
@@ -5797,7 +5789,7 @@
    "geo": [
     -24.7761,
     134.755,
-    "provincia"
+    "pais"
    ],
    "duration": 626,
    "ageReasons": [],
@@ -6070,9 +6062,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1210,
    "ageReasons": [],
@@ -6153,7 +6145,7 @@
    "geo": [
     -34.4571,
     -58.9142,
-    "lugar"
+    "zona"
    ],
    "duration": 627,
    "ageReasons": [
@@ -6281,7 +6273,7 @@
    "geo": [
     34.0537,
     -118.2428,
-    "lugar"
+    "zona"
    ],
    "duration": 1047,
    "ageReasons": [],
@@ -6394,7 +6386,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 709,
    "ageReasons": [],
@@ -6447,7 +6439,7 @@
    "geo": [
     42.3316,
     -83.0466,
-    "lugar"
+    "zona"
    ],
    "duration": 398,
    "ageReasons": [],
@@ -6554,7 +6546,7 @@
    "geo": [
     -24.7761,
     134.755,
-    "provincia"
+    "pais"
    ],
    "duration": 939,
    "ageReasons": [],
@@ -6683,7 +6675,7 @@
    "geo": [
     -34.5111,
     -58.4901,
-    "lugar"
+    "zona"
    ],
    "duration": 2800,
    "ageReasons": [],
@@ -6790,9 +6782,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    19.3665,
-    -99.14,
-    "lugar"
+    19.3617,
+    -99.1489,
+    "zona"
    ],
    "duration": 590,
    "ageReasons": [],
@@ -6857,7 +6849,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 467,
    "ageReasons": [],
@@ -6976,11 +6968,7 @@
    "doubts": "La transcripción automática alteró varios nombres propios: 'Julio César Cerrados' por Ferradas; 'Dante y la Curará' por Dante Lagurara; 'Arturo No 20' por Arturo Nogueira; 'Echevarren' por Echavarren; 'Vicentín' por Vizintín.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -31.5044,
-    -68.4866,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1532,
    "ageReasons": [],
    "slug": "la-tragedia-de-los-andes",
@@ -7102,9 +7090,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 1742,
    "ageReasons": [],
@@ -7246,7 +7234,7 @@
    "geo": [
     -35.5916,
     -58.0257,
-    "lugar"
+    "zona"
    ],
    "duration": 668,
    "ageReasons": [],
@@ -7322,9 +7310,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    36.7015,
-    -118.756,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 446,
    "ageReasons": [],
@@ -7375,9 +7363,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 326,
    "ageReasons": [],
@@ -7454,7 +7442,7 @@
    "geo": [
     -34.474,
     -58.5265,
-    "lugar"
+    "zona"
    ],
    "duration": 383,
    "ageReasons": [],
@@ -7501,7 +7489,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 429,
    "ageReasons": [],
@@ -7887,11 +7875,7 @@
    "doubts": "El subtitulado deformó varios nombres y los corregí: Masera/Macera = Massera; Martínez de OS = Martínez de Hoz; Perrió = Perriaux; Gracelli = Grasselli; Viñone = Bignone; Valví = Balbín; Meidor = El Messidor; Arriasu = Arriazu; Ludar = Ítalo Luder. 'Mario Alberto Quempe' es Mario Alberto Kempes, pero el video dice que 'encabezaba' la selección, cuando el DT era César Luis Menotti. El video dice que el golpe en Uruguay fue 'el mismo año', pero fue en 1973. Puede que el subtitulado haya deformado los apellidos 'Romero' y 'Metz' de los padres del nieto restituido en 2025, y también el nombre de la empresa 'Lipson Sociedad Anónima'. Para el cierre tomé las elecciones de 1983; el video sigue con el Juicio a las Juntas (1985) y los juicios actuales. El fiscal de la frase 'Señores jueces, nunca más' (Julio César Strassera) no aparece nombrado en la transcripción.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 3553,
    "ageReasons": [],
    "slug": "dictadura-militar-argentina",
@@ -8213,7 +8197,7 @@
    "geo": [
     -34.9207,
     -57.9538,
-    "lugar"
+    "zona"
    ],
    "duration": 1136,
    "ageReasons": [],
@@ -8282,7 +8266,7 @@
    "geo": [
     40.7127,
     -74.006,
-    "lugar"
+    "zona"
    ],
    "duration": 680,
    "ageReasons": [],
@@ -8357,7 +8341,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 1390,
    "ageReasons": [],
@@ -8453,7 +8437,7 @@
    "geo": [
     43.0386,
     -87.9091,
-    "lugar"
+    "zona"
    ],
    "duration": 515,
    "ageReasons": [
@@ -8537,9 +8521,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    37.864,
-    -94.38,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 1220,
    "ageReasons": [],
@@ -8634,7 +8618,7 @@
    "geo": [
     -31.3402,
     -58.0264,
-    "lugar"
+    "zona"
    ],
    "duration": 829,
    "ageReasons": [],
@@ -8759,7 +8743,7 @@
    "geo": [
     -38.5553,
     -58.7162,
-    "lugar"
+    "zona"
    ],
    "duration": 560,
    "ageReasons": [],
@@ -8888,9 +8872,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 385,
    "ageReasons": [],
@@ -8967,7 +8951,7 @@
    "geo": [
     41.8756,
     -87.6244,
-    "lugar"
+    "zona"
    ],
    "duration": 429,
    "ageReasons": [],
@@ -9059,11 +9043,7 @@
    "doubts": "El subtitulado dice el apellido de varias formas: \"Anfron\", \"Anfrun\", \"Anfon\", \"Anfruz\"; se usó Anfruns. \"Irazaba Lobo\" / \"Irazaba Irigoyen\" se transcribió como Irazábal, pero también podría ser Irarrázabal. \"Mario Neuman\" se normalizó como Neumann. El video no fecha el cierre final de la causa por falta de pruebas, ni la reapertura posterior a 2003, ni la exhumación. Hay contradicciones en la data de muerte: un informe habla de 36 a 48 horas antes del hallazgo, otro de 3 días y otro de hasta 5.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -33.4815,
-    -70.745,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1024,
    "ageReasons": [],
    "slug": "rodrigo-anfruns",
@@ -9247,7 +9227,7 @@
    "geo": [
     -72.8439,
     0.0,
-    "provincia"
+    "pais"
    ],
    "duration": 1153,
    "ageReasons": [],
@@ -9585,7 +9565,7 @@
    "geo": [
     -34.9207,
     -57.9538,
-    "lugar"
+    "zona"
    ],
    "duration": 1509,
    "ageReasons": [],
@@ -9661,9 +9641,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 591,
    "ageReasons": [],
@@ -9763,9 +9743,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.613,
-    -58.3776,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 911,
    "ageReasons": [],
@@ -9900,7 +9880,7 @@
    "geo": [
     34.0537,
     -118.2428,
-    "lugar"
+    "zona"
    ],
    "duration": 1861,
    "ageReasons": [],
@@ -10156,11 +10136,7 @@
    "doubts": "El subtitulado automático deforma varios nombres y términos: 'Fitgerald' y 'Fitgal' por Miguel Fitzgerald, 'Bernet' por Luis Vernet, 'Toucher' y 'Tcher' por Margaret Thatcher, 'Heike' y 'Heig' por Alexander Haig, 'Viñones' por Reynaldo Bignone, 'Lamidoso' por Basilio Lami Dozo, 'Tracno' por Satragno, y 'Facland' por la película Fuckland. Asimismo, en [01:01] y [02:03] transcribe '150' en lugar del año 1501/1502 respecto a Américo Vespucio.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -53.7979,
-    -67.6857,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 3453,
    "ageReasons": [],
    "slug": "islas-malvinas",
@@ -10471,7 +10447,7 @@
    "geo": [
     -34.474,
     -58.5265,
-    "lugar"
+    "zona"
    ],
    "duration": 2490,
    "ageReasons": [],
@@ -11146,7 +11122,7 @@
    "geo": [
     33.8892,
     35.5026,
-    "lugar"
+    "zona"
    ],
    "duration": 991,
    "ageReasons": [],
@@ -11205,7 +11181,7 @@
    "geo": [
     40.3972,
     -3.4896,
-    "lugar"
+    "zona"
    ],
    "duration": 509,
    "ageReasons": [],
@@ -11267,7 +11243,7 @@
    "geo": [
     46.3092,
     -79.4608,
-    "lugar"
+    "zona"
    ],
    "duration": 589,
    "ageReasons": [],
@@ -11367,9 +11343,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.8657,
-    -58.0421,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 1273,
    "ageReasons": [],
@@ -11441,7 +11417,7 @@
    "geo": [
     23.6585,
     -102.0077,
-    "provincia"
+    "pais"
    ],
    "duration": 1053,
    "ageReasons": [],
@@ -11634,9 +11610,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    37.5726,
-    -85.1551,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 313,
    "ageReasons": [],
@@ -11726,7 +11702,7 @@
    "geo": [
     19.3208,
     -99.1515,
-    "lugar"
+    "zona"
    ],
    "duration": 1466,
    "ageReasons": [],
@@ -11888,7 +11864,7 @@
    "geo": [
     4.0999,
     -72.9088,
-    "provincia"
+    "pais"
    ],
    "duration": 1398,
    "ageReasons": [],
@@ -11961,7 +11937,7 @@
    "geo": [
     5.0301,
     -74.8835,
-    "lugar"
+    "zona"
    ],
    "duration": 1095,
    "ageReasons": [],
@@ -12012,11 +11988,7 @@
    "doubts": "El subtitulado distorsiona el apellido Mazzorín en varias ocasiones ('más o jim', 'maggiorini', 'más orina'). En 03:08 dice 'un diputado la monte', nombre deformado que no permite identificar con certeza al legislador. En 03:38 el narrador dice 'ricardo alfonsín' al aludir a las decisiones del gobierno de Raúl Alfonsín.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 328,
    "ageReasons": [],
    "slug": "los-pollos-radioactivos-de-mazzorin",
@@ -12144,9 +12116,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    31.2639,
-    -98.5456,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 567,
    "ageReasons": [],
@@ -12244,7 +12216,7 @@
    "geo": [
     -34.4424,
     -59.4475,
-    "lugar"
+    "zona"
    ],
    "duration": 1313,
    "ageReasons": [],
@@ -12303,7 +12275,7 @@
    "geo": [
     -22.911,
     -43.2094,
-    "lugar"
+    "zona"
    ],
    "duration": 406,
    "ageReasons": [],
@@ -12429,7 +12401,7 @@
    "geo": [
     -31.4167,
     -64.1834,
-    "lugar"
+    "provincia"
    ],
    "duration": 3022,
    "ageReasons": [],
@@ -12608,7 +12580,7 @@
    "geo": [
     51.406,
     30.0574,
-    "lugar"
+    "zona"
    ],
    "duration": 3169,
    "ageReasons": [],
@@ -12968,7 +12940,7 @@
    "geo": [
     -34.7185,
     -58.4624,
-    "lugar"
+    "zona"
    ],
    "duration": 1235,
    "ageReasons": [],
@@ -13076,7 +13048,7 @@
    "geo": [
     39.3261,
     -4.838,
-    "provincia"
+    "pais"
    ],
    "duration": 700,
    "ageReasons": [],
@@ -13231,7 +13203,7 @@
    "geo": [
     -33.1238,
     -64.349,
-    "lugar"
+    "zona"
    ],
    "duration": 667,
    "ageReasons": [],
@@ -13362,7 +13334,7 @@
    "geo": [
     36.4268,
     -5.1468,
-    "lugar"
+    "zona"
    ],
    "duration": 1000,
    "ageReasons": [],
@@ -13579,7 +13551,7 @@
    "geo": [
     49.4414,
     7.6012,
-    "lugar"
+    "zona"
    ],
    "duration": 953,
    "ageReasons": [],
@@ -13798,9 +13770,9 @@
    "reviewed": false,
    "ageRestricted": true,
    "geo": [
-    -34.6785,
-    -58.5624,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 1215,
    "ageReasons": [
@@ -13935,7 +13907,7 @@
    "geo": [
     24.7979,
     -107.3934,
-    "lugar"
+    "zona"
    ],
    "duration": 1344,
    "ageReasons": [],
@@ -14124,7 +14096,7 @@
    "geo": [
     23.6585,
     -102.0077,
-    "provincia"
+    "pais"
    ],
    "duration": 1974,
    "ageReasons": [],
@@ -14290,9 +14262,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    20.8052,
-    -99.8837,
-    "lugar"
+    23.6585,
+    -102.0077,
+    "pais"
    ],
    "duration": 730,
    "ageReasons": [],
@@ -14437,7 +14409,7 @@
    "geo": [
     34.0697,
     -118.3963,
-    "lugar"
+    "zona"
    ],
    "duration": 1398,
    "ageReasons": [],
@@ -14512,9 +14484,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -33.3021,
-    -66.337,
-    "lugar"
+    -33.8986,
+    -66.0614,
+    "provincia"
    ],
    "duration": 625,
    "ageReasons": [],
@@ -14640,7 +14612,7 @@
    "geo": [
     -24.7761,
     134.755,
-    "provincia"
+    "pais"
    ],
    "duration": 1087,
    "ageReasons": [],
@@ -14754,7 +14726,7 @@
    "geo": [
     -38.377,
     -60.2756,
-    "lugar"
+    "zona"
    ],
    "duration": 816,
    "ageReasons": [],
@@ -14986,7 +14958,7 @@
    "geo": [
     -34.601,
     -58.5155,
-    "lugar"
+    "zona"
    ],
    "duration": 1016,
    "ageReasons": [],
@@ -15213,7 +15185,7 @@
    "geo": [
     38.6388,
     -5.5388,
-    "lugar"
+    "zona"
    ],
    "duration": 1405,
    "ageReasons": [],
@@ -15359,11 +15331,7 @@
    "doubts": "",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -28.4689,
-    -65.7791,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1658,
    "ageReasons": [],
    "slug": "maria-soledad-morales-y-los-hijos-del-poder",
@@ -15419,11 +15387,7 @@
    "doubts": "En el subtitulado automático, el nombre real de Thomas Quick figura deformado como 'tours ragnar ber walt' (Sture Ragnar Bergwall), y la víctima infantil Johan Asplund figura erróneamente como 'johan apuntó'.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    63.8202,
-    20.3147,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 433,
    "ageReasons": [],
    "slug": "thomas-quick-el-asesino-que-nunca-asesino",
@@ -15486,9 +15450,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    20.587,
-    -100.4125,
-    "lugar"
+    23.6585,
+    -102.0077,
+    "pais"
    ],
    "duration": 570,
    "ageReasons": [],
@@ -15609,7 +15573,7 @@
    "geo": [
     -37.1099,
     -56.8539,
-    "lugar"
+    "zona"
    ],
    "duration": 660,
    "ageReasons": [],
@@ -15699,7 +15663,7 @@
    "geo": [
     -37.9976,
     -57.5482,
-    "lugar"
+    "zona"
    ],
    "duration": 586,
    "ageReasons": [],
@@ -15969,7 +15933,7 @@
    "geo": [
     -23.6464,
     -70.398,
-    "lugar"
+    "zona"
    ],
    "duration": 1117,
    "ageReasons": [],
@@ -16071,7 +16035,7 @@
    "geo": [
     -26.8304,
     -65.2038,
-    "lugar"
+    "zona"
    ],
    "duration": 853,
    "ageReasons": [
@@ -16203,9 +16167,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 992,
    "ageReasons": [],
@@ -16303,7 +16267,7 @@
    "geo": [
     -34.8856,
     -56.0581,
-    "lugar"
+    "zona"
    ],
    "duration": 1125,
    "ageReasons": [],
@@ -16354,9 +16318,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 466,
    "ageReasons": [],
@@ -16590,7 +16554,7 @@
    "geo": [
     43.8571,
     18.4126,
-    "lugar"
+    "zona"
    ],
    "duration": 1823,
    "ageReasons": [],
@@ -16781,7 +16745,7 @@
    "geo": [
     23.6585,
     -102.0077,
-    "provincia"
+    "pais"
    ],
    "duration": 1644,
    "ageReasons": [],
@@ -16868,7 +16832,7 @@
    "geo": [
     34.0537,
     -118.2428,
-    "lugar"
+    "zona"
    ],
    "duration": 414,
    "ageReasons": [],
@@ -17296,7 +17260,7 @@
    "geo": [
     -10.3333,
     -53.2,
-    "provincia"
+    "pais"
    ],
    "duration": 2108,
    "ageReasons": [],
@@ -17379,7 +17343,7 @@
    "geo": [
     40.7127,
     -74.006,
-    "lugar"
+    "zona"
    ],
    "duration": 497,
    "ageReasons": [],
@@ -17467,7 +17431,7 @@
    "geo": [
     54.7024,
     -3.2766,
-    "provincia"
+    "pais"
    ],
    "duration": 456,
    "ageReasons": [],
@@ -17636,7 +17600,7 @@
    "geo": [
     -34.9207,
     -57.9538,
-    "lugar"
+    "zona"
    ],
    "duration": 2155,
    "ageReasons": [],
@@ -17917,7 +17881,7 @@
    "geo": [
     42.1822,
     2.489,
-    "lugar"
+    "zona"
    ],
    "duration": 1726,
    "ageReasons": [],
@@ -18023,9 +17987,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.5825,
-    -58.3991,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 938,
    "ageReasons": [],
@@ -18145,7 +18109,7 @@
    "geo": [
     -32.9594,
     -60.6617,
-    "lugar"
+    "zona"
    ],
    "duration": 822,
    "ageReasons": [],
@@ -18197,9 +18161,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -25.28,
-    -57.6344,
-    "lugar"
+    -23.3166,
+    -58.1693,
+    "pais"
    ],
    "duration": 259,
    "ageReasons": [],
@@ -18301,7 +18265,7 @@
    "geo": [
     -36.9952,
     -57.1369,
-    "lugar"
+    "zona"
    ],
    "duration": 1024,
    "ageReasons": [],
@@ -18438,7 +18402,7 @@
    "geo": [
     19.0974,
     -70.3028,
-    "provincia"
+    "pais"
    ],
    "duration": 781,
    "ageReasons": [],
@@ -18721,11 +18685,7 @@
    "doubts": "El subtitulado automático transcribió el nombre de la oficial asesinada como «michelle case western», en referencia a Michèle Kiesewetter.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    50.0707,
-    8.252,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 438,
    "ageReasons": [],
    "slug": "mismo-adn-en-mas-de-40-crimenes",
@@ -18817,7 +18777,7 @@
    "geo": [
     38.7509,
     -77.4753,
-    "lugar"
+    "zona"
    ],
    "duration": 837,
    "ageReasons": [
@@ -18968,7 +18928,7 @@
    "geo": [
     -34.9207,
     -57.9538,
-    "lugar"
+    "zona"
    ],
    "duration": 1323,
    "ageReasons": [],
@@ -19021,7 +18981,7 @@
    "geo": [
     30.8426,
     -87.9954,
-    "lugar"
+    "zona"
    ],
    "duration": 262,
    "ageReasons": [
@@ -19154,7 +19114,7 @@
    "geo": [
     -34.6648,
     -58.3628,
-    "lugar"
+    "zona"
    ],
    "duration": 398,
    "ageReasons": [],
@@ -19231,7 +19191,7 @@
    "geo": [
     -27.8031,
     -64.2922,
-    "lugar"
+    "zona"
    ],
    "duration": 291,
    "ageReasons": [],
@@ -19365,11 +19325,7 @@
    "doubts": "El subtítulo automático deforma nombres propios, transcribiendo 'de la rruga' por de la Rúa, 'Miguel Ángel grada' por Miguel Granda y omite detalles ortográficos corregidos en el texto.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -27.7877,
-    -64.2595,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1954,
    "ageReasons": [],
    "slug": "el-estallido",
@@ -19631,7 +19587,7 @@
    "geo": [
     -34.6984,
     -58.3146,
-    "lugar"
+    "zona"
    ],
    "duration": 554,
    "ageReasons": [],
@@ -19736,9 +19692,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6291,
-    -58.4635,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1422,
    "ageReasons": [],
@@ -19962,7 +19918,7 @@
    "geo": [
     -1.9534,
     30.114,
-    "lugar"
+    "zona"
    ],
    "duration": 2176,
    "ageReasons": [],
@@ -20045,7 +20001,7 @@
    "geo": [
     35.146,
     -90.0518,
-    "lugar"
+    "zona"
    ],
    "duration": 496,
    "ageReasons": [],
@@ -20157,9 +20113,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 973,
    "ageReasons": [],
@@ -20420,9 +20376,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -31.6475,
-    -60.6429,
-    "lugar"
+    -30.3155,
+    -61.1645,
+    "provincia"
    ],
    "duration": 473,
    "ageReasons": [],
@@ -20479,9 +20435,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 1163,
    "ageReasons": [],
@@ -20568,7 +20524,7 @@
    "geo": [
     7.7757,
     -72.2214,
-    "lugar"
+    "zona"
    ],
    "duration": 1363,
    "ageReasons": [],
@@ -20629,7 +20585,7 @@
    "geo": [
     -33.3277,
     -60.2166,
-    "lugar"
+    "zona"
    ],
    "duration": 972,
    "ageReasons": [
@@ -20799,7 +20755,7 @@
    "geo": [
     -33.3277,
     -60.2166,
-    "lugar"
+    "zona"
    ],
    "duration": 883,
    "ageReasons": [],
@@ -21070,7 +21026,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 3028,
    "ageReasons": [],
@@ -21295,7 +21251,7 @@
    "geo": [
     23.6585,
     -102.0077,
-    "provincia"
+    "pais"
    ],
    "duration": 1532,
    "ageReasons": [],
@@ -21445,7 +21401,7 @@
    "geo": [
     -32.1768,
     -64.113,
-    "lugar"
+    "zona"
    ],
    "duration": 1311,
    "ageReasons": [],
@@ -21564,7 +21520,7 @@
    "geo": [
     33.0137,
     -96.6925,
-    "lugar"
+    "zona"
    ],
    "duration": 1920,
    "ageReasons": [],
@@ -21617,7 +21573,7 @@
    "geo": [
     -34.6017,
     -58.3759,
-    "lugar"
+    "zona"
    ],
    "duration": 423,
    "ageReasons": [],
@@ -21968,7 +21924,7 @@
    "geo": [
     -25.3455,
     -57.6261,
-    "lugar"
+    "zona"
    ],
    "duration": 1079,
    "ageReasons": [],
@@ -22525,7 +22481,7 @@
    "geo": [
     -32.5968,
     -69.3384,
-    "lugar"
+    "zona"
    ],
    "duration": 1409,
    "ageReasons": [],
@@ -22644,9 +22600,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 1640,
    "ageReasons": [],
@@ -22889,7 +22845,7 @@
    "geo": [
     41.3284,
     19.818,
-    "lugar"
+    "zona"
    ],
    "duration": 1715,
    "ageReasons": [],
@@ -23078,7 +23034,7 @@
    "geo": [
     -37.1099,
     -56.8539,
-    "lugar"
+    "zona"
    ],
    "duration": 2707,
    "ageReasons": [],
@@ -23125,7 +23081,7 @@
    "geo": [
     51.5074,
     -0.1278,
-    "lugar"
+    "zona"
    ],
    "duration": 326,
    "ageReasons": [],
@@ -23275,7 +23231,7 @@
    "geo": [
     29.4246,
     -98.4951,
-    "lugar"
+    "zona"
    ],
    "duration": 901,
    "ageReasons": [],
@@ -23422,11 +23378,7 @@
    "doubts": "El subtítulo transcribe fonéticamente el apellido de la docente Patricia Mabel como 'hándal de' (su apellido real es Hándula). El apellido del comisario Trentini aparece desfigurado como '30 y', 'trending' y '31 y'.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -34.6246,
-    -68.3534,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 783,
    "ageReasons": [],
    "slug": "sebastian-bordon",
@@ -23710,7 +23662,7 @@
    "geo": [
     56.4606,
     -2.9702,
-    "lugar"
+    "zona"
    ],
    "duration": 2334,
    "ageReasons": [],
@@ -23812,7 +23764,7 @@
    "geo": [
     -38.9313,
     -67.9906,
-    "lugar"
+    "zona"
    ],
    "duration": 1247,
    "ageReasons": [],
@@ -24079,7 +24031,7 @@
    "geo": [
     19.3208,
     -99.1515,
-    "lugar"
+    "zona"
    ],
    "duration": 1790,
    "ageReasons": [],
@@ -24147,7 +24099,7 @@
    "geo": [
     48.3189,
     16.6429,
-    "lugar"
+    "zona"
    ],
    "duration": 706,
    "ageReasons": [],
@@ -24242,7 +24194,7 @@
    "geo": [
     -33.3277,
     -60.2166,
-    "lugar"
+    "zona"
    ],
    "duration": 631,
    "ageReasons": [],
@@ -24377,11 +24329,7 @@
    "doubts": "La jueza de garantías mencionada en 19:57 aparece en el subtitulado como 'Ada Unino', pero su nombre correcto es Ada Zunino. En 15:22 el narrador dice 'mayo de 2025' al hablar del presente del video, probablemente un error de dicción por mayo de 2024.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -24.7893,
-    -65.4103,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1290,
    "ageReasons": [],
    "slug": "los-hermanos-leguina-y-marcelo-torrico",
@@ -24500,7 +24448,7 @@
    "geo": [
     -26.7165,
     -54.8135,
-    "lugar"
+    "zona"
    ],
    "duration": 691,
    "ageReasons": [],
@@ -24776,7 +24724,7 @@
    "geo": [
     44.5326,
     0.7681,
-    "lugar"
+    "zona"
    ],
    "duration": 1072,
    "ageReasons": [],
@@ -24890,7 +24838,7 @@
    "geo": [
     -35.0806,
     -57.5177,
-    "lugar"
+    "zona"
    ],
    "duration": 878,
    "ageReasons": [],
@@ -25004,7 +24952,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 754,
    "ageReasons": [],
@@ -25469,7 +25417,7 @@
    "geo": [
     -33.4985,
     -60.0648,
-    "lugar"
+    "zona"
    ],
    "duration": 983,
    "ageReasons": [],
@@ -25555,9 +25503,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 877,
    "ageReasons": [],
@@ -25662,7 +25610,7 @@
    "geo": [
     37.8045,
     -122.2714,
-    "lugar"
+    "zona"
    ],
    "duration": 1888,
    "ageReasons": [],
@@ -25746,7 +25694,7 @@
    "geo": [
     39.3261,
     -4.838,
-    "provincia"
+    "pais"
    ],
    "duration": 1129,
    "ageReasons": [],
@@ -25799,7 +25747,7 @@
    "geo": [
     -31.874,
     -62.7161,
-    "lugar"
+    "zona"
    ],
    "duration": 329,
    "ageReasons": [],
@@ -25889,7 +25837,7 @@
    "geo": [
     -34.2617,
     -62.7111,
-    "lugar"
+    "zona"
    ],
    "duration": 838,
    "ageReasons": [],
@@ -25968,7 +25916,7 @@
    "geo": [
     41.2815,
     -73.4982,
-    "lugar"
+    "zona"
    ],
    "duration": 297,
    "ageReasons": [],
@@ -26238,8 +26186,8 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6671,
-    -58.3421,
+    -34.6628,
+    -58.3458,
     "lugar"
    ],
    "duration": 2486,
@@ -26366,7 +26314,7 @@
    "geo": [
     -38.2704,
     -57.8388,
-    "lugar"
+    "zona"
    ],
    "duration": 903,
    "ageReasons": [],
@@ -26478,7 +26426,7 @@
    "geo": [
     -27.3665,
     -55.8943,
-    "lugar"
+    "zona"
    ],
    "duration": 1052,
    "ageReasons": [],
@@ -26871,9 +26819,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    40.7119,
-    -74.0125,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 4703,
    "ageReasons": [],
@@ -26973,9 +26921,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.613,
-    -58.3776,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1416,
    "ageReasons": [],
@@ -27069,9 +27017,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6385,
-    -58.4063,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1229,
    "ageReasons": [],
@@ -27166,7 +27114,7 @@
    "geo": [
     -34.5874,
     -58.3916,
-    "lugar"
+    "zona"
    ],
    "duration": 688,
    "ageReasons": [],
@@ -27611,9 +27559,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6324,
-    -58.4809,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1270,
    "ageReasons": [],
@@ -27696,7 +27644,7 @@
    "geo": [
     -6.87,
     -75.0459,
-    "provincia"
+    "pais"
    ],
    "duration": 1366,
    "ageReasons": [],
@@ -27828,7 +27776,7 @@
    "geo": [
     -31.4167,
     -64.1834,
-    "lugar"
+    "provincia"
    ],
    "duration": 1435,
    "ageReasons": [],
@@ -27902,11 +27850,7 @@
    "doubts": "La transcripción automática deforma varios topónimos rurales bonaerenses y pampeanos (por ejemplo 'la ubu' en 01:33, probablemente Uriburu; 'la troca' en 01:33; o 'dos reis' en 15:26, probablemente Coronel Dorrego).",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1113,
    "ageReasons": [],
    "slug": "vacas-mutiladas",
@@ -28019,7 +27963,7 @@
    "geo": [
     -26.8304,
     -65.2038,
-    "lugar"
+    "zona"
    ],
    "duration": 1998,
    "ageReasons": [],
@@ -28310,9 +28254,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.8332,
-    -58.4961,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 892,
    "ageReasons": [],
@@ -28395,7 +28339,7 @@
    "geo": [
     -6.87,
     -75.0459,
-    "provincia"
+    "pais"
    ],
    "duration": 1257,
    "ageReasons": [],
@@ -28500,7 +28444,7 @@
    "geo": [
     -34.6241,
     -58.4024,
-    "lugar"
+    "zona"
    ],
    "duration": 1062,
    "ageReasons": [],
@@ -28674,7 +28618,7 @@
    "geo": [
     -34.5933,
     -58.6378,
-    "lugar"
+    "zona"
    ],
    "duration": 1684,
    "ageReasons": [],
@@ -28824,7 +28768,7 @@
    "geo": [
     -34.6708,
     -58.356,
-    "lugar"
+    "zona"
    ],
    "duration": 1165,
    "ageReasons": [],
@@ -28924,9 +28868,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.4381,
-    -58.9341,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 1041,
    "ageReasons": [],
@@ -28963,11 +28907,7 @@
    "doubts": "El video no precisa el mes exacto del lanzamiento en 2003 ni de la cancelación a los ocho meses, por lo que el cierre podría haber ocurrido a fines de 2003 o principios de 2004.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 347,
    "ageReasons": [],
    "slug": "una-gaseosa-sabor-mate-el-peor-error-de-coca-cola",
@@ -29066,9 +29006,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.4685,
-    -58.5106,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 1394,
    "ageReasons": [],
@@ -29200,7 +29140,7 @@
    "geo": [
     -27.6977,
     -64.2882,
-    "lugar"
+    "zona"
    ],
    "duration": 1310,
    "ageReasons": [],
@@ -29320,11 +29260,7 @@
    "doubts": "El subtítulo transcribe al juez Antonio Llermanos erróneamente como «antonio de hermanos». Al abogado defensor de Vargas lo transcribe como «miguel agradas», nombre posiblemente deformado por el audio.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -24.2689,
-    -65.2209,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1275,
    "ageReasons": [],
    "slug": "caso-romina-tejerina",
@@ -29576,9 +29512,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -31.6475,
-    -60.6429,
-    "lugar"
+    -30.3155,
+    -61.1645,
+    "provincia"
    ],
    "duration": 1180,
    "ageReasons": [],
@@ -29841,7 +29777,7 @@
    "geo": [
     -34.6126,
     -68.3305,
-    "lugar"
+    "zona"
    ],
    "duration": 836,
    "ageReasons": [],
@@ -30144,7 +30080,7 @@
    "geo": [
     40.4168,
     -3.7035,
-    "lugar"
+    "zona"
    ],
    "duration": 1818,
    "ageReasons": [],
@@ -30275,7 +30211,7 @@
    "geo": [
     -34.6397,
     -58.7898,
-    "lugar"
+    "zona"
    ],
    "duration": 891,
    "ageReasons": [],
@@ -30364,7 +30300,7 @@
    "geo": [
     -31.7815,
     -60.4375,
-    "lugar"
+    "zona"
    ],
    "duration": 942,
    "ageReasons": [],
@@ -30434,7 +30370,7 @@
    "geo": [
     -23.3166,
     -58.1693,
-    "provincia"
+    "pais"
    ],
    "duration": 890,
    "ageReasons": [],
@@ -30566,7 +30502,7 @@
    "geo": [
     -27.269,
     -58.2428,
-    "lugar"
+    "zona"
    ],
    "duration": 722,
    "ageReasons": [],
@@ -30749,7 +30685,7 @@
    "geo": [
     -34.6526,
     -58.4147,
-    "lugar"
+    "zona"
    ],
    "duration": 428,
    "ageReasons": [],
@@ -30971,7 +30907,7 @@
    "geo": [
     -3.7932,
     -38.528,
-    "lugar"
+    "zona"
    ],
    "duration": 1037,
    "ageReasons": [],
@@ -31073,7 +31009,7 @@
    "geo": [
     19.3208,
     -99.1515,
-    "lugar"
+    "zona"
    ],
    "duration": 885,
    "ageReasons": [],
@@ -31338,9 +31274,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -7.8683,
-    -46.2132,
-    "lugar"
+    -10.3333,
+    -53.2,
+    "pais"
    ],
    "duration": 1150,
    "ageReasons": [],
@@ -31682,7 +31618,7 @@
    "geo": [
     -26.8304,
     -65.2038,
-    "lugar"
+    "zona"
    ],
    "duration": 1119,
    "ageReasons": [],
@@ -31784,7 +31720,7 @@
    "geo": [
     -34.9207,
     -57.9538,
-    "lugar"
+    "zona"
    ],
    "duration": 867,
    "ageReasons": [],
@@ -31861,7 +31797,7 @@
    "geo": [
     -29.1836,
     -58.08,
-    "lugar"
+    "zona"
    ],
    "duration": 458,
    "ageReasons": [],
@@ -31969,7 +31905,7 @@
    "geo": [
     -33.1238,
     -64.349,
-    "lugar"
+    "zona"
    ],
    "duration": 863,
    "ageReasons": [],
@@ -32082,7 +32018,7 @@
    "geo": [
     -34.4705,
     -58.7587,
-    "lugar"
+    "zona"
    ],
    "duration": 434,
    "ageReasons": [],
@@ -32172,7 +32108,7 @@
    "geo": [
     -33.1504,
     -59.3107,
-    "lugar"
+    "zona"
    ],
    "duration": 973,
    "ageReasons": [],
@@ -32255,7 +32191,7 @@
    "geo": [
     -34.5258,
     -58.4749,
-    "lugar"
+    "zona"
    ],
    "duration": 1015,
    "ageReasons": [],
@@ -32327,7 +32263,7 @@
    "geo": [
     42.7287,
     -0.8824,
-    "lugar"
+    "zona"
    ],
    "duration": 1091,
    "ageReasons": [],
@@ -32436,7 +32372,7 @@
    "geo": [
     26.1908,
     -97.6961,
-    "lugar"
+    "zona"
    ],
    "duration": 1086,
    "ageReasons": [],
@@ -32598,7 +32534,7 @@
    "geo": [
     -34.5778,
     -58.4009,
-    "lugar"
+    "zona"
    ],
    "duration": 511,
    "ageReasons": [],
@@ -32666,11 +32602,7 @@
    "doubts": "La transcripción no indica la localidad exacta donde ocurrieron los hechos ni permite determinar cuál de los dos hijos sobrevivió. Los nombres de los hijos podrían tener apellidos distintos, que no se mencionan.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    50.0762,
-    14.4184,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 316,
    "ageReasons": [],
    "slug": "la-huerfana",
@@ -32985,7 +32917,7 @@
    "geo": [
     19.4443,
     -99.143,
-    "lugar"
+    "zona"
    ],
    "duration": 1453,
    "ageReasons": [],
@@ -33258,7 +33190,7 @@
    "geo": [
     -36.6034,
     -61.7477,
-    "lugar"
+    "zona"
    ],
    "duration": 493,
    "ageReasons": [],
@@ -33528,7 +33460,7 @@
    "geo": [
     -23.6534,
     -46.5279,
-    "lugar"
+    "zona"
    ],
    "duration": 874,
    "ageReasons": [],
@@ -33643,7 +33575,7 @@
    "geo": [
     41.0534,
     -73.5387,
-    "lugar"
+    "zona"
    ],
    "duration": 1260,
    "ageReasons": [],
@@ -33721,7 +33653,7 @@
    "geo": [
     -34.8978,
     -56.1287,
-    "lugar"
+    "zona"
    ],
    "duration": 595,
    "ageReasons": [],
@@ -33829,7 +33761,7 @@
    "geo": [
     -34.8525,
     -56.1892,
-    "lugar"
+    "zona"
    ],
    "duration": 1361,
    "ageReasons": [],
@@ -33983,7 +33915,7 @@
    "geo": [
     54.2721,
     -8.4751,
-    "lugar"
+    "zona"
    ],
    "duration": 519,
    "ageReasons": [],
@@ -34132,7 +34064,7 @@
    "geo": [
     -37.9976,
     -57.5482,
-    "lugar"
+    "zona"
    ],
    "duration": 1235,
    "ageReasons": [
@@ -34281,7 +34213,7 @@
    "geo": [
     23.6585,
     -102.0077,
-    "provincia"
+    "pais"
    ],
    "duration": 1480,
    "ageReasons": [],
@@ -34392,9 +34324,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.4093,
-    -58.6846,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 827,
    "ageReasons": [],
@@ -34589,9 +34521,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6222,
-    -55.9904,
-    "lugar"
+    -32.8756,
+    -56.0202,
+    "pais"
    ],
    "duration": 881,
    "ageReasons": [],
@@ -34691,9 +34623,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.613,
-    -58.3776,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 738,
    "ageReasons": [],
@@ -34883,7 +34815,7 @@
    "geo": [
     -15.5946,
     -72.0488,
-    "lugar"
+    "zona"
    ],
    "duration": 1334,
    "ageReasons": [],
@@ -34999,7 +34931,7 @@
    "geo": [
     61.1529,
     8.7877,
-    "provincia"
+    "pais"
    ],
    "duration": 1413,
    "ageReasons": [],
@@ -35523,7 +35455,7 @@
    "geo": [
     -34.6208,
     -58.6384,
-    "lugar"
+    "zona"
    ],
    "duration": 1707,
    "ageReasons": [],
@@ -35606,7 +35538,7 @@
    "geo": [
     -34.8193,
     -58.4664,
-    "lugar"
+    "zona"
    ],
    "duration": 1021,
    "ageReasons": [],
@@ -35732,7 +35664,7 @@
    "geo": [
     -34.9113,
     -57.9691,
-    "lugar"
+    "zona"
    ],
    "duration": 1136,
    "ageReasons": [],
@@ -35881,7 +35813,7 @@
    "geo": [
     -26.8708,
     -60.215,
-    "lugar"
+    "zona"
    ],
    "duration": 1062,
    "ageReasons": [],
@@ -35919,9 +35851,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.5122,
-    -58.5248,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 373,
    "ageReasons": [],
@@ -36020,9 +35952,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -31.3587,
-    -64.246,
-    "lugar"
+    -31.4167,
+    -64.1834,
+    "provincia"
    ],
    "duration": 683,
    "ageReasons": [],
@@ -36224,7 +36156,7 @@
    "geo": [
     -34.9059,
     -56.1913,
-    "lugar"
+    "zona"
    ],
    "duration": 848,
    "ageReasons": [],
@@ -36307,7 +36239,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 1518,
    "ageReasons": [],
@@ -36486,7 +36418,7 @@
    "geo": [
     -37.4586,
     -61.9329,
-    "lugar"
+    "zona"
    ],
    "duration": 1795,
    "ageReasons": [],
@@ -36587,7 +36519,7 @@
    "geo": [
     -34.9207,
     -57.9538,
-    "lugar"
+    "zona"
    ],
    "duration": 1527,
    "ageReasons": [],
@@ -36749,7 +36681,7 @@
    "geo": [
     -34.5803,
     -58.4245,
-    "lugar"
+    "zona"
    ],
    "duration": 1772,
    "ageReasons": [],
@@ -36836,9 +36768,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -24.8715,
-    -65.5672,
-    "lugar"
+    -30.3155,
+    -61.1645,
+    "provincia"
    ],
    "duration": 861,
    "ageReasons": [],
@@ -36909,7 +36841,7 @@
    "geo": [
     -34.4982,
     -58.487,
-    "lugar"
+    "zona"
    ],
    "duration": 1215,
    "ageReasons": [],
@@ -37008,7 +36940,7 @@
    "geo": [
     -31.4167,
     -64.1834,
-    "lugar"
+    "provincia"
    ],
    "duration": 1207,
    "ageReasons": [],
@@ -37229,7 +37161,7 @@
    "geo": [
     18.3466,
     -99.5377,
-    "lugar"
+    "zona"
    ],
    "duration": 1554,
    "ageReasons": [],
@@ -37343,7 +37275,7 @@
    "geo": [
     -32.8756,
     -56.0202,
-    "provincia"
+    "pais"
    ],
    "duration": 1309,
    "ageReasons": [],
@@ -37776,7 +37708,7 @@
    "geo": [
     -34.8635,
     -56.1802,
-    "lugar"
+    "zona"
    ],
    "duration": 827,
    "ageReasons": [],
@@ -37841,7 +37773,7 @@
    "geo": [
     -34.9087,
     -54.9583,
-    "lugar"
+    "zona"
    ],
    "duration": 971,
    "ageReasons": [],
@@ -37949,7 +37881,7 @@
    "geo": [
     -34.9059,
     -56.1913,
-    "lugar"
+    "zona"
    ],
    "duration": 1739,
    "ageReasons": [],
@@ -38283,9 +38215,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.4746,
-    -58.8683,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 1543,
    "ageReasons": [],
@@ -38385,7 +38317,7 @@
    "geo": [
     -34.4571,
     -58.9142,
-    "lugar"
+    "zona"
    ],
    "duration": 961,
    "ageReasons": [],
@@ -38479,7 +38411,7 @@
    "geo": [
     32.7157,
     -117.1638,
-    "lugar"
+    "zona"
    ],
    "duration": 1442,
    "ageReasons": [],
@@ -38549,9 +38481,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    48.8535,
-    2.3484,
-    "lugar"
+    48.8589,
+    2.32,
+    "zona"
    ],
    "duration": 799,
    "ageReasons": [],
@@ -38695,7 +38627,7 @@
    "geo": [
     -36.0218,
     -60.0145,
-    "lugar"
+    "zona"
    ],
    "duration": 1783,
    "ageReasons": [],
@@ -39048,7 +38980,7 @@
    "geo": [
     -27.6447,
     -62.4174,
-    "lugar"
+    "zona"
    ],
    "duration": 1142,
    "ageReasons": [],
@@ -39231,7 +39163,7 @@
    "geo": [
     4.0999,
     -72.9088,
-    "provincia"
+    "pais"
    ],
    "duration": 1960,
    "ageReasons": [],
@@ -39700,7 +39632,7 @@
    "geo": [
     23.6585,
     -102.0077,
-    "provincia"
+    "pais"
    ],
    "duration": 936,
    "ageReasons": [],
@@ -39941,7 +39873,7 @@
    "geo": [
     -22.911,
     -43.2094,
-    "lugar"
+    "zona"
    ],
    "duration": 2180,
    "ageReasons": [],
@@ -40056,7 +39988,7 @@
    "geo": [
     -33.1504,
     -59.3107,
-    "lugar"
+    "zona"
    ],
    "duration": 1349,
    "ageReasons": [],
@@ -40128,7 +40060,7 @@
    "geo": [
     1.1466,
     -76.6482,
-    "lugar"
+    "zona"
    ],
    "duration": 999,
    "ageReasons": [],
@@ -40187,7 +40119,7 @@
    "geo": [
     -32.675,
     -64.9889,
-    "lugar"
+    "zona"
    ],
    "duration": 357,
    "ageReasons": [],
@@ -40282,7 +40214,7 @@
    "geo": [
     -34.7573,
     -58.4027,
-    "lugar"
+    "zona"
    ],
    "duration": 989,
    "ageReasons": [],
@@ -40370,9 +40302,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.3975,
-    -58.7083,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 1989,
    "ageReasons": [],
@@ -40431,7 +40363,7 @@
    "geo": [
     -31.4167,
     -64.1834,
-    "lugar"
+    "provincia"
    ],
    "duration": 426,
    "ageReasons": [
@@ -40546,7 +40478,7 @@
    "geo": [
     -33.0079,
     -58.511,
-    "lugar"
+    "zona"
    ],
    "duration": 1210,
    "ageReasons": [
@@ -40827,7 +40759,7 @@
    "geo": [
     -25.28,
     -57.6344,
-    "lugar"
+    "zona"
    ],
    "duration": 2436,
    "ageReasons": [],
@@ -41158,7 +41090,7 @@
    "geo": [
     -32.9001,
     -68.7875,
-    "lugar"
+    "zona"
    ],
    "duration": 966,
    "ageReasons": [],
@@ -41276,9 +41208,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6206,
-    -58.4414,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1365,
    "ageReasons": [],
@@ -41433,7 +41365,7 @@
    "geo": [
     -35.441,
     -58.8035,
-    "lugar"
+    "zona"
    ],
    "duration": 1357,
    "ageReasons": [],
@@ -41510,7 +41442,7 @@
    "geo": [
     -33.4849,
     -60.0045,
-    "lugar"
+    "zona"
    ],
    "duration": 1068,
    "ageReasons": [],
@@ -41555,9 +41487,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -25.003,
-    -61.0991,
-    "lugar"
+    -26.383,
+    -60.8816,
+    "provincia"
    ],
    "duration": 415,
    "ageReasons": [],
@@ -41665,7 +41597,7 @@
    "geo": [
     -34.4472,
     -58.5702,
-    "lugar"
+    "zona"
    ],
    "duration": 810,
    "ageReasons": [],
@@ -41703,9 +41635,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    35.8971,
-    -98.4226,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 363,
    "ageReasons": [],
@@ -41799,9 +41731,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -1.2043,
-    -47.1584,
-    "lugar"
+    -10.3333,
+    -53.2,
+    "pais"
    ],
    "duration": 1197,
    "ageReasons": [],
@@ -42014,7 +41946,7 @@
    "geo": [
     33.8751,
     35.8434,
-    "provincia"
+    "pais"
    ],
    "duration": 1445,
    "ageReasons": [],
@@ -42125,9 +42057,9 @@
    "reviewed": false,
    "ageRestricted": true,
    "geo": [
-    -34.4746,
-    -58.8683,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 1170,
    "ageReasons": [
@@ -42243,7 +42175,7 @@
    "geo": [
     19.7753,
     96.1033,
-    "lugar"
+    "zona"
    ],
    "duration": 1792,
    "ageReasons": [],
@@ -42726,7 +42658,7 @@
    "geo": [
     -31.3399,
     -64.217,
-    "lugar"
+    "zona"
    ],
    "duration": 1046,
    "ageReasons": [],
@@ -42805,11 +42737,7 @@
    "doubts": "Al principio el video dice \"hace 3 años\" y al final \"hace apenas 4 años\". El apellido del compositor probablemente es Borovyk (Taras Borovok en el subtitulado). \"Gueldesic\" se interpretó como Guelendzhik, el balneario ruso sobre el Mar Negro. El apellido \"Ariel Acho\" puede estar deformado por el subtitulado. No se nombra al ministro de Defensa ruso que creó el centro Rubicón (sería Andréi Beloúsov) ni al primer ministro ucraniano. La fecha del 17 de agosto de 2026 para el ataque del enjambre con IA sale tal cual del video. No hay fecha para el ataque en Guelendzhik.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    50.4506,
-    30.5289,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1573,
    "ageReasons": [],
    "slug": "drones",
@@ -43030,7 +42958,7 @@
    "geo": [
     -34.5258,
     -58.4749,
-    "lugar"
+    "zona"
    ],
    "duration": 1092,
    "ageReasons": [],
@@ -43186,7 +43114,7 @@
    "geo": [
     -27.6049,
     -59.1932,
-    "lugar"
+    "zona"
    ],
    "duration": 1667,
    "ageReasons": [],
@@ -43353,7 +43281,7 @@
    "geo": [
     -33.6758,
     -59.6627,
-    "lugar"
+    "zona"
    ],
    "duration": 1489,
    "ageReasons": [],
@@ -43437,7 +43365,7 @@
    "geo": [
     -34.5874,
     -58.3916,
-    "lugar"
+    "zona"
    ],
    "duration": 1345,
    "ageReasons": [],
@@ -43629,7 +43557,7 @@
    "geo": [
     -28.8408,
     -58.8301,
-    "lugar"
+    "zona"
    ],
    "duration": 1941,
    "ageReasons": [],
@@ -43764,7 +43692,7 @@
    "geo": [
     39.428,
     -0.4184,
-    "lugar"
+    "zona"
    ],
    "duration": 1864,
    "ageReasons": [],
@@ -43911,7 +43839,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 1254,
    "ageReasons": [],
@@ -44383,11 +44311,7 @@
    "doubts": "La transcripción automática deformó varios nombres extranjeros que fueron corregidos: 'ya no tsuki tabucchi' (Junnosuke Taguchi), 'reina com y' (Rena Komine), 'chico que steve y no vio a' (Chijioke Stephen Obioha) y 'kate andrew brown' (Keith Andrew Brown).",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    1.2899,
-    103.8519,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 481,
    "ageReasons": [],
    "slug": "que-pasa-si-te-encuentran-marihuana-en",
@@ -44448,11 +44372,7 @@
    "doubts": "En el subtítulo automático 'day we' corresponde a la canción 'Day-O'. La película aludida en [02:47] es Beetlejuice (1988), aunque su título no es pronunciado explícitamente en el relato oral.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 283,
    "ageReasons": [],
    "slug": "la-cancion-de-bananita-dolca",
@@ -44595,7 +44515,7 @@
    "geo": [
     51.5074,
     -0.1278,
-    "lugar"
+    "zona"
    ],
    "duration": 1112,
    "ageReasons": [],
@@ -44684,7 +44604,7 @@
    "geo": [
     39.7837,
     -100.4459,
-    "provincia"
+    "pais"
    ],
    "duration": 951,
    "ageReasons": [],
@@ -44859,9 +44779,9 @@
    "reviewed": false,
    "ageRestricted": true,
    "geo": [
-    -34.5122,
-    -58.5248,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 1272,
    "ageReasons": [
@@ -45029,9 +44949,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.5122,
-    -58.5248,
-    "lugar"
+    -36.379,
+    -60.3856,
+    "provincia"
    ],
    "duration": 1255,
    "ageReasons": [],
@@ -45111,11 +45031,7 @@
    "doubts": "La transcripción presenta errores en varios nombres botánicos y fechas antiguas. No se asigna una fecha de inicio porque el video trata una historia amplia, sin un hecho central único.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1235,
    "ageReasons": [],
    "slug": "historia-de-la-marihuana",
@@ -45154,7 +45070,7 @@
    "geo": [
     19.055,
     72.8692,
-    "lugar"
+    "zona"
    ],
    "duration": 282,
    "ageReasons": [],
@@ -45287,9 +45203,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    43.9793,
-    -120.7373,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 1362,
    "ageReasons": [],
@@ -45367,7 +45283,7 @@
    "geo": [
     51.5074,
     -0.1278,
-    "lugar"
+    "zona"
    ],
    "duration": 430,
    "ageReasons": [],
@@ -45439,11 +45355,7 @@
    "doubts": "El audio dice 'Iván de Quiñones' cuando el autor del tratado de 1620 es Juan de Quiñones. El subtítulo transcribe 'Boris petrov chubarov' por el entomólogo Boris Petrovich Uvarov, y nombra 'sargón I' cuando cronológicamente en el 710 a. C. reinaba Sargón II.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    30.0238,
-    31.7549,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1248,
    "ageReasons": [],
    "slug": "langostas",
@@ -45529,9 +45441,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -27.4629,
-    -58.7846,
-    "lugar"
+    -29.0177,
+    -57.887,
+    "provincia"
    ],
    "duration": 1106,
    "ageReasons": [],
@@ -45698,7 +45610,7 @@
    "geo": [
     -30.8572,
     -64.5263,
-    "lugar"
+    "zona"
    ],
    "duration": 3250,
    "ageReasons": [],
@@ -45738,7 +45650,7 @@
    "geo": [
     -16.5255,
     168.1069,
-    "provincia"
+    "pais"
    ],
    "duration": 333,
    "ageReasons": [],
@@ -45860,11 +45772,7 @@
    "doubts": "La transcripción transcribe 'Alfonso Olivas' por Alfonso Oliva, 'Virginia brezanelli' por monseñor Virginio Bressanelli, 'Beatriz Jiménez' por la jueza Beatriz Giménez y 'Antonio arrabal' por José Antonio Arrabal.",
    "reviewed": false,
    "ageRestricted": true,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1564,
    "ageReasons": [
     "suicidio o muerte asistida"
@@ -45931,7 +45839,7 @@
    "geo": [
     40.7127,
     -74.006,
-    "lugar"
+    "zona"
    ],
    "duration": 256,
    "ageReasons": [],
@@ -46033,7 +45941,7 @@
    "geo": [
     40.5765,
     -73.9929,
-    "lugar"
+    "zona"
    ],
    "duration": 945,
    "ageReasons": [],
@@ -46236,7 +46144,7 @@
    "geo": [
     42.3532,
     10.8964,
-    "lugar"
+    "zona"
    ],
    "duration": 378,
    "ageReasons": [],
@@ -46350,11 +46258,7 @@
    "doubts": "",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 905,
    "ageReasons": [],
    "slug": "el-negocio-de-la-muerte",
@@ -46445,11 +46349,7 @@
    "doubts": "El subtitulado automático deforma los nombres: 'para ti y micro el gil' por Patty y Mildred Hill, 'francés roger y a' por Francis Ruggieri, y 'jaime lozano' por Jaime Altozano.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 465,
    "ageReasons": [],
    "slug": "el-copyright-del-feliz-cumpleanos",
@@ -46557,7 +46457,7 @@
    "geo": [
     -33.8969,
     -61.0993,
-    "lugar"
+    "zona"
    ],
    "duration": 795,
    "ageReasons": [],
@@ -46597,7 +46497,7 @@
    "geo": [
     23.6585,
     -102.0077,
-    "provincia"
+    "pais"
    ],
    "duration": 1328,
    "ageReasons": [],
@@ -46678,9 +46578,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    41.8523,
-    1.5745,
-    "lugar"
+    39.3261,
+    -4.838,
+    "pais"
    ],
    "duration": 1311,
    "ageReasons": [],
@@ -46779,7 +46679,7 @@
    "geo": [
     -53.8905,
     -68.3486,
-    "lugar"
+    "provincia"
    ],
    "duration": 2352,
    "ageReasons": [],
@@ -47294,7 +47194,7 @@
    "geo": [
     33.3943,
     -104.523,
-    "lugar"
+    "zona"
    ],
    "duration": 3231,
    "ageReasons": [],
@@ -47332,9 +47232,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    43.9793,
-    -120.7373,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 663,
    "ageReasons": [],
@@ -47438,11 +47338,7 @@
    "doubts": "El subtitulado automático transcribe erróneamente varios nombres propios: 'joan nicot' por Jean Nicot, 'john rawls' por John Rolfe, 'le oster march' por Leo Sternbach y 'card köhler' por Carl Koller.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 3402,
    "ageReasons": [],
    "slug": "prohibicionismo-y-drogas",
@@ -47538,9 +47434,9 @@
    "reviewed": false,
    "ageRestricted": true,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 1466,
    "ageReasons": [
@@ -47648,9 +47544,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 1469,
    "ageReasons": [],
@@ -47692,11 +47588,7 @@
    "doubts": "El subtitulado menciona «Yugoslavia», pero no permite precisar a qué país actual corresponde esa referencia. La transcripción de la costumbre peruana parece decir «takaná»; el nombre podría estar mal reconocido.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    21.5158,
-    -77.9558,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 276,
    "ageReasons": [],
    "slug": "especial-navideno",
@@ -47851,7 +47743,7 @@
    "geo": [
     -10.3333,
     -53.2,
-    "provincia"
+    "pais"
    ],
    "duration": 1951,
    "ageReasons": [],
@@ -47902,9 +47794,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1454,
    "ageReasons": [],
@@ -48029,7 +47921,7 @@
    "geo": [
     47.5581,
     7.5878,
-    "lugar"
+    "zona"
    ],
    "duration": 2177,
    "ageReasons": [],
@@ -48098,9 +47990,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 340,
    "ageReasons": [],
@@ -48182,9 +48074,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 710,
    "ageReasons": [],
@@ -48316,11 +48208,7 @@
    "doubts": "La transcripción automática deforma varios nombres propios: 'bernard lou' (Bernard Law), 'padre jon' (John Geoghan), 'comecocos acá' (Kumiko Kosaka), 'diferente él' (Frédéric Martel) y 'gustavo sánchez' (Gustavo Zanchetta).",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    41.9035,
-    12.4528,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1362,
    "ageReasons": [],
    "slug": "los-abusos-en-la-iglesia",
@@ -48529,11 +48417,7 @@
    "doubts": "Errores probables del subtitulado o del guion:\n- La exhibición de onas en la Exposición Universal de París se fecha en 1899, pero esa exposición fue en 1889.\n- En la Patagonia rebelde se dicen 'más de 15 personas' ejecutadas; seguramente son unas 1.500.\n- El traslado de los quilmes 'comenzó a principios de 166', posiblemente 1666.\n- Las aldeas diaguitas tendrían 'entre 15 y 3,000 habitantes', probablemente 1.500.\n- 'Carlos Io' es Carlos III.\n- 'Bgel' es el canal Beagle.\n- 'Chelem' es el cacique Chelemín.\n- 'Sweke/Saiweque' es Sayhueque.\n- 'Janquetru' es Yanquetruz.\n- 'Pinen/Pinsén' es Pincén.\n- 'Ous' son los haush (manek'enk).\n- 'Kahuéscar' son los kawésqar.\n\nOtras dudas:\n- No pude verificar los nombres de las momias de Inca Cueva (Chulina, Chulinita, Rosalía).\n- No identifiqué la canción que suena hacia el minuto 34:44 sobre los 500 años.\n- No es seguro que el Namuncurá nombrado sea Manuel Namuncurá.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 2488,
    "ageReasons": [],
    "slug": "poblacion-de-america",
@@ -48595,11 +48479,7 @@
    "doubts": "El video reúne varios casos y no establece un único hecho central fechable. El nombre del antropólogo y el del misionero no se distinguen con claridad en los subtítulos; se normalizaron como Triloknath Pandit y John Allen Chau. El nombre del detenido se transcribe como «Anthony Kim», pero podría estar deformado por el subtitulado.",
    "reviewed": false,
    "ageRestricted": true,
-   "geo": [
-    32.6277,
-    129.7383,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 482,
    "ageReasons": [
     "drogas"
@@ -48694,11 +48574,7 @@
    "doubts": "La investigadora cultural Ien Ang aparece transcripta fonéticamente como 'jane' y 'han'. Rodrigo Eguillor aparece luego transcripto por error como 'visor' y 'rodrigo y son'.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1021,
    "ageReasons": [],
    "slug": "consumo-ironico",
@@ -48785,9 +48661,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -34.6096,
-    -58.3888,
-    "lugar"
+    -34.6161,
+    -58.4356,
+    "provincia"
    ],
    "duration": 1071,
    "ageReasons": [],
@@ -48847,7 +48723,7 @@
    "geo": [
     51.5074,
     -0.1278,
-    "lugar"
+    "zona"
    ],
    "duration": 439,
    "ageReasons": [],
@@ -48923,9 +48799,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    32.3294,
-    -83.1137,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 503,
    "ageReasons": [],
@@ -49036,7 +48912,7 @@
    "geo": [
     -37.1099,
     -56.8539,
-    "lugar"
+    "zona"
    ],
    "duration": 324,
    "ageReasons": [],
@@ -49125,7 +49001,7 @@
    "geo": [
     27.9735,
     85.9642,
-    "provincia"
+    "pais"
    ],
    "duration": 415,
    "ageReasons": [
@@ -49236,11 +49112,7 @@
    "doubts": "El subtitulado transcribe erróneamente 'frederick esther' en referencia a Fredrick Stare, conocido nutricionista de la Universidad de Harvard vinculado al financiamiento de la Sugar Research Foundation en los años 70.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1259,
    "ageReasons": [],
    "slug": "ley-de-etiquetado",
@@ -49329,9 +49201,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    52.531,
-    -1.2649,
-    "lugar"
+    54.7024,
+    -3.2766,
+    "pais"
    ],
    "duration": 256,
    "ageReasons": [],
@@ -49378,7 +49250,7 @@
    "geo": [
     32.6475,
     54.5644,
-    "provincia"
+    "pais"
    ],
    "duration": 256,
    "ageReasons": [],
@@ -49469,9 +49341,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    31.2639,
-    -98.5456,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 958,
    "ageReasons": [],
@@ -49534,11 +49406,7 @@
    "doubts": "En [12:49], los nombres de los científicos japoneses aparecen transcriptos erróneamente como 'renk mura y susumu J'; corresponden históricamente a Ren Kimura y Susumu Hotta. En [05:36] se reproduce un audio en inglés atribuible al Dalai Lama comentando una anécdota sobre dejarse picar por un mosquito, pero su identidad no es explicitada en la locución.",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 1355,
    "ageReasons": [],
    "slug": "los-mosquitos",
@@ -49932,7 +49800,7 @@
    "geo": [
     33.0956,
     44.175,
-    "provincia"
+    "pais"
    ],
    "duration": 1949,
    "ageReasons": [],
@@ -49998,9 +49866,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    -32.2714,
-    -64.7627,
-    "lugar"
+    -31.4167,
+    -64.1834,
+    "provincia"
    ],
    "duration": 701,
    "ageReasons": [],
@@ -50051,9 +49919,9 @@
    "reviewed": false,
    "ageRestricted": false,
    "geo": [
-    14.1095,
-    -87.1569,
-    "lugar"
+    39.7837,
+    -100.4459,
+    "pais"
    ],
    "duration": 757,
    "ageReasons": [],
@@ -50137,7 +50005,7 @@
    "geo": [
     -34.6116,
     -58.3841,
-    "lugar"
+    "zona"
    ],
    "duration": 364,
    "ageReasons": [],
@@ -50553,7 +50421,7 @@
    "geo": [
     41.9035,
     12.4528,
-    "lugar"
+    "zona"
    ],
    "duration": 2630,
    "ageReasons": [],
@@ -50602,7 +50470,7 @@
    "geo": [
     -53.8905,
     -68.3486,
-    "lugar"
+    "provincia"
    ],
    "duration": 1122,
    "ageReasons": [],
@@ -50692,7 +50560,7 @@
    "geo": [
     41.6171,
     21.7168,
-    "provincia"
+    "pais"
    ],
    "duration": 274,
    "ageReasons": [],
@@ -50834,11 +50702,7 @@
    "doubts": "La transcripción automática deforma varios nombres y términos en latín: 'sixto quinto' (Sixto V), 'gregorio 14' (Gregorio XIV), 'pio 9º' (Pío IX), 'la post y lee cada de sedes' (la bula o constitución apostólica Apostolicae Sedis) y 'a cero hombres ya un' / 'layún' / 'leyú' (Jérôme Lejeune).",
    "reviewed": false,
    "ageRestricted": false,
-   "geo": [
-    -29.5349,
-    -62.2662,
-    "lugar"
-   ],
+   "geo": null,
    "duration": 2150,
    "ageReasons": [],
    "slug": "hablemos-de-aborto",
@@ -51064,7 +50928,7 @@
    "geo": [
     42.1559,
     12.2462,
-    "lugar"
+    "zona"
    ],
    "duration": 2355,
    "ageReasons": [],

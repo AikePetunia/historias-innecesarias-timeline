@@ -11,11 +11,18 @@ Línea del tiempo hecha por fans de las historias del canal de YouTube
 
 Línea · Índice · Mapa · Subte · Grafo · Hoy · Personas · Datos
 
-
 ## Errores y aportes
 
 La informacion de la página no está completa, si notas una fecha, un lugar, un nombre o una conexión mal,
 [abrí un issue](https://github.com/AikePetunia/historias-innecesarias-timeline/issues) con el link de la historia.
+
+## Apoyá el proyecto
+
+Es un proyecto comunitario. Si querés ayudar con los costos de mantenerlo, podés hacerlo acá:
+
+- ☕ Invitame un café o doná en [Ko-fi](https://ko-fi.com/aikemilanesa)
+- 🧉 Apoyar en [pesos](https://link.mercadopago.com.ar/aarmar)
+- ⭐ Dejale una estrella al [repo en GitHub](https://github.com/AikePetunia/historias-innecesarias-timeline)
 
 ## Licencia
 

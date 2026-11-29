@@ -9,12 +9,12 @@ Uso: python3 transcription-pipeline/geocode.py
 import json, time, urllib.parse, urllib.request
 from pathlib import Path
 
+from places import geo_queries
+
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / "transcriptions" / "geo.json"
 STORIES = ROOT / "site" / "src" / "data" / "stories.json"
 UA = "hi-en-el-tiempo-fan-timeline/1.0 (+https://hi-en-el-tiempo.vercel.app)"
-SKIP = {"", "Internacional", "Aguas internacionales"}
-REGION_FIX = {"CABA": "Ciudad Autónoma de Buenos Aires"}
 
 cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
 last = 0.0
@@ -43,16 +43,11 @@ def main():
     stories = json.loads(STORIES.read_text(encoding="utf-8"))["stories"]
     seen = set()
     for s in stories:
-        place, region, country = (s.get("place") or "").strip(), REGION_FIX.get(s.get("region") or "", s.get("region") or ""), (s.get("country") or "").strip()
-        if country in SKIP:
+        queries = tuple(q for q, _ in geo_queries(s))
+        if not queries or queries in seen:
             continue
-        key = (place, region, country)
-        if key in seen:
-            continue
-        seen.add(key)
-        tries = [", ".join(x for x in (place, region, country) if x), ", ".join(x for x in (place, country) if x),
-                 ", ".join(x for x in (region, country) if x), country]
-        for q in dict.fromkeys(t for t in tries if t):
+        seen.add(queries)
+        for q in queries:
             if search(q):
                 break
     print(len(cache), "consultas en caché,", sum(1 for v in cache.values() if v), "con resultado")

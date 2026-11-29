@@ -1,91 +1,464 @@
 ---
+// Índice: la línea de tiempo en vertical. El eje de años pone la fecha; cada fila suma lo que se sabe de la historia.
 import ViewShell from "../layouts/ViewShell.astro";
 import "../styles/page.css";
 import SearchBar from "../components/SearchBar.astro";
-import { CATS, counts, stories, storyUrl } from "../lib/data";
+import { CATS, connectionsOf, counts, placeText, stories, storyUrl, type Story } from "../lib/data";
 import { UNSOLVED as OPEN } from "../scripts/search.js";
 const UNSOLVED: Record<string, string> = OPEN;
 
-const dated = stories.filter((s) => s.start);
+const MONTHS = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+const yearOf = (s: Story) => parseInt(String(s.start).split("-")[0], 10);
+/** Solo día y mes cuando se saben: el año ya está en el eje. */
+const dayOf = (s: Story) => {
+  const [, m, d] = String(s.start ?? "").split("-").map(Number);
+  if (!m) return "";
+  return d && s.precision === "dia" ? `${d} ${MONTHS[m - 1]}` : MONTHS[m - 1];
+};
+/** Qué cerró la historia, si pasó en otro año («condena, 2004»). No es lo que duró el hecho. */
+const endOf = (s: Story) => {
+  if (!s.start || !s.end || !s.endText || parseInt(String(s.end), 10) <= yearOf(s)) return "";
+  return s.endText.replace(/\b(hacia|década de(l)?)\s+/gi, "");
+};
+const whoOf = (s: Story) => {
+  const names = s.people.map((p) => p.name);
+  if (!names.length) return "";
+  const shown = names.slice(0, 3).join(", ");
+  return names.length > 3 ? `${shown} y ${names.length - 3} más` : shown;
+};
+
+// Recorridos sugeridos: listas armadas que se combinan con la búsqueda y los filtros.
+const PICKS: { id: string; label: string; group?: string; test: (s: Story) => boolean }[] = [
+  { id: "sin-justicia", label: "Sin justicia", test: (s) => !!UNSOLVED[s.status ?? ""] },
+  { id: "cine", label: "Llevadas al cine", test: (s) => !!s.film },
+  { id: "biografias", label: "Biografías", test: (s) => !!s.bio },
+  { id: "argentina", label: "Argentina", test: (s) => s.countryCode === "AR" },
+  { id: "conectadas", label: "Conectadas con otra", test: (s) => connectionsOf(s.id).length > 0 },
+  { id: "cortas", label: "Menos de 10 min", group: "duracion", test: (s) => !!s.duration && s.duration < 600 },
+  { id: "largas", label: "Más de 30 min", group: "duracion", test: (s) => !!s.duration && s.duration >= 1800 },
+];
+
+const row = (s: Story) => ({
+  s,
+  tags: PICKS.filter((p) => p.test(s)).map((p) => p.id).join(" "),
+  day: dayOf(s),
+  mins: s.duration ? Math.max(1, Math.round(s.duration / 60)) : 0,
+  place: placeText(s),
+  end: endOf(s),
+  who: whoOf(s),
+  links: connectionsOf(s.id).length,
+});
+type Row = ReturnType<typeof row>;
+type Group = { key: string; year: number | null; label: string; rows: Row[] };
+type Era = { key: string; label: string; short: string; groups: Group[]; n: number };
+
+const dated = stories.filter((s) => s.start).sort((a, b) => yearOf(a) - yearOf(b) || String(a.start).localeCompare(String(b.start)));
+const eras: Era[] = [];
+for (const s of dated) {
+  const y = yearOf(s), dec = Math.floor(y / 10) * 10;
+  const key = y < 1900 ? "pre" : String(dec);
+  let era = eras.at(-1);
+  if (era?.key !== key) eras.push((era = { key, label: key === "pre" ? "Antes de 1900" : `${dec} – ${dec + 9}`, short: key === "pre" ? "<1900" : key, groups: [], n: 0 }));
+  let group = era.groups.at(-1);
+  if (group?.year !== y) era.groups.push((group = { key: String(y), year: y, label: String(y), rows: [] }));
+  group.rows.push(row(s));
+  era.n++;
+}
+// Las que no tienen fecha son casi todas temas: van juntas por tema.
 const undated = stories.filter((s) => !s.start);
+if (undated.length) {
+  const groups = Object.keys(CATS)
+    .map((c) => ({ key: c, year: null, label: CATS[c], rows: undated.filter((s) => s.cat === c).map(row) }))
+    .filter((g) => g.rows.length)
+    .sort((a, b) => b.rows.length - a.rows.length);
+  eras.push({ key: "sf", label: "Sin fecha", short: "S/F", groups, n: undated.length });
+}
+const max = Math.max(...eras.map((e) => e.n));
 ---
-<ViewShell title="Todas las historias · Cronología de Historias Innecesarias" description="Listado de las historias del canal Historias Innecesarias ordenadas por la fecha en que pasaron." current="indice">
+<ViewShell title="Todas las historias · Cronología de Historias Innecesarias" description="Línea de tiempo vertical de las historias del canal Historias Innecesarias, ordenadas por la fecha en que pasaron, con recorridos sugeridos." current="indice">
   <div class="page indice">
     <header class="story-head">
       <h1>Todas las historias</h1>
-      <p class="place">{counts.included} de {counts.channel} videos, ordenados por la fecha de los hechos.</p>
+      <p class="place">{counts.included} de {counts.channel} videos, por la fecha de lo que cuentan.</p>
     </header>
     <SearchBar />
+
+    <div class="suggest">
+      <h2 id="suggest-h">Recorridos sugeridos <small>se pueden combinar</small></h2>
+      <div class="picks" role="group" aria-labelledby="suggest-h">
+        {PICKS.map((p) => (
+          <button type="button" class="chip" data-pick-id={p.id} data-label={p.label} data-group={p.group} aria-pressed="false" disabled>
+            {p.label}<span class="n">{stories.filter(p.test).length}</span>
+          </button>
+        ))}
+      </div>
+    </div>
+
+    <div class="tools">
+      <div class="seg" role="radiogroup" aria-label="Orden">
+        <button type="button" role="radio" aria-checked="true" data-order="old">Más antiguas</button>
+        <button type="button" role="radio" aria-checked="false" data-order="new">Más recientes</button>
+      </div>
+      <label class="check"><input type="checkbox" id="with-summary" /> Resúmenes</label>
+    </div>
+
     <p class="place" id="no-results" role="status" hidden></p>
-    <ul class="list" id="dated">
-      {dated.map((s) => (
-        <li data-id={s.id} style={`--catc: var(--c-${s.cat})`}><a href={storyUrl(s)}>
-          <span class="y">{s.dateText}</span>
-          {s.ageRestricted ? <span class="age-ph"></span> : <img src={`https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`} alt="" loading="lazy" />}
-          <span>{s.ageRestricted ? <><b>Video con restricción de edad</b><small>Tocá para ver el aviso</small></> : <><b>{s.title}</b><small>{s.place}</small>{UNSOLVED[s.status ?? ""] && <><br /><em class="open-case">{UNSOLVED[s.status!]}</em></>}</>}</span>
-        </a></li>
-      ))}
-    </ul>
-    {undated.length > 0 && (
-      <section id="undated">
-        <h2>Sin fecha</h2>
-        <ul class="list">
-          {undated.map((s) => (
-            <li data-id={s.id} style={`--catc: var(--c-${s.cat})`}><a href={storyUrl(s)}>
-              <span class="y">s/f</span>
-              {s.ageRestricted ? <span class="age-ph"></span> : <img src={`https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`} alt="" loading="lazy" />}
-              <span>{s.ageRestricted ? <><b>Video con restricción de edad</b><small>Tocá para ver el aviso</small></> : <><b>{s.title}</b><small>{s.place}</small>{UNSOLVED[s.status ?? ""] && <><br /><em class="open-case">{UNSOLVED[s.status!]}</em></>}</>}</span>
-            </a></li>
+
+    <div id="timeline">
+      {eras.map((era) => (
+        <section class="era" id={`era-${era.key}`} data-era={era.key} aria-label={era.label}>
+          <h2 class="eh">{era.label} <small><span data-count>{era.n}</span> {era.key === "sf" ? "videos sin una fecha de los hechos" : "historias"}</small></h2>
+          {era.groups.map((g) => (
+            <div class:list={["yg", { theme: g.year === null }]} data-year={g.year ?? undefined}>
+              <p class="gap" hidden></p>
+              <div class="body">
+                <h3 class="yl"><b>{g.label}</b> <small data-count>{g.rows.length}</small></h3>
+                <ol class="rows">
+                  {g.rows.map(({ s, tags, day, mins, place, end, who, links }) => (
+                    <li data-id={s.id} data-tags={tags} style={`--catc: var(--c-${s.cat})`}>
+                      <a class="row" href={storyUrl(s)}>
+                        {s.ageRestricted
+                          ? <span class="age-ph"></span>
+                          : <img src={`https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`} alt="" loading="lazy" width="320" height="180" />}
+                        {s.ageRestricted ? (
+                          <span class="txt">
+                            <span class="kicker">{day && <span class="day">{day}</span>}</span>
+                            <b>Video con restricción de edad</b>
+                            <span class="where">Tocá para ver el aviso</span>
+                          </span>
+                        ) : (
+                          <span class="txt">
+                            <span class="kicker">
+                              {day && <span class="day">{day}</span>}
+                              <span class="cat">{CATS[s.cat]}</span>
+                              {mins > 0 && <span>{mins} min</span>}
+                            </span>
+                            <b>{s.title}</b>
+                            {place && <span class="where">{place}</span>}
+                            <span class="more">
+                              {s.summary && <span class="sum">{s.summary}</span>}
+                              {who && <span class="fact"><i>Aparecen:</i> {who}</span>}
+                              {end && <span class="fact"><i>Después:</i> {end}</span>}
+                              {s.film && <span class="fact"><i>En pantalla:</i> {s.film}</span>}
+                            </span>
+                            {(UNSOLVED[s.status ?? ""] || s.film || s.bio || links > 0) && (
+                              <span class="tags">
+                                {UNSOLVED[s.status ?? ""] && <em class="open-case">{UNSOLVED[s.status!]}</em>}
+                                {s.film && <em>Cine</em>}
+                                {s.bio && <em>Biografía</em>}
+                                {links > 0 && <em class="linked">{links === 1 ? "1 conexión" : `${links} conexiones`}</em>}
+                              </span>
+                            )}
+                          </span>
+                        )}
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            </div>
           ))}
-        </ul>
-      </section>
-    )}
+        </section>
+      ))}
+    </div>
   </div>
+
+  <!-- fuera de .page: es fijo respecto de la pantalla -->
+  <nav class="jump" aria-label="Saltar a una época">
+    <button type="button" data-jump="top" title="Volver a la búsqueda" aria-label="Volver a la búsqueda">↑</button>
+    {eras.map((era) => (
+      <button type="button" data-jump={era.key} style={`--w:${Math.max(0.06, era.n / max).toFixed(3)}`} aria-label={`${era.label}: ${era.n} historias`} title={`${era.label}: ${era.n}`}>
+        <span>{era.short}</span><i aria-hidden="true"></i><small>{era.n}</small>
+      </button>
+    ))}
+  </nav>
   <script type="application/json" id="cats-data" set:html={JSON.stringify(CATS)} />
 </ViewShell>
 
 <style is:global>
-  .indice { padding-block: 0 8px; gap: 20px; }
+  .indice { padding-block: 0 120px; gap: 16px; }
   /* tiene que quedar por encima de la lista, también mientras dura la animación de entrada */
   .page > .isearch { position: relative; z-index: 4; }
 
-  /* Línea del tiempo al costado: una raya continua y un punto del color del tema por historia. */
-  .indice .list { gap: 0; }
-  .indice .list li { position: relative; padding-left: 26px; }
-  .indice .list li::before { content: ""; position: absolute; left: 6px; top: 0; bottom: 0; width: 2px; background: var(--island-line); }
-  .indice .list li::after { content: ""; position: absolute; left: 1px; top: calc(50% - 6px); width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; background: var(--catc); border: 2px solid var(--bg); box-shadow: 0 0 0 1.5px var(--catc); }
-  .indice .list li:first-child::before { top: 50%; }
-  .indice .list li:last-child::before { bottom: 50%; }
-  .indice #undated li::before { background: none; border-left: 2px dashed var(--island-line); width: 0; }
-  .open-case { display: inline-block; margin-top: 3px; font-style: normal; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: .03em; color: var(--c-crimen); border: 1.5px solid currentColor; border-radius: 4px; padding: 1px 5px; }
-  @media (max-width: 560px) { .indice .list li::after { top: 14px; } }
+  .suggest { display: grid; gap: 8px; min-width: 0; }
+  .suggest h2 { font: 700 12px/1 var(--f-body); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 0; }
+  .suggest h2 small { font: 500 11px/1 var(--f-body); text-transform: none; letter-spacing: 0; opacity: .8; margin-left: 4px; }
+  .picks { display: flex; flex-wrap: wrap; gap: 6px; }
+  .picks button { display: inline-flex; align-items: center; gap: 7px; white-space: nowrap; flex: none; font: 700 13px/1 var(--f-body); color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 999px; padding: 8px 12px; cursor: pointer; }
+  .picks button:hover { border-color: var(--accent); }
+  .picks button .n { font: 600 11.5px/1 var(--f-body); color: var(--muted); font-variant-numeric: tabular-nums; }
+  .picks button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .picks button[aria-pressed="true"] .n { color: inherit; }
+  .picks button:disabled { opacity: .45; cursor: default; }
+  .tools { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 16px; }
+  .tools .check { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted); cursor: pointer; }
+  .seg { display: inline-flex; padding: 3px; gap: 2px; border: 1px solid var(--island-line); border-radius: 999px; }
+  .seg button { font: 700 12.5px/1 var(--f-body); color: var(--muted); background: none; border: 0; border-radius: 999px; padding: 8px 12px; cursor: pointer; }
+  .seg button[aria-checked="true"] { background: var(--accent); color: var(--on-accent); }
+
+  /* ——— la línea vertical ——— */
+  #timeline { --year-w: 84px; --stick: var(--vbar-h, 56px); display: grid; gap: 6px; }
+  .era { display: block; scroll-margin-top: calc(var(--stick) + 4px); }
+  .era[hidden], .yg[hidden], .indice li[hidden] { display: none; }
+  .indice .eh { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 14px 0 4px; font: 800 1.15rem/1.2 var(--f-display); }
+  .eh small { font: 600 12.5px/1 var(--f-body); color: var(--muted); }
+  .gap { margin: 0 0 0 calc(var(--year-w) - 1px); padding: 10px 0 10px 22px; border-left: 2px dashed var(--island-line); font: 600 13px/1.2 var(--f-hand); color: var(--muted); }
+  .gap[hidden] { display: none; }
+  .yg .body { display: grid; grid-template-columns: var(--year-w) minmax(0, 1fr); }
+  /* el año queda fijo mientras pasan sus historias */
+  .yl { align-self: start; position: sticky; top: calc(var(--stick) + 8px); z-index: 2; margin: 0; padding: 14px 12px 0 0; display: grid; justify-items: end; gap: 2px; }
+  .yl b { font: 800 22px/1 var(--f-display); font-variant-numeric: tabular-nums; }
+  .yl small { font: 600 11px/1 var(--f-body); color: var(--muted); }
+  .theme .yl b { font-size: 13px; text-align: right; }
+  .rows { list-style: none; margin: 0; padding: 0; min-width: 0; }
+  .rows li { position: relative; padding-left: 22px; }
+  .rows li::before { content: ""; position: absolute; left: -1px; top: 0; bottom: 0; width: 2px; background: var(--island-line); }
+  .rows li::after { content: ""; position: absolute; left: -6px; top: 22px; width: 12px; height: 12px; box-sizing: border-box; border-radius: 50%; background: var(--catc); border: 2px solid var(--bg); box-shadow: 0 0 0 1.5px var(--catc); }
+  .theme .rows li::before { background: none; width: 0; border-left: 2px dashed var(--island-line); }
+  .page a.row { display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 12px; align-items: start; padding: 10px 8px; border-radius: 10px; color: var(--ink); text-decoration: none; }
+  .page a.row:hover { background: var(--grid); }
+  .row img, .row .age-ph { width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; border-radius: 6px; border: 1px solid var(--island-line); }
+  .row .txt { display: grid; gap: 3px; min-width: 0; }
+  .kicker { display: flex; flex-wrap: wrap; align-items: center; column-gap: 7px; font-size: 12px; line-height: 1.4; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .kicker > * + *::before { content: "·"; margin-right: 7px; color: var(--muted); }
+  .kicker .day { font-weight: 800; color: var(--ink); }
+  .kicker .cat { font-weight: 700; color: color-mix(in srgb, var(--catc) 75%, var(--ink)); }
+  .row b { font-size: 15.5px; line-height: 1.3; }
+  .where { font-size: 12.5px; color: var(--muted); }
+  .more { display: none; gap: 3px; margin-top: 2px; }
+  .with-summary .more { display: grid; }
+  .sum { font-size: 13.5px; line-height: 1.45; color: color-mix(in srgb, var(--ink) 82%, var(--bg)); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
+  .fact { font-size: 12.5px; line-height: 1.4; color: var(--muted); display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+  .fact i { font-style: normal; font-weight: 800; color: var(--ink); }
+  .tags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 3px; }
+  .tags em { font-style: normal; font: 800 10.5px/1 var(--f-body); text-transform: uppercase; letter-spacing: .03em; color: var(--muted); border: 1.5px solid var(--island-line); border-radius: 4px; padding: 3px 5px; }
+  .tags .open-case { color: var(--c-crimen); border-color: currentColor; }
+  .tags .linked { color: var(--link); border-color: color-mix(in srgb, var(--link) 50%, transparent); }
+
+  /* ——— saltar de época: una mini línea con cuántas historias tiene cada una ——— */
+  .jump { position: fixed; z-index: 3; top: calc(var(--vbar-h, 56px) + 12px); bottom: 84px; left: calc(50% + 396px); width: 150px; display: flex; flex-direction: column; justify-content: center; gap: 1px; pointer-events: none; }
+  .jump button { pointer-events: auto; flex: 0 1 30px; min-height: 0; display: grid; grid-template-columns: 42px 1fr 24px; align-items: center; gap: 6px; padding: 0 6px; font: 700 11.5px/1 var(--f-body); font-variant-numeric: tabular-nums; text-align: left; color: var(--muted); background: none; border: 0; border-radius: 6px; cursor: pointer; }
+  .jump button:hover { background: var(--grid); color: var(--ink); }
+  .jump button i { height: 7px; width: calc(var(--w) * 100%); border-radius: 3px; background: color-mix(in srgb, var(--accent) 45%, transparent); }
+  .jump button small { font-size: 10.5px; text-align: right; }
+  .jump button[aria-current="true"] { color: var(--on-accent); background: var(--accent); }
+  .jump button[aria-current="true"] i { background: var(--on-accent); }
+  .jump button:disabled { opacity: .3; cursor: default; background: none; }
+  .jump button[data-jump="top"] { grid-template-columns: 42px; font-size: 15px; }
+  .jump button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+  /* sin lugar al costado, la columna se achica y la página le deja espacio */
+  @media (max-width: 1119px) {
+    .page.indice { padding-right: 54px; }
+    .jump { left: auto; right: max(4px, env(safe-area-inset-right, 0px)); width: 42px; }
+    .jump button, .jump button[data-jump="top"] { grid-template-columns: 1fr; flex-basis: 40px; padding: 0; text-align: center; position: relative; }
+    .jump button i { position: absolute; left: 6px; right: auto; bottom: 4px; height: 3px; width: calc(var(--w) * (100% - 12px)); }
+    .jump button small { display: none; }
+    .jump button span { font-size: 11px; }
+  }
+
+  /* celular: el año pasa arriba de sus historias, como encabezado fijo */
+  @media (max-width: 620px) {
+    .page.indice { padding-left: 12px; padding-right: 50px; gap: 12px; }
+    .indice h1 { font-size: 1.45rem; }
+    .indice .eh { margin: 4px 0 0; font-size: 1rem; }
+    .tools { flex-wrap: nowrap; gap: 8px; }
+    .seg button { padding: 7px 10px; font-size: 12px; }
+    .tools .check { font-size: 12px; }
+    .suggest { gap: 6px; }
+    .suggest h2 { font-size: 11px; }
+    .kicker { column-gap: 5px; font-size: 11.5px; }
+    .kicker > * + *::before { margin-right: 5px; }
+    .row .txt { gap: 2px; }
+    /* sin resúmenes, cada fila ocupa lo justo: título en dos renglones como mucho y lugar en uno */
+    .indice:not(.with-summary) .row .txt > b { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+    .indice:not(.with-summary) .where { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .tags { margin-top: 1px; }
+    .tags em { font-size: 10px; padding: 2px 4px; }
+    .indice .story-head { gap: 4px; }
+    .indice .story-head .place { font-size: 13px; }
+    /* los recorridos van en una sola fila que se desliza: así la lista arranca más arriba */
+    .picks { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; mask-image: linear-gradient(90deg, #000 calc(100% - 28px), transparent); padding-right: 24px; }
+    #timeline { --year-w: 6px; }
+    .yg .body { display: block; }
+    .yl { top: var(--stick); grid-auto-flow: column; justify-content: start; justify-items: start; align-items: baseline; gap: 8px; padding: 7px 0 5px; background: var(--bg); }
+    .yl b { font-size: 19px; }
+    .theme .yl b { font-size: 15px; }
+    .rows { margin-left: 6px; }
+    .rows li { padding-left: 12px; }
+    .rows li::after { top: 18px; }
+    .gap { padding-block: 5px; }
+    .gap { margin-left: 5px; padding-left: 14px; }
+    .page a.row { grid-template-columns: 88px minmax(0, 1fr); gap: 10px; padding: 6px 4px; }
+    .row b { font-size: 14px; line-height: 1.25; }
+    .where { font-size: 12px; line-height: 1.35; }
+    /* con resúmenes, el texto largo usa todo el ancho, debajo de la miniatura */
+    .with-summary a.row .txt { display: contents; }
+    .with-summary a.row .txt > * { grid-column: 1 / -1; }
+    .with-summary a.row img, .with-summary a.row .age-ph { grid-column: 1; grid-row: 1 / span 2; }
+    .with-summary a.row .kicker { grid-column: 2; grid-row: 1; align-self: end; }
+    .with-summary a.row .txt > b { grid-column: 2; grid-row: 2; }
+    .with-summary a.row { row-gap: 3px; }
+  }
 </style>
 
 <script>
   import { createSearch, syncQuery } from "../scripts/search.js";
   type S = { id: string; start?: string | null; ageRestricted?: boolean };
-  let stories: S[] = [];
-  const ageOk = () => { try { return localStorage.getItem("hi-age-ok") === "1"; } catch { return false; } };
-  const rows = [...document.querySelectorAll<HTMLElement>("li[data-id]")];
-  function apply() {
-    const shown = new Set(stories.filter((s) => search.match(s)).map((s) => s.id));
-    for (const li of rows) li.hidden = !shown.has(li.dataset.id!);
-    for (const id of ["dated", "undated"]) {
-      const el = document.getElementById(id);
-      if (el) el.hidden = !el.querySelector("li:not([hidden])");
-    }
+
+  const $ = (id: string) => document.getElementById(id)!;
+  const page = document.querySelector<HTMLElement>(".indice")!;
+  const timeline = $("timeline");
+  const rows = [...timeline.querySelectorAll<HTMLElement>("li[data-id]")];
+  const tags = new Map(rows.map((li) => [li.dataset.id!, new Set(li.dataset.tags!.split(" "))]));
+  const picks = [...document.querySelectorAll<HTMLButtonElement>("[data-pick-id]")];
+  const jump = document.querySelector<HTMLElement>(".jump")!;
+  const jumps = [...jump.querySelectorAll<HTMLButtonElement>("[data-jump]")];
+  const params = new URLSearchParams(location.search);
+  let stories: S[] = [], newest = false;
+
+  const pickOf = (id: string) => {
+    const b = picks.find((b) => b.dataset.pickId === id);
+    return b ? { id, label: b.dataset.label!, group: b.dataset.group, test: (s: S) => !!tags.get(s.id)?.has(id) } : null;
+  };
+
+  // la altura del menú de arriba cambia (en el celular son dos renglones): los años se fijan justo debajo
+  const bar = document.querySelector<HTMLElement>(".vbar")!;
+  new ResizeObserver(() => document.documentElement.style.setProperty("--vbar-h", `${Math.round(bar.getBoundingClientRect().height)}px`)).observe(bar);
+
+  function setParam(key: string, value: string | null) {
+    const url = new URL(location.href);
+    if (value) url.searchParams.set(key, value); else url.searchParams.delete(key);
+    history.replaceState(history.state, "", url);
   }
+
+  /** Oculta lo que no coincide y rehace cuentas y saltos de años según lo que quedó a la vista. */
+  function refresh() {
+    if (stories.length) {
+      const shown = new Set(stories.filter((s) => search.match(s)).map((s) => s.id));
+      for (const li of rows) li.hidden = !shown.has(li.dataset.id!);
+    }
+    let prev: number | null = null;
+    for (const era of timeline.querySelectorAll<HTMLElement>(".era")) {
+      let total = 0;
+      for (const g of era.querySelectorAll<HTMLElement>(".yg")) {
+        const n = g.querySelectorAll("li:not([hidden])").length;
+        g.hidden = !n; total += n;
+        g.querySelector(".yl [data-count]")!.textContent = String(n);
+        const gap = g.querySelector<HTMLElement>(".gap")!;
+        gap.hidden = true;
+        if (!n || !g.dataset.year) continue;
+        const year = Number(g.dataset.year);
+        if (prev !== null && Math.abs(year - prev) >= 10) {
+          gap.hidden = false;
+          gap.textContent = `${Math.abs(year - prev).toLocaleString("es-AR")} años ${newest ? "antes" : "después"}`;
+        }
+        prev = year;
+      }
+      era.hidden = !total;
+      era.querySelector(".eh [data-count]")!.textContent = String(total);
+      const b = jumps.find((b) => b.dataset.jump === era.dataset.era)!;
+      b.disabled = !total;
+      b.querySelector("small")!.textContent = String(total);
+      b.title = `${era.getAttribute("aria-label")}: ${total}`;
+      b.setAttribute("aria-label", `${era.getAttribute("aria-label")}: ${total} historias`);
+    }
+    for (const b of picks) {
+      const on = !!stories.length && search.picks.includes(b.dataset.pickId!);
+      const n = stories.length ? search.countPick(pickOf(b.dataset.pickId!)!) : Number(b.querySelector(".n")!.textContent);
+      b.setAttribute("aria-pressed", String(on));
+      b.querySelector(".n")!.textContent = String(n);
+      b.disabled = !stories.length || (!n && !on);
+    }
+    spy();
+  }
+
+  function setOrder(next: boolean) {
+    document.querySelectorAll<HTMLElement>("[data-order]").forEach((b) => b.setAttribute("aria-checked", String((b.dataset.order === "new") === next)));
+    setParam("orden", next ? "recientes" : null);
+    if (next === newest) return;
+    newest = next;
+    const flip = (parent: Element, sel: string) => [...parent.querySelectorAll(`:scope > ${sel}`)].reverse().forEach((el) => parent.appendChild(el));
+    for (const era of timeline.querySelectorAll(".era:not([data-era='sf'])")) {
+      for (const list of era.querySelectorAll(".rows")) flip(list, "li");
+      flip(era, ".yg");
+    }
+    flip(timeline, ".era:not([data-era='sf'])");
+    flip(jump, "button:not([data-jump='top']):not([data-jump='sf'])");
+    // «Sin fecha» queda siempre al final
+    const sf = $("era-sf"), sfButton = jump.querySelector("[data-jump='sf']");
+    if (sf) timeline.appendChild(sf);
+    if (sfButton) jump.appendChild(sfButton);
+    refresh();
+  }
+
+  /** Marca en la columna la época que se está leyendo. */
+  function spy() {
+    const line = bar.getBoundingClientRect().bottom + 60;
+    let current = "top";
+    for (const era of timeline.querySelectorAll<HTMLElement>(".era:not([hidden])")) {
+      if (era.getBoundingClientRect().top > line) break;
+      current = era.dataset.era!;
+    }
+    for (const b of jumps) b.setAttribute("aria-current", String(b.dataset.jump === current && current !== "top"));
+  }
+  let queued = false;
+  addEventListener("scroll", () => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; spy(); });
+  }, { passive: true });
+
+  jump.addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("[data-jump]");
+    if (!b) return;
+    // los saltos largos van directo: animarlos haría pasar cientos de filas
+    if (b.dataset.jump === "top") window.scrollTo({ top: 0 });
+    else $(`era-${b.dataset.jump}`).scrollIntoView({ block: "start" });
+  });
+
+  for (const b of picks) b.addEventListener("click", () => search.togglePick(pickOf(b.dataset.pickId!)!));
+  for (const b of document.querySelectorAll<HTMLElement>("[data-order]")) b.addEventListener("click", () => setOrder(b.dataset.order === "new"));
+
+  // Resúmenes: puestos en pantallas anchas, apagados en el celular (para recorrer más rápido). Se recuerda lo elegido.
+  const summary = $("with-summary") as HTMLInputElement;
+  let saved: string | null = null;
+  try { saved = localStorage.getItem("hi-idx-resumen"); } catch {}
+  summary.checked = saved ? saved === "1" : matchMedia("(min-width: 621px)").matches;
+  page.classList.toggle("with-summary", summary.checked);
+  summary.addEventListener("change", () => {
+    // que la historia que se estaba leyendo no se corra de lugar al cambiar el alto de las filas
+    const top = bar.getBoundingClientRect().bottom;
+    const anchor = rows.find((li) => !li.hidden && li.getBoundingClientRect().bottom > top + 40);
+    const before = anchor?.getBoundingClientRect().top ?? 0;
+    page.classList.toggle("with-summary", summary.checked);
+    if (anchor && scrollY > 200) window.scrollBy(0, anchor.getBoundingClientRect().top - before);
+    try { localStorage.setItem("hi-idx-resumen", summary.checked ? "1" : "0"); } catch {}
+    spy();
+  });
+
+  const ageOk = () => { try { return localStorage.getItem("hi-age-ok") === "1"; } catch { return false; } };
+  const startPicks = (params.get("ver") ?? "").split(",");
   const search = createSearch({
-    cats: JSON.parse(document.getElementById("cats-data")!.textContent!),
+    cats: JSON.parse($("cats-data").textContent!),
     censored: (s: S) => !!s.ageRestricted && !ageOk(),
-    onChange: () => { if (stories.length) { apply(); syncQuery(search.query); } },
+    onChange: () => {
+      if (!stories.length) return;
+      refresh();
+      syncQuery(search.query);
+      setParam("ver", search.picks.join(",") || null);
+    },
     onEnter: () => {},
   });
+  refresh(); // saltos de años antes de que lleguen los datos
+  setOrder(params.get("orden") === "recientes");
   fetch("/data/stories.json").then((r) => r.json()).then((data) => {
     stories = data.stories;
     search.init(data.stories, data.people || []);
+    const wanted = startPicks.map(pickOf).filter((p) => p !== null);
+    if (wanted.length) search.togglePick(...wanted);
   }).catch(() => {
-    const el = document.getElementById("no-results")!;
+    const el = $("no-results");
     el.hidden = false; el.textContent = "No se pudo cargar la búsqueda. Recargá la página.";
   });
 </script>

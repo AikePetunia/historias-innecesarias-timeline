@@ -20,6 +20,6 @@ buttons.forEach((b) => b.addEventListener("click", () => set(!root.classList.con
 // Se mira antes que los demás (captura), cuando todavía están abiertos.
 document.addEventListener("keydown", (e) => {
   if (e.key !== "Escape" || !root.classList.contains("focus-view") || (e.target as Element).tagName === "INPUT") return;
-  const open = [...document.querySelectorAll<HTMLElement>(".gpanel, .vcard, .filters, .brand-more, #panel")].some((el) => !el.hidden && !el.dataset.leaving);
+  const open = [...document.querySelectorAll<HTMLElement>(".gpanel, .mpanel, .vcard, .filters, .brand-more, #panel")].some((el) => !el.hidden && !el.dataset.leaving);
   if (!open) set(false);
 }, true);

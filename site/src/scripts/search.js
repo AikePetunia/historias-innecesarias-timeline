@@ -36,6 +36,9 @@ export function createSearch({ cats: CATS, censored, onChange, onEnter, extra, n
   let film = false, bio = false, unsolved = false, undated = true, qTest = null;
   let allPersons = true; // con varias personas: que estén todas en el mismo video (true) o cualquiera de ellas
   const typed = { person: "", region: "" }; // lo escrito en cada buscador de filtros
+  // recorridos sugeridos que ofrece una vista: { id, label, test, group }. Se combinan (tienen que cumplirse todos);
+  // los de un mismo grupo se contradicen entre sí, así que elegir uno saca al otro
+  const picks = new Map();
   let STORIES = [], PEOPLE = [];
 
   // Año ("1994"), rango ("1990-1999"), década ("los 90", "90s"), "biografía" o texto del título.
@@ -56,6 +59,7 @@ export function createSearch({ cats: CATS, censored, onChange, onEnter, extra, n
   function match(s, skip) {
     return (skip === "q" || !qTest || qTest(s))
       && (skip === "undated" || undated || !!s.start)
+      && [...picks.values()].every(p => (p.group && skip === "group:" + p.group) || p.test(s))
       && (skip === "decade" || !decades.size || decades.has(decadeOf(s)))
       && (skip === "cat" || !cats.size || cats.has(s.cat))
       && (skip === "region" || !regions.size || regions.has(placeKey(s)))
@@ -64,7 +68,7 @@ export function createSearch({ cats: CATS, censored, onChange, onEnter, extra, n
       && (skip === "film" || !film || !!s.film)
       && (skip === "person" || !persons.size || [...persons][allPersons ? "every" : "some"](k => keysOf(s).has(k)));
   }
-  const count = () => cats.size + decades.size + persons.size + regions.size + [film, bio, unsolved, !undated].filter(Boolean).length;
+  const count = () => cats.size + decades.size + persons.size + regions.size + [film, bio, unsolved, !undated].filter(Boolean).length + picks.size;
   const active = () => !!qTest || count() > 0;
   // Cuántas historias quedarían al sumar cada opción, con el resto de los filtros puestos.
   const countWith = (skip, test) => STORIES.reduce((n, s) => n + (match(s, skip) && test(s) ? 1 : 0), 0);
@@ -181,6 +185,7 @@ export function createSearch({ cats: CATS, censored, onChange, onEnter, extra, n
   }
   function renderChips() {
     const box = $("sb-chips"), list = [];
+    picks.forEach(p => list.push([p.label, () => picks.delete(p.id)]));
     cats.forEach(k => list.push([CATS[k], () => cats.delete(k)]));
     [...decades].sort().forEach(d => list.push([decadeLabel(d), () => decades.delete(d)]));
     if (!undated) list.push(["Sin fecha: ocultos", () => { undated = true; }]);
@@ -194,7 +199,7 @@ export function createSearch({ cats: CATS, censored, onChange, onEnter, extra, n
     const n = $("search-n"), found = active() ? STORIES.filter(s => match(s)).length : 0;
     n.hidden = !active(); if (active()) n.textContent = `${found} ${found === 1 ? "historia" : "historias"}`;
   }
-  function resetFilters() { cats.clear(); decades.clear(); persons.clear(); regions.clear(); typed.person = typed.region = ""; allPersons = true; film = bio = unsolved = false; undated = true; }
+  function resetFilters() { cats.clear(); decades.clear(); persons.clear(); regions.clear(); typed.person = typed.region = ""; allPersons = true; picks.clear(); film = bio = unsolved = false; undated = true; }
   // Botón ✕ de la barra (donde exista): borra el texto y los filtros.
   const clearBtn = $("search-clear");
   function clearAll() {
@@ -247,6 +252,19 @@ export function createSearch({ cats: CATS, censored, onChange, onEnter, extra, n
     get persons() { return [...persons]; },
     get allPersons() { return allPersons; },
     setPerson(key) { persons.clear(); persons.add(key); apply(); },
+    /** Los recorridos puestos, por id. */
+    get picks() { return [...picks.keys()]; },
+    /** Pone o saca recorridos sugeridos. Se combinan entre sí y con el resto de los filtros. */
+    togglePick(...list) {
+      for (const p of list) {
+        if (picks.delete(p.id)) continue;
+        if (p.group) for (const other of [...picks.values()]) if (other.group === p.group) picks.delete(other.id);
+        picks.set(p.id, p);
+      }
+      apply();
+    },
+    /** Cuántas historias quedarían al sumar ese recorrido a lo que ya está puesto. */
+    countPick: p => countWith(p.group ? "group:" + p.group : null, p.test),
     get query() { return input.value.trim(); },
     // Carga los datos y aplica lo que venga en la dirección (?q=1994, ?persona=carlos-menem).
     init(stories, people, params = new URLSearchParams(location.search)) {

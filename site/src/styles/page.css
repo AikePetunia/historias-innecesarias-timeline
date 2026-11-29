@@ -123,3 +123,8 @@ details.conn > summary h3 { margin: 0; }
 }
 .remember { border-left: 4px solid var(--c-crimen); padding-left: 16px; }
 .page .remember .cta { color: var(--on-accent); }
+
+#codigo h3 { font: 800 1rem/1.2 var(--f-display); margin: 6px 0 0; }
+.page .support { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.page .support a { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; color: var(--ink); text-decoration: none; border: 1.5px solid var(--island-line); border-radius: 999px; padding: 10px 16px; }
+.page .support a:hover { border-color: var(--accent); }
