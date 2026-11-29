@@ -4,7 +4,9 @@ import ThemeToggle from "../../components/ThemeToggle.astro";
 import Base from "../../layouts/Base.astro";
 import YouTube from "../../components/YouTube.astro";
 import "../../styles/page.css";
-import { stories, byId, CATS, REL, storyUrl, connectionsOf, type Story } from "../../lib/data";
+import { stories, byId, CATS, REL, storyUrl, connectionsOf, placeText, dateRange, type Story } from "../../lib/data";
+import { people as shared, personInfo, personUrl } from "../../lib/views";
+import { shareHTML, sourcesHTML, facesHTML } from "../../scripts/story-bits.js";
 
 export function getStaticPaths() {
   return stories.map((s) => ({ params: { slug: s.slug }, props: { story: s } }));
@@ -12,7 +14,38 @@ export function getStaticPaths() {
 
 const { story: s } = Astro.props as { story: Story };
 const conns = connectionsOf(s.id);
-const extraFacts = s.facts.filter((f) => f.type !== "otro");
+const sharedKeys = new Set(shared.map((p) => p.key));
+const faces = Object.fromEntries(s.people.map((p) => [p.key, personInfo(p.key ?? "")]).filter(([, f]) => (f as { src?: string } | undefined)?.src));
+// adónde lleva cada cara: a su página si aparece en varias historias; si no, a su artículo de Wikipedia
+const faceLinks = s.people.map((p) => (sharedKeys.has(p.key ?? "") ? personUrl(p.key!) : `https://es.wikipedia.org/wiki/Especial:Buscar?search=${encodeURIComponent(personInfo(p.key ?? "")?.page ?? p.name)}`));
+
+const yearOf = (x: Story) => parseInt(String(x.start), 10);
+const timeKey = (x: Story) => String(x.start).padStart(10, "0");
+const dated = stories.filter((x) => x.start && !x.ageRestricted).sort((a, b) => timeKey(a).localeCompare(timeKey(b)));
+const at = dated.findIndex((x) => x.id === s.id);
+const prev = at > 0 ? dated[at - 1] : null, next = at >= 0 && at < dated.length - 1 ? dated[at + 1] : null;
+
+// Para seguir recorriendo: lo más cercano en el tiempo del mismo año, del mismo país y del mismo tema. Sin repetir.
+const used = new Set([s.id, ...conns.flatMap((c) => [c.a, c.b])]);
+const nearest = (list: Story[]) => list
+  .filter((x) => !used.has(x.id) && !x.ageRestricted)
+  .sort((a, b) => (s.start && a.start && b.start ? Math.abs(yearOf(a) - yearOf(s)) - Math.abs(yearOf(b) - yearOf(s)) : 0) || a.title.localeCompare(b.title))
+  .slice(0, 3)
+  .map((x) => (used.add(x.id), x));
+const groups = [
+  s.start ? { title: `También en ${yearOf(s)}`, list: nearest(stories.filter((x) => x.start && yearOf(x) === yearOf(s))) } : null,
+  s.countryCode ? { title: s.region && s.countryCode === "AR" ? `También en ${s.region}` : `También en ${s.country}`, list: nearest(stories.filter((x) => x.start && (s.countryCode === "AR" ? x.region === s.region && x.countryCode === "AR" : x.country === s.country))) } : null,
+  { title: `Más de ${(CATS[s.cat] ?? "este tema").toLowerCase()}`, list: nearest(stories.filter((x) => x.cat === s.cat)) },
+].filter((g) => g && g.list.length) as { title: string; list: Story[] }[];
+
+// El recorrido del caso: cuándo pasó y cómo terminó (o que sigue abierto).
+const openStatus = ["sin_resolver", "impune", "en_curso"].includes(s.status);
+const span = s.start && s.end ? parseInt(String(s.end), 10) - yearOf(s) : 0;
+const mapped = !!s.geo && ["lugar", "zona"].includes(String(s.geo[2]));
+const mins = s.duration ? Math.max(1, Math.round(s.duration / 60)) : 0;
+// Obras relacionadas que nombra el video, agrupadas por tipo.
+const WORKS: Record<string, string> = { pelicula: "Películas", serie: "Series", documental: "Documentales", libro: "Libros", cancion: "Canciones" };
+const works = Object.entries(WORKS).map(([type, label]) => ({ label, list: s.facts.filter((f) => f.type === type).map((f) => f.value) })).filter((w) => w.list.length);
 const UNSOLVED: Record<string, string> = { sin_resolver: "Sin resolver", impune: "Impune", en_curso: "En curso" };
 const canonical = new URL(`/historia/${s.slug}/`, Astro.site ?? Astro.url).toString();
 const description = `${s.dateText ? s.dateText + ". " : ""}${s.summary}`.slice(0, 200);
@@ -45,7 +78,7 @@ const jsonld = s.ageRestricted ? undefined : [
 ];
 ---
 <Base title={s.ageRestricted ? "Video con restricción de edad · Cronología de Historias Innecesarias" : `${s.title} · Cronología de Historias Innecesarias`} description={s.ageRestricted ? "Video con restricción de edad." : description} image={s.ageRestricted ? undefined : `https://i.ytimg.com/vi/${s.id}/hqdefault.jpg`} noindex={s.ageRestricted} type="article" jsonld={jsonld}>
-  <main class={`page ${s.ageRestricted ? "age-locked" : ""}`} style={`--catc: var(--c-${s.cat})`}>
+  <main class={`page story ${s.ageRestricted ? "age-locked" : ""}`} style={`--catc: var(--c-${s.cat})`}>
     {s.ageRestricted && (
       <section class="age-only">
         <a class="back" href="/">← Volver a la línea del tiempo</a>
@@ -56,107 +89,139 @@ const jsonld = s.ageRestricted ? undefined : [
       </section>
     )}
     <nav class="topbar" aria-label="Navegación">
+      <button type="button" class="goback" id="goback" hidden>← Volver</button>
       <a class="site" href="/">Historias Innecesarias, en el tiempo</a>
-      <span class="top-end"><a href={`/#${s.slug}`}>← Ver en la línea del tiempo</a><ThemeToggle /></span>
+      <span class="top-end"><a href={`/#${s.slug}`}>Ver en la línea del tiempo</a><ThemeToggle /></span>
     </nav>
 
     <header class="story-head">
       <div class="eyebrow">
         <span class="cat">{CATS[s.cat] ?? s.cat}</span>
         {s.bio && !s.ageRestricted && <span class="bio-tag">Biografía</span>}
-
         <span class="when">{s.dateText || "Sin fecha"}</span>
       </div>
       <h1>{s.title}</h1>
       {s.subtitle && s.subtitle !== s.title && <p class="subtitle">{s.subtitle}</p>}
-      {s.place && (
-        <p class="place">
-          <svg class="pin" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-          {s.flag} {[s.place, s.countryCode === "AR" ? s.region : "", s.country].filter((x, i, a) => x && !a.slice(0, i).some((y) => y && y.includes(x))).join(", ")}
-        </p>
-      )}
+      {s.place && <p class="place">{placeText(s)}</p>}
     </header>
 
-    <YouTube id={s.id} title={s.videoTitle} />
+    <div class="story-grid">
+      <aside class="ficha" aria-label="Ficha">
+        <h2>Ficha</h2>
+        <dl>
+          <dt>Cuándo</dt><dd>{dateRange(s)}</dd>
+          {s.place && <><dt>Dónde</dt><dd>{placeText(s)}{mapped && <a href={`/mapa/?q=${encodeURIComponent(s.title)}`}>Ver en el mapa</a>}</dd></>}
+          <dt>Tema</dt><dd>{CATS[s.cat] ?? s.cat}</dd>
+          {openStatus && <><dt>Estado</dt><dd><em class="state">{UNSOLVED[s.status]}</em> según el video</dd></>}
+          {mins > 0 && <><dt>Video</dt><dd>{mins} min</dd></>}
+          {s.film && <><dt>En pantalla</dt><dd>{s.film}</dd></>}
+          {s.people.length > 0 && <><dt>Personas</dt><dd><a href="#personas">{s.people.length} participan</a></dd></>}
+          {conns.length > 0 && <><dt>Conexiones</dt><dd><a href="#conexiones">{conns.length === 1 ? "1 historia" : `${conns.length} historias`}</a></dd></>}
+        </dl>
+        {s.start && <a class="ficha-btn" href={`/?anio=${yearOf(s)}`}>Ver todo {yearOf(s)} en la línea</a>}
+      </aside>
 
-    {UNSOLVED[s.status] && (
-      <section class="justice">
-        <b>{UNSOLVED[s.status]}</b>
-        {s.statusNote && <span>{s.statusNote}</span>}
-        <span class="muted">Que no se olvide: compartí la historia.</span>
-      </section>
-    )}
+      <div class="story-body">
+        <YouTube id={s.id} title={s.videoTitle} />
 
-    <p class="lead">{s.summary}</p>
+        <p class="lead">{s.summary}</p>
 
-    <div class="share">
-      <button type="button" class="share-btn" data-title={s.title} data-text={UNSOLVED[s.status] ? `Recordá este caso: ${s.title}` : s.title}>{UNSOLVED[s.status] ? "Compartir el caso" : "Compartir"}</button>
-      <a href={`https://wa.me/?text=${encodeURIComponent(s.title + " " + canonical)}`} target="_blank" rel="noopener">WhatsApp</a>
-      <a href={`https://x.com/intent/post?text=${encodeURIComponent(s.title)}&url=${encodeURIComponent(canonical)}`} target="_blank" rel="noopener">X</a>
+        {s.verify && (
+          <section>
+            <span class="flag">a verificar</span>
+            <p class="note">{s.verifyNote}</p>
+          </section>
+        )}
+
+        <Fragment set:html={shareHTML(s, canonical)} />
+
+        {s.start && (s.endText || openStatus) && (
+          <section>
+            <h2>El recorrido del caso</h2>
+            <ol class="course">
+              <li><b>{s.dateText}</b><span>El hecho{s.place ? `, en ${s.place}` : ""}.</span></li>
+              {s.endText && <li><b>{s.endText}</b><span>{span >= 1 ? `${span === 1 ? "Un año" : `${span.toLocaleString("es-AR")} años`} después.` : "El mismo año."}</span></li>}
+              {openStatus && <li class="pending"><b>{UNSOLVED[s.status]}</b><span>{s.statusNote || "Así figuraba cuando se publicó el video."}</span></li>}
+            </ol>
+          </section>
+        )}
+        {!s.start && s.endText && <p class="note">Desenlace: {s.endText}</p>}
+
+        {s.people.length > 0 && (
+          <section id="personas">
+            <h2>Personas</h2>
+            <div id="faces" data-links={JSON.stringify(faceLinks)}><Fragment set:html={facesHTML(s, faces)} /></div>
+            <ul class="people">
+              {s.people.map((p) => <li class={(faces as Record<string, unknown>)[p.key ?? ""] ? "has-face" : undefined}><b>{sharedKeys.has(p.key ?? "") ? <a href={personUrl(p.key!)}>{p.name}</a> : p.name}</b><span>{p.role}</span></li>)}
+            </ul>
+          </section>
+        )}
+
+        {conns.length > 0 && (
+          <section id="conexiones">
+            <h2>Conexiones</h2>
+            {conns.map((c) => {
+              const other = byId[c.a === s.id ? c.b : c.a];
+              const dir = c.kind === "consecuencia" ? (c.a === s.id ? "Esta historia llevó a:" : "Viene de:") : "Con:";
+              return (
+                <details class="conn">
+                  <summary>
+                    <span class={`badge ${c.origin === "dicha" ? "" : "inferred"}`}>{REL[c.kind]}</span>
+                    <h3>{c.title.charAt(0).toUpperCase() + c.title.slice(1)}</h3>
+                    <small>{dir} {other.ageRestricted ? "Video con restricción de edad" : other.title}</small>
+                  </summary>
+                  <p>{c.why}</p>
+                  {c.evidence.map((e) => (
+                    <div class="quote"><p>«{e.quote}»</p><small>en «{byId[e.in]?.title}»</small></div>
+                  ))}
+                  <a class="other" href={storyUrl(other)}>
+                    <img src={`https://i.ytimg.com/vi/${other.id}/mqdefault.jpg`} alt="" loading="lazy" />
+                    <span><b>{other.title}</b><small>{other.dateText || "Sin fecha"}</small></span>
+                  </a>
+                </details>
+              );
+            })}
+          </section>
+        )}
+
+        {works.length > 0 && (
+          <section>
+            <h2>Para ver, leer y escuchar</h2>
+            <dl class="works">
+              {works.map((w) => <><dt>{w.label}</dt><dd>{w.list.map((x) => <span>{x}</span>)}</dd></>)}
+            </dl>
+          </section>
+        )}
+
+        <section>
+          <h2>Fuentes</h2>
+          <div id="fuentes"><Fragment set:html={sourcesHTML(s)} /></div>
+        </section>
+      </div>
     </div>
 
-    {s.verify && (
-      <section>
-        <span class="flag">a verificar</span>
-        <p class="note">{s.verifyNote}</p>
-      </section>
-    )}
-
-    {s.endText && <p class="note">Desenlace: {s.endText}</p>}
-
-    {conns.length > 0 && (
-      <section>
-        <h2>Conexiones</h2>
-        {conns.map((c) => {
-          const other = byId[c.a === s.id ? c.b : c.a];
-          const dir = c.kind === "consecuencia" ? (c.a === s.id ? "Esta historia llevó a:" : "Viene de:") : "Con:";
-          return (
-            <details class="conn">
-              <summary>
-                <span class={`badge ${c.origin === "dicha" ? "" : "inferred"}`}>{REL[c.kind]}</span>
-                <h3>{c.title.charAt(0).toUpperCase() + c.title.slice(1)}</h3>
-                <small>{dir} {other.ageRestricted ? "Video con restricción de edad" : other.title}</small>
-              </summary>
-              <p>{c.why}</p>
-              {c.evidence.map((e) => (
-                <div class="quote"><p>«{e.quote}»</p><small>en «{byId[e.in]?.title}»</small></div>
+    {groups.length > 0 && (
+      <section class="more-stories">
+        <h2>Seguí recorriendo</h2>
+        {groups.map((g) => (
+          <div>
+            <h3>{g.title}</h3>
+            <ul>
+              {g.list.map((x) => (
+                <li><a href={storyUrl(x)}><img src={`https://i.ytimg.com/vi/${x.id}/mqdefault.jpg`} alt="" loading="lazy" /><b>{x.title}</b><small>{x.dateText || "Sin fecha"}</small></a></li>
               ))}
-              <a class="other" href={storyUrl(other)}>
-                <img src={`https://i.ytimg.com/vi/${other.id}/mqdefault.jpg`} alt="" loading="lazy" />
-                <span><b>{other.title}</b><small>{other.dateText || "Sin fecha"}</small></span>
-              </a>
-            </details>
-          );
-        })}
+            </ul>
+          </div>
+        ))}
       </section>
     )}
 
-    {s.people.length > 0 && (
-      <section>
-        <h2>Personas</h2>
-        <ul class="people">
-          {s.people.map((p) => <li><b>{p.name}</b><span>{p.role}</span></li>)}
-        </ul>
-      </section>
+    {(prev || next) && (
+      <nav class="in-time" aria-label="Anterior y siguiente en el tiempo">
+        {prev ? <a href={storyUrl(prev)}><small>← Antes en el tiempo · {prev.dateText}</small><b>{prev.title}</b></a> : <span />}
+        {next && <a class="after" href={storyUrl(next)}><small>{next.dateText} · Después en el tiempo →</small><b>{next.title}</b></a>}
+      </nav>
     )}
-
-    {extraFacts.length > 0 && (
-      <section>
-        <h2>Datos</h2>
-        <ul>
-          {extraFacts.map((f) => <li>{f.value}</li>)}
-        </ul>
-      </section>
-    )}
-
-    <section>
-      <h2>Fuentes</h2>
-      <ul class="sources">
-        <li><a href={`https://www.youtube.com/watch?v=${s.id}`} target="_blank" rel="noopener">El video: {s.videoTitle}</a></li>
-        {s.sources.map((src) => <li><a href={src.url} target="_blank" rel="noopener">{src.site}</a> <small>{src.url.replace(/^https?:\/\/(www\.)?/, "").slice(0, 70)}</small></li>)}
-      </ul>
-      {s.sources.length === 0 && <p class="note">La descripción del video no lista fuentes.</p>}
-    </section>
 
     <footer class="page-foot">
       {!s.reviewed && <p>Datos extraídos automáticamente de la transcripción del video y todavía sin revisión humana.</p>}
@@ -165,6 +230,32 @@ const jsonld = s.ageRestricted ? undefined : [
   </main>
   <Brand />
   <script>
+    import { bindShare } from "../../scripts/story-bits.js";
+    bindShare();
+    const faces = document.getElementById("faces");
+    if (faces) {
+      const links: string[] = JSON.parse(faces.dataset.links!);
+      faces.querySelectorAll<HTMLElement>("[data-face]").forEach((b) => b.addEventListener("click", () => {
+        const to = links[Number(b.dataset.face)];
+        if (to.startsWith("/")) location.href = to; else window.open(to, "_blank", "noopener");
+      }));
+    }
+    // En el celular, una lista larga de fuentes arranca plegada: algunas historias tienen decenas.
+    const sources = [...document.querySelectorAll<HTMLElement>("#fuentes .sources li")];
+    if (sources.length > 7 && matchMedia("(max-width: 640px)").matches) {
+      const more = document.createElement("button");
+      more.type = "button"; more.className = "more-sources";
+      more.textContent = `Ver las ${sources.length} fuentes`;
+      sources.slice(5).forEach((li) => (li.hidden = true));
+      more.addEventListener("click", () => { sources.forEach((li) => (li.hidden = false)); more.remove(); });
+      document.getElementById("fuentes")!.appendChild(more);
+    }
+    // «Volver» regresa al paso anterior (el año, la lista o los filtros que se estaban viendo). Solo aparece si se llegó desde el sitio.
+    let inside = false;
+    try { inside = history.length > 1 && !!document.referrer && new URL(document.referrer).origin === location.origin; } catch { /* sin referencia */ }
+    const back = document.getElementById("goback")!;
+    back.hidden = !inside;
+    back.addEventListener("click", () => history.back());
     // Restricción de edad: censurado hasta confirmar. "Todos" queda guardado en el navegador.
     const AGE_KEY = "hi-age-ok";
     const unlock = (el: Element) => el.classList.remove("age-locked");
@@ -178,12 +269,80 @@ const jsonld = s.ageRestricted ? undefined : [
         unlock(el);
       });
     });
-    document.querySelectorAll<HTMLButtonElement>(".share-btn").forEach((b) => {
-      b.addEventListener("click", async () => {
-        const data = { title: b.dataset.title, text: b.dataset.text, url: location.href };
-        if (navigator.share) { try { await navigator.share(data); return; } catch { /* cancelado */ } }
-        try { await navigator.clipboard.writeText(location.href); b.textContent = "Link copiado"; } catch { b.textContent = location.href; }
-      });
-    });
   </script>
 </Base>
+
+<style is:global>
+  .page.story { max-width: 1120px; }
+  .goback { font: 700 13.5px/1 var(--f-body); color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 999px; padding: 9px 14px; cursor: pointer; }
+  .goback[hidden] { display: none; }
+  .goback:hover { border-color: var(--accent); }
+  .story .topbar { justify-content: flex-start; }
+  .story-grid { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 36px; align-items: start; }
+  .story-body { grid-column: 1; grid-row: 1; display: grid; gap: 28px; min-width: 0; }
+  .story .lead { max-width: none; }
+  .ficha { grid-column: 2; grid-row: 1; position: sticky; top: 16px; display: grid; gap: 12px; padding: 16px; border: 1.5px solid var(--island-line); border-top: 4px solid var(--catc); border-radius: 12px; background: var(--island); }
+  .ficha h2 { margin: 0; font-size: 1.05rem; }
+  .ficha dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 8px 14px; font-size: 14px; }
+  .ficha dt { color: var(--muted); }
+  .ficha dd { margin: 0; overflow-wrap: anywhere; }
+  .ficha dd a { display: block; }
+  .ficha .state { font-style: normal; font-weight: 800; color: var(--c-crimen); }
+  .page .ficha-btn { text-align: center; font-weight: 700; font-size: 14px; color: var(--on-accent); background: var(--accent); border-radius: 9px; padding: 11px; text-decoration: none; }
+  .course { list-style: none; margin: 0; padding: 0; display: grid; }
+  .course li { position: relative; display: grid; gap: 2px; padding: 0 0 18px 28px; }
+  .course li::before { content: ""; position: absolute; left: 6px; top: 6px; bottom: -6px; width: 3px; background: color-mix(in srgb, var(--catc) 60%, transparent); }
+  .course li:last-child { padding-bottom: 0; }
+  .course li:last-child::before { display: none; }
+  .course li::after { content: ""; position: absolute; left: 0; top: 3px; width: 15px; height: 15px; box-sizing: border-box; border-radius: 50%; background: var(--catc); border: 2.5px solid var(--bg); box-shadow: 0 0 0 2px var(--catc); }
+  .course li.pending::after { background: var(--bg); border-color: var(--bg); box-shadow: 0 0 0 2px var(--c-crimen); }
+  .course li.pending b { color: var(--c-crimen); text-transform: uppercase; letter-spacing: .03em; }
+  .course span { color: var(--muted); font-size: 14px; }
+  .story .people { margin-top: 12px; }
+  .works { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 16px; font-size: 14.5px; }
+  .works dt { color: var(--muted); font-weight: 700; }
+  .works dd { margin: 0; display: grid; gap: 3px; }
+  @media (max-width: 520px) { .works { grid-template-columns: 1fr; gap: 2px; } .works dd { margin-bottom: 10px; } }
+  .more-stories h3 { margin: 6px 0 8px; font: 700 13px/1.2 var(--f-body); text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
+  .more-stories ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; }
+  .page .more-stories a { display: grid; gap: 5px; align-content: start; height: 100%; padding: 8px; border: 1.5px solid var(--island-line); border-radius: 10px; color: var(--ink); text-decoration: none; }
+  .page .more-stories a:hover { border-color: var(--accent); }
+  .more-stories img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 6px; }
+  .more-stories b { font-size: 14px; line-height: 1.3; }
+  .more-stories small { color: var(--muted); font-size: 12px; }
+  .in-time { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .page .in-time a { display: grid; gap: 4px; align-content: start; padding: 12px 14px; border: 1.5px solid var(--island-line); border-radius: 10px; color: var(--ink); text-decoration: none; }
+  .page .in-time a:hover { border-color: var(--accent); }
+  .in-time small { color: var(--muted); font-size: 12px; }
+  .in-time .after { text-align: right; }
+  @media (max-width: 860px) {
+    .story-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+    .story-body, .ficha { grid-column: 1; grid-row: auto; }
+    .ficha { position: static; }
+    .story .topbar .site { display: none; }
+  }
+  @media (max-width: 520px) { .in-time { grid-template-columns: 1fr; } .in-time .after { text-align: left; } }
+  @media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+    .page.story { gap: 20px; padding-top: 8px; }
+    .story .goback, .story .topbar a { display: inline-flex; align-items: center; min-height: 40px; box-sizing: border-box; }
+    .story .goback[hidden] { display: none; }
+    /* primero el video y de qué se trata; la ficha viene después */
+    .story-grid { gap: 20px; }
+    .story-grid .story-body { display: contents; }
+    .story-grid .story-body > * { order: 3; min-width: 0; }
+    .story-grid .story-body > :nth-child(1) { order: 0; }
+    .story-grid .story-body > .lead { order: 1; }
+    .story-grid .ficha { order: 2; }
+    .story .lead { font-size: 16px; }
+    .ficha dl { row-gap: 14px; }
+    /* quien ya sale arriba con su cara no se repite en la lista */
+    .story .people li.has-face { display: none; }
+    .page .sources li { padding-block: 3px; line-height: 1.4; }
+    .page .sources a { display: inline-block; padding-block: 4px; }
+    .more-sources { justify-self: start; min-height: 44px; margin-top: 10px; padding: 0 18px; font: 700 14px/1 var(--f-body); color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 999px; cursor: pointer; }
+    .more-stories ul { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .page .more-stories a { grid-template-columns: 112px minmax(0, 1fr); grid-template-rows: auto 1fr; gap: 3px 11px; }
+    .more-stories img { grid-row: 1 / span 2; align-self: start; }
+    .fc-credits summary { padding-block: 10px; }
+  }
+</style>

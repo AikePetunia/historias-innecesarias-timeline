@@ -250,7 +250,7 @@ const used = cIds.map((id) => byId[id]);
   .gpanel .gwhy p { color: var(--ink); }
   .gpanel .gwhy p b { color: var(--muted); font-weight: 700; }
   .gpair .ggo { margin: 0 10px 10px; padding: 6px 10px; font: 700 12px/1 var(--f-body); color: var(--ink); background: var(--grid); border: 0; border-radius: 999px; cursor: pointer; }
-  @media (max-width: 640px) {
+  @media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
     .gpanel { top: auto; right: 8px; left: 8px; bottom: 8px; width: auto; max-height: 76%; gap: 8px; padding: 10px; }
     /* en el celular la respuesta a "qué los une" tiene que verse sin scrollear la ficha */
     .gpanel .face { width: 44px; height: 44px; }
@@ -259,7 +259,10 @@ const used = cIds.map((id) => byId[id]);
     .gpanel .gmain, .gpanel .galt { padding: 8px; font-size: 13px; }
     .gpanel .gnote { display: none; }
     .ghint { display: none; }
-    .gkey { font-size: 11px; padding: 6px 8px; }
+    .gpanel .gback, .gpanel .ggo { min-height: 38px; }
+    .gpair > summary { padding-block: 12px; }
+    /* abajo a la izquierda: arriba tapaba nombres */
+    .gkey { top: auto; bottom: 8px; left: 8px; font-size: 11.5px; padding: 6px 8px; gap: 2px; }
     /* con la ficha abierta, los botones de zoom la taparían */
     body:has(.gpanel:not([hidden])) .vzoom { display: none; }
   }

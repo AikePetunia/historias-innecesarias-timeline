@@ -19,6 +19,11 @@ const TILES: Record<string, [number, number, number?, number?]> = {
   "Tierra del Fuego": [1, 8], "Islas del Atlántico Sur": [3, 8],
 };
 const SHORT: Record<string, string> = { "Provincia de Buenos Aires": "Buenos Aires", "Santiago del Estero": "Sgo. del Estero", "Islas del Atlántico Sur": "Malvinas e islas", "Tierra del Fuego": "T. del Fuego" };
+// en una baldosa angosta los nombres largos van en dos renglones, así se leen también achicados en el celular
+const nameLines = (name: string, w: number) => {
+  const cut = name.lastIndexOf(" ", name.length > 13 ? 10 : name.length);
+  return w > 1 || name.length <= 11 || cut < 0 ? [name] : [name.slice(0, cut), name.slice(cut + 1)];
+};
 const slugify = (t: string) => t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 const byDate = (a: (typeof stories)[number], b: (typeof stories)[number]) => (yearOf(a.start) ?? 9999) - (yearOf(b.start) ?? 9999);
 
@@ -99,9 +104,9 @@ const sections = [
   </div>
 
   <div class="mnote" data-only-m="map">
-    <span><b>{located.length}</b> de {stories.length} historias en el mapa. Las ubicaciones son aproximadas.</span>
+    <span><b>{located.length}</b> de {stories.length} historias en el mapa<span class="mlong">. Las ubicaciones son aproximadas.</span></span>
     <details>
-      <summary>{offMap.length} no están: no tienen ubicación precisa</summary>
+      <summary>{offMap.length} no están<span class="mlong">: no tienen ubicación precisa</span></summary>
       <div class="moff">
         <p>De estas solo se sabe la provincia o el país, o no se pudo ubicar el lugar. Ponerlas en un punto sería inventar dónde pasaron. Muchas están en <a href="#provincias">Por provincia y país</a>.</p>
         <ul>{offMap.map((s) => <li><a href={storyUrl(s)}>{s.ageRestricted ? "Video con restricción de edad" : s.title}</a> <small>{placeText(s) || "sin lugar cargado"}</small></li>)}</ul>
@@ -121,7 +126,7 @@ const sections = [
           const inner = (
             <g>
               <rect x={x} y={y} width={ww} height={hh} rx="10" fill={n ? "var(--accent)" : "transparent"} fill-opacity={op} stroke={n ? "var(--accent)" : "var(--island-line)"} stroke-width="1.5" stroke-dasharray={n ? "" : "4 4"} />
-              <text x={x + 10} y={y + 22} font-size="13" font-weight="800" class={n ? "" : "muted"} style={op > 0.6 ? "fill: var(--bg)" : undefined}>{SHORT[p.name] ?? p.name}</text>
+              <text font-size="13" font-weight="800" class={n ? "tn" : "tn muted"} style={op > 0.6 ? "fill: var(--bg)" : undefined}>{nameLines(SHORT[p.name] ?? p.name, w).map((line, i) => <tspan x={x + 9} y={y + 22 + i * 19}>{line}</tspan>)}</text>
               <text x={x + 10} y={y + hh - 12} font-size={n ? 28 : 16} font-weight="800" class={n ? "hand" : "hand muted"} style={op > 0.6 ? "fill: var(--bg)" : undefined}>{n || "—"}</text>
             </g>
           );
@@ -254,7 +259,7 @@ const sections = [
   .mpanel li b { display: block; font: 700 13px/1.3 var(--f-body); }
   .mpanel .known b { display: inline; }
   .mpanel li small { display: block; font-size: 12px; color: var(--muted); }
-  @media (max-width: 640px) {
+  @media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
     .mpanel { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; max-height: 78%; gap: 6px; padding: 10px; }
     .mpanel .mtop { grid-template-columns: 92px 1fr; }
     /* en el celular el mapa necesita el alto: la explicación se ve en pantallas más grandes */
@@ -262,5 +267,26 @@ const sections = [
     .gwrap:has(.mpanel:not([hidden])) .mtools { display: none; }
     .mright .focus-label { display: none; }
     .mlegend { display: none; }
+    /* el título y el selector en un renglón; debajo del mapa, otro solo */
+    .mlong { display: none; }
+    .mnote { font-size: 12.5px; gap: 2px 12px; margin-top: 4px; }
+    .mnote summary { padding-block: 5px; }
+    .moff li a { display: inline-block; padding-block: 6px; }
+    /* la barra va arriba del crédito del mapa, que si no quedaba tapado */
+    .mtools { bottom: 34px; left: 8px; }
+    .mtools button { min-height: 40px; }
+    .mright { top: 8px; right: 8px; gap: 6px; }
+    .mzoom button { width: 40px; height: 40px; }
+    .map-compass { width: 46px; height: 46px; }
+    .map-compass svg { width: 38px; height: 38px; }
+    .mpanel .back, .mpanel .x { min-height: 38px; }
+    .mpanel .x { width: 38px; height: 38px; }
+    .mpanel .mmain, .mpanel .malt { padding-block: 11px; }
+    .mpanel li button { padding-block: 9px; }
+    .map-ar .tn { font-size: 17px; }
+    .map-ar .hand { font-size: 34px; }
+    .map-ar .hand.muted { font-size: 20px; }
+    .countries { grid-template-columns: 1fr 1fr; }
+    .countries a { min-height: 46px; box-sizing: border-box; }
   }
 </style>

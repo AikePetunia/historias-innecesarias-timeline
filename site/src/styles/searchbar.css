@@ -30,7 +30,7 @@
 .msearch .select { width: 100%; height: 34px; padding: 0 8px; font: 600 13px var(--f-body); color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 7px; }
 .msearch .filters-foot { display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--island-line); padding-top: 10px; font-size: 13px; color: var(--muted); }
 .msearch .link-btn { all: unset; cursor: pointer; color: var(--link); font-weight: 600; }
-@media (max-width: 640px) { .msearch .searchbox .lbl { display: none; } }
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) { .msearch .searchbox .lbl { display: none; } }
 .msearch.isearch .searchbox { position: static; transform: none; width: 100%; flex-wrap: wrap; }
 .msearch.isearch .filters { top: calc(100% + 6px); left: 0; transform: none; width: 100%; max-height: 65vh; }
 .msearch.isearch { position: relative; z-index: 4; }
@@ -40,4 +40,16 @@
 .msearch .sb-clear[hidden] { display: none; }
 .msearch.isearch input::-webkit-search-cancel-button { display: none; }
 /* En celular, con los filtros abiertos, los botones fijos de abajo los taparían. */
-@media (max-width: 640px) { body:has(.isearch .filters:not([hidden])) :is(.brand, .vzoom) { display: none; } }
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) { body:has(.isearch .filters:not([hidden])) :is(.brand, .vzoom) { display: none; } }
+
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+  .msearch input#search { align-self: stretch; min-height: 44px; text-overflow: ellipsis; }
+  .msearch .sb-filters { min-width: 24px; min-height: 22px; justify-content: center; padding: 10px; }
+  .msearch .sb-clear { width: 34px; height: 34px; }
+  .msearch .chip { min-height: 22px; padding: 8px 12px; }
+  .msearch .check { min-height: 40px; }
+  .msearch .check input { width: 20px; height: 20px; flex: none; }
+  .msearch .facet-opt { min-height: 40px; }
+  /* los filtros llegan hasta las pestañas y se desplazan adentro */
+  .msearch.isearch .filters { max-height: min(62vh, 100dvh - var(--tabbar) - 190px); overscroll-behavior: contain; }
+}

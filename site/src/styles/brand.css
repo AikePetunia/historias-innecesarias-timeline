@@ -15,7 +15,7 @@
 .brand-more p { margin: 0; font-size: 13px; line-height: 1.45; color: var(--muted); }
 .brand-more a { color: var(--link); }
 .brand-more .redes { padding-block: 4px; }
-@media (max-width: 640px) {
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
   .brand { max-width: calc(100vw - 124px); }
   .brand-toggle .marca img { height: 28px; }
 }

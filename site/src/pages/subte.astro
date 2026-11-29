@@ -79,6 +79,15 @@ const curve = (c: (typeof conns)[number]) => {
   return `M${a.x} ${a.y} C${a.x} ${my} ${b.x} ${my} ${b.x} ${b.y}`;
 };
 const used = dated.filter((s) => pos[s.id]);
+
+// Celular: el dibujo entero no entra, así que cada línea tiene un botón que lleva a su estación con más combinaciones
+// (si ninguna tiene, a la del medio).
+const degreeOf = (id: string) => conns.filter((c) => c.a === id || c.b === id).length;
+const stops = lines.map((l, i) => {
+  const list = l.list.map((s) => pos[s.id]).sort((a, b) => a.x - b.x);
+  const best = list.reduce((top, p) => (degreeOf(p.s.id) > degreeOf(top.s.id) ? p : top), list[Math.floor(list.length / 2)]);
+  return { k: l.k, letter: LETTERS[i], x: Math.round(best.x), y: Math.round(band[i].y - 20) };
+});
 ---
 <ViewShell title="Subte de historias · Historias Innecesarias, en el tiempo" description="Las historias del canal como un mapa de subte: cada tema es una línea, cada década una zona y las conexiones entre historias son combinaciones." current="subte" miniData={miniJSON(used)} zoom>
   <div class="vhead vcompact">
@@ -97,11 +106,15 @@ const used = dated.filter((s) => pos[s.id]);
       </span>
       <details>
         <summary>Cómo leerlo</summary>
+        <p class="skey">Línea entera: una llevó a la otra. Rayas: misma persona. Puntos: mismo momento.</p>
         <p>Las estaciones grandes tienen combinación: una conexión con otra historia (la misma persona, una que llevó a la otra o el mismo momento). Hay {conns.length} combinaciones y {used.length} estaciones.</p>
       </details>
     </div>
     <p id="search-status" role="status" hidden></p>
   </div>
+  <nav class="sjump" aria-label="Ir a una línea">
+    {stops.map((t, i) => <button type="button" data-line-x={t.x} data-line-y={t.y} aria-pressed={i === 0 ? "true" : "false"} style={`--catc: ${COLORS[t.k]}`}><i aria-hidden="true">{t.letter}</i>{CATS[t.k]}</button>)}
+  </nav>
   <div class="gwrap" data-anchor>
     <FocusButton />
   <div class="vscroll">
@@ -111,7 +124,7 @@ const used = dated.filter((s) => pos[s.id]);
         <span class={z === "pre" ? "pre" : undefined} style={`left:${(zoneX[z] / WIDTH) * 100}%; width:${(zoneW[z] / WIDTH) * 100}%`}><b class="long hand">{zoneLabel(z)}</b><b class="mid hand">{z === "pre" ? "<1900" : z}</b></span>
       ))}
     </div>
-    <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} width={WIDTH} height={HEIGHT} data-k0="0.85" role="img" aria-label="Mapa de subte de las historias">
+    <svg viewBox={`0 0 ${WIDTH} ${HEIGHT}`} width={WIDTH} height={HEIGHT} data-k0="0.85" data-k0-small="1" data-start-small={`${stops[0].x} ${stops[0].y}`} role="img" aria-label="Mapa de subte de las historias">
       {zones.map((z) => (
         <g>
           <line x1={zoneX[z]} y1={0} x2={zoneX[z]} y2={HEIGHT - 10} stroke="var(--island-line)" stroke-dasharray="2 6" />
@@ -148,6 +161,14 @@ const used = dated.filter((s) => pos[s.id]);
   <script type="application/json" id="cats-data" set:html={JSON.stringify(CATS)} />
   <script>
     import "../scripts/dimsearch.ts";
+    const box = document.querySelector<HTMLElement>(".gwrap .vscroll")!, svg = box.querySelector("svg")!;
+    const chips = [...document.querySelectorAll<HTMLButtonElement>(".sjump button")];
+    chips.forEach((b) => b.addEventListener("click", () => {
+      const k = svg.getBoundingClientRect().width / svg.viewBox.baseVal.width;
+      box.scrollTo({ left: Number(b.dataset.lineX) * k - box.clientWidth / 2, top: Number(b.dataset.lineY) * k - box.clientHeight / 2, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+      chips.forEach((c) => c.setAttribute("aria-pressed", String(c === b)));
+      b.scrollIntoView({ block: "nearest", inline: "center" });
+    }));
   </script>
 </ViewShell>
 
@@ -171,4 +192,14 @@ const used = dated.filter((s) => pos[s.id]);
   @container (max-width: 112px) { .saxis .pre .long { display: none; } .saxis .pre .mid { display: grid; } }
   @container (max-width: 40px) { .saxis .pre .mid { display: none; } }
   .gwrap[data-anchor] > .focus-btn { top: 44px; }
+  .sjump, .skey { display: none; }
+  @media (max-width: 640px), (orientation: landscape) and (max-height: 500px) and (max-width: 1100px) {
+    .slegend { display: none; }
+    .skey { display: block; }
+    .sjump { flex: none; display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; margin: 0 0 8px; }
+    .sjump button { flex: none; display: inline-flex; align-items: center; gap: 7px; min-height: 38px; padding: 0 12px 0 6px; font: 700 13px/1 var(--f-body); color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 999px; cursor: pointer; }
+    .sjump i { display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--catc); color: var(--bg); font: 800 13px/1 var(--f-body); font-style: normal; }
+    .sjump button[aria-pressed="true"] { border-color: var(--catc); }
+    html.focus-view .sjump { display: none; }
+  }
 </style>

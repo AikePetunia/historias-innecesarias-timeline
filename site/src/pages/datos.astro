@@ -178,4 +178,17 @@ const when = (s: Story) => s.dateText || "sin fecha";
   details { border-bottom: 1px solid var(--island-line); padding: 8px 0; }
   summary { cursor: pointer; font-weight: 700; }
   .muted { opacity: .75; }
+  @media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+    .datos { padding: 0; }
+    .figs { grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 22px; }
+    .figs div { padding: 8px 12px; }
+    .figs div:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    .figs dd { font-size: 1.6rem; }
+    .bars li { grid-template-columns: minmax(0, 128px) minmax(0, 1fr) auto; gap: 8px; }
+    .bars b { min-width: 64px; text-align: right; }
+    .bars b small { display: block; font-size: 11.5px; }
+    .leaps { padding-left: 20px; }
+    summary { padding-block: 8px; }
+    section ol a { display: inline-block; padding-block: 3px; }
+  }
 </style>

@@ -1,0 +1,80 @@
+---
+// Navegación del celular: pestañas abajo, al alcance del pulgar. En pantallas anchas no se muestra
+// (ahí van ViewNav arriba y el botón del canal). «Más» junta las demás vistas y lo del sitio.
+import Redes from "./Redes.astro";
+import ThemeToggle from "./ThemeToggle.astro";
+import { counts, openTotal } from "../lib/data";
+import "../styles/mobilenav.css";
+import "../styles/horizontal.css";
+
+const path = Astro.url.pathname;
+const at = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
+const tabs = [
+  ["linea", "/", "Línea", '<path d="M3 12h18"/><circle cx="7" cy="12" r="2.4"/><circle cx="16" cy="12" r="2.4"/><path d="M7 9.600V5M16 14.400V19"/>'],
+  ["indice", "/historias/", "Índice", '<path d="M6 4v16"/><circle cx="6" cy="7" r="2"/><circle cx="6" cy="16" r="2"/><path d="M11 7h9M11 16h9"/>'],
+  ["mapa", "/mapa/", "Mapa", '<path d="M12 21s6.500-5.800 6.500-11a6.500 6.500 0 0 0-13 0c0 5.200 6.500 11 6.500 11z"/><circle cx="12" cy="10" r="2.300"/>'],
+  ["hoy", "/hoy/", "Hoy", '<rect x="4" y="5.500" width="16" height="15" rx="2.500"/><path d="M4 10h16M8.500 3v4.500M15.500 3v4.500"/>'],
+] as const;
+const more = [
+  ["/subte/", "Subte", "Cada tema es una línea"],
+  ["/grafo/", "Grafo", "Quiénes y qué se conecta"],
+  ["/personas/", "Personas", "Quiénes aparecen en varias"],
+  ["/datos/", "Datos", "Conexiones en números"],
+] as const;
+const inMore = [...more.map((m) => m[0]), "/persona/", "/acerca/"].some(at);
+---
+<nav class="tabbar" aria-label="Vistas">
+  {tabs.map(([k, href, label, icon]) => (
+    <a href={href} data-view={k} aria-current={at(href) ? "page" : undefined}>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" set:html={icon} />
+      <span>{label}</span>
+    </a>
+  ))}
+  <button type="button" id="tab-more" aria-haspopup="dialog" aria-controls="more-sheet" aria-current={inMore ? "true" : undefined}>
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg>
+    <span>Más</span>
+  </button>
+</nav>
+
+<button type="button" class="hz-menu" id="hz-menu" aria-haspopup="dialog" aria-controls="more-sheet" aria-label="Menú: vistas y datos del sitio" title="Menú">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+</button>
+
+<dialog class="more-sheet" id="more-sheet" aria-label="Más vistas y datos del sitio">
+  <div class="ms-in">
+    <ul class="ms-views">
+      {tabs.map(([k, href, label]) => (
+        <li class="ms-main"><a href={href} aria-current={at(href) ? "page" : undefined}><b>{label}</b></a></li>
+      ))}
+      {more.map(([href, label, say]) => (
+        <li><a href={href} aria-current={at(href) || (href === "/personas/" && at("/persona/")) ? "page" : undefined}><b>{label}</b><small>{say}</small></a></li>
+      ))}
+    </ul>
+    <ul class="ms-links">
+      <li><a href="/acerca/" aria-current={at("/acerca/") ? "page" : undefined}>Más información</a></li>
+      <li><a href="/historias/?sinjusticia=1">Los {openTotal} casos sin cerrar</a></li>
+      <li><a href="/acerca/#codigo">Apoyá el proyecto</a></li>
+    </ul>
+    <Redes repo />
+    <p>Proyecto hecho por fans, no oficial. {counts.included} de {counts.channel} videos del canal.</p>
+    <div class="ms-foot">
+      <span class="ms-theme"><ThemeToggle /> Tema claro u oscuro</span>
+      <button type="button" id="more-close">Cerrar</button>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  const sheet = document.getElementById("more-sheet") as HTMLDialogElement;
+  for (const id of ["tab-more", "hz-menu"]) document.getElementById(id)!.addEventListener("click", () => sheet.showModal());
+  document.getElementById("more-close")!.addEventListener("click", () => sheet.close());
+  // tocar afuera de la hoja la cierra
+  sheet.addEventListener("click", (e) => { if (e.target === sheet) sheet.close(); });
+  // al volver con «atrás» no tiene que quedar abierta
+  addEventListener("pageshow", () => sheet.open && sheet.close());
+  // al cambiar de vista se conserva la búsqueda (?q=)
+  const q = new URLSearchParams(location.search).get("q");
+  if (q) document.querySelectorAll<HTMLAnchorElement>('.tabbar a, .ms-views a').forEach((a) => {
+    if (["/", "/historias/", "/mapa/", "/subte/", "/grafo/"].includes(a.pathname)) a.href = a.pathname + "?q=" + encodeURIComponent(q);
+  });
+</script>

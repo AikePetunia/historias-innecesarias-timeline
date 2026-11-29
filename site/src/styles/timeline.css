@@ -88,7 +88,7 @@ body { overflow: hidden; }
 .actions { display: flex; flex-wrap: wrap; gap: 8px; }
 
 @media (max-width: 900px) { .legend { display: none; } }
-@media (max-width: 640px) {
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
   .tools { top: auto; bottom: calc(66px + env(safe-area-inset-bottom, 0px)); }
   .cats { flex-wrap: nowrap; overflow-x: auto; right: max(12px, env(safe-area-inset-right, 0px)); scrollbar-width: none; }
   .cats .btn, .cats .select { flex: none; }
@@ -143,7 +143,7 @@ body { overflow: hidden; }
 .people-toggle summary { cursor: pointer; font: 700 14px/1.2 var(--f-body); padding: 4px 0; }
 .people-toggle .tags { margin-top: 8px; }
 
-@media (max-width: 640px) {
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
   .filters { top: auto; bottom: calc(66px + env(safe-area-inset-bottom, 0px)); max-height: 70vh; }
 }
 
@@ -159,7 +159,7 @@ button.tag:hover, button.tag[aria-pressed="true"] { background: var(--grid); }
 button.tag .n { background: var(--accent); color: var(--on-accent); border-radius: 999px; font-size: 10px; padding: 1px 5px; }
 .person-card { display: grid; gap: 6px; margin-top: 10px; padding: 10px; border: 1.5px dashed var(--island-line); border-radius: 8px; }
 .person-card .wiki { color: var(--link); font-weight: 600; font-size: 13px; }
-@media (max-width: 640px) {
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
   .tools { bottom: calc(12px + env(safe-area-inset-bottom, 0px)); left: max(12px, env(safe-area-inset-left, 0px)); right: auto; }
   .filters { bottom: calc(64px + env(safe-area-inset-bottom, 0px)); }
 }
@@ -222,7 +222,7 @@ img.censored { filter: blur(14px) grayscale(.6) brightness(.6); }
   position: fixed; left: 50%; transform: translateX(-50%); top: calc(64px + env(safe-area-inset-top, 0px)); z-index: 5;
   font: 600 12px/1.3 ui-monospace, monospace; background: #111; color: #9f9; padding: 6px 9px; border-radius: 6px; white-space: pre;
 }
-@media (max-width: 640px) {
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
   .searchbox { left: max(12px, env(safe-area-inset-left, 0px)); width: auto; }
   .searchbox .lbl { display: none; }
   .tools { top: auto; bottom: calc(66px + env(safe-area-inset-bottom, 0px)); left: max(12px, env(safe-area-inset-left, 0px)); right: auto; }
@@ -243,7 +243,7 @@ img.censored { filter: blur(14px) grayscale(.6) brightness(.6); }
 .tools .ico { display: none; }
 /* Con el panel abierto, la búsqueda se corre al espacio libre de la izquierda. */
 
-@media (max-width: 640px) {
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
   .searchbox { left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); width: auto; transform: none; }
   .filters { left: max(12px, env(safe-area-inset-left, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); width: auto; transform: none; top: calc(64px + env(safe-area-inset-top, 0px)); bottom: auto; max-height: 70vh; }
   .tools { top: auto; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); right: max(12px, env(safe-area-inset-right, 0px)); left: auto; flex-direction: column; }
@@ -291,43 +291,139 @@ details.rel[open] > summary { margin-bottom: 8px; }
 
 /* ——— panel ampliable ——— */
 .panel { --pw: min(460px, 100vw - 24px); width: calc(var(--pw)); }
-.pgrid { display: contents; }
+.pgrid, .pcol { display: contents; }
+/* angosto: una sola tira, en este orden (lo que no se nombra va al final, en el suyo) */
+.panel .pgrid .pcol > * { order: 6; }
+.panel .pgrid .pcol > .media { order: 1; }
+.panel .pgrid .pcol > .psum { order: 2; }
+.panel .pgrid .pcol > .film { order: 3; }
+.panel .pgrid .pcol > .actions { order: 4; }
+.panel .pgrid .pcol > .sharebox { order: 5; }
 .pfaces { display: none; }
-.panel-handle { position: fixed; z-index: 4; top: 50%; right: calc(12px + min(460px, 100vw - 24px) - 1px); width: 26px; height: 66px; display: none; align-items: center; justify-content: center; padding: 0; color: var(--ink); background: var(--island); border: 1px solid var(--island-line); border-right: 0; border-radius: 12px 0 0 12px; cursor: pointer; box-shadow: -6px 6px 18px rgba(0,0,0,.16); transition: right .22s ease; }
-.panel-handle:hover { background: var(--accent); color: var(--on-accent); }
-.panel-handle:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.panel-handle svg { transition: transform .22s; }
-.panel-handle[aria-pressed="true"] svg { transform: rotate(180deg); }
-#panel:not([hidden])[data-kind="story"] ~ .panel-handle { display: flex; }
-.panel { transition: width .22s ease; }
+/* pestaña en el borde del panel: una flecha lo agranda y la otra lo achica, hasta esconderlo al costado */
+.panel-handle { position: fixed; z-index: 4; top: 50%; transform: translateY(-50%); right: calc(12px + min(460px, 100vw - 24px) - 1px); display: none; flex-direction: column; overflow: hidden; background: var(--island); border: 1px solid var(--island-line); border-right: 0; border-radius: 12px 0 0 12px; box-shadow: -6px 6px 18px rgba(0,0,0,.16); transition: right .22s ease; }
+.panel-handle button { width: 28px; height: 52px; display: flex; align-items: center; justify-content: center; padding: 0; color: var(--ink); background: none; border: 0; cursor: pointer; }
+.panel-handle button[hidden] { display: none; }
+.panel-handle button + button { border-top: 1px solid var(--island-line); }
+.panel-handle button:hover { background: var(--accent); color: var(--on-accent); }
+.panel-handle button:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+#panel:not([hidden]) ~ .panel-handle { display: flex; }
+.panel { transition: width .22s ease, transform .25s ease, visibility .25s; }
 .panel.wide { width: min(1180px, 100vw - 56px); z-index: 4; }
 #panel.wide ~ .panel-handle { right: calc(12px + min(1180px, 100vw - 56px) - 1px); }
+#panel.collapsed { transform: translateX(calc(100% + 24px)); visibility: hidden; }
+#panel.collapsed ~ .panel-handle { right: 0; }
+#panel.collapsed ~ .panel-handle button { height: 84px; }
+#panel.collapsed ~ .legend { right: max(12px, env(safe-area-inset-right, 0px)); display: flex; }
+@media (max-width: 900px) { #panel.collapsed ~ .legend { display: none; } }
 .panel.wide .pfaces { display: block; }
 @media (min-width: 900px) {
-  /* ampliado: a la izquierda la imagen y las acciones, a la derecha para leer */
+  /* ampliado: dos columnas fijas. A la izquierda el video y las acciones; a la derecha lo que se lee y se despliega.
+     No se usan columnas de texto: al abrir algo, el navegador volvía a repartir todo y corría el video. */
   .panel.wide { padding: 22px 26px; }
   .panel.wide h2 { font-size: 30px; }
-  .panel.wide .pgrid { display: block; columns: 2; column-gap: 32px; }
-  .panel.wide .pgrid > * { break-inside: avoid; margin-bottom: 14px; }
-  .panel.wide .pgrid > .pfaces, .panel.wide .pgrid > .conn-list { break-inside: auto; }
+  .panel.wide .pgrid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 32px; align-items: start; }
+  .panel.wide .pcol { display: grid; grid-auto-rows: max-content; gap: 14px; min-width: 0; }
   .panel.wide .psum { font-size: 16px; line-height: 1.65; }
 }
-@media (max-width: 640px) {
-  /* en el celular el panel es una hoja desde abajo: ampliar la lleva a toda la pantalla */
-  .panel-handle { top: auto; right: 50%; bottom: calc(8px + 72vh - 1px); width: 66px; height: 24px; transform: translateX(50%); border: 1px solid var(--island-line); border-bottom: 0; border-radius: 12px 12px 0 0; }
-  .panel-handle svg { transform: rotate(90deg); }
-  .panel-handle[aria-pressed="true"] svg { transform: rotate(-90deg); }
-  #panel:not([hidden])[data-kind="story"] ~ .panel-handle { z-index: 5; }
-  .panel.wide { top: 34px; left: 8px; right: 8px; width: auto; max-height: none; z-index: 5; }
-  #panel.wide ~ .panel-handle { right: 50%; bottom: calc(100% - 35px); }
+@media (min-width: 900px) and (min-height: 700px) {
+  /* el video queda a la vista mientras se baja por la columna de la derecha */
+  .panel.wide .pcol-a { position: sticky; top: 0; }
 }
-@media (prefers-reduced-motion: reduce) { .panel, .panel-handle, .panel-handle svg { transition: none; } }
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+  /* en el celular el panel es una hoja desde abajo: la pestaña va arriba, con las flechas hacia arriba y abajo */
+  .panel-handle { top: auto; right: 50%; bottom: calc(8px + 72vh - 1px); transform: translateX(50%); flex-direction: row; border: 1px solid var(--island-line); border-bottom: 0; border-radius: 12px 12px 0 0; }
+  .panel-handle button { width: 64px; height: 26px; }
+  .panel-handle button + button { border-top: 0; border-left: 1px solid var(--island-line); }
+  .panel-handle svg { transform: rotate(90deg); }
+  #panel:not([hidden]) ~ .panel-handle { z-index: 5; }
+  /* con el id: otra regla fija el borde de arriba y la pestaña se ubica contando desde abajo */
+  #panel { top: auto; height: min(72vh, 100vh - 150px); max-height: none; }
+  .panel-handle { bottom: calc(8px + min(72vh, 100vh - 150px) - 1px); }
+  #panel.wide { top: 34px; height: auto; left: 8px; right: 8px; width: auto; z-index: 5; }
+  #panel.wide ~ .panel-handle { right: 50%; bottom: calc(100% - 35px); }
+  #panel.collapsed { transform: translateY(calc(100% + 24px)); }
+  #panel.collapsed ~ .panel-handle { right: 50%; bottom: calc(76px + env(safe-area-inset-bottom, 0px)); border-bottom: 1px solid var(--island-line); border-radius: 12px; }
+  #panel.collapsed ~ .panel-handle button { height: 34px; width: 90px; }
+}
+@media (prefers-reduced-motion: reduce) { .panel, .panel-handle { transition: none; } }
 
 /* ——— aviso para el celular ——— */
 .phone-tip { position: fixed; z-index: 30; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); display: grid; gap: 8px; padding: 16px; border: 1.5px solid var(--accent); box-shadow: 0 14px 44px rgba(0,0,0,.4); }
 .phone-tip[hidden] { display: none; }
+/* el aviso dice una cosa con el celular parado y otra acostado; si se gira con el aviso abierto, cambia solo */
+.phone-tip .tip-h { display: none; }
+@media (orientation: landscape) {
+  .phone-tip .tip-v { display: none; }
+  .phone-tip .tip-h { display: revert; }
+}
 .phone-tip b { font: 800 17px/1.25 var(--f-display); }
 .phone-tip p { margin: 0; font-size: 14px; color: var(--muted); }
 .phone-tip div { display: flex; flex-wrap: wrap; gap: 8px; }
 .phone-tip a, .phone-tip button { flex: 1; min-width: 130px; text-align: center; font: 700 14px/1 var(--f-body); padding: 12px; border-radius: 9px; border: 1.5px solid var(--island-line); background: none; color: var(--ink); text-decoration: none; cursor: pointer; }
 .phone-tip .go { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+
+/* ——— celular ——— Va al final: reemplaza las posiciones de más arriba. */
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+  /* el dibujo termina donde empiezan las pestañas; la ficha a media altura deja la otra mitad para la línea */
+  #board { height: calc(100% - var(--tabbar)); }
+  body { --peek: calc((100dvh - var(--tabbar)) * .52); }
+
+  /* acercar, alejar y ver todo, en una fila abajo a la derecha (el tema está en «Más») */
+  .tools { flex-direction: row; bottom: calc(var(--tabbar) + 10px); right: 10px; top: auto; left: auto; padding: 4px; }
+  .tools .sep, .tools .theme-toggle { display: none; }
+  .tools .btn { width: 44px; height: 40px; justify-content: center; }
+  body:has(#panel:not([hidden]):not(.collapsed)) .tools, body:has(#filters:not([hidden])) .tools { display: none; }
+
+  .searchbox input { min-height: 40px; text-overflow: ellipsis; }
+  .sb-filters { min-height: 40px; min-width: 44px; justify-content: center; }
+  .filters { top: calc(64px + env(safe-area-inset-top, 0px)); bottom: auto; max-height: calc(100dvh - var(--tabbar) - 76px); overscroll-behavior: contain; }
+  .filters .chip { min-height: 36px; padding: 8px 12px; }
+  .filters .check { min-height: 40px; }
+  .filters .check input { width: 20px; height: 20px; flex: none; }
+
+  #panel { top: auto; bottom: calc(var(--tabbar) + 4px); height: var(--peek); max-height: none; padding: 12px; gap: 10px; overscroll-behavior: contain; }
+  .panel h2 { font-size: 19px; }
+  .panel .close { top: 6px; right: 6px; width: 40px; height: 40px; justify-content: center; }
+  .panel h2 { padding-right: 40px; }
+  /* los botones antes que el texto: así «Video» se ve sin desplazar */
+  .panel .pgrid .pcol > .actions { order: 2; }
+  .panel .pgrid .pcol > .psum { order: 3; }
+  .panel .pgrid .pcol > .film { order: 4; }
+  .panel .media img { max-height: 24dvh; }
+  .panel .video-btn, .panel .ghost-btn { min-height: 44px; box-sizing: border-box; flex: 1; justify-content: center; }
+  .panel .people-toggle summary { padding-block: 11px; }
+  .panel button.tag { min-height: 36px; padding-inline: 12px; }
+  .panel .pfaces { display: block; }
+
+  .panel-handle { bottom: calc(var(--tabbar) + 3px + var(--peek)); }
+  .panel-handle button { width: 64px; height: 30px; }
+  #panel.wide { top: 40px; bottom: calc(var(--tabbar) + 4px); height: auto; }
+  #panel.wide ~ .panel-handle { top: 11px; bottom: auto; }
+  body:has(#panel.wide:not([hidden])) .searchbox { visibility: hidden; }
+  #panel.collapsed ~ .panel-handle { left: 10px; right: auto; transform: none; bottom: calc(var(--tabbar) + 10px); }
+  #panel.collapsed ~ .panel-handle button { width: 76px; height: 46px; }
+  /* escondido solo queda «mostrar» */
+
+  /* la lista de un año usa todo el alto, debajo del selector de años */
+  #panel[data-kind="list"]:not(.collapsed, .wide) { top: calc(126px + env(safe-area-inset-top, 0px)); height: auto; }
+  #panel[data-kind="list"]:not(.collapsed) ~ .panel-handle { display: none; }
+  #panel .index .row { grid-template-columns: 96px 1fr; padding-block: 7px; }
+  #panel .index .row img, #panel .index .row .ph { width: 96px; height: 54px; }
+  #panel .index .row b { font-size: 14.5px; }
+  #panel .index .row small { font-size: 12.5px; }
+
+  /* el selector de año o década, con botones para el dedo */
+  .period button { min-height: 40px; font-size: 13px; }
+  /* con décadas el texto no entra: quedan las flechas */
+  .period[data-kind="decade"] :is(#p-prev, #p-next) { min-width: 40px; font-size: 20px; }
+  .period[data-kind="decade"] :is(#p-prev, #p-next) span { display: none; }
+  .period #p-close { min-width: 42px; }
+
+  .phone-tip { bottom: calc(var(--tabbar) + 10px); }
+}
+
+/* tablet en vertical: el buscador centrado se montaba sobre los botones de zoom; deja libre ese lado */
+@media (min-width: 641px) and (max-width: 960px) {
+  .searchbox { left: 12px; right: 232px; width: auto; transform: none; }
+}

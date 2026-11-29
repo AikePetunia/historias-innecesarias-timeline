@@ -66,4 +66,8 @@ const days = JSON.stringify(exact.map((s) => {
   .pick input { font: inherit; color: var(--ink); background: var(--island); border: 1.5px solid var(--island-line); border-radius: 8px; padding: 6px 8px; }
   .link { all: unset; cursor: pointer; color: var(--link); font-weight: 700; }
   .link:focus-visible { outline: 2px solid var(--accent); }
+  @media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+    .pick input { min-height: 40px; }
+    .link { display: inline-flex; align-items: center; min-height: 40px; }
+  }
 </style>

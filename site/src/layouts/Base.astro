@@ -2,6 +2,7 @@
 import Analytics from "@vercel/analytics/astro";
 import "../styles/tokens.css";
 import "../styles/motion.css";
+import MobileNav from "../components/MobileNav.astro";
 
 interface Props {
   title: string;
@@ -63,6 +64,7 @@ const ogImage = new URL(image ?? "/og.png", base).toString();
   </head>
   <body>
     <slot />
+    <MobileNav />
     <Analytics />
   </body>
 </html>

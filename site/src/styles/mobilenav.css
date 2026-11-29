@@ -1,0 +1,72 @@
+/* Pestañas del celular. --tabbar es el alto que ocupan: todo lo que va pegado abajo se apoya arriba de eso.
+   En pantallas anchas vale 0 y no se muestran. */
+:root { --tabbar: 0px; }
+.tabbar, .more-sheet { display: none; }
+
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+  :root { --tabbar: calc(56px + env(safe-area-inset-bottom, 0px)); }
+  /* arriba no se repiten las vistas ni el botón flotante del canal: tapaban lo que había debajo */
+  html .viewnav, html .brand { display: none; }
+
+  .tabbar {
+    position: fixed; z-index: 28; left: 0; right: 0; bottom: 0; height: var(--tabbar); box-sizing: border-box;
+    padding: 0 env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); background: var(--island); border-top: 1px solid var(--island-line);
+  }
+  .tabbar > * {
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-width: 0; margin: 0; padding: 0;
+    font: 700 12px/1 var(--f-body); color: var(--muted); text-decoration: none; background: none; border: 0; cursor: pointer;
+  }
+  .page .tabbar > * { color: var(--muted); }
+  .tabbar > [aria-current] { color: var(--ink); }
+  .tabbar > [aria-current] svg { color: var(--accent); }
+  .tabbar > [aria-current] span { box-shadow: 0 3px 0 -1px var(--accent); padding-bottom: 2px; }
+  .tabbar > *:focus-visible { outline: 2px solid var(--accent); outline-offset: -3px; }
+  /* en iPhone, un campo con letra de menos de 16px hace que Safari acerque toda la página al tocarlo */
+  html input:not([type="checkbox"], [type="radio"]), html select, html textarea { font-size: 16px !important; }
+
+  html.focus-view .tabbar { display: none; }
+  html.focus-view { --tabbar: env(safe-area-inset-bottom, 0px); }
+
+}
+
+/* la hoja la usan los dos: «Más» con el celular parado y el botón ☰ acostado */
+@media (max-width: 640px), (orientation: landscape) and (max-height: 500px) and (max-width: 1100px) {
+  .more-sheet[open] { display: block; }
+  .more-sheet {
+    position: fixed; inset: auto 0 0 0; width: 100%; max-width: 100%; max-height: 88dvh; margin: 0; padding: 0; overflow: auto;
+    color: var(--ink); background: var(--island); border: 0; border-top: 1px solid var(--island-line); border-radius: 16px 16px 0 0;
+  }
+  .more-sheet::backdrop { background: rgba(0, 0, 0, .55); }
+  .ms-in { display: grid; gap: 14px; padding: 16px 16px calc(14px + env(safe-area-inset-bottom, 0px)); }
+  .more-sheet ul:not(.redes) { list-style: none; margin: 0; padding: 0; }
+  .more-sheet .ms-views { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .ms-views .ms-main { display: none; }
+  .ms-views a { display: grid; gap: 2px; height: 100%; box-sizing: border-box; padding: 12px; border: 1.5px solid var(--island-line); border-radius: 12px; color: var(--ink); text-decoration: none; }
+  .ms-views b { font: 800 16px/1.2 var(--f-display); }
+  .ms-views small { font-size: 12px; line-height: 1.35; color: var(--muted); }
+  .ms-views a[aria-current], .ms-links a[aria-current] { border-color: var(--accent); }
+  .ms-links li + li { border-top: 1px solid var(--island-line); }
+  .ms-links a { display: flex; align-items: center; min-height: 46px; font-weight: 700; font-size: 15px; color: var(--ink); text-decoration: none; }
+  .more-sheet .redes a { min-width: 44px; height: 44px; }
+  .more-sheet p { margin: 0; text-align: center; font-size: 12.5px; color: var(--muted); }
+  .ms-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; border-top: 1px solid var(--island-line); padding-top: 12px; }
+  .ms-theme { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+  .more-sheet .theme-toggle { width: 44px; height: 44px; border: 1.5px solid var(--island-line); }
+  .ms-foot > button { min-height: 44px; padding: 0 20px; font: 700 14px/1 var(--f-body); color: var(--ink); background: none; border: 1.5px solid var(--island-line); border-radius: 999px; cursor: pointer; }
+}
+@media (orientation: landscape) and (max-height: 500px) and (max-width: 1100px) {
+  /* acostado no están las pestañas: van las ocho vistas, en cuatro columnas */
+  .more-sheet { inset: auto 0 0 0; margin-inline: auto; max-width: min(640px, 100%); max-height: 96dvh; }
+  .ms-in { gap: 10px; padding-top: 12px; }
+  .more-sheet .ms-views { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+  .ms-views .ms-main { display: list-item; }
+  .ms-views a { padding: 9px 10px; align-content: center; }
+  .ms-views small { display: none; }
+  .more-sheet .ms-links { display: flex; flex-wrap: wrap; justify-content: space-between; column-gap: 12px; }
+  .ms-links li + li { border-top: 0; }
+  .ms-links a { min-height: 40px; font-size: 14px; }
+}
+@media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
+  .more-sheet[open] { animation: hi-up .2s ease-out; }
+}

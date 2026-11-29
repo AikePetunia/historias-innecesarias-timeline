@@ -34,3 +34,14 @@ html.focus-view body:has(.gwrap:not([hidden])) .vmain { padding: 8px; }
 html.focus-view .vcompact :is(h1, .vsay) { display: none; }
 /* línea del tiempo: quedan el dibujo, los botones de zoom y el panel de la historia elegida */
 html.focus-view body:has(#board) :is(.searchbox, .viewnav, .filters, .legend, .hint) { display: none; }
+
+/* ——— celular: Grafo, Subte y Mapa usan todo el alto entre el logo y las pestañas ——— */
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+  body:has(.gwrap:not([hidden])) .vshell { min-height: 480px; }
+  body:has(.gwrap:not([hidden])) .vmain { padding: 8px 8px calc(var(--tabbar) + 6px); }
+  .vhead .vrow h1 { font-size: 1.3rem; }
+  .vrow .dimsearch { flex-basis: 220px; }
+  /* «Vista completa» queda como ícono: con el texto tapaba nombres del dibujo */
+  .gwrap .focus-btn .focus-label { display: none; }
+  .gwrap .focus-btn { width: 40px; height: 40px; padding: 0; justify-content: center; }
+}

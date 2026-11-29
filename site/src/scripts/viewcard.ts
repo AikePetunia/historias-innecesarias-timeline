@@ -1,5 +1,6 @@
 // Comportamiento común de las vistas: tarjeta flotante al tocar una historia, restricción de edad y zoom del lienzo.
 import { fadeIn, fadeOut } from "./fade.js";
+import { isHorizontal } from "./horizontal.js";
 type Mini = { id: string; slug: string; t: string; d: string; p: string; f: string; c: string; r: number; ar: string };
 
 const AGE_KEY = "hi-age-ok";
@@ -89,7 +90,7 @@ function show(id: string, x: number, y: number) {
   }
   fadeIn(card);
   const w = card.offsetWidth, h = card.offsetHeight;
-  const small = innerWidth < 640;
+  const small = innerWidth < 640 || isHorizontal();
   // en escritorio va pegada a la página (se mueve con ella); en el celular es una hoja abajo
   card.style.position = small ? "fixed" : "absolute";
   const anchored = small ? null : nextToStation(id, w, h);
@@ -98,7 +99,7 @@ function show(id: string, x: number, y: number) {
   card.style.left = small ? "12px" : left + "px";
   card.style.top = small ? "auto" : top + scrollY + "px";
   openedAt = scrollY;
-  card.style.bottom = small ? "calc(12px + env(safe-area-inset-bottom, 0px))" : "auto";
+  card.style.bottom = small ? "calc(var(--tabbar, 0px) + 10px)" : "auto";
   card.querySelector<HTMLButtonElement>(".x")!.onclick = () => { fadeOut(card); light(null); };
   card.querySelector<HTMLButtonElement>("[data-one]")?.addEventListener("click", () => { revealed.add(id); applyAge(); show(id, x, y); });
   card.querySelector<HTMLButtonElement>("[data-all]")?.addEventListener("click", () => {
@@ -192,10 +193,13 @@ document.querySelectorAll<HTMLElement>(".vscroll").forEach((scroller) => {
   const init = () => {
     if (ready || !scroller.clientWidth) return;
     ready = true;
-    k = goal = clamp(Number(svg.dataset.k0 || 1)); size();
+    // en el celular puede arrancar con otro tamaño y en otro punto (data-k0-small, data-start-small)
+    const small = innerWidth <= 640 || isHorizontal();
+    k = goal = clamp(Number((small && svg.dataset.k0Small) || svg.dataset.k0 || 1)); size();
     // data-start="x y": el punto del dibujo que queda en el centro al abrir
-    if (svg.dataset.start) {
-      const [x, y] = svg.dataset.start.split(" ").map(Number);
+    const start = (small && svg.dataset.startSmall) || svg.dataset.start;
+    if (start) {
+      const [x, y] = start.split(" ").map(Number);
       scroller.scrollLeft = x * k - scroller.clientWidth / 2; scroller.scrollTop = y * k - scroller.clientHeight / 2;
     }
     const c = svg.dataset.center || "";

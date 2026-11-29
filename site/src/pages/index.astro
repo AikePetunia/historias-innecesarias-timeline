@@ -60,17 +60,19 @@ const jsonld = [
   <div class="hint" id="hint">arrastrá para moverte · rueda o pellizco para hacer zoom · tocá una miniatura</div>
 
   <aside class="panel" id="panel" hidden aria-live="polite"></aside>
-  <button type="button" class="panel-handle" id="panel-wide" aria-pressed="false" aria-label="Ampliar el panel" title="Ampliar el panel">
-    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </button>
+  <div class="panel-handle" id="panel-handle" data-level="1">
+    <button type="button" id="panel-more" aria-label="Ampliar el panel" title="Ampliar el panel"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    <button type="button" id="panel-less" aria-label="Ocultar el panel" title="Ocultar el panel"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </div>
 
-  <!-- En el celular, en vertical, se recorre mejor el Índice (la misma línea de tiempo, de arriba hacia abajo). -->
+  <!-- En el celular conviene girarlo (y en una compu se ve mejor todavía). En vertical, el Índice es la alternativa. -->
   <div class="island phone-tip" id="phone-tip" role="dialog" aria-labelledby="phone-tip-title" hidden>
-    <b id="phone-tip-title">En el celular se lee mejor el Índice</b>
-    <p>Es la misma línea de tiempo, de arriba hacia abajo, con salto por décadas.</p>
+    <b id="phone-tip-title"><span class="tip-v">Girá el celular</span><span class="tip-h">En una compu se ve mejor</span></b>
+    <p class="tip-v">La línea se ve mejor en horizontal, y en una compu mejor todavía. En vertical conviene el Índice: la misma línea de tiempo, de arriba hacia abajo.</p>
+    <p class="tip-h">La línea del tiempo está pensada para pantallas grandes: en una computadora se recorre mucho mejor.</p>
     <div>
-      <a class="go" href="/historias/" id="phone-tip-go">Ir al Índice</a>
-      <button type="button" id="phone-tip-stay">Seguir en la línea</button>
+      <a class="go tip-v" href="/historias/" id="phone-tip-go">Ir al Índice</a>
+      <button type="button" id="phone-tip-stay"><span class="tip-v">Seguir así</span><span class="tip-h">Entendido</span></button>
     </div>
   </div>
 
@@ -97,12 +99,12 @@ const jsonld = [
   </script>
 
   <script>
-    // Solo en pantallas angostas con pantalla táctil, una vez, y nunca si se llegó a una historia puntual.
-    const KEY = "hi-linea-aviso";
+    // Solo en el celular (parado o acostado), una vez, y nunca si se llegó a una historia puntual.
+    const KEY = "hi-linea-aviso-2";
     const tip = document.getElementById("phone-tip")!;
     let seen = false;
     try { seen = localStorage.getItem(KEY) === "1"; } catch { /* sin almacenamiento */ }
-    if (!seen && !location.hash && matchMedia("(max-width: 700px) and (pointer: coarse)").matches) {
+    if (!seen && !location.hash && matchMedia("(max-width: 700px) and (pointer: coarse), (orientation: landscape) and (max-height: 500px) and (max-width: 1100px) and (pointer: coarse)").matches) {
       tip.hidden = false;
       const done = () => { try { localStorage.setItem(KEY, "1"); } catch { /* sin almacenamiento */ } };
       const go = document.getElementById("phone-tip-go") as HTMLAnchorElement;

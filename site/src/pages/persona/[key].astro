@@ -83,4 +83,15 @@ const years = visible.map((s) => s.dateText).filter(Boolean);
   .wiki, .in { max-width: 1200px; margin: 0 auto 18px; }
   .wiki p { max-width: 75ch; line-height: 1.55; }
   .wiki a { color: var(--link); }
+  @media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+    .vhead .backrow { margin-bottom: 12px; }
+    .vhead a.back { min-height: 40px; box-sizing: border-box; }
+    .phead { flex-wrap: nowrap; gap: 12px; }
+    .phead figure, .phead img { width: 104px; }
+    .phead img { height: 130px; }
+    .phead figure { flex: none; }
+    .phead > div { min-width: 0; }
+    .phead h1 { font-size: 1.4rem; }
+    .vhead .who { font-size: 14.5px; }
+  }
 </style>
