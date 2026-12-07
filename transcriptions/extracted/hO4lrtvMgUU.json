@@ -1,0 +1,221 @@
+{
+ "meta": {
+  "video_id": "hO4lrtvMgUU",
+  "video_title": "Historias Innecesarias: Gatos",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "e7bdfb824eb50f08",
+  "transcript_words": 5245,
+  "seconds": 36.5,
+  "cost_usd_list": null,
+  "input_tokens": 9749,
+  "output_tokens": 1883,
+  "extracted_at": "2026-12-07T11:29:01"
+ },
+ "data": {
+  "kind": "tema",
+  "title": "Gatos: domesticación, historia y convivencia con los humanos",
+  "category": "curiosidad",
+  "summary": "El video recorre la evolución de los felinos y la domesticación gradual del gato, desde su acercamiento a las primeras aldeas agrícolas hasta su expansión por el mundo. También explora su papel cultural, los intentos humanos de asignarles tareas y los efectos de los gatos domésticos y ferales sobre otros animales.",
+  "start": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "00:30",
+    "quote": "¿al gato lo domesticamos o fue él el que nos domesticó a nosotros?"
+   }
+  },
+  "end": {
+   "value": "",
+   "precision": "ninguna",
+   "evidence": {
+    "t": "28:37",
+    "quote": "se quedan con nosotros hasta nuestros últimos días."
+   }
+  },
+  "end_label": "",
+  "places": [
+   {
+    "name": "Medio Oriente",
+    "region": "",
+    "country": "",
+    "main": true
+   },
+   {
+    "name": "Egipto",
+    "region": "",
+    "country": "Egipto",
+    "main": false
+   },
+   {
+    "name": "Rosario",
+    "region": "Santa Fe",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Jardín Botánico de Buenos Aires",
+    "region": "CABA",
+    "country": "Argentina",
+    "main": false
+   },
+   {
+    "name": "Isla Marion",
+    "region": "",
+    "country": "Sudáfrica",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Francisco Javier Muñiz",
+    "role": "médico que encontró y describió un fósil de esmilodón en Luján",
+    "evidence": {
+     "t": "02:31",
+     "quote": "Francisco Javier Muñiz, un médico militar destinado en el pueblo de Luján, encontró uno casi completo"
+    }
+   },
+   {
+    "name": "Charles Darwin",
+    "role": "naturalista que recibió una carta de Muñiz y respondió sobre el fósil",
+    "evidence": {
+     "t": "02:31",
+     "quote": "Darwin le contestó en una carta en la que decía que su fósil debía ser un ejemplar noble."
+    }
+   },
+   {
+    "name": "Harrison Weir",
+    "role": "organizador de la exposición de gatos del Crystal Palace y autor de sus estándares",
+    "evidence": {
+     "t": "14:40",
+     "quote": "La exposición la había ideado Harrison Weir, un inglés amante de los gatos."
+    }
+   },
+   {
+    "name": "Larry",
+    "role": "gato callejero nombrado cazador de ratones oficial del gabinete británico",
+    "evidence": {
+     "t": "17:22",
+     "quote": "adoptó en un refugio a Larry, un gato callejero, y lo nombró cazador de ratones oficial del gabinete."
+    }
+   },
+   {
+    "name": "Tama",
+    "role": "gata nombrada jefa de una estación ferroviaria japonesa",
+    "evidence": {
+     "t": "19:30",
+     "quote": "en enero de 2007 nombró jefa de una de ellas a una gata, Tama."
+    }
+   },
+   {
+    "name": "Oscar",
+    "role": "gato de una residencia de ancianos que se acercaba a pacientes poco antes de que murieran",
+    "evidence": {
+     "t": "25:14",
+     "quote": "Se llamaba Oscar y era bastante arisco."
+    }
+   },
+   {
+    "name": "Toydo",
+    "role": "gato que acompañó el cortejo fúnebre de su dueño y visitó su tumba",
+    "evidence": {
+     "t": "26:36",
+     "quote": "un gato llamado Toydo siguió el cortejo fúnebre de su dueño hasta el cementerio."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Exposición de gatos del Crystal Palace de Londres (1871), con categorías, jueces y estándares",
+    "evidence": {
+     "t": "14:10",
+     "quote": "Para 1871 ya se hacían exposiciones de gatos en el Crystal Palace de Londres"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "La gata Felicette realizó un vuelo espacial suborbital el 18 de octubre de 1963",
+    "evidence": {
+     "t": "18:19",
+     "quote": "la primera gata en llegar al espacio fue Felicité, que el 18 de octubre de 1963 despegó"
+    }
+   },
+   {
+    "type": "otro",
+    "value": "En 2012, una red neuronal experimental de Google aprendió a reconocer gatos en videos de YouTube",
+    "evidence": {
+     "t": "20:38",
+     "quote": "A los 3 días había aprendido por su cuenta a reconocer gatos."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El primer gato clonado nació en Texas en 2001; la copia no tuvo el mismo patrón de color que la gata original",
+    "evidence": {
+     "t": "16:50",
+     "quote": "En 2001 nació en Texas el primer gato clonado."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Domesticación del perro",
+    "relation": "El video la compara con la domesticación del gato, que fue menos dirigida y produjo menos cambios físicos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "00:00",
+     "quote": "ya hablamos sobre cómo un lobo terminó convertido en perro"
+    }
+   },
+   {
+    "subject": "Parásitos",
+    "relation": "El video remite a su explicación previa del toxoplasma, parásito cuyo ciclo se completa en felinos.",
+    "self_reference": true,
+    "evidence": {
+     "t": "07:04",
+     "quote": "Todo esto ya fue tratado en el video de este canal sobre parásitos."
+    }
+   },
+   {
+    "subject": "Escándalo de los gatos en Rosario (1996)",
+    "relation": "La denuncia sobre niños que supuestamente comían gatos se convirtió en un escándalo nacional y estigmatizó a la ciudad.",
+    "self_reference": false,
+    "evidence": {
+     "t": "23:43",
+     "quote": "en mayo de 1996 una concejala de Rosario denunció la pobreza extrema"
+    }
+   }
+  ],
+  "doubts": "La transcripción incluye referencias temporales incompatibles con la fecha de publicación habitual del video, como noviembre de 2026 y agosto de 2026; se omiten como fechas de un hecho central. La tumba de Chipre se describe como de unos 9.500 años, pero no se presenta como fecha exacta.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "Gregorio IX",
+    "context": "Papa cuya carta de 1233 condenó a una supuesta secta; el video aclara que no ordenó exterminar gatos."
+   },
+   {
+    "name": "Heródoto",
+    "context": "Historiador griego citado por su relato sobre el duelo y el entierro de gatos en Egipto."
+   },
+   {
+    "name": "Diodoro Sículo",
+    "context": "Historiador griego citado por su relato de las penas contra quienes mataban gatos en Egipto."
+   },
+   {
+    "name": "Mahoma",
+    "context": "Profeta asociado a un dicho sobre que el gato no es un animal impuro."
+   },
+   {
+    "name": "Uda",
+    "context": "Emperador japonés que escribió en su diario sobre el gato negro que recibió de su padre."
+   },
+   {
+    "name": "Julio César",
+    "context": "Su asesinato se menciona al ubicar una colonia de gatos en unas ruinas de Roma."
+   }
+  ]
+ }
+}

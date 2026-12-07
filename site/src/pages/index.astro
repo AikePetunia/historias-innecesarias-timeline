@@ -4,6 +4,7 @@ import "../styles/timeline.css";
 import data from "../data/stories.json";
 import ViewNav from "../components/ViewNav.astro";
 import Brand from "../components/Brand.astro";
+import Intro from "../components/Intro.astro";
 import ThemeToggle from "../components/ThemeToggle.astro";
 import "../styles/views.css";
 
@@ -27,9 +28,11 @@ const jsonld = [
   description={`Las historias del canal Historias Innecesarias ordenadas por la fecha en que pasaron, con sus conexiones. ${counts.included} de ${counts.channel} videos.`}
   jsonld={jsonld}
 >
+  <Intro />
+
   <canvas id="board" tabindex="0" aria-label="Línea del tiempo. Arrastrá para moverte, usá la rueda o pellizcá para hacer zoom. También podés usar el índice."></canvas>
 
-  <Brand title />
+  <Brand />
 
   <ViewNav current="linea" floating />
 

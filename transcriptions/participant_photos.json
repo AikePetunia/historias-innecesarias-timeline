@@ -4706,6 +4706,19 @@
    "author": "Bibavv",
    "license": "CC BY-SA 4.0",
    "info": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BE%D0%BC%D1%8A%D1%82_%D0%BD%D0%B0_%D0%92%D0%B0%D0%BD%D0%B3%D0%B0.jpg"
+  },
+  "francisco-javier-muniz": {
+   "name": "Francisco Javier Muñiz",
+   "page": "Francisco Javier Muñiz",
+   "desc": "",
+   "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Francisco_Javier_Mu%C3%B1iz.jpg/330px-Francisco_Javier_Mu%C3%B1iz.jpg?utm_source=es.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "file": "Francisco_Javier_Muñiz.jpg",
+   "proof": [
+    "Charles Darwin"
+   ],
+   "author": "Unknown author Unknown author",
+   "license": "Public domain",
+   "info": "https://commons.wikimedia.org/wiki/File:Francisco_Javier_Mu%C3%B1iz.jpg"
   }
  },
  "checked": [
@@ -4713,6 +4726,7 @@
   "aaron-de-anchorena",
   "aaron-hamel",
   "abbas-ibrahim",
+  "abdel-hakim-belhaj",
   "abdelhamid-abaaoud",
   "abdulaziz-al-omari",
   "abdullah-azzam",
@@ -5471,6 +5485,7 @@
   "domingo-troitino",
   "don-walsh",
   "donald-borges",
+  "donald-rumsfeld",
   "dora-haydee-puleyo",
   "dora-martina-guzman",
   "douglas-macarthur",
@@ -5720,6 +5735,7 @@
   "francisco-correa",
   "francisco-evangelista",
   "francisco-frankkaster-postiglione",
+  "francisco-javier-muniz",
   "francisco-javier-torronteras",
   "francisco-jose-arnaiz",
   "francisco-laureana",
@@ -5900,6 +5916,7 @@
   "harold-mccluskey",
   "harold-wadlow",
   "harrison-martland",
+  "harrison-weir",
   "harry-belafonte",
   "harry-colebourn",
   "harry-gold",
@@ -6994,6 +7011,7 @@
   "monica-lopez-osorno",
   "montserrat-sido",
   "morrie-davis--t9lfqumjhqw",
+  "muammar-gaddafi",
   "mya-thwe-thwe-khine",
   "nadia-caches",
   "nadia-lujan-rey",
@@ -7504,6 +7522,7 @@
   "saad-hariri",
   "sabin-von-sochocky",
   "saeed-al-ghamdi",
+  "saif-al-islam-gaddafi",
   "sakae-menda",
   "salah-abdeslam",
   "salem-al-hazmi",

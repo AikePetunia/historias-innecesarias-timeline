@@ -1,0 +1,137 @@
+/* Portada (Intro.astro). Mismo fondo, tinta y trazo que la línea que tiene debajo. */
+.intro {
+  position: fixed; inset: 0; z-index: 60; overflow: hidden auto; overscroll-behavior: contain;
+  scrollbar-width: none; outline: none; color: var(--ink);
+}
+.intro::-webkit-scrollbar { display: none; }
+.in-gap { height: 100%; }
+.in-cover {
+  height: 100%; position: relative; overflow: hidden; background: var(--bg);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(10px, 4vh, 56px);
+  padding: calc(clamp(10px, 3vh, 40px) + env(safe-area-inset-top, 0px)) 0 calc(clamp(10px, 4vh, 48px) + env(safe-area-inset-bottom, 0px));
+  box-shadow: 0 1px 0 var(--island-line), 0 8px 24px rgba(0, 0, 0, .12);
+}
+
+.in-head { display: grid; justify-items: center; gap: clamp(4px, 1.2vh, 14px); padding: 0 16px; text-align: center; }
+.in-head .marca img { height: clamp(58px, 12vh, 150px); width: auto; }
+.in-head h2 { margin: 0; font: 600 clamp(17px, 2.8vh, 30px)/1.2 var(--f-hand); }
+.in-stats { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 4px clamp(16px, 2.6vw, 38px); }
+.in-stats li, .in-stats a { display: flex; align-items: baseline; gap: 7px; color: inherit; text-decoration: none; }
+.in-stats b { font: 800 clamp(22px, 3.4vh, 38px)/1 var(--f-display); font-variant-numeric: tabular-nums; }
+.in-stats span { font-size: clamp(12px, 1.7vh, 15px); color: var(--muted); }
+.in-stats .open b { color: var(--c-crimen); }
+.in-stats .open span { text-decoration: underline; text-underline-offset: 3px; }
+
+/* La flecha de la línea del tiempo para volver a la portada */
+.to-intro { left: max(12px, env(safe-area-inset-left, 0px)); bottom: calc(12px + env(safe-area-inset-bottom, 0px)); width: 46px; height: 46px; padding: 0; justify-content: center; color: var(--ink); cursor: pointer; }
+.to-intro:hover { border-color: var(--accent); color: var(--link); }
+.to-intro:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+  .to-intro { left: 10px; bottom: calc(var(--tabbar) + 10px); }
+  body:has(#panel:not([hidden])) .to-intro, body:has(#filters:not([hidden])) .to-intro { display: none; }
+}
+
+/* La tira: la línea del tiempo en chico, que pasa sola, con las historias arriba y abajo del eje */
+.in-strip { --w: clamp(128px, 20vh, 250px); --stem: clamp(32px, 4.4vh, 54px); width: 100%; flex: 0 0 auto; overflow: hidden; padding-block: 8px; -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
+.in-track { position: relative; display: flex; width: max-content; }
+.in-track ol {
+  list-style: none; margin: 0; padding: 0; position: relative; display: grid; grid-auto-flow: column; grid-auto-columns: calc(var(--w) * .62);
+  /* alto de una historia arriba y otra abajo del eje, que va justo al medio */
+  --card: calc(var(--w) * .5625 + 2.6em + 6px);
+  font-size: clamp(11.5px, 1.5vh, 15px);
+  height: calc(2 * (var(--card) + var(--stem)));
+}
+.in-axis { position: absolute; left: 0; top: calc(50% - 5px); width: 100%; height: 10px; fill: none; stroke: var(--ink); stroke-width: 1.6; }
+.in-axis path { vector-effect: non-scaling-stroke; }
+.in-track li { position: relative; width: 100%; }
+.in-track li a { position: absolute; left: 50%; translate: -50% 0; bottom: calc(50% + var(--stem)); width: var(--w); height: var(--card); z-index: 1; display: flex; flex-direction: column-reverse; justify-content: flex-start; gap: 6px; text-decoration: none; color: var(--ink); }
+.in-track li:nth-of-type(even) a { bottom: auto; top: calc(50% + var(--stem)); flex-direction: column; }
+.in-track li a:hover, .in-track li a:focus-visible { scale: 1.06; z-index: 3; }
+.in-track li b { flex: none; text-align: center; font: 600 1em/1.25 var(--f-hand); overflow: hidden; max-height: 2.5em; text-wrap: balance; }
+.in-track li b span { white-space: nowrap; }
+.in-track li b i { font-style: normal; }
+.in-track figure { position: relative; flex: none; margin: 0; padding: 4px; background: var(--island); }
+.in-track figure img { display: block; width: 100%; height: auto; aspect-ratio: 16/9; object-fit: cover; }
+.in-track figure svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; fill: none; stroke: var(--catc); stroke-width: 2; }
+.in-track figure path { vector-effect: non-scaling-stroke; }
+/* flecha del eje a la historia, punto sobre el eje y año del otro lado */
+.in-arrow { position: absolute; left: calc(50% - 12px); bottom: calc(50% + 4px); width: 24px; height: calc(var(--stem) - 6px); fill: none; stroke: var(--catc); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
+.in-track li:nth-of-type(even) .in-arrow { bottom: auto; top: calc(50% + 4px); scale: 1 -1; }
+.in-track li::after { content: ""; position: absolute; left: 50%; top: 50%; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%; background: var(--catc); border: 1.5px solid var(--ink); }
+.in-track li > span { position: absolute; left: 50%; translate: -50% 0; top: calc(50% + 9px); font: 600 clamp(13px, 1.9vh, 18px)/1 var(--f-hand); color: var(--muted); font-variant-numeric: tabular-nums; }
+.in-track li:nth-of-type(even) > span { top: auto; bottom: calc(50% + 9px); }
+
+.in-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding: 0 16px; }
+.in-actions button, .in-actions a {
+  font: 700 clamp(14px, 1.9vh, 17px)/1 var(--f-body); min-height: 46px; padding: 0 22px; display: inline-flex; align-items: center; gap: 8px;
+  border-radius: 999px; border: 1.5px solid var(--island-line); background: var(--island); color: var(--ink); text-decoration: none; cursor: pointer;
+}
+.in-actions button { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+.in-actions i { font-style: normal; }
+.in-actions button:hover, .in-actions a:hover { border-color: var(--ink); }
+.in-cue { position: absolute; bottom: calc(8px + env(safe-area-inset-bottom, 0px)); left: 50%; translate: -50% 0; display: grid; justify-items: center; gap: 0; background: none; border: 0; color: var(--muted); font: 600 14px/1 var(--f-hand); cursor: pointer; }
+.in-turn { display: none; margin: 0; font: 600 12.5px/1.2 var(--f-body); color: var(--muted); text-align: center; padding: 0 16px; }
+.in-sr { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.intro :is(a, button):focus-visible { outline: 2px solid var(--sel); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes in-drift { to { transform: translateX(-50%); } }
+  @keyframes in-bob { 50% { transform: translateY(6px); } }
+  @keyframes in-photo { from { opacity: 0; scale: .6; rotate: -4deg; } }
+  @keyframes in-dot { from { scale: 0; } }
+  .in-track { animation: in-drift 120s linear infinite; }
+  .in-strip:hover .in-track, .in-strip:focus-within .in-track { animation-play-state: paused; }
+  .in-cue svg { animation: in-bob 1.4s ease-in-out infinite; }
+
+  /* antes de entrar, nada; después: punto y año → flecha → título → miniatura (--d: turno de cada una) */
+  .write li:not(.on) :is(a, .in-arrow), .write li:not(.on) > span { visibility: hidden; }
+  .write li:not(.on)::after { scale: 0; }
+  .write li.on::after { animation: in-dot .25s cubic-bezier(.2, 1.6, .4, 1) var(--d) backwards; }
+  .write li.on > span { animation: hi-fade .25s ease-out var(--d) backwards; }
+  /* hueco de 2: con 1 el extremo redondeado deja un punto suelto antes de dibujarse */
+  .write li.on .in-arrow path { stroke-dasharray: 1 2; }
+  .write li.on .shaft { animation: hi-draw .3s ease-out calc(var(--d) + .12s) both; }
+  .write li.on .head { animation: hi-draw .18s ease-out calc(var(--d) + .4s) both; }
+  .write li.on b i { animation: hi-fade 1ms linear calc(var(--d) + .55s + var(--i) * var(--step)) both; }
+  .write li.on figure { animation: in-photo .42s cubic-bezier(.2, 1.4, .4, 1) calc(var(--d) + .62s + var(--len) * var(--step)) both; }
+  .in-track li a { transition: scale .18s; }
+}
+/* sin movimiento, la tira se recorre a mano */
+@media (prefers-reduced-motion: reduce) {
+  .in-strip { overflow-x: auto; }
+  .in-track ol[aria-hidden] { display: none; }
+}
+
+/* Celular parado: lo principal es el Índice, que ahí se usa mejor que la línea. */
+@media (max-width: 640px) and (orientation: portrait), (max-width: 640px) and (min-height: 501px) {
+  .in-cover { gap: clamp(12px, 3.2vh, 30px); }
+  .in-strip { --w: clamp(104px, 15vh, 160px); --stem: 32px; }
+  .in-stats { flex-wrap: nowrap; gap: 20px; }
+  .in-stats li, .in-stats a { flex-direction: column; align-items: center; gap: 2px; }
+  .in-actions { width: 100%; box-sizing: border-box; }
+  .in-actions > * { justify-content: center; flex: 1 1 40%; }
+  .in-actions .in-index { order: -1; flex-basis: 100%; background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+  .in-actions button { background: var(--island); border-color: var(--island-line); color: var(--ink); padding: 0 12px; }
+  .in-actions .in-random { padding: 0 12px; }
+  .in-turn { display: block; }
+}
+/* pantallas no muy altas: el botón ya dice hacia dónde ir */
+@media (max-height: 820px) and (min-width: 641px) { .in-cue { display: none; } }
+/* celular parado y bajo: todo un poco más chico para que entre sin pisarse */
+@media (max-width: 640px) and (max-height: 760px) and (min-height: 501px) {
+  .in-cue { display: none; }
+  .in-strip { --w: 104px; --stem: 30px; }
+}
+@media (max-width: 640px) and (max-height: 680px) and (min-height: 501px) {
+  .in-cover { gap: 16px; }
+  .in-head { gap: 4px; }
+  .in-head .marca img { height: 54px; }
+  .in-strip { --w: 94px; --stem: 28px; padding-block: 4px; }
+  .in-stats b { font-size: 22px; }
+  .in-actions { gap: 8px; }
+  .in-actions button, .in-actions a { min-height: 42px; }
+}
+/* muy bajo (celular acostado): sin tira, entran el logo, los números y las salidas */
+@media (max-height: 500px) {
+  .in-strip, .in-cue { display: none; }
+}

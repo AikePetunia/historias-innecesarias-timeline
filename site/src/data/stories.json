@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-29",
+ "generated": "2026-12-07",
  "counts": {
-  "channel": 478,
+  "channel": 480,
   "membersOnly": 13,
-  "included": 441,
+  "included": 443,
   "pending": 0,
   "short": 20,
   "excluded": 4,
@@ -166,6 +166,7 @@
     "zona"
    ],
    "duration": 926,
+   "uploaded": "2025-09-24T17:30:58-07:00",
    "ageReasons": [],
    "slug": "la-destruccion-de-pompeya",
    "bio": false
@@ -225,6 +226,7 @@
     "pais"
    ],
    "duration": 323,
+   "uploaded": "2020-07-01T17:24:45-07:00",
    "ageReasons": [],
    "slug": "george-washington-la-agricultura-y-un-burro",
    "bio": false
@@ -279,6 +281,7 @@
     "zona"
    ],
    "duration": 261,
+   "uploaded": "2019-11-20T16:18:04-08:00",
    "ageReasons": [],
    "slug": "el-verdadero-john-snow",
    "bio": true
@@ -298,7 +301,7 @@
      "name": "Charles Darwin",
      "role": "autor de El origen de las especies",
      "key": "charles-darwin",
-     "count": 3
+     "count": 4
     },
     {
      "name": "George Peabody",
@@ -509,6 +512,7 @@
     "lugar"
    ],
    "duration": 1614,
+   "uploaded": "2026-10-04T17:30:18-07:00",
    "ageReasons": [],
    "slug": "dinosaurios",
    "bio": false
@@ -605,6 +609,7 @@
     "provincia"
    ],
    "duration": 700,
+   "uploaded": "2020-12-31T15:52:38-08:00",
    "ageReasons": [],
    "slug": "la-epidemia-que-provoco-el-abandono-de-buenos-aires",
    "bio": false
@@ -671,6 +676,7 @@
     "zona"
    ],
    "duration": 467,
+   "uploaded": "2019-10-28T17:30:02-07:00",
    "ageReasons": [],
    "slug": "la-historia-real-de-los-peaky-blinders",
    "bio": false
@@ -761,6 +767,7 @@
     "zona"
    ],
    "duration": 708,
+   "uploaded": "2025-03-09T17:30:00-07:00",
    "ageReasons": [],
    "slug": "las-huellas-digitales-y-juan-vucetich",
    "bio": false
@@ -881,6 +888,7 @@
     "lugar"
    ],
    "duration": 545,
+   "uploaded": "2019-11-10T16:30:00-08:00",
    "ageReasons": [],
    "slug": "un-argentino-a-cargo-del-robo-de-la-mona-lisa",
    "bio": false
@@ -930,6 +938,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 317,
+   "uploaded": "2020-05-01T17:35:44-07:00",
    "ageReasons": [],
    "slug": "el-whisky-le-salvo-la-vida",
    "bio": false
@@ -1312,6 +1321,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 3168,
+   "uploaded": "2025-04-13T17:30:33-07:00",
    "ageReasons": [],
    "slug": "el-titanic",
    "bio": false
@@ -1391,6 +1401,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 421,
+   "uploaded": "2020-03-27T16:06:29-07:00",
    "ageReasons": [],
    "slug": "huerfanos-y-perros-en-el-titanic",
    "bio": false
@@ -1478,6 +1489,7 @@
     "lugar"
    ],
    "duration": 523,
+   "uploaded": "2019-09-15T17:30:00-07:00",
    "ageReasons": [],
    "slug": "la-verdadera-historia-de-winnie-pooh-y-dumbo",
    "bio": false
@@ -1728,6 +1740,7 @@
     "pais"
    ],
    "duration": 1279,
+   "uploaded": "2026-10-29T17:30:16-07:00",
    "ageReasons": [],
    "slug": "las-chicas-del-radio",
    "bio": false
@@ -1827,6 +1840,7 @@
     "zona"
    ],
    "duration": 410,
+   "uploaded": "2024-08-28T17:30:19-07:00",
    "ageReasons": [],
    "slug": "el-nino-que-nunca-dejo-de-crecer",
    "bio": true
@@ -1888,6 +1902,7 @@
     "zona"
    ],
    "duration": 408,
+   "uploaded": "2020-03-25T17:30:00-07:00",
    "ageReasons": [],
    "slug": "la-importancia-de-la-cuarentena-y-la-gripe-espanola",
    "bio": false
@@ -2185,6 +2200,7 @@
     "provincia"
    ],
    "duration": 1397,
+   "uploaded": "2025-07-13T17:30:21-07:00",
    "ageReasons": [],
    "slug": "masacre-de-napalpi",
    "bio": false
@@ -2245,6 +2261,7 @@
     "zona"
    ],
    "duration": 351,
+   "uploaded": "2019-02-25T05:28:13-08:00",
    "ageReasons": [],
    "slug": "victor-lustig",
    "bio": true
@@ -2331,6 +2348,7 @@
     "zona"
    ],
    "duration": 540,
+   "uploaded": "2020-04-24T18:05:18-07:00",
    "ageReasons": [],
    "slug": "howard-hughes-el-hombre-que-odiaba-a-los-germenes",
    "bio": true
@@ -2491,6 +2509,7 @@
     "pais"
    ],
    "duration": 534,
+   "uploaded": "2024-11-27T16:30:27-08:00",
    "ageReasons": [],
    "slug": "dionisio-diaz",
    "bio": false
@@ -2938,6 +2957,7 @@
     "provincia"
    ],
    "duration": 2764,
+   "uploaded": "2026-02-01T17:15:17-08:00",
    "ageReasons": [],
    "slug": "benjamin-solari-parravicini",
    "bio": true
@@ -3121,6 +3141,7 @@
     "zona"
    ],
    "duration": 1193,
+   "uploaded": "2025-02-05T16:30:25-08:00",
    "ageReasons": [],
    "slug": "la-lobotomia",
    "bio": false
@@ -3506,6 +3527,7 @@
     "zona"
    ],
    "duration": 2229,
+   "uploaded": "2026-05-03T17:30:24-07:00",
    "ageReasons": [],
    "slug": "la-masacre-de-nankin",
    "bio": false
@@ -3573,6 +3595,7 @@
     "provincia"
    ],
    "duration": 353,
+   "uploaded": "2019-11-07T16:40:48-08:00",
    "ageReasons": [],
    "slug": "el-argentino-que-invento-la-maquina-de-hacer-llover",
    "bio": false
@@ -3797,6 +3820,7 @@
     "provincia"
    ],
    "duration": 827,
+   "uploaded": "2022-08-21T17:30:00-07:00",
    "ageReasons": [],
    "slug": "la-desaparicion-de-martita-stutz",
    "bio": false
@@ -3845,6 +3869,7 @@
     "zona"
    ],
    "duration": 304,
+   "uploaded": "2019-05-20T12:45:47-07:00",
    "ageReasons": [],
    "slug": "marcel-petiot",
    "bio": true
@@ -3914,6 +3939,7 @@
     "pais"
    ],
    "duration": 272,
+   "uploaded": "2020-05-08T17:30:06-07:00",
    "ageReasons": [],
    "slug": "la-huelga-en-disney",
    "bio": false
@@ -3969,6 +3995,7 @@
     "pais"
    ],
    "duration": 333,
+   "uploaded": "2020-02-05T16:45:01-08:00",
    "ageReasons": [],
    "slug": "el-lago-que-escupe-restos-humanos",
    "bio": false
@@ -4153,6 +4180,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 775,
+   "uploaded": "2024-09-25T17:30:20-07:00",
    "ageReasons": [],
    "slug": "terremoto-san-juan-1944",
    "bio": false
@@ -4220,6 +4248,7 @@
     "zona"
    ],
    "duration": 311,
+   "uploaded": "2020-06-05T17:47:42-07:00",
    "ageReasons": [],
    "slug": "hiro-onoda",
    "bio": true
@@ -4411,6 +4440,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1505,
+   "uploaded": "2026-06-21T17:30:37-07:00",
    "ageReasons": [],
    "slug": "triangulo-de-las-bermudas",
    "bio": false
@@ -4508,6 +4538,7 @@
     "zona"
    ],
    "duration": 424,
+   "uploaded": "2019-07-07T17:27:43-07:00",
    "ageReasons": [],
    "slug": "adidas-vs-puma",
    "bio": false
@@ -4717,6 +4748,7 @@
     "pais"
    ],
    "duration": 645,
+   "uploaded": "2025-07-30T17:30:27-07:00",
    "ageReasons": [],
    "slug": "julius-y-ethel-rosenberg",
    "bio": false
@@ -4829,6 +4861,7 @@
     "lugar"
    ],
    "duration": 728,
+   "uploaded": "2025-12-03T16:30:33-08:00",
    "ageReasons": [],
    "slug": "trapecistas-sobre-el-obelisco",
    "bio": false
@@ -4877,6 +4910,7 @@
     "pais"
    ],
    "duration": 296,
+   "uploaded": "2020-12-24T15:00:05-08:00",
    "ageReasons": [],
    "slug": "wd-40",
    "bio": false
@@ -4950,6 +4984,7 @@
     "provincia"
    ],
    "duration": 618,
+   "uploaded": "2019-08-25T17:30:01-07:00",
    "ageReasons": [],
    "slug": "mcdonald-s-y-pumper-nic",
    "bio": false
@@ -5021,6 +5056,7 @@
     "zona"
    ],
    "duration": 264,
+   "uploaded": "2020-03-11T17:30:00-07:00",
    "ageReasons": [],
    "slug": "un-tiburon-blanco-en-miramar",
    "bio": false
@@ -5094,6 +5130,7 @@
     "zona"
    ],
    "duration": 273,
+   "uploaded": "2020-04-08T17:30:07-07:00",
    "ageReasons": [],
    "slug": "el-meteorito-que-arruino-la-vida-de-una-mujer",
    "bio": false
@@ -5435,6 +5472,7 @@
     "lugar"
    ],
    "duration": 1440,
+   "uploaded": "2026-06-14T17:30:36-07:00",
    "ageReasons": [],
    "slug": "el-peor-atentado-argentino",
    "bio": false
@@ -5512,6 +5550,7 @@
     "pais"
    ],
    "duration": 368,
+   "uploaded": "2020-12-09T16:30:02-08:00",
    "ageReasons": [],
    "slug": "el-origen-de-la-plastilina",
    "bio": false
@@ -5605,6 +5644,7 @@
     "zona"
    ],
    "duration": 432,
+   "uploaded": "2019-06-04T06:20:18-07:00",
    "ageReasons": [],
    "slug": "ed-gein",
    "bio": true
@@ -5649,6 +5689,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 278,
+   "uploaded": "2020-09-02T17:30:01-07:00",
    "ageReasons": [],
    "slug": "el-fatal-resultado-de-declararle-la-guerra-a-los-gorriones",
    "bio": false
@@ -5716,6 +5757,7 @@
     "pais"
    ],
    "duration": 300,
+   "uploaded": "2019-03-20T20:28:18-07:00",
    "ageReasons": [],
    "slug": "peter-popoff",
    "bio": true
@@ -5802,6 +5844,7 @@
     "zona"
    ],
    "duration": 545,
+   "uploaded": "2019-10-13T17:30:00-07:00",
    "ageReasons": [
     "guerra, ejecuciones o nazismo"
    ],
@@ -5938,6 +5981,7 @@
     "provincia"
    ],
    "duration": 1009,
+   "uploaded": "2022-06-19T17:30:01-07:00",
    "ageReasons": [],
    "slug": "norma-penjerek",
    "bio": false
@@ -5992,6 +6036,7 @@
     "zona"
    ],
    "duration": 359,
+   "uploaded": "2019-07-28T17:27:46-07:00",
    "ageReasons": [],
    "slug": "mengele-y-sus-gemelos",
    "bio": false
@@ -6058,6 +6103,7 @@
     "zona"
    ],
    "duration": 979,
+   "uploaded": "2019-09-02T18:10:27-07:00",
    "ageReasons": [],
    "slug": "anne-hamilton-byrne-familia-turpin",
    "bio": false
@@ -6137,6 +6183,7 @@
     "zona"
    ],
    "duration": 456,
+   "uploaded": "2020-05-15T16:49:36-07:00",
    "ageReasons": [],
    "slug": "el-loco-del-martillo",
    "bio": false
@@ -6191,6 +6238,7 @@
     "zona"
    ],
    "duration": 362,
+   "uploaded": "2020-07-10T17:30:01-07:00",
    "ageReasons": [],
    "slug": "la-pesima-idea-de-enviarse-por-correo",
    "bio": false
@@ -6374,6 +6422,7 @@
     "zona"
    ],
    "duration": 624,
+   "uploaded": "2024-04-24T17:30:01-07:00",
    "ageReasons": [],
    "slug": "badfinger-exito-catastrofe-y-breaking-bad",
    "bio": false
@@ -6701,6 +6750,7 @@
     "pais"
    ],
    "duration": 1668,
+   "uploaded": "2025-09-28T17:30:41-07:00",
    "ageReasons": [],
    "slug": "caso-ummo",
    "bio": false
@@ -6919,6 +6969,7 @@
     "provincia"
    ],
    "duration": 1584,
+   "uploaded": "2024-06-23T17:30:00-07:00",
    "ageReasons": [],
    "slug": "cris-miro",
    "bio": true
@@ -7078,6 +7129,7 @@
     "lugar"
    ],
    "duration": 1143,
+   "uploaded": "2022-09-18T17:30:07-07:00",
    "ageReasons": [],
    "slug": "el-avion-argentino-que-continua-desaparecido",
    "bio": false
@@ -7524,6 +7576,7 @@
     "lugar"
    ],
    "duration": 2069,
+   "uploaded": "2025-07-27T17:30:02-07:00",
    "ageReasons": [],
    "slug": "doctor-rene-favaloro",
    "bio": true
@@ -7648,6 +7701,7 @@
     "pais"
    ],
    "duration": 626,
+   "uploaded": "2024-10-16T17:30:00-07:00",
    "ageReasons": [],
    "slug": "harold-holt-ministro-perdido-en-el-mar",
    "bio": false
@@ -7739,6 +7793,7 @@
     "provincia"
    ],
    "duration": 448,
+   "uploaded": "2020-09-23T17:30:01-07:00",
    "ageReasons": [],
    "slug": "los-vidal-abduccion-extraterrestre-o-teletransportacion",
    "bio": false
@@ -7835,6 +7890,7 @@
     "provincia"
    ],
    "duration": 898,
+   "uploaded": "2020-06-21T17:28:52-07:00",
    "ageReasons": [],
    "slug": "puerta-12",
    "bio": false
@@ -7950,6 +8006,7 @@
     "provincia"
    ],
    "duration": 1210,
+   "uploaded": "2021-08-18T08:31:36-07:00",
    "ageReasons": [],
    "slug": "ricardo-fort",
    "bio": true
@@ -8032,11 +8089,155 @@
     "zona"
    ],
    "duration": 627,
+   "uploaded": "2019-10-20T17:30:28-07:00",
    "ageReasons": [
     "contenido sexual o abuso"
    ],
    "slug": "children-of-god",
    "bio": false
+  },
+  {
+   "id": "b5yzugiwCXg",
+   "title": "Saddam y Gaddafi",
+   "subtitle": "Saddam Hussein y Muammar Gaddafi: ascenso y caída",
+   "videoTitle": "Historias Innecesarias: Saddam y Gaddafi",
+   "country": "Irak",
+   "countryCode": "IQ",
+   "flag": "🇮🇶",
+   "status": "no_aplica",
+   "statusNote": "",
+   "mentioned": [
+    {
+     "name": "George H. W. Bush",
+     "role": "presidente de Estados Unidos durante la guerra del Golfo",
+     "key": "george-h-w-bush",
+     "count": 2
+    },
+    {
+     "name": "George W. Bush",
+     "role": "presidente de Estados Unidos durante la invasión de Irak de 2003",
+     "key": "george-w-bush",
+     "count": 5
+    },
+    {
+     "name": "Ronald Reagan",
+     "role": "presidente estadounidense durante la guerra entre Irak e Irán y los ataques a Libia",
+     "key": "ronald-reagan",
+     "count": 6
+    },
+    {
+     "name": "Ayatollah Ruhollah Jomeini",
+     "role": "líder iraní tras la revolución que derrocó al Sha y rival de Saddam",
+     "key": "ayatollah-ruhollah-jomeini",
+     "count": 1
+    },
+    {
+     "name": "Silvio Berlusconi",
+     "role": "primer ministro italiano contactado por Gaddafi durante las negociaciones sobre el desarme libio",
+     "key": "silvio-berlusconi",
+     "count": 2
+    },
+    {
+     "name": "Tony Blair",
+     "role": "primer ministro británico que visitó Libia tras su acercamiento a Occidente",
+     "key": "tony-blair",
+     "count": 2
+    },
+    {
+     "name": "Nicolás Sarkozy",
+     "role": "presidente francés durante la visita de Gaddafi a París y las negociaciones comerciales",
+     "key": "nicolas-sarkozy",
+     "count": 1
+    },
+    {
+     "name": "Margaret Thatcher",
+     "role": "primera ministra británica durante el atentado de Lockerbie",
+     "key": "margaret-thatcher",
+     "count": 3
+    },
+    {
+     "name": "Gamal Abdel Nasser",
+     "role": "presidente egipcio y referente político de Gaddafi",
+     "key": "gamal-abdel-nasser",
+     "count": 1
+    },
+    {
+     "name": "Omar Mukhtar",
+     "role": "líder de la resistencia libia ejecutado por los italianos y héroe nacional",
+     "key": "omar-mukhtar",
+     "count": 1
+    }
+   ],
+   "sources": [],
+   "sourcesRead": true,
+   "cat": "historia",
+   "kind": "hecho",
+   "start": "1969",
+   "precision": "año",
+   "dateText": "1969",
+   "end": "2011-10-20",
+   "endText": "Muerte de Muammar Gaddafi, 20 oct 2011",
+   "place": "Irak",
+   "region": "",
+   "people": [
+    {
+     "name": "Saddam Hussein",
+     "role": "presidente de Irak, capturado en 2003 y ejecutado en 2006",
+     "key": "saddam-hussein",
+     "count": 5
+    },
+    {
+     "name": "Muammar Gaddafi",
+     "role": "gobernante de Libia desde 1969, derrocado y muerto en 2011",
+     "key": "muammar-gaddafi",
+     "count": 1
+    },
+    {
+     "name": "Saif al-Islam Gaddafi",
+     "role": "hijo de Gaddafi que negoció el abandono de los programas de armas libios",
+     "key": "saif-al-islam-gaddafi",
+     "count": 1
+    },
+    {
+     "name": "Donald Rumsfeld",
+     "role": "enviado de Reagan que se reunió con Saddam en 1983 y luego impulsó la invasión de Irak",
+     "key": "donald-rumsfeld",
+     "count": 1
+    },
+    {
+     "name": "Abdel Hakim Belhaj",
+     "role": "opositor libio entregado a Gaddafi por Estados Unidos y luego jefe militar rebelde en Trípoli",
+     "key": "abdel-hakim-belhaj",
+     "count": 1
+    }
+   ],
+   "summary": "El video recorre cómo Saddam Hussein y Muammar Gaddafi consolidaron su poder, alternaron alianzas y enfrentamientos con Occidente y terminaron derrocados. Compara sus caídas y muestra cómo la captura de Saddam influyó en la decisión de Gaddafi de abandonar sus programas de armas de destrucción masiva.",
+   "quote": "Para 1969 Saddam ya manejaba el partido desde la vicepresidencia del Consejo",
+   "quoteT": "02:31",
+   "film": null,
+   "facts": [
+    {
+     "type": "otro",
+     "value": "Los días largos (1980)"
+    },
+    {
+     "type": "otro",
+     "value": "El león del desierto (1981)"
+    }
+   ],
+   "doubts": "La transcripción contiene datos y referencias temporales aparentemente erróneos en el tramo final: menciona acuerdos de 2026 y hechos posteriores como si ya hubieran ocurrido. Se toman las fechas de los acontecimientos narrados que sí aparecen de forma clara; la historia general abarca dos trayectorias distintas. Revisión (IA, 2026-12-07): el inicio pasó de 2003-12-13 (captura de Saddam, un desenlace) a 1969, cuando Gaddafi toma el poder y Saddam ya manejaba el partido. Las referencias a 2026 no son un error: el video es de 2026. Las dos películas que nombra (Los días largos, El león del desierto) las encargaron o financiaron ellos: no son esta historia llevada al cine.",
+   "reviewed": false,
+   "ageRestricted": false,
+   "geo": [
+    33.0956,
+    44.175,
+    "pais"
+   ],
+   "duration": 4976,
+   "uploaded": "2026-11-29T16:30:30-08:00",
+   "ageReasons": [],
+   "slug": "saddam-y-gaddafi",
+   "bio": true
   },
   {
    "id": "3H_faOsjbCY",
@@ -8161,6 +8362,7 @@
     "zona"
    ],
    "duration": 1047,
+   "uploaded": "2019-08-18T17:06:53-07:00",
    "ageReasons": [],
    "slug": "charles-manson",
    "bio": true
@@ -8281,6 +8483,7 @@
     "pais"
    ],
    "duration": 709,
+   "uploaded": "2020-07-05T17:30:01-07:00",
    "ageReasons": [],
    "slug": "el-peor-error-de-los-rolling-stones",
    "bio": false
@@ -8335,6 +8538,7 @@
     "zona"
    ],
    "duration": 398,
+   "uploaded": "2020-11-25T16:30:02-08:00",
    "ageReasons": [],
    "slug": "el-delivery-que-perfecciono-el-chaleco-antibalas",
    "bio": false
@@ -8443,6 +8647,7 @@
     "pais"
    ],
    "duration": 939,
+   "uploaded": "2020-02-23T16:30:00-08:00",
    "ageReasons": [],
    "slug": "un-dingo-un-bebe-y-la-mujer-mas-odiada-de-australia",
    "bio": false
@@ -8573,6 +8778,7 @@
     "zona"
    ],
    "duration": 2800,
+   "uploaded": "2020-03-08T17:30:00-07:00",
    "ageReasons": [],
    "slug": "la-verdadera-historia-de-el-angel",
    "bio": true
@@ -8742,6 +8948,7 @@
     "zona"
    ],
    "duration": 590,
+   "uploaded": "2024-10-30T17:30:39-07:00",
    "ageReasons": [],
    "slug": "la-tamalera-de-la-portales",
    "bio": false
@@ -8808,6 +9015,7 @@
     "pais"
    ],
    "duration": 467,
+   "uploaded": "2019-08-04T17:27:41-07:00",
    "ageReasons": [],
    "slug": "quien-carajo-es-d-b-cooper",
    "bio": false
@@ -8927,6 +9135,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1532,
+   "uploaded": "2020-10-11T17:30:01-07:00",
    "ageReasons": [],
    "slug": "la-tragedia-de-los-andes",
    "bio": false
@@ -9053,6 +9262,7 @@
     "pais"
    ],
    "duration": 1742,
+   "uploaded": "2020-05-03T17:30:19-07:00",
    "ageReasons": [],
    "slug": "james-randi-vs-uri-geller",
    "bio": false
@@ -9103,6 +9313,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 435,
+   "uploaded": "2020-04-29T17:50:11-07:00",
    "ageReasons": [],
    "slug": "el-experimento-de-la-balsa-del-sexo",
    "bio": false
@@ -9293,6 +9504,7 @@
     "zona"
    ],
    "duration": 668,
+   "uploaded": "2024-06-12T17:30:32-07:00",
    "ageReasons": [],
    "slug": "los-ovnis-de-chascomus",
    "bio": false
@@ -9372,6 +9584,7 @@
     "pais"
    ],
    "duration": 446,
+   "uploaded": "2020-06-17T17:30:00-07:00",
    "ageReasons": [],
    "slug": "patty-hearst-y-el-sindrome-de-estocolmo",
    "bio": false
@@ -9426,6 +9639,7 @@
     "provincia"
    ],
    "duration": 326,
+   "uploaded": "2020-07-29T17:30:20-07:00",
    "ageReasons": [],
    "slug": "el-cosito-de-la-pizza-es-argentino-y-se-llama-sepi",
    "bio": false
@@ -9504,6 +9718,7 @@
     "zona"
    ],
    "duration": 383,
+   "uploaded": "2020-05-22T17:30:05-07:00",
    "ageReasons": [],
    "slug": "francisco-laureana",
    "bio": false
@@ -9552,6 +9767,7 @@
     "pais"
    ],
    "duration": 429,
+   "uploaded": "2020-03-26T15:43:04-07:00",
    "ageReasons": [],
    "slug": "harold-mccluskey-el-hombre-atomico",
    "bio": false
@@ -10118,6 +10334,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 3553,
+   "uploaded": "2026-03-22T17:30:25-07:00",
    "ageReasons": [],
    "slug": "dictadura-militar-argentina",
    "bio": false
@@ -10536,6 +10753,7 @@
     "zona"
    ],
    "duration": 1136,
+   "uploaded": "2025-09-14T17:30:28-07:00",
    "ageReasons": [],
    "slug": "la-noche-de-los-lapices",
    "bio": false
@@ -10661,6 +10879,7 @@
     "zona"
    ],
    "duration": 680,
+   "uploaded": "2025-07-23T17:30:46-07:00",
    "ageReasons": [],
    "slug": "apagon-de-nueva-york-1977",
    "bio": false
@@ -10830,6 +11049,7 @@
     "pais"
    ],
    "duration": 1390,
+   "uploaded": "2026-07-05T18:30:24-07:00",
    "ageReasons": [],
    "slug": "descomposicion-humana",
    "bio": false
@@ -10927,6 +11147,7 @@
     "zona"
    ],
    "duration": 515,
+   "uploaded": "2019-06-12T15:01:28-07:00",
    "ageReasons": [
     "violencia explícita",
     "muertes o cadáveres"
@@ -11039,6 +11260,7 @@
     "pais"
    ],
    "duration": 1220,
+   "uploaded": "2021-10-24T18:05:43-07:00",
    "ageReasons": [],
    "slug": "action-park",
    "bio": false
@@ -11135,6 +11357,7 @@
     "zona"
    ],
    "duration": 829,
+   "uploaded": "2020-04-22T18:35:04-07:00",
    "ageReasons": [],
    "slug": "yuyo-barragan",
    "bio": true
@@ -11308,6 +11531,7 @@
     "zona"
    ],
    "duration": 560,
+   "uploaded": "2025-02-19T16:38:42-08:00",
    "ageReasons": [],
    "slug": "milivoje-pesic",
    "bio": false
@@ -11462,6 +11686,7 @@
     "provincia"
    ],
    "duration": 385,
+   "uploaded": "2024-05-01T17:30:17-07:00",
    "ageReasons": [],
    "slug": "rod-stewart-en-argentina",
    "bio": false
@@ -11540,6 +11765,7 @@
     "zona"
    ],
    "duration": 429,
+   "uploaded": "2019-05-26T20:49:05-07:00",
    "ageReasons": [],
    "slug": "payaso-pogo",
    "bio": true
@@ -11742,6 +11968,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1024,
+   "uploaded": "2025-08-13T18:30:44-07:00",
    "ageReasons": [],
    "slug": "rodrigo-anfruns",
    "bio": false
@@ -11926,6 +12153,7 @@
     "pais"
    ],
    "duration": 1153,
+   "uploaded": "2026-03-26T17:30:17-07:00",
    "ageReasons": [],
    "slug": "el-accidente-del-monte-erebus",
    "bio": false
@@ -12003,6 +12231,7 @@
     "lugar"
    ],
    "duration": 272,
+   "uploaded": "2019-05-15T06:22:11-07:00",
    "ageReasons": [],
    "slug": "trillizos-sin-saberlo",
    "bio": false
@@ -12207,6 +12436,7 @@
     "lugar"
    ],
    "duration": 978,
+   "uploaded": "2021-05-30T17:30:10-07:00",
    "ageReasons": [],
    "slug": "anibal-gordon",
    "bio": true
@@ -12377,6 +12607,7 @@
     "zona"
    ],
    "duration": 1509,
+   "uploaded": "2020-08-02T17:30:00-07:00",
    "ageReasons": [],
    "slug": "el-lineamiento-universal-superior",
    "bio": false
@@ -12461,6 +12692,7 @@
     "provincia"
    ],
    "duration": 591,
+   "uploaded": "2020-10-07T17:30:02-07:00",
    "ageReasons": [],
    "slug": "los-no-shows-de-kiss-en-argentina",
    "bio": false
@@ -12564,6 +12796,7 @@
     "provincia"
    ],
    "duration": 911,
+   "uploaded": "2020-05-31T17:30:02-07:00",
    "ageReasons": [],
    "slug": "los-hermanos-schoklender",
    "bio": false
@@ -12583,7 +12816,7 @@
      "name": "Ronald Reagan",
      "role": "presidente de Estados Unidos; mencionó el sida por primera vez en 1987",
      "key": "ronald-reagan",
-     "count": 5
+     "count": 6
     }
    ],
    "sources": [
@@ -12914,6 +13147,7 @@
     "zona"
    ],
    "duration": 1861,
+   "uploaded": "2025-12-07T16:30:13-08:00",
    "ageReasons": [],
    "slug": "vih-y-sida",
    "bio": false
@@ -12999,7 +13233,7 @@
      "name": "Ronald Reagan",
      "role": "Presidente de los Estados Unidos durante la guerra de Malvinas.",
      "key": "ronald-reagan",
-     "count": 5
+     "count": 6
     },
     {
      "name": "Rex Hunt",
@@ -13283,7 +13517,7 @@
      "name": "Margaret Thatcher",
      "role": "primera ministra del Reino Unido durante el conflicto",
      "key": "margaret-thatcher",
-     "count": 2
+     "count": 3
     },
     {
      "name": "Mario Benjamín Menéndez",
@@ -13357,6 +13591,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 3453,
+   "uploaded": "2025-03-30T17:30:24-07:00",
    "ageReasons": [],
    "slug": "islas-malvinas",
    "bio": false
@@ -13716,6 +13951,7 @@
     "provincia"
    ],
    "duration": 3924,
+   "uploaded": "2025-05-04T17:30:45-07:00",
    "ageReasons": [],
    "slug": "las-24-horas-de-las-malvinas",
    "bio": false
@@ -13880,6 +14116,7 @@
     "zona"
    ],
    "duration": 2490,
+   "uploaded": "2020-07-19T17:30:12-07:00",
    "ageReasons": [],
    "slug": "el-clan-puccio",
    "bio": false
@@ -14540,6 +14777,7 @@
     "provincia"
    ],
    "duration": 6166,
+   "uploaded": "2026-10-19T17:30:09-07:00",
    "ageReasons": [],
    "slug": "charly-garcia",
    "bio": true
@@ -14637,13 +14875,13 @@
      "name": "Saddam Hussein",
      "role": "Líder de Irak que inició la guerra contra Irán en 1980",
      "key": "saddam-hussein",
-     "count": 4
+     "count": 5
     },
     {
      "name": "Ronald Reagan",
      "role": "Presidente de EE.UU. desde 1981; sus tropas tuvieron que retirarse del Líbano después del atentado de Beirut",
      "key": "ronald-reagan",
-     "count": 5
+     "count": 6
     },
     {
      "name": "Osama bin Laden",
@@ -14671,6 +14909,7 @@
     "zona"
    ],
    "duration": 991,
+   "uploaded": "2025-03-02T16:30:36-08:00",
    "ageReasons": [],
    "slug": "de-la-fe-al-terrorismo",
    "bio": false
@@ -14762,6 +15001,7 @@
     "zona"
    ],
    "duration": 509,
+   "uploaded": "2025-04-30T17:30:21-07:00",
    "ageReasons": [],
    "slug": "vuelo-avianca-011",
    "bio": false
@@ -14871,6 +15111,7 @@
     "zona"
    ],
    "duration": 589,
+   "uploaded": "2024-07-31T17:30:08-07:00",
    "ageReasons": [],
    "slug": "troy-hurtubise-y-su-traje-anti-osos",
    "bio": false
@@ -15044,6 +15285,7 @@
     "provincia"
    ],
    "duration": 1273,
+   "uploaded": "2022-04-17T17:30:06-07:00",
    "ageReasons": [],
    "slug": "oriel-briant",
    "bio": false
@@ -15180,6 +15422,7 @@
     "pais"
    ],
    "duration": 1053,
+   "uploaded": "2025-11-12T16:30:45-08:00",
    "ageReasons": [],
    "slug": "san-juanico",
    "bio": false
@@ -15459,6 +15702,7 @@
     "provincia"
    ],
    "duration": 1743,
+   "uploaded": "2025-06-16T17:45:22-07:00",
    "ageReasons": [],
    "slug": "cecilia-giubileo",
    "bio": false
@@ -15520,6 +15764,7 @@
     "pais"
    ],
    "duration": 313,
+   "uploaded": "2020-03-18T17:30:02-07:00",
    "ageReasons": [],
    "slug": "pablo-escobear-el-oso-merquero",
    "bio": false
@@ -15803,6 +16048,7 @@
     "zona"
    ],
    "duration": 1466,
+   "uploaded": "2025-09-18T14:01:09-07:00",
    "ageReasons": [],
    "slug": "el-terremoto-que-destruyo-mexico",
    "bio": false
@@ -16072,6 +16318,7 @@
     "pais"
    ],
    "duration": 1398,
+   "uploaded": "2025-11-02T16:30:45-08:00",
    "ageReasons": [],
    "slug": "toma-del-palacio-de-justicia-en-colombia",
    "bio": false
@@ -16146,6 +16393,7 @@
     "zona"
    ],
    "duration": 1095,
+   "uploaded": "2025-11-06T09:26:48-08:00",
    "ageReasons": [],
    "slug": "tragedia-de-armero",
    "bio": false
@@ -16197,6 +16445,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 328,
+   "uploaded": "2020-12-02T16:30:01-08:00",
    "ageReasons": [],
    "slug": "los-pollos-radioactivos-de-mazzorin",
    "bio": false
@@ -16395,6 +16644,7 @@
     "pais"
    ],
    "duration": 567,
+   "uploaded": "2025-03-19T17:30:17-07:00",
    "ageReasons": [],
    "slug": "el-asesino-del-ferrocarril",
    "bio": true
@@ -16680,6 +16930,7 @@
     "zona"
    ],
    "duration": 1313,
+   "uploaded": "2025-08-27T17:30:54-07:00",
    "ageReasons": [],
    "slug": "el-carnicero-de-giles",
    "bio": false
@@ -16740,6 +16991,7 @@
     "zona"
    ],
    "duration": 406,
+   "uploaded": "2020-06-24T17:30:05-07:00",
    "ageReasons": [],
    "slug": "carlos-kaiser-el-futbolista-profesional",
    "bio": true
@@ -17122,6 +17374,7 @@
     "provincia"
    ],
    "duration": 3022,
+   "uploaded": "2024-07-21T17:30:20-07:00",
    "ageReasons": [],
    "slug": "la-hiena-humana",
    "bio": true
@@ -17429,6 +17682,7 @@
     "zona"
    ],
    "duration": 3169,
+   "uploaded": "2026-04-26T18:01:54-07:00",
    "ageReasons": [],
    "slug": "chernobyl",
    "bio": false
@@ -17596,6 +17850,7 @@
     "lugar"
    ],
    "duration": 1131,
+   "uploaded": "2026-04-01T17:30:33-07:00",
    "ageReasons": [],
    "slug": "tragedia-del-lago-nyos",
    "bio": false
@@ -17741,6 +17996,7 @@
     "lugar"
    ],
    "duration": 720,
+   "uploaded": "2020-08-09T17:30:01-07:00",
    "ageReasons": [],
    "slug": "el-robo-de-las-manos-de-peron",
    "bio": false
@@ -17929,6 +18185,7 @@
     "zona"
    ],
    "duration": 1235,
+   "uploaded": "2025-04-27T17:30:11-07:00",
    "ageReasons": [],
    "slug": "la-masacre-de-budge",
    "bio": false
@@ -18083,6 +18340,7 @@
     "pais"
    ],
    "duration": 700,
+   "uploaded": "2024-08-14T17:30:34-07:00",
    "ageReasons": [],
    "slug": "el-atentado-a-hipercor",
    "bio": false
@@ -18312,6 +18570,7 @@
     "zona"
    ],
    "duration": 667,
+   "uploaded": "2024-11-20T16:30:25-08:00",
    "ageReasons": [],
    "slug": "masacre-en-el-banco-popular-financiero",
    "bio": false
@@ -18530,6 +18789,7 @@
     "zona"
    ],
    "duration": 1000,
+   "uploaded": "2024-03-10T17:30:06-07:00",
    "ageReasons": [],
    "slug": "el-secuestro-de-melodie-nakachian",
    "bio": false
@@ -18679,6 +18939,7 @@
     "provincia"
    ],
    "duration": 946,
+   "uploaded": "2020-11-29T16:30:01-08:00",
    "ageReasons": [],
    "slug": "caso-jimena-hernandez",
    "bio": false
@@ -18916,6 +19177,7 @@
     "zona"
    ],
    "duration": 953,
+   "uploaded": "2026-05-24T17:30:08-07:00",
    "ageReasons": [],
    "slug": "desastre-de-ramstein",
    "bio": false
@@ -18977,6 +19239,7 @@
     "provincia"
    ],
    "duration": 454,
+   "uploaded": "2020-02-12T16:45:00-08:00",
    "ageReasons": [],
    "slug": "el-zoologico-de-jorge-cutini-un-nene-una-osa-y-nueve-balazos-a-un-mono",
    "bio": false
@@ -19139,6 +19402,7 @@
     "provincia"
    ],
    "duration": 1215,
+   "uploaded": "2020-04-12T17:30:02-07:00",
    "ageReasons": [
     "muertes o cadáveres"
    ],
@@ -19384,6 +19648,7 @@
     "zona"
    ],
    "duration": 1344,
+   "uploaded": "2022-05-29T17:30:00-07:00",
    "ageReasons": [],
    "slug": "el-chapo-guzman",
    "bio": true
@@ -19439,7 +19704,7 @@
      "name": "George H. W. Bush",
      "role": "presidente de Estados Unidos que exigió respuestas por Kilroy",
      "key": "george-h-w-bush",
-     "count": 1
+     "count": 2
     },
     {
      "name": "Carlos Salinas de Gortari",
@@ -19623,6 +19888,7 @@
     "pais"
    ],
    "duration": 1974,
+   "uploaded": "2026-03-01T16:30:38-08:00",
    "ageReasons": [],
    "slug": "los-narcosatanicos",
    "bio": false
@@ -19642,7 +19908,7 @@
      "name": "Margaret Thatcher",
      "role": "primera ministra británica al momento de los hechos que recorrió el estadio al día siguiente",
      "key": "margaret-thatcher",
-     "count": 2
+     "count": 3
     }
    ],
    "sources": [
@@ -19830,6 +20096,7 @@
     "lugar"
    ],
    "duration": 902,
+   "uploaded": "2025-04-09T17:30:29-07:00",
    "ageReasons": [],
    "slug": "la-avalancha-humana-de-hillsborough",
    "bio": false
@@ -19948,6 +20215,7 @@
     "pais"
    ],
    "duration": 730,
+   "uploaded": "2025-05-21T17:30:21-07:00",
    "ageReasons": [],
    "slug": "claudia-mijangos-la-hiena-de-queretaro",
    "bio": true
@@ -20094,6 +20362,7 @@
     "zona"
    ],
    "duration": 1398,
+   "uploaded": "2020-04-19T17:30:08-07:00",
    "ageReasons": [],
    "slug": "los-hermanos-menendez",
    "bio": false
@@ -20237,6 +20506,7 @@
     "provincia"
    ],
    "duration": 625,
+   "uploaded": "2025-04-16T17:30:15-07:00",
    "ageReasons": [],
    "slug": "nelson-madafs-de-la-carcel-al-infierno",
    "bio": false
@@ -20443,6 +20713,7 @@
     "pais"
    ],
    "duration": 1087,
+   "uploaded": "2025-10-01T17:12:16-07:00",
    "ageReasons": [],
    "slug": "ivan-milat",
    "bio": true
@@ -20558,6 +20829,7 @@
     "zona"
    ],
    "duration": 816,
+   "uploaded": "2020-08-23T17:30:00-07:00",
    "ageReasons": [],
    "slug": "el-caso-nair-mostafa",
    "bio": false
@@ -20781,6 +21053,7 @@
     "lugar"
    ],
    "duration": 1674,
+   "uploaded": "2023-12-24T16:30:06-08:00",
    "ageReasons": [],
    "slug": "norma-pla-jubilada",
    "bio": true
@@ -20950,6 +21223,7 @@
     "zona"
    ],
    "duration": 1016,
+   "uploaded": "2022-10-02T17:30:18-07:00",
    "ageReasons": [],
    "slug": "el-ingeniero-santos",
    "bio": false
@@ -21035,6 +21309,7 @@
     "provincia"
    ],
    "duration": 823,
+   "uploaded": "2020-04-26T17:30:04-07:00",
    "ageReasons": [],
    "slug": "el-italpark-y-su-maldicion",
    "bio": false
@@ -21262,6 +21537,7 @@
     "zona"
    ],
    "duration": 1405,
+   "uploaded": "2024-08-25T17:30:28-07:00",
    "ageReasons": [],
    "slug": "crimen-de-puerto-hurraco",
    "bio": false
@@ -21442,6 +21718,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1658,
+   "uploaded": "2020-09-06T17:30:00-07:00",
    "ageReasons": [],
    "slug": "maria-soledad-morales-y-los-hijos-del-poder",
    "bio": false
@@ -21499,6 +21776,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 433,
+   "uploaded": "2020-07-15T17:29:17-07:00",
    "ageReasons": [],
    "slug": "thomas-quick-el-asesino-que-nunca-asesino",
    "bio": true
@@ -21641,6 +21919,7 @@
     "pais"
    ],
    "duration": 570,
+   "uploaded": "2024-03-13T17:30:24-07:00",
    "ageReasons": [],
    "slug": "queretaro-y-el-agua-magica",
    "bio": false
@@ -21825,6 +22104,7 @@
     "zona"
    ],
    "duration": 660,
+   "uploaded": "2025-07-09T17:30:16-07:00",
    "ageReasons": [],
    "slug": "m-nem-y-la-ferrari",
    "bio": false
@@ -22005,6 +22285,7 @@
     "zona"
    ],
    "duration": 586,
+   "uploaded": "2024-02-14T16:30:08-08:00",
    "ageReasons": [],
    "slug": "la-guerra-de-la-medianera-en-mar-del-plata",
    "bio": false
@@ -22396,6 +22677,7 @@
     "lugar"
    ],
    "duration": 1829,
+   "uploaded": "2024-10-27T17:30:14-07:00",
    "ageReasons": [],
    "slug": "walter-bulacio",
    "bio": false
@@ -22543,6 +22825,7 @@
     "zona"
    ],
    "duration": 1117,
+   "uploaded": "2026-09-16T17:30:07-07:00",
    "ageReasons": [],
    "slug": "aluvion-de-antofagasta-1991",
    "bio": false
@@ -22646,6 +22929,7 @@
     "zona"
    ],
    "duration": 853,
+   "uploaded": "2020-01-26T16:30:01-08:00",
    "ageReasons": [
     "violencia explícita"
    ],
@@ -22814,6 +23098,7 @@
     "provincia"
    ],
    "duration": 992,
+   "uploaded": "2020-06-28T17:30:01-07:00",
    "ageReasons": [],
    "slug": "spadone-y-la-leche-adulterada",
    "bio": false
@@ -23029,6 +23314,7 @@
     "zona"
    ],
    "duration": 1125,
+   "uploaded": "2025-10-19T17:30:54-07:00",
    "ageReasons": [],
    "slug": "pablo-goncalvez",
    "bio": false
@@ -23083,6 +23369,7 @@
     "pais"
    ],
    "duration": 466,
+   "uploaded": "2020-09-30T17:32:12-07:00",
    "ageReasons": [],
    "slug": "la-abuela-que-se-hizo-millonaria-demandando-a-mcdonalds",
    "bio": false
@@ -23161,6 +23448,7 @@
     "provincia"
    ],
    "duration": 356,
+   "uploaded": "2020-11-04T17:21:43-08:00",
    "ageReasons": [],
    "slug": "el-diputrucho",
    "bio": false
@@ -23319,6 +23607,7 @@
     "zona"
    ],
    "duration": 1823,
+   "uploaded": "2026-11-08T16:30:25-08:00",
    "ageReasons": [],
    "slug": "safaris-humanos-en-sarajevo",
    "bio": false
@@ -23597,6 +23886,7 @@
     "pais"
    ],
    "duration": 1644,
+   "uploaded": "2026-06-18T18:21:58-07:00",
    "ageReasons": [],
    "slug": "cuando-guadalajara-exploto",
    "bio": false
@@ -23685,6 +23975,7 @@
     "zona"
    ],
    "duration": 414,
+   "uploaded": "2020-01-29T16:45:01-08:00",
    "ageReasons": [],
    "slug": "el-dia-que-mcdonalds-hizo-que-despidan-a-tim-burton",
    "bio": false
@@ -23886,6 +24177,7 @@
     "provincia"
    ],
    "duration": 518,
+   "uploaded": "2024-02-01T16:30:09-08:00",
    "ageReasons": [],
    "slug": "cesar-pierry-y-la-escena-mortal",
    "bio": false
@@ -24186,6 +24478,7 @@
     "pais"
    ],
    "duration": 2108,
+   "uploaded": "2026-09-27T17:30:02-07:00",
    "ageReasons": [],
    "slug": "masacre-de-carandiru",
    "bio": false
@@ -24270,6 +24563,7 @@
     "zona"
    ],
    "duration": 497,
+   "uploaded": "2020-08-26T17:30:02-07:00",
    "ageReasons": [],
    "slug": "el-dia-que-cancelaron-a-sinead-o-connor",
    "bio": false
@@ -24359,6 +24653,7 @@
     "pais"
    ],
    "duration": 456,
+   "uploaded": "2020-10-28T17:30:00-07:00",
    "ageReasons": [],
    "slug": "inglaterra-invadida-por-fantasmas",
    "bio": false
@@ -24628,6 +24923,7 @@
     "zona"
    ],
    "duration": 2155,
+   "uploaded": "2022-11-13T16:30:24-08:00",
    "ageReasons": [],
    "slug": "ricardo-barreda",
    "bio": false
@@ -24923,6 +25219,7 @@
     "zona"
    ],
    "duration": 1726,
+   "uploaded": "2025-11-16T16:30:30-08:00",
    "ageReasons": [],
    "slug": "492-dias-en-un-hueco",
    "bio": false
@@ -25032,6 +25329,7 @@
     "provincia"
    ],
    "duration": 938,
+   "uploaded": "2020-03-15T17:30:02-07:00",
    "ageReasons": [],
    "slug": "la-caotica-visita-de-los-guns-and-roses-a-argentina",
    "bio": false
@@ -25186,6 +25484,7 @@
     "zona"
    ],
    "duration": 822,
+   "uploaded": "2022-04-24T17:30:00-07:00",
    "ageReasons": [],
    "slug": "la-gran-estafa-argentina",
    "bio": false
@@ -25241,6 +25540,7 @@
     "pais"
    ],
    "duration": 259,
+   "uploaded": "2020-06-10T17:52:41-07:00",
    "ageReasons": [],
    "slug": "disney-contra-paraguay",
    "bio": false
@@ -25367,6 +25667,7 @@
     "zona"
    ],
    "duration": 1024,
+   "uploaded": "2020-09-27T17:30:02-07:00",
    "ageReasons": [],
    "slug": "la-casa-embrujada-de-gral-madariaga",
    "bio": false
@@ -25566,6 +25867,7 @@
     "pais"
    ],
    "duration": 781,
+   "uploaded": "2024-02-25T16:30:00-08:00",
    "ageReasons": [],
    "slug": "toma-de-rehenes-televisada",
    "bio": false
@@ -25716,6 +26018,7 @@
     "lugar"
    ],
    "duration": 1195,
+   "uploaded": "2026-11-11T16:30:03-08:00",
    "ageReasons": [],
    "slug": "jorge-el-gigante-gonzalez",
    "bio": true
@@ -25816,6 +26119,7 @@
     "lugar"
    ],
    "duration": 1011,
+   "uploaded": "2020-09-20T17:28:43-07:00",
    "ageReasons": [],
    "slug": "el-robo-de-eliana-garelli",
    "bio": false
@@ -25860,6 +26164,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 438,
+   "uploaded": "2020-06-03T17:24:44-07:00",
    "ageReasons": [],
    "slug": "mismo-adn-en-mas-de-40-crimenes",
    "bio": false
@@ -25995,6 +26300,7 @@
     "zona"
    ],
    "duration": 837,
+   "uploaded": "2024-03-17T17:30:29-07:00",
    "ageReasons": [
     "contenido sexual o abuso"
    ],
@@ -26219,6 +26525,7 @@
     "zona"
    ],
    "duration": 1323,
+   "uploaded": "2022-04-03T17:30:24-07:00",
    "ageReasons": [],
    "slug": "miguel-bru",
    "bio": false
@@ -26290,6 +26597,7 @@
     "zona"
    ],
    "duration": 262,
+   "uploaded": "2024-03-27T17:30:31-07:00",
    "ageReasons": [
     "accidentes con víctimas"
    ],
@@ -26478,6 +26786,7 @@
     "zona"
    ],
    "duration": 398,
+   "uploaded": "2024-02-28T16:30:02-08:00",
    "ageReasons": [],
    "slug": "gas-toxico-en-avellaneda",
    "bio": false
@@ -26589,6 +26898,7 @@
     "zona"
    ],
    "duration": 291,
+   "uploaded": "2024-09-11T17:30:35-07:00",
    "ageReasons": [],
    "slug": "hermanitos-ovejero",
    "bio": false
@@ -26798,6 +27108,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1954,
+   "uploaded": "2024-05-12T17:30:30-07:00",
    "ageReasons": [],
    "slug": "el-estallido",
    "bio": false
@@ -26978,6 +27289,7 @@
     "provincia"
    ],
    "duration": 950,
+   "uploaded": "2025-11-26T16:30:15-08:00",
    "ageReasons": [],
    "slug": "el-incendio-de-la-discoteca-kheyvis",
    "bio": false
@@ -27249,6 +27561,7 @@
     "zona"
    ],
    "duration": 554,
+   "uploaded": "2024-02-18T16:30:10-08:00",
    "ageReasons": [],
    "slug": "masacre-de-wilde",
    "bio": false
@@ -27435,6 +27748,7 @@
     "provincia"
    ],
    "duration": 1422,
+   "uploaded": "2025-02-16T16:30:31-08:00",
    "ageReasons": [],
    "slug": "la-masacre-de-flores",
    "bio": false
@@ -27584,6 +27898,7 @@
     "provincia"
    ],
    "duration": 799,
+   "uploaded": "2021-06-27T17:30:01-07:00",
    "ageReasons": [
     "temas sensibles"
    ],
@@ -27941,6 +28256,7 @@
     "zona"
    ],
    "duration": 2176,
+   "uploaded": "2025-06-01T17:30:36-07:00",
    "ageReasons": [],
    "slug": "genocidio-de-ruanda",
    "bio": false
@@ -28034,6 +28350,7 @@
     "zona"
    ],
    "duration": 496,
+   "uploaded": "2020-09-09T17:30:01-07:00",
    "ageReasons": [],
    "slug": "infierno-en-las-alturas",
    "bio": false
@@ -28149,6 +28466,7 @@
     "provincia"
    ],
    "duration": 973,
+   "uploaded": "2020-05-24T17:28:35-07:00",
    "ageReasons": [],
    "slug": "el-crimen-de-poli-armentano",
    "bio": false
@@ -28387,6 +28705,7 @@
     "provincia"
    ],
    "duration": 1306,
+   "uploaded": "2021-07-11T17:30:05-07:00",
    "ageReasons": [],
    "slug": "atentado-a-la-amia",
    "bio": false
@@ -28459,6 +28778,7 @@
     "provincia"
    ],
    "duration": 473,
+   "uploaded": "2020-01-22T16:45:01-08:00",
    "ageReasons": [],
    "slug": "el-otro-robo-del-siglo",
    "bio": false
@@ -28548,6 +28868,7 @@
     "pais"
    ],
    "duration": 1163,
+   "uploaded": "2021-11-21T16:30:12-08:00",
    "ageReasons": [],
    "slug": "robando-millones-a-mcdonalds-jugando-monopoly",
    "bio": false
@@ -28717,6 +29038,7 @@
     "zona"
    ],
    "duration": 1363,
+   "uploaded": "2024-11-03T16:30:01-08:00",
    "ageReasons": [],
    "slug": "dorangel-vargas",
    "bio": true
@@ -28779,6 +29101,7 @@
     "zona"
    ],
    "duration": 972,
+   "uploaded": "2019-11-19T16:28:33-08:00",
    "ageReasons": [
     "muertes o cadáveres",
     "accidentes con víctimas"
@@ -28950,6 +29273,7 @@
     "zona"
    ],
    "duration": 883,
+   "uploaded": "2024-03-06T16:30:30-08:00",
    "ageReasons": [],
    "slug": "carlos-menem-jr-actualizacion",
    "bio": false
@@ -29419,7 +29743,7 @@
      "name": "George W. Bush",
      "role": "gobernador de Texas que declaró el Día de Selena",
      "key": "george-w-bush",
-     "count": 4
+     "count": 5
     },
     {
      "name": "Jennifer Lopez",
@@ -29491,6 +29815,7 @@
     "pais"
    ],
    "duration": 3028,
+   "uploaded": "2026-07-26T17:30:07-07:00",
    "ageReasons": [],
    "slug": "selena-quintanilla",
    "bio": true
@@ -29762,6 +30087,7 @@
     "pais"
    ],
    "duration": 1532,
+   "uploaded": "2026-07-12T17:30:27-07:00",
    "ageReasons": [],
    "slug": "el-mochaorejas",
    "bio": true
@@ -29994,6 +30320,7 @@
     "zona"
    ],
    "duration": 1311,
+   "uploaded": "2020-11-01T16:30:01-08:00",
    "ageReasons": [],
    "slug": "trafico-de-armas",
    "bio": false
@@ -30284,6 +30611,7 @@
     "zona"
    ],
    "duration": 1920,
+   "uploaded": "2024-09-15T17:30:33-07:00",
    "ageReasons": [],
    "slug": "victor-saldano",
    "bio": false
@@ -30338,6 +30666,7 @@
     "zona"
    ],
    "duration": 423,
+   "uploaded": "2020-05-20T17:52:42-07:00",
    "ageReasons": [],
    "slug": "los-ramones-en-argentina",
    "bio": false
@@ -30496,6 +30825,7 @@
     "provincia"
    ],
    "duration": 1180,
+   "uploaded": "2026-11-25T16:30:14-08:00",
    "ageReasons": [],
    "slug": "madonna-en-argentina",
    "bio": false
@@ -30608,6 +30938,7 @@
     "provincia"
    ],
    "duration": 1313,
+   "uploaded": "2020-02-09T14:00:09-08:00",
    "ageReasons": [],
    "slug": "los-doce-apostoles",
    "bio": false
@@ -30729,6 +31060,7 @@
     "zona"
    ],
    "duration": 1079,
+   "uploaded": "2024-07-28T17:30:28-07:00",
    "ageReasons": [],
    "slug": "eric-astorga-benitez",
    "bio": false
@@ -31107,6 +31439,7 @@
     "provincia"
    ],
    "duration": 2236,
+   "uploaded": "2026-09-13T17:30:36-07:00",
    "ageReasons": [],
    "slug": "gilda",
    "bio": true
@@ -31309,6 +31642,7 @@
     "zona"
    ],
    "duration": 1409,
+   "uploaded": "2026-10-11T17:30:11-07:00",
    "ageReasons": [],
    "slug": "brad-pitt-en-argentina",
    "bio": false
@@ -31542,6 +31876,7 @@
     "pais"
    ],
    "duration": 1640,
+   "uploaded": "2025-10-05T17:30:12-07:00",
    "ageReasons": [],
    "slug": "oye-arnold",
    "bio": false
@@ -31651,6 +31986,7 @@
     "provincia"
    ],
    "duration": 289,
+   "uploaded": "2020-04-10T17:30:02-07:00",
    "ageReasons": [],
    "slug": "el-robo-al-banco-credito-argentino",
    "bio": false
@@ -31793,6 +32129,7 @@
     "zona"
    ],
    "duration": 1715,
+   "uploaded": "2026-06-28T17:30:21-07:00",
    "ageReasons": [],
    "slug": "guerra-civil-en-albania",
    "bio": false
@@ -32057,6 +32394,7 @@
     "zona"
    ],
    "duration": 2707,
+   "uploaded": "2021-12-19T16:30:10-08:00",
    "ageReasons": [],
    "slug": "caso-cabezas",
    "bio": false
@@ -32105,6 +32443,7 @@
     "zona"
    ],
    "duration": 326,
+   "uploaded": "2020-06-12T17:30:02-07:00",
    "ageReasons": [],
    "slug": "la-asesina-que-murio-antes-de-matar",
    "bio": false
@@ -32242,6 +32581,7 @@
     "lugar"
    ],
    "duration": 651,
+   "uploaded": "2022-07-10T17:30:17-07:00",
    "ageReasons": [],
    "slug": "la-desaparicion-de-bruno-gentiletti",
    "bio": false
@@ -32321,6 +32661,7 @@
     "zona"
    ],
    "duration": 901,
+   "uploaded": "2020-01-13T16:30:00-08:00",
    "ageReasons": [],
    "slug": "el-peter-pan-de-la-vida-real",
    "bio": true
@@ -32523,6 +32864,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 783,
+   "uploaded": "2020-11-22T16:30:01-08:00",
    "ageReasons": [],
    "slug": "sebastian-bordon",
    "bio": false
@@ -32809,6 +33151,7 @@
     "zona"
    ],
    "duration": 2334,
+   "uploaded": "2026-11-15T16:30:01-08:00",
    "ageReasons": [],
    "slug": "gta",
    "bio": false
@@ -33113,6 +33456,7 @@
     "zona"
    ],
    "duration": 1247,
+   "uploaded": "2024-05-05T17:30:22-07:00",
    "ageReasons": [],
    "slug": "triple-crimen-en-cipolletti",
    "bio": false
@@ -33323,6 +33667,7 @@
     "lugar"
    ],
    "duration": 980,
+   "uploaded": "2026-08-19T17:30:33-07:00",
    "ageReasons": [],
    "slug": "dario-dubois",
    "bio": true
@@ -33519,6 +33864,7 @@
     "zona"
    ],
    "duration": 1790,
+   "uploaded": "2024-08-11T17:30:31-07:00",
    "ageReasons": [],
    "slug": "la-mataviejitas",
    "bio": false
@@ -33622,6 +33968,7 @@
     "zona"
    ],
    "duration": 706,
+   "uploaded": "2025-03-16T17:30:34-07:00",
    "ageReasons": [],
    "slug": "natascha-kampusch",
    "bio": false
@@ -33758,6 +34105,7 @@
     "zona"
    ],
    "duration": 631,
+   "uploaded": "2020-11-15T16:30:02-08:00",
    "ageReasons": [],
    "slug": "cristian-quiroz",
    "bio": false
@@ -34004,6 +34352,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1290,
+   "uploaded": "2025-05-11T17:30:34-07:00",
    "ageReasons": [],
    "slug": "los-hermanos-leguina-y-marcelo-torrico",
    "bio": false
@@ -34222,6 +34571,7 @@
     "zona"
    ],
    "duration": 691,
+   "uploaded": "2025-05-14T17:30:33-07:00",
    "ageReasons": [],
    "slug": "el-pelado-britez",
    "bio": false
@@ -34550,6 +34900,7 @@
     "provincia"
    ],
    "duration": 1503,
+   "uploaded": "2024-09-01T17:30:05-07:00",
    "ageReasons": [],
    "slug": "culpable-o-inocente",
    "bio": false
@@ -34687,6 +35038,7 @@
     "zona"
    ],
    "duration": 1072,
+   "uploaded": "2020-05-17T17:30:05-07:00",
    "ageReasons": [],
    "slug": "la-familia-que-se-secuestro-a-si-misma",
    "bio": false
@@ -34810,6 +35162,7 @@
     "zona"
    ],
    "duration": 878,
+   "uploaded": "2025-11-20T14:59:26-08:00",
    "ageReasons": [],
    "slug": "el-dia-que-el-rio-de-la-plata-se-volvio-negro",
    "bio": false
@@ -34978,6 +35331,7 @@
     "pais"
    ],
    "duration": 754,
+   "uploaded": "2025-02-26T16:30:36-08:00",
    "ageReasons": [],
    "slug": "cary-stayner",
    "bio": true
@@ -35222,6 +35576,7 @@
     "provincia"
    ],
    "duration": 1696,
+   "uploaded": "2026-08-23T17:30:07-07:00",
    "ageReasons": [],
    "slug": "counter-strike",
    "bio": false
@@ -35515,6 +35870,7 @@
     "provincia"
    ],
    "duration": 1088,
+   "uploaded": "2025-05-18T17:30:35-07:00",
    "ageReasons": [],
    "slug": "caso-sebastian-cabello",
    "bio": false
@@ -35666,6 +36022,7 @@
     "zona"
    ],
    "duration": 983,
+   "uploaded": "2020-03-29T17:30:00-07:00",
    "ageReasons": [],
    "slug": "la-masacre-de-ramallo",
    "bio": false
@@ -35821,6 +36178,7 @@
     "pais"
    ],
    "duration": 877,
+   "uploaded": "2021-11-15T16:30:05-08:00",
    "ageReasons": [],
    "slug": "no-soy-un-robot",
    "bio": false
@@ -36125,6 +36483,7 @@
     "zona"
    ],
    "duration": 1888,
+   "uploaded": "2025-05-25T17:30:38-07:00",
    "ageReasons": [],
    "slug": "los-sims",
    "bio": false
@@ -36216,6 +36575,7 @@
     "pais"
    ],
    "duration": 1129,
+   "uploaded": "2020-10-25T14:00:06-07:00",
    "ageReasons": [],
    "slug": "jose-rabadan",
    "bio": false
@@ -36270,6 +36630,7 @@
     "zona"
    ],
    "duration": 329,
+   "uploaded": "2020-04-15T17:30:02-07:00",
    "ageReasons": [],
    "slug": "la-mentira-de-la-cafetera-parlante",
    "bio": false
@@ -36438,6 +36799,7 @@
     "zona"
    ],
    "duration": 838,
+   "uploaded": "2020-12-13T16:30:01-08:00",
    "ageReasons": [],
    "slug": "caso-fraticelli",
    "bio": false
@@ -36518,6 +36880,7 @@
     "zona"
    ],
    "duration": 297,
+   "uploaded": "2020-06-19T17:30:00-07:00",
    "ageReasons": [],
    "slug": "david-manning",
    "bio": false
@@ -36612,6 +36975,7 @@
     "provincia"
    ],
    "duration": 355,
+   "uploaded": "2020-08-12T17:30:00-07:00",
    "ageReasons": [],
    "slug": "la-historia-detras-de-la-toma-de-rehenes-viral",
    "bio": false
@@ -36973,6 +37337,7 @@
     "lugar"
    ],
    "duration": 2486,
+   "uploaded": "2025-06-22T17:30:39-07:00",
    "ageReasons": [],
    "slug": "rodrigo-el-potro-bueno",
    "bio": true
@@ -37147,6 +37512,7 @@
     "zona"
    ],
    "duration": 903,
+   "uploaded": "2021-04-04T17:30:01-07:00",
    "ageReasons": [],
    "slug": "caso-natalia-melmann",
    "bio": false
@@ -37353,6 +37719,7 @@
     "zona"
    ],
    "duration": 1052,
+   "uploaded": "2021-09-05T17:30:07-07:00",
    "ageReasons": [],
    "slug": "cristina-vazquez",
    "bio": false
@@ -37390,7 +37757,7 @@
      "name": "Saddam Hussein",
      "role": "líder iraquí, blanco de sanciones y de la invasión de 2003",
      "key": "saddam-hussein",
-     "count": 4
+     "count": 5
     },
     {
      "name": "Mohamed bin Laden",
@@ -37800,7 +38167,7 @@
      "name": "George W. Bush",
      "role": "presidente de EE.UU. durante los atentados; declaró la guerra contra el terrorismo",
      "key": "george-w-bush",
-     "count": 4
+     "count": 5
     },
     {
      "name": "Dick Cheney",
@@ -37960,6 +38327,7 @@
     "pais"
    ],
    "duration": 4703,
+   "uploaded": "2025-09-10T17:50:41-07:00",
    "ageReasons": [],
    "slug": "las-torres-gemelas",
    "bio": false
@@ -38219,6 +38587,7 @@
     "provincia"
    ],
    "duration": 1416,
+   "uploaded": "2022-03-06T16:30:03-08:00",
    "ageReasons": [],
    "slug": "giselle-rimolo",
    "bio": false
@@ -38425,6 +38794,7 @@
     "provincia"
    ],
    "duration": 1229,
+   "uploaded": "2022-03-20T17:30:11-07:00",
    "ageReasons": [],
    "slug": "antrax-en-argentina",
    "bio": false
@@ -38593,6 +38963,7 @@
     "zona"
    ],
    "duration": 688,
+   "uploaded": "2021-09-26T17:30:02-07:00",
    "ageReasons": [],
    "slug": "la-clota-lanzetta",
    "bio": false
@@ -38642,7 +39013,7 @@
      "name": "George W. Bush",
      "role": "presidente de Estados Unidos durante el 11-S",
      "key": "george-w-bush",
-     "count": 4
+     "count": 5
     },
     {
      "name": "Marcelo Tinelli",
@@ -39194,6 +39565,7 @@
     "lugar"
    ],
    "duration": 6388,
+   "uploaded": "2025-12-21T16:30:33-08:00",
    "ageReasons": [],
    "slug": "crisis-2001",
    "bio": false
@@ -39353,6 +39725,7 @@
     "provincia"
    ],
    "duration": 1270,
+   "uploaded": "2022-12-04T16:30:00-08:00",
    "ageReasons": [],
    "slug": "la-masacre-de-floresta",
    "bio": false
@@ -39739,6 +40112,7 @@
     "pais"
    ],
    "duration": 1366,
+   "uploaded": "2024-10-06T17:30:27-07:00",
    "ageReasons": [],
    "slug": "mesa-redonda-2001",
    "bio": false
@@ -40035,6 +40409,7 @@
     "provincia"
    ],
    "duration": 1435,
+   "uploaded": "2024-08-18T17:30:23-07:00",
    "ageReasons": [],
    "slug": "porteno-luzi",
    "bio": true
@@ -40245,6 +40620,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1113,
+   "uploaded": "2022-03-13T17:30:01-07:00",
    "ageReasons": [],
    "slug": "vacas-mutiladas",
    "bio": false
@@ -40520,6 +40896,7 @@
     "zona"
    ],
    "duration": 1998,
+   "uploaded": "2025-04-06T17:30:04-07:00",
    "ageReasons": [],
    "slug": "caso-marita-veron",
    "bio": false
@@ -40801,6 +41178,7 @@
     "lugar"
    ],
    "duration": 1493,
+   "uploaded": "2024-06-30T17:30:24-07:00",
    "ageReasons": [],
    "slug": "maximiliano-kosteki-y-dario-santillan",
    "bio": false
@@ -41065,6 +41443,7 @@
     "provincia"
    ],
    "duration": 892,
+   "uploaded": "2021-09-19T17:30:00-07:00",
    "ageReasons": [],
    "slug": "el-secuestro-de-diego-peralta",
    "bio": false
@@ -41382,6 +41761,7 @@
     "pais"
    ],
    "duration": 1257,
+   "uploaded": "2025-06-08T18:08:44-07:00",
    "ageReasons": [],
    "slug": "incendio-en-la-discoteca-utopia",
    "bio": false
@@ -41529,6 +41909,7 @@
     "zona"
    ],
    "duration": 1062,
+   "uploaded": "2022-12-11T16:30:00-08:00",
    "ageReasons": [],
    "slug": "walter-olmos-su-enigmatico-final",
    "bio": true
@@ -41749,6 +42130,7 @@
     "zona"
    ],
    "duration": 1684,
+   "uploaded": "2022-10-23T17:30:18-07:00",
    "ageReasons": [],
    "slug": "caso-padre-grassi",
    "bio": false
@@ -42029,6 +42411,7 @@
     "zona"
    ],
    "duration": 1165,
+   "uploaded": "2024-05-26T17:30:17-07:00",
    "ageReasons": [],
    "slug": "el-secuestro-de-antonio-echarri",
    "bio": false
@@ -42132,6 +42515,7 @@
     "provincia"
    ],
    "duration": 1041,
+   "uploaded": "2020-05-10T17:30:00-07:00",
    "ageReasons": [],
    "slug": "caso-maria-marta-garcia-belsunce",
    "bio": false
@@ -42169,6 +42553,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 347,
+   "uploaded": "2020-05-06T17:59:21-07:00",
    "ageReasons": [],
    "slug": "una-gaseosa-sabor-mate-el-peor-error-de-coca-cola",
    "bio": false
@@ -42358,6 +42743,7 @@
     "provincia"
    ],
    "duration": 1394,
+   "uploaded": "2024-01-21T16:30:12-08:00",
    "ageReasons": [],
    "slug": "marcos-schenone-y-los-hermanos-conzi",
    "bio": false
@@ -42587,6 +42973,7 @@
     "zona"
    ],
    "duration": 1310,
+   "uploaded": "2022-06-05T17:30:09-07:00",
    "ageReasons": [],
    "slug": "el-crimen-en-el-zoologico",
    "bio": false
@@ -42821,6 +43208,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1275,
+   "uploaded": "2021-05-16T17:30:06-07:00",
    "ageReasons": [],
    "slug": "caso-romina-tejerina",
    "bio": false
@@ -43100,6 +43488,7 @@
     "provincia"
    ],
    "duration": 1318,
+   "uploaded": "2025-07-16T17:30:08-07:00",
    "ageReasons": [],
    "slug": "lourdes-di-natale",
    "bio": false
@@ -43348,6 +43737,7 @@
     "provincia"
    ],
    "duration": 1180,
+   "uploaded": "2022-05-15T17:30:01-07:00",
    "ageReasons": [],
    "slug": "inundacion-de-santa-fe-2003",
    "bio": false
@@ -43520,6 +43910,7 @@
     "provincia"
    ],
    "duration": 983,
+   "uploaded": "2020-03-22T17:30:00-07:00",
    "ageReasons": [],
    "slug": "el-secuestro-de-cristian-schaerer",
    "bio": false
@@ -43699,6 +44090,7 @@
     "zona"
    ],
    "duration": 836,
+   "uploaded": "2021-10-31T17:30:07-07:00",
    "ageReasons": [],
    "slug": "caso-paula-toledo",
    "bio": false
@@ -43861,6 +44253,7 @@
     "provincia"
    ],
    "duration": 1250,
+   "uploaded": "2021-12-12T16:30:05-08:00",
    "ageReasons": [],
    "slug": "juan-castro",
    "bio": true
@@ -43880,13 +44273,13 @@
      "name": "George W. Bush",
      "role": "presidente de EE.UU. que impulsó la guerra de Irak y criticó la retirada española",
      "key": "george-w-bush",
-     "count": 4
+     "count": 5
     },
     {
      "name": "Tony Blair",
      "role": "primer ministro británico, aliado en la cumbre de las Azores",
      "key": "tony-blair",
-     "count": 1
+     "count": 2
     },
     {
      "name": "José Manuel Durão Barroso",
@@ -43898,7 +44291,7 @@
      "name": "Saddam Hussein",
      "role": "líder iraquí acusado de tener armas de destrucción masiva",
      "key": "saddam-hussein",
-     "count": 4
+     "count": 5
     },
     {
      "name": "Felipe de Borbón",
@@ -43916,7 +44309,7 @@
      "name": "Silvio Berlusconi",
      "role": "líder europeo que asistió a la manifestación",
      "key": "silvio-berlusconi",
-     "count": 1
+     "count": 2
     },
     {
      "name": "Jean-Pierre Raffarin",
@@ -44184,6 +44577,7 @@
     "zona"
    ],
    "duration": 1818,
+   "uploaded": "2026-03-08T17:30:59-07:00",
    "ageReasons": [],
    "slug": "atentados-madrid-2004",
    "bio": false
@@ -44372,6 +44766,7 @@
     "zona"
    ],
    "duration": 891,
+   "uploaded": "2020-10-18T17:28:42-07:00",
    "ageReasons": [],
    "slug": "el-secuestro-de-axel-blumberg",
    "bio": false
@@ -44579,6 +44974,7 @@
     "zona"
    ],
    "duration": 942,
+   "uploaded": "2022-04-10T17:30:03-07:00",
    "ageReasons": [],
    "slug": "fernanda-aguirre",
    "bio": false
@@ -44650,6 +45046,7 @@
     "pais"
    ],
    "duration": 890,
+   "uploaded": "2020-07-26T17:30:01-07:00",
    "ageReasons": [],
    "slug": "ycua-bolanos",
    "bio": false
@@ -44804,6 +45201,7 @@
     "zona"
    ],
    "duration": 722,
+   "uploaded": "2019-11-24T16:29:31-08:00",
    "ageReasons": [],
    "slug": "gusano-menocchio",
    "bio": true
@@ -44978,6 +45376,7 @@
     "provincia"
    ],
    "duration": 2555,
+   "uploaded": "2020-12-27T16:30:00-08:00",
    "ageReasons": [],
    "slug": "masacre-de-cromanon",
    "bio": false
@@ -45038,6 +45437,7 @@
     "zona"
    ],
    "duration": 428,
+   "uploaded": "2019-04-13T13:52:17-07:00",
    "ageReasons": [],
    "slug": "fernando-carrera",
    "bio": false
@@ -45302,6 +45702,7 @@
     "lugar"
    ],
    "duration": 902,
+   "uploaded": "2024-12-01T16:30:04-08:00",
    "ageReasons": [],
    "slug": "motin-penal-san-martin",
    "bio": false
@@ -45566,6 +45967,7 @@
     "zona"
    ],
    "duration": 1037,
+   "uploaded": "2025-05-28T17:30:12-07:00",
    "ageReasons": [],
    "slug": "tunel-de-80-metros",
    "bio": false
@@ -45709,6 +46111,7 @@
     "zona"
    ],
    "duration": 885,
+   "uploaded": "2021-04-18T17:30:10-07:00",
    "ageReasons": [],
    "slug": "raul-el-sadico-osiel-marroquin",
    "bio": false
@@ -45863,6 +46266,7 @@
     "provincia"
    ],
    "duration": 1126,
+   "uploaded": "2020-01-05T16:30:01-08:00",
    "ageReasons": [],
    "slug": "la-historia-real-detras-del-robo-del-siglo",
    "bio": false
@@ -46126,6 +46530,7 @@
     "pais"
    ],
    "duration": 1150,
+   "uploaded": "2024-04-28T17:30:16-07:00",
    "ageReasons": [],
    "slug": "caso-ariel-malvino",
    "bio": false
@@ -46372,6 +46777,7 @@
     "provincia"
    ],
    "duration": 764,
+   "uploaded": "2024-05-19T17:30:20-07:00",
    "ageReasons": [],
    "slug": "caso-matias-bragagnolo",
    "bio": false
@@ -46695,6 +47101,7 @@
     "zona"
    ],
    "duration": 1119,
+   "uploaded": "2025-06-04T17:30:31-07:00",
    "ageReasons": [],
    "slug": "caso-betty-arganaraz",
    "bio": false
@@ -46837,6 +47244,7 @@
     "zona"
    ],
    "duration": 867,
+   "uploaded": "2020-09-13T17:30:01-07:00",
    "ageReasons": [],
    "slug": "julio-lopez",
    "bio": false
@@ -46915,6 +47323,7 @@
     "zona"
    ],
    "duration": 458,
+   "uploaded": "2019-09-29T17:30:00-07:00",
    "ageReasons": [],
    "slug": "caso-ramoncito",
    "bio": false
@@ -47024,6 +47433,7 @@
     "zona"
    ],
    "duration": 863,
+   "uploaded": "2020-06-14T17:30:03-07:00",
    "ageReasons": [],
    "slug": "caso-nora-dalmasso",
    "bio": false
@@ -47167,6 +47577,7 @@
     "zona"
    ],
    "duration": 434,
+   "uploaded": "2024-07-10T17:30:00-07:00",
    "ageReasons": [],
    "slug": "milagros-cordero-la-nina-que-nadie-busco",
    "bio": false
@@ -47258,6 +47669,7 @@
     "zona"
    ],
    "duration": 973,
+   "uploaded": "2024-12-22T16:30:14-08:00",
    "ageReasons": [],
    "slug": "tita-y-rhodesia",
    "bio": false
@@ -47342,6 +47754,7 @@
     "zona"
    ],
    "duration": 1015,
+   "uploaded": "2020-07-12T17:30:02-07:00",
    "ageReasons": [],
    "slug": "caso-de-solange-grabenheimer",
    "bio": false
@@ -47608,6 +48021,7 @@
     "zona"
    ],
    "duration": 1091,
+   "uploaded": "2025-06-19T17:30:56-07:00",
    "ageReasons": [],
    "slug": "30-habitantes-y-1-asesino",
    "bio": false
@@ -47888,6 +48302,7 @@
     "zona"
    ],
    "duration": 1086,
+   "uploaded": "2025-07-20T17:30:18-07:00",
    "ageReasons": [],
    "slug": "el-caso-melissa-lucio",
    "bio": false
@@ -48020,6 +48435,7 @@
     "lugar"
    ],
    "duration": 719,
+   "uploaded": "2025-04-02T17:30:37-07:00",
    "ageReasons": [],
    "slug": "maestro-carlos-fuentealba",
    "bio": false
@@ -48093,6 +48509,7 @@
     "zona"
    ],
    "duration": 511,
+   "uploaded": "2020-05-29T17:50:14-07:00",
    "ageReasons": [],
    "slug": "el-abogado-mas-peligroso",
    "bio": false
@@ -48161,6 +48578,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 316,
+   "uploaded": "2019-04-04T15:51:53-07:00",
    "ageReasons": [],
    "slug": "la-huerfana",
    "bio": false
@@ -48507,6 +48925,7 @@
     "provincia"
    ],
    "duration": 2704,
+   "uploaded": "2024-12-08T16:30:25-08:00",
    "ageReasons": [],
    "slug": "las-hamacas-de-firmat",
    "bio": false
@@ -48733,6 +49152,7 @@
     "lugar"
    ],
    "duration": 1039,
+   "uploaded": "2025-09-07T17:30:27-07:00",
    "ageReasons": [],
    "slug": "el-banana-matapolicias",
    "bio": true
@@ -48938,6 +49358,7 @@
     "zona"
    ],
    "duration": 1453,
+   "uploaded": "2024-06-02T17:30:16-07:00",
    "ageReasons": [],
    "slug": "jose-luis-calva-zepeda",
    "bio": false
@@ -49038,6 +49459,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1612,
+   "uploaded": "2022-02-13T16:30:05-08:00",
    "ageReasons": [],
    "slug": "bitcoin",
    "bio": false
@@ -49203,6 +49625,7 @@
     "provincia"
    ],
    "duration": 761,
+   "uploaded": "2021-08-01T17:30:04-07:00",
    "ageReasons": [],
    "slug": "caso-rosana-galliano",
    "bio": false
@@ -49263,6 +49686,7 @@
     "zona"
    ],
    "duration": 493,
+   "uploaded": "2020-02-19T16:45:00-08:00",
    "ageReasons": [],
    "slug": "el-hannibal-lecter-argentino",
    "bio": false
@@ -49420,6 +49844,7 @@
     "lugar"
    ],
    "duration": 966,
+   "uploaded": "2025-08-20T17:30:27-07:00",
    "ageReasons": [],
    "slug": "el-vuelo-jk5022",
    "bio": false
@@ -49533,6 +49958,7 @@
     "provincia"
    ],
    "duration": 1302,
+   "uploaded": "2020-12-20T16:30:00-08:00",
    "ageReasons": [],
    "slug": "la-desaparicion-de-sofia-herrera",
    "bio": false
@@ -49745,6 +50171,7 @@
     "zona"
    ],
    "duration": 874,
+   "uploaded": "2025-03-23T17:30:34-07:00",
    "ageReasons": [],
    "slug": "el-secuestro-de-eloa-pimentel",
    "bio": false
@@ -49888,6 +50315,7 @@
     "zona"
    ],
    "duration": 1260,
+   "uploaded": "2025-12-14T16:30:46-08:00",
    "ageReasons": [],
    "slug": "travis-el-chimpance-y-charla-nash",
    "bio": false
@@ -50056,6 +50484,7 @@
     "zona"
    ],
    "duration": 595,
+   "uploaded": "2024-10-23T17:30:06-07:00",
    "ageReasons": [],
    "slug": "caso-miriam-mazzeo",
    "bio": false
@@ -50317,6 +50746,7 @@
     "zona"
    ],
    "duration": 1361,
+   "uploaded": "2024-10-20T17:30:12-07:00",
    "ageReasons": [],
    "slug": "saul-feldman-y-su-arsenal",
    "bio": false
@@ -50395,6 +50825,7 @@
     "lugar"
    ],
    "duration": 845,
+   "uploaded": "2019-09-22T17:30:00-07:00",
    "ageReasons": [],
    "slug": "la-desaparicion-de-la-familia-pomar-y-los-medios",
    "bio": false
@@ -50473,6 +50904,7 @@
     "zona"
    ],
    "duration": 519,
+   "uploaded": "2019-07-21T17:27:46-07:00",
    "ageReasons": [],
    "slug": "camaras-de-seguridad-y-desaparecidos",
    "bio": false
@@ -50672,6 +51104,7 @@
     "zona"
    ],
    "duration": 1235,
+   "uploaded": "2022-10-16T17:30:09-07:00",
    "ageReasons": [
     "accidentes con víctimas"
    ],
@@ -50931,6 +51364,7 @@
     "pais"
    ],
    "duration": 1480,
+   "uploaded": "2026-04-12T17:30:46-07:00",
    "ageReasons": [],
    "slug": "caso-paulette-gebara-farah",
    "bio": false
@@ -51175,6 +51609,7 @@
     "provincia"
    ],
    "duration": 827,
+   "uploaded": "2021-10-17T17:30:10-07:00",
    "ageReasons": [],
    "slug": "el-secuestro-de-matias-berardi",
    "bio": false
@@ -51399,6 +51834,7 @@
     "pais"
    ],
    "duration": 881,
+   "uploaded": "2025-04-23T17:30:01-07:00",
    "ageReasons": [],
    "slug": "caso-nadia-caches",
    "bio": false
@@ -51593,6 +52029,7 @@
     "provincia"
    ],
    "duration": 738,
+   "uploaded": "2021-11-28T16:30:13-08:00",
    "ageReasons": [],
    "slug": "el-ultimo-robo-boquetero-a-un-banco",
    "bio": false
@@ -51765,6 +52202,7 @@
     "lugar"
    ],
    "duration": 705,
+   "uploaded": "2022-02-20T16:30:08-08:00",
    "ageReasons": [],
    "slug": "como-robar-un-banco-frente-a-las-camaras",
    "bio": false
@@ -52057,6 +52495,7 @@
     "zona"
    ],
    "duration": 1334,
+   "uploaded": "2025-04-20T17:30:26-07:00",
    "ageReasons": [],
    "slug": "caso-ciro-castillo-y-rosario-ponce",
    "bio": false
@@ -52223,6 +52662,7 @@
     "pais"
    ],
    "duration": 1413,
+   "uploaded": "2025-08-24T17:30:16-07:00",
    "ageReasons": [],
    "slug": "masacre-de-utoya",
    "bio": false
@@ -52420,6 +52860,7 @@
     "lugar"
    ],
    "duration": 703,
+   "uploaded": "2021-12-05T16:30:03-08:00",
    "ageReasons": [],
    "slug": "clemente-vera",
    "bio": false
@@ -52911,6 +53352,7 @@
     "provincia"
    ],
    "duration": 2535,
+   "uploaded": "2026-08-02T17:30:19-07:00",
    "ageReasons": [],
    "slug": "leo-mattioli",
    "bio": true
@@ -53197,6 +53639,7 @@
     "zona"
    ],
    "duration": 1707,
+   "uploaded": "2024-06-16T17:30:23-07:00",
    "ageReasons": [],
    "slug": "caso-candela-sol-rodriguez",
    "bio": false
@@ -53434,6 +53877,7 @@
     "zona"
    ],
    "duration": 1021,
+   "uploaded": "2024-11-24T16:30:27-08:00",
    "ageReasons": [],
    "slug": "explosion-monte-grande",
    "bio": false
@@ -53606,6 +54050,7 @@
     "zona"
    ],
    "duration": 1136,
+   "uploaded": "2022-11-27T16:30:17-08:00",
    "ageReasons": [],
    "slug": "la-hiena-y-el-karateca",
    "bio": false
@@ -53854,6 +54299,7 @@
     "zona"
    ],
    "duration": 1062,
+   "uploaded": "2021-08-22T17:30:00-07:00",
    "ageReasons": [],
    "slug": "caso-carbon-blanco",
    "bio": false
@@ -53895,6 +54341,7 @@
     "provincia"
    ],
    "duration": 373,
+   "uploaded": "2020-05-13T17:30:50-07:00",
    "ageReasons": [],
    "slug": "las-galletitas-que-vendieron-sin-vender",
    "bio": false
@@ -54096,6 +54543,7 @@
     "provincia"
    ],
    "duration": 683,
+   "uploaded": "2025-03-26T17:30:12-07:00",
    "ageReasons": [],
    "slug": "caso-facundo-rivera-alegre",
    "bio": false
@@ -54427,6 +54875,7 @@
     "provincia"
    ],
    "duration": 1599,
+   "uploaded": "2024-09-29T17:30:08-07:00",
    "ageReasons": [],
    "slug": "tragedia-de-once",
    "bio": false
@@ -54504,6 +54953,7 @@
     "zona"
    ],
    "duration": 848,
+   "uploaded": "2020-08-16T17:30:01-07:00",
    "ageReasons": [],
    "slug": "los-enfermeros-asesinos-de-uruguay",
    "bio": false
@@ -54645,6 +55095,7 @@
     "pais"
    ],
    "duration": 1518,
+   "uploaded": "2022-09-11T17:30:02-07:00",
    "ageReasons": [],
    "slug": "el-joker-de-aurora",
    "bio": false
@@ -54920,6 +55371,7 @@
     "provincia"
    ],
    "duration": 831,
+   "uploaded": "2024-06-09T17:30:34-07:00",
    "ageReasons": [],
    "slug": "robo-al-banco-macro-santa-fe",
    "bio": false
@@ -55205,6 +55657,7 @@
     "zona"
    ],
    "duration": 1795,
+   "uploaded": "2022-03-27T17:30:13-07:00",
    "ageReasons": [],
    "slug": "el-pastor-la-periodista-y-las-torturas",
    "bio": false
@@ -55544,6 +55997,7 @@
     "zona"
    ],
    "duration": 1527,
+   "uploaded": "2024-03-31T17:30:13-07:00",
    "ageReasons": [],
    "slug": "inundacion-la-plata-2013",
    "bio": false
@@ -55786,6 +56240,7 @@
     "zona"
    ],
    "duration": 1772,
+   "uploaded": "2022-07-24T17:31:13-07:00",
    "ageReasons": [],
    "slug": "caso-angeles-rawson",
    "bio": false
@@ -56060,6 +56515,7 @@
     "provincia"
    ],
    "duration": 861,
+   "uploaded": "2021-10-10T17:30:05-07:00",
    "ageReasons": [],
    "slug": "explosion-en-rosario",
    "bio": false
@@ -56203,6 +56659,7 @@
     "zona"
    ],
    "duration": 1215,
+   "uploaded": "2022-07-31T17:30:16-07:00",
    "ageReasons": [],
    "slug": "el-pacto-de-lilly-sullos",
    "bio": false
@@ -56507,6 +56964,7 @@
     "provincia"
    ],
    "duration": 1207,
+   "uploaded": "2025-11-23T16:30:23-08:00",
    "ageReasons": [],
    "slug": "acuartelamiento-policial",
    "bio": false
@@ -57043,6 +57501,7 @@
     "zona"
    ],
    "duration": 1554,
+   "uploaded": "2025-09-21T17:30:03-07:00",
    "ageReasons": [],
    "slug": "los-43-de-ayotzinapa",
    "bio": false
@@ -57526,6 +57985,7 @@
     "pais"
    ],
    "duration": 1309,
+   "uploaded": "2025-12-17T16:30:41-08:00",
    "ageReasons": [],
    "slug": "caso-lola-chomnalez",
    "bio": false
@@ -57893,6 +58353,7 @@
     "lugar"
    ],
    "duration": 1789,
+   "uploaded": "2025-02-02T16:30:09-08:00",
    "ageReasons": [],
    "slug": "canserbero",
    "bio": true
@@ -57993,6 +58454,7 @@
     "zona"
    ],
    "duration": 827,
+   "uploaded": "2026-09-30T17:30:21-07:00",
    "ageReasons": [],
    "slug": "caso-ignacio-susaeta",
    "bio": false
@@ -58080,6 +58542,7 @@
     "zona"
    ],
    "duration": 971,
+   "uploaded": "2021-07-25T17:30:02-07:00",
    "ageReasons": [],
    "slug": "pablo-garcia",
    "bio": false
@@ -58366,6 +58829,7 @@
     "zona"
    ],
    "duration": 1739,
+   "uploaded": "2024-09-08T17:30:32-07:00",
    "ageReasons": [],
    "slug": "milvana-salomone",
    "bio": false
@@ -58422,6 +58886,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 263,
+   "uploaded": "2019-04-16T20:11:20-07:00",
    "ageReasons": [],
    "slug": "dee-dee-gypsy",
    "bio": false
@@ -58604,6 +59069,7 @@
     "provincia"
    ],
    "duration": 559,
+   "uploaded": "2024-11-07T16:30:05-08:00",
    "ageReasons": [],
    "slug": "caso-alejandro-cohn",
    "bio": false
@@ -58856,6 +59322,7 @@
     "provincia"
    ],
    "duration": 1543,
+   "uploaded": "2022-08-28T17:30:08-07:00",
    "ageReasons": [],
    "slug": "caso-claudia-schaefer",
    "bio": false
@@ -58987,6 +59454,7 @@
     "zona"
    ],
    "duration": 961,
+   "uploaded": "2022-10-30T17:30:10-07:00",
    "ageReasons": [],
    "slug": "el-parricidio-de-pilar",
    "bio": false
@@ -59082,6 +59550,7 @@
     "zona"
    ],
    "duration": 1442,
+   "uploaded": "2026-03-29T17:30:39-07:00",
    "ageReasons": [],
    "slug": "resistencia-a-los-antibioticos",
    "bio": false
@@ -59234,6 +59703,7 @@
     "zona"
    ],
    "duration": 799,
+   "uploaded": "2025-11-09T16:30:52-08:00",
    "ageReasons": [],
    "slug": "paris-bajo-ataque",
    "bio": false
@@ -59436,6 +59906,7 @@
     "zona"
    ],
    "duration": 1783,
+   "uploaded": "2022-10-09T17:30:23-07:00",
    "ageReasons": [],
    "slug": "triple-fuga-de-general-alvear",
    "bio": false
@@ -59711,6 +60182,7 @@
     "lugar"
    ],
    "duration": 2405,
+   "uploaded": "2021-09-12T17:30:04-07:00",
    "ageReasons": [],
    "slug": "time-warp-2016",
    "bio": false
@@ -60027,6 +60499,7 @@
     "zona"
    ],
    "duration": 1142,
+   "uploaded": "2024-04-21T17:30:15-07:00",
    "ageReasons": [],
    "slug": "caso-marito-salto",
    "bio": false
@@ -60211,6 +60684,7 @@
     "pais"
    ],
    "duration": 1960,
+   "uploaded": "2026-11-22T16:30:37-08:00",
    "ageReasons": [],
    "slug": "chapecoense",
    "bio": false
@@ -60499,6 +60973,7 @@
     "provincia"
    ],
    "duration": 1329,
+   "uploaded": "2025-09-03T17:30:13-07:00",
    "ageReasons": [],
    "slug": "claudia-ferro",
    "bio": false
@@ -60787,6 +61262,7 @@
     "provincia"
    ],
    "duration": 1840,
+   "uploaded": "2026-06-07T17:30:09-07:00",
    "ageReasons": [],
    "slug": "narcovalijas-rusas",
    "bio": false
@@ -61034,6 +61510,7 @@
     "pais"
    ],
    "duration": 936,
+   "uploaded": "2025-12-11T16:30:11-08:00",
    "ageReasons": [],
    "slug": "explosion-del-mercado-de-tultepec",
    "bio": false
@@ -61365,6 +61842,7 @@
     "zona"
    ],
    "duration": 2180,
+   "uploaded": "2026-09-20T17:30:04-07:00",
    "ageReasons": [],
    "slug": "ozempic",
    "bio": false
@@ -61693,6 +62171,7 @@
     "zona"
    ],
    "duration": 1349,
+   "uploaded": "2026-02-15T16:30:00-08:00",
    "ageReasons": [],
    "slug": "caso-micaela-garcia",
    "bio": false
@@ -61855,6 +62334,7 @@
     "zona"
    ],
    "duration": 999,
+   "uploaded": "2025-06-25T17:30:22-07:00",
    "ageReasons": [],
    "slug": "tragedia-de-mocoa",
    "bio": false
@@ -61990,6 +62470,7 @@
     "zona"
    ],
    "duration": 357,
+   "uploaded": "2025-03-12T17:30:09-07:00",
    "ageReasons": [],
    "slug": "lucas-bolotti",
    "bio": false
@@ -62174,6 +62655,7 @@
     "zona"
    ],
    "duration": 989,
+   "uploaded": "2021-08-08T17:30:03-07:00",
    "ageReasons": [],
    "slug": "el-crimen-de-anahi-benitez",
    "bio": false
@@ -62531,6 +63013,7 @@
     "provincia"
    ],
    "duration": 1989,
+   "uploaded": "2024-11-10T16:30:34-08:00",
    "ageReasons": [],
    "slug": "submarino-ara-san-juan",
    "bio": false
@@ -62616,6 +63099,7 @@
     "provincia"
    ],
    "duration": 426,
+   "uploaded": "2024-05-15T17:30:00-07:00",
    "ageReasons": [
     "violencia explícita"
    ],
@@ -62777,6 +63261,7 @@
     "zona"
    ],
    "duration": 1210,
+   "uploaded": "2022-12-22T21:08:08-08:00",
    "ageReasons": [
     "violencia explícita"
    ],
@@ -63232,6 +63717,7 @@
     "zona"
    ],
    "duration": 2436,
+   "uploaded": "2026-08-09T17:30:22-07:00",
    "ageReasons": [],
    "slug": "sebastian-marset",
    "bio": true
@@ -63496,6 +63982,7 @@
     "provincia"
    ],
    "duration": 2446,
+   "uploaded": "2023-12-03T16:30:11-08:00",
    "ageReasons": [],
    "slug": "pity-alvarez",
    "bio": true
@@ -63695,6 +64182,7 @@
     "lugar"
    ],
    "duration": 1045,
+   "uploaded": "2024-10-09T17:30:04-07:00",
    "ageReasons": [],
    "slug": "el-pelado-roldan-y-el-canibal-uruguayo",
    "bio": false
@@ -63901,6 +64389,7 @@
     "zona"
    ],
    "duration": 966,
+   "uploaded": "2022-02-27T16:30:17-08:00",
    "ageReasons": [],
    "slug": "gil-pereg",
    "bio": false
@@ -64174,6 +64663,7 @@
     "provincia"
    ],
    "duration": 1365,
+   "uploaded": "2024-07-07T17:30:25-07:00",
    "ageReasons": [],
    "slug": "la-desaparicion-de-arshak-karhanyan",
    "bio": false
@@ -64387,6 +64877,7 @@
     "zona"
    ],
    "duration": 1357,
+   "uploaded": "2022-06-26T17:30:16-07:00",
    "ageReasons": [],
    "slug": "la-masacre-de-san-miguel-del-monte",
    "bio": false
@@ -64526,6 +65017,7 @@
     "zona"
    ],
    "duration": 1068,
+   "uploaded": "2022-11-06T16:30:01-08:00",
    "ageReasons": [],
    "slug": "pablo-damian-grottini",
    "bio": false
@@ -64579,6 +65071,7 @@
     "provincia"
    ],
    "duration": 415,
+   "uploaded": "2020-10-21T18:20:09-07:00",
    "ageReasons": [],
    "slug": "vuelve-el-yaguarete-a-chaco",
    "bio": false
@@ -64800,6 +65293,7 @@
     "zona"
    ],
    "duration": 810,
+   "uploaded": "2024-12-15T16:30:00-08:00",
    "ageReasons": [],
    "slug": "caso-mago-alex-2019-doble-homicidio-y-condena-a-prision-perpetua",
    "bio": false
@@ -64841,6 +65335,7 @@
     "pais"
    ],
    "duration": 363,
+   "uploaded": "2020-12-16T16:30:04-08:00",
    "ageReasons": [],
    "slug": "las-peligrosisimas-avispas-asesinas",
    "bio": false
@@ -64938,6 +65433,7 @@
     "pais"
    ],
    "duration": 1197,
+   "uploaded": "2020-04-05T17:30:00-07:00",
    "ageReasons": [],
    "slug": "pare-de-sufrir-o-no-mejor-siga",
    "bio": false
@@ -65168,6 +65664,7 @@
     "pais"
    ],
    "duration": 1445,
+   "uploaded": "2025-08-03T17:30:08-07:00",
    "ageReasons": [],
    "slug": "explosion-de-beirut",
    "bio": false
@@ -65423,6 +65920,7 @@
     "provincia"
    ],
    "duration": 1170,
+   "uploaded": "2024-08-04T17:30:02-07:00",
    "ageReasons": [
     "violencia explícita",
     "suicidio o muerte asistida"
@@ -65721,6 +66219,7 @@
     "zona"
    ],
    "duration": 1792,
+   "uploaded": "2026-05-10T17:30:00-07:00",
    "ageReasons": [],
    "slug": "guerra-civil-con-armas-3d-en-myanmar",
    "bio": false
@@ -65861,6 +66360,7 @@
     "provincia"
    ],
    "duration": 1049,
+   "uploaded": "2026-05-17T17:30:42-07:00",
    "ageReasons": [],
    "slug": "caso-guadalupe-lucero",
    "bio": false
@@ -66072,6 +66572,7 @@
     "provincia"
    ],
    "duration": 1318,
+   "uploaded": "2025-08-06T17:30:21-07:00",
    "ageReasons": [],
    "slug": "caso-lucas-gonzalez",
    "bio": false
@@ -66318,6 +66819,7 @@
     "zona"
    ],
    "duration": 1046,
+   "uploaded": "2025-02-09T16:30:16-08:00",
    "ageReasons": [],
    "slug": "caso-reynaldo-e-irina-flehr",
    "bio": false
@@ -66517,6 +67019,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1573,
+   "uploaded": "2026-08-30T17:30:15-07:00",
    "ageReasons": [],
    "slug": "drones",
    "bio": false
@@ -66731,6 +67234,7 @@
     "lugar"
    ],
    "duration": 1442,
+   "uploaded": "2025-06-29T17:30:05-07:00",
    "ageReasons": [],
    "slug": "neonatal-cordoba",
    "bio": false
@@ -66875,6 +67379,7 @@
     "zona"
    ],
    "duration": 1092,
+   "uploaded": "2024-02-04T16:30:17-08:00",
    "ageReasons": [],
    "slug": "martin-del-rio-el-parricida-de-vicente-lopez",
    "bio": false
@@ -67101,6 +67606,7 @@
     "zona"
    ],
    "duration": 1667,
+   "uploaded": "2023-12-17T16:30:11-08:00",
    "ageReasons": [],
    "slug": "cecilia-strzyzowski",
    "bio": false
@@ -67516,6 +68022,7 @@
     "zona"
    ],
    "duration": 1489,
+   "uploaded": "2026-04-08T17:30:10-07:00",
    "ageReasons": [],
    "slug": "una-ciudad-entera-estafada",
    "bio": false
@@ -67774,6 +68281,7 @@
     "zona"
    ],
    "duration": 1345,
+   "uploaded": "2024-09-22T17:30:22-07:00",
    "ageReasons": [],
    "slug": "abel-guzman",
    "bio": false
@@ -68138,6 +68646,7 @@
     "zona"
    ],
    "duration": 1941,
+   "uploaded": "2025-06-13T17:30:45-07:00",
    "ageReasons": [],
    "slug": "loan-pena",
    "bio": false
@@ -68351,6 +68860,7 @@
     "zona"
    ],
    "duration": 1864,
+   "uploaded": "2026-11-01T16:30:00-08:00",
    "ageReasons": [],
    "slug": "dana-en-valencia",
    "bio": false
@@ -68584,6 +69094,7 @@
     "pais"
    ],
    "duration": 1254,
+   "uploaded": "2026-04-19T17:30:26-07:00",
    "ageReasons": [],
    "slug": "sarampion",
    "bio": false
@@ -68875,6 +69386,7 @@
     "provincia"
    ],
    "duration": 2951,
+   "uploaded": "2025-08-17T17:30:04-07:00",
    "ageReasons": [],
    "slug": "el-fondo-marino",
    "bio": false
@@ -69223,6 +69735,7 @@
     "provincia"
    ],
    "duration": 1214,
+   "uploaded": "2026-02-08T16:30:16-08:00",
    "ageReasons": [],
    "slug": "nazis-el-retrato-de-una-dama-y-un-aviso-inmobiliario",
    "bio": false
@@ -69385,6 +69898,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1647,
+   "uploaded": "2022-08-14T17:30:01-07:00",
    "ageReasons": [],
    "slug": "inteligencia-artificial",
    "bio": false
@@ -69453,6 +69967,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 481,
+   "uploaded": "2020-04-03T17:30:00-07:00",
    "ageReasons": [],
    "slug": "que-pasa-si-te-encuentran-marihuana-en",
    "bio": false
@@ -69515,6 +70030,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 283,
+   "uploaded": "2020-03-20T17:00:00-07:00",
    "ageReasons": [],
    "slug": "la-cancion-de-bananita-dolca",
    "bio": false
@@ -69660,6 +70176,7 @@
     "zona"
    ],
    "duration": 1112,
+   "uploaded": "2020-02-02T16:30:01-08:00",
    "ageReasons": [],
    "slug": "el-origen-de-los-antivacunas",
    "bio": false
@@ -69916,6 +70433,7 @@
     "pais"
    ],
    "duration": 951,
+   "uploaded": "2024-04-07T17:30:03-07:00",
    "ageReasons": [],
    "slug": "cuevas-y-claustrofobia",
    "bio": false
@@ -70179,6 +70697,7 @@
     "provincia"
    ],
    "duration": 1272,
+   "uploaded": "2024-07-14T17:30:02-07:00",
    "ageReasons": [
     "guerra, ejecuciones o nazismo"
    ],
@@ -70515,6 +71034,7 @@
     "provincia"
    ],
    "duration": 1255,
+   "uploaded": "2024-03-24T17:30:03-07:00",
    "ageReasons": [],
    "slug": "represores-en-fuga",
    "bio": false
@@ -70577,7 +71097,7 @@
      "name": "Ronald Reagan",
      "role": "presidente estadounidense durante la intensificación de la vigilancia contra cultivos de marihuana",
      "key": "ronald-reagan",
-     "count": 5
+     "count": 6
     }
    ],
    "summary": "Recorre el uso del cannabis como planta medicinal, industrial y recreativa, y explica cómo se extendieron las prohibiciones y la guerra contra las drogas. También repasa la legalización y regulación en distintos países y la situación legal y sanitaria en Argentina.",
@@ -70595,6 +71115,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1235,
+   "uploaded": "2019-10-06T17:30:00-07:00",
    "ageReasons": [],
    "slug": "historia-de-la-marihuana",
    "bio": false
@@ -70636,6 +71157,7 @@
     "zona"
    ],
    "duration": 282,
+   "uploaded": "2020-05-27T16:56:47-07:00",
    "ageReasons": [],
    "slug": "las-torres-del-silencio",
    "bio": false
@@ -70841,6 +71363,7 @@
     "pais"
    ],
    "duration": 1362,
+   "uploaded": "2022-05-22T17:30:01-07:00",
    "ageReasons": [],
    "slug": "nike",
    "bio": false
@@ -70920,6 +71443,7 @@
     "zona"
    ],
    "duration": 430,
+   "uploaded": "2020-11-18T16:30:00-08:00",
    "ageReasons": [],
    "slug": "el-dia-del-inodoro",
    "bio": false
@@ -71135,6 +71659,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1248,
+   "uploaded": "2024-01-28T16:30:04-08:00",
    "ageReasons": [],
    "slug": "langostas",
    "bio": false
@@ -71185,6 +71710,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 331,
+   "uploaded": "2018-12-02T18:44:02-08:00",
    "ageReasons": [],
    "slug": "paradoja-de-fermi",
    "bio": false
@@ -71226,6 +71752,7 @@
     "provincia"
    ],
    "duration": 1106,
+   "uploaded": "2024-04-14T17:30:10-07:00",
    "ageReasons": [],
    "slug": "tarantulas",
    "bio": false
@@ -71534,6 +72061,7 @@
     "zona"
    ],
    "duration": 3250,
+   "uploaded": "2024-10-13T17:30:12-07:00",
    "ageReasons": [],
    "slug": "jose-de-zer",
    "bio": true
@@ -71575,6 +72103,7 @@
     "pais"
    ],
    "duration": 333,
+   "uploaded": "2019-03-12T10:27:22-07:00",
    "ageReasons": [],
    "slug": "ritos-de-iniciacion",
    "bio": false
@@ -71806,6 +72335,7 @@
    "ageRestricted": true,
    "geo": null,
    "duration": 1564,
+   "uploaded": "2021-08-15T17:30:05-07:00",
    "ageReasons": [
     "suicidio o muerte asistida"
    ],
@@ -71833,7 +72363,7 @@
      "name": "Charles Darwin",
      "role": "naturalista mencionado por recurrir a la cría de palomas para su teoría de la evolución",
      "key": "charles-darwin",
-     "count": 3
+     "count": 4
     },
     {
      "name": "Isaac Newton",
@@ -71875,6 +72405,7 @@
     "zona"
    ],
    "duration": 256,
+   "uploaded": "2020-04-01T17:30:01-07:00",
    "ageReasons": [],
    "slug": "donde-surgio-el-odio-hacia-las-palomas",
    "bio": false
@@ -72030,6 +72561,7 @@
     "zona"
    ],
    "duration": 945,
+   "uploaded": "2024-02-11T16:30:05-08:00",
    "ageReasons": [],
    "slug": "cuando-las-montanas-rusas-fallan",
    "bio": false
@@ -72083,6 +72615,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 351,
+   "uploaded": "2020-09-16T17:29:03-07:00",
    "ageReasons": [],
    "slug": "la-mentira-de-la-vitamina-c",
    "bio": false
@@ -72158,6 +72691,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 270,
+   "uploaded": "2018-11-26T12:51:13-08:00",
    "ageReasons": [],
    "slug": "efecto-mandela",
    "bio": false
@@ -72236,6 +72770,7 @@
     "zona"
    ],
    "duration": 378,
+   "uploaded": "2019-04-27T06:41:48-07:00",
    "ageReasons": [],
    "slug": "gente-de-mierda",
    "bio": false
@@ -72306,6 +72841,7 @@
     "lugar"
    ],
    "duration": 274,
+   "uploaded": "2020-08-05T17:30:03-07:00",
    "ageReasons": [],
    "slug": "es-ilegal-sacarle-fotos-a-la-torre-eiffel-de-noche",
    "bio": false
@@ -72361,6 +72897,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 905,
+   "uploaded": "2020-03-01T16:30:00-08:00",
    "ageReasons": [],
    "slug": "el-negocio-de-la-muerte",
    "bio": false
@@ -72459,6 +72996,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 465,
+   "uploaded": "2020-07-03T18:55:24-07:00",
    "ageReasons": [],
    "slug": "el-copyright-del-feliz-cumpleanos",
    "bio": false
@@ -72569,6 +73107,7 @@
     "zona"
    ],
    "duration": 795,
+   "uploaded": "2020-01-19T16:30:00-08:00",
    "ageReasons": [],
    "slug": "el-terraplanismo-y-el-falso-alunizaje",
    "bio": false
@@ -72652,6 +73191,7 @@
     "pais"
    ],
    "duration": 1328,
+   "uploaded": "2025-07-06T19:06:55-07:00",
    "ageReasons": [],
    "slug": "extinciones-masivas",
    "bio": false
@@ -72782,6 +73322,7 @@
     "pais"
    ],
    "duration": 1311,
+   "uploaded": "2020-08-30T17:30:59-07:00",
    "ageReasons": [],
    "slug": "pseudociencias-y-dioxido-de-cloro",
    "bio": false
@@ -73018,6 +73559,7 @@
     "provincia"
    ],
    "duration": 2352,
+   "uploaded": "2021-10-04T08:00:12-07:00",
    "ageReasons": [],
    "slug": "especies-exoticas-invasoras",
    "bio": false
@@ -73707,6 +74249,7 @@
     "zona"
    ],
    "duration": 3231,
+   "uploaded": "2026-03-15T17:30:32-07:00",
    "ageReasons": [],
    "slug": "ovnis-en-latinoamerica",
    "bio": false
@@ -73822,6 +74365,7 @@
     "pais"
    ],
    "duration": 663,
+   "uploaded": "2024-03-03T16:30:12-08:00",
    "ageReasons": [],
    "slug": "cuando-las-ballenas-explotan",
    "bio": false
@@ -73931,6 +74475,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 3402,
+   "uploaded": "2021-03-21T17:30:01-07:00",
    "ageReasons": [],
    "slug": "prohibicionismo-y-drogas",
    "bio": false
@@ -74108,6 +74653,7 @@
     "pais"
    ],
    "duration": 1466,
+   "uploaded": "2022-06-12T17:30:06-07:00",
    "ageReasons": [
     "drogas"
    ],
@@ -74141,7 +74687,7 @@
      "name": "Saddam Hussein",
      "role": "expresidente iraquí ejecutado en la horca en 2006",
      "key": "saddam-hussein",
-     "count": 4
+     "count": 5
     }
    ],
    "sources": [
@@ -74282,6 +74828,7 @@
     "pais"
    ],
    "duration": 1469,
+   "uploaded": "2022-08-07T17:30:12-07:00",
    "ageReasons": [],
    "slug": "pena-de-muerte",
    "bio": false
@@ -74324,6 +74871,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 276,
+   "uploaded": "2018-12-26T07:57:33-08:00",
    "ageReasons": [],
    "slug": "especial-navideno",
    "bio": false
@@ -74561,6 +75109,7 @@
     "pais"
    ],
    "duration": 1951,
+   "uploaded": "2026-05-31T17:30:37-07:00",
    "ageReasons": [],
    "slug": "parasitos",
    "bio": false
@@ -74646,6 +75195,7 @@
     "provincia"
    ],
    "duration": 1454,
+   "uploaded": "2021-06-13T17:30:03-07:00",
    "ageReasons": [],
    "slug": "historias-innecesarias-covid-vacunas-y-dudas",
    "bio": false
@@ -74717,6 +75267,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1313,
+   "uploaded": "2022-09-25T17:30:06-07:00",
    "ageReasons": [],
    "slug": "el-futuro-es-vegetariano",
    "bio": false
@@ -74824,6 +75375,7 @@
     "zona"
    ],
    "duration": 2177,
+   "uploaded": "2022-05-01T17:30:09-07:00",
    "ageReasons": [],
    "slug": "drogas-2",
    "bio": false
@@ -74902,6 +75454,7 @@
     "pais"
    ],
    "duration": 340,
+   "uploaded": "2020-06-26T17:47:28-07:00",
    "ageReasons": [],
    "slug": "mickey-anna-frank-y-el-dominio-publico",
    "bio": false
@@ -74987,6 +75540,7 @@
     "pais"
    ],
    "duration": 710,
+   "uploaded": "2019-07-14T17:28:45-07:00",
    "ageReasons": [],
    "slug": "estafas-piramidales-mercadeo-multinivel",
    "bio": false
@@ -75137,6 +75691,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1362,
+   "uploaded": "2020-02-16T16:30:00-08:00",
    "ageReasons": [],
    "slug": "los-abusos-en-la-iglesia",
    "bio": false
@@ -75180,7 +75735,7 @@
      "name": "Charles Darwin",
      "role": "mencionó en su libro a los fueguinos llevados a Inglaterra",
      "key": "charles-darwin",
-     "count": 3
+     "count": 4
     },
     {
      "name": "Reyes Católicos",
@@ -75537,6 +76092,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 2488,
+   "uploaded": "2025-10-12T17:30:08-07:00",
    "ageReasons": [],
    "slug": "poblacion-de-america",
    "bio": false
@@ -75600,6 +76156,7 @@
    "ageRestricted": true,
    "geo": null,
    "duration": 482,
+   "uploaded": "2019-08-11T17:29:50-07:00",
    "ageReasons": [
     "drogas"
    ],
@@ -75713,6 +76270,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1021,
+   "uploaded": "2020-06-07T17:26:23-07:00",
    "ageReasons": [],
    "slug": "consumo-ironico",
    "bio": false
@@ -75732,7 +76290,7 @@
      "name": "Ronald Reagan",
      "role": "Presidente estadounidense mencionado por recurrir a consultas astrológicas durante los años ochenta.",
      "key": "ronald-reagan",
-     "count": 5
+     "count": 6
     },
     {
      "name": "Lily Sullos",
@@ -75840,6 +76398,7 @@
     "provincia"
    ],
    "duration": 1071,
+   "uploaded": "2022-07-03T17:30:05-07:00",
    "ageReasons": [],
    "slug": "astrologia",
    "bio": false
@@ -75901,6 +76460,7 @@
     "zona"
    ],
    "duration": 439,
+   "uploaded": "2020-03-05T15:45:02-08:00",
    "ageReasons": [],
    "slug": "el-dia-que-la-reina-decida-matar-a-alguien",
    "bio": false
@@ -75980,6 +76540,7 @@
     "pais"
    ],
    "duration": 503,
+   "uploaded": "2019-12-22T16:30:00-08:00",
    "ageReasons": [],
    "slug": "coca-cola-y-la-navidad",
    "bio": false
@@ -76092,6 +76653,7 @@
     "zona"
    ],
    "duration": 324,
+   "uploaded": "2018-12-11T07:04:05-08:00",
    "ageReasons": [],
    "slug": "muertos-que-no-estan-muertos",
    "bio": false
@@ -76182,6 +76744,7 @@
     "pais"
    ],
    "duration": 415,
+   "uploaded": "2019-05-24T10:09:14-07:00",
    "ageReasons": [
     "muertes o cadáveres"
    ],
@@ -76250,8 +76813,144 @@
     "lugar"
    ],
    "duration": 524,
+   "uploaded": "2020-10-15T17:00:03-07:00",
    "ageReasons": [],
    "slug": "chau-a-la-banana-como-la-conocemos",
+   "bio": false
+  },
+  {
+   "id": "hO4lrtvMgUU",
+   "title": "Gatos",
+   "subtitle": "Gatos: domesticación, historia y convivencia con los humanos",
+   "videoTitle": "Historias Innecesarias: Gatos",
+   "country": "",
+   "countryCode": "",
+   "flag": "",
+   "status": "no_aplica",
+   "statusNote": "",
+   "mentioned": [
+    {
+     "name": "Gregorio IX",
+     "role": "Papa cuya carta de 1233 condenó a una supuesta secta; el video aclara que no ordenó exterminar gatos.",
+     "key": "gregorio-ix",
+     "count": 1
+    },
+    {
+     "name": "Heródoto",
+     "role": "Historiador griego citado por su relato sobre el duelo y el entierro de gatos en Egipto.",
+     "key": "herodoto",
+     "count": 1
+    },
+    {
+     "name": "Diodoro Sículo",
+     "role": "Historiador griego citado por su relato de las penas contra quienes mataban gatos en Egipto.",
+     "key": "diodoro-siculo",
+     "count": 1
+    },
+    {
+     "name": "Mahoma",
+     "role": "Profeta asociado a un dicho sobre que el gato no es un animal impuro.",
+     "key": "mahoma",
+     "count": 1
+    },
+    {
+     "name": "Uda",
+     "role": "Emperador japonés que escribió en su diario sobre el gato negro que recibió de su padre.",
+     "key": "uda",
+     "count": 1
+    },
+    {
+     "name": "Julio César",
+     "role": "Su asesinato se menciona al ubicar una colonia de gatos en unas ruinas de Roma.",
+     "key": "julio-cesar",
+     "count": 1
+    }
+   ],
+   "sources": [],
+   "sourcesRead": true,
+   "cat": "curiosidad",
+   "kind": "tema",
+   "start": null,
+   "precision": "ninguna",
+   "dateText": "",
+   "end": null,
+   "endText": "",
+   "place": "Medio Oriente",
+   "region": "",
+   "people": [
+    {
+     "name": "Francisco Javier Muñiz",
+     "role": "médico que encontró y describió un fósil de esmilodón en Luján",
+     "key": "francisco-javier-muniz",
+     "count": 1
+    },
+    {
+     "name": "Charles Darwin",
+     "role": "naturalista que recibió una carta de Muñiz y respondió sobre el fósil",
+     "key": "charles-darwin",
+     "count": 4
+    },
+    {
+     "name": "Harrison Weir",
+     "role": "organizador de la exposición de gatos del Crystal Palace y autor de sus estándares",
+     "key": "harrison-weir",
+     "count": 1
+    },
+    {
+     "name": "Larry",
+     "role": "gato callejero nombrado cazador de ratones oficial del gabinete británico",
+     "key": "larry--ho4lrtvmguu",
+     "count": 1
+    },
+    {
+     "name": "Tama",
+     "role": "gata nombrada jefa de una estación ferroviaria japonesa",
+     "key": "tama--ho4lrtvmguu",
+     "count": 1
+    },
+    {
+     "name": "Oscar",
+     "role": "gato de una residencia de ancianos que se acercaba a pacientes poco antes de que murieran",
+     "key": "oscar--ho4lrtvmguu",
+     "count": 1
+    },
+    {
+     "name": "Toydo",
+     "role": "gato que acompañó el cortejo fúnebre de su dueño y visitó su tumba",
+     "key": "toydo--ho4lrtvmguu",
+     "count": 1
+    }
+   ],
+   "summary": "El video recorre la evolución de los felinos y la domesticación gradual del gato, desde su acercamiento a las primeras aldeas agrícolas hasta su expansión por el mundo. También explora su papel cultural, los intentos humanos de asignarles tareas y los efectos de los gatos domésticos y ferales sobre otros animales.",
+   "quote": null,
+   "quoteT": null,
+   "film": null,
+   "facts": [
+    {
+     "type": "otro",
+     "value": "Exposición de gatos del Crystal Palace de Londres (1871), con categorías, jueces y estándares"
+    },
+    {
+     "type": "otro",
+     "value": "La gata Felicette realizó un vuelo espacial suborbital el 18 de octubre de 1963"
+    },
+    {
+     "type": "otro",
+     "value": "En 2012, una red neuronal experimental de Google aprendió a reconocer gatos en videos de YouTube"
+    },
+    {
+     "type": "otro",
+     "value": "El primer gato clonado nació en Texas en 2001; la copia no tuvo el mismo patrón de color que la gata original"
+    }
+   ],
+   "doubts": "La transcripción incluye referencias temporales incompatibles con la fecha de publicación habitual del video, como noviembre de 2026 y agosto de 2026; se omiten como fechas de un hecho central. La tumba de Chipre se describe como de unos 9.500 años, pero no se presenta como fecha exacta.",
+   "reviewed": false,
+   "ageRestricted": false,
+   "geo": null,
+   "duration": 1731,
+   "uploaded": "2026-12-06T16:30:22-08:00",
+   "ageReasons": [],
+   "slug": "gatos",
    "bio": false
   },
   {
@@ -76363,6 +77062,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1259,
+   "uploaded": "2021-05-02T17:30:07-07:00",
    "ageReasons": [],
    "slug": "ley-de-etiquetado",
    "bio": false
@@ -76493,6 +77193,7 @@
     "provincia"
    ],
    "duration": 1454,
+   "uploaded": "2022-07-17T17:30:06-07:00",
    "ageReasons": [],
    "slug": "hormigas",
    "bio": false
@@ -76540,6 +77241,7 @@
     "pais"
    ],
    "duration": 256,
+   "uploaded": "2020-02-26T16:30:00-08:00",
    "ageReasons": [],
    "slug": "la-cruda-verdad-detras-de-las-razas-de-perros",
    "bio": false
@@ -76588,6 +77290,7 @@
     "pais"
    ],
    "duration": 256,
+   "uploaded": "2020-03-19T18:00:09-07:00",
    "ageReasons": [],
    "slug": "la-peor-forma-de-tortura-el-escafismo",
    "bio": false
@@ -76765,6 +77468,7 @@
     "pais"
    ],
    "duration": 958,
+   "uploaded": "2025-02-23T16:30:33-08:00",
    "ageReasons": [],
    "slug": "los-lobos-solitarios",
    "bio": false
@@ -77015,6 +77719,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1355,
+   "uploaded": "2024-11-17T16:30:33-08:00",
    "ageReasons": [],
    "slug": "los-mosquitos",
    "bio": false
@@ -77182,6 +77887,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 2472,
+   "uploaded": "2022-11-20T18:01:41-08:00",
    "ageReasons": [],
    "slug": "mundiales-robos-y-mascotas",
    "bio": false
@@ -77429,6 +78135,7 @@
     "pais"
    ],
    "duration": 1949,
+   "uploaded": "2026-02-22T16:30:43-08:00",
    "ageReasons": [],
    "slug": "colapsos-de-sociedades",
    "bio": false
@@ -77498,6 +78205,7 @@
     "provincia"
    ],
    "duration": 701,
+   "uploaded": "2019-09-08T18:30:21-07:00",
    "ageReasons": [],
    "slug": "tragedias-aereas-argentinas",
    "bio": false
@@ -77552,6 +78260,7 @@
     "pais"
    ],
    "duration": 757,
+   "uploaded": "2020-01-16T16:45:01-08:00",
    "ageReasons": [],
    "slug": "las-peores-campanas-publicitarias-de-coca-y-pepsi",
    "bio": false
@@ -77637,6 +78346,7 @@
     "zona"
    ],
    "duration": 364,
+   "uploaded": "2019-03-05T11:08:02-08:00",
    "ageReasons": [],
    "slug": "yiya-y-petiso",
    "bio": false
@@ -77815,6 +78525,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1490,
+   "uploaded": "2025-08-10T17:30:40-07:00",
    "ageReasons": [],
    "slug": "de-lobos-a-perros",
    "bio": false
@@ -78306,6 +79017,7 @@
     "zona"
    ],
    "duration": 2630,
+   "uploaded": "2025-10-26T17:30:47-07:00",
    "ageReasons": [],
    "slug": "exorcismos",
    "bio": false
@@ -78397,6 +79109,7 @@
     "provincia"
    ],
    "duration": 1122,
+   "uploaded": "2022-05-08T17:30:07-07:00",
    "ageReasons": [],
    "slug": "perros-demasiados-perros",
    "bio": false
@@ -78488,6 +79201,7 @@
     "pais"
    ],
    "duration": 274,
+   "uploaded": "2019-01-03T09:43:52-08:00",
    "ageReasons": [],
    "slug": "baba-vanga",
    "bio": false
@@ -78907,6 +79621,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 1544,
+   "uploaded": "2023-12-10T16:30:30-08:00",
    "ageReasons": [],
    "slug": "hongos",
    "bio": false
@@ -79215,6 +79930,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 2150,
+   "uploaded": "2020-12-06T16:30:03-08:00",
    "ageReasons": [],
    "slug": "hablemos-de-aborto",
    "bio": false
@@ -79252,6 +79968,7 @@
    "ageRestricted": false,
    "geo": null,
    "duration": 417,
+   "uploaded": "2019-04-04T15:50:37-07:00",
    "ageReasons": [],
    "slug": "compilado-1",
    "bio": false
@@ -79610,6 +80327,7 @@
     "zona"
    ],
    "duration": 2355,
+   "uploaded": "2025-08-31T17:31:00-07:00",
    "ageReasons": [],
    "slug": "virgenes-que-lloran",
    "bio": false
@@ -79823,6 +80541,7 @@
     "lugar"
    ],
    "duration": 1033,
+   "uploaded": "2021-11-07T16:30:16-08:00",
    "ageReasons": [],
    "slug": "la-no-carcel-de-caseros",
    "bio": false
@@ -81324,6 +82043,34 @@
      "quote": "Francisco García un uruguayo del cual no se tenía mucha información"
     }
    ]
+  },
+  {
+   "a": "SagIuvaJKio",
+   "b": "b5yzugiwCXg",
+   "kind": "consecuencia",
+   "title": "el 11-S puso a Saddam en la mira",
+   "origin": "dicha",
+   "why": "Después del 11 de septiembre de 2001, el gobierno de Estados Unidos sostuvo que no podía esperar a que una amenaza se concretara y fue contra el Irak de Saddam, a quien invadió en 2003.",
+   "evidence": [
+    {
+     "in": "b5yzugiwCXg",
+     "quote": "en septiembre de ese 2001 cayeron las Torres Gemelas y a partir de ahí el gobierno de Estados Unidos sostuvo que ya no podía esperar a que una amenaza se concretara. Había que atacarla antes."
+    }
+   ]
+  },
+  {
+   "a": "b5yzugiwCXg",
+   "b": "si9s6jzrrJI",
+   "kind": "contexto",
+   "title": "la guerra entre Irán e Irak",
+   "origin": "deducida",
+   "why": "La guerra que Saddam empezó contra Irán en 1980 es la misma en la que Jomeini releyó el martirio como arma, como cuenta la otra historia.",
+   "evidence": [
+    {
+     "in": "b5yzugiwCXg",
+     "quote": "en Irán mandaba entonces Jomeini, un clérigo chiita que llamaba a los iraquíes a derrocar a Saddam. Ante la asamblea iraquí, Saddam rompió el acuerdo que él mismo había firmado."
+    }
+   ]
   }
  ],
  "people": [
@@ -81777,6 +82524,18 @@
    ]
   },
   {
+   "key": "ronald-reagan",
+   "name": "Ronald Reagan",
+   "stories": [
+    "-UGoGwH8s4Q",
+    "7baUGImDBJE",
+    "G1fN59RSZtA",
+    "b5yzugiwCXg",
+    "dYga7ML8hso",
+    "si9s6jzrrJI"
+   ]
+  },
+  {
    "key": "andres-calamaro",
    "name": "Andrés Calamaro",
    "stories": [
@@ -81818,6 +82577,17 @@
     "NUvNRzRLPaU",
     "QmQLvqxA1Kk",
     "pgkE3RAZTXU"
+   ]
+  },
+  {
+   "key": "george-w-bush",
+   "name": "George W. Bush",
+   "stories": [
+    "RQdCSpFLV7A",
+    "RSvZXltcUfc",
+    "SagIuvaJKio",
+    "b5yzugiwCXg",
+    "rx85VGLvXaM"
    ]
   },
   {
@@ -81931,13 +82701,13 @@
    ]
   },
   {
-   "key": "ronald-reagan",
-   "name": "Ronald Reagan",
+   "key": "saddam-hussein",
+   "name": "Saddam Hussein",
    "stories": [
-    "-UGoGwH8s4Q",
-    "7baUGImDBJE",
-    "G1fN59RSZtA",
-    "dYga7ML8hso",
+    "SagIuvaJKio",
+    "WGtShqBwQRs",
+    "b5yzugiwCXg",
+    "rx85VGLvXaM",
     "si9s6jzrrJI"
    ]
   },
@@ -82033,6 +82803,16 @@
    ]
   },
   {
+   "key": "charles-darwin",
+   "name": "Charles Darwin",
+   "stories": [
+    "FA4Q0BCJ9so",
+    "cNhFze0h3WA",
+    "hO4lrtvMgUU",
+    "ntzcCkMei-s"
+   ]
+  },
+  {
    "key": "cristobal-colon",
    "name": "Cristóbal Colón",
    "stories": [
@@ -82070,16 +82850,6 @@
     "cFWetbx4rqw",
     "mwMCm1F_yyM",
     "nmXuqRXloPk"
-   ]
-  },
-  {
-   "key": "george-w-bush",
-   "name": "George W. Bush",
-   "stories": [
-    "RQdCSpFLV7A",
-    "RSvZXltcUfc",
-    "SagIuvaJKio",
-    "rx85VGLvXaM"
    ]
   },
   {
@@ -82263,16 +83033,6 @@
    ]
   },
   {
-   "key": "saddam-hussein",
-   "name": "Saddam Hussein",
-   "stories": [
-    "SagIuvaJKio",
-    "WGtShqBwQRs",
-    "rx85VGLvXaM",
-    "si9s6jzrrJI"
-   ]
-  },
-  {
    "key": "ted-bundy",
    "name": "Ted Bundy",
    "stories": [
@@ -82352,15 +83112,6 @@
     "AEwM1LcVoB4",
     "SvoIFswooKA",
     "nRJ4mmJKgC0"
-   ]
-  },
-  {
-   "key": "charles-darwin",
-   "name": "Charles Darwin",
-   "stories": [
-    "FA4Q0BCJ9so",
-    "cNhFze0h3WA",
-    "ntzcCkMei-s"
    ]
   },
   {
@@ -82487,6 +83238,15 @@
     "FOKGukx4TnY",
     "UW06CMP_3tc",
     "bdkTgLG41xA"
+   ]
+  },
+  {
+   "key": "margaret-thatcher",
+   "name": "Margaret Thatcher",
+   "stories": [
+    "-UGoGwH8s4Q",
+    "b5yzugiwCXg",
+    "jukYdvuZuMc"
    ]
   },
   {
@@ -83156,6 +83916,14 @@
    ]
   },
   {
+   "key": "george-h-w-bush",
+   "name": "George H. W. Bush",
+   "stories": [
+    "b5yzugiwCXg",
+    "ceBAzgWrS_8"
+   ]
+  },
+  {
    "key": "guillermo-coppola",
    "name": "Guillermo Cóppola",
    "stories": [
@@ -83489,14 +84257,6 @@
    "stories": [
     "NUvNRzRLPaU",
     "SkcHFXjnvsc"
-   ]
-  },
-  {
-   "key": "margaret-thatcher",
-   "name": "Margaret Thatcher",
-   "stories": [
-    "-UGoGwH8s4Q",
-    "jukYdvuZuMc"
    ]
   },
   {
@@ -83852,6 +84612,14 @@
    ]
   },
   {
+   "key": "silvio-berlusconi",
+   "name": "Silvio Berlusconi",
+   "stories": [
+    "b5yzugiwCXg",
+    "rx85VGLvXaM"
+   ]
+  },
+  {
    "key": "sofia-herrera",
    "name": "Sofía Herrera",
    "stories": [
@@ -83881,6 +84649,14 @@
    "stories": [
     "hPOTbYsYL3U",
     "lEPLFye_P-g"
+   ]
+  },
+  {
+   "key": "tony-blair",
+   "name": "Tony Blair",
+   "stories": [
+    "b5yzugiwCXg",
+    "rx85VGLvXaM"
    ]
   },
   {

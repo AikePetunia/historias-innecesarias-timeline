@@ -327,5 +327,33 @@
     "quote": "Francisco García un uruguayo del cual no se tenía mucha información"
    }
   ]
+ },
+ {
+  "a": "SagIuvaJKio",
+  "b": "b5yzugiwCXg",
+  "kind": "consecuencia",
+  "title": "el 11-S puso a Saddam en la mira",
+  "origin": "dicha",
+  "why": "Después del 11 de septiembre de 2001, el gobierno de Estados Unidos sostuvo que no podía esperar a que una amenaza se concretara y fue contra el Irak de Saddam, a quien invadió en 2003.",
+  "evidence": [
+   {
+    "in": "b5yzugiwCXg",
+    "quote": "en septiembre de ese 2001 cayeron las Torres Gemelas y a partir de ahí el gobierno de Estados Unidos sostuvo que ya no podía esperar a que una amenaza se concretara. Había que atacarla antes."
+   }
+  ]
+ },
+ {
+  "a": "b5yzugiwCXg",
+  "b": "si9s6jzrrJI",
+  "kind": "contexto",
+  "title": "la guerra entre Irán e Irak",
+  "origin": "deducida",
+  "why": "La guerra que Saddam empezó contra Irán en 1980 es la misma en la que Jomeini releyó el martirio como arma, como cuenta la otra historia.",
+  "evidence": [
+   {
+    "in": "b5yzugiwCXg",
+    "quote": "en Irán mandaba entonces Jomeini, un clérigo chiita que llamaba a los iraquíes a derrocar a Saddam. Ante la asamblea iraquí, Saddam rompió el acuerdo que él mismo había firmado."
+   }
+  ]
  }
 ]

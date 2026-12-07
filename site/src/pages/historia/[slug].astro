@@ -51,22 +51,24 @@ const canonical = new URL(`/historia/${s.slug}/`, Astro.site ?? Astro.url).toStr
 const description = `${s.dateText ? s.dateText + ". " : ""}${s.summary}`.slice(0, 200);
 const iso = (d?: string | null) => (d && /^\d{4}(-\d{2}){0,2}$/.test(d) ? d : undefined);
 const dur = (n: number) => `PT${Math.floor(n / 60)}M${n % 60}S`;
-// Datos estructurados: el video y el hecho que narra. Nada para las de restricción de edad.
-const jsonld = s.ageRestricted ? undefined : [
+// Datos estructurados: el video, con cuándo y dónde pasó lo que narra. Nada para las de restricción de edad.
+// El hecho no va como "Event": Google lo toma como un evento al que se puede ir. Sin fecha de publicación no va el video.
+const covers = [iso(s.start), iso(s.start) && iso(s.end) !== iso(s.start) ? iso(s.end) : undefined].filter(Boolean).join("/");
+const video = !s.uploaded ? [] : [
   {
     "@context": "https://schema.org", "@type": "VideoObject",
-    name: s.videoTitle, description: s.summary,
+    name: s.videoTitle, description: s.summary, uploadDate: s.uploaded,
     thumbnailUrl: [`https://i.ytimg.com/vi/${s.id}/hqdefault.jpg`, `https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`],
     embedUrl: `https://www.youtube-nocookie.com/embed/${s.id}`, url: `https://www.youtube.com/watch?v=${s.id}`,
     ...(s.duration ? { duration: dur(s.duration) } : {}), inLanguage: "es",
     author: { "@type": "Organization", name: "Historias Innecesarias", url: "https://www.youtube.com/channel/UCoGBPBXyq28cE4g2TaB6lRQ" },
-    about: {
-      "@type": "Event", name: s.title,
-      ...(iso(s.start) ? { startDate: iso(s.start) } : {}), ...(iso(s.end) ? { endDate: iso(s.end) } : {}),
-      ...(s.place ? { location: { "@type": "Place", name: [s.place, s.region, s.country].filter(Boolean).join(", ") } } : {}),
-    },
+    ...(covers ? { temporalCoverage: covers } : {}),
+    ...(s.place ? { contentLocation: { "@type": "Place", name: [s.place, s.region, s.country].filter(Boolean).join(", ") } } : {}),
     mentions: s.people.slice(0, 12).map((p) => ({ "@type": "Person", name: p.name, description: p.role })),
   },
+];
+const jsonld = s.ageRestricted ? undefined : [
+  ...video,
   {
     "@context": "https://schema.org", "@type": "BreadcrumbList",
     itemListElement: [

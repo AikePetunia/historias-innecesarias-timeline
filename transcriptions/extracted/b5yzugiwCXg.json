@@ -1,0 +1,199 @@
+{
+ "meta": {
+  "video_id": "b5yzugiwCXg",
+  "video_title": "Historias Innecesarias: Saddam y Gaddafi",
+  "model": "gpt-6-luna",
+  "backend": "openai-compatible",
+  "prompt_version": "87c8ca602000",
+  "transcript_sha": "69d4c36e4870c3ed",
+  "transcript_words": 10919,
+  "seconds": 41.8,
+  "cost_usd_list": null,
+  "input_tokens": 17887,
+  "output_tokens": 2190,
+  "extracted_at": "2026-12-07T11:29:07"
+ },
+ "data": {
+  "kind": "hecho",
+  "title": "Saddam Hussein y Muammar Gaddafi: ascenso y caída",
+  "category": "historia",
+  "summary": "El video recorre cómo Saddam Hussein y Muammar Gaddafi consolidaron su poder, alternaron alianzas y enfrentamientos con Occidente y terminaron derrocados. Compara sus caídas y muestra cómo la captura de Saddam influyó en la decisión de Gaddafi de abandonar sus programas de armas de destrucción masiva.",
+  "start": {
+   "value": "1969",
+   "precision": "año",
+   "evidence": {
+    "t": "02:31",
+    "quote": "Para 1969 Saddam ya manejaba el partido desde la vicepresidencia del Consejo"
+   }
+  },
+  "end": {
+   "value": "2011-10-20",
+   "precision": "dia",
+   "evidence": {
+    "t": "1:14:49",
+    "quote": "En la mañana del 20 de octubre de 2011 salió de Sirte un convoy de decenas de vehículos."
+   }
+  },
+  "end_label": "Muerte de Muammar Gaddafi",
+  "places": [
+   {
+    "name": "Irak",
+    "region": "",
+    "country": "Irak",
+    "main": true
+   },
+   {
+    "name": "Libia",
+    "region": "",
+    "country": "Libia",
+    "main": true
+   },
+   {
+    "name": "Tikrit",
+    "region": "Salah ad Din",
+    "country": "Irak",
+    "main": false
+   },
+   {
+    "name": "Sirte",
+    "region": "",
+    "country": "Libia",
+    "main": false
+   }
+  ],
+  "people": [
+   {
+    "name": "Saddam Hussein",
+    "role": "presidente de Irak, capturado en 2003 y ejecutado en 2006",
+    "evidence": {
+     "t": "34:38",
+     "quote": "A los 66 años Saddam fue encontrado en el pozo."
+    }
+   },
+   {
+    "name": "Muammar Gaddafi",
+    "role": "gobernante de Libia desde 1969, derrocado y muerto en 2011",
+    "evidence": {
+     "t": "1:15:19",
+     "quote": "Lo sacaron de ahí milicianos de Misrata. Estaba vivo."
+    }
+   },
+   {
+    "name": "Saif al-Islam Gaddafi",
+    "role": "hijo de Gaddafi que negoció el abandono de los programas de armas libios",
+    "evidence": {
+     "t": "59:47",
+     "quote": "Saif Al Islam, el hijo de Gadafi al que muchos veían como su heredero."
+    }
+   },
+   {
+    "name": "Donald Rumsfeld",
+    "role": "enviado de Reagan que se reunió con Saddam en 1983 y luego impulsó la invasión de Irak",
+    "evidence": {
+     "t": "09:01",
+     "quote": "El enviado especial de Reagan, Donald Rumsfeld, se reunió 90 minutos con Saddam."
+    }
+   },
+   {
+    "name": "Abdel Hakim Belhaj",
+    "role": "opositor libio entregado a Gaddafi por Estados Unidos y luego jefe militar rebelde en Trípoli",
+    "evidence": {
+     "t": "1:13:48",
+     "quote": "Belhaj, el opositor que le habían entregado tiempo atrás, era el jefe militar de los rebeldes en Trípoli."
+    }
+   }
+  ],
+  "facts": [
+   {
+    "type": "otro",
+    "value": "Los días largos (1980)",
+    "evidence": {
+     "t": "01:00",
+     "quote": "Saddam encargó una película de 6 horas sobre un episodio de su juventud."
+    }
+   },
+   {
+    "type": "otro",
+    "value": "El león del desierto (1981)",
+    "evidence": {
+     "t": "43:18",
+     "quote": "Se llamó El león del desierto, se estrenó en 1981 e Italia la prohibió."
+    }
+   }
+  ],
+  "references": [
+   {
+    "subject": "Captura de Saddam Hussein (2003)",
+    "relation": "Gaddafi decidió negociar el abandono de los programas de armas libios tras ver la caída de Saddam y temer un destino parecido, aunque las negociaciones ya habían empezado antes.",
+    "self_reference": false,
+    "evidence": {
+     "t": "44:21",
+     "quote": "Dijo por teléfono [...] que iba a hacer lo que quisieran los estadounidenses porque había visto lo que pasó en Irak y tenía miedo."
+    }
+   },
+   {
+    "subject": "Atentados del 11 de septiembre de 2001",
+    "relation": "Los atentados llevaron al gobierno de George W. Bush a poner a Saddam en la mira, pese a que la comisión investigadora no encontró colaboración entre el régimen iraquí y Al Qaeda.",
+    "self_reference": true,
+    "evidence": {
+     "t": "27:11",
+     "quote": "En septiembre de ese 2001 cayeron las Torres Gemelas, tema ya hablado en otro video de este canal."
+    }
+   },
+   {
+    "subject": "Corea del Norte y su programa nuclear",
+    "relation": "El caso de Irak y Libia fue usado como advertencia por Corea del Norte: sus gobiernos fueron derrocados después de abandonar sus programas de armas.",
+    "self_reference": false,
+    "evidence": {
+     "t": "1:21:04",
+     "quote": "Los regímenes de Saddam y de Gadafi no habían podido escapar a su destrucción después de abandonar por voluntad propia sus programas nucleares."
+    }
+   }
+  ],
+  "doubts": "La transcripción contiene datos y referencias temporales aparentemente erróneos en el tramo final: menciona acuerdos de 2026 y hechos posteriores como si ya hubieran ocurrido. Se toman las fechas de los acontecimientos narrados que sí aparecen de forma clara; la historia general abarca dos trayectorias distintas. Revisión (IA, 2026-12-07): el inicio pasó de 2003-12-13 (captura de Saddam, un desenlace) a 1969, cuando Gaddafi toma el poder y Saddam ya manejaba el partido. Las referencias a 2026 no son un error: el video es de 2026. Las dos películas que nombra (Los días largos, El león del desierto) las encargaron o financiaron ellos: no son esta historia llevada al cine.",
+  "status": "no_aplica",
+  "status_note": "",
+  "mentioned_people": [
+   {
+    "name": "George H. W. Bush",
+    "context": "presidente de Estados Unidos durante la guerra del Golfo"
+   },
+   {
+    "name": "George W. Bush",
+    "context": "presidente de Estados Unidos durante la invasión de Irak de 2003"
+   },
+   {
+    "name": "Ronald Reagan",
+    "context": "presidente estadounidense durante la guerra entre Irak e Irán y los ataques a Libia"
+   },
+   {
+    "name": "Ayatollah Ruhollah Jomeini",
+    "context": "líder iraní tras la revolución que derrocó al Sha y rival de Saddam"
+   },
+   {
+    "name": "Silvio Berlusconi",
+    "context": "primer ministro italiano contactado por Gaddafi durante las negociaciones sobre el desarme libio"
+   },
+   {
+    "name": "Tony Blair",
+    "context": "primer ministro británico que visitó Libia tras su acercamiento a Occidente"
+   },
+   {
+    "name": "Nicolás Sarkozy",
+    "context": "presidente francés durante la visita de Gaddafi a París y las negociaciones comerciales"
+   },
+   {
+    "name": "Margaret Thatcher",
+    "context": "primera ministra británica durante el atentado de Lockerbie"
+   },
+   {
+    "name": "Gamal Abdel Nasser",
+    "context": "presidente egipcio y referente político de Gaddafi"
+   },
+   {
+    "name": "Omar Mukhtar",
+    "context": "líder de la resistencia libia ejecutado por los italianos y héroe nacional"
+   }
+  ]
+ }
+}

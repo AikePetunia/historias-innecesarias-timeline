@@ -1,0 +1,257 @@
+---
+// Portada de la línea del tiempo: qué es esto, antes de caer en los datos. Es una cortina que se desliza
+// hacia arriba (con scroll nativo) y deja ver la línea, que ya está cargada debajo.
+// Sale sola una vez por visita y nunca si se llegó a algo puntual (una historia, un año, una búsqueda).
+// Se vuelve a ver con la flecha de abajo a la izquierda (o con ?intro).
+import { stories, connections, counts, openTotal, storyUrl } from "../lib/data";
+import rough from "roughjs";
+import Logo from "./Logo.astro";
+import "../styles/intro.css";
+
+const dated = stories.filter((s) => s.start && !s.ageRestricted);
+const yearOf = (s: (typeof dated)[number]) => parseInt(String(s.start), 10);
+const firstYear = yearOf(dated[0]);
+// Una muestra pareja de toda la línea, en orden.
+const HOW_MANY = 22;
+const sample = Array.from({ length: HOW_MANY }, (_, i) => dated[Math.round((i * (dated.length - 1)) / (HOW_MANY - 1))]);
+const slugs = dated.map((s) => s.slug);
+// dos renglones: se recorta acá, porque los puntos suspensivos del CSS aparecerían antes que las letras
+const short = (t: string) => (t.length <= 40 ? t : t.slice(0, 40).replace(/\s+\S*$/, "") + "…");
+// Los mismos trazos a mano que la línea, dibujados al compilar (con semilla: salen siempre iguales).
+const gen = rough.generator();
+const ink = (seed: number, roughness = 1) => ({ seed, roughness, bowing: 0.6, disableMultiStroke: true });
+const d = (shape: ReturnType<typeof gen.line>) => gen.toPaths(shape).map((p) => p.d).join(" ");
+const shaft = (i: number) => d(gen.line(12, 47, 12, 5, ink(i + 1, 1.2)));
+const head = (i: number) => d(gen.linearPath([[5, 15], [12, 3], [19, 15]], ink(i + 101, 0.8)));
+const frame = (i: number) => d(gen.rectangle(1.5, 2, 97, 96, ink(i + 201, 0.55)));
+const axis = d(gen.line(0, 5, 4000, 5, { ...ink(7, 0.5), bowing: 0.15 }));
+const stats = [
+  { n: counts.included, label: "historias" },
+  { n: connections.length, label: "conexiones entre ellas" },
+  { n: openTotal, label: "casos sin cerrar", href: "/historias/?sinjusticia=1" },
+];
+---
+<h1 class="in-sr">Cronología de Historias Innecesarias</h1>
+<div class="intro" id="intro" tabindex="-1">
+  <section class="in-cover" aria-labelledby="in-title">
+    <header class="in-head">
+      <Logo height={120} />
+      <h2 id="in-title">en el orden en que pasaron</h2>
+      <ul class="in-stats">
+        {stats.map((x) => (
+          <li class={x.href ? "open" : undefined}>
+            {x.href
+              ? <a href={x.href}><b data-count={x.n}>{x.n}</b> <span>{x.label}</span></a>
+              : <><b data-count={x.n}>{x.n}</b> <span>{x.label}</span></>}
+          </li>
+        ))}
+      </ul>
+    </header>
+
+    <div class="in-strip" aria-label="Algunas historias, de la más antigua a la más nueva">
+      <div class="in-track">
+        <svg class="in-axis" viewBox="0 0 4000 10" preserveAspectRatio="none" aria-hidden="true"><path d={axis} /></svg>
+        {[0, 1].map((copy) => (
+          <ol aria-hidden={copy ? "true" : undefined}>
+            {sample.map((s, i) => (
+              <li style={`--catc: var(--c-${s.cat})`}>
+                <svg class="in-arrow" viewBox="0 0 24 48" preserveAspectRatio="none" aria-hidden="true"><path class="shaft" pathLength="1" d={shaft(i)} /><path class="head" pathLength="1" d={head(i)} /></svg>
+                <a href={storyUrl(s)} title={s.title} tabindex={copy ? -1 : undefined}>
+                  <b>{short(s.title)}</b>
+                  <figure>
+                    <img src={`https://i.ytimg.com/vi/${s.id}/mqdefault.jpg`} alt="" width="320" height="180" loading="lazy" decoding="async" />
+                    <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d={frame(i)} /></svg>
+                  </figure>
+                </a>
+                <span>{yearOf(s)}</span>
+              </li>
+            ))}
+          </ol>
+        ))}
+      </div>
+    </div>
+
+    <div class="in-actions">
+      <button type="button" class="in-enter">Recorrer la línea <i aria-hidden="true">↓</i></button>
+      <a class="in-index" href="/historias/">Ver el índice</a>
+      <a class="in-random" href={storyUrl(dated[0])} data-slugs={JSON.stringify(slugs)}>Sorprendeme</a>
+    </div>
+
+    <p class="in-turn">La línea se ve mejor girando el celular.</p>
+
+    <button type="button" class="in-cue in-enter" aria-label="Bajar a la línea del tiempo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+  </section>
+  <div class="in-gap" aria-hidden="true"></div>
+</div>
+
+<button type="button" class="island to-intro" id="to-intro" aria-label="Volver a la portada" title="Volver a la portada">
+  <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 20V5M5.500 11.500 12 5l6.500 6.500" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+</button>
+
+<script is:inline>
+  // En línea para decidir antes de que se dibuje: así no parpadea la portada cuando no corresponde.
+  (function () {
+    var el = document.getElementById("intro");
+    var q = new URLSearchParams(location.search);
+    // los parámetros que agregan las redes al compartir no cuentan como «llegar a algo puntual»
+    var deep = !!location.hash || Array.from(q.keys()).some(function (k) { return !/^(utm_.*|fbclid|gclid|igsh|igshid|si)$/.test(k); });
+    var seen = false, inside = false, nav = performance.getEntriesByType("navigation")[0];
+    try { seen = sessionStorage.getItem("hi-intro") === "1"; } catch (e) {}
+    try { inside = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (e) {}
+    if (!q.has("intro") && (deep || seen || inside || (nav && nav.type === "back_forward"))) {
+      el.hidden = true;
+    }
+  })();
+</script>
+
+<script>
+  const intro = document.getElementById("intro")!;
+  const back = document.getElementById("to-intro")!;
+  const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // lo de abajo no recibe foco ni teclas mientras la portada está puesta
+  const behind = [...document.body.children].filter((x) => x !== intro && !["SCRIPT", "DIALOG"].includes(x.tagName)) as HTMLElement[];
+  const block = (on: boolean) => behind.forEach((x) => (x.inert = on));
+
+  let lifted = false, gone = intro.hidden, returning = false;
+  const lift = () => { if (!lifted) { lifted = true; dispatchEvent(new Event("hi:enter")); } };
+  const seen = () => { try { sessionStorage.setItem("hi-intro", "1"); } catch { /* sin almacenamiento */ } };
+
+  // El impulso de un panel táctil sigue llegando después de que la portada se fue y haría zoom en la línea.
+  const swallowWheel = () => {
+    let t = 0;
+    const eat = (e: Event) => { e.preventDefault(); e.stopPropagation(); wait(); };
+    const wait = () => { clearTimeout(t); t = window.setTimeout(() => removeEventListener("wheel", eat, true), 260); };
+    addEventListener("wheel", eat, { capture: true, passive: false });
+    wait();
+  };
+
+  // Los números suben desde cero. En el HTML ya van completos (buscadores y sin animación).
+  const countUp = () => {
+    if (still) return;
+    const nums = [...intro.querySelectorAll<HTMLElement>("[data-count]")];
+    const t0 = performance.now();
+    const step = (now: number) => {
+      const k = Math.max(0, Math.min(1, (now - t0 - 350) / 1300));
+      nums.forEach((n) => (n.textContent = String(Math.round(Number(n.dataset.count) * (1 - (1 - k) ** 3)))));
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+
+  const done = () => {
+    if (gone) return;
+    gone = true;
+    lift();
+    swallowWheel();
+    intro.hidden = true;
+    // En el celular parado, la portada ya ofreció el Índice y girarlo: no repetir el aviso.
+    if (matchMedia("(max-width: 700px) and (orientation: portrait) and (pointer: coarse)").matches) {
+      document.getElementById("phone-tip")?.setAttribute("hidden", "");
+      try { localStorage.setItem("hi-linea-aviso-2", "1"); } catch { /* sin almacenamiento */ }
+    }
+    block(false);
+    seen();
+    const url = new URL(location.href);
+    if (url.searchParams.has("intro")) { url.searchParams.delete("intro"); history.replaceState(null, "", url); }
+  };
+  const enter = () => {
+    returning = false;
+    if (still) done(); else intro.scrollTo({ top: intro.clientHeight, behavior: "smooth" });
+  };
+  // La flecha: la portada baja otra vez desde arriba.
+  const reopen = () => {
+    intro.hidden = false;
+    gone = lifted = false;
+    block(true);
+    intro.focus({ preventScroll: true });
+    countUp();
+    if (still) { intro.scrollTop = 0; return; }
+    returning = true;
+    intro.scrollTop = intro.clientHeight;
+    intro.scrollTo({ top: 0, behavior: "smooth" });
+  };
+  back.addEventListener("click", reopen);
+
+  intro.querySelectorAll(".in-enter").forEach((b) => b.addEventListener("click", enter));
+  // un giro de rueda o una tecla de bajar alcanzan para pasar
+  intro.addEventListener("wheel", (e) => {
+    if (e.ctrlKey) return; // zoom del navegador
+    e.preventDefault();
+    if (e.deltaY > 0) enter();
+  }, { passive: false });
+  intro.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" || (e.target === intro && ["ArrowDown", "PageDown", " ", "Enter", "End"].includes(e.key))) { e.preventDefault(); enter(); }
+  });
+  // Con el dedo la cortina sigue el movimiento; al soltar, o pasa o vuelve.
+  let held = false, settle = 0;
+  const rest = () => {
+    clearTimeout(settle);
+    settle = window.setTimeout(() => {
+      if (gone || held || !intro.scrollTop) return;
+      if (intro.scrollTop > intro.clientHeight * .12) enter(); else intro.scrollTo({ top: 0, behavior: "smooth" });
+    }, 140);
+  };
+  intro.addEventListener("touchstart", () => { held = true; returning = false; }, { passive: true });
+  for (const type of ["touchend", "touchcancel"]) intro.addEventListener(type, () => { held = false; rest(); }, { passive: true });
+  intro.addEventListener("scroll", () => {
+    // mientras vuelve a bajar, la cortina arranca arriba del todo: eso no cuenta como haber pasado
+    if (returning) { returning = intro.scrollTop > 1; return; }
+    if (intro.scrollTop > 6) lift();
+    if (intro.scrollTop >= intro.clientHeight - 2) done(); else rest();
+  }, { passive: true });
+
+  // Quien sale hacia otra página desde la portada ya la vio.
+  intro.querySelectorAll("a").forEach((a) => a.addEventListener("click", seen));
+
+  const random = intro.querySelector<HTMLAnchorElement>(".in-random")!;
+  const slugs: string[] = JSON.parse(random.dataset.slugs!);
+  const pick = () => (random.href = `/historia/${slugs[Math.floor(Math.random() * slugs.length)]}/`);
+  pick();
+  addEventListener("pageshow", pick);
+
+  // Cada historia se arma cuando entra en la tira: flecha, título escrito letra por letra y miniatura.
+  // Sin movimiento (o sin JavaScript) ya está todo puesto.
+  if (!still) {
+    const strip = intro.querySelector<HTMLElement>(".in-strip")!;
+    const items = [...strip.querySelectorAll<HTMLElement>("li")];
+    for (const li of items) {
+      const title = li.querySelector("b")!;
+      const words = title.textContent!.trim().split(/\s+/);
+      const total = words.join("").length;
+      li.style.setProperty("--step", `${Math.min(26, 650 / total).toFixed(1)}ms`);
+      li.style.setProperty("--len", String(total));
+      let n = 0;
+      title.setAttribute("aria-label", words.join(" "));
+      title.replaceChildren(...words.flatMap((word, w) => {
+        const box = document.createElement("span");
+        box.setAttribute("aria-hidden", "true");
+        for (const ch of word) {
+          const c = document.createElement("i");
+          c.textContent = ch;
+          c.style.setProperty("--i", String(n++));
+          box.append(c);
+        }
+        return w ? [" ", box] : [box];
+      }));
+    }
+    strip.classList.add("write");
+    // las que ya están a la vista salen una atrás de otra; las que van llegando, al entrar
+    const io = new IntersectionObserver((entries) => {
+      entries.filter((e) => e.isIntersecting)
+        .sort((a, b) => a.boundingClientRect.x - b.boundingClientRect.x)
+        .forEach((e, k) => {
+          const li = e.target as HTMLElement;
+          li.style.setProperty("--d", `${(k * 0.32).toFixed(2)}s`);
+          li.classList.add("on");
+          io.unobserve(li);
+        });
+    }, { root: strip, rootMargin: "0px -3% 0px 0px", threshold: 0.2 });
+    items.forEach((li) => io.observe(li));
+  }
+
+  if (!intro.hidden) {
+    block(true);
+    intro.focus({ preventScroll: true });
+    countUp();
+  }
+</script>

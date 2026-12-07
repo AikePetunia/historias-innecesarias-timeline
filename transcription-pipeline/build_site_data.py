@@ -322,8 +322,11 @@ def main() -> None:
             elif geo.get(q):
                 s["geo"] = [round(geo[q][0], 4), round(geo[q][1], 4), level]
                 break
-    for s in stories.values():  # duración del video, para los datos estructurados (SEO)
+    uploaded_path = DATA / "upload_dates.json"  # de fetch_dates.py
+    uploaded = json.loads(uploaded_path.read_text(encoding="utf-8")) if uploaded_path.exists() else {}
+    for s in stories.values():  # duración y fecha de publicación del video, para los datos estructurados (SEO)
         s["duration"] = duration.get(s["id"], 0)
+        s["uploaded"] = uploaded.get(s["id"], "")
     for s in stories.values():  # la bajada solo si agrega algo al título literal
         if person_key(s.get("subtitle", "")) == person_key(s["title"]):
             s["subtitle"] = ""

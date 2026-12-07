@@ -4,20 +4,19 @@ import Logo from "./Logo.astro";
 import Redes from "./Redes.astro";
 import { counts, openTotal } from "../lib/data";
 import "../styles/brand.css";
-interface Props { info?: boolean; title?: boolean }
-const { info = true, title = false } = Astro.props;
-const Tag = title ? "h1" : "div"; // en la línea del tiempo es el título de la página
+interface Props { info?: boolean }
+const { info = true } = Astro.props;
 ---
 <div class="brand" id="brand">
-  <Tag class="brand-head"><button type="button" class="brand-toggle" id="brand-toggle" aria-expanded="false" aria-controls="brand-more" title="Sobre esta línea del tiempo">
+  <div class="brand-head"><button type="button" class="brand-toggle" id="brand-toggle" aria-expanded="false" aria-controls="brand-more" title="Sobre esta línea del tiempo">
     <Logo height={34} />
     <svg class="chev" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M6 15l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  </button></Tag>
+  </button></div>
   <div class="brand-more" id="brand-more" hidden>
     <p>Línea del tiempo de los hechos narrados en el canal, ordenados por cuándo pasaron. Tiene {counts.included} de {counts.channel} videos, y más a futuro. No tiene videos de miembros ni videos de menos de 4 minutos de duración.</p>
     <p><a href="/historias/?sinjusticia=1">Recordá los {openTotal} casos sin cerrar</a></p>
     <Redes repo />
-    <p>{info && <><a href="/acerca/">Más información</a> · </>}Hecho por fans, no oficial</p>
+    <p>{info && <><a href="/acerca/">Más información</a> · </>}<a href="/?intro">Presentación</a> · Hecho por fans, no oficial</p>
   </div>
 </div>
 <script>

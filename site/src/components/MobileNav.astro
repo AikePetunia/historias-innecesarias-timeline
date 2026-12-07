@@ -54,6 +54,7 @@ const inMore = [...more.map((m) => m[0]), "/persona/", "/acerca/"].some(at);
       <li><a href="/acerca/" aria-current={at("/acerca/") ? "page" : undefined}>Más información</a></li>
       <li><a href="/historias/?sinjusticia=1">Los {openTotal} casos sin cerrar</a></li>
       <li><a href="/acerca/#codigo">Apoyá el proyecto</a></li>
+      <li><a href="/?intro">Ver la presentación</a></li>
     </ul>
     <Redes repo />
     <p>Proyecto hecho por fans, no oficial. {counts.included} de {counts.channel} videos del canal.</p>

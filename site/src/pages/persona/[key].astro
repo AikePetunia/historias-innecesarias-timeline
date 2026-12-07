@@ -2,7 +2,7 @@
 // Página de una persona: las historias donde aparece, en orden, con su papel en cada una.
 import ViewShell from "../../layouts/ViewShell.astro";
 import StoryCard from "../../components/StoryCard.astro";
-import { people, byId, yearOf, personUrl, personInfo, whoIs } from "../../lib/views";
+import { people, byId, yearOf, personUrl, personInfo, whoIs, storyUrl } from "../../lib/views";
 
 export function getStaticPaths() {
   return people.filter((p) => p.stories.filter((id) => byId[id]).length >= 2).map((p) => ({ params: { key: p.key }, props: { p } }));
@@ -18,7 +18,8 @@ const canonical = new URL(personUrl(p.key), Astro.site ?? Astro.url).toString();
 const jsonld = {
   "@context": "https://schema.org", "@type": "ProfilePage", url: canonical,
   mainEntity: { "@type": "Person", name: p.name },
-  hasPart: visible.map((s) => ({ "@type": "VideoObject", name: s.videoTitle, url: `https://www.youtube.com/watch?v=${s.id}`, thumbnailUrl: `https://i.ytimg.com/vi/${s.id}/hqdefault.jpg` })),
+  // acá no se ven los videos: se enlaza la página de cada historia, que es la que los declara
+  hasPart: visible.map((s) => ({ "@type": "WebPage", name: s.title, url: new URL(storyUrl(s), Astro.site ?? Astro.url).toString() })),
 };
 // Si todas sus historias tienen restricción de edad, no se muestra nada que cuente de qué tratan.
 const info = visible.length ? personInfo(p.key) : undefined;

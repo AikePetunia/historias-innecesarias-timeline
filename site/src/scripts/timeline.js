@@ -24,6 +24,8 @@ let FIRST = 1900;
 // Animaciones de una sola vez (nada queda en bucle). Devuelve 0→1 con salida suave desde `t0`.
 const STILL = matchMedia("(prefers-reduced-motion: reduce)");
 let introAt = 0; // cuándo se cargaron las historias: crecen las barras y los arcos
+// al levantarse la portada (Intro.astro) se repite, que es cuando recién se ve
+addEventListener("hi:enter", () => { if (introAt) { introAt = performance.now(); redraw(); } });
 const progress = (t0, dur, delay = 0) => {
   if (!t0 || STILL.matches) return 1;
   const k = Math.max(0, Math.min(1, (performance.now() - t0 - delay) / dur));

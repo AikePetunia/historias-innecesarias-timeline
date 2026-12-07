@@ -27,7 +27,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from transcript import ROOT, transcript  # noqa: E402
 
-PIPE = ROOT / "pipeline"
+PIPE = Path(__file__).resolve().parent
 OUT = ROOT / "transcriptions" / "extracted"
 VIDEOS = ROOT / "transcriptions" / "videos.tsv"
 MEMBERS_ONLY = ROOT / "transcriptions" / "members_only.txt"
